@@ -3,10 +3,7 @@ import { Link } from 'react-router-dom'
 export default function SubjectCard({ subjectItem }) {
   const subjectSlug = subjectItem.subject
   const imageUrl = subjectItem.coverImage
-  const formattedName = subjectSlug
-    .replace(/^ib-/, '')
-    .replace(/-/g, ' ')
-    .replace(/\b\w/g, l => l.toUpperCase())
+  const formattedName = subjectItem.formattedName
   
   const topicCount = subjectItem.topics ? subjectItem.topics.length : 0
 

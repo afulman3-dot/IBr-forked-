@@ -12,7 +12,7 @@ export default function NotFound({ message = "404 Error. This page does not exis
           height="404"
           decoding="async"
           className="h-auto w-64 max-w-full sm:w-80 lg:w-96 xl:w-[474px] mb-12"
-          src="https://www.revisiondojo.com/images/jojo/jojo-slip.svg"
+          src="/jojo-slip.svg"
           style={{ color: 'transparent' }}
         />
         <p className="text-white text-xl sm:text-4xl text-center mb-7">

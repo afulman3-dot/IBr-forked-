@@ -10,8 +10,8 @@ import Cheatsheets from './pages/Cheatsheets.jsx'
 import CheatsheetDetail from './pages/CheatsheetDetail.jsx'
 import Downloads from './pages/Downloads.jsx'
 
-if (window.location.hostname === 'dojo.varunaditya.xyz') {
-  const newUrl = window.location.href.replace('dojo.varunaditya.xyz', 'ib.revisable.app')
+if (window.location.hostname === 'ib.revisable.app') {
+  const newUrl = window.location.href.replace('ib.revisable.app', 'rev-dojo-archive.pages.dev')
   window.location.replace(newUrl)
 }
 

@@ -165,7 +165,7 @@ export default function ContentPage() {
       setBreadcrumbs([
         { title: 'Subjects', path: '/' },
         { 
-          title: subject.replace(/^ib-/, '').replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()).replace(' New', ''), 
+          title: subjectData?.formattedName,
           path: `/ib/${subject}` 
         }
       ])
@@ -182,7 +182,7 @@ export default function ContentPage() {
         let currentPath = `/ib/${subject}`
         bcPath.push({ title: 'Subjects', path: '/' })
         bcPath.push({ 
-          title: subject.replace(/^ib-/, '').replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()).replace(' New', ''), 
+          title: subjectData?.formattedName, 
           path: currentPath 
         })
         
@@ -203,20 +203,12 @@ export default function ContentPage() {
     }
   }, [subject, subtopic, isNotesPage])
 
-  // Format subject name (remove "ib-" prefix and format)
-  const formatSubjectName = (subjectSlug) => {
-    return subjectSlug
-      .replace(/^ib-/, '')
-      .replace(/-/g, ' ')
-      .replace(/\b\w/g, l => l.toUpperCase())
-  }
-
   // Notes page view - render immediately when on notes page and subjectData is available
   if (isNotesPage && subjectData) {
     const htmlPath = `/notes/${subject}/${subtopic}/notes.html`
     const previousNote = currentNoteIndex > 0 ? allNotes[currentNoteIndex - 1] : null
     const nextNote = currentNoteIndex >= 0 && currentNoteIndex < allNotes.length - 1 ? allNotes[currentNoteIndex + 1] : null
-    const formattedSubject = formatSubjectName(subject)
+    const formattedSubject = subjectData?.formattedName
     
     // Find the note title and coverImage from the JSON data
     let noteTitle = `${subject} / ${subtopic}`
@@ -255,7 +247,6 @@ export default function ContentPage() {
           <>
             <div 
               className="absolute inset-0 -z-10"
-              style={{ backgroundImage: `url(${coverImage})`, backgroundPosition: 'center', backgroundSize: 'cover', filter: 'blur(20px)', transform: 'scale(1.1)', opacity: 0.3 }}
             />
             <div className="absolute inset-0 -z-10 bg-black/40" />
           </>
@@ -395,10 +386,10 @@ export default function ContentPage() {
   }
 
   if (!contentData || !subjectData) {
-    return <NotFound message="204 Error. These notes do not exist." />
+    return <NotFound message="404 Error. These notes do not exist." />
   }
 
-  const subjectTitle = subject.replace(/^ib-/, '').replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()).replace(' New', '')
+  const subjectTitle = subjectData?.formattedName
 
   // Subject page - show topics
   if (contentData.type === 'subject') {
