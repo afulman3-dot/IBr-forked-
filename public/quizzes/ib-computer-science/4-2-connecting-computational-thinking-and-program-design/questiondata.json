@@ -1,0 +1,203 @@
+[
+  {
+    "id": "069168c6-d936-4071-831a-f303ae8e9f4f",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 20039,
+        "content": "For an identified application, explain why a binary search would be preferred to a linear search.",
+        "markscheme": "[2 max]\n\nSearching through a database of names:\n- That contains a large amount of data\n- That is already sorted\n- And needs to be searched in the least amount of time\n- Is faster because binary search divides and searches smaller blocks of data/does not have to compare each element in the list",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1094310,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-Science-18M.1.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "0f947ee9-3d1f-4840-8806-0f42144a0991",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331386,
+        "content": "Describe the steps involved in using the bubble sort algorithm to sort an array.",
+        "markscheme": "Award [4 max]:\n\n* Award [1] for looping through array\n* Award [1] for comparing each pair of adjacent items (in the array)\n* Award [1] for swapping them if they are in the wrong order\n* Award [1] for repeating this until no swaps is required (which indicates that the array is sorted)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1167234,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.1.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "48c75bae-7c9d-450d-b5a8-137e194f7197",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856609,
+        "content": "List the output from the given algorithm for the following input.\n\n2, 6, 8, 9, 12, 15, 18, 20\n\nloop for Count from 0 to 7  \n    input NUMBER  \n    if NUMBER div 2 = NUMBER / 2 then  \n        if NUMBER div 3 = NUMBER / 3 then  \n        output NUMBER  \n        end if  \n    end if  \nend loop",
+        "markscheme": "_Award **\\[3 max\\]**_  \n6;  \n12;  \n18;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162076,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21M.1.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b5163c70-c3da-4b10-bac2-85e94ea3dabc",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856578,
+        "content": "Outline **one** difference between a bubble sort algorithm and a selection sort algorithm.",
+        "markscheme": "### Method #1\n- Bubble sort swaps adjacent items <marks>1 mark</marks>\n- Selection sort finds the next smallest (each time it goes through the list) <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856579,
+        "content": "Outline what is meant by a sorting algorithm.",
+        "markscheme": "<markscheme>\n### Method #1\n\nA sorting algorithm is a method for reorganizing a number of items; <marks>1 mark</marks>\n\ninto a specific order (such as alphabetical order, highest-to-lowest value); <marks>1 mark</marks>\n\n### Method #2\n\nSorting algorithm performs specific operations on the input list/array; <marks>1 mark</marks>\n\nIn order to deliver ordered list/array as output; <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>\n</markscheme>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1128946,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21N.1.HL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e4e49f0a-07d7-4f45-829d-d7b420ca5a37",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856548,
+        "content": "Construct a trace table for the following algorithm.\n\nK = 1  \nN = 1  \nM = 2  \nloop while K < 5  \n   output(N,M)  \n   K = K + 1  \n   N = N + 2  \n   M = M \\* 2  \nend loop",
+        "markscheme": "- Award <marks>1 mark</marks> for a trace table with at least three columns (headings K, N, M, K<5 and output)\n- Award <marks>1 mark</marks> for each correct output up to <marks>4 max</marks>\n\n$$\n\\begin{array}{c|c|c|c|c}\n\\text{K} & \\text{N} & \\text{M} & \\text{K<5} & \\text{output(N,M)} \\\\\n\\hline\n1 & 1 & 2 & \\text{True} & (1,2) \\\\\n2 & 3 & 4 & \\text{True} & (3,4) \\\\\n3 & 5 & 8 & \\text{True} & (5,8) \\\\\n4 & 7 & 16 & \\text{True} & (7,16)\n\\end{array}\n$$",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828779,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.1.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

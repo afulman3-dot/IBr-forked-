@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "3dd70d95-05e0-4b9e-86f7-8eb6a0c73444",
+    "specification": "A game involves drawing three cards from a standard deck of 52 cards (4 suits, 13 ranks) without replacement. Let A be the event that all three cards are of the same suit, and B be the event that at least two cards are of the same rank.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038801,
+        "content": "Find $P(A)$.",
+        "markscheme": "Total ways: $\\binom{52}{3}=\\frac{52 \\cdot 51 \\cdot 50}{6}=22100$.\n<marks>M1</marks>\n\nSame suit: Choose 1 suit ( 4 ways), choose 3 cards from 13: $4 \\cdot\\binom{13}{3}=4 \\cdot 286=1144$. \n<marks>A1</marks>\n\n$P(A)=\\frac{1144}{22100}=\\frac{286}{5525} \\approx 0.05176$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038802,
+        "content": "Find $P(B)$.",
+        "markscheme": "$$P(B)=P($ exactly two same rank $)+P($ all three same rank $)$.\n\nExactly two: Choose rank (13), choose 2 suits (6), choose 1 other rank (12), choose 1 suit (4).\n\n\n$13 \\cdot\\binom{4}{2} \\cdot 12 \\cdot 4=13 \\cdot 6 \\cdot 48=3744$.\n\nAll three: Choose rank (13), choose 3 suits (4). $13 \\cdot\\binom{4}{3}=13 \\cdot 4=52$.\nmarks\n\n$$\nP(B)=\\frac{3744+52}{22100}=\\frac{3796}{22100}=\\frac{949}{5525} \\approx 0.1718 \n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038803,
+        "content": "Find $P(A \\cap B)$, and determine whether A and B are independent.",
+        "markscheme": "$$A \\cap B$ : Same suit and at least two same rank.\n\nExactly two: Choose suit (4), choose rank (13), choose 2 cards (1), choose another rank (12).\n<marks>M1</marks>\n\n$4 \\cdot 13 \\cdot 12=624$. All three: Choose suit (4), choose rank (13). $4 \\cdot 13=52$.\n<marks>A1</marks>\n\n$P(A \\cap B)=\\frac{624+52}{22100}=\\frac{676}{22100}=\\frac{169}{5525} \\approx 0.03059$.\n<marks>A1</marks>\n\nIndependent if $P(A \\cap B)=P(A) \\cdot P(B)$.\n\n$P(A) \\cdot P(B)=\\frac{286}{5525} \\cdot \\frac{949}{5525} \\approx 0.008896$.\n<marks>A1</marks>\n\nSince $0.03059 \\neq 0.008896$, not independent.\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420494,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "50febea5-8200-4fc3-9197-b57ac2304d4d",
+    "specification": "A continuous random variable \\(X\\) has probability density function\n$$\nf(x)=\\begin{cases}\nk\\,x\\,e^{-x/3},& x\\ge 0,\\\\\n0,& x<0.\n\\end{cases}\n$$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061183,
+        "content": "Determine the value of the constant \\(k\\).",
+        "markscheme": "Normalization gives \\(1=\\int_{0}^{\\infty}k\\,x\\,e^{-x/3}\\,dx=k\\cdot 9\\), so \\(k=\\dfrac{1}{9}\\). <marks>M1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061184,
+        "content": "Find \\(E(X)\\) and \\(\\mathrm{Var}(X)\\).",
+        "markscheme": "\\(E(X)=\\dfrac{1}{9}\\int_{0}^{\\infty}x^{2}e^{-x/3}dx=\\dfrac{54}{9}=6\\).  \n\\(E(X^2)=\\dfrac{1}{9}\\int_{0}^{\\infty}x^{3}e^{-x/3}dx=54\\).  \n\\(\\mathrm{Var}(X)=54-6^{2}=18\\). <marks>M1A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061185,
+        "content": "Show that the mode of \\(X\\) is \\(3\\). Then, by solving \\(\\displaystyle \\int_{0}^{m} f(x)\\,dx=\\tfrac12\\), find the median \\(m\\) correct to three significant figures (calculator required).",
+        "markscheme": "- Maximize \\(\\ln f(x)=\\ln k+\\ln x-\\frac{x}{3}\\): derivative \\(1/x-1/3=0\\Rightarrow x=3\\) (mode). <marks>M1A1</marks>  \n- CDF \\(F(x)=1-e^{-x/3}\\!\\left(1+\\frac{x}{3}\\right)\\). \n- Solve \\(F(m)=\\tfrac12\\Rightarrow e^{-m/3}\\!\\left(1+\\frac{m}{3}\\right)=\\tfrac12\\). \n- Numerically \\(m\\approx 5.05\\) (3 s.f.). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061186,
+        "content": "Let \\(Y=2X+5\\). Find \\(E(Y)\\) and \\(\\mathrm{Var}(Y)\\). Hence compute \\(P(10\\le Y\\le 20)\\).",
+        "markscheme": "- \\(E(Y)=17,\\ \\mathrm{Var}(Y)=72\\).  \n\\(10\\le Y\\le 20 \\iff 2.5\\le X\\le 7.5\\).  \n- Thus \\(P(10\\le Y\\le 20)=F(7.5)-F(2.5)\\approx 0.7127-0.2040=0.5087\\) (accept \\(0.509\\)). <marks>M1A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061187,
+        "content": "Find \\(P(X>6\\mid X>3)\\) and give your answer in exact form.",
+        "markscheme": "With \\(S(x)=e^{-x/3}\\!\\left(1+\\frac{x}{3}\\right)\\),  \n\\[\nP(X>6\\mid X>3)=\\frac{S(6)}{S(3)}=\\frac{3/e^{2}}{2/e}=\\frac{3}{2e}\\approx 0.552.\n\\] <marks>M1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451367,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "5a655d5e-dbc7-4085-861f-10b53feb07ff",
+    "specification": "A school has 20 students: 8 take Biology, 7 take Chemistry, and 5 take Physics. Some students take multiple subjects, with 3 taking Biology and Chemistry, 2 taking Biology and Physics, 1 taking Chemistry and Physics, and 1 taking all three. A committee of 4 students is formed randomly.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038808,
+        "content": "Find the probability that all 4 students take Biology.",
+        "markscheme": "Total ways: $\\binom{20}{4}=4845$. Biology students $=8$.\n<marks>M1</marks>\n<marks>A1</marks>\n\n$$\nP(\\text { all Biology })=\\frac{\\binom{8}{4}}{4845}=\\frac{70}{4845}=\\frac{14}{969} \\approx 0.01445\n$$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038809,
+        "content": "Find the probability that the committee includes at least one student from each subject.",
+        "markscheme": "Use inclusion-exclusion for none from at least one subject.\n\nNone Biology: $\\binom{12}{4}=495$. None Chemistry: $\\binom{13}{4}=715$. None Physics: $\\binom{15}{4}=$ 1365.\n<marks>A1</marks>\n\nNone Biology and Chemistry: $\\binom{8}{4}=70$. None Biology and Physics: $\\binom{11}{4}=330$.\n\n<marks>A1</marks>\nNone Chemistry and Physics: $\\binom{12}{4}=495$. None all: $\\binom{6}{4}=15$.\n<marks>A1</marks>\n\n$P($ none $)=495+715+1365-70-330-495+15=1695$.\n<marks>A1</marks>\n\n$P($ at least one each $)=1-\\frac{1695}{4845}=\\frac{3150}{4845}=\\frac{70}{107} \\approx 0.6542 .$ \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038810,
+        "content": "Find the probability that all 4 students take at least one of the three subjects.",
+        "markscheme": "At least one subject: Total - none. None $=\\binom{6}{4}=15$.\n<marks>M1</marks>\n\n$P($ at least one $)=\\frac{4845-15}{4845}=\\frac{4830}{4845}=\\frac{322}{323} \\approx 0.9969$.\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_14_0e426b71f027ef655ac2g-12.jpg?height=467&width=518&top_left_y=2125&top_left_x=375)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420496,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6218f79d-e9fa-41e1-ac2a-e32309b99bd8",
+    "specification": "A game involves rolling two fair six-sided dice. Let A be the event that the sum of the dice is 7 , and B be the event that at least one die shows a 4 .",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038794,
+        "content": "Find $P(A)$.",
+        "markscheme": "Total outcomes $=6 \\cdot 6=36$. Favorable outcomes for sum $=7:(1,6),(2,5),(3,4)$, $(4,3),(5,2),(6,1)=6$ pairs.\n<marks>M1</marks>\n\n$$\nP(A)=\\frac{6}{36}=\\frac{1}{6}\n$$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038795,
+        "content": "Find $P(B)$.",
+        "markscheme": "Outcomes with at least one $4:(4,1),(4,2),(4,3),(4,4),(4,5),(4,6),(1,4),(2,4)$, $(3,4),(5,4),(6,4)=11$ outcomes.\n<marks>M1</marks>\n\n$$\nP(B)=\\frac{11}{36}\n$$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038796,
+        "content": "Determine whether events A and B are independent.",
+        "markscheme": "$$P(A \\cap B)$ : Sum $=7$ and at least one 4 . Favorable: $(3,4),(4,3)=2$ outcomes.\n<marks>M1</marks>\n\n\n$P(A \\cap B)=\\frac{2}{36}=\\frac{1}{18}$.\n$P(A) \\cdot P(B)=\\frac{1}{6} \\cdot \\frac{11}{36}=\\frac{11}{216}$.\n<marks>A1</marks>\n\n\nSince $\\frac{1}{18}=\\frac{12}{216} \\neq \\frac{11}{216}$, events are not independent.\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420492,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6be388c2-478e-43e3-b184-1f35b3ce41d8",
+    "specification": "A factory produces two types of components: Type A and Type B. The probability that a component is Type A is 0.6 . If it is Type A , the probability it is defective is 0.05 ; if it is Type B, the probability it is defective is 0.1 . A quality control test is conducted on components, and if a component is defective, the test detects it with probability 0.9 ; if it is not defective, the test incorrectly flags it as defective with probability 0.02 .",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038797,
+        "content": "Draw a tree diagram to represent the probabilities of component type, defect status, and test outcome.",
+        "markscheme": "Correct probabilities for Type: A (0.6), B (0.4)\n<marks>A1</marks>\n\nDefect status: A-Def (0.05), A-Non-Def (0.95), B-Def (0.1), B-Non-Def (0.9) (A1) \n<marks>A1</marks>\n\nTest outcomes: Def-Pos (0.9), Def-Neg (0.1), Non-Def-Pos (0.02), Non-Def-Neg (0.98)\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038798,
+        "content": "Find the probability that a randomly selected component tests positive for being defective.",
+        "markscheme": "Let $\\mathrm{T}=$ tests positive, $\\mathrm{D}=$ defective.\n\n\n$$\nP(T)=P(A \\cap D \\cap T)+P\\left(A \\cap D^{\\prime} \\cap T\\right)+P(B \\cap D \\cap T)+P\\left(B \\cap D^{\\prime} \\cap T\\right)\n$$\n<marks>M1</marks>\n\nCalculate: $0.6 \\cdot 0.05 \\cdot 0.9+0.6 \\cdot 0.95 \\cdot 0.02+0.4 \\cdot 0.1 \\cdot 0.9+0.4 \\cdot 0.9 \\cdot 0.02$\n\n$$\n=0.027+0.0114+0.036+0.0072=0.0816\n$$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038799,
+        "content": "Given that a component tests positive, find the probability that it is actually defective.",
+        "markscheme": "$$P(D \\mid T)=\\frac{P(D \\cap T)}{P(T)}$, where $P(D \\cap T)=0.6 \\cdot 0.05 \\cdot 0.9+0.4 \\cdot 0.1 \\cdot 0.9=0.027+0.036=$ 0.063\n<marks>M1</marks>\n<marks>A1</marks>\n$$\nP(D \\mid T)=\\frac{0.063}{0.0816} \\approx 0.7721\n$$\n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038800,
+        "content": "Determine whether the events \"component is defective\" and \"component tests positive\" are independent.",
+        "markscheme": "Independent if $P(D \\cap T)=P(D) \\cdot P(T)$.\n\n$P(D)=0.6 \\cdot 0.05+0.4 \\cdot 0.1=0.07, P(D) \\cdot P(T)=0.07 \\cdot 0.0816=0.005712$.\n\nSince $P(D \\cap T)=0.063 \\neq 0.005712$, not independent.\n<marks>M1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\nType\n![](https://cdn.mathpix.com/cropped/2025_07_14_0e426b71f027ef655ac2g-09.jpg?height=381&width=404&top_left_y=986&top_left_x=295)\n\nPos0.Weg0.1os0.02eg0.98os0.2Jeg0.1os0.02eg0.98\n![](https://cdn.mathpix.com/cropped/2025_07_14_0e426b71f027ef655ac2g-09.jpg?height=378&width=369&top_left_y=989&top_left_x=701)\nego. 98",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420493,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6d207e9f-38c6-4cf6-96cf-6f9734f80d6c",
+    "specification": "A store runs a promotion in which each customer plays one spin game. Before each spin, a wheel type is chosen at random: Wheel A with probability \\(0.60\\) and Wheel B with probability \\(0.40\\). The payout \\(Y\\) (in euros) from a spin depends on the wheel type as follows (spins are independent between customers).\n\n\\[\n\\begin{array}{c|cccc}\n\\text{Wheel A: }y & 0 & 5 & 20 & 100\\\\ \\hline\nP(Y=y\\mid A) & 0.70 & 0.20 & 0.09 & 0.01\n\\end{array}\\]\n\n\\[\\begin{array}{c|cccc}\n\\text{Wheel B: }y & 0 & 5 & 20 & 100\\\\ \\hline\nP(Y=y\\mid B) & 0.50 & 0.35 & 0.10 & 0.05\n\\end{array}\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061228,
+        "content": "Find the unconditional probability distribution of \\(Y\\) (i.e., \\(P(Y=y)\\) for \\(y\\in\\{0,5,20,100\\}\\).)",
+        "markscheme": "By the law of total probability:\n\\[\n\\begin{aligned}\nP(Y=0)&=0.60(0.70)+0.40(0.50)=0.62,\\\\\nP(Y=5)&=0.60(0.20)+0.40(0.35)=0.26,\\\\\nP(Y=20)&=0.60(0.09)+0.40(0.10)=0.094,\\\\\nP(Y=100)&=0.60(0.01)+0.40(0.05)=0.026.\n\\end{aligned}\n\\]\n(Sum \\(=1\\).) <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061229,
+        "content": "Hence compute \\(E(Y)\\) and \\(\\mathrm{Var}(Y)\\).",
+        "markscheme": "- \\[\nE(Y)=0(0.62)+5(0.26)+20(0.094)+100(0.026)=5.78\\ \\text{euros}.\n\\] <marks>M1A1</marks>\n- \\[\nE(Y^2)=25(0.26)+400(0.094)+10000(0.026)=304.10\\]\n- \\[\\mathrm{Var}(Y)=304.10-(5.78)^2\\approx270.692.\n\\] <marks>M1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061230,
+        "content": "Define a “big win” as receiving at least \\(€20\\). For \\(N=40\\) independent customers, find the expected number of big wins, and use technology (or a normal approximation with continuity correction) to estimate the probability that at least 8 customers get a big win.",
+        "markscheme": "- \\(p=P(Y\\ge 20)=0.094+0.026=0.12\\Rightarrow W\\sim\\mathrm{Bin}(40,0.12).\\)  \n\\(E(W)=40(0.12)=4.8.\\) <marks>A1</marks>  \n- Using technology: \\(P(W\\ge 8)=1-P(W\\le 7)\\approx 0.096.\\)  \n- Normal check: \\(\\mu=4.8,\\ \\sigma\\approx2.055,\\ z=\\frac{7.5-4.8}{2.055}\\approx1.31\\Rightarrow 1-\\Phi(z)\\approx0.095.\\) <marks>M1A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061231,
+        "content": "A randomly chosen customer received \\(€100\\). Find the probability that their spin used Wheel B.",
+        "markscheme": "\\[\nP(B\\mid Y=100)=\\frac{0.40\\cdot0.05}{0.026}\\approx 0.769.\n\\] <marks>M1A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061232,
+        "content": "The store plans to charge an entry fee of \\(c\\) euros per spin. Find the value of \\(c\\) that makes the game fair on average for the store over many customers.",
+        "markscheme": "Fairness requires \\(c=E(Y)=5.78\\) euros. <marks>M1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061233,
+        "content": "Suppose the store charges the fair price from part (e). Let a customer’s net gain be \\(G=Y-c\\) and the store’s profit on that customer be \\(\\Pi=c-Y=-G\\). For \\(N=200\\) independent customers, find \\(E(\\Pi_{\\text{tot}})\\) and \\(\\mathrm{Var}(\\Pi_{\\text{tot}})\\), where \\(\\Pi_{\\text{tot}}=\\sum_{i=1}^{200}\\Pi_i\\). Use a normal approximation to determine the probability that the store loses money (that is, \\(\\Pi_{\\text{tot}}<0\\)) on that day.",
+        "markscheme": "- \\(E(\\Pi)=0,\\ \\mathrm{Var}(\\Pi)=\\mathrm{Var}(Y)\\Rightarrow E(\\Pi_{\\text{tot}})=0,\\ \\mathrm{Var}(\\Pi_{\\text{tot}})=200\\,\\mathrm{Var}(Y)\\approx 54138.4,\\ \\sigma\\approx232.7.\\)  \n- Normal approximation about \\(0\\) gives \\(P(\\Pi_{\\text{tot}}<0)\\approx 0.50.\\) <marks>M1A1A1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451375,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "8adea7ba-5b6c-4c97-a408-712aca5a4c65",
+    "specification": "Let A and B be independent events such that $P(A)=0.6$ and $P(B)=0.4$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038789,
+        "content": "Find $P(A \\cap B)$.",
+        "markscheme": "Since A and B are independent, $P(A \\cap B)=P(A) \\cdot P(B)$\n<marks>M1</marks>\n\n\n$$\nP(A \\cap B)=0.6 \\cdot 0.4=0.24\n$$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038790,
+        "content": "Find $P\\left(A^{\\prime} \\cap B^{\\prime}\\right)$.",
+        "markscheme": "$$P\\left(A^{\\prime} \\cap B^{\\prime}\\right)=P\\left(A^{\\prime}\\right) \\cdot P\\left(B^{\\prime}\\right)$\n<marks>M1</marks>\n\n\n$P\\left(A^{\\prime}\\right)=1-0.6=0.4, P\\left(B^{\\prime}\\right)=1-0.4=0.6$,\n$P\\left(A^{\\prime} \\cap B^{\\prime}\\right)=0.4 \\cdot 0.6=0.24$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038791,
+        "content": "Find $P(A \\cup B)$.",
+        "markscheme": "$$P(A \\cup B)=P(A)+P(B)-P(A \\cap B)$\n<marks>M1</marks>\n\n$P(A \\cup B)=0.6+0.4-0.24=0.76$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420490,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "54643e06-bc89-4c46-9e9c-9ab9b6f9b17a",
+    "specification": "A box contains two types of biased coins. One coin is drawn at random and tossed \\(n=8\\) times.\n\n- With probability \\(0.4\\), a Type A coin is drawn; for Type A, the probability of heads on any toss is \\(p_A=0.35\\).\n- With probability \\(0.6\\), a Type B coin is drawn; for Type B, the probability of heads on any toss is \\(p_B=0.65\\).\n\nLet \\(X\\) be the total number of heads in the 8 tosses. Assume tosses are independent conditional on the coin type.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078048,
+        "content": "Write down the conditional distributions of \\(X\\mid A\\) and \\(X\\mid B\\). Hence find \\(P(X=3)\\).",
+        "markscheme": "\\(X\\mid A\\sim\\mathrm{Bin}(8,0.35)\\), \\(X\\mid B\\sim\\mathrm{Bin}(8,0.65)\\).\n\\[\nP(X=3)=0.4\\binom{8}{3}(0.35)^3(0.65)^5+0.6\\binom{8}{3}(0.65)^3(0.35)^5 \\approx 0.160.\n\\] <marks>M1M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078049,
+        "content": "Find \\(E(X)\\) and \\(\\mathrm{Var}(X)\\) without expanding the full mixture PMF, by using the laws of total expectation and total variance.",
+        "markscheme": "\\(E(X)=0.4\\cdot 8(0.35)+0.6\\cdot 8(0.65)=4.24\\) <marks>M1A1</marks>\n\\(E(\\mathrm{Var}(X\\mid\\cdot))=0.4(1.82)+0.6(1.82)=1.82\\) <marks>M1A1</marks>\n\\(\\mathrm{Var}(E(X\\mid\\cdot))=0.4(2.8-4.24)^2+0.6(5.2-4.24)^2=1.382\\)\nHence \\(\\mathrm{Var}(X)=1.82+1.382 = 3.202 \\approx 3.20\\). <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078050,
+        "content": "The experiment resulted in exactly \\(x=6\\) heads. Compute \\(P(B\\mid X=6)\\).",
+        "markscheme": "\\[\nP(B\\mid X=6)=\\frac{0.6\\,\\binom{8}{6}0.65^{6}0.35^{2}}{0.4\\,\\binom{8}{6}0.35^{6}0.65^{2}+0.6\\,\\binom{8}{6}0.65^{6}0.35^{2}}\\approx 0.947.\n\\] <marks>M1A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078051,
+        "content": "A game pays €\\(g(x)=2x-9\\). Decide whether to Play (before seeing any data).",
+        "markscheme": "\\(E[g(X)]=2E(X)-9=2(4.24)-9=-0.52\\) euros \\(\\Rightarrow\\) Decline. <marks>M1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078052,
+        "content": "After observing that the first two tosses are both heads, you are offered the option to play the game (where the payoff \\(g(X)\\) depends on the total number of heads \\(X\\) in the 8 tosses). Compute \\(E[g(X)\\mid \\text{first two are heads}]\\) and decide whether to play.",
+        "markscheme": "\\(P(B\\mid \\text{HH})=\\dfrac{0.6\\cdot 0.65^{2}}{0.4\\cdot 0.35^{2}+0.6\\cdot 0.65^{2}}\\approx 0.838,\\ P(A\\mid \\text{HH})\\approx 0.162.\\)\n\\(E(Y\\mid \\text{HH})=0.162\\cdot 2.1+0.838\\cdot 3.9\\approx 3.61\\) for the remaining six tosses \\(Y\\).\n\\(E(X\\mid \\text{HH})=2+3.61=5.61\\Rightarrow E[g(X)\\mid \\text{HH}]=2(5.61)-9=2.22>0\\) \\(\\Rightarrow\\) Play. <marks>M1A1A1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462491,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "66119fd5-c0a2-4ec9-b5f3-4ca26ccec13d",
+    "specification": "Let $X$ and $Y$ be two independent events such that $P(X \\cap Y') = 0.12$ and $P(X' \\cap Y) = 0.32$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077685,
+        "content": "Given that $P(X \\cap Y) = k$ and $P(X) < 0.5$, find the value of $k$.",
+        "markscheme": "**METHOD 1**\n\n$P(X) = k + 0.12$, $P(Y) = k + 0.32$\n<marks>A1</marks>\n\nSince $X$ and $Y$ are independent, $P(X \\cap Y) = P(X)P(Y)$\n<marks>M1</marks>\n\n$k = (k + 0.12)(k + 0.32)$\n<marks>A1</marks>\n\n$k^2 + 0.44k + 0.0384 = k$\n\n$k^2 - 0.56k + 0.0384 = 0$\n\n$$k = \\frac{0.56 \\pm \\sqrt{0.3136 - 0.1536}}{2} = \\frac{0.56 \\pm 0.4}{2}$$\n\n$k = 0.48$ or $k = 0.08$\n\nSince $P(X) < 0.5$, we reject $k=0.48$ (as $P(X)=0.6$).\n\n$k = 0.08$\n<marks>A1</marks>\n\n**METHOD 2**\n\n$P(X \\cap Y') = P(X)P(Y') = 0.12$, $P(X' \\cap Y) = P(X')P(Y) = 0.32$\n<marks>M1</marks>\n\nLet $P(X) = a, P(Y) = b$. Then $a(1 - b) = 0.12$ and $(1 - a)b = 0.32$.\n\nSolving for $a$ and $b$ (with $a < 0.5$):\n$a = 0.2, b = 0.4$\n<marks>A1</marks>\n\n$P(X \\cap Y) = 0.2 \\times 0.4 = 0.08$\n<marks>A1</marks>\n\n$k = 0.08$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077686,
+        "content": "Find $P(X' \\cup Y')$.",
+        "markscheme": "$$P(X' \\cup Y') = P(X') + P(Y') - P(X' \\cap Y')$\n\n$P(X') = 1 - 0.2 = 0.8$, $P(Y') = 1 - 0.4 = 0.6$\n\n$P(X' \\cap Y') = P(X')P(Y') = 0.8 \\times 0.6 = 0.48$\n\n$P(X' \\cup Y') = 0.8 + 0.6 - 0.48 = 0.92$\n<marks>A1</marks><marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462230,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8fc29b76-d5a4-42c4-890d-45a2b22c3152",
+    "specification": "A bag contains 5 red balls (R) and 3 blue balls (B). Two balls are drawn without replacement.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077605,
+        "content": "Construct a tree diagram to represent this information and write the probabilities on the branches.",
+        "markscheme": "- State probabilities for the first draw: $P(R)=\\frac{5}{8}, P(B)=\\frac{3}{8}$ <marks>A1</marks>\n\n- State probabilities for the second draw if first was Red: $P(R)=\\frac{4}{7}, P(B)=\\frac{3}{7}$ <marks>A1</marks>\n\n- State probabilities for the second draw if first was Blue: $P(R)=\\frac{5}{7}, P(B)=\\frac{2}{7}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077606,
+        "content": "Find the probability that exactly one ball is red.",
+        "markscheme": "- Recognize the two cases for exactly one red ball: $P(R \\cap B) + P(B \\cap R)$ <marks>M1</marks>\n\n- Calculate probabilities for each case: $P(R \\cap B)=\\frac{5}{8} \\cdot \\frac{3}{7}=\\frac{15}{56}$ and $P(B \\cap R)=\\frac{3}{8} \\cdot \\frac{5}{7}=\\frac{15}{56}$ <marks>A1</marks>\n\n- Calculate the total probability: $\\frac{15}{56}+\\frac{15}{56}=\\frac{30}{56}=\\frac{15}{28} \\approx 0.5357$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462169,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b108363c-6c7a-41c9-9600-2aaeb84c76fd",
+    "specification": "A medical test for a disease has a sensitivity of 0.95 (probability of testing positive given the patient has the disease) and a specificity of 0.98 (probability of testing negative given the patient does not have the disease). The disease prevalence in the population is 0.01 . If a patient tests positive, they are given a second independent test with the same sensitivity and specificity.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038804,
+        "content": "Find the probability that a randomly selected patient tests positive on the first test.",
+        "markscheme": "Let $\\mathrm{D}=$ has disease, $\\mathrm{T}=$ tests positive.\n<marks>M1</marks>\n\n$$\nP(T)=P(D \\cap T)+P\\left(D^{\\prime} \\cap T\\right)=0.01 \\cdot 0.95+0.99 \\cdot 0.02\n$$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038805,
+        "content": "Given that a patient tests positive on the first test, find the probability that they have the disease.",
+        "markscheme": "$$P(D \\mid T)=\\frac{P(D \\cap T)}{P(T)}=\\frac{0.01 \\cdot 0.95}{0.0293}=\\frac{0.0095}{0.0293} \\approx 0.3242$.\n<marks>M1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038806,
+        "content": "Find the probability that a patient tests positive on both tests.",
+        "markscheme": "$$P\\left(T_{1} \\cap T_{2}\\right)=P\\left(D \\cap T_{1} \\cap T_{2}\\right)+P\\left(D^{\\prime} \\cap T_{1} \\cap T_{2}\\right)$.\n<marks>M1</marks>\n\n$P\\left(D \\cap T_{1} \\cap T_{2}\\right)=0.01 \\cdot 0.95 \\cdot 0.95=0.009025$.\n<marks>A1</marks>\n\n$P\\left(D^{\\prime} \\cap T_{1} \\cap T_{2}\\right)=0.99 \\cdot 0.02 \\cdot 0.02=0.000396$\n<marks>A1</marks>\n.\n$P\\left(T_{1} \\cap T_{2}\\right)=0.009025+0.000396=0.009421$.\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038807,
+        "content": "Given that a patient tests positive on both tests, find the probability that they have the disease.",
+        "markscheme": "$$P\\left(D \\mid T_{1} \\cap T_{2}\\right)=\\frac{P\\left(D \\cap T_{1} \\cap T_{2}\\right)}{P\\left(T_{1} \\cap T_{2}\\right)}=\\frac{0.009025}{0.009421} \\approx 0.9579$.\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420495,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "c6699897-b08d-4da0-abd3-0b61edd81696",
+    "specification": "A bag contains 3 blue marbles and 4 green marbles. A second bag contains 5 blue marbles and 2 green marbles. One bag is selected at random, and one marble is drawn from it.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038772,
+        "content": "Find the probability that the marble drawn is blue.",
+        "markscheme": "Valid approach to find $P(M)$\n<marks>M1</marks>\n\nUsing tree diagram or $P\\left(M \\cap B_{1}\\right)+P\\left(M \\cap B_{2}\\right)$\n\n$$\n\\begin{aligned}\n& P(M)=\\frac{3}{7} \\cdot \\frac{1}{2}+\\frac{5}{7} \\cdot \\frac{1}{2} \\\\\n& P(M)=\\frac{3}{14}+\\frac{5}{14}=\\frac{8}{14}=\\frac{4}{7}\n\\end{aligned}\n$$\n<marks>A1</marks><marks>a1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038773,
+        "content": "Let $B$ be the event that \"the first bag is chosen\" and $M$ be the event that \"a blue marble is drawn\". Determine whether events $B$ and $M$ are independent.",
+        "markscheme": "Events $B$ and $M$ are independent if $P(B \\cap M)=P(B) \\cdot P(M)$.\n\n$P(B \\cap M)=\\frac{3}{7} \\cdot \\frac{1}{2}=\\frac{3}{14}, P(B) \\cdot P(M)=\\frac{1}{2} \\cdot \\frac{4}{7}=\\frac{4}{14}=\\frac{2}{7}$.\n\nSince $\\frac{3}{14} \\neq \\frac{2}{7}$, events are not independent.\n\nOR $P(M \\mid B)=\\frac{3}{7}, P(M)=\\frac{4}{7}$, since $\\frac{3}{7} \\neq \\frac{4}{7}$, not independent.\n\nNote: Both conclusion and reasoning required.\n<marks>A1</marks><marks>A1</marks>\n\nBag Chosen\n![](https://cdn.mathpix.com/cropped/2025_07_14_0e426b71f027ef655ac2g-01.jpg?height=261&width=718&top_left_y=2337&top_left_x=258)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420482,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d1ab0217-a4a3-466d-953c-d73c104d742f",
+    "specification": "A class has 10 students, 6 of whom are taking Math and 4 of whom are taking Physics. A committee of 3 students is formed randomly.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038792,
+        "content": "Find the probability that all 3 students are taking Math.",
+        "markscheme": "Total ways to choose 3 students $=\\binom{10}{3}=120$\n<marks>M1</marks>\n\n\nWays to choose 3 Math students $=\\binom{6}{3}=20$\n$P($ all Math $)=\\frac{\\binom{6}{3}}{\\binom{10}{3}}=\\frac{20}{120}=\\frac{1}{6} \\approx 0.1667$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038793,
+        "content": "Find the probability that at least one student is taking Physics.",
+        "markscheme": "$$P($ at least one Physics $)=1-P($ all Math $)$\n<marks>M1</marks>\n\n$P($ at least one Physics $)=1-\\frac{1}{6}=\\frac{5}{6} \\approx 0.8333$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420491,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "f1cf8912-e875-4473-8f04-3a32fe9f2164",
+    "specification": "A student takes a bus to school. If the bus is on time, the probability they complete their homework is 0.8 . If the bus is late, the probability they complete their homework is 0.5 . The probability that the bus is late is 0.3 .",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038787,
+        "content": "Find the probability that the student completes their homework.",
+        "markscheme": "Let $\\mathrm{H}=$ homework completed, $\\mathrm{L}=$ bus late.\n<marks>M1</marks>\n\n\n$$\n\\begin{aligned}\n& P(H)=P(H \\cap L)+P\\left(H \\cap L^{\\prime}\\right) \\\\\n& P(H \\cap L)=0.3 \\cdot 0.5=0.15, P\\left(H \\cap L^{\\prime}\\right)=0.7 \\cdot 0.8=0.56 \\\\\n& P(H)=0.15+0.56=0.71\n\\end{aligned}\n$$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038788,
+        "content": "Given that the student completed their homework, find the probability that the bus was late.",
+        "markscheme": "$$P(L \\mid H)=\\frac{P(H \\cap L)}{P(H)}$\n<marks>M1</marks>\n\n$P(L \\mid H)=\\frac{0.15}{0.71} \\approx 0.2113$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420489,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a9aca385-4646-4421-927a-25610fa11940",
+    "specification": "A survey records whether students in a class prefer tea ($T$) or coffee ($C$). The probability that a student prefers tea is $0.4$, the probability that they prefer both tea and coffee is $0.15$, and the probability that they prefer at least one of the drinks is $0.8$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077642,
+        "content": "Find the probability that a student prefers coffee.",
+        "markscheme": "Use $P(T \\cup C) = P(T) + P(C) - P(T \\cap C)$\n<marks>M1</marks>\n\n$0.8 = 0.4 + P(C) - 0.15$\n<marks>A1</marks>\n\n$P(C) = 0.55$\n<marks>A1</marks>\n\n[3 marks]",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "addition_formula",
+              "label": "Using Addition Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the given probabilities",
+                  "content": "First, let's identify the values provided in the question for Tea ($T$) and Coffee ($C$):\n\n*   $P(T) = 0.4$ (prefers tea)\n*   $P(T \\cap C) = 0.15$ (prefers both)\n*   $P(T \\cup C) = 0.8$ (prefers at least one)",
+                  "highlights": [
+                    {
+                      "text": "probability that a student prefers tea is $0.4$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "probability that they prefer both tea and coffee is $0.15$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "probability that they prefer at least one of the drinks is $0.8$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Select the addition formula",
+                  "content": "Since we are given the union, intersection, and one individual probability, we use the addition formula from the **Statistics** section of the data booklet.",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Substitute values into the formula",
+                  "content": "We substitute our known values into the formula, replacing $A$ with $T$ and $B$ with $C$:\n\n$$0.8 = 0.4 + P(C) - 0.15$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Rearrange to solve for P(C)",
+                  "content": "Now we rearrange the equation to isolate $P(C)$:\n\n$$\\begin{aligned} P(C) &= 0.8 - 0.4 + 0.15 \\\\ P(C) &= 0.55 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.8 - 0.4 + 0.15",
+                        "instructions": "Type the expression to calculate:"
+                      },
+                      "ti84": {
+                        "expression": "0.8 - 0.4 + 0.15",
+                        "instructions": "Type the expression to calculate:"
+                      },
+                      "desmos": {
+                        "expression": "0.8 - 0.4 + 0.15",
+                        "instructions": "Type the expression to calculate:"
+                      },
+                      "description": "Calculate the final probability"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "The probability that a student prefers coffee is $0.55$."
+                }
+              ]
+            },
+            {
+              "id": "venn_diagram",
+              "label": "Using Venn Diagram",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Visualize the Venn diagram",
+                  "content": "To solve this problem using a Venn diagram, we imagine two overlapping circles representing students who prefer Tea ($T$) and students who prefer Coffee ($C$). The entire area covered by both circles represents the union $P(T \\cup C)$.\n\nWe are given:\n- The probability of Tea, $P(T) = 0.4$\n- The intersection (both), $P(T \\cap C) = 0.15$\n- The union (at least one), $P(T \\cup C) = 0.8$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "probability that a student prefers tea is $0.4$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "prefer both tea and coffee is $0.15$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "prefer at least one of the drinks is $0.8$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate 'Tea only' region",
+                  "content": "First, we find the probability of students who prefer **only** tea. This corresponds to the part of the Tea circle that does not overlap with the Coffee circle.\n\nWe calculate this by subtracting the intersection from the total probability of Tea:\n$$P(\\text{Tea only}) = P(T) - P(T \\cap C)$$\n$$P(\\text{Tea only}) = 0.4 - 0.15 = 0.25$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.4 - 0.15",
+                        "instructions": "Enter the subtraction:"
+                      },
+                      "ti84": {
+                        "expression": "0.4 - 0.15",
+                        "instructions": "Enter the subtraction:"
+                      },
+                      "desmos": {
+                        "expression": "0.4 - 0.15",
+                        "instructions": "Enter the subtraction:"
+                      },
+                      "description": "Calculate the probability of Tea only"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find P(C) using the union",
+                  "content": "From the Venn diagram structure, we know that the total union probability $P(T \\cup C)$ is composed of the 'Tea only' region and the entire 'Coffee' circle combined (since the 'Coffee' circle already includes the intersection).\n\n$$P(T \\cup C) = P(\\text{Tea only}) + P(C)$$\n\nSubstituting the values we know:\n$$0.8 = 0.25 + P(C)$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve for P(C)",
+                  "content": "Now, we solve for $P(C)$ by subtracting the 'Tea only' probability from the total union probability:\n\n$$\\begin{aligned} P(C) &= 0.8 - 0.25 \\\\ P(C) &= 0.55 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.8 - 0.25",
+                        "instructions": "Subtract Tea only from Union:"
+                      },
+                      "ti84": {
+                        "expression": "0.8 - 0.25",
+                        "instructions": "Subtract Tea only from Union:"
+                      },
+                      "desmos": {
+                        "expression": "0.8 - 0.25",
+                        "instructions": "Subtract Tea only from Union:"
+                      },
+                      "description": "Calculate final probability P(C)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:53:02.261Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077643,
+        "content": "Determine whether the events $T$ and $C$ are independent.",
+        "markscheme": "Events $T$ and $C$ are independent if $P(T \\cap C) = P(T) \\cdot P(C)$.\n\n$P(T) \\cdot P(C) = 0.4 \\cdot 0.55 = 0.22$\n<marks>A1</marks>\n\nSince $0.22 \\neq 0.15$, events are not independent.\n<marks>A1</marks>\n\n**Note:** Both conclusion and reasoning required.\n\n[2 marks]",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077644,
+        "content": "Find the probability that a student prefers tea given that they prefer coffee.",
+        "markscheme": "$$P(T \\mid C) = \\frac{P(T \\cap C)}{P(C)}$\n<marks>M1</marks>\n\n$$\nP(T \\mid C) = \\frac{0.15}{0.55} = \\frac{3}{11} \\approx 0.273\n$$\n<marks>A1</marks>\n<marks>A1</marks>\n\n[3 marks]",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462198,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c49e8e44-193b-4086-912c-ddd2ca27a17b",
+    "specification": "In a school, there are 15 students in a math club. The teacher needs to select students for various tasks.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077653,
+        "content": "Find the number of ways to select 5 students for a competition.",
+        "markscheme": "- Attempt to find the number of ways using combinations: $\\binom{15}{5}$ <marks>M1</marks>\n- 3003 <marks>A1</marks>\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077654,
+        "content": "Find the number of ways to select 10 students for a project.",
+        "markscheme": "- Recognition that $\\binom{15}{10} = \\binom{15}{5}$ OR attempt to calculate $\\binom{15}{10}$ <marks>M1</marks>\n- 3003 <marks>A1</marks>\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077655,
+        "content": "Find the number of ways to divide the 15 students into three groups of 5 students each, where the order of groups does not matter.",
+        "markscheme": "- Attempt to form groups: $\\binom{15}{5} \\times \\binom{10}{5} \\times \\binom{5}{5}$ <marks>M1</marks>\n- Dividing by $3!$ as groups are indistinguishable <marks>M1</marks>\n- 126126 <marks>A1</marks>\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462204,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d2bb2b6f-71fb-4aa8-b3c6-536cbb1c7b97",
+    "specification": "Let $P$ and $Q$ be events such that $P(P)=0.6, P(Q)=0.3$, and $P(P \\cup Q)=0.7$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077633,
+        "content": "(a) Find $P(P \\cap Q)$.",
+        "markscheme": "Use $P(P \\cup Q)=P(P)+P(Q)-P(P \\cap Q)$ <marks>M1</marks>\n\n$$0.7=0.6+0.3-P(P \\cap Q)$$ <marks>A1</marks>\n\n$$P(P \\cap Q)=0.9-0.7=0.2$$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077634,
+        "content": "(b) Find $P(Q \\mid P)$.",
+        "markscheme": "$$P(Q \\mid P)=\\frac{P(P \\cap Q)}{P(P)}$ <marks>M1</marks>\n\n$$P(Q \\mid P)=\\frac{0.2}{0.6}=\\frac{1}{3} \\approx 0.333$$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462190,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

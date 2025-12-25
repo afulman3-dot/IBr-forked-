@@ -1,0 +1,3707 @@
+[
+  {
+    "id": "b1a07ee5-d917-4b8f-b749-f84d60fc957f",
+    "specification": "The quadratic equation $(k+2) x^{2}-4 x+(k-1)=0$, where $k \\in \\mathbb{R}$, has real distinct roots.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1021940,
+        "content": "Find the range of possible values for $k$.",
+        "markscheme": "- attempts to find an expression for the discriminant, $\\Delta$, in terms of $k$\ne.g. $\\Delta=b^{2}-4 a c, \\Delta=(-4)^{2}-4(k+2)(k-1)$ <marks> M1 </marks>\n- correct expression for the discriminant\ne.g. $\\Delta=16-4\\left(k^{2}+k-2\\right), \\Delta=-4 k^{2}-4 k+24$ <marks> A1 </marks>\n- attempts to solve $\\Delta>0$ for $k$\ne.g. $-4 k^{2}-4 k+24>0$, or solving $-4 k^{2}-4 k+24=0$ for critical values <marks> M1 </marks>\n- correct critical values\ne.g. $k=-3, k=2$ <marks> A1 </marks>\n- correct inequality: $-3<k<2$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1408285,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "b52f4fe1-f74f-46d0-9041-3c1c4883756a",
+    "specification": "Let $f(x)=x^{2}-6 x+7$ and $g(x)=f(x)+k$, where $k \\in \\mathbb{R}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1000680,
+        "content": "Write down the expression for $g(x)$.",
+        "markscheme": "$$g(x)=x^{2}-6 x+7+k$\n <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000681,
+        "content": "Find the values of $k$ such that $g(x)=0$ has no real roots.",
+        "markscheme": "**METHOD 1** - (discriminant)\n- correct expression for $g(x)=0$\ne.g. $x^{2}-6 x+7+k=0$ <marks> A1 </marks>\n- evidence of using discriminant\ne.g. $\\Delta=b^{2}-4 a c,(-6)^{2}-4(1)(7+k)$ <marks> M1 </marks>\n- recognizing discriminant is negative\ne.g. $36-4(7+k)<0,36<4(7+k), k>2$\n- $k>2$ <marks> A1 </marks>\n\n**METHOD 2** - (vertex approach)\n- valid approach for finding vertex of $f(x)$\ne.g. $x=-\\frac{b}{2 a}=\\frac{6}{2}=3$ <marks> M1 </marks>\n- correct vertex of $f(x)$\ne.g. $(3,-2)$ <marks> A1 </marks>\n- recognizing vertex of $g(x)$ is above x-axis\ne.g. $y=-2+k>0; k>2$ <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000682,
+        "content": "For the smallest value of $k$ found in part 2, determine the minimum value of $g(x)$.",
+        "markscheme": "- using smallest $k$ from part 2\ne.g. $k=2$\n- substitute into $g(x)$ and evaluate at vertex $x=3$\ne.g. $g(3)=3^{2}-6 \\cdot 3+7+2=9-18+7+2=0$ <marks> M1 </marks>\n- minimum value $=0$ <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326624,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "487ce225-d912-4c8d-97e2-8e05589087b3",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084689,
+        "content": "Prove that if the quadratic equation $x^2 + (p-5)x + 7 = 0$ has real and distinct roots, then $p < 5 - 2\\sqrt{7}$ or $p > 5 + 2\\sqrt{7}$.",
+        "markscheme": "- State the condition for a quadratic equation to have real and distinct roots:\n  For real and distinct roots, the discriminant $D$ must be strictly greater than zero ($D > 0$). <marks>M1</marks>\n\n- Identify the coefficients $A, B, C$ and set up the discriminant inequality:\n  In $x^2 + (p-5)x + 7 = 0$, we have $A=1$, $B=(p-5)$, $C=7$.\n  $$(p-5)^2 - 4(1)(7) > 0$$ <marks>M1</marks>\n\n- Expand and simplify the inequality into a quadratic inequality in terms of $p$:\n  $$(p^2 - 10p + 25) - 28 > 0$$\n  $$p^2 - 10p - 3 > 0$$ <marks>A1</marks>\n\n- Find the roots of the corresponding quadratic equation $p^2 - 10p - 3 = 0$:\n  $$p = \\frac{10 \\pm \\sqrt{112}}{2}$$ <marks>M1</marks>\n\n- Simplify the surd and calculate the roots:\n  $$p = 5 \\pm 2\\sqrt{7}$$\n  The roots are $p_1 = 5 - 2\\sqrt{7}$ and $p_2 = 5 + 2\\sqrt{7}$. <marks>A1</marks>\n\n- Determine the correct range for $p$:\n  Since $p^2 - 10p - 3 > 0$ represents an upward-opening parabola, the inequality is satisfied when $p$ is less than the smaller root or greater than the larger root. <marks>R1</marks>\n\n- State the final condition for $p$:\n  $$p < 5 - 2\\sqrt{7} \\\text{ or } p > 5 + 2\\sqrt{7}$$ <marks>A1</marks>\n\n7 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467398,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "239753ce-d052-4e6e-aee7-5410364c0bb8",
+    "specification": "The quadratic has $x$-intercepts $x=2$ and $x=10$, and its vertex lies on the line $y=-x+9$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050861,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x-2)(x-10)=a\\big[(x-6)^2-16\\big]=a(x-6)^2-16a$. <marks>M1</marks>  \nVertex $(6,-16a)$ satisfies $-6+9=3$. <marks>M1</marks>  \nSo $-16a=3\\Rightarrow a=-\\tfrac{3}{16}$. <marks>M1</marks>  \nTherefore $f(x)=-\\tfrac{3}{16}(x-2)(x-10)$. <marks>M1</marks>  \nExpand if desired to check coefficients. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050862,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Downward opening; maximum $3$. <marks>M1</marks>  \nRange $(-\\infty,3]$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050863,
+        "content": "Find $f^{-1}(x)$ with a suitable domain restriction.",
+        "markscheme": "$$y=-\\tfrac{3}{16}(x-6)^2+3\\Rightarrow (x-6)^2=\\tfrac{16}{3}(3-y)$. <marks>M1</marks>  \n$x=6\\pm \\tfrac{4}{\\sqrt3}\\sqrt{3-y}$. <marks>A1</marks>  \nChoose $x\\le6$: $x=6-\\tfrac{4}{\\sqrt3}\\sqrt{3-y}$. <marks>M1</marks>  \nHence $f^{-1}(x)=6-\\tfrac{4}{\\sqrt3}\\sqrt{3-x}$, domain $(-\\infty,3]$. <marks>A1</marks>  \nNote branch justification (inverse must be single-valued). <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050864,
+        "content": "Describe transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Multiply by $\\tfrac{3}{16}$ and reflect (overall $-\\tfrac{3}{16}$). <marks>M1</marks>  \nTranslate right by $6$. <marks>A1</marks>  \nTranslate up by $3$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432300,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "0bf75a0d-5967-43cc-bba3-cb58e4a49a50",
+    "specification": "Consider the quadratic equation $3x^2 + 2x - 1 = 0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087557,
+        "content": "Solve the equation.",
+        "markscheme": "- Identify coefficients: $a=3$, $b=2$, $c=-1$\n\n- Substitute into quadratic formula: $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ <marks>M1</marks>\n\n- Substitute values: $x = \\frac{-2 \\pm \\sqrt{4 - 4(3)(-1)}}{2(3)}$ <marks>A1</marks>\n\n- Simplify the discriminant: $x = \\frac{-2 \\pm \\sqrt{4 + 12}}{6}$\n\n- Simplify the root: $x = \\frac{-2 \\pm \\sqrt{16}}{6}$\n\n- Evaluate the terms: $x = \\frac{-2 \\pm 4}{6}$\n\n- Separate the solutions: $x = \\frac{-2 + 4}{6}$ and $x = \\frac{-2 - 4}{6}$\n\n- Calculate final answers: $x = \\frac{1}{3}$ and $x = -1$ <marks>A1</marks>\n\n3 marks total\n\n<note>Both roots must be correct for final A1 mark</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469579,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "0ee5b91d-61ad-49ed-8cb4-9e789166cf78",
+    "specification": "The graph of a quadratic function $f$ has $x$-intercepts at $x=-6$ and $x=2$. The vertex of the graph lies on the line $y=-x+1$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087613,
+        "content": "Find an expression for $f(x)$.",
+        "markscheme": " - Recognize that the axis of symmetry is the midpoint of the intercepts: $x = \\frac{-6+2}{2} = -2$ <marks>A1</marks>\n - Find the $y$-coordinate of the vertex using the linear equation: $y = -(-2) + 1 = 3$ <marks>A1</marks>\n - Substitute the vertex $(-2, 3)$ into the form $f(x) = a(x+6)(x-2)$ or $f(x) = a(x+2)^2 + k$: \n   $3 = a(-2+6)(-2-2)$ or $3 = a(4)(-4)$ <marks>M1</marks>\n - Solve for $a$: $-16a = 3 \\Rightarrow a = -\\frac{3}{16}$ <marks>A1</marks>\n - State the expression for $f(x)$: $f(x) = -\\frac{3}{16}(x+6)(x-2)$ (or equivalent, e.g., $f(x) = -\\frac{3}{16}(x+2)^2 + 3$) <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087614,
+        "content": "Determine the range of $f$.",
+        "markscheme": " - Recognize that the parabola opens downwards ($a < 0$) with vertex at $y=3$ <marks>M1</marks>\n - State the correct range: $(-\\infty, 3]$ (or $y \\le 3$) <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087615,
+        "content": "The domain of $f$ is restricted to $x \\le -2$. Find an expression for $f^{-1}(x)$.",
+        "markscheme": " - Interchange $x$ and $y$ (or solving for $x$ first): $x = -\\frac{3}{16}(y+2)^2 + 3$ <marks>M1</marks>\n - Rearrange to isolate the squared term: $(y+2)^2 = \\frac{16}{3}(3-x)$ <marks>A1</marks>\n - Take the square root: $y+2 = \\pm \\sqrt{\\frac{16}{3}(3-x)}$ (or equivalent) <marks>M1</marks>\n - Choose the negative root corresponding to the domain $x \\le -2$: $y = -2 - \\frac{4}{\\sqrt{3}}\\sqrt{3-x}$ <marks>R1</marks>\n - State the final expression: $f^{-1}(x) = -2 - \\frac{4}{\\sqrt{3}}\\sqrt{3-x}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087616,
+        "content": "Describe a sequence of transformations that maps the graph of $y=x^2$ to the graph of $f$.",
+        "markscheme": " - Translation to the left by 2 units <marks>A1</marks>\n - Vertical stretch by a scale factor of $\\frac{3}{16}$ and reflection in the $x$-axis (or multiplication by $-\\frac{3}{16}$) <marks>M1</marks>\n - Translation up by 3 units <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469610,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "100742d2-0e05-43a1-9229-768ab607a0bd",
+    "specification": "The quadratic function $f$ has $x$-intercepts $x=1$ and $x=9$, and its vertex lies on the line $y=3$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087683,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x-1)(x-9)=a\\big[(x-5)^2-16\\big]=a(x-5)^2-16a$ <marks>M1</marks>\nVertex $(5,-16a)$ lies on $y=3 \\Rightarrow -16a=3$ <marks>M1</marks>\nHence $a=-\\tfrac{3}{16}$ <marks>M1</marks>\nSo $f(x)=-\\tfrac{3}{16}(x-1)(x-9)$ <marks>M1</marks>\nExpanded form (optional): $f(x)=-\\tfrac{3}{16}(x^2-10x+9)$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087684,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Opens downward; maximum $y_v=3$ <marks>M1</marks>\nRange $(-\\infty,3]$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087685,
+        "content": "Find $f^{-1}(x)$ given the domain $x \\le 5$.",
+        "markscheme": "From vertex form: $y=-\\tfrac{3}{16}(x-5)^2+3$ <marks>M1</marks>\nRearrange to isolate squared term: $(x-5)^2=\\tfrac{16}{3}(3-y)$ <marks>A1</marks>\nSolve for $x$: $x=5\\pm \\tfrac{4}{\\sqrt3}\\sqrt{3-y}$ <marks>M1</marks>\nChoose the left branch (since $x\\le5$): $x=5-\\tfrac{4}{\\sqrt3}\\sqrt{3-y}$ <marks>M1</marks>\nInterchange $x$ and $y$: $f^{-1}(x)=5-\\tfrac{4}{\\sqrt3}\\sqrt{3-x}$, domain $(-\\infty,3]$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087686,
+        "content": "Describe the transformations to get $f(x)$ from $y=x^2$.",
+        "markscheme": "Vertical stretch by scale factor $\\tfrac{3}{16}$ and reflection in the $x$-axis <marks>M1</marks>\nHorizontal translation by $5$ units to the right <marks>A1</marks>\nVertical translation by $3$ units up <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469656,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "1545f79c-df61-40b0-ae94-5a6941e94c45",
+    "specification": "For a real parameter $p$, consider the quadratic\n\\[\nq_p(x)=x^2-(p+2)x+(2p-5).\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1081451,
+        "content": "Find all real values of $p$ for which $q_p$ has two distinct real roots and both roots are greater than $0$.",
+        "markscheme": "- Calculate the discriminant: $\\Delta=(p+2)^2-4(2p-5)=p^2-4p+24=(p-2)^2+20>0$ for all $p$. <marks>M1</marks> <marks>A1</marks>\n- State the conditions for positive roots ($r_1, r_2 > 0$): $q_p(0)>0$ and axis of symmetry $x_v>0$. <marks>M1</marks>\n- Apply the condition $q_p(0)>0$: $2p-5>0 \\Rightarrow p>\\frac{5}{2}$. <marks>A1</marks>\n- Apply the condition for the vertex $x_v>0$: $\\frac{p+2}{2}>0 \\Rightarrow p>-2$ (redundant). <marks>M1</marks>\n- Conclude the range of values: $p>\\frac{5}{2}$. <marks>A1</marks>\n\n6 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081452,
+        "content": "Let $p=4$ so that $q(x)=x^2-6x+3$, and let $g(x)=\\ln(x+2)+1$ (domain $x>-2$).\n\nFind the exact roots of $q(x)=0$.",
+        "markscheme": "- Attempt to use the quadratic formula on $x^2-6x+3=0$. <marks>M1</marks>\n- Calculate the roots: $x=\\frac{6\\pm\\sqrt{36-12}}{2} = \\frac{6\\pm\\sqrt{24}}{2} = 3\\pm\\sqrt{6}$. <marks>A1</marks> <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081453,
+        "content": "Solve $q(x)=g(x)$ for $x\\ge0$ to three decimal places. Justify the number of solutions on $x\\ge0$.",
+        "markscheme": "- Attempt to define the difference function $F(x)=q(x)-g(x)=(x^2-6x+3)-(\\ln(x+2)+1)$. <marks>M1</marks>\n- Consider the signs of $F(x)$: $F(0)=3-\\ln2-1>0$; at the vertex $x=3$, $F(3)= -6-(\\ln5+1)<0$; for large $x$, $F(x)\\to+\\infty$. This indicates two sign changes. <marks>R1</marks>\n- Attempt to solve using technology. <marks>M1</marks>\n- State the roots: $x\\approx 0.209$ and $x\\approx 6.013$ (3 d.p.). <marks>A1</marks> <marks>A1</marks>\n- Justify the uniqueness: $q$ is convex with a single minimum; $g$ is strictly increasing on $x>-2$. Given the sign changes, there are exactly two intersections on $x\\ge0$. <marks>R1</marks>\n\n6 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081454,
+        "content": "Solve $q(x)\\ge g(x)$ for $x\\ge0$ (endpoints to 3 d.p.).",
+        "markscheme": "- State the points of intersection: $x\\approx 0.209$ and $x\\approx 6.013$. <marks>M1</marks>\n- Deduce the solution intervals using the sign of $F$: since $F(0)>0$ and $F$ is negative between the roots, the solution is $[0, 0.209]\\cup[6.013, \\infty)$. <marks>A1</marks> <marks>A1</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464856,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "234d079c-f7f7-4664-b0d6-1d3b46ec22fa",
+    "specification": "A quadratic has roots $x=-4$ and $x=8$; its vertex lies on $y=x-6$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087449,
+        "content": "Find $f(x)$.",
+        "markscheme": "- State the form of the quadratic using roots: $f(x)=a(x+4)(x-8)=a\\big[(x-2)^2-36\\big]=a(x-2)^2-36a$ <marks>M1</marks>\n- Substitute the vertex into the linear equation: Vertex $(2,-36a)$ satisfies $y=2-6=-4$ <marks>M1</marks>\n- Solve for $a$: $-36a=-4 \\implies a=\\frac{1}{9}$ <marks>M1</marks>\n- Substitute $a$ back into the expression: $f(x)=\\frac{1}{9}(x+4)(x-8)=\\frac{1}{9}(x^2-4x-32)$ <marks>M1</marks>\n- State the final answer: $f(x)=\\frac{1}{9}(x^2-4x-32)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087450,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "- Identify the minimum value: $a > 0$, so opens upward with minimum $-4$ <marks>M1</marks>\n- State the range: $[-4,\\infty)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087451,
+        "content": "Find $f^{-1}(x)$ with appropriate restriction.",
+        "markscheme": "- Attempt to solve for $x$: $y=\\frac{1}{9}(x-2)^2-4 \\implies (x-2)^2=9(y+4)$ <marks>M1</marks>\n- Obtain expression for $x$: $x=2\\pm3\\sqrt{y+4}$ <marks>A1</marks>\n- Select the correct branch (increasing for $x \\ge 2$): $x=2+3\\sqrt{y+4}$ <marks>M1</marks>\n- State the inverse function and domain: $f^{-1}(x)=2+3\\sqrt{x+4}$, domain $x \\ge -4$ <marks>A1</marks>\n- Verify domain consistency with range of $f$: Domain of $f^{-1}$ is $[-4, \\infty)$ <marks>M1</marks>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087452,
+        "content": "Describe the transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "- State the vertical transformation: Vertical stretch with scale factor $\\frac{1}{9}$ <marks>M1</marks>\n- State the horizontal translation: Translation by vector $\\begin{pmatrix} 2 \\\\ 0 \\end{pmatrix}$ <marks>A1</marks>\n- State the vertical translation: Translation by vector $\\begin{pmatrix} 0 \\\\ -4 \\end{pmatrix}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469515,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "282f34fe-6344-41b1-bd88-48fe5b5befbd",
+    "specification": "Consider the quadratic equation $mx^2 - (m + 3)x + 2m + 9 = 0$, where $m \\in \\mathbb{R}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066300,
+        "content": "Write down an expression for the product of the roots, in terms of $m$.",
+        "markscheme": "- Product of roots $= \\frac{2m+9}{m}$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066301,
+        "content": "Hence or otherwise, determine the values of $m$ such that the equation has one positive and one negative real root.",
+        "markscheme": "- Recognition that the product of the roots will be negative: $\\frac{2m+9}{m}<0$ <marks>M1</marks>\n- Critical values $m=0, -\\frac{9}{2}$ seen <marks>A1</marks>\n- $-\\frac{9}{2} < m < 0$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066302,
+        "content": "Find for what values there is one distinct real root.",
+        "markscheme": "- Setting discriminant to 0: $\\Delta = (m+3)^2-4m(2m+9)=0$ <marks>M1</marks>\n- Expand and simplify: $m^2+6m+9-8m^2-36m = 0 \\Rightarrow -7m^2-30m+9=0$ <marks>A1</marks>\n- Solving for $m$: $m=\\frac{30\\pm\\sqrt{900+252}}{-14}$\n- $m = \\frac{-15 \\pm 12\\sqrt{2}}{7}$ ($m \\approx -4.57, 0.282$) <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456126,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "548615ef-4cf7-4c7c-a5dc-aa36a65e971c",
+    "specification": "Consider the quadratic function  \n\\[\nf(x)=ax^2+bx+c,\\, a\\ne0.\n\\]\nIt is known that the vertex of the parabola lies on the line \\(y=x+2\\), and that the parabola intersects the \\(x\\)-axis at the points \\(x=1\\) and \\(x=5\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050311,
+        "content": "Find the explicit form of \\(f(x)\\).",
+        "markscheme": "- Roots \\(x=1,5\\Rightarrow f(x)=a(x-1)(x-5)\\). <marks>M1</marks>  \n- Expand: \\(f(x)=a(x^2-6x+5)\\). <marks>A1</marks>  \n- Vertex abscissa (midpoint of roots): \\(x_v=\\tfrac{1+5}{2}=3\\). <marks>M1</marks>  \n- Vertex value: \\(f(3)=a(9-18+5)=-4a\\). <marks>M1</marks>  \n- Vertex lies on \\(y=x+2\\Rightarrow -4a=5\\Rightarrow a=-\\tfrac{5}{4}\\). Final: \\(f(x)=-\\tfrac{5}{4}(x^2-6x+5)\\). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050312,
+        "content": "Determine the range of \\(f\\).",
+        "markscheme": "- \\(a=-\\tfrac{5}{4}<0\\Rightarrow\\) parabola opens downward. <marks>M1</marks>  \n- Vertex at \\((3,5)\\) gives maximum \\(y=5\\); range \\((-\n\\infty,5]\\). <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050313,
+        "content": "The graph of \\(f\\) is reflected in the line \\(y=x\\). Find the equation of the inverse function \\(f^{-1}(x)\\), restricting the domain appropriately.",
+        "markscheme": "- Solve \\(y=-\\tfrac{5}{4}(x^2-6x+5)\\). <marks>M1</marks>  \n- Rearr.: \\(-\\tfrac{4}{5} y=x^2-6x+5\\). <marks>A1</marks>  \n- Quadratic in \\(x\\): \\(x^2-6x+\\bigl(5+\\tfrac{4}{5}y\\bigr)=0\\). <marks>M1</marks>  \n- Formula: \\(x=3\\pm \\tfrac{1}{2}\\sqrt{16-\\tfrac{16}{5}y}\\). <marks>A1</marks>  \n- Restrict to a branch so inverse is a function, e.g. \\(f^{-1}(x)=3+\\tfrac{1}{2}\\sqrt{16-\\tfrac{16}{5}x}\\), \\( -\\infty<x\\le5\\). <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050314,
+        "content": "By considering transformations, describe how the graph of \\(y=f(x)\\) can be obtained from the graph of \\(y=x^2\\).",
+        "markscheme": "- Horizontal stretch by factor \\(2/\\sqrt5\\). <marks>M1</marks>  \n- Reflection in the \\(x\\)-axis. <marks>A1</marks>  \n- Translation right by 3 and up by 5. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431975,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "54fc767b-6f97-4d08-aeab-cc424c0d6325",
+    "specification": "A quadratic has $x$-intercepts $x=4$ and $x=12$, and its vertex lies on $y=x-2$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050917,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x-4)(x-12)=a\\big[(x-8)^2-16\\big]=a(x-8)^2-16a$. <marks>M1</marks>  \nVertex $(8,-16a)$ lies on $y=8-2=6$. <marks>M1</marks>  \nHence $-16a=6\\Rightarrow a=-\\tfrac{3}{8}$. <marks>M1</marks>  \n$f(x)=-\\tfrac{3}{8}(x-4)(x-12)=-\\tfrac{3}{8}(x^2-16x+48)$. <marks>M1</marks>  \nVerify vertex value $6$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050918,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Opens downward; maximum $6$. <marks>M1</marks>  \nRange $(-\\infty,6]$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050919,
+        "content": "Find $f^{-1}(x)$ with a suitable restriction.",
+        "markscheme": "$$y=-\\tfrac{3}{8}(x-8)^2+6\\Rightarrow (x-8)^2=\\tfrac{8}{3}(6-y)$. <marks>M1</marks>  \n$x=8\\pm \\sqrt{\\tfrac{8}{3}}\\sqrt{6-y}$. <marks>A1</marks>  \nChoose $x\\le8$ branch: $x=8-\\sqrt{\\tfrac{8}{3}}\\sqrt{6-y}$. <marks>M1</marks>  \nHence $f^{-1}(x)=8-\\sqrt{\\tfrac{8}{3}}\\sqrt{6-x}$, domain $(-\\infty,6]$. <marks>A1</marks>  \nBranch justification. <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050920,
+        "content": "Describe the transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Vertical scale by factor $\\tfrac{3}{8}$ with reflection (overall $-\\tfrac{3}{8}$). <marks>M1</marks>  \nTranslate right by $8$. <marks>A1</marks>  \nTranslate up by $6$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432314,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "65c8f6e0-2932-44f9-8850-132e8a975585",
+    "specification": "For a real parameter \\(p\\), consider\n\\[\nq_p(x)=x^2-(p+7)x+(3p+4).\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1051320,
+        "content": "Find all real values of \\(p\\) for which \\(q_p\\) has two distinct real roots and both roots are greater than \\(1\\).",
+        "markscheme": "- \\(\\Delta=(p+7)^2-4(3p+4)=p^2+2p+33=(p+1)^2+32>0\\). <marks>M1</marks><marks>A1</marks>  \n- Need \\(q_p(1)>0\\) and \\(x_v>1\\). <marks>M1</marks>  \n- \\(q_p(1)=1-(p+7)+(3p+4)=2p-2>0\\iff p>1\\). <marks>A1</marks>  \n- \\(x_v=\\dfrac{p+7}{2}>1\\iff p>-5\\) (redundant). <marks>M1</marks>  \n- Hence \\(p>1\\). <marks>A1</marks>\n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051324,
+        "content": "Find the exact roots of \\(q(x)=0\\).",
+        "markscheme": "- \\(x=\\dfrac{11\\pm\\sqrt{121-64}}{2}=\\dfrac{11\\pm\\sqrt{57}}{2}\\). <marks>M1</marks><marks>A1</marks><marks>A1</marks>\n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051325,
+        "content": "Solve \\(q(x)=g(x)\\) for \\(x\\ge0\\) (3 d.p.) and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=x^2-11x+16-(\\ln(x+2)+1)\\). <marks>M1</marks>  \n- \\(F(0)>0\\), \\(F(5.5)<0\\), \\(F(12)>0\\Rightarrow\\) two sign changes. <marks>R1</marks>  \n- Solutions: \\(x\\approx 1.440\\) and \\(x\\approx 9.708\\). <marks>M1</marks><marks>A1</marks>  \n- By convexity of \\(q\\) and monotonicity of \\(g\\), exactly two intersections on \\(x\\ge0\\). <marks>R1</marks>\n",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051326,
+        "content": "Solve \\(q(x)\\ge g(x)\\) for \\(x\\ge0\\).",
+        "markscheme": "- Equality at \\(1.440,\\,9.708\\). <marks>M1</marks>  \n- Therefore \\([0,\\,1.440]\\cup[9.708,\\,\\infty)\\). <marks>A1</marks><marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432455,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "30c4da07-38b3-4934-88f1-ba478ee699bb",
+    "specification": "A quadratic function $f(x)$ is given by $f(x) = 2x^2 + kx + 3$, where $k$ is a constant.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087588,
+        "content": "Find the value of $k$ for which $f(x)$ has exactly one real root.",
+        "markscheme": "- Set discriminant equal to zero for exactly one real root: $b^2 - 4ac = 0$ <marks>M1</marks>\n\n- Substitute values into the discriminant: $k^2 - 4(2)(3) = 0$\n\n- Simplify the equation: $k^2 - 24 = 0$ <marks>M1</marks>\n\n- Solve for $k$: $k^2 = 24$\n\n- State final answer: $k = \\pm 2\\sqrt{6}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Both positive and negative values are acceptable as final answers</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087589,
+        "content": "When $k = 5$, solve the inequality $f(x) \\leq 0$.",
+        "markscheme": "- Substitute $k = 5$ into $f(x)$ to obtain $f(x) = 2x^2 + 5x + 3$ <marks>A1</marks>\n\n- Calculate roots using the quadratic formula: $x = \\frac{-5 \\pm \\sqrt{25 - 24}}{4}$ <marks>A1</marks>\n\n- Reason that $f(x) \\leq 0$ lies between the roots because the parabola opens upwards <marks>R1</marks>\n\n- State final answer: $-1.5 \\leq x \\leq -1$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469601,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "398d089f-bbf6-4f92-b9af-bde079e73d11",
+    "specification": "The quadratic equation $(m - 1)x^2 + 2x + (2m - 3) = 0$, where $m \\in \\mathbb{R}$, has real distinct roots.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066629,
+        "content": "Find the range of possible values for $m$.",
+        "markscheme": "- Attempt to find an expression for the discriminant $\\Delta$ in terms of $m$ <marks>M1</marks>\n- State the correct discriminant: $\\Delta = 4 - 4(m - 1)(2m - 3)$ or $\\Delta = -8m^2 + 20m - 8$ <marks>A1</marks>\n- Attempt to solve $\\Delta > 0$ for $m$ <marks>M1</marks>\n- Obtain critical values $m = \\frac{1}{2}$ and $m = 2$ <marks>A1</marks>\n- State the correct range: $\\frac{1}{2} < m < 2$ and $m \\neq 1$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award <marks>M1A1</marks> for finding $x = \\frac{-2 \\pm \\sqrt{4 - 4(m - 1)(2m - 3)}}{2(m - 1)}$ as an alternative to the first two steps.</note>\n<note>Award <marks>M1</marks> for attempting to solve $\\Delta = 0$ for $m$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456255,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3aabaea6-e542-48f5-a234-c7d8ecc02276",
+    "specification": "A quadratic function has $x$-intercepts $x=0$ and $x=8$, and its vertex lies on the line $y=2x-4$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087653,
+        "content": "Find $f(x)$.",
+        "markscheme": "- Since the roots are $0,8$, $f(x)=a(x-0)(x-8)=a(x^2-8x)$ <marks>M1</marks>\n- Midpoint of roots gives $x_v=\\tfrac{0+8}{2}=4$ <marks>M1</marks>\n- Distance $d=\\tfrac{8-0}{2}=4$, so $f(x)=a\\big[(x-4)^2-4^2\\big]=a(x-4)^2-16a$ <marks>M1</marks>\n- Vertex value $y_v=-16a$ must satisfy the line: $y_v=2(4)-4=4$. Hence $-16a=4\\Rightarrow a=-\\tfrac14$ <marks>M1</marks>\n- Therefore $f(x)=-\\tfrac14(x^2-8x)=-\\tfrac14x^2+2x$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087654,
+        "content": "Determine the range of $f$.",
+        "markscheme": "- $a<0$ so the parabola opens downward; maximum at the vertex is $y_v=4$ <marks>M1</marks>\n- Range $(-\\infty,4]$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087655,
+        "content": "Find an expression for $f^{-1}(x)$, given a suitable domain restriction.",
+        "markscheme": "- Vertex form from part 1: $y=-\\tfrac14(x-4)^2+4$ <marks>M1</marks>\n- Rearrange: $(x-4)^2=16-4y$ <marks>A1</marks>\n- $x=4\\pm\\sqrt{16-4y}$ <marks>M1</marks>\n- Choose a branch to make an inverse function. Take $x\\le4$ (left branch): $x=4-\\sqrt{16-4y}$ <marks>M1</marks>\n- Hence $f^{-1}(x)=4-\\sqrt{16-4x}$, with domain $(-\\infty,4]$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award full marks for the alternative solution using the domain $x \\ge 4$, leading to $f^{-1}(x) = 4 + \\sqrt{16-4x}$.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087656,
+        "content": "Describe how to obtain the graph of $y=f(x)$ from the graph of $y=x^2$.",
+        "markscheme": "- Start with $y=x^2$; vertical stretch by factor $\\tfrac14$ and reflect in the $x$-axis (overall multiply by $-1/4$) <marks>M1</marks>\n- Translate right by $4$ <marks>A1</marks>\n- Translate up by $4$ <marks>A1</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469638,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "41003af2-b4a4-402d-8b45-497c0f09a2e5",
+    "specification": "Solve the quadratic inequality $x^2 + 2x - 3 \\leq 0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087658,
+        "content": "Solve the quadratic inequality $x^2 + 2x - 3 \\leq 0$.",
+        "markscheme": "**METHOD 1** (factorization)\n\n- **Attempt** to factorize the quadratic: $(x+3)(x-1)$ <marks>M1</marks>\n\n- **State** correct factorization: $(x+3)(x-1) \\leq 0$ <marks>A1</marks>\n\n- **Find** critical values: $x=-3, x=1$ <marks>A1</marks>\n\n- **Test** intervals or sketch to determine solution (e.g. sign table, graph) <marks>M1</marks>\n\n- **State** correct solution: $-3 \\leq x \\leq 1$ <marks>A1</marks>\n\n**METHOD 2** (vertex and graph)\n\n- **Use** valid approach for finding vertex: $x=-\\frac{b}{2a}=-\\frac{2}{2}=-1$ <marks>M1</marks>\n\n- **State** correct vertex: $(-1,-4)$ <marks>A1</marks>\n\n- **Find** roots: $x^2+2x-3=0 \\Rightarrow (x+3)(x-1)=0 \\Rightarrow x=-3, x=1$ <marks>A1</marks>\n\n- **Recognize** parabola opens upwards and region below $x$-axis (e.g. $a=1>0$, sketch) <marks>M1</marks>\n\n- **State** correct solution: $-3 \\leq x \\leq 1$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469640,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "537698fd-8785-40ea-ad1c-42ba1ca50dd1",
+    "specification": "Consider the graph of a quadratic function that opens upwards and has a vertex at $(1, -3)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087464,
+        "content": "Write down the equation of the function in vertex form.",
+        "markscheme": "- Substitute $(h,k)=(1,-3)$ into vertex form $f(x) = a(x-h)^2 + k$ <marks>M1</marks>\n\n- State equation $f(x) = a(x-1)^2 - 3$ <marks>A1</marks>\n\n2 marks total\n\n<note>The value of $a$ is not specified in the question, so it remains as a parameter</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087465,
+        "content": "Determine the domain and range of the function.",
+        "markscheme": "- State domain: $x \n\\in \\mathbb{R}$ <marks>A1</marks>\n\n- Identify minimum value is $-3$ because graph opens upwards with vertex at $(1,-3)$ <marks>R1</marks>\n\n- State range: $y \\geq -3$ <marks>A1</marks>\n\n3 marks total\n\n<note>Must use correct mathematical notation for both domain and range</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087466,
+        "content": "Sketch the graph of the function, assuming $a = 1$.",
+        "markscheme": "![Image](https://pub-images.revisiondojo.com/plots/e4335e03-d74d-489d-a4a8-94cccc041d0e.png)\n\n- Sketch quadratic curve opening upwards <marks>A1</marks>\n\n- Plot vertex at $(1,-3)$ <marks>A1</marks>\n\n- Plot $y$-intercept at $(0,-2)$ <marks>A1</marks>\n\n- Indicate roots at $x = 1 \\pm \\sqrt{3}$ ($x \\approx -0.7$ and $x \\approx 2.7$) <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469524,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5c0fea23-6533-48bb-9cfb-de1595c243dd",
+    "specification": "For a real parameter $p$, consider\n\\[\nq_p(x)=x^2-(p+3)x+(2p+1).\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087583,
+        "content": "Find all real values of $p$ for which $q_p$ has two distinct real roots and both roots are greater than $1$.",
+        "markscheme": "- Calculate the discriminant $\\Delta$: $\\Delta=(p+3)^2-4(2p+1)$ <marks>M1</marks>\n\n- Simplify the discriminant: $\\Delta=p^2-2p+5=(p-1)^2+4>0$ <marks>A1</marks>\n\n- State conditions for both roots $>1$: $q_p(1)>0$ and $x_v>1$ <marks>M1</marks>\n\n- Solve for $q_p(1)>0$: $1-(p+3)+(2p+1)=p-1>0 \\implies p>1$ <marks>A1</marks>\n\n- Solve for vertex $x_v>1$: $x_v=\\dfrac{p+3}{2}>1 \\implies p>-1$ (redundant) <marks>M1</marks>\n\n- Conclude the final range: $p>1$ <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "graph-properties",
+              "label": "Quadratic Graph Properties",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the conditions",
+                  "content": "To find the values of $p$ where the quadratic $q_p(x)$ has two distinct real roots both greater than 1, we must satisfy three conditions based on the graph of the parabola:\n\n1.  **Discriminant:** $\\Delta > 0$ (for two distinct real roots)\n2.  **Axis of Symmetry:** $x_{vertex} > 1$ (the center of the roots must be greater than 1)\n3.  **Boundary Condition:** $q_p(1) > 0$ (since the parabola opens upwards with $a=1 > 0$, the function value at $x=1$ must be positive)\n\nThese properties ensure the intersection points with the x-axis lie to the right of $x=1$.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "two distinct real roots",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "both roots are greater than 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Evaluate the discriminant",
+                  "content": "First, we calculate the discriminant using the coefficients $a=1$, $b=-(p+3)$, and $c=2p+1$. From the quadratic formula in the data booklet, the discriminant is the term under the square root, $b^2 - 4ac$.\n\n$$\\begin{aligned} \\Delta &= (-(p+3))^2 - 4(1)(2p+1) \\\\ &= (p^2 + 6p + 9) - (8p + 4) \\\\ &= p^2 - 2p + 5 \\end{aligned}$$\n\nWe need $\\Delta > 0$. By completing the square:\n\n$$p^2 - 2p + 5 = (p-1)^2 + 4$$\n\nSince $(p-1)^2 \\geq 0$, the expression $(p-1)^2 + 4$ is always at least 4. Therefore, $\\Delta > 0$ for all real values of $p$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "y = x^2 - 2x + 5",
+                        "instructions": "Graph y = x^2 - 2x + 5 to verify it has no real roots and is always positive."
+                      },
+                      "ti84": {
+                        "expression": "(x+3)^2 - 4(2x+1)",
+                        "instructions": "Use algebraic expansion if available, or graph y = x^2 - 2x + 5 to see it is always positive."
+                      },
+                      "desmos": {
+                        "expression": "y = x^2 - 2x + 5",
+                        "instructions": "Graph the simplified discriminant function to confirm it is always positive."
+                      },
+                      "description": "Verify the expansion of the discriminant"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Check axis of symmetry",
+                  "content": "Next, we require the axis of symmetry to be greater than 1. Using the formula from the data booklet:\n\n$$x = -\\frac{b}{2a}$$\n\nSubstituting our coefficients:\n\n$$\\begin{aligned} \\frac{-(-(p+3))}{2(1)} &> 1 \\\\ \\frac{p+3}{2} &> 1 \\\\ p+3 &> 2 \\\\ p &> -1 \\end{aligned}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$x=-\\frac{b}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply boundary condition",
+                  "content": "Finally, we evaluate the function at $x=1$ and require $q_p(1) > 0$. This ensures that 1 is outside the interval between the roots.\n\n$$\\begin{aligned} q_p(1) &> 0 \\\\ (1)^2 - (p+3)(1) + (2p+1) &> 0 \\\\ 1 - p - 3 + 2p + 1 &> 0 \\\\ p - 1 &> 0 \\\\ p &> 1 \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the solution",
+                  "content": "We now find the intersection of all our conditions:\n\n1.  $\\Delta > 0$: satisfied for **all real $p$**\n2.  Axis $> 1$: satisfied for **$p > -1$**\n3.  $q_p(1) > 0$: satisfied for **$p > 1$**\n\nThe combined condition that satisfies all requirements is $p > 1$.\n\n**Answer:**\n$$p > 1$$",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "quadratic-formula",
+              "label": "Using Quadratic Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify coefficients and formula",
+                  "content": "First, we identify the coefficients of the quadratic equation $$q_p(x)=x^2-(p+3)x+(2p+1)$$ to apply the quadratic formula.\n\nHere, $$a=1$$, $$b=-(p+3)$$, and $$c=2p+1$$.\n\nWe will use the **quadratic formula** from the data booklet to find the roots explicitly.",
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate the discriminant",
+                  "content": "The quadratic formula relies on the discriminant, $$\\Delta = b^2 - 4ac$$. Let's calculate and simplify it.\n\n$$\\begin{aligned} \\Delta &= (-(p+3))^2 - 4(1)(2p+1) \\\\ &= (p+3)^2 - 4(2p+1) \\\\ &= (p^2 + 6p + 9) - 8p - 4 \\\\ &= p^2 - 2p + 5 \\end{aligned}$$\n\nTo ensure there are **two distinct real roots**, we need $$\\Delta > 0$$. Completing the square for $$\\Delta$$:\n\n$$\\Delta = (p-1)^2 + 4$$\n\nSince $$(p-1)^2 \\ge 0$$, we have $$\\Delta \\ge 4$$. The discriminant is always positive, so distinct real roots exist for all real values of $$p$$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "expand((p+3)^2 - 4(2p+1))",
+                        "instructions": "Use the Expand command in the CAS view to verify."
+                      },
+                      "ti84": {
+                        "expression": "(5+3)^2 - 4*(2*5+1)",
+                        "instructions": "Use algebraic manipulation or test with a value like p=5 to check the expressions match."
+                      },
+                      "desmos": {
+                        "expression": "y = x^2 - 2x + 5",
+                        "instructions": "Graph y = x^2 - 2x + 5 to see it is always positive."
+                      },
+                      "description": "Verify the expansion of the discriminant"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "two distinct real roots",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Express the roots explicitly",
+                  "content": "Now we substitute our simplified discriminant back into the quadratic formula to find the two roots:\n\n$$x = \\frac{-(-(p+3)) \\pm \\sqrt{p^2-2p+5}}{2}$$\n\n$$x = \\frac{p+3 \\pm \\sqrt{p^2-2p+5}}{2}$$\n\nThe two distinct roots are:\n$$x_1 = \\frac{p+3 - \\sqrt{p^2-2p+5}}{2}$$ and $$x_2 = \\frac{p+3 + \\sqrt{p^2-2p+5}}{2}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Set condition for smaller root",
+                  "content": "The question requires that **both roots are greater than 1**. \n\nSince $$x_1 < x_2$$, if the smaller root $$x_1$$ is greater than 1, then the larger root $$x_2$$ will automatically be greater than 1. Therefore, we only need to solve the inequality:\n\n$$x_1 > 1$$\n\n$$\\frac{p+3 - \\sqrt{p^2-2p+5}}{2} > 1$$",
+                  "highlights": [
+                    {
+                      "text": "both roots are greater than 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve the inequality",
+                  "content": "We solve the inequality for $$p$$:\n\n1. Multiply by 2:\n   $$p+3 - \\sqrt{p^2-2p+5} > 2$$\n\n2. Isolate the square root term:\n   $$p+3 - 2 > \\sqrt{p^2-2p+5}$$\n   $$p+1 > \\sqrt{p^2-2p+5}$$\n\n3. For this inequality to hold, the left side must be positive ($$p+1 > 0 \\Rightarrow p > -1$$). Squaring both sides:\n   $$(p+1)^2 > p^2-2p+5$$\n   $$p^2 + 2p + 1 > p^2 - 2p + 5$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "solve((p+1)^2 > p^2-2p+5, p)",
+                        "instructions": "Use Solve command for the inequality."
+                      },
+                      "ti84": {
+                        "expression": "Y1=(X+1)^2, Y2=X^2-2X+5",
+                        "instructions": "Graph Y1 = (X+1)^2 and Y2 = X^2 - 2X + 5. Find where Y1 is above Y2."
+                      },
+                      "desmos": {
+                        "expression": "x^2 + 2x + 1 > x^2 - 2x + 5",
+                        "instructions": "Graph the inequality to see the region of p."
+                      },
+                      "description": "Solve the inequality (p+1)^2 > p^2 - 2p + 5 graphically"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Final simplification",
+                  "content": "Now we simplify the resulting linear inequality:\n\n$$p^2 + 2p + 1 > p^2 - 2p + 5$$\n\nSubtract $$p^2$$ from both sides:\n$$2p + 1 > -2p + 5$$\n\nAdd $$2p$$ to both sides:\n$$4p + 1 > 5$$\n\nSubtract 1 and divide by 4:\n$$4p > 4$$\n$$p > 1$$\n\nThis satisfies our squaring condition ($$p > -1$$), so the valid range is $$p > 1$$."
+                }
+              ]
+            },
+            {
+              "id": "variable-substitution",
+              "label": "Variable Substitution",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the substitution",
+                  "content": "The question asks for the values of $p$ where both roots of $q_p(x)$ are greater than 1. \n\nWe can simplify this condition by substituting a new variable $u$ such that the roots shift to being positive (greater than 0).\n\nLet $$u = x - 1$$ which implies $$x = u + 1$$ \n\nIf the roots $x > 1$, then the transformed roots $u > 0$.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "both roots are greater than 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Transform the quadratic equation",
+                  "content": "Substitute $x = u + 1$ into the original equation $$x^2 - (p+3)x + (2p+1) = 0$$ to find the new quadratic in terms of $u$:\n\n$$(u+1)^2 - (p+3)(u+1) + (2p+1) = 0$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify the new equation",
+                  "content": "Expand and group the terms by powers of $u$:\n\n$$(u^2 + 2u + 1) - (pu + p + 3u + 3) + (2p + 1) = 0$$ \n\n$$u^2 + (2 - p - 3)u + (1 - p - 3 + 2p + 1) = 0$$ \n\n$$u^2 - (p+1)u + (p-1) = 0$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State conditions for positive roots",
+                  "content": "For the new equation in $u$ to have **two distinct real roots** that are both **positive** ($u > 0$), three conditions must be met using the coefficients of $u^2 + bu + c = 0$:\n\n1. **Discriminant $\\Delta > 0$** (for distinct real roots)\n2. **Sum of roots $> 0$** (using $-b/a$)\n3. **Product of roots $> 0$** (using $c/a$)",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "two distinct real roots",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Check Condition 1: Discriminant",
+                  "content": "Calculate the discriminant $\\Delta = b^2 - 4ac$ for the new equation $$u^2 - (p+1)u + (p-1) = 0$$:\n\n$$\\begin{aligned} \\Delta &= [-(p+1)]^2 - 4(1)(p-1) \\\\ &= (p^2 + 2p + 1) - (4p - 4) \\\\ &= p^2 - 2p + 5 \\end{aligned}$$\n\nCompleting the square gives $\\Delta = (p-1)^2 + 4$. Since a squared term is always non-negative, $(p-1)^2 + 4$ is always positive.\n\nTherefore, $\\Delta > 0$ for all real $p$.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Check Condition 2: Sum of roots",
+                  "content": "The sum of the roots for the transformed equation is given by $-b/a$:\n\n$$\\text{Sum} = -(-(p+1)) = p+1$$\n\nWe require the sum to be positive:\n\n$$p + 1 > 0 \\implies p > -1$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Check Condition 3: Product of roots",
+                  "content": "The product of the roots is given by $c/a$:\n\n$$\\text{Product} = p - 1$$\n\nWe require the product to be positive:\n\n$$p - 1 > 0 \\implies p > 1$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 7,
+                  "title": "Combine the conditions",
+                  "content": "We need all conditions to be true simultaneously:\n1. $p \\in \\mathbb{R}$ (from discriminant)\n2. $p > -1$ (from sum)\n3. $p > 1$ (from product)\n\nThe intersection of these sets is $p > 1$.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:04:08.477Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1087584,
+        "content": "Consider the case where $p=3$ and let $q(x)=q_3(x)$. Find the exact roots of $q(x)=0$.",
+        "markscheme": "- Attempt to solve using the quadratic formula: $x=\\dfrac{6\\pm\\sqrt{36-28}}{2}$ <marks>M1</marks>\n\n- Simplify the expression: $x=\\dfrac{6\\pm\\sqrt{8}}{2}$ <marks>A1</marks>\n\n- State the exact roots: $x=3\\pm\\sqrt2$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087585,
+        "content": "Let $g(x)=\\ln(x+2)+1$. Solve $q(x)=g(x)$ for $x\\ge0$, giving your answers to 3 decimal places, and justify the number of solutions.",
+        "markscheme": "- Define the difference function: $F(x)=q(x)-g(x)=x^2-6x+7-(\\ln(x+2)+1)$ <marks>M1</marks>\n\n- Check signs at key points: $F(0)>0$, $F(3)<0$, $F(10)>0$ <marks>R1</marks>\n\n- Attempt to solve $F(x)=0$ using technology <marks>M1</marks>\n\n- State correct roots: $x\\approx 0.977$ and $x\\approx 5.231$ <marks>A1A1</marks>\n\n- Justify exactly two intersections: $q$ is convex and $g$ is concave, implying exactly two intersections <marks>R1</marks>\n\n6 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087586,
+        "content": "Solve $q(x)\\ge g(x)$ for $x\\ge0$.",
+        "markscheme": "- Identify equality points: $0.977,\\,5.231$ <marks>M1</marks>\n\n- Identify intervals using $F(0)>0$: <marks>A1</marks>\n\n- State the solution set: $[0,\\,0.977]\\cup[5.231,\\,\\infty)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469599,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "637b7bcf-dd5a-44ee-b1fd-0786573fb52b",
+    "specification": "Consider the quadratic function $f(x) = (x-3)^2+4$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067790,
+        "content": "Let $g(x)=x^2$. Describe the transformations applied to $g(x)$ to obtain $f(x)$.",
+        "markscheme": "- Identify horizontal translation: Translation 3 units to the right <marks>A1</marks>\n\n- Identify vertical translation: Translation 4 units up <marks>A1</marks>\n\n2 marks total\n\n<note>Both transformations must be correctly identified with direction and magnitude for full marks</note>\n\n<commonMistake>Stating \"left\" instead of \"right\" for the horizontal shift</commonMistake>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067791,
+        "content": "Find the vertex of the function $f(x) = (x - 3)^2 + 4$.",
+        "markscheme": "- Identify parameters from $f(x) = (x - 3)^2 + 4$: $h = 3$ and $k = 4$\n\n- State the vertex coordinates: $(3, 4)$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067792,
+        "content": "How many real roots do $f(x)$ and $g(x)$ have?",
+        "markscheme": "- State number of roots for $g(x)$: $g(x)=x^2$ has 1 real root at $x=0$ <marks>A1</marks>\n\n- Identify concavity of $f(x)$: $a=1>0$, hence the graph is concave up <marks>R1</marks>\n\n- Conclude number of roots for $f(x)$: Since the minimum value is $k=4>0$, there are no real roots <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456665,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8c096e95-d666-4aaf-af4d-e33be7b1cd27",
+    "specification": "The parabola meets the $x$-axis at $x=-3$ and $x=1$, and its vertex lies on the line $y=2x+6$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050885,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x+3)(x-1)=a\\big[(x+1)^2-4\\big]=a(x+1)^2-4a$. <marks>M1</marks>  \nVertex $(x_v,y_v)=(-1,-4a)$ lies on $y=2x+6\\Rightarrow y_v=2(-1)+6=4$. <marks>M1</marks>  \nHence $-4a=4\\Rightarrow a=-1$. <marks>M1</marks>  \nSo $f(x)=-(x+3)(x-1)=-x^2-2x+3$. <marks>M1</marks>  \nCheck roots/intercepts are correct. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050886,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Opens downward; maximum $y=4$ at $x=-1$. <marks>M1</marks>  \nRange $(-\\infty,4]$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050887,
+        "content": "Find $f^{-1}(x)$ with a domain restriction.",
+        "markscheme": "Vertex form: $y=-(x+1)^2+4$. <marks>M1</marks>  \n$(x+1)^2=4-y\\Rightarrow x=-1\\pm\\sqrt{4-y}$. <marks>A1</marks>  \nChoose left branch $x\\le -1$: $x=-1-\\sqrt{4-y}$. <marks>M1</marks>  \nHence $f^{-1}(x)=-1-\\sqrt{4-x}$, domain $(-\\infty,4]$. <marks>A1</marks>  \nState excluded $x$ from the original: not needed for inverse domain since range already restricts. <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050888,
+        "content": "Describe the transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Reflect in $x$-axis (factor $-1$). <marks>M1</marks>  \nTranslate left by $1$. <marks>A1</marks>  \nTranslate up by $4$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432306,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a772d717-7f71-49cb-a85a-223390564200",
+    "specification": "A quadratic has $x$-intercepts $x=3$ and $x=7$; its vertex lies on $y=2x-8$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050909,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x-3)(x-7)=a\\big[(x-5)^2-4\\big]=a(x-5)^2-4a$. <marks>M1</marks>  \nVertex $(5,-4a)$ lies on $y=2\\cdot5-8=2$. <marks>M1</marks>  \nHence $-4a=2\\Rightarrow a=-\\tfrac12$. <marks>M1</marks>  \nSo $f(x)=-\\tfrac12(x-3)(x-7)=-\\tfrac12(x^2-10x+21)$. <marks>M1</marks>  \nVerify intercepts/vertex. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050910,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Opens downward; maximum $2$. <marks>M1</marks>  \nRange $(-\\infty,2]$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050911,
+        "content": "Find $f^{-1}(x)$ with domain restriction.",
+        "markscheme": "$$y=-\\tfrac12(x-5)^2+2\\Rightarrow (x-5)^2=4-2y$. <marks>M1</marks>  \n$x=5\\pm \\sqrt{4-2y}$. <marks>A1</marks>  \nChoose $x\\le5$: $x=5-\\sqrt{4-2y}$. <marks>M1</marks>  \nHence $f^{-1}(x)=5-\\sqrt{4-2x}$, domain $(-\\infty,2]$. <marks>A1</marks>  \nBranch justification. <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050912,
+        "content": "Describe the transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Multiply by $\\tfrac12$ and reflect (overall $-\\tfrac12$). <marks>M1</marks>  \nTranslate right by $5$. <marks>A1</marks>  \nTranslate up by $2$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432312,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a9403797-e9d5-4041-aae4-8b9fb1e95c9b",
+    "specification": "For a real parameter \\(p\\), consider\n\\[\nq_p(x)=x^2-(p+5)x+(4p+3).\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1051331,
+        "content": "Find all real values of \\(p\\) for which \\(q_p\\) has two distinct real roots and both roots are greater than \\(2\\).",
+        "markscheme": "- \\(\\Delta=(p+5)^2-4(4p+3)=p^2-6p+13=(p-3)^2+4>0\\) for all \\(p\\). <marks>M1</marks><marks>A1</marks>  \n- For both roots \\(>2\\): need \\(q_p(2)>0\\) and \\(x_v>2\\). <marks>M1</marks>  \n- \\(q_p(2)=4-2(p+5)+(4p+3)=2p-3>0\\iff p>\\tfrac32\\). <marks>A1</marks>  \n- \\(x_v=\\dfrac{p+5}{2}>2\\iff p>-1\\) (redundant). <marks>M1</marks>  \n- Hence \\(p>\\tfrac32\\). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051332,
+        "content": "Find the exact roots of \\(q(x)=0\\).",
+        "markscheme": "- Quadratic formula on \\(x^2-7x+11=0\\). <marks>M1</marks>  \n- \\(\\Delta=49-44=5\\Rightarrow x=\\dfrac{7\\pm\\sqrt5}{2}\\). <marks>A1</marks><marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051333,
+        "content": "Solve \\(q(x)=g(x)\\) for \\(x\\ge0\\) to three decimal places, and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=x^2-7x+11-(\\ln(x+2)+1)\\). <marks>M1</marks>  \n- \\(F(0)=10-\\ln2>0\\), \\(F(3.5)<0\\), \\(F(10)>0\\Rightarrow\\) two sign changes. <marks>R1</marks>  \n- Using technology: \\(x\\approx 1.619\\) and \\(x\\approx 5.567\\). <marks>M1</marks><marks>A1</marks>  \n- Since \\(q\\) is convex (one minimum) and \\(g\\) is strictly increasing, there are exactly two intersections. <marks>R1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051334,
+        "content": "Solve \\(q(x)\\ge g(x)\\) for \\(x\\ge0\\).",
+        "markscheme": "- Roots at \\(x\\approx1.619,\\,5.567\\). <marks>M1</marks>  \n- With \\(F(0)>0\\), solution is \\([0,\\,1.619]\\cup[5.567,\\,\\infty)\\). <marks>A1</marks><marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432458,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6b17d656-cc30-4087-bf4b-ea778ada40a6",
+    "specification": "Consider the equation $|\\sin(x)|=\\sqrt{1-\\frac{3\\sin(x)}{2}}$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067943,
+        "content": "Show that $2\\sin^2(x)+3\\sin(x)=2$",
+        "markscheme": "- Square both sides to get $\\sin^2(x)=1-\\frac{3\\sin(x)}{2}$ hence $\\sin^2(x)+\\frac{3\\sin(x)}{2}=1$ <marks>A1</marks>\n- Multiply by 2 to obtain $2\\sin^2(x)+3\\sin(x)=2$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067944,
+        "content": "Hence, find the values of $x$ that satisfy the equation.",
+        "markscheme": "- Recognize that $2\\sin^2(x)+3\\sin(x)-2=0$ is a quadratic equation for $u = \\sin(x)$ <marks>M1</marks>\n- Substitute coefficients into the quadratic formula: $u = \\frac{-3 \\pm \\sqrt{9 + 16}}{4}$ <marks>A1</marks>\n- Calculate roots $u = \\frac{1}{2}$ and $u = -2$. Reject $u = -2$ since $-1\\leq\\sin(x)\\leq1$ <marks>R1</marks>\n- Solve $\\sin(x) = \\frac{1}{2}$ to find $x = \\frac{\\pi}{6} + 2\\pi n$ or $x = \\frac{5\\pi}{6} + 2\\pi n$ where $n \\in \\mathbb{Z}$ <marks>A1</marks> <marks>A1</marks>\n\n5 marks total\n\n<note>Final answer must include both solutions for $\\sin(x) = \\frac{1}{2}$ and explanation why $\\sin(x) = -2$ has no solutions</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456725,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "76614c99-9c78-45da-b54c-9e8a554a78a2",
+    "specification": "Let $h(x) = -x^2 + 4x + 5$ and $j(x) = -h(x) + m$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087637,
+        "content": "Find the values of $m$ so that $j(x) = 0$ has no real roots.",
+        "markscheme": "**METHOD 1 (discriminant)**\n\n- Correct expression for $j$: $j(x) = -(-x^2 + 4x + 5) + m$ OR $j(x) = x^2 - 4x - 5 + m$ <marks>A1</marks>\n\n- Evidence of discriminant: $b^2 - 4ac$ OR $\\Delta$ <marks>M1</marks>\n\n- Correct substitution into discriminant of $j$: $(-4)^2 - 4(1)(-5+m)$ <marks>A1</marks>\n\n- Recognizing condition for no real roots: $\\Delta < 0$ <marks>M1</marks>\n\n- Correct working: $16 - 4(-5+m) < 0$ OR $36 - 4m < 0$ <marks>A1</marks>\n\n- Final answer: $m > 9$ <marks>A1</marks>\n\n6 marks total\n\n**METHOD 2 (transformation of vertex of $h$)**\n\n- Valid approach for finding vertex of $h$: $-\\frac{b}{2a} = 2$ OR $h'(x) = 0$ <marks>M1</marks>\n\n- Correct vertex of $h$: $(2, 9)$ <marks>A1</marks>\n\n- Correct vertex of $-h$: $(2, -9)$ <marks>A1</marks>\n\n- Correct vertex of $j$: $(2, -9+m)$ <marks>A1</marks>\n\n- Recognizing when vertex is above x-axis: $-9+m > 0$ OR sketch <marks>M1</marks>\n\n- Final answer: $m > 9$ <marks>A1</marks>\n\n6 marks total\n\n**METHOD 3 (transformation of $h$)**\n\n- Recognizing vertical reflection of $h$: $-h(x)$ OR $x^2 - 4x - 5$ OR sketch <marks>M1</marks>\n\n- Correct expression for $j$: $x^2 - 4x - 5 + m$ <marks>A1</marks>\n\n- Valid approach for finding vertex of $j$: $-\\frac{b}{2a} = 2$ OR $j'(x) = 0$ <marks>M1</marks>\n\n- Correct y-coordinate of vertex of $j$: $y = -9+m$ OR $(2, -9+m)$ <marks>A1</marks>\n\n- Recognizing when vertex is above x-axis: $-9+m > 0$ OR sketch <marks>M1</marks>\n\n- Final answer: $m > 9$ <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469628,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "920ac9d6-c4bd-4859-aebc-38b9eae4d9bf",
+    "specification": "A quadratic has roots $x=0$ and $x=6$; its vertex lies on $y=-2x+10$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1081169,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a x(x-6)=a\\big[(x-3)^2-9\\big]=a(x-3)^2-9a$ <marks>M1</marks>\nVertex $(3,-9a)$ must have $y=-2(3)+10=4$ <marks>M1</marks>\nThus $-9a=4\\Rightarrow a=-\\tfrac{4}{9}$ <marks>M1</marks>\n$f(x)=-\\tfrac{4}{9}x(x-6)=-\\tfrac{4}{9}x^2+\\tfrac{24}{9}x$ <marks>M1</marks>\n$f(x)=-\\tfrac{4}{9}x^2+\\tfrac{8}{3}x$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081170,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Downward-opening; maximum $4$ <marks>M1</marks>\nRange $(-\\infty,4]$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081171,
+        "content": "Find an expression for $f^{-1}(x)$, stating a suitable domain restriction for $f(x)$.",
+        "markscheme": "$$y=-\\tfrac{4}{9}(x-3)^2+4\\Rightarrow (x-3)^2=\\tfrac{9}{4}(4-y)$ <marks>M1</marks>\n$x=3\\pm \\tfrac{3}{2}\\sqrt{4-y}$ <marks>A1</marks>\nChoose $x\\le3$ branch (or equivalent): $x=3-\\tfrac{3}{2}\\sqrt{4-y}$ <marks>M1</marks>\nHence $f^{-1}(x)=3-\\tfrac{3}{2}\\sqrt{4-x}$, domain $(-\\infty,4]$ <marks>A1</marks>\nJustify single-valued inverse by the restriction <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081172,
+        "content": "Describe the transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Vertical stretch by a factor of $\\tfrac{4}{9}$ and reflection in the $x$-axis <marks>M1</marks>\nTranslation right by $3$ units <marks>A1</marks>\nTranslation up by $4$ units <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464700,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "959a9113-5a59-4f8f-8aa5-d44d75b70007",
+    "specification": "For a real parameter \\(p\\), consider\n\\[\nq_p(x)=x^2-(p+4)x+(3p-2).\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087360,
+        "content": "Find all real values of \\(p\\) for which \\(q_p\\) has two distinct real roots and both roots are greater than \\(2\\).",
+        "markscheme": "- Calculate discriminant: $\\Delta=(p+4)^2-4(3p-2)=p^2-4p+24=(p-2)^2+20>0$. <marks>M1</marks><marks>A1</marks>\n- State condition for roots > 2: Need $q_p(2)>0$ and $x_v>2$. <marks>M1</marks>\n- Evaluate at $x=2$: $q_p(2)=4-2(p+4)+(3p-2)=p-6>0 \\Rightarrow p>6$. <marks>A1</marks>\n- Check vertex: $x_v=\\dfrac{p+4}{2}>2 \\Rightarrow p>0$ (redundant). <marks>M1</marks>\n- Conclude range: Hence $p>6$. <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087361,
+        "content": "Let \\(p=7\\) so that \\(q(x)=x^2-11x+19\\), and \\(g(x)=\\ln(x+2)+1\\).\n\nFind the exact roots of \\(q(x)=0\\).",
+        "markscheme": "- Use quadratic formula: $x=\\dfrac{11\\pm\\sqrt{121-76}}{2}$. <marks>M1</marks>\n- Simplify discriminant: $\\sqrt{45} = 3\\sqrt{5}$. <marks>A1</marks>\n- State roots: $x=\\dfrac{11\\pm3\\sqrt5}{2}$. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087362,
+        "content": "Solve \\(q(x)=g(x)\\) for \\(x\\ge0\\) (3 d.p.) and justify the number of solutions.",
+        "markscheme": "- Define difference function: $F(x)=x^2-11x+19-(\\ln(x+2)+1)$. <marks>M1</marks>\n- Check signs: $F(0)>0$, $F(5.5)<0$, $F(12)>0 \\Rightarrow$ two sign changes. <marks>R1</marks>\n- Attempt to solve $q(x)=g(x)$. <marks>M1</marks>\n- Find solutions: $x\\approx 1.814$ and $x\\approx 9.331$. <marks>A1</marks><marks>A1</marks>\n- Justify count: Convex $q$ and concave $g \\Rightarrow$ exactly two intersections. <marks>R1</marks>\n\n6 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087363,
+        "content": "Solve \\(q(x)\\ge g(x)\\) for \\(x\\ge0\\).",
+        "markscheme": "- Use roots from Part 3: $1.814,\\,9.331$. <marks>M1</marks>\n- Determine intervals: With $F(0)>0$, solution $[0,\\,1.814]\\cup[9.331,\\,\\infty)$. <marks>A1</marks><marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "sign_diagram",
+              "label": "Sign Diagram Method",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the inequality",
+                  "content": "We need to solve the inequality $q(x) \\ge g(x)$ for the domain $x \\ge 0$. This is equivalent to finding the intervals where the difference between the functions is non-negative:\n\n$$F(x) = q(x) - g(x) \\ge 0$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify critical points",
+                  "content": "The critical points are the roots of the equation $q(x) = g(x)$, which represent the intersections of the two curves. Using the values found in Part 3, the roots are:\n\n$$x \\approx 1.814 \\quad \\text{and} \\quad x \\approx 9.331$$",
+                  "highlights": [
+                    {
+                      "text": "Use roots from Part 3: $1.814,\\,9.331$",
+                      "location": "data_booklet",
+                      "sectionName": "Markscheme"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Define test intervals",
+                  "content": "Using the domain $x \\ge 0$ and our critical points, we divide the number line into three intervals for our sign diagram:\n\n1. $$0 \\le x \\le 1.814$$\n2. $$1.814 < x < 9.331$$\n3. $$x \\ge 9.331$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Test the first interval",
+                  "content": "We test a value in the first interval $[0, 1.814]$. A convenient test point is $x=0$. \n\nAccording to the problem context, the function difference at this point is positive ($F(0) > 0$). Therefore, the inequality $q(x) \\ge g(x)$ is **true** for this entire interval.",
+                  "highlights": [
+                    {
+                      "text": "With $F(0)>0$",
+                      "location": "data_booklet",
+                      "sectionName": "Markscheme"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Determine signs for remaining intervals",
+                  "content": "Since the roots $1.814$ and $9.331$ represent simple intersections (where the curves cross each other), the sign of the inequality will alternate at each critical point:\n\n- **Interval $[1.814, 9.331]$:** The sign switches to negative ($F(x) < 0$). The inequality is **false**.\n- **Interval $[9.331, \\infty)$:** The sign switches back to positive ($F(x) > 0$). The inequality is **true**."
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final solution",
+                  "content": "We combine the intervals where the inequality holds true. The solution is the union of the first and third intervals:\n\n$$[0, 1.814] \\cup [9.331, \\infty)$$",
+                  "highlights": [
+                    {
+                      "text": "solution $[0,\\,1.814]\\cup[9.331,\\,\\infty)$",
+                      "location": "data_booklet",
+                      "sectionName": "Markscheme"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "graphical_inspection",
+              "label": "Graphical Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Use results from previous part",
+                  "content": "To solve the inequality $q(x) \\ge g(x)$, we first identify the points where the functions are equal, $q(x) = g(x)$.\n\nFrom the work in **Part 3**, we have the intersection points (roots of the difference equation):\n$$x_1 \\approx 1.814 \\quad \\text{and} \\quad x_2 \\approx 9.331$$",
+                  "highlights": [
+                    {
+                      "text": "1.814,\\,9.331",
+                      "location": "data_booklet"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Visualize with GDC",
+                  "content": "Use your graphing calculator to visualize the relationship between the two functions. Graph both $y = q(x)$ and $y = g(x)$ (or the difference $y = q(x) - g(x)$).\n\nWe are looking for the intervals where the graph of $q(x)$ lies **above or touches** the graph of $g(x)$ for $x \\ge 0$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Enter the functions for q(x) and g(x) in the graphing menu.\n2. Plot the graph.\n3. Identify the intervals where the q(x) trace is physically above the g(x) trace."
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [Y=] and ensure your functions for q(x) and g(x) are entered in Y1 and Y2.\n2. Press [GRAPH] to view the curves.\n3. Look for regions where the Y1 curve is higher than the Y2 curve."
+                      },
+                      "desmos": {
+                        "expression": "q(x) \\ge g(x)",
+                        "instructions": "1. Plot q(x) and g(x).\n2. Observe where the curve of q(x) is above g(x)."
+                      },
+                      "description": "Visualizing the inequality using graphing features"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Determine valid intervals",
+                  "content": "Observe the behavior of the graphs relative to the intersection points $1.814$ and $9.331$:\n\n1.  **Test $x=0$**: The markscheme indicates $F(0) > 0$, meaning $q(0) > g(0)$. Since the graph starts with $q(x)$ above $g(x)$ at $x=0$, the inequality holds immediately from the start.\n2.  **First Interval**: The graph of $q(x)$ remains above $g(x)$ until the first intersection at $x \\approx 1.814$.\n3.  **Middle Interval**: Between $1.814$ and $9.331$, the graph of $q(x)$ dips below $g(x)$.\n4.  **Final Interval**: After $x \\approx 9.331$, the graph of $q(x)$ rises above $g(x)$ again."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the solution",
+                  "content": "Combine the valid intervals where $x \\ge 0$. Note that the inequality is inclusive ($\\,\\ge\\,$), so we use square brackets for the boundary points.\n\nThe solution is:\n$$[0, 1.814] \\cup [9.331, \\infty)$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:06:25.920Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469478,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9d4055ba-064e-4e89-b351-cd3c4ec9a3b9",
+    "specification": "A quadratic function $f$ has roots $x=-1$ and $x=7$, and its vertex lies on the line $y=x+1$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087579,
+        "content": "Find the expression for $f(x)$.",
+        "markscheme": "- Attempt to use intercept form $f(x)=a(x+1)(x-7)$ or vertex form $f(x)=a(x-h)^2+k$ <marks>M1</marks>\n- Substitute vertex $x$-coordinate ($x=3$) into line equation $y=3+1=4$ to find vertex $(3,4)$ <marks>M1</marks>\n- Substitute a point (e.g., vertex into intercept form or root into vertex form) to find $a$: $4 = a(3+1)(3-7) \\Rightarrow 4 = -16a$ OR $0 = a(-1-3)^2 + 4 \\Rightarrow 16a = -4$ <marks>M1</marks>\n- Solve for $a$: $a=-\\frac{1}{4}$ <marks>M1</marks>\n- State $f(x)=-\\frac{1}{4}(x+1)(x-7)$ or $f(x)=-\\frac{1}{4}(x-3)^2+4$ or $f(x)=-\\frac{1}{4}x^2+\\frac{3}{2}x+\\frac{7}{4}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087580,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "- Identify that the parabola opens downwards and has a maximum value of $4$ <marks>M1</marks>\n- State the range: $(-\\infty,4]$ or $y \\le 4$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087581,
+        "content": "Given that the domain of $f$ is $x \\le 3$, find an expression for $f^{-1}(x)$ and state its domain.",
+        "markscheme": "- Attempt to swap $x$ and $y$ or rearrange $f(x)=y$ to solve for $x$: $x = -\\frac{1}{4}(y-3)^2 + 4$ <marks>M1</marks>\n- Isolate the squared term: $(y-3)^2 = 16-4x$ <marks>A1</marks>\n- Solve for $y$: $y = 3 \\pm \\sqrt{16-4x}$ <marks>A1</marks>\n- Select the correct branch corresponding to $x \\le 3$ (implies $f^{-1}(x) \\le 3$): $f^{-1}(x) = 3 - \\sqrt{16-4x}$ <marks>M1</marks>\n- State the domain of $f^{-1}$: $(-\\infty, 4]$ or $x \\le 4$ <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087582,
+        "content": "Describe a sequence of transformations that transforms the graph of $y=x^2$ to the graph of $f(x)$.",
+        "markscheme": "- State vertical stretch by scale factor $\\frac{1}{4}$ and reflection in the $x$-axis (accept vertical stretch by factor $-\\frac{1}{4}$) <marks>M1</marks>\n- State translation by $3$ units to the right <marks>A1</marks>\n- State translation by $4$ units up <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469598,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a7d3e4cd-5e4b-4a78-863a-92fe72e157ab",
+    "specification": "Consider the trigonometric equation $3\\cos(2x) = 3\\sin(x) - 1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079088,
+        "content": "Express this equation in the form $a\\sin^2(x)+b\\sin(x)+c=0$, where $a, b, c \\in \\mathbb{Z}$.",
+        "markscheme": "- Substitute the double angle identity: $3\\cos(2x)=3(1-2\\sin^2(x))=3-6\\sin^2(x)$ <marks>M1</marks>\n- Substitute into the original equation and rearrange: $3-6\\sin^2(x)=3\\sin(x)-1 \\implies 6\\sin^2(x)+3\\sin(x)-4=0$ <marks>M1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "double_angle_substitution",
+              "label": "Double Angle Substitution",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the strategy",
+                  "content": "Our goal is to write the equation in terms of $\\sin(x)$ only. Currently, the equation mixes $\\cos(2x)$ and $\\sin(x)$. \n\nTo fix this, we need to replace the double angle term $\\cos(2x)$ with an expression involving $\\sin(x)$. This relates to **Topic 3.6: Pythagorean identity, double angles**.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "3\\cos(2x) = 3\\sin(x) - 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Select the identity",
+                  "content": "From the data booklet in the **Trigonometry** section, we have the double angle formula for cosine. \n\nSince the rest of our equation uses $\\sin(x)$, we use the version of the identity that depends only on sine: $$\\cos(2x) = 1 - 2\\sin^2(x)$$ \n\n*Note: This is derived from $\\cos(2\\theta) = \\cos^2\\theta - \\sin^2\\theta$ and $\\cos^2\\theta = 1 - \\sin^2\\theta$.*",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$\\cos 2\\theta=\\cos^{2}\\theta-\\sin^{2}\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Substitute into equation",
+                  "content": "Substitute $1 - 2\\sin^2(x)$ for $\\cos(2x)$ in the original equation and expand the brackets:\n\n$$\\begin{aligned} 3\\cos(2x) &= 3\\sin(x) - 1 \\\\ 3(1 - 2\\sin^2(x)) &= 3\\sin(x) - 1 \\\\ 3 - 6\\sin^2(x) &= 3\\sin(x) - 1 \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Rearrange to quadratic form",
+                  "content": "To match the required form $a\\sin^2(x)+b\\sin(x)+c=0$, we move all terms to one side to set the equation to zero. Let's add $6\\sin^2(x)$ and subtract $3$ from both sides:\n\n$$\\begin{aligned} 3 - 6\\sin^2(x) &= 3\\sin(x) - 1 \\\\ 0 &= 6\\sin^2(x) + 3\\sin(x) - 1 - 3 \\\\ 0 &= 6\\sin^2(x) + 3\\sin(x) - 4 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-1 - 3",
+                        "instructions": "Calculate -1 - 3"
+                      },
+                      "ti84": {
+                        "expression": "-1 - 3",
+                        "instructions": "Calculate -1 - 3"
+                      },
+                      "desmos": {
+                        "expression": "-1 - 3",
+                        "instructions": "Calculate -1 - 3"
+                      },
+                      "description": "Verify the arithmetic for the constant term"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "a\\sin^2(x)+b\\sin(x)+c=0",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "The equation is now in the required quadratic form where the coefficients $a=6$, $b=3$, and $c=-4$ are all integers.\n\n$$6\\sin^2(x) + 3\\sin(x) - 4 = 0$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:31:40.543Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1079089,
+        "content": "Hence find the value of $x$ given that $-\\frac{\\pi}{2} \\le x \\le \\frac{\\pi}{2}$.",
+        "markscheme": "- Solve the quadratic equation for $u = \\sin(x)$: $u=\\frac{-3\\pm\\sqrt{9+96}}{12} = \\frac{-3\\pm\\sqrt{105}}{12}$ <marks>A1</marks>\n- Reject the invalid solution: Since $\\sqrt{105}>\\sqrt{81}=9$, we have $\\frac{-3-\\sqrt{105}}{12} < \\frac{-3-9}{12} = -1$. As $-1 \\le \\sin(x) \\le 1$, the only valid solution is $\\sin(x) = \\frac{-3+\\sqrt{105}}{12}$ <marks>R1</marks>\n- State the final value: $x=\\sin^{-1}\\left(\\frac{-3+\\sqrt{105}}{12}\\right)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_substitution",
+              "label": "Double Angle Substitution",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Substitute double angle identity",
+                  "content": "To solve the equation for $x$, we first rewrite it using a single trigonometric function. We use the double angle identity for cosine, $\\cos(2x) = 1 - 2\\sin^2(x)$, to express the equation purely in terms of $\\sin(x)$.\n\nSubstituting this into the given equation $3\\cos(2x) = 3\\sin(x) - 1$:\n\n$$3(1 - 2\\sin^2(x)) = 3\\sin(x) - 1$$",
+                  "highlights": [
+                    {
+                      "text": "3\\cos(2x) = 3\\sin(x) - 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Form quadratic equation",
+                  "content": "Next, we rearrange the terms to form a standard quadratic equation of the form $ax^2 + bx + c = 0$. Let $u = \\sin(x)$ for clarity.\n\n$$\\begin{aligned} 3(1 - 2u^2) &= 3u - 1 \\\\ 3 - 6u^2 &= 3u - 1 \\\\ 0 &= 6u^2 + 3u - 4 \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for sin(x)",
+                  "content": "We solve the quadratic equation $6u^2 + 3u - 4 = 0$ using the quadratic formula from the data booklet, where $a=6$, $b=3$, and $c=-4$.\n\n$$\\begin{aligned} u &= \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} \\\\ \\sin(x) &= \\frac{-3 \\pm \\sqrt{3^2 - 4(6)(-4)}}{2(6)} \\\\ \\sin(x) &= \\frac{-3 \\pm \\sqrt{9 + 96}}{12} \\\\ \\sin(x) &= \\frac{-3 \\pm \\sqrt{105}}{12} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "polyRoots(6x^2+3x-4, x)",
+                        "instructions": "Menu > Algebra > Polynomial Tools > Find Roots of Polynomial. Enter degree 2. Enter coefficients 6, 3, -4."
+                      },
+                      "ti84": {
+                        "instructions": "Press [APPS] > PlySmlt2 > Root Finder. Set order to 2. Enter a2=6, a1=3, a0=-4. Press [GRAPH] (SOLVE)."
+                      },
+                      "desmos": {
+                        "expression": "6x^2 + 3x - 4 = 0",
+                        "instructions": "Type the quadratic formula or graph y = 6x^2 + 3x - 4 and find x-intercepts."
+                      },
+                      "description": "Calculate the roots of the quadratic equation 6u² + 3u - 4 = 0"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Identify valid solution",
+                  "content": "We now check which value is valid for $\\sin(x)$. The range of the sine function is $-1 \\le \\sin(x) \\le 1$.\n\nUsing $\\sqrt{105} \\approx 10.25$, we test the two possible values:\n1.  $\\frac{-3 + 10.25}{12} \\approx 0.60$ (Valid)\n2.  $\\frac{-3 - 10.25}{12} \\approx -1.10$ (Invalid, since $-1.10 < -1$)\n\nTherefore, we reject the negative solution and proceed with:\n\n$$\\sin(x) = \\frac{-3 + \\sqrt{105}}{12}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(-3+sqrt(105))/12",
+                        "instructions": "Calculate the approximate values of the roots."
+                      },
+                      "ti84": {
+                        "expression": "(-3+sqrt(105))/12",
+                        "instructions": "Enter the expressions in the home screen to check their decimal values."
+                      },
+                      "desmos": {
+                        "expression": "\\frac{-3+\\sqrt{105}}{12}, \\frac{-3-\\sqrt{105}}{12}",
+                        "instructions": "Type the expressions to see their values."
+                      },
+                      "description": "Verify the values of the two roots"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State final answer",
+                  "content": "Finally, we find the value of $x$. The question restricts the domain to $-\\frac{\\pi}{2} \\le x \\le \\frac{\\pi}{2}$. Since our value for $\\sin(x)$ is positive, the angle $x$ lies in the first quadrant ($0 \\le x \\le \\frac{\\pi}{2}$).\n\nThe exact value is:\n\n$$x = \\sin^{-1}\\left(\\frac{-3 + \\sqrt{105}}{12}\\right)$$",
+                  "highlights": [
+                    {
+                      "text": "-\\frac{\\pi}{2} \\le x \\le \\frac{\\pi}{2}",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:30:26.300Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463225,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b3796f75-8d0e-4d66-9896-5c8d9addd2b1",
+    "specification": "Consider the quadratic equation $x^2 + bx + c = 0$ where $b$ and $c$ are real numbers.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087603,
+        "content": "If $b = 6$ and the equation has no real roots, state the possible values of $c$.",
+        "markscheme": "- For no real roots, discriminant must be less than 0: $b^2 - 4ac < 0$ <marks>M1</marks>\n- Substitute $b = 6$ and $a = 1$: $36 - 4c < 0$ <marks>M1</marks>\n- Solve inequality: $-4c < -36$ <marks>M1</marks>\n- Therefore $c > 9$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct answer with clear algebraic working</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469606,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c7d6d4ae-e29f-490a-a2e3-eaf4ddd13690",
+    "specification": "For a real parameter \\(p\\), consider\n\\[\nq_p(x)=x^2-(p+8)x+(2p+8).\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1051308,
+        "content": "Find all real values of \\(p\\) for which \\(q_p\\) has two distinct real roots and both roots are greater than \\(1\\).",
+        "markscheme": "- \\(\\Delta=(p+8)^2-4(2p+8)=p^2+8p+32=(p+4)^2+16>0\\). <marks>M1</marks><marks>A1</marks>  \n- Need \\(q_p(1)>0\\) and \\(x_v>1\\). <marks>M1</marks>  \n- \\(q_p(1)=1-(p+8)+(2p+8)=p+1>0\\iff p>-1\\). <marks>A1</marks>  \n- \\(x_v=\\dfrac{p+8}{2}>1\\iff p>-6\\) (redundant). <marks>M1</marks>  \n- Hence \\(p>-1\\). <marks>A1</marks>\n\nLet \\(p=3\\) so that \\(q(x)=x^2-11x+14\\), and \\(g(x)=\\ln(x+2)+1\\).",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051312,
+        "content": "Find the exact roots of \\(q(x)=0\\).",
+        "markscheme": "- \\(x=\\dfrac{11\\pm\\sqrt{121-56}}{2}=\\dfrac{11\\pm\\sqrt{65}}{2}\\). <marks>M1</marks><marks>A1</marks><marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051313,
+        "content": "Solve \\(q(x)=g(x)\\) for \\(x\\ge0\\) (3 d.p.) and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=x^2-11x+14-(\\ln(x+2)+1)\\). <marks>M1</marks>  \n- \\(F(0)>0\\), \\(F(5.5)<0\\), \\(F(12)>0\\Rightarrow\\) two sign changes. <marks>R1</marks>  \n- Solutions: \\(x\\approx 1.209\\) and \\(x\\approx 9.942\\). <marks>M1</marks><marks>A1</marks>  \n- One minimum for \\(q\\) and \\(g\\) increasing ⇒ exactly two intersections. <marks>R1</marks>\n",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051314,
+        "content": "Solve \\(q(x)\\ge g(x)\\) for \\(x\\ge0\\).",
+        "markscheme": "- Equality at \\(1.209,\\,9.942\\). <marks>M1</marks>  \n- Hence \\([0,\\,1.209]\\cup[9.942,\\,\\infty)\\). <marks>A1</marks><marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432454,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "d9eff29c-ecbb-4843-8bf3-1dfc5df80af9",
+    "specification": "For a real parameter \\(p\\), consider\n\\[\nq_p(x)=x^2-(p+9)x+(4p+20).\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1051300,
+        "content": "Find all real values of \\(p\\) for which \\(q_p\\) has two distinct real roots and both roots are greater than \\(3\\).",
+        "markscheme": "- \\(\\Delta=(p+9)^2-4(4p+20)=p^2+2p+1=(p+1)^2\\ge0\\); distinct roots require \\(p\\neq-1\\). <marks>M1</marks><marks>A1</marks>  \n- For both \\(>3\\): \\(q_p(3)>0\\) and \\(x_v>3\\). <marks>M1</marks>  \n- \\(q_p(3)=9-3(p+9)+(4p+20)=p+2>0\\iff p>-2\\). <marks>A1</marks>  \n- \\(x_v=\\dfrac{p+9}{2}>3\\iff p>-3\\) (redundant). <marks>M1</marks>  \n- Together with \\(p\\neq-1\\), the condition is \\(p>-2\\). <marks>A1</marks>\n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051305,
+        "content": "Find the exact roots of \\(q(x)=0\\).",
+        "markscheme": "- Factor or quadratic formula: \\(x^2-10x+24=0\\Rightarrow x=4,6\\). <marks>M1</marks><marks>A1</marks><marks>A1</marks>\n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051306,
+        "content": "Solve \\(q(x)=g(x)\\) for \\(x\\ge0\\) (3 d.p.) and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=x^2-10x+24-(\\ln(x+2)+1)\\). <marks>M1</marks>  \n- \\(F(0)>0\\), \\(F(5)<0\\), \\(F(12)>0\\Rightarrow\\) two sign changes. <marks>R1</marks>  \n- Solutions: \\(x\\approx 3.095\\) and \\(x\\approx 7.050\\). <marks>M1</marks><marks>A1</marks>  \n- Exactly two intersections since \\(q\\) is convex and \\(g\\) increases. <marks>R1</marks>\n",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051307,
+        "content": "Solve \\(q(x)\\ge g(x)\\) for \\(x\\ge0\\).",
+        "markscheme": "- Equality at \\(3.095,\\,7.050\\). <marks>M1</marks>  \n- Hence \\([0,\\,3.095]\\cup[7.050,\\,\\infty)\\). <marks>A1</marks><marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432449,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "b8e40dc7-f747-4c81-8e65-90bbfe244224",
+    "specification": "A quadratic function $f(x)$ has roots $x=-5$ and $x=-1$, and its vertex lies on the line $y=2$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087990,
+        "content": "Find an expression for $f(x)$.",
+        "markscheme": "Attempt to set up the equation using the roots: $f(x)=a(x+5)(x+1)$ <marks>M1</marks>\n\nRecognize vertex $x$-coordinate is at midpoint $x=-3$, so $f(x)=a[(x+3)^2-4]=a(x+3)^2-4a$\n\nApply vertex condition ($y=2$ at $x=-3$): $-4a=2$ <marks>M1</marks>\n\nSolve for $a$: $a=-\\frac{1}{2}$ <marks>M1</marks>\n\nSubstitute $a$ back to find $f(x)$: $f(x)=-\\frac{1}{2}(x+5)(x+1)$ <marks>M1</marks>\n\nState the final function: $f(x)=-\\frac{1}{2}(x^2+6x+5)$ (or equivalent such as $f(x)=-\\frac{1}{2}(x+3)^2+2$) <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087991,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Identify that the parabola opens downwards and has a maximum value of $2$ <marks>M1</marks>\n\nState the range: $(-\\infty, 2]$ (or $y \\le 2$) <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "conceptual",
+              "label": "Conceptual Analysis (Symmetry & Concavity)",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the axis of symmetry",
+                  "content": "In the **Conceptual Analysis** approach, we use the symmetry of the parabola. The vertex of a quadratic always lies exactly in the middle of its roots.\n\nWe calculate the midpoint of the roots $x = -5$ and $x = -1$:\n\n$$x_{vertex} = \\frac{-5 + (-1)}{2} = \\frac{-6}{2} = -3$$\n\nSo, the axis of symmetry is $x = -3$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(-5 + -1) / 2",
+                        "instructions": "Calculate (-5 + -1) / 2"
+                      },
+                      "ti84": {
+                        "expression": "(-5 + -1) / 2",
+                        "instructions": "Calculate (-5 + -1) / 2"
+                      },
+                      "desmos": {
+                        "expression": "(-5 + -1) / 2",
+                        "instructions": "Type (-5 + -1) / 2"
+                      },
+                      "description": "Calculate the midpoint of the roots"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "roots $x=-5$ and $x=-1$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify the vertex coordinates",
+                  "content": "The question states that the vertex lies on the line $y = 2$. Since we know the $x$-coordinate is $-3$, the vertex coordinates are exactly $(-3, 2)$.",
+                  "highlights": [
+                    {
+                      "text": "vertex lies on the line $y=2$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Determine concavity",
+                  "content": "Now we compare the height of the vertex to the height of the roots to visualize the curve:\n\n*   **Vertex Height:** $y = 2$\n*   **Root Height:** Roots are always on the x-axis, so $y = 0$\n\nThe vertex ($y=2$) is **above** the roots ($y=0$). For the curve to start at the vertex and go down to hit the roots, the parabola must open **downwards**.\n\nThis means the vertex is a **maximum** point."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the range",
+                  "content": "Since the parabola opens downwards with a maximum value of $y = 2$, the function can take any value less than or equal to $2$. \n\nThe range is:\n\n$$y \\le 2$$\n\nOr in interval notation:\n\n$$(-\\infty, 2]$$"
+                }
+              ]
+            },
+            {
+              "id": "algebraic",
+              "label": "Algebraic Calculation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the factored form",
+                  "content": "Since we are given the roots of the quadratic function, we can start by writing the equation in factored form $$f(x) = a(x-p)(x-q)$$, where $p$ and $q$ are the roots.\n\nSubstitute the given roots $x = -5$ and $x = -1$:\n$$f(x) = a(x - (-5))(x - (-1))$$\n$$f(x) = a(x+5)(x+1)$$",
+                  "highlights": [
+                    {
+                      "text": "roots $x=-5$ and $x=-1$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the vertex coordinates",
+                  "content": "The x-coordinate of the vertex lies exactly in the middle of the two roots due to the symmetry of the parabola. Calculate the midpoint:\n\n$$x_{\\text{vertex}} = \\frac{-5 + (-1)}{2} = -3$$\n\nThe question states the vertex lies on the line $y=2$. Therefore, the coordinates of the vertex are $(-3, 2)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(-5 + -1) / 2",
+                        "instructions": "Calculate the average of the two roots"
+                      },
+                      "ti84": {
+                        "expression": "(-5 + -1) / 2",
+                        "instructions": "Calculate the average of the two roots"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{-5 + (-1)}{2}",
+                        "instructions": "Calculate the average of the two roots"
+                      },
+                      "description": "Calculate the midpoint of the roots"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "vertex lies on the line $y=2$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for coefficient a",
+                  "content": "Substitute the vertex coordinates $(-3, 2)$ into our factored equation to solve for the leading coefficient $a$:\n\n$$\\begin{aligned} f(x) &= a(x+5)(x+1) \\\\ 2 &= a(-3 + 5)(-3 + 1) \\\\ 2 &= a(2)(-2) \\\\ 2 &= -4a \\\\ a &= -\\frac{2}{4} = -0.5 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(-3 + 5) * (-3 + 1)",
+                        "instructions": "Calculate the product of the factors at x = -3"
+                      },
+                      "ti84": {
+                        "expression": "(-3 + 5) * (-3 + 1)",
+                        "instructions": "Calculate the product of the factors at x = -3"
+                      },
+                      "desmos": {
+                        "expression": "(-3 + 5)(-3 + 1)",
+                        "instructions": "Calculate the product of the factors at x = -3"
+                      },
+                      "description": "Evaluate the product of factors and solve for a"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine the range",
+                  "content": "Since the leading coefficient $a = -0.5$ is negative, the parabola opens **downwards**. This means the vertex represents the **maximum** value of the function.\n\nThe maximum y-value is 2 (the y-coordinate of the vertex). Therefore, the function takes all real values less than or equal to 2.\n\nRange:\n$$y \\le 2$$ \nOr in interval notation: $$(-\\infty, 2]$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:08:31.525Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1087992,
+        "content": "Find an expression for the inverse function $f^{-1}(x)$, specifying a restriction on the domain of $f$.",
+        "markscheme": "Set up the equation for the inverse: $y=-\\frac{1}{2}(x+3)^2+2 \\Rightarrow (x+3)^2=4-2y$ <marks>M1</marks>\n\nSolve for $x$: $x=-3\\pm \\sqrt{4-2y}$ <marks>A1</marks>\n\nChoose a valid domain restriction, e.g., $x \\le -3$, leading to the negative branch: $x=-3-\\sqrt{4-2y}$ <marks>M1</marks>\n\nState the inverse function: $f^{-1}(x)=-3-\\sqrt{4-2x}$ <marks>A1</marks>\n\nJustify the branch selection consistent with the chosen domain (e.g., since domain of $f$ is $x \\le -3$, the range of $f^{-1}$ is $y \\le -3$) <marks>M1</marks>\n\n5 marks total\n\n<note>Accept the restriction $x \\ge -3$, leading to $f^{-1}(x)=-3+\\sqrt{4-2x}$.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087993,
+        "content": "Describe the sequence of transformations that maps the graph of $y=x^2$ to the graph of $f(x)$.",
+        "markscheme": "Vertical stretch by a scale factor of $\\frac{1}{2}$ and reflection in the $x$-axis <marks>M1</marks>\n\nTranslation left by $3$ units <marks>A1</marks>\n\nTranslation up by $2$ units <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469839,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "bd9a8379-2471-40e5-9f0f-161d9f7d624f",
+    "specification": "For a real parameter $p$, consider the quadratic $$q_p(x)=x^2-(p+3)x+(2p-1).$$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087272,
+        "content": "Find all real values of $p$ for which $q_p$ has two distinct real roots and both roots are greater than 1.",
+        "markscheme": "- Calculate the discriminant: $\\Delta=(p+3)^2-4(2p-1)=p^2-2p+13=(p-1)^2+12$. <marks>M1</marks>\n- State that $(p-1)^2+12 > 0$ for all $p$. <marks>A1</marks>\n- Recognize conditions for roots $>1$: $q_p(1)>0$ and axis $x_v>1$. <marks>M1</marks>\n- Calculate $q_p(1)$: $1-(p+3)+(2p-1)=p-3>0 \\implies p>3$. <marks>A1</marks>\n- Calculate axis: $x_v=\\dfrac{p+3}{2}>1 \\implies p>-1$ (redundant). <marks>M1</marks>\n- Conclude that $p>3$. <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087273,
+        "content": "For the remainder of the question, let $p=5$ and denote $q_5(x)$ simply as $q(x)$. Find the exact roots of $q(x)=0$.",
+        "markscheme": "- Apply quadratic formula to $x^2-8x+9=0$. <marks>M1</marks>\n- Calculate discriminant: $\\Delta=64-36=28 \\implies x=\\dfrac{8\\pm\\sqrt{28}}{2}$. <marks>A1</marks>\n- State exact roots: $x=4\\pm\\sqrt7$. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087274,
+        "content": "Let $g(x) = \\ln(x+2) + 1$. Solve $q(x)=g(x)$ for $x\\ge0$ to three decimal places. Justify the number of solutions on $x\\ge0$.",
+        "markscheme": "- Define difference function $F(x)=q(x)-g(x)=(x^2-8x+9)-(\\ln(x+2)+1)$. <marks>M1</marks>\n- Evaluate signs: $F(0)>0$, $F(4)<0$, $F(12)>0 \\implies$ at least two sign changes by IVT. <marks>R1</marks>\n- Use technology to find roots: $x_1\\approx0.984$, $x_2\\approx7.197$ (3 d.p.). <marks>M1</marks> <marks>A1</marks>\n- Justify exact number of roots: $q$ has a single minimum at $x=4$ with value $-7$; $g$ is strictly increasing on $x\\ge0$. With the sign pattern, exactly two intersections. <marks>R1</marks> <marks>A1</marks>\n\n6 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087275,
+        "content": "Solve $q(x)\\ge g(x)$ for $x\\ge0$ (endpoints to 3 d.p.).",
+        "markscheme": "- Identify points of equality at $x\\approx0.984$ and $x\\approx7.197$. <marks>M1</marks>\n- Test intervals: $F(0)>0$ and $F(6)<0$. <marks>A1</marks>\n- State solution: $[0,\\,0.984] \\cup [7.197,\\,\\infty)$. <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469438,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c1dda0fb-9ff4-48bc-9f35-342eb69177d1",
+    "specification": "For a real parameter \\(p\\), consider\n\\[\nq_p(x)=x^2-(p+2)x+(p-2).\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1080842,
+        "content": "Find all real values of \\(p\\) for which \\(q_p\\) has two distinct real roots and both roots are greater than \\(0\\).",
+        "markscheme": "- \\(\\Delta=(p+2)^2-4(p-2)=p^2+12>0\\) for all \\(p\\). <marks>M1</marks><marks>A1</marks>\n- Need \\(q_p(0)>0\\) and \\(x_v>0\\). <marks>M1</marks>\n- \\(q_p(0)=p-2>0\\iff p>2\\). <marks>A1</marks>\n- \\(x_v=\\dfrac{p+2}{2}>0\\iff p>-2\\) (redundant). <marks>M1</marks>\n- Hence \\(p>2\\). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080843,
+        "content": "Let \\(p=5\\) so that \\(q(x)=x^2-7x+3\\), and \\(g(x)=\\ln(x+2)+1\\).\n\nFind the exact roots of \\(q(x)=0\\).",
+        "markscheme": "- Using quadratic formula: \\(x=\\dfrac{7\\pm\\sqrt{49-12}}{2}=\\dfrac{7\\pm\\sqrt{37}}{2}\\). <marks>M1</marks><marks>A1</marks><marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080844,
+        "content": "Solve \\(q(x)=g(x)\\) for \\(x\\ge0\\) (3 d.p.) and justify the number of solutions.",
+        "markscheme": "- Set \\(F(x)=x^2-7x+3-(\\ln(x+2)+1)\\). <marks>M1</marks>\n- Evidence of searching for roots (e.g., sign changes \\(F(0)>0\\), \\(F(3.5)<0\\), \\(F(8)>0\\) or graph sketch). <marks>R1</marks>\n- Attempt to solve \\(F(x)=0\\) yields \\(x\\approx 0.179\\) and \\(x\\approx 7.029\\). <marks>M1</marks><marks>A1</marks><marks>A1</marks>\n- \\(q(x)\\) is convex (\\(q''>0\\)) and \\(g(x)\\) is concave (\\(g''<0\\)), implying at most two intersections. <marks>R1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080845,
+        "content": "Solve \\(q(x)\\ge g(x)\\) for \\(x\\ge0\\).",
+        "markscheme": "- Endpoints from Part 3. <marks>M1</marks>\n- With \\(F(0)>0\\), solution \\([0,\\,0.179]\\cup[7.029,\\,\\infty)\\). <marks>A1</marks><marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464458,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ce58819a-8308-4cc1-adc3-d3aa56e3f90a",
+    "specification": "Consider the quadratic equation $x^2 - 6x + 9 = 0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070586,
+        "content": "Determine the number of the roots of the quadratic equation $x^2 - 6x + 9 = 0$.",
+        "markscheme": "- Calculate discriminant: $\\Delta = b^2 - 4ac$ <marks>M1</marks>\n\n- Substitute values: $\\Delta = (-6)^2 - 4(1)(9)$\n\n- Simplify: $\\Delta = 36 - 36 = 0$ <marks>A1</marks>\n\n- Since $\\Delta = 0$, equation has one repeated root (multiplicity 2) <marks>A1</marks>\n\n3 marks total\n\n<note>Full marks require both calculation of discriminant and correct interpretation</note>\n\n<examTip>Remember that $\\Delta = 0$ always indicates one repeated root</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070587,
+        "content": "Find the roots of the quadratic equation $x^2 - 6x + 9 = 0$.",
+        "markscheme": "- Identify quadratic equation: $x^2 - 6x + 9 = 0$\n\n- Factor into perfect square: $(x - 3)^2 = 0$ <marks>M1</marks>\n\n- State solution: $x = 3$ with multiplicity 2 <marks>A1</marks>\n\n### Alternative Method\n\n- Use quadratic formula: $x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a}$ <marks>M1</marks>\n\n- Substitute values: $x = \\frac{6 \\pm \\sqrt{36-36}}{2(1)} = \\frac{6 \\pm 0}{2}$\n\n- Conclude $x = 3$ with multiplicity 2 <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070588,
+        "content": "Solve the quadratic inequality $x^2 - 6x + 9 \\leq 0$.",
+        "markscheme": "- Since there is only one root either $f(x) \\leq 0$ for all $x$ or $f(x) \\geq 0$ for all $x$ <marks>R1</marks>\n\n- Since $a=1>0$ it opens upwards OR since it is a perfect square it is never negative <marks>M1</marks>\n\n- Hence $f(x) \\leq 0$ only at $x=3$ where it is indeed equal to 0 <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457715,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e109747b-2308-4ae6-bd8b-08b9b199fdb6",
+    "specification": "Consider the function $f(x)=\\ln(\\ln(x^2))+\\ln\\left(\\ln(x^3)-3-\\frac{36}{\\ln x}\\right)$",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087907,
+        "content": "Express $f(x)$ as a single logarithm in the form $\\ln(g(x))$.",
+        "markscheme": "- State property: $\\ln a + \\ln b = \\ln(ab)$\n- Express function: $f(x) = \\ln\\left( \\ln(x^2) \\left( \\ln(x^3) - 3 - \\frac{36}{\\ln x} \\right) \\right)$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087908,
+        "content": "$$g(x)$ cannot be equal to certain values. Find the largest value $g(x)$ cannot be equal to.",
+        "markscheme": "- State condition: $\\ln(g(x))$ is defined only when $g(x) > 0$ <marks>R1</marks>\n- Conclude: The largest value that $g(x)$ cannot take is 0 <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "analytical_domain",
+              "label": "Logarithmic Domain Definition",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the inner function g(x)",
+                  "content": "First, let's understand the structure of $f(x)$. The function is a sum of logarithms, which can be combined using the product law $\\ln a + \\ln b = \\ln(ab)$ into the form $f(x) = \\ln(g(x))$.\n\nThe question asks about the values that this inner function $g(x)$ **cannot** take. This is a question about the domain of the composite function."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply Logarithmic Domain Definition",
+                  "content": "Recall the fundamental definition of the natural logarithm function $y = \\ln(u)$. The logarithm is only defined for strictly positive arguments.\n\nTherefore, for the outer logarithm $\\ln(g(x))$ to be defined, we must satisfy the condition:\n$$g(x) > 0$$",
+                  "highlights": [
+                    {
+                      "text": "ln(g(x)) is defined only when g(x) > 0",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Determine prohibited values",
+                  "content": "Since the condition for existence is $g(x) > 0$, the values that $g(x)$ **cannot** be are those that violate this condition. This means $g(x)$ cannot be zero or any negative number:\n\n$$g(x) \\le 0$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Find the largest prohibited value",
+                  "content": "The set of values that $g(x)$ cannot take is the interval $(-\\infty, 0]$. We need to find the largest value in this set.\n\nThe maximum value in the interval $(-\\infty, 0]$ is **0**."
+                }
+              ]
+            },
+            {
+              "id": "graphical_asymptote",
+              "label": "Graphical Behavior",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the function structure",
+                  "content": "The question asks about the function $g(x)$, which appears inside the natural logarithm in the form $f(x) = \\ln(g(x))$.\n\nTo find the values that $g(x)$ **cannot** take, we need to examine the domain of the outer function, the natural logarithm.",
+                  "highlights": [
+                    {
+                      "text": "g(x) cannot be equal to certain values",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Visualize the graph",
+                  "content": "Using the **Graphical Behavior** approach, let's visualize the graph of the parent function $y = \\ln(u)$, where $u$ represents our inner function $g(x)$.\n\nWhen you graph this function, you will see a vertical asymptote at $u = 0$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "ln(x)",
+                        "instructions": "1. Go to Graph menu\n2. Enter y = ln(x)\n3. Draw the graph"
+                      },
+                      "ti84": {
+                        "expression": "ln(x)",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = ln(X)\n3. Press [GRAPH]"
+                      },
+                      "desmos": {
+                        "expression": "y = \\ln(x)",
+                        "instructions": "Type y = ln(x) into the input line"
+                      },
+                      "description": "Graph the natural logarithm to visualize its domain"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify the boundary",
+                  "content": "Looking at the graph of $y = \\ln(u)$:\n*   The curve exists only to the right of the y-axis ($u > 0$).\n*   The graph approaches negative infinity as $u$ approaches 0 from the right.\n*   There is no graph for $u \\le 0$.\n\nThis vertical asymptote at $u = 0$ acts as a strict boundary. The function is defined **only** when the input is positive."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the condition",
+                  "content": "Since the logarithm requires a positive input, we can state the condition for existence:\n\n$$\\ln(g(x)) \\text{ is defined only when } g(x) > 0$$\n\nThis means $g(x)$ represents a valid input only if it is strictly greater than zero."
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Find the largest forbidden value",
+                  "content": "The question asks for the **largest value** $g(x)$ **cannot** be.\n\nSince $g(x)$ must be greater than 0, the set of \"forbidden\" values includes 0 and all negative numbers:\n$$g(x) \\le 0$$\n\nThe largest number in this forbidden set is 0.",
+                  "highlights": [
+                    {
+                      "text": "Find the largest value g(x) cannot be equal to",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Conclusion",
+                  "content": "The vertical asymptote at 0 is the cutoff point. Therefore, the largest value that $g(x)$ cannot take is:\n\n$$0$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:14:31.031Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1087909,
+        "content": "Find the value(s) of $x$ for which $g(x)$ is equal to the value you stated in Part 2.",
+        "markscheme": "- Set equation: $g(x) = \\ln(x^2)\\left(\\ln(x^3)-3-\\frac{36}{\\ln x}\\right) = 0$ <marks>A1</marks>\n- Expand expression: $g(x) = (2\\ln x)(3\\ln x) - (2\\ln x)(3) - (2\\ln x)\\left(\\frac{36}{\\ln x}\\right) = 6(\\ln x)^2 - 6\\ln x - 72$ <marks>M1</marks>\n- Substitute $u = \\ln x$: $6u^2 - 6u - 72 = 0$ <marks>M1</marks>\n- Solve quadratic: $u^2 - u - 12 = 0 \\Rightarrow (u-4)(u+3) = 0$ <marks>A1</marks>\n- State roots: $u=4$ or $u=-3$\n- Calculate $x$ value: $x=e^4$ <marks>A1</marks>\n- Calculate $x$ value: $x=e^{-3}$ <marks>A1</marks>\n\n6 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469791,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e4baae6b-627b-448c-9622-41f1d6f35dcb",
+    "specification": "A quadratic has $x$-intercepts $x=-2$ and $x=6$, and its vertex lies on the line $y=-x+1$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088161,
+        "content": "Find $f(x)$.",
+        "markscheme": "- Attempt to express $f(x)$ using intercepts: $f(x)=a(x+2)(x-6)$ <marks>M1</marks>\n- Find the $x$-coordinate of the vertex: $x_v=\\frac{-2+6}{2}=2$, and evaluate $y_v$ in terms of $a$: $y_v=f(2)=-16a$ <marks>M1</marks>\n- Substitute $x_v=2$ into the line equation $y=-x+1$: $y_v=-2+1=-1$ <marks>M1</marks>\n- Equate the $y$-values and solve for $a$: $-16a=-1 \\Rightarrow a=\\frac1{16}$ <marks>M1</marks>\n- State $f(x)$: $f(x)=\\frac1{16}(x+2)(x-6)$ or $f(x)=\\frac1{16}(x^2-4x-12)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088162,
+        "content": "Determine the range of $f$.",
+        "markscheme": "- Identify that $a>0$ so the parabola opens upward, with vertex minimum at $y=-1$ <marks>M1</marks>\n- State the range: $[-1,\\infty)$ or $y \\ge -1$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088163,
+        "content": "Find $f^{-1}(x)$ with an appropriate domain restriction.",
+        "markscheme": "- Express $f(x)$ in vertex form: $y=\\frac1{16}(x-2)^2-1$ <marks>M1</marks>\n- Interchange $x$ and $y$: $x=\\frac1{16}(y-2)^2-1 \\Rightarrow 16(x+1)=(y-2)^2$ <marks>A1</marks>\n- Solve for $y$, selecting the positive branch for $x \\ge 2$: $y=2+4\\sqrt{x+1}$ <marks>M1</marks>\n- State the inverse function: $f^{-1}(x)=2+4\\sqrt{x+1}$ <marks>A1</marks>\n- State the domain: $x \\ge -1$ <marks>M1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088164,
+        "content": "Describe the transformations from $y=x^2$ to $y=f(x)$.",
+        "markscheme": "- Vertical stretch by scale factor $\\frac1{16}$ <marks>M1</marks>\n- Translation 2 units right <marks>A1</marks>\n- Translation 1 unit down <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469958,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ee26afa8-a3c0-441f-be49-a8ea2757ae6f",
+    "specification": "Consider the function $f(x) = 4x^{2y}-5x^y+1$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071402,
+        "content": "Find for what values of $y$ is $f(3)=0$.",
+        "markscheme": "- Setting $f(3)=4(3^{2y})-5(3^y)+1=0$ <marks>A1</marks>\n- Noticing it creates a quadratic with $u=3^y$ hence solving $4u^2-5u+1$ using quadratic equation <marks>M1</marks>\n- Therefore $u=\\frac{5\\pm\\sqrt{25-4(4)}}{8}=\\frac{5\\pm3}{8}$ <marks>A1</marks>\n- For $u=\\frac{5+3}{8}=1$ we have $3^y=1$ hence $y=0$ <marks>A1</marks>\n- For $u=\\frac{5-3}{8}=\\frac{1}{4}$ we have $3^y=\\frac{1}{4}$ hence $y=\\log_3\\frac{1}{4}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "quadratic_substitution",
+              "label": "Quadratic Substitution",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Substitute x = 3",
+                  "content": "The question asks for the values of $y$ such that $f(3)=0$. First, we substitute $x=3$ into the given function $f(x) = 4x^{2y}-5x^y+1$ and equate it to zero:\n\n$$4(3)^{2y} - 5(3)^y + 1 = 0$$",
+                  "highlights": [
+                    {
+                      "text": "f(3)=0",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply quadratic substitution",
+                  "content": "This equation contains powers of 3. Using the law of exponents $(a^m)^n = a^{mn}$, we can rewrite $3^{2y}$ as $(3^y)^2$. This reveals that the equation is quadratic in form.\n\nWe define a new variable $u$:\n$$u = 3^y$$\n\nSubstituting this into our equation gives the quadratic equation:\n$$4u^2 - 5u + 1 = 0$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve the quadratic equation",
+                  "content": "We can solve $4u^2 - 5u + 1 = 0$ by factoring or using the **quadratic formula** from the data booklet with $a=4$, $b=-5$, and $c=1$.\n\n$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$\n\nSubstituting our values (solving for $u$ instead of $x$):\n\n$$\\begin{aligned} u &= \\frac{-(-5) \\pm \\sqrt{(-5)^2 - 4(4)(1)}}{2(4)} \\\\ u &= \\frac{5 \\pm \\sqrt{25 - 16}}{8} \\\\ u &= \\frac{5 \\pm \\sqrt{9}}{8} \\\\ u &= \\frac{5 \\pm 3}{8} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Go to Equation menu\n2. Select Polynomial (F2)\n3. Select Degree 2\n4. Enter a=4, b=-5, c=1\n5. Press SOLVE"
+                      },
+                      "ti84": {
+                        "expression": "4x^2 - 5x + 1 = 0",
+                        "instructions": "1. Press [APPS] and select PlySmlt2\n2. Select 'Polynomial Root Finder'\n3. Set Order to 2\n4. Enter coefficients: a2=4, a1=-5, a0=1\n5. Press [SOLVE]"
+                      },
+                      "desmos": {
+                        "expression": "4x^2 - 5x + 1 = 0",
+                        "instructions": "Type the equation 4x^2 - 5x + 1 = 0 to see the vertical lines at the roots, or graph y = 4x^2 - 5x + 1 and click the x-intercepts."
+                      },
+                      "description": "Find the roots of the quadratic equation 4u^2 - 5u + 1 = 0"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Identify solutions for u",
+                  "content": "Calculating the two possible values for $u$:\n\n$$u_1 = \\frac{5+3}{8} = \\frac{8}{8} = 1$$\n\n$$u_2 = \\frac{5-3}{8} = \\frac{2}{8} = \\frac{1}{4}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for y (Case 1)",
+                  "content": "Now we substitute back $u = 3^y$ to find $y$. For the first solution $u=1$:\n\n$$3^y = 1$$\n\nSince any non-zero number to the power of 0 is 1:\n$$y = 0$$"
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Solve for y (Case 2)",
+                  "content": "For the second solution $u = \\frac{1}{4}$:\n\n$$3^y = \\frac{1}{4}$$\n\nUsing the definition of logarithms ($x = a^y \\iff y = \\log_a x$):\n\n$$y = \\log_3\\left(\\frac{1}{4}\\right)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "State final answers",
+                  "content": "The two values for $y$ are:\n\n$$y = 0 \\quad \\text{and} \\quad y = \\log_3\\left(\\frac{1}{4}\\right)$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:59:46.802Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1071403,
+        "content": "Find the value of $x$ for which $f'(x)=0$, given that $x > 0$ and $y \\neq 0$.",
+        "markscheme": "- Applying power rule to find derivative: $f'(x)=8yx^{2y-1}-5yx^{y-1}$ <marks>A1</marks>\n- Setting $f'(x)=0$ such that $8yx^{2y-1}=5yx^{y-1}$ <marks>M1</marks>\n- Dividing by $x^{y-1}$ (since $x>0$) and $y$ (since $y\\neq0$): $8x^y - 5 = 0$ <marks>M1</marks>\n- Hence $x^y=\\frac{5}{8}$ <marks>A1</marks>\n- Therefore $x=\\left(\\frac{5}{8}\\right)^{\\frac{1}{y}}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458023,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ef54f2d6-9c6e-4917-a86f-67373b120c74",
+    "specification": "A ship sails from point $P$ on a bearing of $310^\\circ$ for $k \\text{ km}$ to point $Q$. It then changes course and sails on a bearing of $225^\\circ$ for $10 \\text{ km}$ to point $R$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1081188,
+        "content": "Find the distance $PR$ in terms of $k$.\n\n![Image](https://pub-images.revisiondojo.com/plots/8e1518b4-33e3-45b5-97f7-62e6a76955ac.png)",
+        "markscheme": "- Find angles relative to North/South lines: $360^\\circ - 225^\\circ = 135^\\circ$ and $360^\\circ - 310^\\circ = 50^\\circ$ <marks>M1</marks>\n- Calculate $\\angle PQR$: $180^\\circ - 135^\\circ + 50^\\circ = 95^\\circ$ <marks>A1</marks>\n- Apply the cosine rule with $a=10, b=k, C=95^\\circ$:\n  $$PR = \\sqrt{10^2 + k^2 - 2(10)(k)\\cos95^\\circ}$$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081189,
+        "content": "If $PR = 15 \\text{ km}$, find the exact value of $k$ where your answer can include $\\cos\\alpha^\\circ$ for some $\\alpha\\in(0,360)$.",
+        "markscheme": "- Substitute $PR=15$ into the cosine rule expression:\n  $$15 = \\sqrt{k^2 + 10^2 - 20k\\cos95^\\circ}$$\n- Square both sides and rearrange to form a quadratic equation in terms of $k$:\n  $$225 = k^2 - 20k\\cos95^\\circ + 100 \\implies k^2 - 20k\\cos95^\\circ - 125 = 0$$ <marks>M1</marks>\n- Solve for $k$ using the quadratic formula:\n  $$ \\begin{aligned} k &= \\frac{20\\cos95^\\circ \\pm \\sqrt{(-20\\cos95^\\circ)^2 - 4(1)(-125)}}{2} \\\\ &= \\frac{20\\cos95^\\circ \\pm \\sqrt{400\\cos^2 95^\\circ + 500}}{2} \\\\ &= 10\\cos95^\\circ \\pm \\sqrt{100\\cos^2 95^\\circ + 125} \\end{aligned} $$ <marks>A1</marks>\n- Reject the negative solution since $k$ is a length and must be positive. Note that $\\cos95^\\circ < 0$. <marks>R1</marks>\n- State the final exact value:\n  $$k = 10\\cos95^\\circ + \\sqrt{100\\cos^2 95^\\circ + 125}$$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "cosine_rule",
+              "label": "Using the Cosine Rule",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the included angle",
+                  "content": "First, we need to find the included angle $\\angle PQR$ inside the triangle at point $Q$. \n\nWe know the bearings relative to North:\n- The bearing of $Q$ from $P$ is $310^\\circ$. This means the back-bearing (bearing of $P$ from $Q$) is $310^\\circ - 180^\\circ = 130^\\circ$.\n- The bearing of $R$ from $Q$ is $225^\\circ$.\n\nThe angle $\\angle PQR$ is the difference between these bearings:\n$$\\angle PQR = 225^\\circ - 130^\\circ = 95^\\circ$$",
+                  "highlights": [
+                    {
+                      "text": "bearing of $310^\\circ$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "bearing of $225^\\circ$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply the Cosine Rule",
+                  "content": "Since we have two sides ($k$ and $10$) and the included angle ($95^\\circ$), and we know the opposite side length ($15$), we use the cosine rule from the **Trigonometry** section of the data booklet.\n\nSubstituting $a=k$, $b=10$, $c=15$, and $C=95^\\circ$:\n$$15^2 = k^2 + 10^2 - 2(k)(10)\\cos 95^\\circ$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "10.34^2 + 100 - 20*10.34*cos(95)",
+                        "instructions": "1. Enter 10.34^2 + 10^2 - 2*10.34*10*cos(95)\n2. Compare result to 15^2 (225)"
+                      },
+                      "ti84": {
+                        "expression": "10.34^2 + 100 - 20*10.34*cos(95)",
+                        "instructions": "1. Enter 10.34^2 + 10^2 - 2*10.34*10*cos(95)\n2. Compare result to 15^2 (225)"
+                      },
+                      "desmos": {
+                        "expression": "10.34^2 + 10^2 - 2*10.34*10*\\cos(95^\\circ)",
+                        "instructions": "1. Type 10.34^2 + 10^2 - 2*10.34*10*cos(95)\n2. Check if result is close to 225"
+                      },
+                      "description": "Verify the equation setup by calculating the expected value of the right side using the approximate answer k ≈ 10.34"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$c^{2}=a^{2}+b^{2}-2ab\\cos C$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Form quadratic equation",
+                  "content": "Expand the terms and rearrange the equation to form a quadratic in terms of $k$ (where the right side equals 0).\n\n$$\\begin{aligned} 225 &= k^2 + 100 - 20k\\cos 95^\\circ \\\\ 0 &= k^2 - (20\\cos 95^\\circ)k + 100 - 225 \\\\ 0 &= k^2 - (20\\cos 95^\\circ)k - 125 \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve for k",
+                  "content": "Use the quadratic formula from the **Functions** section of the data booklet with $a=1$, $b=-20\\cos 95^\\circ$, and $c=-125$.\n\n$$k = \\frac{-(-20\\cos 95^\\circ) \\pm \\sqrt{(-20\\cos 95^\\circ)^2 - 4(1)(-125)}}{2(1)}$$\n\n$$k = \\frac{20\\cos 95^\\circ \\pm \\sqrt{400\\cos^2 95^\\circ + 500}}{2}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Determine valid solution",
+                  "content": "Simplify the expression and choose the valid solution. We can factor out $4$ from the square root:\n\n$$k = \\frac{20\\cos 95^\\circ \\pm \\sqrt{4(100\\cos^2 95^\\circ + 125)}}{2}$$\n$$k = \\frac{20\\cos 95^\\circ \\pm 2\\sqrt{100\\cos^2 95^\\circ + 125}}{2}$$\n$$k = 10\\cos 95^\\circ \\pm \\sqrt{100\\cos^2 95^\\circ + 125}$$\n\nSince $95^\\circ$ is in the second quadrant, $\\cos 95^\\circ$ is negative. This means $10\\cos 95^\\circ$ is negative. As $k$ represents a distance, it must be positive ($k > 0$). Therefore, we must add the square root term (which is larger than the absolute value of the first term) to get a positive result.\n\nFinal Answer:\n$$k = 10\\cos 95^\\circ + \\sqrt{100\\cos^2 95^\\circ + 125}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "10*cos(95) + sqrt(100*cos(95)^2 + 125)",
+                        "instructions": "1. Calculate the final expression\n2. Ensure the result is positive and matches the earlier estimate (~10.34)"
+                      },
+                      "ti84": {
+                        "expression": "10*cos(95) + sqrt(100*cos(95)^2 + 125)",
+                        "instructions": "1. Calculate the final expression\n2. Ensure the result is positive and matches the earlier estimate (~10.34)"
+                      },
+                      "desmos": {
+                        "expression": "10\\cos(95^\\circ) + \\sqrt{100\\cos^2(95^\\circ) + 125}",
+                        "instructions": "1. Type the expression to verify the value"
+                      },
+                      "description": "Verify the final numerical value of k"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "geometric_decomposition",
+              "label": "Right-Angled Triangle Decomposition",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Calculate angle PQR",
+                  "content": "First, we find the angle inside the triangle at $Q$, $\\angle PQR$. We use the given bearings:\n\n*   The forward bearing from $P$ to $Q$ is $310^\\circ$. The backward bearing from $Q$ to $P$ is $310^\\circ - 180^\\circ = 130^\\circ$.\n*   The bearing from $Q$ to $R$ is $225^\\circ$.\n\nThe angle $\\angle PQR$ is the difference between these bearings:\n\n$$\\angle PQR = 225^\\circ - 130^\\circ = 95^\\circ$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "bearing of 310°",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "bearing of 225°",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Construct right-angled triangles",
+                  "content": "Since $\\angle PQR = 95^\\circ$ is an obtuse angle (greater than $90^\\circ$), the altitude from $R$ drops onto the **extension** of the line segment $PQ$. \n\nLet $X$ be the point where the perpendicular from $R$ meets the extension of $PQ$. This creates two right-angled triangles:\n1.  A small triangle $\\triangle QXR$\n2.  A large triangle $\\triangle PXR$\n\nThe angle inside the small triangle, $\\angle RQX$, is supplementary to $95^\\circ$:\n\n$$\\angle RQX = 180^\\circ - 95^\\circ = 85^\\circ$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate height and projection",
+                  "content": "In the small right-angled triangle $\\triangle QXR$, the hypotenuse is $QR = 10$. We can find the height $RX$ and the horizontal base $QX$ using basic trigonometry:\n\n$$\\text{Height } RX = 10\\sin 85^\\circ$$\n$$\\text{Base } QX = 10\\cos 85^\\circ$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply Pythagoras to large triangle",
+                  "content": "Now consider the large right-angled triangle $\\triangle PXR$. \n\n*   The hypotenuse is $PR = 15$.\n*   The height is $RX = 10\\sin 85^\\circ$.\n*   The base $PX$ is the sum of the distance $k$ and the projection $QX$, so $PX = k + 10\\cos 85^\\circ$.\n\nUsing the Pythagorean theorem ($a^2 + b^2 = c^2$):\n\n$$(k + 10\\cos 85^\\circ)^2 + (10\\sin 85^\\circ)^2 = 15^2$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "PR = 15",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for k",
+                  "content": "We solve for $k$ directly by rearranging the equation:\n\n$$\\begin{aligned} (k + 10\\cos 85^\\circ)^2 &= 225 - 100\\sin^2 85^\\circ \\\\ k + 10\\cos 85^\\circ &= \\sqrt{225 - 100\\sin^2 85^\\circ} \\\\ k &= \\sqrt{225 - 100\\sin^2 85^\\circ} - 10\\cos 85^\\circ \\end{aligned}$$\n\nTo write the final answer in terms of cosine as requested, we can use the identity $\\sin^2\\theta = 1 - \\cos^2\\theta$:\n\n$$\\begin{aligned} k &= \\sqrt{225 - 100(1 - \\cos^2 85^\\circ)} - 10\\cos 85^\\circ \\\\ k &= \\sqrt{125 + 100\\cos^2 85^\\circ} - 10\\cos 85^\\circ \\end{aligned}$$\n\n(Note: This is equivalent to $10\\cos 95^\\circ + \\sqrt{125 + 100\\cos^2 95^\\circ}$ since $\\cos 95^\\circ = -\\cos 85^\\circ$)",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$\\cos^{2}\\theta+\\sin^{2}\\theta=1$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:26:38.177Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464714,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f06b96b6-b654-4cc9-b5e8-12dd3d9f5b3b",
+    "specification": "For a real parameter \\(p\\), consider\n\\[\nq_p(x)=x^2-(p+6)x+(p+3).\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1051291,
+        "content": "Find all real values of \\(p\\) for which \\(q_p\\) has two distinct real roots and both roots are greater than \\(0\\).",
+        "markscheme": "- \\(\\Delta=(p+6)^2-4(p+3)=p^2+8p+24=(p+4)^2+8>0\\). <marks>M1</marks><marks>A1</marks>  \n- Need \\(q_p(0)>0\\) and \\(x_v>0\\). <marks>M1</marks>  \n- \\(q_p(0)=p+3>0\\iff p>-3\\). <marks>A1</marks>  \n- \\(x_v=\\dfrac{p+6}{2}>0\\iff p>-6\\) (redundant). <marks>M1</marks>  \n- Hence \\(p>-3\\). <marks>A1</marks>\n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051293,
+        "content": "Find the exact roots of \\(q(x)=0\\).",
+        "markscheme": "- \\(x=\\dfrac{8\\pm\\sqrt{64-20}}{2}=4\\pm\\sqrt{11}\\). <marks>M1</marks><marks>A1</marks><marks>A1</marks>\n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051294,
+        "content": "Solve \\(q(x)=g(x)\\) for \\(x\\ge0\\) (3 d.p.) and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=x^2-8x+5-(\\ln(x+2)+1)\\). <marks>M1</marks>  \n- \\(F(0)>0\\), \\(F(4)<0\\), \\(F(12)>0\\Rightarrow\\) two sign changes. <marks>R1</marks>  \n- Solutions: \\(x\\approx 0.411\\) and \\(x\\approx 7.779\\). <marks>M1</marks><marks>A1</marks>  \n- By convexity of \\(q\\) and monotonicity of \\(g\\), exactly two intersections. <marks>R1</marks>\n",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051295,
+        "content": "Solve \\(q(x)\\ge g(x)\\) for \\(x\\ge0\\).",
+        "markscheme": "- Equalities \\(0.411,\\,7.779\\). <marks>M1</marks>  \n- With \\(F(0)>0\\), solution \\([0,\\,0.411]\\cup[7.779,\\,\\infty)\\). <marks>A1</marks><marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432450,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "f2d8584e-1c0e-4892-a23d-e5e0c92473c8",
+    "specification": "Let $f(x)=x^{2}-6 x+8$. Find the values of $k$ such that the equation $f(x)=k$ has two distinct real roots.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1027826,
+        "content": "Let $f(x)=x^{2}-6 x+8$. Find the values of $k$ such that the equation $f(x)=k$ has two distinct real roots.",
+        "markscheme": "**METHOD 1** - (discriminant)\n- correct expression for the quadratic equation\ne.g. $x^{2}-6 x+8=k, x^{2}-6 x+8-k=0$ <marks> A1 </marks>\n- evidence of using discriminant\ne.g. $\\Delta=b^{2}-4 a c$ <marks> M1 </marks>\n- correct substitution into discriminant\ne.g. $(-6)^{2}-4(1)(8-k), 36-4(8-k)$ <marks> A1 </marks>\n- recognizing discriminant is positive for two distinct real roots\ne.g. $\\Delta>0,36-4(8-k)>0$ <marks> M1 </marks>\n- correct working\ne.g. $36-32+4 k>0; 4k>-4; k>-1$ <marks> A1 </marks>\n\n\n**METHOD 2** - (vertex approach)\n- valid approach for finding vertex of $f(x)$\ne.g. $x=-\\frac{b}{2 a}=\\frac{6}{2}=3$ <marks> M1 </marks> \n- correct vertex of $f(x)$\ne.g. $(3,-1)$ <marks> A1 </marks>\n- recognizing parabola opens upwards\ne.g. $a=1>0$ <marks> M1 </marks>\n- recognizing condition for two intersections with $y=k$ \ne.g. $k>-1$ (vertex $y$-coordinate) <marks> A1 </marks>\n- $k>-1$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1411798,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "f2e5ce94-1193-4ab5-8a3e-e1fb0847c02d",
+    "specification": "Let $f(x)=(k+1) x^{2}-4 k x+(k-2)$, where $k \\in \\mathbb{R}$, and let $g(x)=f(x)-m$, where $m \\in \\mathbb{R}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1022320,
+        "content": "Show that the discriminant of $f(x)=0$ is $8 k^{2}-4 k+16$.",
+        "markscheme": "- computes discriminant of $f(x)=0$\ne.g. $\\Delta=(-4 k)^{2}-4(k+1)(k-2)=16 k^{2}-4\\left(k^{2}-k-2\\right)$ <marks> M1 </marks>\n- correct expansion\ne.g. $16 k^{2}-4 k^{2}+4 k+8=12 k^{2}+4 k+8$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1022321,
+        "content": "Knowing that $k=\\pm \\frac{5+\\sqrt{33}}{4}$, determine the values of $m$ such that the equation $g(x)=0$ has exactly one real root for the positive value of $k$",
+        "markscheme": "- uses positive $k=\\frac{5+\\sqrt{33}}{4}$\n- discriminant of $g(x)=(k+1) x^{2}-4 k x+(k-2-m)=0$ \ne.g. $\\Delta=16 k^{2}-4(k+1)(k-2-m)=8 k^{2}-4 k+16+4(k+1) m$ <marks> M1 </marks>\n- sets $\\Delta=0$ for exactly one root\ne.g. $8 k^{2}-4 k+16+4(k+1) m=0$ <marks> M1 </marks>\n- $m=-\\frac{8 k^{2}-4 k+16}{4(k+1)}=-\\frac{2 k^{2}-k+4}{k+1}$ <marks> A1 </marks>\n- computes $m$\ne.g. $m=-\\frac{2\\left(\\frac{5+\\sqrt{33}}{4}\\right)^{2}-\\frac{5+\\sqrt{33}}{4}+4}{\\frac{5+\\sqrt{33}}{4}+1}$\n- $m=-\\frac{\\sqrt{33}+1}{2}$ <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1408364,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "f4cb87e0-75a5-447f-9d95-6c5cabe06a33",
+    "specification": "For a real parameter \\(p\\), consider\n\\[\nq_p(x)=x^2-(p+7)x+(p+5).\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1051292,
+        "content": "Find all real values of \\(p\\) for which \\(q_p\\) has two distinct real roots and both roots are greater than \\(0\\).",
+        "markscheme": "- \\(\\Delta=(p+7)^2-4(p+5)=p^2+10p+29=(p+5)^2+4>0\\). <marks>M1</marks><marks>A1</marks>  \n- \\(q_p(0)=p+5>0\\iff p>-5\\) and \\(x_v=\\dfrac{p+7}{2}>0\\iff p>-7\\). <marks>M1</marks><marks>A1</marks>  \n- Hence \\(p>-5\\). <marks>A1</marks>\n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051296,
+        "content": "Find the exact roots of \\(q(x)=0\\).",
+        "markscheme": "- \\(x=\\dfrac{7\\pm\\sqrt{49-20}}{2}=\\dfrac{7\\pm\\sqrt{29}}{2}\\). <marks>M1</marks><marks>A1</marks><marks>A1</marks>\n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051297,
+        "content": "Solve \\(q(x)=g(x)\\) for \\(x\\ge0\\) (3 d.p.) and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=x^2-7x+5-(\\ln(x+2)+1)\\). <marks>M1</marks>  \n- \\(F(0)>0\\), \\(F(3.5)<0\\), \\(F(12)>0\\Rightarrow\\) two sign changes. <marks>R1</marks>  \n- Solutions: \\(x\\approx 0.474\\) and \\(x\\approx 6.727\\). <marks>M1</marks><marks>A1</marks>  \n- Therefore exactly two intersections on \\(x\\ge0\\). <marks>R1</marks>\n",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051298,
+        "content": "Solve \\(q(x)\\ge g(x)\\) for \\(x\\ge0\\).",
+        "markscheme": "- Equalities \\(0.474,\\,6.727\\). <marks>M1</marks>  \n- Solution: \\([0,\\,0.474]\\cup[6.727,\\,\\infty)\\). <marks>A1</marks><marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432447,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "f0b1754a-c481-4646-856b-9eff11f9dffa",
+    "specification": "Consider the quadratic equation $ax^2 + bx + c = 0$, where $a$, $b$, and $c$ are real numbers.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071404,
+        "content": "Find the discriminant of the quadratic equation $2x^2 - 4x + 3 = 0$.",
+        "markscheme": "- Identify $a=2$, $b=-4$, $c=3$ from $2x^2 - 4x + 3 = 0$\n\n- Use discriminant formula $\\Delta = b^2 - 4ac$\n\n- Substitute values: $\\Delta = (-4)^2 - 4(2)(3)$ <marks>M1</marks>\n\n- Solve: $\\Delta = 16 - 24 = -8$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct answer with clear working</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071405,
+        "content": "Determine the nature of the roots of the quadratic equation $2x^2 - 4x + 3 = 0$.",
+        "markscheme": "- Identify coefficients: $a=2$, $b=-4$, $c=3$\n\n- Calculate discriminant: $\\Delta = b^2 - 4ac$\n\n- $\\Delta = (-4)^2 - 4(2)(3) = -8$\n\n- State condition: Since $\\Delta < 0$ <marks>R1</marks>\n\n- Conclusion: The equation has two complex conjugate roots <marks>A1</marks>\n\n2 marks total\n\n<note>Full marks require both correct reasoning and correct conclusion about the nature of roots</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071406,
+        "content": "Solve the quadratic inequality $2x^2 - 4x + 3 < 0$.",
+        "markscheme": "- Calculate discriminant $b^2 - 4ac = -8$\n\n- Since discriminant is negative, quadratic has no real roots\n\n- Graph of $2x^2 - 4x + 3$ opens upward since $a > 0$ <marks>R1</marks>\n\n- Therefore $2x^2 - 4x + 3 > 0$ for all real $x$ <marks>R1</marks>\n\n- Conclusion: The inequality $2x^2 - 4x + 3 < 0$ has no solution <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458024,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f1ac95c1-0cac-45d8-90b6-e4a9dce06f65",
+    "specification": "Consider the quadratic equation $3x^2 - mx + 2 = 0$ where $m$ is a real number.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087576,
+        "content": "Find the possible values of $m$ for which the roots of the equation differ by 4 units.",
+        "markscheme": "- Let $x_1$ and $x_2$ be the roots. Given that $x_1 - x_2 = 4$ <marks>M1</marks>\n\n- State sum and product of roots: $x_1 + x_2 = \\frac{m}{3}$ and $x_1x_2 = \\frac{2}{3}$ <marks>A1</marks>\n\n- Square the difference: $(x_1 - x_2)^2 = 16$ <marks>M1</marks>\n\n- Apply identity $(x_1 - x_2)^2 = (x_1 + x_2)^2 - 4x_1x_2$:\n  $16 = \\left(\\frac{m}{3}\\right)^2 - 4\\left(\\frac{2}{3}\\right)$ <marks>M1</marks>\n\n- Simplify: $16 = \\frac{m^2}{9} - \\frac{8}{3}$ <marks>A1</marks>\n\n- Solve for $m$: $m^2 = 144 + 24 = 168$\n\n- State the possible values: $m = \\pm\\sqrt{168}$ <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469595,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f5571250-2ceb-4e2c-8984-dcfb92503567",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088206,
+        "content": "The quadratic equation $x^2 - 2mx + (m - 1) = 0$ has roots $\\gamma$ and $\\delta$ such that $\\gamma^2 + \\delta^2 = 4$. Without solving the equation, find the possible values of the real number $m$.",
+        "markscheme": "- State sum of roots: $\\gamma + \\delta = 2m$ <marks>A1</marks>\n\n- State product of roots: $\\gamma\\delta = m - 1$ <marks>A1</marks>\n\n- Attempt to relate sum of squares to sum and product of roots: $(\\gamma + \\delta)^2 = \\gamma^2 + \\delta^2 + 2\\gamma\\delta = 4m^2$ <marks>M1</marks>\n\n- Substitute product into expression: $\\gamma^2 + \\delta^2 = 4m^2 - 2m + 2$\n\n- Substitute given value $\\gamma^2 + \\delta^2 = 4$ and simplify: $4 = 4m^2 - 2m + 2 \\Rightarrow 4m^2 - 2m - 2 = 0$ <marks>A1</marks>\n\n- Attempt to solve quadratic equation <marks>M1</marks>\n\n- Calculate values of $m$: $m = 1, -\\frac{1}{2}$ <marks>A1</marks>\n\n6 marks total\n\n<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470000,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f60080e2-88ab-4313-ae59-ddf244f020e7",
+    "specification": "A quadratic has roots $x=-7$ and $x=1$; its vertex lies on $y=4$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1081384,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x+7)(x-1)=a\\left[(x+3)^2-16\\right]=a(x+3)^2-16a$. <marks>M1</marks>\nVertex $(-3,-16a)$ lies on $y=4\\Rightarrow -16a=4$. <marks>M1</marks>\nHence $a=-\\tfrac14$. <marks>M1</marks>\n$f(x)=-\\tfrac14(x+7)(x-1)=-\\tfrac14(x^2+6x-7)$. <marks>M1</marks>\nCheck vertex value $4$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081385,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Downward opening; maximum $4$. <marks>M1</marks>\nRange $(-\\infty,4]$. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081386,
+        "content": "Given that the domain of $f$ is $x \\le -3$, find $f^{-1}(x)$ and state its domain.",
+        "markscheme": "$$y=-\\tfrac14(x+3)^2+4\\Rightarrow (x+3)^2=16-4y$. <marks>M1</marks>\n$x=-3\\pm \\sqrt{16-4y}$. <marks>A1</marks>\nChoose $x\\le -3$: $x=-3-\\sqrt{16-4y}$. <marks>M1</marks>\nHence $f^{-1}(x)=-3-\\sqrt{16-4x}$, domain $(-\\infty,4]$. <marks>A1</marks>\nBranch justification (using domain of $f$). <marks>M1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081387,
+        "content": "Describe transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Multiply by $\\tfrac14$ and reflect (overall $-\\tfrac14$). <marks>M1</marks>\nTranslate left by $3$. <marks>A1</marks>\nTranslate up by $4$. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464821,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  }
+]

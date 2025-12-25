@@ -1,0 +1,876 @@
+[
+  {
+    "id": "25c032f2-7813-400b-a2f2-8fb56ccb7370",
+    "specification": "Consider the data set $x = \\{1, 4, 5, 6, 4, 6, 1, 2, 3, 4\\}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076389,
+        "content": "Calculate the mean of the data set.",
+        "markscheme": "- Calculate the sum of all values: $1 + 4 + 5 + 6 + 4 + 6 + 1 + 2 + 3 + 4 = 36$ and divide by the number of values: $\\frac{36}{10} = 3.6$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076390,
+        "content": "Determine the median of the data set.",
+        "markscheme": "- Arrange the data in ascending order: $1, 1, 2, 3, 4, 4, 4, 5, 6, 6$\n\n- Identify the middle values: Since $n = 10$ (even), the median is the average of the 5th and 6th values\n\n- Calculate the median: $\\frac{4 + 4}{2} = 4$ <marks>A1</marks>\n\n1 mark total\n\n<examTip>When finding the median with even number of values, remember to take the average of the middle two numbers</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076391,
+        "content": "Find the lower and upper quartiles of the data set.",
+        "markscheme": "- Identify the first half of the data $\\{1, 1, 2, 3, 4\\}$ and find the median:\n  $Q_1 = 2$ <marks>A1</marks>\n\n- Identify the second half of the data $\\{4, 4, 5, 6, 6\\}$ and find the median:\n  $Q_3 = 5$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076392,
+        "content": "Identify any outliers in the data set using the interquartile range (IQR).",
+        "markscheme": "- Calculate the interquartile range: $\\text{IQR} = Q_3 - Q_1 = 5 - 2 = 3$ <marks>A1</marks>\n\n- Calculate the outlier boundaries: Lower bound $= Q_1 - 1.5 \\times \\text{IQR} = 2 - (1.5 \\times 3) = -2.5$ and Upper bound $= Q_3 + 1.5 \\times \\text{IQR} = 5 + (1.5 \\times 3) = 9.5$\n\n- Conclude there are no outliers since all data points lie between $-2.5$ and $9.5$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks only if both bounds are calculated and a clear conclusion is stated</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461253,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2c2e1dab-ea3e-45e6-9339-7f7391419dc6",
+    "specification": "100 people were asked what is the maximum they would be willing to spend on salt ranging from $1$ dollar to $10$ dollars. The data collected has the following summary statistics: minimum value = $1$, first quartile ($Q_1$) = $2$, median ($m$) = $3$, third quartile ($Q_3$) = $4$, and maximum value = $10$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066277,
+        "content": "Draw the box plot for the given data.",
+        "markscheme": "![Box Plot](https://pub-images.revisiondojo.com/plots/9dd58e8a-431e-4909-9601-c86caa66ac16.png)\n\n- Mark the box boundaries at $Q_1 = 2$ and $Q_3 = 4$ <marks>A1</marks>\n\n- Draw the box and mark median line at $3$ <marks>A1</marks>\n\n- Draw whiskers extending to minimum ($1$) and maximum ($10$) values <marks>A1</marks>\n\n3 marks total\n\n<note>Award partial marks if box plot shows correct structure but values are incorrectly positioned</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066278,
+        "content": "Interpret the box plot in the context of the data.",
+        "markscheme": "- Identifies IQR between $2$ and $4$, showing the central $50\\%$ of the spending range <marks>A1</marks>\n\n- Correctly interprets median of $3$ as half of people willing to spend up to this amount <marks>A1</marks>\n\n- Recognizes skewed distribution with long whisker from $4$ to $10$ and explains <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456116,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "32212168-641f-481f-8a77-2c989b2e2df9",
+    "specification": "40 students took a standardized test to see where they landed on a scale from 0 to 100. The frequency distribution of their scores is given below.\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/555b2b7a-ffda-4ae4-956b-b9ff35f915bd)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066512,
+        "content": "Calculate the mean score of the students.",
+        "markscheme": "- Identify midpoints for each class interval:\n  - 35-40: $37.5$ \n  - 40-45: $42.5$\n  - 45-50: $47.5$\n  - 50-55: $52.5$\n  - 55-60: $57.5$ <marks>A1</marks>\n\n- Multiply each midpoint by its frequency:\n  - $37.5 \\times 8 = 300$\n  - $42.5 \\times 12 = 510$\n  - $47.5 \\times 10 = 475$\n  - $52.5 \\times 6 = 315$\n  - $57.5 \\times 4 = 230$ <marks>M1</marks>\n\n- Sum all products: $300 + 510 + 475 + 315 + 230 = 1830$ then divide by total frequency (40): $\\frac{1830}{40} = 45.75$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "manual_midpoint_formula",
+              "label": "Manual Midpoint Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the method",
+                  "content": "To find the mean of grouped data (data organized in intervals), we assume all values in an interval are located at the midpoint of that interval. We use the formula:\n\n$$ \\bar{x} = \\frac{\\sum f_i x_i}{\\sum f_i} $$\n\nWhere:\n- $f_i$ is the frequency of each interval\n- $x_i$ is the midpoint of each interval\n- $\\sum f_i$ is the total number of students"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate midpoints",
+                  "content": "Find the midpoint ($x_i$) for each score interval by averaging the lower and upper bounds:\n\n- **35-40**: $\\frac{35+40}{2} = 37.5$\n- **40-45**: $\\frac{40+45}{2} = 42.5$\n- **45-50**: $\\frac{45+50}{2} = 47.5$\n- **50-55**: $\\frac{50+55}{2} = 52.5$\n- **55-60**: $\\frac{55+60}{2} = 57.5$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(35+40)/2",
+                        "instructions": "Enter (Lower + Upper) / 2 for each interval"
+                      },
+                      "ti84": {
+                        "expression": "(35+40)/2",
+                        "instructions": "Enter (Lower + Upper) / 2 for each interval"
+                      },
+                      "desmos": {
+                        "expression": "(35+40)/2",
+                        "instructions": "Type (35+40)/2"
+                      },
+                      "description": "Calculate midpoints"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "35-40",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "40-45",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Multiply frequency by midpoint",
+                  "content": "Multiply each midpoint ($x_i$) by its corresponding frequency ($f_i$) to find the total score contribution for that group:\n\n$$\\begin{aligned} 37.5 \\times 8 &= 300 \\\\ 42.5 \\times 12 &= 510 \\\\ 47.5 \\times 10 &= 475 \\\\ 52.5 \\times 6 &= 315 \\\\ 57.5 \\times 4 &= 230 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "37.5 * 8",
+                        "instructions": "Multiply each midpoint by its frequency"
+                      },
+                      "ti84": {
+                        "expression": "37.5 * 8",
+                        "instructions": "Multiply each midpoint by its frequency"
+                      },
+                      "desmos": {
+                        "expression": "37.5 * 8",
+                        "instructions": "Multiply each midpoint by its frequency"
+                      },
+                      "description": "Calculate products"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Sum the products",
+                  "content": "Add all the products together to get the numerator of our formula ($\\sum f_i x_i$):\n\n$$ 300 + 510 + 475 + 315 + 230 = 1830 $$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "300 + 510 + 475 + 315 + 230",
+                        "instructions": "Add the results of the multiplications"
+                      },
+                      "ti84": {
+                        "expression": "300 + 510 + 475 + 315 + 230",
+                        "instructions": "Add the results of the multiplications"
+                      },
+                      "desmos": {
+                        "expression": "300 + 510 + 475 + 315 + 230",
+                        "instructions": "Add the results of the multiplications"
+                      },
+                      "description": "Sum the products"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate the mean",
+                  "content": "Finally, divide the sum of products by the total frequency (total number of students).\n\nThe total frequency is given as 40.\n\n$$ \\bar{x} = \\frac{1830}{40} = 45.75 $$\n\nThe mean score is **45.75**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1830 / 40",
+                        "instructions": "Divide the sum by the total frequency"
+                      },
+                      "ti84": {
+                        "expression": "1830 / 40",
+                        "instructions": "Divide the sum by the total frequency"
+                      },
+                      "desmos": {
+                        "expression": "1830 / 40",
+                        "instructions": "Divide the sum by the total frequency"
+                      },
+                      "description": "Divide by total frequency"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "40 students",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "gdc_stats_lists",
+              "label": "Using GDC Statistics Lists",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find interval midpoints",
+                  "content": "Since the data is given in grouped intervals (e.g., $35 - 40$), we need a single value to represent each group. We calculate the **midpoint** for each interval by averaging the lower and upper bounds.\n\n$$\\text{Midpoint} = \\frac{\\text{Lower Bound} + \\text{Upper Bound}}{2}$$\n\n- $35 - 40$: $\\frac{35+40}{2} = 37.5$\n- $40 - 45$: $\\frac{40+45}{2} = 42.5$\n- $45 - 50$: $\\frac{45+50}{2} = 47.5$\n- $50 - 55$: $\\frac{50+55}{2} = 52.5$\n- $55 - 60$: $\\frac{55+60}{2} = 57.5$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Enter lists into GDC",
+                  "content": "To calculate the mean using your graphing display calculator (GDC), enter the midpoints and frequencies into two separate lists.\n\n- **List 1 (Data/Values):** $37.5, 42.5, 47.5, 52.5, 57.5$\n- **List 2 (Frequency):** $8, 12, 10, 6, 4$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "mean({37.5, 42.5, 47.5, 52.5, 57.5}, {8, 12, 10, 6, 4})",
+                        "instructions": "1. Go to Statistics mode.\n2. Enter midpoints in List 1 and frequencies in List 2.\n3. Select Calc > 1-Var.\n4. Set X List to List 1 and Freq List to List 2.\n5. View the result for x̄."
+                      },
+                      "ti84": {
+                        "expression": "mean({37.5, 42.5, 47.5, 52.5, 57.5}, {8, 12, 10, 6, 4})",
+                        "instructions": "1. Press [STAT] > Edit.\n2. Enter midpoints in L1: {37.5, 42.5, 47.5, 52.5, 57.5}.\n3. Enter frequencies in L2: {8, 12, 10, 6, 4}.\n4. Press [STAT] > CALC > 1:1-Var Stats.\n5. Ensure List: L1 and FreqList: L2.\n6. Press Calculate."
+                      },
+                      "desmos": {
+                        "expression": "\\frac{\\operatorname{total}\\left([37.5,42.5,47.5,52.5,57.5]\\cdot[8,12,10,6,4]\\right)}{\\operatorname{total}\\left([8,12,10,6,4]\\right)}",
+                        "instructions": "1. Define list of midpoints: M = [37.5, 42.5, 47.5, 52.5, 57.5]\n2. Define list of frequencies: F = [8, 12, 10, 6, 4]\n3. Calculate sum(M * F) / total(F)"
+                      },
+                      "description": "Calculate mean of grouped data"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the mean",
+                  "content": "The calculator's 1-Variable Statistics function gives the mean, denoted as $\\bar{x}$.\n\nFrom the calculator output:\n$$\\bar{x} = 45.75$$\n\nTherefore, the mean score is **45.75**."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:42:39.472Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1066513,
+        "content": "Draw a histogram representing the frequency distribution of the test scores.",
+        "markscheme": "![Histogram](https://pub-images.revisiondojo.com/plots/228ad55f-dd07-475f-8c70-dbe794820e5a.png)\n- Correct scale and labels on both axes <marks>A1</marks>\n\n- Accurate heights for frequencies:\n  - 35-40: height = 8\n  - 40-45: height = 12 \n  - 45-50: height = 10\n  - 50-55: height = 6\n  - 55-60: height = 4\n<marks>A1</marks>\n\n- Bars drawn adjacent to each other with no gaps\n\n<examTip>Remember that histograms must have bars touching each other, unlike bar charts</examTip>\n\n<note>Deduct 1 mark for each of:\n- Incorrect scaling\n- Gaps between bars\n- Missing/incorrect labels\n- More than 2 frequency errors</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066514,
+        "content": "Explain what the mean score indicates about the class's performance compared to the scale of the standardized test.",
+        "markscheme": "- Mean score of 45.75 is below the midpoint (50) of the scale indicates below average performance for the class as a whole <marks>A1</marks>\n\n- Class grades condensed between 35 - 60 mean that the class is overall average (slightly below) and there are no extremely good performing students or extremely poor performing ones, everyone's towards the middle. <marks>A1</marks>\n\n<note>Allow other valid points</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066515,
+        "content": "From the bottom two grade intervals, 10 students were removed from the class, and the average became 48. Determine how many students were removed from each interval.",
+        "markscheme": "- Let $x$ = number of students removed from 35-40 interval and $y$ = number of students removed from 40-45 interval where $x + y = 10$ (total students removed) hence we can say $x$ removed from 35-40 interval and $10-x$ removed from 40-45 interval <marks>A1</marks>\n\n- Input new frequencies and values into the mean equation:\n$$\\frac{37.5(8-x) + 42.5(12-(10-x)) + 47.5(10) + 52.5(6) + 57.5(4)}{30} = 48$$ <marks>M1</marks>\n\n- Hence we have $\\frac{1830-425+5x}{30}=\\frac{1405+5x}{30}=48$ such that $1440 = 1405+5x$ <marks>M1</marks>\n\n- Solve for $x=7$ and thus $y=10-x=3$ <marks>A1</marks>\n\n- Therefore:\n  - 7 students removed from 35-40 interval\n  - 3 students removed from 40-45 interval\n\n<note>Award full marks for correct alternative methods that arrive at the same solution</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456208,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "40fefb43-9a7b-45fb-9d8e-1c6c97600a82",
+    "specification": "The data set of test scores ranging from 1 to 50 is $\\{45,43,50,21,45,42,11,34,37,44,26,27,31,18,4,40,7,5\\}$",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066751,
+        "content": "Create a histogram representing the data in 5 equal class intervals.",
+        "markscheme": "![Image](https://pub-images.revisiondojo.com/plots/7b1110ce-62f9-471f-924a-c8ddaa865355.png)\n\n- Accurate plotting of class intervals (1-10, 11-20, 21-30, 31-40, 41-50) <marks>A1</marks>\n- Correct frequency bars:\n  * 1-10: height = 3\n  * 11-20: height = 2\n  * 21-30: height = 3\n  * 31-40: height = 4\n  * 41-50: height = 6 <marks>A1 A1</marks>\n\n3 marks total\n\n<note>Deduct 1 mark for each incorrectly plotted frequency</note>\n\n<examTip>Ensure bars are touching as this is a histogram representing continuous data</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066752,
+        "content": "What is the modal class of the histogram?",
+        "markscheme": "- Correctly identifies the modal class as 41-50 <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066753,
+        "content": "Calculate the mean of the data set.",
+        "markscheme": "- Sum all data points: $45 + 43 + 50 + 21 + 45 + 42 + 11 + 34 + 37 + 44 + 26 + 27 + 31 + 18 + 4 + 40 + 7 + 5 = 530$\n- Divide by number of data points: $\\frac{530}{18} \\approx 29.4$ <marks>A1</marks>\n\n1 mark total\n\n<examTip>Show your working by writing out the sum of all values before dividing by n</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456302,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "611371db-c9f2-4807-ac7b-0db2bdc918d7",
+    "specification": "A person creates a new measurement, called the Market Manipulation Score (MMS), to check how influential certain firms are in the market. The data can be seen in the box and whisker plot below.\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/8a0f8cc8-9c5d-45eb-9be2-57f55811bf1c)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077557,
+        "content": "It is given that the relationship between the median ($Q_2$), the upper quartile ($Q_3$) and the maximum value ($x_{max}$) is as follows $\\frac{29}{11}(Q_3-Q_2)=x_{max}-Q_3$. If the range is 266, find the values of $A$ and $B$.",
+        "markscheme": "- Calculate the maximum value $B$ using the range: $B = 4 + 266 = 270$ <marks>A1</marks>\n- Substitute $Q_2=70$ and $x_{max}=270$ into the equation: $\\frac{29}{11}(Q_3-70)=270-Q_3$ <marks>M1</marks>\n- Solve for $A$: $Q_3=A=125$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077558,
+        "content": "Assume that you have pieces of paper with the names of all firms on them. From a bowl you randomly select one. What is the probability that it has an MMS below 4 or above $A$?",
+        "markscheme": "- State the probability: Probability of below 4 is 0 and probability of above $A$ is 0.25, so total is 0.25 <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077559,
+        "content": "Now assume everytime you select one piece of paper, you read the MMS and put it back into the pile such that the probabilities stay the same throughout. If you are to do this 3 times, what is the probability that you get an MMS score above $A$ at least once.",
+        "markscheme": "- Recognize binomial distribution: MMS score above $A$ has probability $p=0.25$. Let $X$ be the number of scores above $A$. Then $X\\sim B(3, 0.25)$. We want to find $\\mathbb{P}(X\\geq1)$. <marks>M1</marks>\n- Use complement rule: Probability of getting at least 1 success is $1-\\mathbb{P}(X=0)$ <marks>M1</marks>\n- Calculate probability of zero successes: $\\mathbb{P}(X=0)=(0.75)^3 \\approx 0.422$ <marks>A1</marks>\n- Calculate final probability: $1-0.421875 \\approx 0.578$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462129,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "79367164-b8c7-45c5-af85-eea8c57aef43",
+    "specification": "A factory monitors lifetimes (hours) of rechargeable batteries. Lifetimes are approximately normal.\n\nA supervisor draws Sample A of 100 batteries taken from a single shift and summarizes them:\n\n| Lifetime ($t$ h) | $200 \\le t < 240$ | $240 \\le t < 280$ | $280 \\le t < 320$ | $320 \\le t < 360$ | $360 \\le t < 400$ | $400 \\le t < 440$ |\n|---|:---:|:---:|:---:|:---:|:---:|:---:|\n| Frequency ($f$) | 6 | 11 | 25 | 31 | 21 | 6 |\n\nIndependently, Sample B is planned by taking 10 batteries at random at the end of each of 10 consecutive days (total 100).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1098176,
+        "content": "For Sample A, use mid-interval values to estimate the mean and standard deviation of the lifetimes.",
+        "markscheme": "- Use midpoints $220, 260, 300, 340, 380, 420$. <marks>M1</marks>\n- $\\bar{x}=\\frac{\\sum fx}{100}=327.2\\text{ h}$. <marks>A1</marks>\n- Correct method/technology for grouped sample standard deviation. <marks>M1</marks>\n- $s\\approx 50.5\\text{ h}$. <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098177,
+        "content": "For Sample A, construct a cumulative-frequency table and estimate the median, $Q_1$, $Q_3$ and IQR (linear interpolation within classes).",
+        "markscheme": "- Correct cumulative frequencies: $6, 17, 42, 73, 94, 100$. <marks>A1</marks>\n- Valid attempt to use linear interpolation formula for median or quartiles. <marks>M1</marks>\n- $\\text{Median} \\approx 330\\text{ h}$ (accept $330.3$). <marks>A1</marks>\n- $Q_1 \\approx 293\\text{ h}$ ($292.8$) and $Q_3 \\approx 364\\text{ h}$ ($363.8$). <marks>A1 A1</marks>\n- $\\text{IQR} \\approx 71.0\\text{ h}$. <marks>A1</marks>\n\n6 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098178,
+        "content": "Use $1.5\\times\\text{IQR}$ to find outlier bounds and decide if outliers are expected in Sample A.",
+        "markscheme": "- Attempt to calculate lower and upper bounds using $1.5 \\times \\text{IQR}$. <marks>M1</marks>\n- Lower bound $= Q_1 - (1.5 \\times 71.0) \\approx 186$ ($186.3$). <marks>A1</marks>\n- Upper bound $= Q_3 + (1.5 \\times 71.0) \\approx 470$ ($470.3$).\n\n- All Sample A values are within $[200, 440) \\Rightarrow$ no outliers expected. <marks>A1</marks>\n\n3 marks total\n<note>Follow through from Part 2 values.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098179,
+        "content": "Give two reasons why Sample B should estimate the population mean more reliably than Sample A.",
+        "markscheme": "- Award <marks>1</marks> for each valid reason. Max <marks>2</marks>.\n\nExamples:\n- Stratified sampling (by day) mitigates day/shift effects.\n- Averages process variation across days; Sample A may be biased by one shift.\n- Random selection each day reduces convenience/cluster bias found in Sample A.\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1479229,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ada81a45-7f74-4d36-8b51-29934fdb649e",
+    "specification": "51 Students are playing hide and seek, where 1 is seeking. The other 50 go hide within 100 metres. The distribution of distances is given in the table.\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/12c5c065-87ff-47d5-9ed4-f1e2cedff582)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077141,
+        "content": "Calculate the mean distance of the students hiding.",
+        "markscheme": "- Find the midpoints: $\\{10,30,50,70,90\\}$ and products $f \\cdot x$: $\\{100,450,750,350,450\\}$ <marks>M1</marks>\n\n- Calculate totals: $n=\\sum f = 50$ and $\\sum (f \\cdot x) = 2100$ <marks>A1</marks>\n\n- Calculate mean: $\\text{Mean} = \\frac{2100}{50} = 42$ metres <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077142,
+        "content": "The seeker has to catch the same number of people from each class interval. If you get caught, you are out. The seeker caught $k$ people from each interval such that the mean distance of those who are still in the game is 40. Find $k$.",
+        "markscheme": "- State the new frequencies $f_i - k$ and the mean equation:\n$$ \\frac{\\sum (f_i - k) x_i}{\\sum (f_i - k)} = 40 $$ <marks>A1</marks>\n\n- Substitute values:\n$$ \\frac{2100 - 250k}{50 - 5k} = 40 $$ <marks>M1</marks>\n\n- Cross multiply and expand:\n$$ \\begin{aligned} 2100 - 250k &= 40(50 - 5k) \\\\ 2100 - 250k &= 2000 - 200k \\end{aligned} $$ <marks>M1</marks>\n\n- Solve for $k$:\n$$ 100 = 50k $$\n$$ k = 2 $$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077143,
+        "content": "Draw the histogram for those who are still in the game after the seeker has caught $k$ people from each interval.",
+        "markscheme": "![Histogram](https://pub-images.revisiondojo.com/plots/1ff63701-0140-4f15-b2db-7b3f6e950ba6.png)\n\n- Draw x-axis with intervals 0-20, 20-40, 40-60, 60-80, 80-100 <marks>A1</marks>\n\n- Plot bars with correct heights:\n  - 0-20: height = 8\n  - 20-40: height = 13\n  - 40-60: height = 13\n  - 60-80: height = 3\n  - 80-100: height = 3 <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "direct-construction",
+              "label": "Manual Calculation and Plotting",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the goal",
+                  "content": "This question asks us to draw a frequency histogram for the remaining students. From the previous parts of the question (or by comparing the initial total of 50 students to the remaining total of 40 shown in the markscheme), we know that $k = 2$ students were caught from each interval.\n\nA histogram is used for continuous data, so we must draw bars that touch each other (no gaps) with the correct frequency heights."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate remaining frequencies",
+                  "content": "We calculate the new frequency for each interval by subtracting $k=2$ from the initial frequencies (which were 10, 15, 15, 5, and 5). \n\n$$\\begin{aligned} \\text{0--20 m:} &\\quad 10 - 2 = 8 \\\\ \\text{20--40 m:} &\\quad 15 - 2 = 13 \\\\ \\text{40--60 m:} &\\quad 15 - 2 = 13 \\\\ \\text{60--80 m:} &\\quad 5 - 2 = 3 \\\\ \\text{80--100 m:} &\\quad 5 - 2 = 3 \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Set up the axes",
+                  "content": "Draw the axes for your histogram:\n\n*   **x-axis (Distance):** Mark the interval boundaries at 0, 20, 40, 60, 80, and 100.\n*   **y-axis (Frequency):** Use a scale that goes up to at least 13 (the maximum frequency).",
+                  "highlights": [
+                    {
+                      "text": "0-20, 20-40, 40-60, 60-80, 80-100",
+                      "location": "data_booklet"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Draw the bars",
+                  "content": "Plot the bars using the calculated heights. Remember that for a histogram representing continuous data, the bars must be **continuous** (touching each other).\n\n*   **0–20:** Height 8\n*   **20–40:** Height 13\n*   **40–60:** Height 13\n*   **60–80:** Height 3\n*   **80–100:** Height 3\n\nEnsure each bar has a width of 20 units on the x-axis.",
+                  "highlights": [
+                    {
+                      "text": "0-20: height = 8",
+                      "location": "data_booklet"
+                    },
+                    {
+                      "text": "20-40: height = 13",
+                      "location": "data_booklet"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Awarding of marks",
+                  "content": "According to the markscheme, marks are awarded as follows:\n\n*   **A1:** For correctly drawing the axes with intervals 0–20, 20–40, etc.\n*   **A1:** For plotting the bars with the correct heights (8, 13, 13, 3, 3)."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:45:23.234Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461840,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ba6fdcb3-4256-4bb7-a24c-bcca05064313",
+    "specification": "Multiple table tennis balls were tested in terms of time taken to fall from a small height. The data can be seen in the cumulative frequency diagram below.\n\n![Cumulative Frequency Diagram](https://pub-images.revisiondojo.com/plots/8b56d097-965d-453b-a75a-045b0f2b612f.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070161,
+        "content": "Estimate the median time taken.",
+        "markscheme": "- Attempt to read the value from the graph at cumulative frequency 20 (50% of 40)\n- State the median: $m \\approx 100$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070162,
+        "content": "Estimate the interquartile range.",
+        "markscheme": "- Attempt to find quartiles from graph at cumulative frequencies 30 and 10\n- Identify $Q_3 \\approx 115$ and $Q_1 \\approx 84$ <marks>M1</marks>\n- Calculate the interquartile range: $IQR \\approx 31$ <marks>A1</marks>\n\n2 marks total\n\n<note>Allow answers in the range of $31 \\pm 3$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070163,
+        "content": "Given that $77.5\\%$ of trials had a drop time slower than $\\lambda$ milliseconds, find the value of $\\lambda$.",
+        "markscheme": "- Recognize that 'slower' corresponds to the upper tail, so we look for the bottom $22.5\\%$\n- Calculate cumulative frequency position: $0.225 \\times 40 = 9$ <marks>M1</marks>\n- Read the value from the graph at cumulative frequency 9: $\\lambda = 80$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "percentile_calculation",
+              "label": "Using Complementary Percentiles",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Convert to cumulative percentage",
+                  "content": "The question states that $77.5\\%$ of trials were \"slower\" than $\\lambda$. In the context of time, slower means taking *more* time, so these values are greater than $\\lambda$.\n\nThe cumulative frequency graph displays the percentage of data *less than or equal to* a value. Therefore, we need to find the percentage of trials that were faster than or equal to $\\lambda$ by subtracting from $100\\%$.\n\n$$100\\% - 77.5\\% = 22.5\\%$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "100 - 77.5",
+                        "instructions": "Type the subtraction:"
+                      },
+                      "ti84": {
+                        "expression": "100 - 77.5",
+                        "instructions": "Type the subtraction:"
+                      },
+                      "desmos": {
+                        "expression": "100 - 77.5",
+                        "instructions": "Type the subtraction:"
+                      },
+                      "description": "Calculate the complementary percentage"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "77.5%",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "slower than",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate the rank",
+                  "content": "Next, we calculate the cumulative frequency (rank) corresponding to the bottom $22.5\\%$ of the data. From the graph's vertical axis, we can see the total number of trials is 40.\n\n$$\\text{Rank} = 0.225 \\times 40 = 9$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.225 * 40",
+                        "instructions": "Calculate the value:"
+                      },
+                      "ti84": {
+                        "expression": "0.225 * 40",
+                        "instructions": "Calculate the value:"
+                      },
+                      "desmos": {
+                        "expression": "0.225 * 40",
+                        "instructions": "Calculate the value:"
+                      },
+                      "description": "Calculate 22.5% of 40"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Read value from graph",
+                  "content": "Locate the cumulative frequency of **9** on the $y$-axis (vertical axis). Move horizontally to the right until you touch the curve, then look directly down to the $x$-axis (horizontal axis) to read the time value.\n\nThe value on the $x$-axis corresponding to a cumulative frequency of 9 is 80.\n\nTherefore, $\\lambda = 80$.",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "frequency_subtraction",
+              "label": "Subtracting Frequency Counts",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify total frequency",
+                  "content": "First, identify the total number of trials from the maximum value on the vertical axis of the cumulative frequency diagram.\n\nThe curve reaches a maximum height of 40, so the total frequency is $n = 40$."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate number of slower trials",
+                  "content": "The question asks for the cutoff where $77.5\\%$ of trials are **slower** than $\\lambda$. Slower times correspond to the upper tail of the distribution (the top $77.5\\%$).\n\nCalculate the specific number of trials this percentage represents:\n\n$$0.775 \\times 40 = 31$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.775 * 40",
+                        "instructions": "Type 0.775 * 40 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "0.775 * 40",
+                        "instructions": "Type 0.775 * 40 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "0.775 * 40",
+                        "instructions": "Type 0.775 * 40 in a calculation box"
+                      },
+                      "description": "Calculate 77.5% of 40"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "77.5%",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "slower",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Subtract to find cumulative position",
+                  "content": "The cumulative frequency graph counts data from the bottom (fastest times) upwards. Since 31 trials are *slower* (above $\\lambda$), the remaining trials are *faster* (below $\\lambda$).\n\nSubtract the count of slower trials from the total frequency to find the cumulative frequency position to read from:\n\n$$40 - 31 = 9$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Read value from graph",
+                  "content": "Locate $9$ on the vertical axis (Cumulative Frequency). Draw a horizontal line to the curve, then drop a vertical line down to the horizontal axis (Time).\n\nThe value on the horizontal axis is $80$.\n\nTherefore, $$\\lambda = 80$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:45:04.254Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1070164,
+        "content": "Create a frequency table with 4 equal class intervals and the appropriate frequencies.",
+        "markscheme": "- Correct class intervals ($0 < t \\leq 40$, $40 < t \\leq 80$, etc.) <marks>A1</marks>\n- Correct frequencies summing to 40 <marks>A1</marks>\n\n| Time Interval ($t$) | Frequency |\n| :---: | :---: |\n| $0 < t \\leq 40$ | 1 |\n| $40 < t \\leq 80$ | 8 |\n| $80 < t \\leq 120$ | 24 |\n| $120 < t \\leq 160$ | 7 |\n\n2 marks total\n\n<note>Accept frequencies of (2, 7) for the first two rows if consistent with student's reading of the graph.\nTotal frequency must be 40.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457550,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "fb82be1c-704b-41e2-bb3b-7c2055d4c0a0",
+    "specification": "For a dataset with values ranging from 0 to 50, it is given that 50% of the data lies above the third quartile (Q3), and the concentration of data below the first quartile (Q1) is twice the concentration of data between Q1 and Q3. The minimum value is 0 and the maximum value is 50.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 37608,
+        "content": "Find the interquartile range (IQR) of the data set.",
+        "markscheme": "- Identify that $Q3$ = 25 (since 50% of data is after Q3) <marks>A1</marks>\n\n- Recognize that data between Q1 and Q3 is 16.66% since $16.66\\% \\times 2=33.33$ hence $16.66+33.33=50$ which is the remaining 50% when you exclude Q3 <marks>M1</marks>\n\n- Hence IQR is approximately $16.66\\% \\times 0.5 \\approx 8.33$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37609,
+        "content": "Draw a box plot for the data set, if median is directly in between the IQR such that the 2nd and 3rd quartiles are symmetrical.\n",
+        "markscheme": "![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/ca0dd01e-5c5c-4ae5-a4c0-5e77bb1fed7b)\n- Box drawn from Q1 (16.67) to Q3 (25) <marks>A1</marks>\n\n- Median line drawn at $\\frac{25+16.67}{2}\\approx20.835$ <marks>A1</marks>\n\n- Whiskers correctly drawn:\n  - Left whisker from 0 to 16.67\n  - Right whisker from 25 to 50 <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1316447,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  }
+]

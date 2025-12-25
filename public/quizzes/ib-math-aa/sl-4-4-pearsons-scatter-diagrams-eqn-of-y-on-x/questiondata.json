@@ -1,0 +1,895 @@
+[
+  {
+    "id": "8981048a-a650-4231-898d-af0c65da7f65",
+    "specification": "A librarian records the number of books borrowed, $B$, and the number of library visits, $V$, by eight members over a month. The data are shown below.\n\n| Books borrowed $(B)$ | Library visits $(V)$ |\n| :---: | :---: |\n| 2 | 1 |\n| 4 | 2 |\n| 6 | 3 |\n| 8 | 4 |\n| 10 | 5 |\n| 12 | 6 |\n| 14 | 7 |\n| 16 | 8 |",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007738,
+        "content": "Find Pearson's product-moment correlation coefficient, $r$, and interpret its value in context.",
+        "markscheme": "<marks>A1A1</marks>: $r=1.0000$\n\n<marks>A1</marks>: Perfect positive correlation between books borrowed and library visits\n\n<note>\n Award (A1) for 1.00 (incorrect rounding).\nmarks </note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007739,
+        "content": "Find the equation of the regression line $V$ on $B$.",
+        "markscheme": "<marks> A1A1 </marks>: $V=0.5 B+0$\n\n<note> Award (A1) for 0.5, (A1) for 0. Award (A1)(A0) if not an equation. </note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007740,
+        "content": "Estimate the number of library visits for a member who borrows 9 books.",
+        "markscheme": "<marks>M1</marks>: Valid approach \ne.g., $0.5 \\times 9+0$\n\n<marks>A1</marks>: Library visits $=4.5$, so 5 (must be an integer)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007741,
+        "content": "Draw a scatter diagram of the data with the regression line.",
+        "markscheme": "<marks>A1</marks>: Axes correctly labeled and scaled \n\n<marks>A1</marks>: All points correctly plotted\n\n<marks>A1</marks>: Regression line $V=0.5 B$ correctly drawn\n![](https://cdn.mathpix.com/cropped/2025_07_11_4b8e43735000ba9510f1g-12.jpg?height=1103&width=1718&top_left_y=993&top_left_x=346)",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332167,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "b7cf04b1-2252-48cd-8a92-f2fcc51277f8",
+    "specification": "A researcher studies the relationship between the number of hours, $H$, spent studying per week and the average test score, $S$, out of 100, for eight randomly selected students. The data are shown in the following table.\n\n| Hours studying $(H)$ | Test score $(S)$ |\n| :---: | :---: |\n| 2 | 55 |\n| 4 | 60 |\n| 6 | 65 |\n| 8 | 70 |\n| 10 | 75 |\n| 12 | 80 |\n| 14 | 85 |\n| 16 | 90 |\n\nThe relationship is modeled by the regression equation $S=a H+b$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007681,
+        "content": "Write down the value of $a$ and $b$.",
+        "markscheme": "<marks>M1A1A1</marks>: Evidence of set up \ne.g., correct value for $a$ or $b$, or correct correlation coefficient $r=0.99524 \\ldots$\n$a=2.5, b=50$ (accept $S=2.5 H+50$ )",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007682,
+        "content": "Use the regression equation to estimate the test score for a student who studies for 9 hours per week.",
+        "markscheme": "<marks>M1</marks>:\ne.g., $2.5 \\times 9+50$\n\n<marks>A1</marks>: Test score $=72.5$",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007683,
+        "content": "Draw a scatter diagram of the data, including the regression line.",
+        "markscheme": "<marks>A1</marks>: Axes correctly labeled and scaled\n\n<marks>M1</marks>: All points correctly plotted\n\n<marks>A1</marks>: Regression line $S=2.5 H+50$ correctly drawn \n![](https://cdn.mathpix.com/cropped/2025_07_11_4b8e43735000ba9510f1g-02.jpg?height=1117&width=1725&top_left_y=241&top_left_x=342)\n[3 marks]",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332152,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "0a109941-fea4-4e57-8818-a4b5427a9027",
+    "specification": "A nutrition researcher investigates the relationship between the amount of protein (in grams) in a breakfast meal and the time (in minutes) after which a person begins to feel hungry again. The following data were obtained from eight participants.\n\n| Protein (g) \\(x\\) | 10 | 14 | 18 | 21 | 25 | 28 | 32 | 36 |\n|-------------------|----|----|----|----|----|----|----|----|\n| Hunger time (min) \\(y\\) | 60 | 75 | 82 | 90 | 110 | 115 | 124 | 130 |",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061306,
+        "content": "Using technology, find  \n (i) the mean and standard deviation of \\(x\\) and \\(y\\);  \n (ii) the value of the Pearson product–moment correlation coefficient \\(r\\).",
+        "markscheme": "- Technology use: \\(\\bar{x}=23.0,\\; s_x\\approx8.71;\\;\\bar{y}=98.3,\\; s_y\\approx25.7.\\) <marks>M1</marks>  \n- \\(r\\approx0.991.\\) <marks>A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061307,
+        "content": "Find the equation of the regression line of \\(y\\) on \\(x\\) in the form \\(y=a x+b\\).",
+        "markscheme": "- \\(y=2.86x+32.5.\\) <marks>M1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061308,
+        "content": "A new breakfast bar contains 30 g of protein. Estimate, using your regression model, how long it will take for an average person to feel hungry again.",
+        "markscheme": "- \\(y\\approx118.3.\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061309,
+        "content": "The researcher claims that hunger time increases by about 2.5 minutes for each additional gram of protein. Test this claim against your model and comment on whether it is supported.",
+        "markscheme": "- Gradient ≈ 2.86 > 2.5. <marks>M1</marks>  \n- Conclude: claim slightly underestimates true increase; model supports a stronger effect. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061310,
+        "content": "Calculate the coefficient of determination, and interpret its meaning in context.",
+        "markscheme": "- \\(r^2\\approx0.982.\\) <marks>M1</marks>  \n- About 98 % of the variation in hunger time is explained by protein content. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451388,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "27115996-111b-4483-960e-8907055de11c",
+    "specification": "A teacher records the number of pages read, $P$, and the time taken, $T$, in minutes, for six students completing a reading task. The data are shown below.\n\n| Pages read $(P)$ | Time taken $(T)$ |\n| :---: | :---: |\n| 10 | 15 |\n| 15 | 22 |\n| 20 | 28 |\n| 25 | 34 |\n| 30 | 40 |\n| 35 | 45 |",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007726,
+        "content": "Calculate Pearson's product-moment correlation coefficient, $r$, and interpret its value in context.",
+        "markscheme": "<marks>A1A1</marks>: $r=0.9943 \\ldots$ \n\n\n<marks>A1</marks>:  Very strong positive correlation between pages read and time taken\n<note> \nNote: Award (A1) for 0.994 (incorrect rounding) or -0.9943 (sign error) </note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007727,
+        "content": "Find the equation of the regression line $T$ on $P$.",
+        "markscheme": "<marks>A1A1</marks>: $T=1.2857 P+2.7143$ \n\n<note>  Award (A1) for 1.2857, (A1) for 2.7143. Award (A1)(A0) if not an equation. </note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007728,
+        "content": "Estimate the time taken to read 18 pages.",
+        "markscheme": "<marks>M1</marks>:  Valid approach\ne.g., $1.2857 \\times 18+2.7143$\n\n<marks>A1</marks>: Time $=25.857$, so 26 minutes (must be an integer)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007729,
+        "content": "Interpret the slope of the regression line in context.",
+        "markscheme": "<marks>A1</marks>: The slope (1.2857) represents the average increase in time (1.29 minutes) per additional page read.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332164,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "2d68af68-09e6-4b01-b1fa-736685a77230",
+    "specification": "A dataset records study-hours \\(x\\) and test scores \\(y\\) for eight students:\n\\[\n\\begin{array}{c|cccccccc}\nx & 2&4&5&7&9&12&15&18\\\\ \\hline\ny & 30&28&25&21&20&17&14&12\n\\end{array}\n\\]\n\n(a) Using technology, find (i) \\(r\\); (ii) the regression line \\(y=ax+b\\); (iii) the regression line \\(x=cy+d\\). [5]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061334,
+        "content": "Using technology, find (i) \\(r\\); (ii) the regression line \\(y=ax+b\\); (iii) the regression line \\(x=cy+d\\).",
+        "markscheme": "- \\(r\\approx -0.981\\). <marks>M1A1</marks>\n- \\(y\\) on \\(x\\): \\(a\\approx-1.1318,\\ b\\approx31.0614.\\) <marks>M1A1</marks>\n- \\(x\\) on \\(y\\): \\(c\\approx-0.85019,\\ d\\approx26.7478.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061335,
+        "content": "Predict \\(y\\) at \\(x=10\\) and find the residual for \\((7,21)\\).",
+        "markscheme": "- \\(\\hat y\\approx19.74.\\) <marks>A1</marks>\n- \\(\\hat y(7)\\approx23.14\\Rightarrow \\text{residual}=21-23.14\\approx -2.14.\\) <marks>M1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061336,
+        "content": "Using \\(x\\) on \\(y\\), estimate \\(x\\) for \\(y=16\\); then invert \\(y=ax+b\\) to estimate \\(x\\) when \\(y=16\\). Explain the difference.",
+        "markscheme": "- \\(x\\approx -0.85019\\cdot16+26.7478\\approx 13.15.\\) <marks>M1A1</marks>\n- Inverting \\(y=ax+b\\): \\(x=\\dfrac{16-31.0614}{-1.1318}\\approx 13.31.\\) <marks>M1</marks>\n- Different regression targets (vertical vs horizontal errors) ⇒ lines are not inverses unless \\(|r|=1\\). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061337,
+        "content": "Compute \\(r^2\\) and interpret; comment on extrapolating to \\(x=25\\).",
+        "markscheme": "- \\(r^2\\approx0.962\\): about \\(96.2\\%\\) of variance in \\(y\\) is explained linearly by \\(x\\). <marks>M1A1</marks>\n- \\(x=25\\) is outside the data range; linearity may fail (e.g., ceiling/saturation) ⇒ extrapolation unreliable. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451393,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "2fb68556-d410-4f41-865c-c2751a1e2c78",
+    "specification": "A farmer records the number of seeds planted, $S$ (in thousands), and the crop yield, $Y$ (in kg ), for 10 fields. The data for $\\ln S$ and $\\ln Y$ are shown below.\n\n| $\\ln S$ | $\\ln Y$ |\n| :--- | :--- |\n| 2.30 | 4.61 |\n| 2.71 | 5.01 |\n| 3.00 | 5.30 |\n| 3.22 | 5.52 |\n| 3.40 | 5.70 |\n| 3.50 | 5.80 |\n| 3.69 | 5.99 |\n| 3.91 | 6.21 |\n| 4.09 | 6.39 |\n| 4.20 | 6.50 |\n\nThe relationship between $\\ln Y$ and $\\ln S$ can be modeled by the regression equation $\\ln Y=$ $a \\ln S+b$. The relationship between $S$ and $Y$ can be modeled as $Y=k S^{n}$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1008496,
+        "content": "Find the equation of the regression line $\\ln Y$ on $\\ln S$.",
+        "markscheme": "<marks>M1</marks>: Evidence of setup (e.g., correct value for $a$ or $b$, or $r^{2}=0.9996 \\ldots$)\n\n<marks>A1</marks>: Correct value for $a=1.4286$\n\n<marks>A1</marks>: Correct value for $b=2.2857$\n\n\n<note> Award (A1)(A0) if not an equation. </note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008497,
+        "content": "Use the regression equation to estimate the crop yield when 15,000 seeds are planted.",
+        "markscheme": "<marks>M1</marks>: Substitute $S=15000$, so $\\ln S=\\ln 15000=9.615$\n\n<marks>A1</marks>: $\\ln Y=1.4286 \\times 9.615+2.2857=16.015$\n\n<marks>A1</marks>: $Y=e^{16.015}=9000.4$, so 9000 kg",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008498,
+        "content": "Find the values of $k$ and $n$ in the model $Y=k S^{n}$.",
+        "markscheme": "<marks>M1</marks>: $\\ln Y=\\ln \\left(k S^{n}\\right)=\\ln k+n \\ln S$\n\n<marks>A1</marks>: Compare with $\\ln Y=1.4286\n\\ln S+2.2857$, so $n=1.4286$\n\n<marks>A1</marks>: $\\ln k=2.2857$\n\n<marks>A1</marks>: $k=e^{2.2857}=9.833$",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008499,
+        "content": "Calculate Pearson's product-moment correlation coefficient for $\\ln S$ and $\\ln Y$, and interpret its value in context.",
+        "markscheme": "<marks>A1A1</marks>: Correct value for $r=0.9998$\n\n<marks>A1</marks>: Near-perfect positive correlation between $\\ln S$ and $\\ln Y$",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008500,
+        "content": "If the farmer increases the number of seeds by $10 \\%$ in a field with 20,000 seeds, estimate the expected percentage increase in crop yield.",
+        "markscheme": "<marks>M1</marks>: For $S=20000$, new $S=20000 \\times 1.1=22000$\n\n<marks>M1</marks>: $Y_{\\text{new}}=9.833 \\times 22000^{1.429}$, $Y_{\\text{old}}=9.833 \\times 20000^{1.429}$\n\n<marks>A1</marks>: Percentage increase $=\\frac{Y_{\\text{new}}-Y_{\\text{old}}}{Y_{\\text{old}}} \\times 100=14.43 \\%$",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332364,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6b15293e-2494-4880-83ee-0f7ec902b546",
+    "specification": "A store manager records the daily advertising budget, $A$, in dollars, and the number of customers, $C$, visiting the store over seven days. The data are shown below.\n\n| Advertising budget $(A)$ | Customers $(C)$ |\n| :---: | :---: |\n| 50 | 20 |\n| 100 | 25 |\n| 150 | 30 |\n| 200 | 35 |\n| 250 | 40 |\n| 300 | 45 |\n| 350 | 50 |",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007730,
+        "content": "Find the equation of the regression line $C$ on $A$.",
+        "markscheme": "<marks>A1A1</marks>: $C=0.0857 A+15.7143$\n\n<note> Award (A1) for 0.0857, (A1) for 15.7143. Award (A1)(A0) if not an equation. </note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007731,
+        "content": "Write down the mean values $\\bar{A}$ and $\\bar{C}$.",
+        "markscheme": "<marks>A1</marks>: $\\bar{A}=200, \\bar{C}=35$",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007732,
+        "content": "Draw a scatter diagram of the data, including the regression line and the point $(\\bar{A}, \\bar{C}) .$",
+        "markscheme": "<marks>A1</marks>: Axes correctly labeled and scaled\n\n<marks>A1</marks>: All points correctly plotted and $(200,35)$ marked \n\n<marks>A1</marks>: Regression line $C=0.0857 A+15.7143$ correctly drawn (A1)\n![](https://cdn.mathpix.com/cropped/2025_07_11_4b8e43735000ba9510f1g-10.jpg?height=649&width=1715&top_left_y=424&top_left_x=352)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007733,
+        "content": "Estimate the number of customers if the advertising budget is 400 dollars, and explain why this estimate may not be reliable.",
+        "markscheme": "<marks>M1</marks>: Valid approach\ne.g., $0.0857 \\times 400+15.7143$\n\n<marks>A1</marks>: Customers $=50$ (must be an integer)\n\n\n<marks>A1</marks>: Less reliable as 400 is outside the data range (extrapolation)",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332165,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "81395d31-a447-4d9b-8905-7170c22db1af",
+    "specification": "An environmental scientist studies the relationship between the average daily temperature \\(x\\) (°C) in a city and the number of ice creams sold \\(y\\) in a local park.  \nThe data collected over eight days are shown below.\n\n| \\(x\\) (Temperature, °C) | 15 | 18 | 21 | 24 | 27 | 30 | 33 | 36 |\n|--------------------------|----|----|----|----|----|----|----|----|\n| \\(y\\) (Ice creams sold)  | 120 | 145 | 170 | 195 | 220 | 250 | 275 | 300 |",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061869,
+        "content": "Using technology, find the mean, standard deviation of \\(x\\) and \\(y\\), and the Pearson product-moment correlation coefficient \\(r\\)",
+        "markscheme": "- $\\bar{x}=25.5,\\;s_x=7.4$;\n- $\\bar{y}=209.4,\\;s_y=63.4$ <marks>M1</marks>  \n- $r=0.999$ <marks>A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061870,
+        "content": "Find the regression line",
+        "markscheme": "\\(y=8.6x-10.7\\) <marks>A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061871,
+        "content": "The scientist suspects an exponential relation \\(y=k e^{mx}\\). Transform the relation into a linear form and use the technology to determine the regression line.",
+        "markscheme": "- Transform to \\(\\ln y=\\ln k+mx.\\) <marks>M1</marks>  \n- Technology: \\(m=0.0672,\\;\\ln k=3.45\\Rightarrow k=31.6.\\) <marks>A1A1</marks>  \n- Model \\(y=31.6e^{0.0672x}.\\)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061872,
+        "content": "Using both models from parts 2 and 3, estimate \\(y\\) when \\(x=28\\).  \nState both predicted values (linear and exponential) and decide which model you prefer, justifying your choice with appropriate evidence (e.g., \\(r^2\\), residual plots, or interpretability).",
+        "markscheme": "- Linear $y_L = 8.63095(28) − 10.7143 = 230.95 ≈ 231.0$; \n- Exponential $y_E = 66.6152·e^(0.0432216·28) = 223.44 ≈ 223.4$. <marks>M1A1</marks>\n\n- Choose the linear model (higher fit on these data); use y ≈ 231.0. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061873,
+        "content": "Using the linear regression model from part 2, predict \\(y\\) when \\(x=45\\).  \nComment on whether this prediction is valid and why.",
+        "markscheme": "- Using the linear model for $x=45$:\n$$y = 8.63095(45) − 10.7143 = 377.68 ≈ 377.7$$ <marks>M1</marks>\n- This is not a valid prediction due to extrapolation beyond the observed x-range $[15, 36]$. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061874,
+        "content": "Suppose that for \\(x=28\\), the actual response time \\(Y\\) (in the same units as \\(y\\)) is approximately normally distributed with mean equal to your preferred model’s prediction from part 4 and a given standard deviation of \\(15\\) (same units as \\(y\\)).  \nCompute \\(P(Y>240)\\) and interpret your result in the context of the problem.",
+        "markscheme": "- With $Y \\sim N(231.0, 15)$, compute $P(Y > 240)$:\n$Z = (240 − 231.0) / 15 = 0.603 ⇒ P(Y > 240) = P(Z > 0.603) ≈ 0.273$. <marks>M1A1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1453822,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "97b8c318-3806-4bdd-9818-f4358823ae54",
+    "specification": "A fitness coach records the number of hours, $H$, spent training per week and the maximum heart rate, $R$, in beats per minute (bpm), during a workout for seven athletes. The data are shown below.\n\n| Training hours $(H)$ | Heart rate $(R)$ |\n| :---: | :---: |\n| 3 | 140 |\n| 5 | 145 |\n| 7 | 150 |\n| 9 | 152 |\n| 11 | 155 |\n| 13 | 158 |\n| 15 | 160 |\n\nIt is assumed that $(H, R)$ follow a bivariate normal distribution with product moment correlation coefficient $\\rho$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007718,
+        "content": "(i) State suitable hypotheses $H_{0}$ and $H_{1}$ to test whether there is a correlation between training hours and heart rate, using a two-tailed test.",
+        "markscheme": "(i) $H_{0}: \\rho=0, H_{1}: \\rho \\neq 0$ (A1)\n\nNote: It must be $\\rho$.\nmark",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007719,
+        "content": "(ii) Calculate Pearson's product-moment correlation coefficient, $r$, and interpret its value in context.",
+        "markscheme": "<marks>A1</marks>: (ii) $r=0.9778 \\ldots$ \n\n<marks>A1</marks>: Strong positive correlation between training hours and heart rate.\n<note>\n\t Award (A1) for 0.978 (incorrect rounding) or -0.9778 (sign error) </note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007720,
+        "content": "(iii) Using a $5 \\%$ significance level, state your conclusion in the context of the coach's study.",
+        "markscheme": "<marks>R1</marks>: $p=0.000412, p<0.05$ \n\n<marks>A1</marks>: Reject $H_{0}$, conclude significant correlation between training hours and heart rate.\n\n\n<note> The A1 depends on the R1 and must be in context. </note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007721,
+        "content": "The regression line of $R$ on $H$ is given by $R=1.607 H+135.5$. Estimate the heart rate for an athlete training 10 hours per week.",
+        "markscheme": "<marks>M1</marks>: Valid approach\ne.g., $1.607 \\times 10+135.5$\n\n<marks>A1</marks>: Heart rate $=151.57$, so 152 bpm (must be an integer)",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332162,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "80ecfe85-2d84-4c79-a217-6d2e71a022cb",
+    "specification": "A scientist studies the effect of temperature, $T$, in degrees Celsius, on the reaction time, $R$, in seconds, of a chemical process. The data for six experiments are shown below.\n\n| Temperature $(T)$ | Reaction time $(R)$ |\n| :---: | :---: |\n| 10 | 8.0 |\n| 15 | 7.5 |\n| 20 | 6.8 |\n| 25 | 6.2 |\n| 30 | 5.5 |\n| 35 | 5.0 |",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077367,
+        "content": "Calculate Pearson's product-moment correlation coefficient, $r$.",
+        "markscheme": "- Correct correlation coefficient: $r \\approx -0.999$ <marks>A1A1</marks>\n\n2 marks total\n\n<note>Award (A1) for -0.998 (incorrect rounding).</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077368,
+        "content": "Find the equation of the regression line $R$ on $T$.",
+        "markscheme": "- Regression line equation: $R = -0.123T + 9.28$ <marks>A1A1</marks>\n\n2 marks total\n\n<note>Award (A1) for -0.123 and (A1) for 9.28. Award (A1)(A0) if not an equation.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077369,
+        "content": "Estimate the reaction time at $22^{\\circ} \\mathrm{C}$.",
+        "markscheme": "- Valid approach: e.g. $-0.123(22) + 9.28$ <marks>M1</marks>\n- Reaction time $\\approx 6.56$ seconds <marks>A1</marks>\n\n2 marks total\n\n<note>Accept 6.57 (from using 3sf equation).</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077370,
+        "content": "State one reason why the regression line may not be suitable for predicting the reaction time at $50^{\\circ} \\mathrm{C}$.",
+        "markscheme": "- $50^{\\circ} \\mathrm{C}$ is outside the data range (extrapolation) <marks>A1</marks>\n\n1 mark total\n\n<note>Accept answers implying the model may not hold beyond the data range.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462001,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "bba5be3f-5b27-4de0-a2b0-496466d6da3f",
+    "specification": "A researcher measures the daily sunlight hours, $S$, and the growth rate of a plant, $G$, in millimeters per day, over eight days. The data are shown below.\n\n| Sunlight hours $(S)$ | Growth rate $(G)$ |\n| :---: | :---: |\n| 4 | 2.0 |\n| 5 | 2.5 |\n| 6 | 3.0 |\n| 7 | 3.2 |\n| 8 | 3.5 |\n| 9 | 3.8 |\n| 10 | 4.0 |\n| 11 | 4.2 |\n\nThe relationship is modeled by the regression line $G=a S+b$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007722,
+        "content": "Find the equation of the regression line $G$ on $S$.",
+        "markscheme": "<marks>A1A1</marks>: $G=0.3143 S+0.8571\n\n<note> Award (A1) for 0.3143, (A1) for 0.8571. Award (A1)(A0) if not an equation </note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007723,
+        "content": "Calculate Pearson's product-moment correlation coefficient, r.",
+        "markscheme": "<marks>A1A1</marks>: $r=0.9867 \\ldots$\n\n<note> Award (A1) for 0.987 (incorrect rounding) or -0.9867 (sign error) </note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007724,
+        "content": "Draw a scatter diagram of the data with the regression line.",
+        "markscheme": "<marks>A1</marks>: Axes correctly labeled and scaled.\n\n<marks>A1</marks>: All points correctly plotted \n\n\n <marks>A1</marks>: Regression line $G=0.3143 S+0.8571$ correctly drawn \n![](https://cdn.mathpix.com/cropped/2025_07_11_4b8e43735000ba9510f1g-08.jpg?height=606&width=1283&top_left_y=254&top_left_x=444)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007725,
+        "content": "Estimate the growth rate for a day with 12 hours of sunlight, and comment on the reliability of this estimate.",
+        "markscheme": "<marks>M1</marks>: Valid approach\ne.g., $0.3143 \\times 12+0.8571$\n\n<marks>A1</marks>: Growth rate $=4.6287$, so $4.63 \\mathrm{~mm} /$ day \n\n<marks>A1</marks>: Less reliable as 12 is outside the data range (extrapolation)",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332163,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "cc09cd9b-e5cf-43f6-bc3a-cd0d3588c34b",
+    "specification": "A coffee shop owner records the daily temperature, $T$, in degrees Celsius, and the number of iced coffees sold, $C$, over six days. The data are shown below.\n\n| Temperature $(T)$ | Iced coffees sold $(C)$ |\n| :---: | :---: |\n| 20 | 10 |\n| 22 | 12 |\n| 24 | 15 |\n| 26 | 17 |\n| 28 | 20 |\n| 30 | 22 |\n\nThe relationship is modeled by the regression line $C=a T+b$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007687,
+        "content": "Find the equation of the regression line $C$ on $T$.",
+        "markscheme": "<marks>A1A1</marks>: $C=0.85 T-7$ \n\n<note> Award (A1) for 0.85, (A1) for -7. Award (A1)(A0) if not an equation. </note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007688,
+        "content": "Estimate the number of iced coffees sold when the temperature is $25^{\\circ} \\mathrm{C}$.",
+        "markscheme": "<marks>M1</marks>: Valid approach\ne.g., $0.85 \\times 25-7$\n\n<marks>A1</marks>: Iced coffees sold $=14.25$, so 14 (must be an integer)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007689,
+        "content": "Draw a scatter diagram of the data with the regression line.",
+        "markscheme": "<marks>A1</marks>: Axes correctly labeled and scaled \n\n<marks>A1</marks>: All points correctly plotted \n\n\n<marks>A1</marks>: Regression line $C=0.85 T-7$ correctly drawn",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332154,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ff12b0d0-5992-428c-b7b9-ee003a20bd4d",
+    "specification": "A researcher studies the number of bacteria colonies, $B$ (in thousands), and incubation time, $T$ (in hours), in 10 samples. The data are shown below. The bacteria are classified as low ( $B<5$ ), medium ( $5 \\leq B<10$ ), or high ( $B \\geq 10$ ) growth.\n\n| Incubation time $(T)$ | Bacteria colonies $(B)$ |\n| :---: | :---: |\n| 2 | 2 |\n| 4 | 3 |\n| 6 | 4 |\n| 8 | 5 |\n| 10 | 6 |\n| 12 | 8 |\n| 14 | 10 |\n| 16 | 12 |\n| 18 | 15 |\n| 20 | 18 |",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1008501,
+        "content": "Find Pearson's product-moment correlation coefficient, $r$, and the equation of the regression line $B$ on $T$.",
+        "markscheme": "<marks>A1A1</marks>: $r=0.9776 \\ldots$\n\n<marks>M1</marks>: Evidence of setup for regression\n\n<marks>A1</marks>: Correct coefficient of $T$ ($0.8333$)\n\n<marks>A1</marks>: Correct constant term ($0.6667$)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008502,
+        "content": "Estimate the number of colonies after 15 hours.",
+        "markscheme": "<marks>M1</marks>: Substitute $T=15$ into $B=0.8333 \\times 15+0.6667$\n\n<marks>A1</marks>: Colonies $=13.1667$, so 13 thousand",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008503,
+        "content": "Out of 100 samples, 60 have medium growth. Find the number of low and high growth samples.",
+        "markscheme": "<marks>A1</marks>: Total samples $=100$, medium $=60$\n\n<marks>A1</marks>: Low: $B<5$, count 3 samples\n\n<marks>A1</marks>: High: $B \\geq 10$, count 37 samples",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008504,
+        "content": "If low growth samples increase incubation time by 2 hours, there is a 0.8 probability they become medium growth. Calculate the probability that exactly 15 low growth samples become medium growth.",
+        "markscheme": "<marks>M1</marks>: Binomial distribution $X \\sim B(3,0.8), r=15$\n\n<marks>A1</marks>: $P(X=15)=\\binom{3}{15} \\times 0.8^{15} \\times 0.2^{3-15}$\n\n<marks>A2</marks>: But $r=15>3$, so probability $=0$\n\nNote: Award <marks>A1</marks> for recognizing binomial but incorrect $r$.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008505,
+        "content": "Show that $\\operatorname{Cov}(T, B)=60$, and use this to verify $r$ from part (a).",
+        "markscheme": "<marks>M1</marks>: $\\operatorname{Cov}(T, B)=E(T B)-E(T) E(B)$, compute $E(T B)=1830, E(T)=11, E(B)=8.3$\n\n<marks>A1</marks>: $\\operatorname{Cov}(T, B)=1830-11 \\times 8.3=60$\n\n<marks>M1</marks>: $r=\\frac{60}{\\sqrt{\\operatorname{Var}(T) \\operatorname{Var}(B)}}$, compute $\\operatorname{Var}(T)=280, \\operatorname{Var}(B)=34.81$\n\n<marks>A1</marks>: $r=\\frac{60}{\\sqrt{280 \\times 34.81}}=0.9776 \\ldots$, matches part (a)",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332365,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

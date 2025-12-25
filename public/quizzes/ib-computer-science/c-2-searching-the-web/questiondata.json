@@ -1,0 +1,1441 @@
+[
+  {
+    "id": "02b5004a-f2d8-4c51-ac36-c23da22a99cb",
+    "specification": "Web crawlers are programs used by search engines to browse and index the web.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459212,
+        "content": "Define the term web crawler.",
+        "markscheme": "- A web crawler is a program that scans the web, discovering and indexing web pages for search engines <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459213,
+        "content": "Describe how a web crawler identifies and collects information on web pages.",
+        "markscheme": "- Crawler starts by visiting a known page and follows links on that page to discover others <marks>1 mark</marks>\n\n- Retrieves page content and stores information for future indexing <marks>1 mark</marks>\n\n- Systematically repeats the process, covering numerous links and pages to build a comprehensive index <marks>1 mark</marks>\n\n<note>All three points needed for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459214,
+        "content": "Explain two ways in which web indexing benefits the user experience in search engines.",
+        "markscheme": "- Indexing allows users to find relevant pages quickly by retrieving pre-processed content <marks>1 mark</marks>\n\n- Reduces search response times, enhancing user convenience <marks>1 mark</marks>\n\n- Indexes provide up-to-date information by keeping regularly accessed pages current <marks>1 mark</marks>\n\n- Provides more relevant results by organizing pages based on ranking criteria <marks>1 mark</marks>\n\n<note>Any two of the above points needed for full marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 814750,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "046772e3-bd28-4ed5-a19b-ed819cfc91cc",
+    "specification": "HealthConnect is a website providing medical resources and health information to the public. To help users find specific information, HealthConnect relies on an in-house search engine that indexes its medical articles.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459255,
+        "content": "Describe the function of a meta-tag and how it can improve the relevance of search results on HealthConnect.",
+        "markscheme": "- Meta-tag provides metadata about the content of a web page, such as keywords and descriptions <marks>1 mark</marks>\n\n- Improves the search engine's ability to categorize and rank the page <marks>1 mark</marks>\n\n- Helps users find relevant medical articles by aligning page content with common search terms <marks>1 mark</marks>\n\n<examTip>Focus on both the technical function and practical benefits of meta-tags in your answer</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459256,
+        "content": "Explain one advantage and one disadvantage of using meta-tags for HealthConnect’s search engine optimization (SEO).",
+        "markscheme": "- Advantage:\n  - Helps search engines identify specific content topics, increasing page relevance <marks>1 mark</marks>\n  - Enables improved article visibility in user search queries <marks>1 mark</marks>\n\n- Disadvantage:\n  - Over-reliance can lead to keyword stuffing and lower-quality content focused on search terms <marks>1 mark</marks>\n  - Search engines may penalize pages that misuse meta-tags, reducing visibility <marks>1 mark</marks>\n\n<note>Award marks for any reasonable advantage/disadvantage related to SEO meta-tags</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459257,
+        "content": "Outline two reasons why HealthConnect might prioritize updating its index regularly.",
+        "markscheme": "- Accurate information:\n  - Regular updates ensure that recent articles and medical guidelines are available to users <marks>1 mark</marks>\n  - Enhances credibility by providing current data <marks>1 mark</marks>\n\n- User engagement:\n  - A regularly updated index brings new content to users, encouraging return visits <marks>1 mark</marks>\n  - Helps attract new users searching for recent and reliable health information <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 765208,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "07e3fd56-59db-422b-9396-9943557a0366",
+    "specification": "When a user requests a file from a particular website, the website uses lossy compression to send the file to the user over the internet.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852449,
+        "content": "Outline the functions of each of these three processes: crawling, indexing, searching.",
+        "markscheme": "### Crawling\n- Exploration of every link/page in the web <marks>1 mark</marks>\n- Returning a copy of that page <marks>1 mark</marks>\n\n### Indexing\n- Each web page is analysed for key words <marks>1 mark</marks>\n- After which the page is added to an index <marks>1 mark</marks>\n\n### Searching\n- Queries are entered <marks>1 mark</marks>\n- And the index is searched for matches <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852450,
+        "content": "Explain why the PageRank algorithm might discriminate against new websites.",
+        "markscheme": "### Explain why the PageRank algorithm might discriminate against new websites.\n\nThe ranking produced by the PageRank algorithm is based on examining (the number and importance of) back-links; <marks>1 mark</marks>\nA new site will initially have few/none of these; <marks>1 mark</marks>\nSo will receive a low ranking; <marks>1 mark</marks>\n\n<totalMarks>3</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852451,
+        "content": "Explain how a search engine is able to maintain an up-to-date index when the web is continually expanding.",
+        "markscheme": "### Maintaining an Up-to-Date Index\n\nA (search engine's) web-crawler works continuously; <marks>1 mark</marks>  \nSo new pages will eventually be found; <marks>1 mark</marks>  \nAs long as they have links from other pages; <marks>1 mark</marks>  \nWeb-site administrators can notify search engines of any new pages; <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852452,
+        "content": "Discuss how this use of lossy compression might affect the user's experience.",
+        "markscheme": "<marks>Award up to 5 max</marks>.\n\nLossy compression results in data being lost from a file;\nPositive effect on the user's experience as the time of transmission is reduced/delivery is possible; \nBecause of smaller file size;\nAnd the data removed may be irrelevant/not discernible;\neg Excess detail in a photo (which would not be discernible to the human eye);\nNegative effect on the user's experience if the data removed is significant;\nThis outweighs the reduced time of delivery;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1138530,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-science-15N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1194f359-8793-431c-a5d7-7c688486fb0c",
+    "specification": "The internet and World Wide Web are often considered to be the same, or the terms are used in the wrong context.\n\nMany organizations produce computer-based solutions that implement open standards.\n\nA search engine is software that allows a user to search for information. The most commonly used search algorithms are the PageRank and HITS algorithms.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853755,
+        "content": "Outline why a search engine using the HITS algorithm might produce different page ranking from one using the PageRank algorithm.",
+        "markscheme": "### Method #1\n\nThe HITS algorithm ranks pages based on a combination of their importance as a hub and an authority:\n- A \"hub\" is a page that links to many other relevant pages <marks>1 mark</marks>\n- An \"authority\" is a page that many other relevant pages link to <marks>1 mark</marks>\n\n### Method #2\n\nThe PageRank algorithm ranks pages by counting the number and quality of links to a page to determine its relative importance. <marks>2 marks</marks>\n\nThe HITS algorithm considers both the hub and authority scores of a page, while PageRank only considers the number and quality of inbound links. Therefore, a search engine using HITS may produce different rankings compared to one using PageRank, as HITS takes into account the hub score (how good a page is at linking to relevant authorities) in addition to the authority score (how many good hubs link to the page).\n\n<note>Maximum 2 marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853756,
+        "content": "Outline **two** advantages of using open standards.",
+        "markscheme": "### Advantage 1\nOpen standards provide a publicly available specification for a specified task; <marks>2 marks</marks>\n\nThis is an agreed set of parameters that enable interoperability and/or compatibility to occur;\n\n### Advantage 2\nUsing Open standards means that you are not subject to a governing body with its own agenda/self-interest; <marks>2 marks</marks>\n\nThus, you can be confident that you won't be subject to fees/bias;\n\n<note>Mark as [2] + [2]</note>\n\n<examTip>Ensure to outline two distinct advantages of using open standards.</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853757,
+        "content": "Web crawlers browse the World Wide Web.\n\nExplain how data stored in a meta-tag is used by a web crawler.",
+        "markscheme": "### Explaining how data stored in a meta-tag is used by a web crawler\n\nMeta tags are included in the header of a web-page which are available to a web-crawler and give information about the page that it could make use of; <marks>1 mark</marks>\n\nWhen the web-page is crawled, a copy of the HTML is replicated in the search engine database; <marks>1 mark</marks>\n\nWhen a user enters text into a search the search engine retrieves the data indexed from the web-page; <marks>1 mark</marks>\n\nAnd the search engine ranks and displays the content (in order of relevance);",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853758,
+        "content": "Distinguish between the internet and the World Wide Web.",
+        "markscheme": "### Distinguish between the internet and the World Wide Web\n\n- The internet is a global network of interconnected computers / a network of networks; <marks>1 mark</marks>\n\n- The World Wide Web is software / a service that runs on the hardware of the internet and provides access to content / a collection of pages that can be accessed through hyperlinks / a way of accessing and sharing the information that is held on the internet in webpages; <marks>1 mark</marks>\n\n$$\n\\text{The World Wide Web uses the http protocol. This is only one of the many protocols used by the internet;}\n$$\n\n$$\n\\text{E-mail, File Transfer Protocol (FTP), and instant messaging services are part of the internet but not of the web;}\n$$\n\n<totalMarks>2</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149165,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "17ac5a75-a1ae-4b7c-b227-88ec927c6c9f",
+    "specification": "MediaNest is a news aggregator website that collects articles from various reputable sources and ranks them based on popularity and relevancy.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459252,
+        "content": "Define the term search algorithm.",
+        "markscheme": "- A search algorithm is a set of rules/steps/procedure used to locate/find specific data/information within a data structure <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459253,
+        "content": "Outline two ways that a search algorithm on MediaNest could rank articles based on popularity and relevance.",
+        "markscheme": "- Popularity ranking measures number of shares/interactions an article receives <marks>1 mark</marks>\n\n- Higher ranks assigned to widely shared articles to ensure prominent display of articles with significant engagement <marks>1 mark</marks>\n\n- Relevance ranking analyzes article keywords and topics to match user queries <marks>1 mark</marks>\n\n- Prioritizes articles with high keyword density or matching themes to improve search result quality <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459254,
+        "content": "Explain why MediaNest may face challenges when attempting to keep its index updated as new articles are published throughout the day.",
+        "markscheme": "- Requires constant updates to capture the latest articles, which is resource-intensive <marks>1 mark</marks>\n\n- May lead to delays if the index cannot process high article volumes quickly <marks>1 mark</marks>\n\n- Increases data storage and processing needs as the site continues to grow, impacting efficiency <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 768272,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "251c4b25-8d27-46cb-9ae3-57816bf42635",
+    "specification": "FitLife is a wellness website that offers advice on exercise, nutrition, and mental health. Users can search for articles by entering keywords in a search bar on the website, which relies on a database of indexed articles to provide relevant results.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459249,
+        "content": "Define the term indexing in the context of a search engine.",
+        "markscheme": "- Indexing is the process of organizing data from web pages to facilitate quick and efficient retrieval during searches <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459250,
+        "content": "Describe the role of keywords in improving search results for FitLife articles.",
+        "markscheme": "- Keywords help search engines match user queries with relevant FitLife articles <marks>1 mark</marks>\n\n- Including common wellness terms increases the chance of accurate matches <marks>1 mark</marks>\n\n- Improves user experience by ensuring relevant results appear first, increasing engagement <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459251,
+        "content": "Outline two challenges FitLife may face in maintaining an up-to-date index of articles, given the constant publication of new content.",
+        "markscheme": "- Storage limitations: Continuous indexing requires significant storage resources as new articles are published <marks>1 mark</marks>\n\n- Need for efficient indexing grows with increasing content volume <marks>1 mark</marks>\n\n- Content relevance: Ensuring frequently searched terms are included in new articles while keeping the index current <marks>1 mark</marks>\n\n- Regular updating required to remove outdated content and prioritize current trends <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 770975,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "2b749ed6-187f-454c-94d6-4653e151dbb6",
+    "specification": "A search algorithm is responsible for ranking and retrieving pages based on user searches.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853779,
+        "content": "Outline two factors that a search algorithm might consider when ranking web pages.",
+        "markscheme": "### Method #1\n\n- Backlinks:\n  - Pages linked by popular sites are given higher rankings as they are seen as more credible <marks>1</marks>\n  - Encourages links from reputable sources to improve site ranking <marks>1</marks>\n\n- Content relevance:\n  - Searches for keywords or themes in the page content that match user queries <marks>1</marks>\n  - Analyzes content for information depth and quality <marks>1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853780,
+        "content": "Describe the purpose of a search algorithm.",
+        "markscheme": "- A search algorithm is used to identify and rank relevant web pages in response to a query <marks>1 mark</marks>\n\n- Determines which pages best match the user's search intent based on various ranking factors <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853781,
+        "content": "Explain why certain algorithms, like PageRank, might reduce the visibility of new websites in search results.",
+        "markscheme": "- PageRank algorithm prioritizes established pages with many backlinks, as these pages are deemed more trustworthy <marks>1 mark</marks>\n\n- New websites typically lack backlinks, resulting in lower initial rankings <marks>1 mark</marks>\n\n- This creates a bias that reduces visibility of newer sites, even when their content is relevant <marks>1 mark</marks>\n\n<note>All three points must demonstrate understanding of how the algorithm's design impacts new website visibility</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 764763,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3b92e393-28bf-43a4-9000-9af0c7ad1f7a",
+    "specification": "Here's the formatted question in markdown:\n\nA web application (app) runs on mobile devices such as smartphones and tablets. It allows users to locate their position in real time on a map, as they walk around a city, as well as the surrounding attractions. The app uses icons to represent tourist attractions such as art galleries and museums. When the user clicks on the icon, further details are shown, such as opening times. The app includes some use of client-side scripting.\n\nMany art galleries have websites that can be found by search engines. White hat techniques and practices allow website developers to optimize the search process. It is good practice to maintain the source code of websites up-to-date with actual information.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853881,
+        "content": "Explain why maintaining a clean HTML source code of a website by removing old information optimizes the search process.",
+        "markscheme": "### Explain why maintaining a clean HTML source code of a website by removing old information optimizes the search process.\n\n- Old information is more likely to be retrieved by web crawlers <marks>1 mark</marks>\n- But this requires time to crawl <marks>1 mark</marks>\n- But this interferes with the response time for the current search <marks>1 mark</marks>\n- And it may even be penalized by policies in search engines <marks>1 mark</marks>\n- Without returning currently relevant information <marks>1 mark</marks>\n- Examples of old information are old or broken links/orphan pages/old text masked by comments in the HTML code, and it can be revised from time to time <marks>1 mark</marks>\n- Cleanly written code allows for a more efficient search process <marks>1 mark</marks>\n- Which facilitates correct indexing <marks>1 mark</marks>\n\n<note>Award [2 max] for a generic response.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853882,
+        "content": "State **two** metrics used by search engines.",
+        "markscheme": "### Part 1\n\nExplain why maintaining a clean HTML source code of a website by removing old information optimizes the search process.\n\n- Old information is more likely to be retrieved by web crawlers <marks>1 mark</marks>\n- But this requires time to crawl <marks>1 mark</marks>\n- But this interferes with the response time for the current search <marks>1 mark</marks>\n- And it may even be penalised by policies in search engines <marks>1 mark</marks>\n- Without returning currently relevant information <marks>1 mark</marks>\n- Example of old information are old or broken links/orphan pages/old text masked by comments in the HTML code, and it can be revised from time to time\n- Cleanly written code allows for a more efficient search process\n- Which facilitates correct indexing\n\n<note>Award [2 max] for a generic response.</note>\n\n### Part 2\n\nState **two** metrics used by search engines.\n\n- Number of hits <marks>1 mark</marks>\n- Popularity of linking pages <marks>1 mark</marks>\n- Amount of links to the same page departing from the source page\n- Trustworthiness of the linking domain\n- Relevance of content between source and target page\n- Time to download\n\n<totalMarks>2</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853883,
+        "content": "With reference to the use on mobile devices, outline a feature of this application that may rely on client-side scripting.",
+        "markscheme": "### Feature relying on client-side scripting\n\n- Responsive design/layout for mobile devices <marks>1 mark</marks>\n  - Adjusting the user interface and layout based on the device's screen size and capabilities using client-side JavaScript <marks>1 mark</marks>\n\n- Client-side data caching <marks>1 mark</marks>\n  - Storing frequently accessed data on the client-side to reduce server requests and improve performance <marks>1 mark</marks>\n\n- Form validation <marks>1 mark</marks>\n  - Validating user input in forms before submitting to the server using client-side JavaScript <marks>1 mark</marks>\n\n- Interactive UI elements <marks>1 mark</marks>\n  - Providing interactive UI elements like drop-down menus, sliders, and pop-ups using client-side scripting <marks>1 mark</marks>\n\n<note>Award up to [2 max]</note>\n<note>Award [1] for identifying a feature and [1] for reasonable expansion of the feature up to [2 max]</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853884,
+        "content": "The evolution of the web, architectures, protocols and their uses has led to increasingly sophisticated services that run on peer-2-peer (P2P) architectures.\n\nExplain how a P2P network can provide more reliability than a client-server model.",
+        "markscheme": "### Method #1\n\nIn a peer-to-peer (P2P) network, all machines can interchangeably act as both clients and servers <marks>1 mark</marks>\n\nData and services are replicated across multiple nodes in the network <marks>1 mark</marks>\n\n$$\n\\text{Therefore, if one node becomes unavailable, the service can still be provided by other nodes} \\\\\n\\text{This provides more reliability compared to a client-server model where failure of the server} \\\\ \\text{results in complete service disruption}\n<marks>2 marks</marks>\n$$\n\n<examTip>Clearly explain how the decentralized nature of P2P networks leads to increased reliability by allowing other nodes to take over if one node fails.</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853885,
+        "content": "Outline the functioning of this app. Include specific references to the technology and software involved.",
+        "markscheme": "### Method #1\n\nThe GPS of the device gives its current location (coordinates): <marks>1 mark</marks>\n\nCoordinates sent out through the Internet (with 3G/4G/5G/Wifi/using the specific features of the mobile device OS):\n\nCoordinates are linked to map software (e.g. Googlemaps) to retrieve current's device position and neighbourhood information (using thematic databases): <marks>1 mark</marks>\n\nAnd integrated with further annotations (relative to museums) that can be provided by third-party services; <marks>1 mark</marks>\n$$ \\\\text{OR} $$\nby information incrementally gathered from users;\n$$ \\\\text{OR} $$  \nby further databases (GIS services);\n$$ \\\\text{OR} $$\nby interrogating an (incremental) database accessible from the server where the app has been downloaded from, for its first installation;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162066,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6671b740-38c9-4afd-9b6f-ed52fc43c8ea",
+    "specification": "The web is often categorized into different areas such as the surface web and the deep web.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459206,
+        "content": "Define the terms surface web and deep web.",
+        "markscheme": "- Surface web: The part of the web accessible through standard search engines, often publicly available <marks>1 mark</marks>\n\n- Deep web: Content not indexed by search engines, requiring specific access such as logins <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459207,
+        "content": "Explain why certain websites may not be accessible on the surface web.",
+        "markscheme": "- Restricted due to privacy (e.g., academic databases, personal information) <marks>1 mark</marks>\n\n- Requires authentication/login credentials to access content <marks>1 mark</marks>\n\n- Dynamically generated or temporary pages which are not indexed for broader web access <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459208,
+        "content": "Describe two challenges for search engines when attempting to access deep web content.",
+        "markscheme": "- Search engines cannot access private/secure content without credentials, limiting indexing capabilities <marks>1 mark</marks>\n\n- Web crawlers struggle with dynamically generated pages that disappear after user sessions end <marks>1 mark</marks>\n\n- Advanced crawling technology required to access non-HTML content or large data repositories <marks>1 mark</marks>\n\n- Increased storage and processing needs due to vast amounts of hidden data <marks>1 mark</marks>\n\n<note>Any two valid challenges for full marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 819656,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "76598080-1c05-4389-9276-4b99c25d3f96",
+    "specification": "White hat and black hat SEO practices impact website visibility on search engines.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459240,
+        "content": "Define white hat SEO and black hat SEO.",
+        "markscheme": "- White hat SEO involves ethical techniques to improve search engine ranking <marks>1 mark</marks>\n\n- Black hat SEO uses manipulative or unethical methods for faster ranking <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459241,
+        "content": "Outline one technique used in each type of SEO.",
+        "markscheme": "- White hat: Using relevant keywords strategically without spamming; improves relevance for users and engines <marks>1 mark</marks>\n\n- White hat: Building quality backlinks through genuine partnerships <marks>1 mark</marks>\n\n- Black hat: Keyword stuffing to artificially boost ranking <marks>1 mark</marks>\n\n- Black hat: Using hidden links or text to manipulate rankings <marks>1 mark</marks>\n\n<note>Award marks for any valid technique for each type of SEO</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459242,
+        "content": "Explain one risk of relying on black hat SEO practices.",
+        "markscheme": "- Risk of penalties from search engines, potentially removing pages from results entirely <marks>1 mark</marks>\n\n- Damages reputation as users perceive the site as unreliable <marks>1 mark</marks>\n\n- Reliance on temporary rankings may lead to rapid declines in visibility if detected <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 850559,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "836a48a1-bc6f-4225-9460-8cf0368ac60d",
+    "specification": "A news website is trying to improve its visibility in search engine results.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459215,
+        "content": "Define search engine optimization (SEO).",
+        "markscheme": "- Search engine optimization (SEO) is the practice of improving a website's ranking on search engine results pages <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459216,
+        "content": "Outline two techniques the website could use to improve its search ranking.",
+        "markscheme": "- Keyword optimization:\n  - Using relevant keywords in titles and meta-tags to improve ranking <marks>1 mark</marks>\n  - Aligns content with user search terms <marks>1 mark</marks>\n\n- Backlink building:\n  - Encouraging links from reputable sites to improve credibility and ranking <marks>1 mark</marks>\n  - Strengthens the website's authority in search engines <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459217,
+        "content": "Explain one benefit and one risk associated with focusing heavily on SEO.",
+        "markscheme": "- Benefit: Increased visibility brings more traffic and potential revenue <marks>1 mark</marks>\n\n- Benefit: Higher rankings may enhance the site's reputation as a reliable source <marks>1 mark</marks>\n\n- Risk: Overuse of keywords or backlink spamming can result in penalties from search engines <marks>1 mark</marks>\n\n- Risk: May compromise content quality by prioritizing search engine preferences over user needs <marks>1 mark</marks>\n\n<note>Award up to 2 marks for benefits and up to 2 marks for risks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 756838,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "85557938-16b9-49d7-b921-f085764ac6be",
+    "specification": "Crawling, indexing, and searching are three key processes in a search engine.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459218,
+        "content": "Outline the purpose of each process: crawling, indexing, and searching.",
+        "markscheme": "- Crawling:\n  - Collects information from web pages to identify content and link structures <marks>1 mark</marks>\n  - Allows discovery of new or updated pages <marks>1 mark</marks>\n\n- Indexing:\n  - Organizes crawled data in a way that enables efficient retrieval for future searches <marks>1 mark</marks>\n  - Helps search engines store relevant keywords and metadata for quick access <marks>1 mark</marks>\n\n- Searching:\n  - Matches user queries to indexed content to retrieve relevant results <marks>1 mark</marks>\n  - Ranks pages based on relevance to ensure the best results appear first <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459219,
+        "content": "Explain one reason why it is important for a search engine to keep its index updated.",
+        "markscheme": "- Keeping the index updated ensures users receive the latest information <marks>1 mark</marks>\n\n- Improves search relevance by removing outdated pages <marks>1 mark</marks>\n\n- Ensures newly published pages are discoverable and can contribute fresh content <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 853176,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "908c2ecf-f858-49f4-846b-42b4ad392517",
+    "specification": "A non-profit organization, *GreenAid*, which operates in a less economically developed country (LEDC), uses old computers that have been donated to them. The organization relies on WiFi and satellite-based transmission for access to the Internet.\n\n*GreenAid* is considering using a cloud-based service provided by a large IT company based in one of the more economically developed countries (MEDC).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853806,
+        "content": "Outline **one** technical challenge that _GreenAid_ may encounter in setting up its own website with the technologies that it has available.",
+        "markscheme": "_Award up to **\\[2 max\\]**_.  \n_Award **\\[1\\]** for describing the challenge resulting from some limitation and **\\[1\\]** expansion, possibly with example up to **\\[2 max\\]**_.  \nOld computers impose memory and processing constraints;  \nIt is likely that they cannot make sophisticated web pages;  \nFor example, they may need to reduce the number of interactions/transmissions;  \nBy deciding not to have dynamic web pages;  \nTo the purpose of not generating loss of processing power on their side;\n\nThe software might not be up-to-date/the OS is old;  \nThis poses a threat for viruses or deliberate attacks (attack the weakest nodes);  \nTo the point that not even the charities will link to their website, rather just listing the name of the association;  \nTo limit the risk of propagating malware;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853807,
+        "content": "Explain how the use of cloud-based services may help _GreenAid_ to overcome the limitations of the available technologies.",
+        "markscheme": "_Award up to **\\[4 max\\]**_.  \n_Award **\\[1\\]** for each reason how the use of cloud-based services may help GreenAid to overcome the limitations of the available technologies up to **\\[4 max\\]**_.  \nThey can host the website on the cloud;  \nEnabling a sophisticated site to be created / bypassing their own limitations;  \nThe cloud could store all of their data;  \nAs they will have limited storage on their own equipment;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853808,
+        "content": "_GreenAid_ wishes to improve its ranking in the major search engines.  \n  \nDiscuss whether _GreenAid_ should use black hat search engine optimization techniques in order to improve its ranking.",
+        "markscheme": "_Award up to **\\[5 max\\]**_.  \n_Award **\\[1\\]** for identifying an advantage of using black hat techniques and an additional **\\[1\\]** for each development of that advantage up to **\\[2 max\\]**._  \n_Award \\[1\\] for identifying a disadvantage of using black hat techniques and an additional **\\[1\\]** for each development of that disadvantage up to **\\[2 max\\]**._\n\n_Award **\\[1\\]** for a valid conclusion._\n\n**Advantages**:  \nThe use of black hat techniques + an example (e.g. hidden links, or reciprocal links, keyword stuffing, hidden content, content theft, etc.);  \nMay temporarily improve its ranking;\n\n**Disadvantages**:  \nHowever, this is unethical;  \nThis may not sit well with its image as a charity;\n\n**Conclusion**:  \nSearch engines will eventually discover that these techniques are being used;  \nThis may lead to the site being banned;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853809,
+        "content": "Describe **two** problems this may cause for an organizsation such as _GreenAid_.",
+        "markscheme": "_Award up to **\\[4 max\\]**_.  \n_Award **\\[1\\]** for identifying how the use of cloud-based services may cause problems and **\\[1\\]** for an expansion / development up to **\\[2 max\\]**_.  \n_Mark as **\\[2\\]** and **\\[2\\]**_.  \nThe costs are likely to be high;  \nAnd _GreenAid_ is clearly a company with limited funds;\n\nThe cloud company will be bound by rules and regulations in the country in which it is registered;  \nThese may cause conflicts with regard to the type of information that _GreenAid_ deals with;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149171,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9b14c52e-46a6-472c-a417-b348720121ff",
+    "specification": "Sestra.com is a website maintained by a company who sell items made by local craftspeople.\n\nThe website is compatible with different screen sizes and formats ranging from desktop computers to mobile smartphones. All the site’s pages contain the following code fragment:\n\n`<link rel = 'stylesheet' href = '../css/default.css'>`\n\nVisitors to the site can search categories of products (for example “Toys”, “Bags”, “Dresses” etc.) selected from a drop-down menu. The menu is populated from the records stored in the `CATEGORY`table of the site’s database.\n\nParts of the code of the file `search.php`is shown below:\n\n// Other code present here  \n<?php  \n  $categoryquerytext = 'SELECT 'category\\_id', 'category\\_name' FROM  \n  'CATEGORY' ORDER BY 'category\\_name'';  \n  $categoryqueryresult = mysqli\\_query($con, $categoryquerytext);  \n?>  \n// Other code present here  \n<form action = 'showresults.php' method = 'post'>  \n  <select name = 'category'>  \n  <?php  \n    while($row = mysqli\\_fetch\\_array($categoryqueryresult))  \n    {  \n      echo '<option value = ''. $row\\['category\\_id'\\]. ''>'.  \n      $row\\['category\\_name'\\]. '</option>';  \n    }  \n  ?>  \n  </select>  \n  <button type = 'submit'>Search</button>  \n</form>  \n  \n// Other code present here\n\nThe owners of the company have noticed that Sestra.com does not appear very prominently in search engine results.\n\nThe Sestra.com site includes:\n\n*   images of each product\n*   pdf documents giving background information about the craftspeople who produced the products.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 26275,
+        "content": "Identify **two** ways that a cascading style sheet (CSS) can be used to ensure web pages are compatible with different screen sizes and formats.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \nChange/re-flow the layout of the page to suit different screen sizes/formats;  \nadjust font sizes;  \nadjust image sizes;  \nprovide alternative menus / link options;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26276,
+        "content": "Explain the processing this code enables on the server before`search.php` is sent to the client.",
+        "markscheme": "_Award **\\[3 max\\]**_.  \nThe code:\n\n*   uses SQL to query the `CATEGORY`table in a database, selecting all pairs of`<category_id, category_name>`ordered by category\\_name;\n*   stores the results of the query in a variable / array `$categoryqueryresult`;\n*   prepares HTML for a drop-down menu which consists of a list of option tags derived from iterating through each pair in $categoryqueryresult;\n*   sets the `“value”`attribute of each menu item to `category_id`;\n*   sets the `“text”`attribute of each menu item to `category_name`.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26277,
+        "content": "Describe **two** ways in which the site developers could use white hat optimization to improve the site’s search engine ranking.",
+        "markscheme": "_Award **\\[4 max\\]**_.  \n_Mark as **\\[2\\]** and **\\[2\\]**_.\n\nInclude authoritative / high quality website content;  \nTo attract other reputable sites to link to it / promote it in the search engine ranking;\n\nUse appropriate use meta tags (e.g. keywords/descriptions);  \nTo provide clear data for web-crawlers/robots to use when categorising the page;\n\nSeparate content from formatting (e.g. use of CSS etc.);  \nTo allow search engines to index the content of the site more effectively;\n\nUse site maps / site diagrams;  \nTo aid indexing by web-crawlers/robots;\n\nInclude a robots.txt file in the page header;  \nTo give instructions to web-crawlers/robots as to how to index and describe the various pages on the site;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26278,
+        "content": "Distinguish between lossy and lossless compression.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \n**Lossy compression**  \nReduces the file-size by removing some of the data in the file;  \nOnce removed, the data cannot be recovered;  \nThis generally results in a loss of quality (e.g. picture resolution, audio frequency range);  \nFiles compressed using lossy compression are used in their compressed form (e.g. images, video, audio);\n\n**Lossless compression**  \nReduces file size by looking for repeated patterns of data / redundant data and replacing those with a single shorter 'token';  \nThe tokens are associated with the data they represent by using a dictionary added to the file;  \nFlies must be decompressed before they can be used;  \nDecompression software reads the dictionary and replaces all the tokens with the original data They represent;  \nFiles do not lose any of the data they contain when compressed / decompressed;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26279,
+        "content": "Explain why the developers at Sestra.com would use lossless compression for the pdf documents.",
+        "markscheme": "_Award **\\[3 max\\]**_.  \nLossless compression reduces file size while preserving all the data;  \nOnce decompressed, the pdf document will contain all the data in the original document;  \nSome pdf software allows for the automatic lossless compression of the document / the developers would not have to apply compression retrospectively;  \nIt would be hard for a lossy compression algorithm to distinguish between data that can be removed (e.g. reducing the resolution of the images) and data that is necessary for the pdf documents to make sense (e.g. parts of the text);  \nUsing lossy compression may result in an unusable/unreadable document;  \n_Accept answers that focus on why lossy compression would be unsuitable for the pdf files_.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157111,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "acadc24b-3c35-4afe-af42-b520b8894446",
+    "specification": "A museum has an online catalogue of its pieces. No new pieces have been acquired over the past 20 years, and the museum has already been at risk of closure for lack of funding. Its website consists only of static web pages.\n\nIt is suggested that the museum’s static web pages may be contributing to the museum’s lack of success.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853877,
+        "content": "Identify **three** differences between a static web page and dynamic web page.",
+        "markscheme": "### Differences between static and dynamic web pages\n\n- Dynamic web pages allow user interaction, while static web pages do not. <marks>1 mark",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853878,
+        "content": "It is also suggested that the museum’s basic catalogue be revised and upgraded with all of the museum’s pieces being catalogued using meta-tags.\n\nSuggest how the use of meta-tags can be relevant for search engine optimization.",
+        "markscheme": "### Method #1\n\n- Use of correct keywords allows the search engine to search and find those terms <marks>1 mark</marks>\n- Title tags / keywords associated to the title of the page <marks>1 mark</marks>\n- A description with tags may induce more visitors to visit the page <marks>1 mark</marks>\n- Other keywords that appropriately refer to the content of the web <marks>1 mark</marks>\n<note>Even irrelevant keywords or hidden content however keyword stuffing might actually be punished by more recent algorithms for ranking</note>\n\n### Method #2\n\n- Meta attributes for robots (such as follow/nofollow, index/noindex) that give indication about whether or not to index the page <marks>1 mark</marks>\n- Meta language descriptors (for example to recognize in some language rather than English) to appropriately index content based on the dictionary of that language <marks>1 mark</marks>\n- This is related to indexing, because web crawlers visit pages and inspect their content based on the terms that they have to search <marks>1 mark</marks>\n- The ranking algorithms give value to the pages once that they are indexed, based on parameters that depend also on the ease of retrieving the pages/number of authoritative in-links/number of hits (or visitors) <marks>1 mark</marks>\n- The Search Engine can be optimized so that the best use of meta-tags can be made with the objective of indexing and ultimately ranking <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853879,
+        "content": "Suggest **two** services, and the benefits that they would provide, if the museum were to redesign its website to be dynamic.",
+        "markscheme": "### Service #1\n\nBook/pre-pay online for tickets <marks>1 mark</marks>\n\nBenefit: More convenient for visitors (avoids closures/queues etc.) <marks>1 mark</marks>\n\n### Service #2\n\nAdd a virtual tour of the museum online <marks>1 mark</marks>\n\nBenefit: Increases the visibility of the museum / It becomes better known <marks>1 mark</marks>\n\nOther possible services and benefits:\n\n- Add an audio-guide for smartphone to be downloaded from the portal <marks>1 mark</marks>\nBenefit: So that users are already equipped before they visit <marks>1 mark</marks>\n\n- (Targeted) pop up adverts/links <marks>1 mark</marks>  \nBenefit: Can increase revenue to the museum <marks>1 mark</marks>\n\n<note>Award [1] for identifying a service and [1] for stating a benefit, for two services up to [4 max]</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853880,
+        "content": "Explain how the provision of services on the museum’s website can increase its rankings in search engines.",
+        "markscheme": "### Method #1\n\n- More services online provides more ways for the museum to be linked from/to other external organizations/institutions (e.g. bank/tourist office) <marks>1 mark</marks>\n\n- The two combined would generate more traffic and more authoritative in-links <marks>1 mark</marks>\n\n$$\n\\text{This increases the possibility for the site to be found in a variety of ways when searched}\n$$\n\n<marks>1 mark</marks>\n\n- And this increases the website's ranking <marks>1 mark</marks>\n\n### Method #2\n\n- More possibility for the users to interact will make the website more popular <marks>1 mark</marks>\n\n$$\n\\text{This increases the possibility for the site to be found in a variety of ways when searched}\n$$\n\n<marks>1 mark</marks>\n\n- And this increases the website's ranking <marks>1 mark</marks>\n\n<note>Award up to <marks>4 max</marks></note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149336,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b341c5eb-66a1-4d5a-9612-c9b41403792d",
+    "specification": "CraftWorld is an online directory that helps users find local artisans and handcrafted products. The site’s developers use parallel web crawling to collect information on craftspeople’s websites across different regions.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459258,
+        "content": "Define the term parallel web crawling.",
+        "markscheme": "- Parallel web crawling is a process where multiple web crawlers operate simultaneously to gather data <marks>1 mark</marks>\n\n- Allows faster indexing of content across a large number of sites <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459259,
+        "content": "Describe one advantage and one limitation of using parallel web crawling for CraftWorld’s directory.",
+        "markscheme": "- Advantage: Increases efficiency by processing data from numerous sources simultaneously <marks>1 mark</marks>\n\n- Enables timely and comprehensive data collection for CraftWorld's directory <marks>1 mark</marks>\n\n- Limitation: Demands high computing power, increasing costs for CraftWorld <marks>1 mark</marks>\n\n- Potential for duplicate entries if crawlers overlap in coverage, complicating data processing <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459260,
+        "content": "Explain two challenges that CraftWorld’s developers might face when indexing information collected from multiple web crawlers.",
+        "markscheme": "- Data duplication: Multiple crawlers may collect identical content, resulting in redundant data <marks>1 mark</marks>\n\n- Additional processing required to filter duplicates for a clean index <marks>1 mark</marks>\n\n- Content consistency: Variation in data quality from different sources complicates standardization <marks>1 mark</marks>\n\n- Additional checks required to maintain consistent information across indexed pages <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 823146,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b6c60d67-d4de-4f58-8bcc-9550da17f897",
+    "specification": "```xml\n<collection>\n  <dvd>\n    <title>The Hobbit</title>\n    <genre>Fantasy</genre>\n  </dvd>\n  <dvd>\n    <title>Sleepless in Seattle</title>\n    <genre>Romance</genre>\n  </dvd>\n  <!--more DVDs entered here-->\n</collection>\n```",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999290,
+        "content": "Outline the meaning of this property in the context of XML code.",
+        "markscheme": "### Outline the meaning of this property in the context of XML code.\n\n- Allows users to add to HTML's tag set $\\;$ <marks>1 mark</marks>\n- By using tags (tag names) of their own choice $\\;$ <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999291,
+        "content": "Describe one benefit of storing HTML formatting information in a CSS file.",
+        "markscheme": "Award up to [2 max].\n\nSaves time (for the web designer) as there is no need to add/change formatting to each HTML document;\nBecause the same CSS file can be applied to many HTML documents;\nBecause any change in the CSS file can be applied across many documents;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999292,
+        "content": "Describe how these two protocols work together when sending data over the internet.",
+        "markscheme": "### Method #1\n\nThe TCP protocol causes data from the application (browser) to be divided up into packets; <marks>1 mark</marks>\n\nThe IP protocol takes these packets and adds a header to them; <marks>1 mark</marks>\nThis includes routing information; <marks>1 mark</marks>\n\n<note>Etc.</note> <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999293,
+        "content": "Explain how client-side scripting might be used on this login page before the page is sent to the web server of the shopping site. You should make reference to any software used.",
+        "markscheme": "JavaScript;\n\nCould be used to validate the input data; eg checking for the @ sign in the email address;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999294,
+        "content": "Outline the benefit of using client-side scripting for the shopping site.",
+        "markscheme": "### Method #1\n\n<marks>1 mark</marks>\nLess processing is required at the server-side;\n\n<marks>1 mark</marks>\nSo it can handle more requests at the same time / use a less powerful server;\n\n<totalMarks>2</totalMarks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999295,
+        "content": "Explain how the use of scripts allows the user to change their profile photograph without reloading the complete page.",
+        "markscheme": "### Method #1\n\nA scripting language is present on the (user's) web page; <marks>1 mark</marks>\nThis sends the request from the user to the web server; <marks>1 mark</marks>\nWhere using SQL (to link to the database); <marks>1 mark</marks>\nThe user's photograph is retrieved;\nAnd returned to the specific section of the web page / And only the photo is reloaded; <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1324747,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "bf4d7bee-3fb0-4573-bb7f-4e0ae120f20d",
+    "specification": "Search engines are designed to help users find relevant information from millions of web pages.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853816,
+        "content": "Define the term search engine.",
+        "markscheme": "- A search engine is an online tool that finds specific information on the web by indexing and retrieving relevant content based on user queries <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853817,
+        "content": "Outline two ways search engines provide relevant search results to users.",
+        "markscheme": "### Method #1\n\n- Keyword matching:\n  - Matches user search terms with indexed web pages to find relevant results <marks>1 mark</marks>\n  - Uses keywords in the title, meta-tags, and content <marks>1 mark</marks>\n\n### Method #2\n\n- Ranking algorithms:\n  - Uses algorithms to assess page relevance based on factors like popularity, page structure, or recent updates <marks>1 mark</marks>\n  - Higher-ranked pages appear at the top of results, improving relevance <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853818,
+        "content": "Explain how search engine algorithms prioritize search results to improve the user experience.",
+        "markscheme": "- PageRank and similar algorithms assign importance to pages based on quantity and quality of backlinks, improving content quality in search results <marks>1 mark</marks>\n\n- Filtering mechanisms remove low-relevance and low-quality pages to enhance result accuracy <marks>1 mark</marks>\n\n- Regular ranking updates prioritize new and reliable sources over outdated content <marks>1 mark</marks>\n\n- Personalization of search results based on user history and behavior to improve relevancy <marks>1 mark</marks>\n\n<note>Award marks for any reasonable explanation of how search algorithms improve user experience</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828680,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "c27958d4-3403-4440-abd9-7f1952408a7f",
+    "specification": "DigitalWorld is an online marketplace that allows artists to sell their digital art. The website uses web crawlers to gather data on trending keywords related to art styles and themes to help artists optimize their profiles for search engines.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459243,
+        "content": "Define the term web crawler.",
+        "markscheme": "- A web crawler is a program that systematically browses the web to gather and index data for search engines <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459244,
+        "content": "Explain how a web crawler on DigitalWorld’s site can help artists improve their visibility in search results.",
+        "markscheme": "- Web crawler collects data on popular keywords related to art styles and themes <marks>1 mark</marks>\n\n- Indexes relevant keywords and trends, allowing artists to align their profiles with popular search terms <marks>1 mark</marks>\n\n- Helps display the most relevant artist profiles and artwork in search results, increasing visibility and engagement <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459245,
+        "content": "Outline two white hat SEO techniques that artists on DigitalWorld could use to enhance their profile visibility.",
+        "markscheme": "- Use relevant keywords in profiles <marks>1 mark</marks>\n  - Include keywords related to trending art styles and techniques\n\n- Keywords help align with search trends and reach target audience <marks>1 mark</marks>\n\n- Create quality backlinks <marks>1 mark</marks>\n  - Link to reputable art blogs and galleries \n\n- Quality backlinks improve search ranking <marks>1 mark</marks>\n  - Search engines rank pages higher when linked by trusted sources\n\n<note>Award marks for any two valid white hat SEO techniques with clear explanations</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 865204,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "c3883856-8151-4f8c-83ab-64229ae05d6c",
+    "specification": "FilmFinder is a movie review site that enables users to search for movie reviews by entering keywords, genres, or movie titles. The FilmFinder site has recently noticed that older reviews are rarely visited compared to newer ones, despite the high quality of the older content.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459246,
+        "content": "Describe one factor that might affect the ranking of older reviews on search engines.",
+        "markscheme": "- Older reviews may lack recent backlinks or updates, affecting search rankings <marks>1 mark</marks>\n\n- Search engines often prioritize fresh or frequently updated content, which may make older pages less visible <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459247,
+        "content": "Explain how FilmFinder could use meta-tags to improve the visibility of its older movie reviews.",
+        "markscheme": "- Use meta-tags with relevant keywords (e.g., movie title, genre, actors, director) to improve searchability by aligning content with user search terms <marks>1 mark</marks>\n\n- Add meta-description tags for each older review to provide context and help both users and search engines understand the content's relevance <marks>1 mark</marks>\n\n- Meta-descriptions enable search engines to display meaningful summaries in search results, increasing likelihood of user clicks <marks>1 mark</marks>\n\n<examTip>Include specific examples of meta-tags when explaining their use to demonstrate clear understanding</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459248,
+        "content": "Outline two ways in which FilmFinder could optimize its older reviews for search engines using white hat SEO techniques.",
+        "markscheme": "### Method #1: Updating Content\n\n- Add recent insights or related links to old reviews to make them appear current to search engines <marks>1 mark</marks>\n\n- Frequent updates signal relevance to search engines, boosting visibility <marks>1 mark</marks>\n\n### Method #2: Internal Linking\n\n- Link older reviews to newer posts or related content on FilmFinder to improve their discoverability <marks>1 mark</marks>\n\n- Increases time users spend on the site, boosting SEO rankings for both old and new pages <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 865427,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d01dce2f-4747-41ff-8a3e-54e5e6f01152",
+    "specification": "The IB Coordinator of AB World Academy introduces the Extended Essay to the Grade 11 students in January by researching the difference between primary and secondary data on the internet.\n\nSome of the students used the Google search engine (Google.com) and others used the Ask search engine (Ask.com). These search engines gave results.\n\nGoogle uses the PageRank algorithm and Ask uses the HITS algorithm.\n\nThe IB coordinator uploaded the assignments onto a cloud-based Learning Management Platform.\n\nAs part of their research, students downloaded images from the internet. Most of the downloaded JPG images were compressed using lossy compression.\n\n[Note: This question was already properly formatted with appropriate spacing between paragraphs and did not contain any mathematical expressions requiring LaTeX formatting. No changes were necessary.]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853797,
+        "content": "Evaluate the advantages and disadvantages for students of using compressed images in their IB Coursework.",
+        "markscheme": "### Advantages of using compression <marks>2 max</marks>\n\n- Allows for more rapid upload/download as the compressed file is smaller than the original: $$\\text{Compressed file size} < \\text{Original file size}$$\n\n- Scrolling through the coursework may be quicker\n\n### Disadvantages of using compression <marks>2 max</marks>\n\n- This may mean that the overall quality of the work is reduced\n- This may be an issue when printing the work / or the quality of the image is a key contributor to the overall quality of the work\n\n<note>Overall comment <marks>1 max</marks></note>\nThe impact of using compression may be dependent on the context in which the work is compressed\n\n<totalMarks>4</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853798,
+        "content": "State the alternative type of compression to lossy.",
+        "markscheme": "### Method #1\n\n<marks>1 mark</marks>\nLossless (Compression)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853799,
+        "content": "A PNG image uses open standards.\n\nDistinguish between interoperability and open standards.",
+        "markscheme": "### Interoperability and Open Standards\n\nInteroperability means a computer program can communicate and exchange information across a range of platforms; <marks>1 mark</marks>\n\nOpen standards are publically and free standards that enable interoperability; <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853800,
+        "content": "Define the term _search engine_.",
+        "markscheme": "### Define the term _search engine_\n\nA search engine is $${latex}\n\\text{software that interrogates a database of web pages}\n$$\n<marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853801,
+        "content": "Describe the difference between cloud computing and local client-server architecture.",
+        "markscheme": "### Local client-server architecture\n- The server is the central communicator between clients (e.g. email/chat server)/allows different clients to access and manipulate data; <marks>1 mark</marks>\n\n### Cloud computing\n- Cloud computing puts the focus on sharing computing resources over the internet; <marks>1 mark</marks>\n\n### Differences between the two\n- Cloud computing is often offered as a service to individuals and companies whereas local client server architecture is based at an organizational level;\n- Cloud computing can scale up or down depending on current demands more easily than local client server networks;\n- Client / server networks are more secure than the cloud as the data transmission is carried out locally;\n- Client / server networks have lower levels of latency than the cloud as the data transmission is carried out locally; <marks>1 mark</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853802,
+        "content": "Distinguish between the principles of these two algorithms.",
+        "markscheme": "### Method #1\n\nAdvantages of using compression <marks>2 max</marks>\n- Allows for more rapid upload/download as the compressed file is smaller than the original: $$\\\text{Advantage}$$\n- Scrolling through the coursework may be quicker: $$\\\text{Advantage}$$\n\nDisadvantages of using compression <marks>2 max</marks>\n- This may mean that the overall quality of the work is reduced: $$\\\text{Disadvantage}$$\n- This may be an issue when printing the work / or the quality of the image is a key contributor to the overall quality of the work: $$\\\text{Disadvantage}$$\n\nOverall comment <marks>1 max</marks>\n- The impact of using compression may be dependent on the context in which the work is compressed.\n\n<marks>1 max</marks>\nLossless (Compression)\n\nInteroperability means a computer program can communicate and exchange information across a range of platforms.\nOpen standards are publically and free standards that enable interoperability. <marks>2 max</marks>\n\n<marks>1 max</marks>\nSoftware that interrogates a database of web pages.\n\nLocal client-server architecture <marks>1 max</marks>\n- The server is the central communicator between clients (e.g. email/chat server)/allows different clients to access and manipulate data.\n\nCloud computing <marks>1 max</marks>\n- Cloud computing puts the focus on sharing computing resources over the internet.\n\nDifferences between the two <marks>1 max</marks>\n- Cloud computing is often offered as a service to individuals and companies whereas local client server architecture is based at an organizational level.\n- Cloud computing can scale up or down depending on current demands more easily than local client server networks.\n- Client / server networks are more secure than the cloud as the data transmission is carried out locally.\n- Client / server networks have lower levels of latency than the cloud as the data transmission is carried out locally.\n\nPageRank algorithm <marks>2 max</marks>\n- PageRank works by counting the number and quality of in links of a page to determine a rough estimate of how important the website is.\n- The assumption is that more important websites are likely to receive more links from other websites.\n- Pages are given a score (rank) / counts links per pages.\n\nHITS algorithm <marks>2 max</marks>\n- Based on authorities and hubs.\n- Authorities: A page is called an authority, if it contains valuable information and if it is truly relevant for the search query. It is assumed that such a page has a high number of in-links.\n- Hubs: These are pages that are relevant for finding authorities. They contain useful links towards them. It is therefore assumed that these pages have a high number of out-links.\n\n<marks>4 max</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179222,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ee403699-3d82-467c-9a59-829c414ea0b1",
+    "specification": "Search engines must crawl and index an ever-expanding web of content.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459220,
+        "content": "Describe one advantage and one limitation of using parallel web crawling.",
+        "markscheme": "- Advantage:\n  - Increases speed and efficiency by processing multiple pages simultaneously <marks>1 mark</marks>\n  - Enables search engines to manage large volumes of content quickly <marks>1 mark</marks>\n\n- Limitation:\n  - Requires higher computational resources, increasing costs <marks>1 mark</marks>\n  - Potential for duplicate indexing if crawlers lack coordination, leading to inefficiency <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459221,
+        "content": "Explain how a search engine may handle duplicate pages during the crawling process.",
+        "markscheme": "- Duplicate pages detected by comparing page content during crawling <marks>1 mark</marks>\n\n- Duplicate entries can be consolidated or removed to avoid redundant storage <marks>1 mark</marks>\n\n- Improves index quality by reducing unnecessary repetitions, enhancing search accuracy <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 809884,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "feaadbc4-5cae-4eb0-bb91-7d99da104a8b",
+    "specification": "Meta-tags are often used to improve a website’s visibility in search engines.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459222,
+        "content": "Define the term meta-tag.",
+        "markscheme": "- Meta-tag is an HTML tag that provides metadata about a web page, such as keywords or descriptions, for search engines <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459223,
+        "content": "Describe how meta-tags influence a search engine’s ability to rank a website.",
+        "markscheme": "- Meta-tags help search engines categorize and rank the page content more accurately <marks>1 mark</marks>\n\n- May improve visibility for specific keywords in user queries <marks>1 mark</marks>\n\n- Enhances search engine indexing by describing page topics and relevance <marks>1 mark</marks>\n\n<note>Accept other valid technical points related to meta-tags and SEO</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459224,
+        "content": "Explain one benefit and one limitation of using meta-tags to improve search ranking.",
+        "markscheme": "- Benefit: Improves SEO by providing structured information for search engines <marks>1 mark</marks>\n\n- Benefit: Enhances user experience by providing relevant previews in search results <marks>1 mark</marks>\n\n- Limitation: Limited impact if overused or outdated, potentially decreasing page ranking <marks>1 mark</marks>\n\n- Limitation: May result in search penalties for inaccurate or misleading meta-tags <marks>1 mark</marks>\n\n<note>Award marks for either benefit and either limitation. Maximum 2 marks for benefits and 2 marks for limitations</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 876914,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

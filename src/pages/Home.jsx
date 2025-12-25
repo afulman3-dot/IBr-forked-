@@ -9,7 +9,7 @@ export default function Home() {
     <div className="p-8 max-w-6xl mx-auto">
       <PageHeader />
       
-      <h1 className="mb-8 text-neutral-100 text-4xl font-medium tracking-tight">All Subjects</h1>
+      <h1 className="mb-8 text-neutral-100 text-4xl font-medium tracking-tight">All Subject Notes</h1>
       
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {subjects.map((subjectItem) => {

@@ -1,0 +1,2821 @@
+[
+  {
+    "id": "70918a57-8e52-4ea8-bdcf-495996e8f616",
+    "specification": "The functions $f$ and $g$ are defined for $x \\in R$ by $f(x)=2 x+3$ and $g(x)=-x+k$, where $k \\in R$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1000464,
+        "content": "Find the range of $f$.",
+        "markscheme": "- recognizing $f(x)=2 x+3$ is a linear function with no restrictions <marks> M1 </marks>\n- range is $y \\in R$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000465,
+        "content": "Given that $(g \\circ f)(x) \\leq 0$ for all $x \\in R$, determine the set of possible values for $k$.",
+        "markscheme": "**METHOD 1**\n\n- forming composite function $(g \\circ f)(x)=g(f(x))=g(2 x+3)=-(2 x+3)+k$ \n- simplifying to $(g \\circ f)(x)=-2 x-3+k$ <marks> A1 </marks>\n- recognizing the composite is a linear function and solving inequality $-2 x-$ $3+k \\leq 0$ for all $x$\ne.g. maximum value of $-2 x-3+k$ occurs when $-2 x=0$, so at $x=0$, value is $-3+k$ <marks> M1 </marks>\n- $-3+k \\leq 0$, so $k \\leq 3$ <marks> A1 </marks>\n\n**METHOD 2**\n\n- recognizing $g(f(x)) \\leq 0$ implies $g(y) \\leq 0$ for all $y$ in the range of $f$ <marks> M1 </marks>\n- since range of $f$ is all real numbers, evaluate $g(y)=-y+k \\leq 0$ <marks> A1 </marks>\ne.g. $-y+k \\leq 0$, so $k \\leq y$\n- since $y$ can be any real number, maximum $k \\leq y$ holds for all $y$ when $k \\leq$ minimum of $y$, but since $y$ is unbounded, test at boundary or simplify \n- $k \\leq 3$ (from testing or solving at specific points, e.g., $f(0)=3, g(3)=$ $-3+k \\leq 0) \\quad$ <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326532,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "bd463e55-d669-46f2-96f8-820b311ce3d4",
+    "specification": "Let $f(x)=3 x-1$ and $g(x)=\\sqrt{x}$, for $x \\geq 0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1022530,
+        "content": "Find $(g \\circ f)(x)$.",
+        "markscheme": "- attempt to form composite function (in any order)\ne.g. $g(f(x)), g(3 x-1)$ <marks> M1 </marks>\n- $(g \\circ f)(x)=\\sqrt{3 x-1}$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1022531,
+        "content": "Solve the equation $(g \\circ f)(x)=x$.",
+        "markscheme": "- valid approach to solve equation\ne.g. $\\sqrt{3 x-1}=x, 3 x-1=x^{2}, x^{2}-3 x+1=0$ <marks> M1 </marks>\n- solving quadratic: $x=\\frac{3 \\pm \\sqrt{9-4 \\cdot 1 \\cdot 1}}{2 \\cdot 1}=\\frac{3 \\pm \\sqrt{5}}{2}$\n- $x=\\frac{3+\\sqrt{5}}{2}$ and $x=\\frac{3-\\sqrt{5}}{2}$ <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1022532,
+        "content": "Given that $f(a)=g^{-1}(a)$, find the value of $a$.",
+        "markscheme": "**METHOD 1** - (using properties of functions)\n- recognizing inverse relationship\ne.g. $f(a)=g^{-1}(a), g(f(a))=a$ <marks> M1 </marks>\n- equating $f(a)=3 a-1$ to $g^{-1}(a)=a^{2}$\ne.g. $3 a-1=a^{2}, a^{2}-3 a+1=0$ <marks> M1 </marks>\n- solving quadratic: $a=\\frac{3 \\pm \\sqrt{5}}{2}, a=\\frac{3+\\sqrt{5}}{2}($ since $a \\geq 0)$ <marks> A1 </marks>\n\n**METHOD 2** - (finding inverse)\n- interchanging $x$ and $y$ to find inverse of $g$\ne.g. $y=\\sqrt{x}, x=\\sqrt{y}, g^{-1}(x)=x^{2}$ <marks> M1 </marks>\n- equating $f(a)=g^{-1}(a)$ \ne.g. $3 a-1=a^{2}$, solve $a^{2}-3 a+1=0$ <marks> M1 </marks>\n- $a=\\frac{3+\\sqrt{5}}{2}$ <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1408407,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "4889ee2d-be36-4994-ad04-f0d6ce2a2dbc",
+    "specification": "Let $f(x)=2x-3$ and $g(x)=x^2$, for $x \\in \\mathbb{R}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087453,
+        "content": "Find $(f \\circ g)(x)$.",
+        "markscheme": "- Attempt to form composite function (in any order): e.g. $f(g(x))$, $f(x^2)$ <marks>M1</marks>\n- State the correct function: $(f \\circ g)(x)=2(x^2)-3=2x^2-3$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087454,
+        "content": "Solve the equation $(f \\circ g)(x)=x$.",
+        "markscheme": "- Valid approach to set up equation: e.g. $2x^2-3=x$ or $2x^2-x-3=0$ <marks>M1</marks>\n- Correct values for $x$: $x=1.5, -1$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087455,
+        "content": "Given that $f^{-1}(b)=g(b)$, find the values of $b$.",
+        "markscheme": "**METHOD 1** (using properties of functions)\n- Recognize inverse relationship: e.g. $f^{-1}(b)=g(b) \\implies f(g(b))=b$ <marks>M1</marks>\n- Equate composite function to $b$: $2b^2-3=b$ or $2b^2-b-3=0$ <marks>A1</marks>\n- Calculate correct values for $b$: $b=1.5, -1$ <marks>A1</marks>\n\n**METHOD 2** (finding inverse)\n- Find inverse function: e.g. $y=2x-3 \\implies x=2y-3 \\implies f^{-1}(x)=\\frac{x+3}{2}$ <marks>M1</marks>\n- Equate inverse to $g(b)$: $\\frac{b+3}{2}=b^2$ or $b+3=2b^2$ <marks>A1</marks>\n- Calculate correct values for $b$: $b=1.5, -1$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469516,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5e4822aa-7dd1-4d88-9b03-5d143accbe05",
+    "specification": "Let $h(x) = \\frac{1}{x^2}$ and $k(x) = \\ln(x)$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067688,
+        "content": "Find the composite function $(h \\circ k)(x)$.",
+        "markscheme": "- Substitute $k(x)$ into $h(x)$: $(h \\circ k)(x) = h(\\ln(x))$\n- $(h \\circ k)(x) = \\frac{1}{(\\ln(x))^2}$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067689,
+        "content": "Determine the domain of the composite function $(h \\circ k)(x)$ with range $y\\in\\mathbb{R}, y\\neq\\frac{1}{4}$.",
+        "markscheme": "- Identify that $(\\ln(x))^2 \\neq 0 \\implies x \\neq 1$ <marks>M1</marks>\n- Attempt to identify for what $x$ is $\\frac{1}{(\\ln(x))^2} = \\frac{1}{4}$ <marks>M1</marks>\n- $(\\ln(x))^2 = 4 \\implies \\ln(x) = \\pm 2$, hence $x = e^2$ or $x = e^{-2}$ <marks>A1</marks>\n- State domain condition $x \\in \\mathbb{R}^+$ (since $x > 0$ for $\\ln(x)$) <marks>A1</marks>\n- Combine restrictions: $x \\neq 1, x \\neq e^{-2}, x \\neq e^2$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award full marks for correct final answer with clear reasoning</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067690,
+        "content": "Evaluate the limit $\\lim_{x \\to 1} (h \\circ k)(x)$.",
+        "markscheme": "- Recognize that as $x \\to 1$, $\\ln(x) \\to 0$ <marks>A1</marks>\n- Conclude that $\\lim_{x \\to 1} \\frac{1}{(\\ln(x))^2} = \\infty$ since the denominator approaches $0^+$ <marks>A1</marks>\n\n2 marks total\n\n<note>Common mistake: Stating the limit doesn't exist instead of recognizing it's infinite</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067691,
+        "content": "Now consider the function $f(x)=k(x)\\sqrt{h(x)}$. Hence, find $\\int\\! f(x)dx$.",
+        "markscheme": "- Simplify function: $f(x)=k(x)\\sqrt{h(x)}=\\ln(x)\\cdot \\sqrt{\\frac{1}{x^2}}=\\frac{\\ln(x)}{x}$ <marks>A1</marks>\n- Attempt to use $u$-substitution with $u=\\ln(x)$ such that $du=\\frac{1}{x}dx$ <marks>A1</marks>\n- Substitute into integral: $\\int \\frac{\\ln(x)}{x}dx = \\int u \\, du$ <marks>M1</marks>\n- Integrate: $\\int u \\, du = \\frac{u^2}{2}$ <marks>A1</marks>\n- Substitute back: $\\int\\! f(x)dx = \\frac{(\\ln(x))^2}{2} + C$ <marks>A1</marks>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456627,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "009628e1-56eb-4466-8462-cba5d6822583",
+    "specification": "Let $f(x) = x - 8$, $g(x) = x^4 - 3$, and $h(x) = f(g(x))$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1065248,
+        "content": "Find $h(x)$.",
+        "markscheme": "- Attempt to form composite function $f(g(x))$ <marks>M1</marks>\n  \n  $f(x^4 - 3)$\n\n- Substitute to find $h(x)$: $h(x) = (x^4 - 3) - 8 = x^4 - 11$ <marks>A1</marks>\n\n<marks>2 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1065249,
+        "content": "Let $D$ be a point on the graph of $h$. The tangent to the graph of $h$ at $D$ is parallel to the graph of $f$.\nFind the $x$-coordinate of $D$.",
+        "markscheme": "- Recognize that the gradient of the tangent is the derivative $h'(x)$ <marks>M1</marks>\n\n- Find the derivative of $h$: $h'(x) = 4x^3$ <marks>A1</marks>\n\n- Identify the gradient of $f$: $m = 1$ <marks>A1</marks>\n\n- Set the derivative equal to 1: $4x^3 = 1$ <marks>M1</marks>\n\n- Calculate the $x$-coordinate: $x = \\sqrt[3]{\\frac{1}{4}}$ (exact) or $x \\approx 0.630$ <marks>A1</marks>\n\n<marks>5 marks total</marks>\n\n<note>Accept 0.629960 as well</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455709,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "114776de-ba54-4ef7-8990-ad709e4ef6db",
+    "specification": "Consider the function $f(x)=k x^{2}$, where $x, k \\in \\mathbb{R}, x>0, k>0$.\n\nThe graph of $f$ contains the point $(\\sqrt{2}, 8)$.\n\nConsider the arithmetic sequence $\\log _{4} 16, \\log _{4} p, \\log _{4} q, \\log _{4} 256$, where $p>1$ and $q>1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1080801,
+        "content": "Show that $k=4$.",
+        "markscheme": "- substituting $(\\sqrt{2}, 8)$ into $f(x)=k x^{2}$\ne.g. $8=k(\\sqrt{2})^{2}, 8=k \\cdot 2$ <marks> M1 </marks>\n- $k=4$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080802,
+        "content": "Write down an expression for $f^{-1}(x)$.",
+        "markscheme": "$$f^{-1}(x)=\\sqrt{\\frac{x}{4}}$ <marks> A1 </marks>\n\n<note> Accept $f^{-1}(x)=\\frac{\\sqrt{x}}{2}$ or equivalent expressions. </note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080803,
+        "content": "Find the value of $f^{-1}(2)$.",
+        "markscheme": "- substituting $x=2$ into inverse function\ne.g. $f^{-1}(2)=\\sqrt{\\frac{2}{4}}$ <marks> M1 </marks>\n- simplifying\ne.g. $\\sqrt{\\frac{2}{4}}=\\sqrt{\\frac{1}{2}}=\\frac{\\sqrt{2}}{\\sqrt{4}}=\\frac{\\sqrt{2}}{2}$ <marks> A1 </marks>\n- $f^{-1}(2)=\\frac{\\sqrt{2}}{2}$ <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080804,
+        "content": "Show that $16, p, q, 256$ are four consecutive terms in a geometric sequence.",
+        "markscheme": "**METHOD 1**\n- equating differences in arithmetic sequence e.g. $\\log _{4} p-\\log _{4} 16=\\log _{4} 256-\\log _{4} q, \\log _{4}\\left(\\frac{p}{16}\\right)=\\log _{4}\\left(\\frac{256}{q}\\right)$ <marks> M1 </marks>\n- $\\frac{p}{16}=\\frac{256}{q}$ <marks> A1 </marks>\n- equating another pair\ne.g. $\\log _{4} q-\\log _{4} p=\\log _{4} 256-\\log _{4} q, \\frac{q}{p}=\\frac{256}{q}$ <marks> A1 </marks>\n- $q^{2}=256 \\cdot p, p \\cdot q=16 \\cdot 256$\nshowing $\\frac{p}{16}=\\frac{q}{p}=\\frac{256}{q}$ (common ratio) implies $16, p, q, 256$ are in geometric sequence <marks> A1 </marks>\n\n**METHOD 2**\n- expressing terms in terms of common difference $d$\ne.g. $\\log _{4} p=\\log _{4} 16+d, \\log _{4} q=\\log _{4} 16+2 d, \\log _{4} 256=\\log _{4} 16+3 d$ <marks> M1 </marks>\n- $p=16 \\cdot 4^{d}, q=16 \\cdot 4^{2 d}, 256=16 \\cdot 4^{3 d} $ <marks> A1 </marks>\n- ratios: $\\frac{p}{16}=4^{d}, \\frac{q}{p}=4^{d}, \\frac{256}{q}=4^{d} $ <marks> A1 </marks>\n- common ratio $4^{d}$ implies $16, p, q, 256$ are in geometric sequence <marks> A1 </marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080805,
+        "content": "Find the value of $p$ and the value of $q$.",
+        "markscheme": "**METHOD 1** (geometric, finding $r$ )\n- using geometric sequence property\ne.g. $256=16 \\cdot r^{3}, r^{3}=\\frac{256}{16}=16$ <marks> M1 </marks>\n- $r=\\sqrt[3]{16}=16^{1 / 3}=2^{4 / 3}$ <marks> A1 </marks>\n- finding $p: p=16 \\cdot r=16 \\cdot 2^{4 / 3}$\n- $p=16 \\cdot 2^{4 / 3}=2^{4} \\cdot 2^{4 / 3}=2^{16 / 3}=\\left(2^{16}\\right)^{1 / 3}=\\sqrt[3]{2^{16}}=\\sqrt[3]{65536} \\approx 40.317$ <marks> A1 </marks>\n- finding $q: q=p \\cdot r=2^{16 / 3} \\cdot 2^{4 / 3}=2^{20 / 3}=\\sqrt[3]{2^{20}}=\\sqrt[3]{1048576} \\approx 101.594$ <marks> A1 </marks>\n\n**METHOD 2** (arithmetic sequence)\n- solving for common difference $d$\ne.g. $\\log _{4} 256=\\log _{4} 16+3 d, 4=2+3 d, d=\\frac{2}{3}$ <marks> M1 </marks> <marks> A1 </marks>\n- finding $p: \\log _{4} p=\\log _{4} 16+\\frac{2}{3}=2+\\frac{2}{3}=\\frac{8}{3}, p=4^{8 / 3} \\approx 40.317$ <marks> A1 </marks>\n- finding $q: \\log _{4} q=\\log _{4} 16+2 \\cdot \\frac{2}{3}=2+\\frac{4}{3}=\\frac{10}{3}, q=4^{10 / 3} \\approx 101.594$ <marks> A1 </marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464431,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "15d44bb3-9494-44ad-97a6-a747089a423f",
+    "specification": "Consider the function $h(x) = x^2 + 2x + 1$ for $x \\geq -1$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066128,
+        "content": "Find the inverse of the function $h(x)$.",
+        "markscheme": "- Attempt to swap $x$ and $y$: $x = y^2 + 2y + 1$ <marks>M1</marks>\n- Rewrite as $x = (y + 1)^2$ <marks>M1</marks>\n- Solve for $y$: $y + 1 = \\sqrt{x} \\Rightarrow y = \\sqrt{x} - 1$ <marks>A1</marks>\n- State inverse with domain: $h^{-1}(x) = \\sqrt{x} - 1$ for $x \\geq 0$ <marks>A1</marks>\n\n4 marks total\n\n<note>Domain restriction must be stated for final mark</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066129,
+        "content": "Graph the function $h(x) = x^2 + 2x + 1$ and its inverse on the same set of axes.",
+        "markscheme": "Correct graph showing $h(x)$ and $h^{-1}(x)$:\n![Image](https://pub-images.revisiondojo.com/plots/a87df0fb-9e92-4aa9-8297-b7206cbc603d.png)\n\n- Graph of $h(x) = x^2 + 2x + 1$ (right branch of parabola) starting at $(-1,0)$ <marks>A1</marks>\n- Graph of $h^{-1}(x) = \\sqrt{x} - 1$ starting at $(0,-1)$ <marks>A1</marks>\n- Graphs show clear reflection symmetry across $y=x$ <marks>A1</marks>\n\n3 marks total\n\n<note>Both graphs must be clearly labeled</note>\n<examTip>The functions are reflections of each other across the line $y=x$. The endpoint $(-1, 0)$ of $h(x)$ reflects to $(0, -1)$ for $h^{-1}(x)$.</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456061,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "36840235-2f82-43bb-911a-5704a450c4b1",
+    "specification": "Let $f(x)=\\ln \\left(1+e^{x}\\right)$ and $g(x)=k x+c$, for $x \\in \\mathbb{R}$, where $k$ and $c$ are constants.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087595,
+        "content": "Find $(g \\circ f)(x)$.",
+        "markscheme": "- Attempt to form composite function $g(f(x))$ or $g(\\ln(1+e^x))$ <marks> M1 </marks>\n- $(g \\circ f)(x)=k \\ln \\left(1+e^{x}\\right)+c$ <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087596,
+        "content": "Given that $\\lim _{x \\rightarrow-\\infty}(g \\circ f)(x)=-2$, find the value of $c$.",
+        "markscheme": "- Attempt to evaluate limit: $\\lim _{x \\rightarrow-\\infty}\\left[k \\ln \\left(1+e^{x}\\right)+c\\right]$ <marks> M1 </marks>\n- Correct evaluation of limit of log term: as $x \\to -\\infty, e^x \\to 0$, so $\\ln(1+e^x) \\to 0$ <marks> M1 </marks>\n- Setting limit equal to $-2$: $c=-2$ <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087597,
+        "content": "Find $f^{-1}(x)$.",
+        "markscheme": "- Attempt to find inverse by interchanging $x$ and $y$: $x=\\ln \\left(1+e^{y}\\right)$ <marks> M1 </marks>\n- Solving for $y: e^{x}=1+e^{y}, e^{y}=e^{x}-1$ <marks> A1 </marks>\n- $y=\\ln \\left(e^{x}-1\\right)$ <marks> A1 </marks>\n- Stating domain: $e^{x}-1>0$, so $x>0$, thus $f^{-1}(x)=\\ln \\left(e^{x}-1\\right)$ for $x>0$ <marks> A1 </marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087598,
+        "content": "With $k=2$ and the value of $c$ from Part 2, solve the equation $(g \\circ f)(x)= x$ for $x$.",
+        "markscheme": "- Substitute $k=2, c=-2$: $(g \\circ f)(x)=2 \\ln \\left(1+e^{x}\\right)-2=x$ <marks> M1 </marks>\n- Rearranging equation: e.g. $1+e^{x}=e^{\\frac{x+2}{2}}$ <marks> A1 </marks>\n- Attempt to solve (e.g. quadratic in $e^{x/2}$ or using technology) <marks> M1 </marks>\n- $x \\approx 1.65, x \\approx -1.65$ <marks> A1 </marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469604,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "56448fcd-f60e-4664-b2d8-66bcdb858261",
+    "specification": "The functions $h$ and $j$ are defined for $x \\in \\mathbb{R}$ by $h(x) = 6x^2 - 12x + 1$ and $j(x) = -x + d$, where $d \\in \\mathbb{R}$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087342,
+        "content": "Find the range of $h$.",
+        "markscheme": "- Attempt to find the vertex or minimum value of the quadratic: $x = -\\frac{-12}{12} = 1$ OR $h(1) = 6(1)^2 - 12(1) + 1$ OR $h(x) = 6(x-1)^2 - 5$ <marks>M1</marks>\n- State the range: $[-5, \\infty)$ (accept $y \\ge -5$ or $h(x) \\ge -5$) <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087343,
+        "content": "Given that $(j \\circ h)(x) \\le 0$ for all $x \\in \\mathbb{R}$, determine the set of possible values for $d$.",
+        "markscheme": "**METHOD 1**\n- State the composite function: $(j \\circ h)(x) = -(6x^2 - 12x + 1) + d$ (or $-6x^2 + 12x - 1 + d$) <marks>A1</marks>\n- Attempt to use the discriminant of $(j \\circ h)(x)$ <marks>M1</marks>\n- Set correct inequality for the discriminant (must be $\\le 0$ for non-positive range): $144 - 4(-6)(d-1) \\le 0$ (or $120 + 24d \\le 0$) <marks>A1</marks>\n- Solve for $d$: $d \\le -5$ <marks>A1</marks>\n\n**METHOD 2**\n- Attempt to relate the range of $h$ to the maximum of $(j \\circ h)$ OR attempt to find $j(-5)$ OR find the vertex of the composite function <marks>M1</marks>\n- Identify that the minimum of $h$ corresponds to the maximum of $j \\circ h$ (since $j$ is decreasing): $j(-5) = -(-5) + d = 5 + d$ (or new vertex y-coordinate is $5+d$) <marks>A1</marks>\n- Set the maximum value $\\le 0$: $5 + d \\le 0$ <marks>A1</marks>\n- Solve for $d$: $d \\le -5$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469470,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "56d629e7-5ca2-464f-a612-e18f4ae962be",
+    "specification": "Consider the function $f(x) = \\frac{2x^2 - 3x + 1}{x^2 - 4}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1081201,
+        "content": "Find the domain of the function $f(x)$.",
+        "markscheme": "<ul>\n<li>Identify that domain restrictions occur when denominator equals zero <marks>M1</marks></li>\n<li>Set denominator equal to zero: $x^2 - 4 = 0 \\implies (x-2)(x+2) = 0$ <marks>A1</marks></li>\n<li>Hence $x = 2$ or $x = -2$ <marks>A1</marks></li>\n<li>Express domain in correct notation: $\\{x \\in \\mathbb{R} \\mid x \\neq 2, x \\neq -2\\}$ or $(-\\infty,-2) \\cup (-2,2) \\cup (2,\\infty)$ <marks>A1</marks></li>\n</ul>\n<note>Award full marks for correct answer with clear working</note>\n<commonMistake>Forgetting to include both x values in domain restriction</commonMistake>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic",
+              "label": "Algebraic Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify domain restriction",
+                  "content": "For a rational function, the domain is undefined whenever the denominator equals zero. We must identify the values of $x$ that cause this division by zero.\n\nLooking at the function:\n$$f(x) = \\frac{2x^2 - 3x + 1}{x^2 - 4}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "f(x) = \\frac{2x^2 - 3x + 1}{x^2 - 4}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Set denominator to zero",
+                  "content": "To find the restricted values, we set the denominator expression equal to zero:\n\n$$x^2 - 4 = 0$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for x",
+                  "content": "We can solve this quadratic equation by factoring using the difference of two squares pattern ($a^2 - b^2 = (a-b)(a+b)$) or by rearranging.\n\n$$\\begin{aligned} x^2 - 4 &= 0 \\\\ (x - 2)(x + 2) &= 0 \\\\ x = 2 \\quad &\\text{or} \\quad x = -2 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "x^2 - 4",
+                        "instructions": "1. Go to Graph menu\n2. Enter y1 = x^2 - 4\n3. Find roots (G-Solve > Root)"
+                      },
+                      "ti84": {
+                        "expression": "x^2 - 4",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = X^2 - 4\n3. Press [2nd] [GRAPH] (TABLE)\n4. Check X = 2 and X = -2 to see Y1 = 0"
+                      },
+                      "desmos": {
+                        "expression": "y = x^2 - 4",
+                        "instructions": "1. Type y = x^2 - 4\n2. Click the points where the parabola crosses the x-axis"
+                      },
+                      "description": "Verify the roots by graphing the denominator or evaluating."
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the domain",
+                  "content": "The domain is the set of all real numbers except for the values we found. In set-builder notation, this is written as:\n\n$$\\{x \\in \\mathbb{R} \\mid x \\neq 2, x \\neq -2\\}$$",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "graphical",
+              "label": "Graphical Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the domain condition",
+                  "content": "To find the domain of the function $$f(x) = \\frac{2x^2 - 3x + 1}{x^2 - 4}$$, we need to determine for which values of $x$ the function is defined. \n\nIn a rational function, the domain includes all real numbers except for the $x$-values that cause the denominator to be zero. On a graph, these undefined points appear as **vertical asymptotes** (vertical lines where the graph breaks)."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Graph the function",
+                  "content": "Use your Graphical Display Calculator (GDC) to plot the function. This allows us to visually identify the vertical asymptotes.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(2x^2 - 3x + 1)/(x^2 - 4)",
+                        "instructions": "1. Go to Graph menu\n2. Enter f1(x) = (2x^2 - 3x + 1) / (x^2 - 4)\n3. Draw the graph"
+                      },
+                      "ti84": {
+                        "expression": "(2x^2 - 3x + 1)/(x^2 - 4)",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = (2X^2 - 3X + 1) / (X^2 - 4)\n3. Press [ZOOM] then [6:ZStandard] to view the graph"
+                      },
+                      "desmos": {
+                        "expression": "y = (2x^2 - 3x + 1) / (x^2 - 4)",
+                        "instructions": "Type y = (2x^2 - 3x + 1) / (x^2 - 4) into the input line."
+                      },
+                      "description": "Graph the function to find vertical asymptotes"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify asymptotes visually",
+                  "content": "Looking at the graph, notice that the curve breaks into three distinct branches. There are two vertical lines where the function shoots towards positive or negative infinity and does not exist.\n\nBy observing the $x$-axis or using the **Trace** feature, we can estimate these vertical asymptotes are located at $$x = -2$$ and $$x = 2$$."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Verify undefined points",
+                  "content": "To confirm the exact values visually identified, we check the denominator condition. The vertical asymptotes occur where $$x^2 - 4 = 0$$.\n\nCheck the table on your GDC (press [2nd] [GRAPH]) at $x = -2$ and $x = 2$. You should see \"ERROR\" or \"Undefined\", confirming these are the excluded values.\n\nMathematically, we verify:\n$$2^2 - 4 = 0$$\n$$(-2)^2 - 4 = 0$$",
+                  "highlights": [
+                    {
+                      "text": "Identify that domain restrictions occur when denominator equals zero",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "x^2 - 4 = 0",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the domain",
+                  "content": "Since the function is undefined at these two vertical asymptotes, we exclude them from the domain.\n\nThe domain is all real numbers except $x = 2$ and $x = -2$.\n\nIn set notation:\n$$\\{x \\in \\mathbb{R} \\mid x \\neq 2, x \\neq -2\\}$$",
+                  "highlights": [
+                    {
+                      "text": "{x \\in \\mathbb{R} \\mid x \\neq 2, x \\neq -2}",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:04:19.137Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1081202,
+        "content": "Draw the graph of $f(x)$ clearly indicating any asymptotes and intercepts of the function.",
+        "markscheme": "![Graph of f(x)](https://pub-images.revisiondojo.com/plots/e798c410-9e30-455b-80f4-e6a4aed35e48.png)\n<ul>\n<li>Using GDC, clearly shows vertical asymptotes at $x=2$ and $x=-2$ along with horizontal asymptote at $y=2$ <marks>A1</marks></li>\n<li>$y$-intercept at $(0,-\\frac{1}{4})$ and $x$-intercepts at $(\\frac{1}{2},0)$ and $(1,0)$ <marks>A1</marks></li>\n<li>Correct shape of the graph with two outer branches approaching asymptotes and one central branch opening downwards <marks>A1</marks></li>\n</ul>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081203,
+        "content": "Find the inverse of the function $f(x)$ over the restricted domain $[1, 2) \\cup (2, 3]$ if it exists.",
+        "markscheme": "<ul>\n<li>Replace $x$ and $y$ and attempt to solve for $y$: $x = \\frac{2y^2 - 3y + 1}{y^2 - 4}$ <marks>M1</marks></li>\n<li>$x(y^2 - 4) = 2y^2 - 3y + 1 \\implies xy^2 - 4x = 2y^2 - 3y + 1$ <marks>A1</marks></li>\n<li>Rearrange to standard quadratic form: $(x-2)y^2 + 3y + (- 4x - 1) = 0$ <marks>A1</marks></li>\n<li>Applying quadratic formula we get $y=\\frac{-3 \\pm \\sqrt{9-4(x-2)(-4x-1)}}{2(x-2)}$ <marks>A1</marks></li>\n<li>Explains that the inverse does exist as the function is one-to-one (from Part 2) under the restricted domain <marks>R1</marks></li>\n<li>However can't be summed into one equation, as for certain $x$ values you will need to use $-3+\\sqrt{\\dots}$ and for others you will need to use $-3-\\sqrt{\\dots}$ <marks>R1</marks></li>\n</ul>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_quadratic_formula",
+              "label": "Algebraic Inversion using Quadratic Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Interchange variables",
+                  "content": "To find the inverse function, we first switch $x$ and $y$. Let $y = f(x)$, then interchange them to solve for $y$:\n\n$$x = \\frac{2y^2 - 3y + 1}{y^2 - 4}$$",
+                  "highlights": [
+                    {
+                      "text": "Replace $x$ and $y$ and attempt to solve for $y$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Clear the denominator",
+                  "content": "Multiply both sides by $(y^2 - 4)$ to remove the fraction:\n\n$$x(y^2 - 4) = 2y^2 - 3y + 1$$\n\nExpand the left side:\n\n$$xy^2 - 4x = 2y^2 - 3y + 1$$",
+                  "highlights": [
+                    {
+                      "text": "$$x(y^2 - 4) = 2y^2 - 3y + 1 \\implies xy^2 - 4x = 2y^2 - 3y + 1$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Rearrange to quadratic form",
+                  "content": "We need to solve for $y$, so we rearrange this equation into the standard quadratic form $Ay^2 + By + C = 0$. Group the $y^2$ terms, $y$ terms, and constant terms (in terms of $x$):\n\n$$\\begin{aligned} xy^2 - 2y^2 + 3y - 4x - 1 &= 0 \\\\ (x - 2)y^2 + 3y + (-4x - 1) &= 0 \\end{aligned}$$\n\nHere, the coefficients are:\n- $A = x - 2$\n- $B = 3$\n- $C = -4x - 1$",
+                  "highlights": [
+                    {
+                      "text": "Rearrange to standard quadratic form: $(x-2)y^2 + 3y + (- 4x - 1) = 0$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply the quadratic formula",
+                  "content": "Using the quadratic formula from the data booklet to solve for $y$:\n\n$$y = \\frac{-3 \\pm \\sqrt{3^2 - 4(x-2)(-4x-1)}}{2(x-2)}$$\n\nSimplify the discriminant (the part under the square root):\n\n$$\\begin{aligned} \\Delta &= 9 - 4(x-2)(-4x-1) \\\\ &= 9 - 4(-4x^2 - x + 8x + 2) \\\\ &= 9 - 4(-4x^2 + 7x + 2) \\\\ &= 9 + 16x^2 - 28x - 8 \\\\ &= 16x^2 - 28x + 1 \\end{aligned}$$\n\nSubstituting this back gives:\n\n$$y = \\frac{-3 \\pm \\sqrt{16x^2 - 28x + 1}}{2(x-2)}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "expand(9 - 4(x-2)(-4x-1))",
+                        "instructions": "In the Main menu, type expand(9 - 4(x-2)(-4x-1)) to verify the simplification."
+                      },
+                      "ti84": {
+                        "expression": "9 - 4(5-2)(-4*5-1)",
+                        "instructions": "Use the Expand command in the Algebra menu if available, or substitute a value (e.g., x=5) into both the original and simplified discriminant expressions to check they match."
+                      },
+                      "desmos": {
+                        "expression": "y = 9 - 4(x-2)(-4x-1)",
+                        "instructions": "Type the original discriminant expression and the simplified polynomial to verify they produce the same graph."
+                      },
+                      "description": "Verify the expansion of the discriminant term"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    },
+                    {
+                      "text": "$$y=\\frac{-3 \\pm \\sqrt{9-4(x-2)(-4x-1)}}{2(x-2)}$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Determine existence of inverse",
+                  "content": "To determine if the inverse exists, we check if the function is one-to-one on the restricted domain $[1, 2) \\cup (2, 3]$.\n\n- The range of $f(x)$ for the domain $[1, 2)$ is $(-\\infty, 0]$.\n- The range of $f(x)$ for the domain $(2, 3]$ is $[2, \\infty)$.\n\nSince these ranges do not overlap and the function is monotonic on each interval, the function is one-to-one. Therefore, the **inverse exists**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "y = (2x^2 - 3x + 1)/(x^2 - 4)",
+                        "instructions": "Graph y = (2x^2 - 3x + 1)/(x^2 - 4) on the domain [1, 3]. Check the Horizontal Line Test."
+                      },
+                      "ti84": {
+                        "expression": "(2X^2 - 3X + 1)/(X^2 - 4)",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = (2X^2 - 3X + 1)/(X^2 - 4)\n3. Press [WINDOW] and set Xmin=1, Xmax=3, Ymin=-5, Ymax=5\n4. Press [GRAPH]\n5. Observe that no horizontal line intersects the graph more than once within the domain."
+                      },
+                      "desmos": {
+                        "expression": "y = \\frac{2x^2 - 3x + 1}{x^2 - 4} \\left\\{1 \\le x \\le 3\\right\\}",
+                        "instructions": "Graph the function with restriction: f(x) = (2x^2 - 3x + 1)/(x^2 - 4) {1 <= x <= 3}. Notice the separate branches and that it passes the horizontal line test."
+                      },
+                      "description": "Visualize the function to confirm it is one-to-one"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "Explains that the inverse does exist as the function is one-to-one",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Explain the final form",
+                  "content": "Although the inverse exists, it **cannot be summed into one single equation**. This is because we need different signs for the quadratic formula's $\\pm$ term depending on the domain of the inverse:\n\n- For inputs $x \\in (-\\infty, 0]$ (corresponding to original domain $[1, 2)$), we must use the **minus** case: $y = \\frac{-3 - \\sqrt{\\dots}}{2(x-2)}$.\n- For inputs $x \\in [2, \\infty)$ (corresponding to original domain $(2, 3]$), we must use the **plus** case: $y = \\frac{-3 + \\sqrt{\\dots}}{2(x-2)}$.\n\nThus, the inverse is defined piecewise.",
+                  "highlights": [
+                    {
+                      "text": "However can't be summed into one equation, as for certain $x$ values you will need to use $-3+\\sqrt{\\dots}$ and for others you will need to use $-3-\\sqrt{\\dots}$",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:19:34.973Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464723,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7c06d969-db1a-4f08-b30f-f673a1527813",
+    "specification": "Consider the function $f(x)=b^{x}$, where $x, b \\in \\mathbb{R}$, $x>0$, $b>1$.\nThe graph of $f$ contains the point $\\left(\\frac{1}{2}, 3\\right)$.\nThe terms of an arithmetic sequence are formed by applying the inverse of $f(x)$ to the terms of a geometric sequence. Specifically, consider the arithmetic sequence $\\log _{9} 27, \\log _{9} p, \\log _{9} q, \\log _{9} 243$, where $p>1$ and $q>1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1027844,
+        "content": "Show that $b=9$.",
+        "markscheme": "- substituting $\\left(\\frac{1}{2}, 3\\right)$ into $f(x)=b^{x}$ <marks> M1 </marks>\ne.g. $b^{\\frac{1}{2}}=3, \\sqrt{b}=3, b=3^{2}$\n- $b=9$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027845,
+        "content": "Write down an expression for $f^{-1}(x)$.",
+        "markscheme": "$$f^{-1}(x)=\\log _{9} x$ <marks> A1 </marks>\n\n<note> Accept equivalent expressions, e.g. $f^{-1}(x)=\\frac{\\ln x}{\\ln 9}$. </note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027846,
+        "content": "Find the value of $f^{-1}(27)$.",
+        "markscheme": "- substituting $x=27$ into inverse function\ne.g. $f^{-1}(27)=\\log _{9} 27$ <marks> M1 </marks>\n- simplifying using logarithm laws\ne.g. $\\log _{9} 27=\\log _{9}\\left(3^{3}\\right)=3 \\log _{9} 3=3 \\cdot \\frac{1}{2}=\\frac{3}{2}$ <marks> A1 </marks>\n- $f^{-1}(27)=\\frac{3}{2}$ <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027847,
+        "content": "Show that $27, p, q, 243$ are four consecutive terms in a geometric sequence.",
+        "markscheme": "**METHOD 1**\n- equating differences in arithmetic sequence\ne.g. $\\log _{9} p-\\log _{9} 27=\\log _{9} 243-\\log _{9} q, \\log _{9}\\left(\\frac{p}{27}\\right)=\\log _{9}\\left(\\frac{243}{q}\\right)$ <marks> M1 </marks>\n- $\\frac{p}{27}=\\frac{243}{q}$\n- equating another pair\ne.g. $\\log _{9} q-\\log _{9} p=\\log _{9} 243-\\log _{9} q, \\frac{q}{p}=\\frac{243}{q}$ <marks> A1 </marks>\n- $q^{2}=243 \\cdot p, p \\cdot q=27 \\cdot 243$ <marks> A1 </marks>\n- showing $\\frac{p}{27}=\\frac{q}{p}=\\frac{243}{q}$ implies $27, p, q, 243$ are in geometric sequence <marks> A1 </marks>\n\n**METHOD 2**\n- expressing terms in terms of common difference $d$\ne.g. $\\log _{9} p=\\log _{9} 27+d, \\log _{9} q=\\log _{9} 27+2 d, \\log _{9} 243=\\log _{9} 27+3 d$ <marks> M1 </marks>\n- $p=27 \\cdot 9^{d}, q=27 \\cdot 9^{2 d}, 243=27 \\cdot 9^{3 d} \\quad$ <marks> A1 </marks>\n- ratios: $\\frac{p}{27}=9^{d}, \\frac{q}{p}=9^{d}, \\frac{243}{q}=9^{d} \\quad$ <marks> A1 </marks>\n- common ratio $9^{d}$ implies $27, p, q, 243$ are in geometric sequence <marks> A1 </marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027848,
+        "content": "Find the value of $p$ and the value of $q$.",
+        "markscheme": "**METHOD 1** (geometric, finding $r$ )\n- using geometric sequence property\ne.g. $243=27 \\cdot r^{3}, r^{3}=\\frac{243}{27}=9$ <marks> M1 </marks>\n- $r=\\sqrt[3]{9}=9^{1 / 3}$ <marks> A1 </marks>\n- finding $p: p=27 \\cdot r=27 \\cdot 9^{1 / 3}=27 \\cdot 3^{2 / 3}=3^{3} \\cdot 3^{2 / 3}=3^{11 / 3} \\approx 69.984$ <marks> A1 </marks>\n- finding $q: q=p \\cdot r=3^{11 / 3} \\cdot 3^{2 / 3}=3^{13 / 3} \\approx 129.573 \\quad$ <marks> A1 </marks> \n\n**METHOD 2** (arithmetic sequence)\n- solving for common difference $d$\ne.g. $\\log _{9} 243=\\log _{9} 27+3 d, \\frac{5}{2}=\\frac{3}{2}+3 d, d=\\frac{1}{3}$ <marks> M1 </marks>\n- finding $p: \\log _{9} p=\\log _{9} 27+\\frac{1}{3}=\\frac{3}{2}+\\frac{1}{3}=\\frac{11}{6}, p=9^{11 / 6} \\approx 69.984$ <marks> A1 </marks>\n- finding $q: \\log _{9} q=\\log _{9} 27+2 \\cdot \\frac{1}{3}=\\frac{3}{2}+\\frac{2}{3}=\\frac{13}{6}, q=9^{13 / 6} \\approx 129.573$ <marks> A1 </marks> <marks> A1 </marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1411805,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "7c22127d-d3ed-4a63-b910-2e3a2ede6cbc",
+    "specification": "Let\n\\(f(x)=e^{kx}\\) and \\(g(x)=\\ln(x+2)\\) for \\(x>-2\\) and \\(k>0\\).\n\nIt is given that \\((f\\circ g)(3)=4\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050085,
+        "content": "Determine \\(k\\) correct to 3 significant figures.",
+        "markscheme": "- \\((f\\circ g)(x)=e^{k\\ln(x+2)}=(x+2)^k\\). With \\(x=3\\): \\(5^k=4\\). <marks>M1</marks>  \n- \\(k=\\dfrac{\\ln4}{\\ln5}\\). <marks>A1</marks>  \n- \\(k\\approx0.861\\) (3 s.f.). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050086,
+        "content": "Find explicit expressions for \\((f\\circ g)(x)\\) and \\((g\\circ f)(x)\\). State the maximal domains for each composite.",
+        "markscheme": "- \\((f\\circ g)(x)=(x+2)^k\\) with domain \\(x>-2\\). <marks>M1</marks><marks>A1</marks>  \n- \\((g\\circ f)(x)=\\ln(e^{kx}+2)\\) with domain \\(x\\in\\mathbb{R}\\). <marks>M1</marks><marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050087,
+        "content": "Using your value of \\(k\\), solve \\((f\\circ g)(x)=(g\\circ f)(x)\\) for \\(x\\ge0\\) to three decimal places, and justify that there is exactly one solution on \\(x\\ge0\\).",
+        "markscheme": "- Define \\(F(x)=(x+2)^k-\\ln(2+e^{kx})\\), with \\(k\\approx0.861\\). <marks>M1</marks>  \n- Sign change: \\(F(0)=2^{k}-\\ln3>0\\), \\(F(10)<0\\Rightarrow\\) a root by IVT. <marks>M1</marks>  \n- Use technology to obtain \\(x\\approx9.553\\) (3 d.p.). <marks>A1</marks><marks>A1</marks>  \n- Uniqueness: \\(F'(x)=k(x+2)^{k-1}-\\dfrac{k e^{kx}}{2+e^{kx}}\\); on \\(x\\ge0\\), \\(F'\\) transitions from \\(>0\\) to \\(<0\\), so \\(F\\) has a single turning and \\(\\lim_{x\\to\\infty}F=-\\infty\\); with \\(F(0)>0\\), exactly one zero. <marks>R1</marks><marks>R1</marks>  \n- Conclude \\(x=9.553\\) (3 d.p.). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050088,
+        "content": "Find \\((f\\circ g)^{-1}(y)\\) and state its domain and range.",
+        "markscheme": "- \\(y=(x+2)^k\\Rightarrow y^{1/k}=x+2\\Rightarrow x=y^{1/k}-2\\). <marks>M1</marks><marks>A1</marks>  \n- \\((f\\circ g)^{-1}(y)=y^{1/k}-2\\). <marks>A1</marks>  \n- Since \\(f\\circ g: (-2,\\infty)\\to(0,\\infty)\\), the inverse has domain \\((0,\\infty)\\) and range \\((-2,\\infty)\\). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431821,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "ac4fc1bf-9125-4475-ad47-0ba595585cac",
+    "specification": "The function $f$ is defined by $f(x)=\\frac{5 x-4}{x+3}$, where $x \\in R, x \\neq-3$.\nThe graphs of $f$ and $f^{-1}$ intersect at $x=p$ and $x=q$, where $p<q$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1027849,
+        "content": "Write down the equation of the vertical asymptote of the graph of $f$.",
+        "markscheme": "$$x=-3$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027850,
+        "content": "Find the equation of the horizontal asymptote of the graph of $f$.",
+        "markscheme": "- attempt to find horizontal asymptote by examining behavior as $x \\rightarrow$ $\\pm \\infty$\ne.g. $y=\\frac{5 x}{x}=5$, or table of large $x$ values showing $f(x) \\rightarrow 5$ <marks> M1 </marks>\n- $y=5$ <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027851,
+        "content": "Find $f^{-1}(x)$.",
+        "markscheme": "- attempt to interchange $x$ and $y$\ne.g. $x=\\frac{5 y-4}{y+3}$ <marks> M1 </marks>\n- $x(y+3)=5 y-4$ <marks> A1 </marks>\n- $x y+3 x=5 y-4, x y-5 y=-3 x-4, y(x-5)=-3 x-4$ <marks> A1 </marks>\n- $f^{-1}(x)=\\frac{-3 x-4}{x-5}\\left(\\right.$ accept $\\left.y=\\frac{-3 x-4}{x-5}\\right)$ <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027852,
+        "content": "Using an algebraic approach, show that the composition $(f \\circ f)(x)=$ $x$ for all $x \\neq-3$, and explain why this implies $f=f^{-1}$.",
+        "markscheme": "- attempt to compute $(f \\circ f)(x)=f(f(x))$\ne.g. $f(x)=\\frac{5 x-4}{x+3}$, so $f(f(x))=f\\left(\\frac{5 x-4}{x+3}\\right)$ <marks> M1 </marks>\n- substituting: $f\\left(\\frac{5 x-4}{x+3}\\right)=\\frac{5\\left(\\frac{5 x-4}{x+3}\\right)-4}{\\left(\\frac{5 x-4}{x+3}\\right)+3}$ <marks> A1 </marks>\n- simplifying numerator and denominator to show $(f \\circ f)(x)=x $ <marks> A1 </marks>\n- e.g. numerator: $5(5 x-4)-4(x+3)=25 x-20-4 x-12=21 x-32$,\n- denominator: $(5 x-4)+3(x+3)=5 x-4+3 x+9=8 x+5$, result:\n$\\frac{21 x-32}{8 x+5} \\cdot \\frac{x+3}{5 x-4}=x$\n- explaining $(f \\circ f)(x)=x$ implies $f=f^{-1}$ (self-inverse function) <marks> A1 </marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1411806,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "5e1f7d84-db39-4f9e-855f-9965611816c7",
+    "specification": "Consider the function $f(x) = 2x + 3$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067631,
+        "content": "Find the inverse of the function $f(x)$.",
+        "markscheme": "- Attempt to interchange $x$ and $y$ (or solve for $x$): $x = 2y + 3$ <marks>M1</marks>\n\n- Subtract 3 from both sides: $2y = x - 3$\n\n- Divide by 2: $y = \\frac{x-3}{2}$\n\n- $f^{-1}(x) = \\frac{x-3}{2}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067632,
+        "content": "Graph the function $f(x) = 2x + 3$ and its inverse on the same set of axes.",
+        "markscheme": "Correct graph of $f(x)$ and $f^{-1}(x)$ shown on the same axes:\n![Graph of f(x) and inverse](https://pub-images.revisiondojo.com/plots/9ecce495-2293-49ae-89ff-b789174595d4.png)\n\n- Correct graph of $f(x)$ passing through $(0, 3)$ and $(-1.5, 0)$ <marks>A1</marks>\n\n- Correct graph of $f^{-1}(x)$ passing through $(0, -1.5)$ and $(3, 0)$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Draw line y=x lightly to check reflection property</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456608,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "61105030-70e2-4cae-a52c-1131c33c36f4",
+    "specification": "The function $f$ is defined by $f(x)=\\frac{3 x+2}{x+1}$, where $x \\in \\mathbb{R}, x \\neq-1$.\n\nThe graphs of $f$ and $f^{-1}$ intersect at $x=p$ and $x=q$, where $p<q$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087389,
+        "content": "Write down the equation of the vertical asymptote of the graph of $f$.",
+        "markscheme": "- $x=-1$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087390,
+        "content": "Find the equation of the horizontal asymptote of the graph of $f$.",
+        "markscheme": "- attempt to find horizontal asymptote by examining behavior as $x \\rightarrow \\pm \\infty$\ne.g. $y=\\frac{3 x}{x}=3$, or table of large $x$ values showing $f(x) \\rightarrow 3$ <marks>M1</marks>\n- $y=3$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087391,
+        "content": "Find $f^{-1}(x)$.",
+        "markscheme": "- attempt to interchange $x$ and $y$\ne.g. $x=\\frac{3 y+2}{y+1}$ <marks>M1</marks>\n- $x(y+1)=3 y+2$ <marks>A1</marks>\n- $x y+x=3 y+2, \\quad x y-3 y=2-x$ <marks>A1</marks>\n- $f^{-1}(x)=\\frac{2-x}{x-3}$ (accept $y=\\frac{2-x}{x-3}$) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087392,
+        "content": "Using an algebraic approach, show that the graph of $f^{-1}$ is obtained by a reflection of the graph of $f$ in the line $y=x$.",
+        "markscheme": "- recognizing reflection in $y=x$ swaps $x$ and $y$ coordinates\ne.g. if $(a, b)$ is on $f$, then $(b, a)$ is on $f^{-1}$ <marks>M1</marks>\n- starting with $y=f(x)=\\frac{3 x+2}{x+1}$, interchange $x$ and $y$ <marks>M1</marks>\n- $x=\\frac{3 y+2}{y+1}$\n- solving for $y$: $x(y+1)=3 y+2, \\quad y=\\frac{2-x}{x-3}$ <marks>A1</marks>\n- this matches $f^{-1}(x)$, showing reflection in $y=x$ produces $f^{-1}$ <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087393,
+        "content": "Find the value of $p$ and the value of $q$.",
+        "markscheme": "- attempt to solve $f(x)=f^{-1}(x)$ algebraically\ne.g. $\\frac{3 x+2}{x+1}=\\frac{2-x}{x-3}$ OR solve $f(x)=x$ <marks>M1</marks>\n- $x^2 - 2x - 2 = 0$\n- $p=1-\\sqrt{3}, \\quad q=1+\\sqrt{3}$ <marks>A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469493,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "71cfdae6-3596-4f44-8303-0f78239422f1",
+    "specification": "The function $g$ is defined by $g(x) = \\frac{{2 \\ln x + 1}}{{x - 3}}$, $0 < x < 3$.\n\nDraw a set of axes showing $x$ and $y$ values between $-3$ and $3$. On these axes",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088005,
+        "content": "Sketch the graph of $y = g(x)$, showing clearly any axis intercepts and giving the equations of any asymptotes.",
+        "markscheme": "- Smooth curve over the correct domain ($0 < x < 3$) which does not cross the $y$-axis and is concave down for $x > 1$ <marks>A1</marks>\n\n- $x$-intercept at $x \\approx 0.607$ <marks>A1</marks>\n\n- Vertical asymptote: $x = 3$ (must be drawn) <marks>A1</marks>\n\n- Vertical asymptote: $x = 0$ <marks>A1</marks>\n\n<note>The graph should resemble the one provided in the image, with the correct shape and features as described above.</note>\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/57ac62db-ab1d-4981-8dca-d4000a7b3019)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088006,
+        "content": "Hence, or otherwise, find the coordinates of the point of inflexion on the graph of $y = g(x)$.",
+        "markscheme": "- Finding turning point of $y = g'(x)$ or finding root of $y = g''(x)$ <marks>M1</marks>\n\n- $x = 0.899$ <marks>A1</marks>\n\n- $y = g(0.899048 \\ldots) = -0.375$ <marks>M1</marks>\n\n- Coordinates: $(0.899, -0.375)$ <marks>A1</marks>\n\n<note>Do not accept $x = 0.9$. Accept $y$-coordinates rounding to $-0.37$ or $-0.375$ but not $-0.38$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088007,
+        "content": "Sketch the graph of $y = g^{-1}(x)$, showing clearly any axis intercepts and giving the equations of any asymptotes.",
+        "markscheme": "- Attempt to reflect graph of $g$ in line $y = x$ <marks>M1</marks>\n\n- Smooth curve over the correct domain which does not cross the $x$-axis and is concave down for $y > 1$ <marks>A1</marks>\n\n- $y$-intercept at $0.607$ <marks>A1</marks>\n\n- Equations of asymptotes given as $y = 0$ and $y = 3$ (the latter must be drawn) <marks>A1</marks>\n\n<note>For FT from Part 1 to Part 3 award max M1A0A1A0.</note>\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/ea6968b8-2e3b-463e-ba4f-bc038e773e8b)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088008,
+        "content": "Hence, or otherwise, solve the inequality $g(x) > g^{-1}(x)$.",
+        "markscheme": "- Solve $g(x) = g^{-1}(x)$ or $g(x) = x$ to get $x = 0.372$ <marks>M1A1</marks>\n\n- Correct domain: $0 < x < 0.372$ <marks>A1</marks>\n\n- Correct graph sketch showing:\n  • Intersection of $g$ and $g^{-1}$ at $x \\approx 0.372$\n  • $g$ above $g^{-1}$ for $0 < x < 0.372$\n  • Asymptotes $x=3$ and $y=3$ clearly indicated <marks>A1</marks>\n\n<note>Do not award FT marks.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469850,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "71e74381-f318-4325-94dc-71c92c27a332",
+    "specification": "The function $g$ is defined by $g(x) = \\sec(x) + 2$, $0 \\leqslant x < \\frac{\\pi }{2}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087411,
+        "content": "Write down the range of $g$.",
+        "markscheme": "- State the range: $g(x) \\geqslant 3$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087412,
+        "content": "Find $g^{-1}(x)$, stating its domain.",
+        "markscheme": "- Attempt to exchange variables: $x = \\sec(y) + 2$ <marks>M1</marks>\n- Rearrange to isolate trigonometric function: $\\cos(y) = \\frac{1}{x - 2}$ <marks>A1</marks>\n- State the inverse function and domain: $g^{-1}(x) = \\arccos\\left( \\frac{1}{x - 2} \\right)$, $x \\geqslant 3$ <marks>A1 A1</marks>\n\n4 marks total\n\n<note>Exchange of variables can take place at any point.</note>\n<note>Allow follow through from Part 1 for the last A1 mark.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469501,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7d6ef9ca-f94c-4306-b5ad-824b7810ec62",
+    "specification": "The graph of $y=f(x)$ for $-3 \\leq x \\leq 5$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_03_3014ec5a33602c20f0bcg-03.jpg?height=640&width=1028&top_left_y=569&top_left_x=543)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087493,
+        "content": "Write down the value of $f(1)$.",
+        "markscheme": "- $f(1)=3$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087494,
+        "content": "Write down the value of $(f \\circ f)(1)$.",
+        "markscheme": "- $(f \\circ f)(1)=f(f(1))=f(3)=1.5$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087495,
+        "content": "Let $g(x)=\\frac{1}{3} f(x)+2$ for $-3 \\leq x \\leq 5$. On the axes above, sketch the graph of $g$.",
+        "markscheme": "- Evidence of applying vertical stretch or vertical translation, e.g. scaling $f(x)$ by $\\frac{1}{3}$ or translating by $+2$ <marks>M1</marks>\n- Sketch correct line segment from $\\left(-3, \\frac{7}{3}\\right)$ to $(1,3)$ <marks>A1</marks>\n- Sketch correct line segment from $(1,3)$ to $(5,2)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469534,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "92c76916-888e-4479-b67d-07f6188e8d2f",
+    "specification": "Consider the function $g(x) = \\frac{1}{x - 1}$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1080979,
+        "content": "Find the inverse of the function $g(x)$.",
+        "markscheme": "- Attempt to solve for $x$ OR Swap $x$ and $y$ and attempt to solve for $y$ <marks>M1</marks>\n- $x=\\frac{1}{y-1} \\Longrightarrow x(y-1) = 1 \\Longrightarrow xy - x = 1$ <marks>A1</marks>\n- $\\Longrightarrow xy = x + 1 \\Longrightarrow y = \\frac{x + 1}{x}$ <marks>A1</marks>\n- Therefore $g^{-1}(x) = \\frac{x + 1}{x}$\n\n<note>Award full marks for correct working and final answer</note>\n\n<examTip>Remember to verify that domain and range are preserved when finding inverse functions</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "swap_variables",
+              "label": "Swap Variables First",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up equation",
+                  "content": "To find the inverse function, we first replace the function notation $g(x)$ with $y$. This relates to **SL 2.5** (Finding inverses).\n\n$$y = \\frac{1}{x - 1}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Swap variables",
+                  "content": "Using the **Swap Variables First** approach, we immediately swap $x$ and $y$. This is the defining step for finding an inverse function algebraically.\n\n$$x = \\frac{1}{y - 1}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Swap $x$ and $y$ and attempt to solve for $y$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Clear the fraction",
+                  "content": "To solve for $y$, we first need to remove it from the denominator. Multiply both sides by $(y - 1)$.\n\n$$x(y - 1) = 1$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$x=\\frac{1}{y-1} \\Longrightarrow x(y-1) = 1 \\Longrightarrow xy - x = 1$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Expand and isolate",
+                  "content": "Expand the brackets on the left side to separate the terms involving $y$.\n\n$$xy - x = 1$$\n\nNow, add $x$ to both sides to isolate the term with $y$:\n\n$$xy = x + 1$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$x=\\frac{1}{y-1} \\Longrightarrow x(y-1) = 1 \\Longrightarrow xy - x = 1$$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "\\Longrightarrow xy = x + 1 \\Longrightarrow y = \\frac{x + 1}{x}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for y",
+                  "content": "Finally, divide by $x$ to get $y$ by itself.\n\n$$y = \\frac{x + 1}{x}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "\\Longrightarrow xy = x + 1 \\Longrightarrow y = \\frac{x + 1}{x}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the inverse function",
+                  "content": "Replace $y$ with the inverse notation $g^{-1}(x)$.\n\n$$g^{-1}(x) = \\frac{x + 1}{x}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Verify the result",
+                  "content": "It is good practice to verify your inverse function with a test value. Let's pick a value for $x$ in the original function $g(x)$, say $x=5$, and see if the inverse brings us back to 5.\n\n1. Calculate original: $g(5) = \\frac{1}{5-1} = 0.25$\n2. Calculate inverse with input 0.25: $g^{-1}(0.25) = \\frac{0.25 + 1}{0.25} = \\frac{1.25}{0.25} = 5$\n\nSince we got our original $x$ value back, the inverse is correct.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(0.25 + 1) / 0.25",
+                        "instructions": "Type (0.25 + 1) / 0.25 followed by [EXE]"
+                      },
+                      "ti84": {
+                        "expression": "(0.25 + 1) / 0.25",
+                        "instructions": "Type (0.25 + 1) / 0.25 followed by [ENTER]"
+                      },
+                      "desmos": {
+                        "expression": "(0.25 + 1) / 0.25",
+                        "instructions": "Type (0.25 + 1) / 0.25 into the input bar"
+                      },
+                      "description": "Verify the inverse function calculation"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "isolate_x",
+              "label": "Make x the Subject",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "To find the inverse function, we first express the function $g(x)$ as an equation with $y$. This allows us to manipulate the variables algebraically.\n\n$$y = \\frac{1}{x - 1}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Find the inverse",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Clear the fraction",
+                  "content": "Our goal is to make $x$ the subject of the equation. First, we remove the fraction by multiplying both sides by the denominator $(x - 1)$.\n\n$$y(x - 1) = 1$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Expand and isolate x",
+                  "content": "Next, we expand the brackets and rearrange the terms to isolate the $x$ term on one side.\n\n$$\\begin{aligned} yx - y &= 1 \\\\ yx &= 1 + y \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve for x",
+                  "content": "Now, we divide by $y$ to get $x$ by itself.\n\n$$x = \\frac{1 + y}{y}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the inverse function",
+                  "content": "Finally, to write the inverse function $g^{-1}(x)$, we swap the variables: replace $x$ with $g^{-1}(x)$ and $y$ with $x$. This gives us the function in terms of $x$ as required.\n\n$$g^{-1}(x) = \\frac{x + 1}{x}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1/(2-1) -> 1; (1+1)/1 -> 2",
+                        "instructions": "Calculate g(2) then apply the inverse to the result:"
+                      },
+                      "ti84": {
+                        "expression": "1/(2-1) -> 1; (1+1)/1 -> 2",
+                        "instructions": "Calculate g(2) then apply the inverse to the result:"
+                      },
+                      "desmos": {
+                        "expression": "g(x)=1/(x-1); f(x)=(x+1)/x; f(g(2))",
+                        "instructions": "Define g(x) and verify g(g_inv(2)) = 2"
+                      },
+                      "description": "Verify the inverse with a test value. Let x = 2."
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "Therefore $g^{-1}(x) = \\frac{x + 1}{x}$",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reverse_operations",
+              "label": "Reverse Operations Method",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the operations on x",
+                  "content": "To find the inverse function using the **Reverse Operations Method**, we first analyze the order of operations performed on the input variable $x$ in the original function $g(x)$.\n\nLooking at the function:\n$$g(x) = \\frac{1}{x - 1}$$\n\nThe operations applied to $x$ are, in order:\n1. **Subtract 1**: $(x - 1)$\n2. **Take the reciprocal**: $\\frac{1}{\\text{result}}$",
+                  "highlights": [
+                    {
+                      "text": "g(x) = \\frac{1}{x - 1}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Determine the reverse operations",
+                  "content": "To find the inverse function $g^{-1}(x)$, we must apply the inverse of each operation in the **reverse order**.\n\n1. The reverse of **Take the reciprocal** is **Take the reciprocal** (since $\\frac{1}{1/x} = x$).\n2. The reverse of **Subtract 1** is **Add 1**.\n\nSo, our plan for the input variable $x$ is:\n$$x \\xrightarrow{\\text{Reciprocal}} \\dots \\xrightarrow{\\text{Add 1}} \\dots$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Construct the inverse function",
+                  "content": "Now we apply these reverse operations to $x$ to build $g^{-1}(x)$:\n\n1. **Take the reciprocal** of $x$:\n   $$\\frac{1}{x}$$\n\n2. **Add 1** to the result:\n   $$\\frac{1}{x} + 1$$\n\nSo, the inverse function is $g^{-1}(x) = \\frac{1}{x} + 1$."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify the expression",
+                  "content": "IB answers are often expressed as a single fraction. We can simplify our result by finding a common denominator.\n\n$$g^{-1}(x) = \\frac{1}{x} + 1 = \\frac{1}{x} + \\frac{x}{x} = \\frac{1 + x}{x}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(0.5+1)/0.5",
+                        "instructions": "1. Define g(x) = 1/(x-1)\n2. Calculate g(3) -> 0.5\n3. Calculate (0.5+1)/0.5 -> 3"
+                      },
+                      "ti84": {
+                        "expression": "(0.5+1)/(0.5)",
+                        "instructions": "1. Calculate g(3):\n   (1)/(3-1) [ENTER]\n   Result: 0.5\n2. Calculate g_inverse(0.5):\n   (0.5+1)/(0.5) [ENTER]\n   Result: 3"
+                      },
+                      "desmos": {
+                        "expression": "((1/(3-1)) + 1) / (1/(3-1))",
+                        "instructions": "1. Type g(x) = 1/(x-1)\n2. Type f(x) = (x+1)/x\n3. Check f(g(3)) to see if it returns 3"
+                      },
+                      "description": "Verify the inverse numerically. If g(3) = 0.5, then g_inverse(0.5) should equal 3."
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "The inverse function is:\n\n$$g^{-1}(x) = \\frac{x + 1}{x}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:04:11.449Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1080980,
+        "content": "Graph the function $g(x) = \\frac{1}{x - 1}$ and its inverse on the same set of axes.",
+        "markscheme": "In the following diagram, the solid line is $g(x)$, and the dashed line is $g^{-1}(x)$:\n![Image](https://pub-images.revisiondojo.com/plots/c2e3b30c-485a-48fa-b4c0-1044c0eba003.png)\n\n- Correctly identifying asymptotes for $g(x)$:\n  - Vertical asymptote at $x = 1$\n  - Horizontal asymptote at $y = 0$ <marks>A1</marks>\n\n- Correctly plotting $g(x)$ with:\n  - Proper hyperbolic shape\n  - Correct position of branches relative to asymptotes (top-right and bottom-left) <marks>A1</marks>\n\n- Correctly identifying asymptotes for $g^{-1}(x)$:\n  - Vertical asymptote at $x = 0$\n  - Horizontal asymptote at $y = 1$ <marks>A1</marks>\n\n- Correctly plotting $g^{-1}(x)$ with:\n  - Proper hyperbolic shape\n  - Correct position of branches relative to asymptotes (top-right and bottom-left) <marks>A1</marks>\n  - Reflection of $g(x)$ across $y=x$\n\n<note>Deduct 1 mark for each major graphing error</note>\n\n<examTip>Check that the graphs intersect at the point where $g(x) = g^{-1}(x)$</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_inverse",
+              "label": "Calculating Inverse Equation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Calculate the inverse equation",
+                  "content": "To graph the inverse, we first find its algebraic equation using the method for **Finding inverses for simple functions** (Topic 2.5). \n\n1. Replace $g(x)$ with $y$:\n   $$y = \\frac{1}{x - 1}$$\n\n2. Swap $x$ and $y$ to find the inverse:\n   $$x = \\frac{1}{y - 1}$$\n\n3. Solve for $y$:\n   $$\\begin{aligned} x(y - 1) &= 1 \\\\ y - 1 &= \\frac{1}{x} \\\\ y &= \\frac{1}{x} + 1 \\end{aligned}$$\n\nTherefore, the inverse function is:\n$$g^{-1}(x) = \\frac{1}{x} + 1$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify features of g(x)",
+                  "content": "Analyze the original function $g(x) = \\frac{1}{x - 1}$ to find its key features for graphing:\n\n*   **Vertical Asymptote:** Set the denominator to zero.\n    $$x - 1 = 0 \\Rightarrow x = 1$$\n\n*   **Horizontal Asymptote:** As $x \\to \\infty$, the fraction $\\frac{1}{x-1} \\to 0$. So the asymptote is:\n    $$y = 0$$\n\n*   **y-intercept:** Set $x = 0$.\n    $$y = \\frac{1}{0 - 1} = -1$$\n    Point: $(0, -1)$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1/(0-1)",
+                        "instructions": "Calculate the value:"
+                      },
+                      "ti84": {
+                        "expression": "1/(0-1)",
+                        "instructions": "Calculate the value:"
+                      },
+                      "desmos": {
+                        "expression": "1/(0-1)",
+                        "instructions": "Calculate the value:"
+                      },
+                      "description": "Verify the y-intercept"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "Vertical asymptote at $x = 1$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "Horizontal asymptote at $y = 0$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify features of g⁻¹(x)",
+                  "content": "Analyze the inverse function $g^{-1}(x) = \\frac{1}{x} + 1$ to find its key features:\n\n*   **Vertical Asymptote:** Set the denominator to zero.\n    $$x = 0$$\n\n*   **Horizontal Asymptote:** As $x \\to \\infty$, the term $\\frac{1}{x} \\to 0$, leaving:\n    $$y = 1$$\n\n*   **x-intercept:** Set $y = 0$ and solve for $x$.\n    $$0 = \\frac{1}{x} + 1 \\Rightarrow -1 = \\frac{1}{x} \\Rightarrow x = -1$$\n    Point: $(-1, 0)$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1/(-1) + 1",
+                        "instructions": "Calculate to confirm:"
+                      },
+                      "ti84": {
+                        "expression": "1/(-1) + 1",
+                        "instructions": "Calculate to confirm:"
+                      },
+                      "desmos": {
+                        "expression": "1/(-1) + 1",
+                        "instructions": "Calculate to confirm:"
+                      },
+                      "description": "Verify the x-intercept calculation"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Sketch the graphs",
+                  "content": "Draw both functions on the same axes using the features found:\n\n1.  **For $g(x)$ (solid line):**\n    *   Draw dashed lines for asymptotes $x=1$ and $y=0$.\n    *   Plot the intercept $(0, -1)$.\n    *   Draw the hyperbola branches in the top-right and bottom-left regions defined by its asymptotes.\n\n2.  **For $g^{-1}(x)$ (dashed line):**\n    *   Draw dashed lines for asymptotes $x=0$ (the y-axis) and $y=1$.\n    *   Plot the intercept $(-1, 0)$.\n    *   Draw the hyperbola branches. Notice this should look like the reflection of $g(x)$ across the line $y=x$.\n\nEnsure the branches are positioned correctly relative to their respective asymptotes.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Go to Graph menu\n2. Enter y1 = 1/(x-1)\n3. Enter y2 = 1/x + 1\n4. Plot both"
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = 1/(X-1)\n3. Enter Y2 = 1/X + 1\n4. Press [GRAPH]"
+                      },
+                      "desmos": {
+                        "expression": "y = 1/(x-1), y = 1/x + 1",
+                        "instructions": "Type the equations:"
+                      },
+                      "description": "Visualize both graphs"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "geometric_reflection",
+              "label": "Reflection across y=x",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze asymptotes of g(x)",
+                  "content": "First, we identify the asymptotes for the original function $$g(x) = \\frac{1}{x - 1}$$.\n\n*   **Vertical Asymptote:** The denominator is zero when $x - 1 = 0$, so we have a vertical asymptote at **$$x = 1$$**.\n*   **Horizontal Asymptote:** Since the degree of the numerator (0) is less than the denominator (1), the horizontal asymptote is **$$y = 0$$**.",
+                  "highlights": [
+                    {
+                      "text": "Vertical asymptote at $x = 1$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "Horizontal asymptote at $y = 0$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Graph g(x) using key points",
+                  "content": "To sketch $$g(x)$$, we find the $y$-intercept by setting $x = 0$:\n\n$$g(0) = \\frac{1}{0 - 1} = -1$$\n\nPlot the point **$$(0, -1)$$**. Draw the hyperbola approaching the asymptotes $$x = 1$$ and $$y = 0$$. The curve is in the top-right (for $x > 1$) and bottom-left (for $x < 1$) quadrants defined by the asymptotes.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1/(0-1)",
+                        "instructions": "Calculate 1/(0-1) in the run-matrix menu."
+                      },
+                      "ti84": {
+                        "expression": "1/(0-1)",
+                        "instructions": "Calculate 1/(0-1) on the home screen."
+                      },
+                      "desmos": {
+                        "expression": "1/(0-1)",
+                        "instructions": "Type 1/(0-1) into a cell."
+                      },
+                      "description": "Verify the y-intercept of g(x)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Reflect asymptotes for inverse",
+                  "content": "The inverse function $$g^{-1}(x)$$ is the reflection of $$g(x)$$ across the line $$y = x$$. This means we swap all $x$ and $y$ values, including the asymptotes.\n\n*   The vertical asymptote $$x = 1$$ reflects to become the **horizontal asymptote $$y = 1$$**.\n*   The horizontal asymptote $$y = 0$$ reflects to become the **vertical asymptote $$x = 0$$** (the y-axis).",
+                  "highlights": [
+                    {
+                      "text": "Reflection of $g(x)$ across $y=x$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Reflect key points for inverse",
+                  "content": "Reflect the specific point we found for $$g(x)$$ across the line $$y = x$$ by swapping coordinates:\n\n*   The point $$(0, -1)$$ on $$g(x)$$ becomes **$$(-1, 0)$$** on $$g^{-1}(x)$$.\n\nThis gives us the $x$-intercept for the inverse function."
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Sketch the inverse graph",
+                  "content": "Draw the asymptotes $$x = 0$$ and $$y = 1$$ as dashed lines (or distinct from the axes). \n\nPlot the point $$(-1, 0)$$. Sketch the hyperbola for $$g^{-1}(x)$$ so that it approaches these new asymptotes and mirrors $$g(x)$$ across the diagonal line $$y = x$$. The branches should be in the top-right ($x > 0, y > 1$) and bottom-left ($x < 0, y < 1$) regions relative to the new asymptotes.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "Y1=1/(x-1)",
+                        "instructions": "1. Go to Graph menu.\n2. Enter Y1 = 1/(x-1).\n3. Enter Y2 = x.\n4. Enter Y3 = 1/x + 1.\n5. Draw."
+                      },
+                      "ti84": {
+                        "expression": "Y1=1/(X-1)",
+                        "instructions": "1. Press Y=.\n2. Enter Y1 = 1/(X-1).\n3. Enter Y2 = X (to see the line of reflection).\n4. Enter Y3 = 1/X + 1 (the algebraic inverse) to verify the reflection.\n5. Press GRAPH."
+                      },
+                      "desmos": {
+                        "expression": "f(x)=1/(x-1)",
+                        "instructions": "1. Graph f(x) = 1/(x-1).\n2. Graph y = x.\n3. Graph x = 1/(y-1) (Desmos can graph inverse relations directly)."
+                      },
+                      "description": "Visualize the reflection using a graphing calculator"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Final check",
+                  "content": "Ensure your graph shows:\n1.  **$$g(x)$$**: Solid line with asymptotes $$x=1, y=0$$.\n2.  **$$g^{-1}(x)$$**: Dashed or distinct line with asymptotes $$x=0, y=1$$.\n3.  **Intersection**: The two curves should intersect on the line $$y = x$$ at approx $$x \\approx 1.62$$ and $$x \\approx -0.62$$.",
+                  "highlights": [
+                    {
+                      "text": "Check that the graphs intersect at the point where $g(x) = g^{-1}(x)$",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:07:43.220Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464553,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b46da8fe-6c2c-4d43-a3cc-f4b66535051c",
+    "specification": "Consider the function $f(x) = \\frac{2x + 3}{x - 1}$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1080811,
+        "content": "Find the domain of the function $f(x)$.",
+        "markscheme": "- Identify that domain restriction occurs when denominator equals zero <marks>M1</marks>\n\n- Hence when $x = 1$ which is also a vertical asymptote since $2(1)+3\\neq0$ <marks>A1</marks>\n\n- State domain in correct notation: $x \\in \\mathbb{R}, x \\neq 1$ <marks>A1</marks>\n\n<note>Accept equivalent notations like $(-\\infty,1) \\cup (1,\\infty)$ or \"all real numbers except 1\"</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080812,
+        "content": "Find the range of the function $f(x)$.",
+        "markscheme": "- Since degree of numerator and denominator is the same, identify horizontal asymptote by $\\frac{2}{1}$ <marks>M1</marks>\n- $y=2$ is horizontal asymptote <marks>A1</marks>\n\n- State range correctly: $y \\in \\mathbb{R}, y \\neq 2$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080813,
+        "content": "Find the inverse of the function $f(x)$.",
+        "markscheme": "- Swap $x$ and $y$ and solve for $y$ OR just solve for $x$ and swap after: $x = \\frac{2y + 3}{y - 1}$ <marks>M1</marks>\n\n- $x(y - 1) = 2y + 3 \\Longrightarrow xy - x = 2y + 3$ <marks>A1</marks>\n\n- $xy - 2y = x + 3 \\Longrightarrow y(x - 2) = x + 3$ <marks>A1</marks>\n\n- $f^{-1}(x) = \\frac{x + 3}{x - 2}$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_manipulation",
+              "label": "Standard Algebraic Rearrangement",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "First, replace $f(x)$ with $y$ to make the algebraic manipulation easier to handle.\n\n$$y = \\frac{2x + 3}{x - 1}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Swap variables",
+                  "content": "To find the inverse function, we swap the independent variable $x$ and the dependent variable $y$. This reflects the function across the line $y=x$.\n\n$$x = \\frac{2y + 3}{y - 1}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Eliminate the fraction",
+                  "content": "Now we need to solve for $y$. Start by multiplying both sides by the denominator $(y - 1)$ to eliminate the fraction.\n\n$$x(y - 1) = 2y + 3$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Expand and group terms",
+                  "content": "Expand the left side and then rearrange the terms to get all terms containing $y$ on one side and everything else on the other.\n\n$$\\begin{aligned} xy - x &= 2y + 3 \\\\ xy - 2y &= x + 3 \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Factorize and isolate y",
+                  "content": "Factor $y$ out of the terms on the left side, then divide by the bracket to isolate $y$.\n\n$$\\begin{aligned} y(x - 2) &= x + 3 \\\\ y &= \\frac{x + 3}{x - 2} \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final answer",
+                  "content": "Finally, replace $y$ with the inverse notation $f^{-1}(x)$.\n\n$$f^{-1}(x) = \\frac{x + 3}{x - 2}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Verify the result",
+                  "content": "We can verify our inverse function by checking a specific value. If we plug $x=3$ into the original function $f(3)$, we get $4.5$. If we plug $4.5$ into our inverse function $f^{-1}(4.5)$, we should get $3$ back.\n\n**Original Function:**\n$$f(3) = \\frac{2(3) + 3}{3 - 1} = \\frac{9}{2} = 4.5$$\n\n**Inverse Function:**\n$$f^{-1}(4.5) = \\frac{4.5 + 3}{4.5 - 2} = \\frac{7.5}{2.5} = 3$$\n\nSince we return to the original input, our derivation is correct.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(2*3 + 3)/(3-1)",
+                        "instructions": "1. Calculate f(3): (2*3 + 3) / (3 - 1)\n2. Use the result to calculate f_inverse: (Ans + 3) / (Ans - 2)"
+                      },
+                      "ti84": {
+                        "expression": "(2*3 + 3)/(3-1)",
+                        "instructions": "1. Calculate f(3): (2*3 + 3) / (3 - 1)\n2. Use the result to calculate f_inverse: (Ans + 3) / (Ans - 2)"
+                      },
+                      "desmos": {
+                        "expression": "f(x) = (2x+3)/(x-1); ((2*3+3)/(3-1) + 3)/((2*3+3)/(3-1) - 2)",
+                        "instructions": "Define f(x) and verify f^{-1}(f(3)) = 3"
+                      },
+                      "description": "Calculate f(3) and then f_inverse(4.5) to verify they map back to the original input."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "function_decomposition",
+              "label": "Transformation Form Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Method Strategy",
+                  "content": "We will use the **Transformation Form Approach**. This involves rewriting the rational function into the form $f(x) = A + \\frac{B}{x-C}$ before finding the inverse. This makes the algebraic rearrangement simpler.\n\nThe function is given as:\n$$f(x) = \\frac{2x + 3}{x - 1}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "f(x) = \\frac{2x + 3}{x - 1}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Rewrite the function",
+                  "content": "First, we perform polynomial division (or algebraic manipulation) to separate the whole number part. We want the numerator to contain a multiple of the denominator $(x-1)$.\n\nNotice that $2x + 3 = 2(x - 1) + 5$.\n\nSubstituting this back into the function:\n$$\\begin{aligned} f(x) &= \\frac{2(x - 1) + 5}{x - 1} \\\\ &= \\frac{2(x - 1)}{x - 1} + \\frac{5}{x - 1} \\\\ &= 2 + \\frac{5}{x - 1} \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Swap variables",
+                  "content": "To find the inverse, we replace $f(x)$ with $y$, then swap $x$ and $y$:\n\n$$y = 2 + \\frac{5}{x - 1} \\xrightarrow{\\text{swap}} x = 2 + \\frac{5}{y - 1}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Isolate the fraction",
+                  "content": "Now we solve for $y$. First, subtract 2 from both sides to isolate the term containing $y$:\n\n$$x - 2 = \\frac{5}{y - 1}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for y",
+                  "content": "Next, multiply by $(y - 1)$ and divide by $(x - 2)$ to isolate $y - 1$:\n\n$$\\begin{aligned} y - 1 &= \\frac{5}{x - 2} \\\\ y &= \\frac{5}{x - 2} + 1 \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Format final answer",
+                  "content": "While $y = 1 + \\frac{5}{x-2}$ is a valid form for the inverse, IB markschemes often present the answer as a single rational fraction. Let's combine the terms:\n\n$$\\begin{aligned} f^{-1}(x) &= \\frac{5}{x - 2} + \\frac{x - 2}{x - 2} \\\\ &= \\frac{5 + x - 2}{x - 2} \\\\ &= \\frac{x + 3}{x - 2} \\end{aligned}$$\n\nBoth forms are mathematically correct, but the single fraction matches the provided markscheme exactly.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "f^{-1}(x) = \\frac{x + 3}{x - 2}",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:02:17.635Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1080814,
+        "content": "Find the domain of the inverse function $f^{-1}(x)$.",
+        "markscheme": "- Explain that domain of $f^{-1}(x)$ equals range of $f(x)$ <marks>R1</marks>\n\n- Therefore domain of $f^{-1}(x)$ is $x \\in \\mathbb{R}, x \\neq 2$ <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464434,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "cf77f7c8-c628-4885-b7b9-659068cbdfe0",
+    "specification": "The function $f$ is defined by $f(x)=\\frac{3 x+1}{2 x-5}$, where $x \\in R, x \\neq \\frac{5}{2}$.\nThe graphs of $f$ and $f^{-1}$ intersect at $x=p$ and $x=q$, where $p<q$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1000511,
+        "content": "Write down the equation of the vertical asymptote of the graph of $f$.",
+        "markscheme": "$$x=\\frac{5}{2}$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000512,
+        "content": "Find the equation of the horizontal asymptote of the graph of $f$.",
+        "markscheme": "- attempt to analyze behavior as $x \\rightarrow \\pm \\infty$\ne.g. $y=\\frac{3 x}{2 x}=\\frac{3}{2}$, or table of large $x$ values showing $f(x) \\rightarrow \\frac{3}{2}$ <marks> M1 </marks>\n- $y=\\frac{3}{2}$ <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000513,
+        "content": "Find $f^{-1}(x)$, stating its domain.",
+        "markscheme": "- attempt to interchange $x$ and $y$\ne.g. $x=\\frac{3 y+1}{2 y-5}$ <marks> M1 </marks>\n- $x(2 y-5)=3 y+1,2 x y-5 x=3 y+1$ <marks> A1 </marks>\n- $2 x y-3 y=5 x+1, y(2 x-3)=5 x+1, y=\\frac{5 x+1}{2 x-3}$ <marks> A1 </marks>\n- domain: $x \\neq \\frac{3}{2}$, so $f^{-1}(x)=\\frac{5 x+1}{2 x-3}, x \\neq \\frac{3}{2}$ <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000514,
+        "content": "Using an algebraic approach, show that the graph of $f^{-1}$ can be obtained by applying a sequence of transformations to the graph of $f$, and identify these transformations.",
+        "markscheme": "- recognizing reflection in $y=x$ swaps $x$ and $y$ coordinates\ne.g. start with $y=f(x)=\\frac{3 x +1}{2 x-5}$, interchange $x$ and $y$ <marks> M1 </marks>\n- $x=\\frac{3 y+1}{2 y-5}$, solve to get $y=\\frac{5 x+1}{2 x-3}=f^{-1}(x)$ <marks> A1 </marks>\n- alternative transformation: reflection in $y=x$ or sequence involving scaling and translations\ne.g. apply scaling $y=\\frac{2}{3} f(x)$, then translate to match $f^{-1}$, or show $f(-x)=\\frac{-3 x+1}{-2 x-5}$, then adjust to $f^{-1}(x)$ <marks> M1 </marks>\n- identifying transformations: reflection in $y=x$ (or equivalent sequence) <marks> A1 </marks>\n- verification that transformations yield $f^{-1}(x)$\n<marks> A1 </marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000515,
+        "content": "Find the values of $p$ and $q$.",
+        "markscheme": "- attempt to solve $f(x)=f^{-1}(x)$ algebraically or graphically\ne.g. $\\frac{3 x+1}{2 x-5}=\\frac{5 x+1}{2 x-3}$, cross-multiply: $(3 x+1)(2 x-3)=(5 x+1)(2 x-5)$ <marks> M1 </marks>\n- solving: $6 x^{2}-7 x-3=10 x^{2}-17 x-5,4 x^{2}-10 x-2=0, x=\\frac{5 \\pm \\sqrt{33}}{4}$\n<marks> A1 </marks>\n- $p=\\frac{5-\\sqrt{33}}{4}, q=\\frac{5+\\sqrt{33}}{4}$\n<marks> A1 </marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326542,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b704edb1-184b-4e1c-9810-6aa7197f4d4a",
+    "specification": "A function $g$ is defined by $g(x)=\\frac{2}{x^{2}-4 x}$, where $x \\in \\mathbb{R}, x>4$.\nThe inverse of $g$ is $g^{-1}$.\n\nA function $h$ is defined by $h(x)=\\arctan \\left(\\frac{x}{2}\\right)$, where $x \\in \\mathbb{R}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087380,
+        "content": "Show that $g^{-1}(x)=2+\\sqrt{\\frac{4 x+2}{x}}$ and state the domain of $g^{-1}$.",
+        "markscheme": "- Attempt to interchange $x$ and $y$: $x=\\frac{2}{y^{2}-4 y}$ <marks>M1</marks>\n- Rewrite: $y^{2}-4 y=\\frac{2}{x}$ <marks>A1</marks>\n- Complete the square: $y^{2}-4 y=(y-2)^{2}-4 \\implies (y-2)^{2}-4=\\frac{2}{x}$ <marks>A1</marks>\n- $(y-2)^{2}=\\frac{2}{x}+4=\\frac{2+4 x}{x} \\implies y-2= \\pm \\sqrt{\\frac{2+4 x}{x}}$ <marks>A1</marks>\n- $y=2 \\pm \\sqrt{\\frac{4 x+2}{x}}$ <marks>A1</marks>\n- Since $y>4$, reject negative root, so $g^{-1}(x)=2+\\sqrt{\\frac{4 x+2}{x}}$ <marks>R1</marks>\n- Domain of $g^{-1}: x>0$ <marks>A1</marks>\n\n7 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087381,
+        "content": "Given that $(h \\circ g)(a)=\\frac{\\pi}{4}$, find the value of $a$. Give your answer in the form $p+\\sqrt{q}$, where $p, q \\in \\mathbb{Z}^{+}$.",
+        "markscheme": "- Attempt to find $(h \\circ g)(a)$: $h(g(a))=\\arctan \\left(\\frac{g(a)}{2}\\right)$ <marks>M1</marks>\n- Equation: $\\arctan \\left(\\frac{1}{a^{2}-4 a}\\right)=\\frac{\\pi}{4}$ <marks>A1</marks>\n- Solve: $\\frac{1}{a^{2}-4 a}=\\tan \\frac{\\pi}{4}=1$ <marks>M1</marks>\n- Quadratic form: $a^{2}-4 a-1=0$ <marks>A1</marks>\n- Solve quadratic: $a=\\frac{4 \\pm \\sqrt{16+4}}{2} = 2 \\pm \\sqrt{5}$ <marks>A1</marks>\n- Since $a>4$, $a=2+\\sqrt{5}$ (where $p=2, q=5$) <marks>A1</marks>\n\n6 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469487,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d12c6051-fe2b-4b98-bae0-e940bba280b6",
+    "specification": "Consider the functions $f(x) = 2x + 3$ and $g(x) = x^2 - 1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 487816,
+        "content": "Find the composite function $(f \\circ g)(x)$.",
+        "markscheme": "- Substitute $g(x)$ into $f(x)$: $f(g(x)) = 2(x^2 - 1) + 3$ <marks>A1</marks>\n\n- Expand brackets: $2x^2 - 2 + 3=2x^2 + 1$ <marks>M1</marks>\n\n<examTip>Remember to show each step of the composition clearly, starting with the inner function $g(x)$</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 487817,
+        "content": "Determine the domain of the composite function $(f \\circ g)(x)$.",
+        "markscheme": "- $(f\\circ g)(x)=2x^2+1$ has a domain of all numbers such that $x\\in \\reals$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 487818,
+        "content": "Find the range of the composite function $(f \\circ g)(x)$.",
+        "markscheme": "- $(f\\circ g)(x)$ is a quadratic with $a=2>0$ hence it's concave up. <marks>R1</marks>\n\n- Hence it has a minimum at the vertex. Since $b=0$ in this case, then the vertex is at $x=0$ such that the minimum is at $y=1$ <marks>R1</marks>\n\n- Therefore range is $[1,\\infty)$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 487819,
+        "content": "Determine if the composite function $(f \\circ g)(x)$ has an inverse for $x\\in \\reals$",
+        "markscheme": "- Since this is a quadratic function (opens upward), it fails the horizontal line test <marks>R1</marks>\n\n- Therefore $(f \\circ g)(x)$ is not one-to-one and has no inverse function over all real numbers <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 868008,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "d70fc02f-1d15-430e-8007-83e2f09b387e",
+    "specification": "Consider the function $f(x)=\\ln (x+1)$, where $x \\geq 0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070775,
+        "content": "Show that the inverse function of $f$ is given by $f^{-1}(x)=e^x-1$",
+        "markscheme": "- Start with $y=\\ln (x+1)$\n- Exponentiate both sides to get $e^y=x+1$, so $x=e^y-1$ <marks>A1</marks>\n- Therefore, $f^{-1}(x)=e^x-1$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070776,
+        "content": "State the domain and range of $f^{-1}$",
+        "markscheme": "- State the domain: $x \\geq 0$ (or $[0, \\infty)$) <marks>A1</marks>\n- State the range: $y \\geq 0$ (or $[0, \\infty)$) <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070777,
+        "content": "A container is designed such that the height of the liquid at any time is modeled by the function $f(t)$ where $t$ is the time in seconds.\n\nAt what time is the height 2 meters?",
+        "markscheme": "- Set $f(t)=2 \\Rightarrow \\ln(t+1)=2$\n- Solve for $t$: $t+1 = e^2 \\Rightarrow t = e^2 - 1$ seconds <marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070778,
+        "content": "Another container's height can be modelled by the function $h(t)=f(g(t))$ where $g(x)=x^2e^x$.\n\nFind the rate of change in its height with respect to time.",
+        "markscheme": "- Attempt to find the derivative using the chain rule: $h'(t) = f'(g(t)) \\times g'(t)$ <marks>M1</marks>\n- Substitute derivatives: $\\frac{1}{t^2e^t+1}\\times(2te^t + t^2e^t)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070779,
+        "content": "At the first second, which container's height increases faster?",
+        "markscheme": "- Find the rate of change for the first container: $f'(t) = \\frac{1}{1+t}$ <marks>A1</marks>\n- Evaluate at $t=1$: $f'(1) = \\frac{1}{2}$ <marks>A1</marks>\n- Evaluate the rate for the second container at $t=1$: $h'(1) = \\frac{1}{e+1}(2e+e)=\\frac{3e}{e+1}$ <marks>A1</marks>\n- Compare the values: $\\frac{3e}{e+1} > \\frac{3e}{2e} = 1.5 > 0.5$ (since $e > 1$) <marks>M1</marks>\n- Conclude that the second container's rate of change is higher <marks>A1</marks>\n\n5 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457793,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e03384cf-df11-44f7-9e98-fb05dd1f75a6",
+    "specification": "Consider the function $g(x) = \\sqrt{4x-12}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071027,
+        "content": "Find the domain of the function $g(x)$.",
+        "markscheme": "- Set up inequality for non-negative radicand: $4x - 12 \\geq 0$ <marks>M1</marks>\n\n- Solve inequality: $4x \\geq 12 \\implies x \\geq 3$ <marks>A1</marks>\n\n- Express domain in interval notation: $x \\in [3,\\infty)$ <marks>A1</marks>\n\n3 marks total\n\n<note>Square bracket used at 3 since equality is included. Allow any other valid notation.</note>\n<note>Common Mistake: Using a parenthesis instead of square bracket at $x = 3$.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071028,
+        "content": "Find the inverse of the function $g(x)$.",
+        "markscheme": "- Attempt to interchange $x$ and $y$: $x = \\sqrt{4y-12}$ <marks>M1</marks>\n\n- Square both sides and rearrange: $x^2 = 4y-12 \\implies 4y = x^2 + 12$ <marks>A1</marks>\n\n- State the inverse function: $g^{-1}(x) = \\frac{x^2+12}{4}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Always verify domain and range when finding inverse functions.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_swap",
+              "label": "Algebraic Variable Swap",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "To find the inverse function using the Algebraic Variable Swap method, first write the function in terms of $y$ and $x$.\n\n$$y = \\sqrt{4x-12}$$",
+                  "highlights": [
+                    {
+                      "text": "Find the inverse of the function",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Swap variables",
+                  "content": "Interchange $x$ and $y$. This step effectively switches the domain and range, which is the definition of an inverse function.\n\n$$x = \\sqrt{4y-12}$$",
+                  "highlights": [
+                    {
+                      "text": "Attempt to interchange $x$ and $y$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Isolate the y term",
+                  "content": "To solve for $y$, we first need to remove the square root. Square both sides of the equation:\n\n$$x^2 = 4y - 12$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve for y",
+                  "content": "Rearrange the equation to make $y$ the subject. Add 12 to both sides and then divide by 4:\n\n$$\\begin{aligned} x^2 + 12 &= 4y \\\\ \\frac{x^2 + 12}{4} &= y \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the inverse function",
+                  "content": "Replace $y$ with the inverse notation $g^{-1}(x)$ to give the final answer:\n\n$$g^{-1}(x) = \\frac{x^2+12}{4}$$",
+                  "highlights": [
+                    {
+                      "text": "State the inverse function",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Verify with calculator",
+                  "content": "You can verify your inverse function by testing a value. \n\nLet's calculate $g(7)$:\n$$g(7) = \\sqrt{4(7)-12} = \\sqrt{16} = 4$$\n\nNow, input this result ($x=4$) into your inverse function $g^{-1}(x)$. If correct, it should return the original value ($7$):\n$$g^{-1}(4) = \\frac{4^2+12}{4} = \\frac{16+12}{4} = \\frac{28}{4} = 7$$\n\nSince we got back to $7$, the inverse is correct.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(4*7-12)",
+                        "instructions": "Calculate the value of the original function at x=7"
+                      },
+                      "ti84": {
+                        "expression": "sqrt(4*7-12)",
+                        "instructions": "Calculate the value of the original function at x=7"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{4(7)-12}",
+                        "instructions": "Calculate the value of the original function at x=7"
+                      },
+                      "description": "Calculate g(7)"
+                    },
+                    {
+                      "gdc": {
+                        "expression": "(4^2+12)/4",
+                        "instructions": "Calculate the inverse function value at x=4"
+                      },
+                      "ti84": {
+                        "expression": "(4^2+12)/4",
+                        "instructions": "Calculate the inverse function value at x=4"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{4^2+12}{4}",
+                        "instructions": "Calculate the inverse function value at x=4"
+                      },
+                      "description": "Calculate g inverse of 4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "reverse_operations",
+              "label": "Reverse Operations Method",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the function's operations",
+                  "content": "To find the inverse function, we first identify the sequence of operations applied to $x$ in the original function $g(x) = \\sqrt{4x-12}$.\n\nFollowing the order of operations (PEMDAS/BODMAS):\n1. **Multiply by 4**: The input $x$ is multiplied by 4 ($4x$).\n2. **Subtract 12**: Then 12 is subtracted ($4x - 12$).\n3. **Square root**: Finally, the square root is taken ($\\sqrt{4x-12}$).\n\nThis sequence maps an input $x$ to an output $y$.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "g(x) = \\sqrt{4x-12}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Determine the reverse operations",
+                  "content": "To find the inverse, we must reverse each operation and apply them in the **reverse order**.\n\n**Forward Sequence** $\\rightarrow$ **Reverse Sequence**:\n1. Square root $\\rightarrow$ **Square** (raise to power of 2)\n2. Subtract 12 $\\rightarrow$ **Add 12**\n3. Multiply by 4 $\\rightarrow$ **Divide by 4**",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Set up the algebraic equation",
+                  "content": "In IB exams, you earn a method mark (**M1**) for explicitly attempting to interchange $x$ and $y$. We start with $y = \\sqrt{4x-12}$ and swap the variables:\n\n$$x = \\sqrt{4y-12}$$\n\nNow, we solve for $y$ by applying our reverse operations sequence to $x$.",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply reverse operations",
+                  "content": "We apply the reverse operations step-by-step to isolate $y$:\n\n1. **Square both sides** (Reverse of square root):\n   $$x^2 = 4y - 12$$\n\n2. **Add 12 to both sides** (Reverse of subtraction):\n   $$x^2 + 12 = 4y$$\n\n3. **Divide by 4** (Reverse of multiplication):\n   $$\\frac{x^2 + 12}{4} = y$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the inverse function",
+                  "content": "Replacing $y$ with the inverse notation $g^{-1}(x)$, we get the final answer:\n\n$$g^{-1}(x) = \\frac{x^2 + 12}{4}$$\n\nThis can also be written as $g^{-1}(x) = \\frac{1}{4}x^2 + 3$. Be careful to note that since the original function involves a square root, the domain of the inverse is restricted to $x \\ge 0$ (the range of the original function), though the question doesn't explicitly ask for this.",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Verify with calculator",
+                  "content": "We can verify our inverse function using a specific point. Let's test with $x=4$ in the original function:\n\n$$g(4) = \\sqrt{4(4)-12} = \\sqrt{16-12} = \\sqrt{4} = 2$$\n\nNow, we plug the output $2$ into our inverse function. We should get $4$ back:\n\n$$g^{-1}(2) = \\frac{2^2 + 12}{4} = \\frac{4 + 12}{4} = \\frac{16}{4} = 4$$\n\nSince we returned to the original input, our inverse calculation is correct.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(4*4-12)",
+                        "instructions": "1. Define g(x) = sqrt(4x-12)\n2. Calculate g(4)\n3. Calculate (2^2 + 12) / 4"
+                      },
+                      "ti84": {
+                        "expression": "sqrt(4*4-12)",
+                        "instructions": "1. Calculate g(4): Press [2nd] [x^2] (sqrt), then 4 * 4 - 12 [ENTER]\n2. Calculate inverse at result: (Ans^2 + 12) / 4 [ENTER]"
+                      },
+                      "desmos": {
+                        "expression": "g(x) = \\sqrt{4x-12}",
+                        "instructions": "1. Type g(x) = sqrt(4x-12)\n2. Type f(x) = (x^2+12)/4\n3. Evaluate g(4) and f(2)"
+                      },
+                      "description": "Calculate g(4) and g_inverse(2) to verify they are inverses."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:08:18.128Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1071029,
+        "content": "Find the range of the inverse function $g^{-1}(x)$.",
+        "markscheme": "- Identify relationship between domain and range: Range of $g^{-1}(x)$ is equal to domain of $g(x)$ <marks>M1</marks>\n\n- State the range: $y \\in [3, \\infty)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457879,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e19cf71f-cf29-43d0-b6c6-958671fe3663",
+    "specification": "Consider the function $g(x)=\\sqrt{x^2-1}$, where $1 \\leq x \\leq 2$. The coordinate axes are measured in metres.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1076349,
+        "content": "Show that the inverse function of $g$ is given by $g^{-1}(x)=\\sqrt{x^2+1}$.",
+        "markscheme": "- Interchanging $x$ and $y$: $y = \\sqrt{x^2-1}$ becomes $x = \\sqrt{y^2-1}$ <marks>M1</marks>\n\n- $x^2 = y^2 - 1$\n\n- $y^2 = x^2 + 1$\n\n- $y = \\sqrt{x^2 + 1}$\n\n- Therefore, $g^{-1}(x) = \\sqrt{x^2 + 1}$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to clearly show each step of the process when finding the inverse function</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_inversion",
+              "label": "Algebraic Inversion",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "Start by writing the function $g(x)$ as an equation using $y$.\n\n$$y = \\sqrt{x^2 - 1}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Interchange x and y",
+                  "content": "To find the inverse, swap the variables $x$ and $y$. This is the key step in the **Algebraic Inversion** method.\n\n$$x = \\sqrt{y^2 - 1}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Square both sides",
+                  "content": "To eliminate the square root, square both sides of the equation.\n\n$$x^2 = y^2 - 1$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Isolate y",
+                  "content": "Rearrange the equation to make $y^2$ the subject by adding 1 to both sides.\n\n$$y^2 = x^2 + 1$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for y",
+                  "content": "Take the square root of both sides. Since the original domain $1 \\leq x \\leq 2$ consists of positive values, the range of the inverse function (the new $y$) must also be positive. Therefore, we take the positive root.\n\n$$y = \\sqrt{x^2 + 1}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(3)",
+                        "instructions": "1. Calculate g(2): sqrt(2^2 - 1)\n2. Use the result in the inverse: sqrt(Ans^2 + 1)"
+                      },
+                      "ti84": {
+                        "expression": "√(3)",
+                        "instructions": "1. Calculate g(2): √(2^2 - 1)\n2. Use the result in the inverse: √(Ans^2 + 1)"
+                      },
+                      "desmos": {
+                        "expression": "sqrt((sqrt(2^2-1))^2 + 1)",
+                        "instructions": "Define g(x) = sqrt(x^2-1) and f(x) = sqrt(x^2+1). Check f(g(2))."
+                      },
+                      "description": "Verify the inverse relationship with a test value (e.g., x = 2)."
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "1 \\leq x \\leq 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final answer",
+                  "content": "Replace $y$ with the inverse notation $g^{-1}(x)$ to show the final result.\n\n$$g^{-1}(x) = \\sqrt{x^2 + 1}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:58:59.057Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1076350,
+        "content": "State the domain and range of $g^{-1}$.",
+        "markscheme": "- Domain: $0 \\leq x \\leq \\sqrt{3}$ or $[0, \\sqrt{3}]$ or $[0, 1.73]$ <marks>A1</marks>\n\n- Range: $1 \\leq y \\leq 2$ or $1 \\leq g^{-1}(x) \\leq 2$ or $[1, 2]$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076351,
+        "content": "Sketch the curve $y=g(x)$, clearly indicating the coordinates of the endpoints.\n\n![Graph of g(x)](https://pub-images.revisiondojo.com/plots/3665899c-c21a-4057-9ae9-8081114709ba.png)",
+        "markscheme": "- Correct shape (concave down) within the given domain $1 \\leq x \\leq 2$ <marks>A1</marks>\n\n- Correct endpoints: $(1,0)$ and $(2, \\sqrt{3})$ or $(2,1.73)$ <marks>A1</marks>\n\n2 marks total\n\n<note>The coordinates of endpoints may be seen on the graph or marked on the axes.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "point_evaluation",
+              "label": "Point Evaluation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify evaluation points",
+                  "content": "To sketch the curve accurately using the point evaluation method, we need to calculate the coordinates of the endpoints. The domain is given as $1 \\leq x \\leq 2$, so we will evaluate the function $g(x)$ at $x = 1$ and $x = 2$.",
+                  "highlights": [
+                    {
+                      "text": "1 \\leq x \\leq 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Evaluate at lower bound",
+                  "content": "Substitute $x = 1$ into the function $g(x) = \\sqrt{x^2 - 1}$ to find the starting point of the curve:\n\n$$g(1) = \\sqrt{1^2 - 1} = \\sqrt{1 - 1} = \\sqrt{0} = 0$$\n\nSo, the first endpoint is at coordinates $(1, 0)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(1^2 - 1)",
+                        "instructions": "Enter the expression for x=1:"
+                      },
+                      "ti84": {
+                        "expression": "√(1^2 - 1)",
+                        "instructions": "Enter the expression for x=1:"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{1^2 - 1}",
+                        "instructions": "Type the expression:"
+                      },
+                      "description": "Calculate g(1)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "g(x)=\\sqrt{x^2-1}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Evaluate at upper bound",
+                  "content": "Substitute $x = 2$ into the function to find the ending point of the curve:\n\n$$g(2) = \\sqrt{2^2 - 1} = \\sqrt{4 - 1} = \\sqrt{3}$$\n\nUsing a calculator, we find $\\sqrt{3} \\approx 1.73$. The coordinate is $(2, \\sqrt{3})$ or approximately $(2, 1.73)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(2^2 - 1)",
+                        "instructions": "Enter the expression for x=2:"
+                      },
+                      "ti84": {
+                        "expression": "√(2^2 - 1)",
+                        "instructions": "Enter the expression for x=2:"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{2^2 - 1}",
+                        "instructions": "Type the expression:"
+                      },
+                      "description": "Calculate g(2)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Sketch the curve",
+                  "content": "Plot the two endpoints $(1, 0)$ and $(2, \\sqrt{3})$ on a set of axes.\n\nSince $g(x)$ involves a square root, the rate of increase slows down as $x$ increases, giving the curve a **concave down** shape (bulging upwards). Draw a smooth curve connecting the points.\n\n**Marks awarded for:**\n1.  Correct shape (concave down).\n2.  Clearly labeling the endpoints $(1, 0)$ and $(2, \\sqrt{3})$.",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "gdc_graphing",
+              "label": "Graphing Calculator",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Plot function on GDC",
+                  "content": "First, enter the function $g(x)=\\sqrt{x^2-1}$ into your graphing calculator. Since the domain is restricted to $1 \\leq x \\leq 2$, you can adjust your viewing window or ignore the parts of the graph outside this range.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(x^2-1)",
+                        "instructions": "1. Go to Graph menu\n2. Input y1 = \\sqrt{x^2-1}\n3. Set View Window: x from 0 to 3\n4. Draw"
+                      },
+                      "ti84": {
+                        "expression": "\\sqrt{x^2-1}",
+                        "instructions": "1. Press [Y=]\n2. Enter \\Y1 = \\sqrt{X^2-1}\n3. Press [WINDOW]\n4. Set Xmin = 0, Xmax = 3, Ymin = -1, Ymax = 3\n5. Press [GRAPH]"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{x^2-1}",
+                        "instructions": "Type g(x) = \\sqrt{x^2-1} \\{1 <= x <= 2\\}"
+                      },
+                      "description": "Plot the function g(x)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "g(x)=\\sqrt{x^2-1}",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "1 \\leq x \\leq 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find endpoint coordinates",
+                  "content": "Use your calculator's **Trace** or **Table** feature to find the exact coordinates at the limits of the domain: $x=1$ and $x=2$.\n\nFor $x=1$:\n$$g(1) = \\sqrt{1^2 - 1} = \\sqrt{0} = 0$$\nPoint: $(1, 0)$\n\nFor $x=2$:\n$$g(2) = \\sqrt{2^2 - 1} = \\sqrt{3} \\approx 1.73$$\nPoint: $(2, \\sqrt{3})$ or $(2, 1.73)$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Select Trace or G-Solve\n2. Input x-value 1 -> y=0\n3. Input x-value 2 -> y=1.732"
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [2nd] [TRACE] (CALC)\n2. Select 1:value\n3. Enter X = 1, press [ENTER] -> y=0\n4. Repeat for X = 2 -> y=1.732..."
+                      },
+                      "desmos": {
+                        "instructions": "Click on the endpoints of the graph line segment."
+                      },
+                      "description": "Calculate function values at endpoints"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Observe the shape",
+                  "content": "Look at the graph on your screen between $x=1$ and $x=2$. Notice two key features required for the sketch:\n1. The function is **increasing**.\n2. The shape is **concave down** (the gradient is getting less steep as $x$ increases).\n\nThe curve starts steeply at $(1,0)$ and curves gently towards $(2, 1.73)$.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Correct shape (concave down)",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Draw the sketch",
+                  "content": "Draw the axes and plot the points you found. Connect them with a smooth, concave down curve.\n\n**Checklist for full marks:**\n- Mark the endpoint $(1, 0)$ on the x-axis.\n- Mark the endpoint $(2, \\sqrt{3})$ or $(2, 1.73)$.\n- Ensure the curve bows outward (concave down), not inward.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:03:02.089Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1076352,
+        "content": "When $g(x)$ is rotated about the $y$ axis, it forms a vessel.\n\nShow that the volume, $V \\text{ m}^3$, of liquid in the vessel when it is filled to a height of $h$ metres is given by $V=\\pi(\\frac{1}{3}h^3+h)$.",
+        "markscheme": "- Since $y=g(x)=\\sqrt{x^2-1}$ hence $x=\\sqrt{y^2+1}$ <marks>M1</marks>\n\n- $V=\\pi \\int_{0}^{h}\\left(\\sqrt{y^2+1}\\right)^2 \\mathrm{d} y\\left(=\\pi \\int_{0}^{h}\\left(y^2+1\\right) \\mathrm{d} y\\right)$ <marks>A1</marks>\n\n- $=\\pi\\left[\\frac{1}{3} y^3+y\\right]_{0}^{h}$\n\n- $=\\pi\\left(\\frac{1}{3} h^3+h\\right)$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award marks as appropriate for correct work using a different variable e.g. $\\pi \\int_{0}^{h}\\left(\\sqrt{x^2+1}\\right)^2 \\mathrm{d} x$</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076353,
+        "content": "Find the maximum volume of the vessel.",
+        "markscheme": "- $0 \\leq y \\leq \\sqrt{3}$ hence the maximum height is $h=\\sqrt{3}$\n\n- Maximum Volume $= \\pi(\\frac{1}{3}\\sqrt{3}^3 + \\sqrt{3}) = 2\\sqrt{3}\\pi \\approx 10.9$ <marks>A1</marks>\n\n1 mark total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076354,
+        "content": "Find the rate of change of the height of the liquid when the vessel is filled to half its maximum volume, given that liquid is flowing into the vessel at a rate of $0.4 \\text{ m}^3\\text{ s}^{-1}$.",
+        "markscheme": "- Attempt to find the height of the tank when $V=5.4414 \\ldots(=\\sqrt{3} \\pi)$ <marks>M1</marks>\n\n- $\\pi\\left(\\frac{1}{3} h^3+h\\right)=5.4414 \\ldots(=\\sqrt{3} \\pi)$\n\n- $h=1.1818...$ <marks>A1</marks>\n\n- Attempt to use the chain rule or differentiate $V=\\pi\\left(\\frac{1}{3} h^3+h\\right)$ with respect to $t$ <marks>M1</marks>\n\n- $\\frac{\\mathrm{d} h}{\\mathrm{d} t}=\\frac{\\mathrm{d} h}{\\mathrm{d} V} \\times \\frac{\\mathrm{d} V}{\\mathrm{d} t}=\\frac{1}{\\pi\\left(h^2+1\\right)} \\times \\frac{\\mathrm{d} V}{\\mathrm{d} t}$ OR $\\frac{\\mathrm{d} V}{\\mathrm{d} t}=\\pi\\left(h^2+1\\right) \\frac{\\mathrm{d} h}{\\mathrm{d} t}$\n\n- Attempt to substitute their $h$ and $\\frac{\\mathrm{d} V}{\\mathrm{d} t}=0.4$ <marks>M1</marks>\n\n- $\\frac{\\mathrm{d} h}{\\mathrm{d} t}=\\frac{0.4}{\\pi\\left((1.1818 \\ldots)^2+1\\right)}=0.053124 \\ldots$\n\n- $=0.0531\\left(\\mathrm{m} \\mathrm{s}^{-1}\\right)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461224,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ff033ae8-426b-4c82-ad02-2dfccd0c126b",
+    "specification": "Consider the function $g(x) = \\ln(x^2 - 1)$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087384,
+        "content": "Find the domain of the function $g(x)$.",
+        "markscheme": "- **Set up** domain condition: $x^2 - 1 > 0$ (argument of ln must be positive) <marks>M1</marks>\n- **Recognize** cases: $(x-1)(x+1) > 0$ implies either $(x-1)>0$ and $(x+1)>0$ OR $(x-1)<0$ and $(x+1)<0$ <marks>A1</marks>\n- **Analyze** condition 1: $x>1$ and $x>-1 \\implies x>1$ <marks>A1</marks>\n- **Analyze** condition 2: $x<1$ and $x<-1 \\implies x<-1$ <marks>A1</marks>\n- **State** domain: $\\{x \\in \\mathbb{R} \\mid x < -1 \\text{ or } x > 1\\}$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award full marks for correct answer with clear working</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087385,
+        "content": "Find the inverse of the function $g(x)$ restricted to the domain $(-\\infty,-1)$.",
+        "markscheme": "- **Attempt** to solve for $x$ <marks>M1</marks>\n- **Isolate** $x^2$: $e^y = x^2 - 1 \\implies x^2 = e^y + 1$ <marks>A1</marks>\n- **Solve** for $x$: $x = \\pm\\sqrt{e^y + 1}$ <marks>A1</marks>\n- **Justify** sign selection: $\\sqrt{e^y+1} > 1, \\, \\forall y \\in \\mathbb{R}$, hence since domain is $x < -1$ we must have the negative in front of the square root <marks>R1</marks>\n- **State** inverse function: $g^{-1}(x)=-\\sqrt{e^x+1}$ <marks>A1</marks>\n\n5 marks total\n\n<note>Must show algebraic steps and justify sign selection for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469490,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

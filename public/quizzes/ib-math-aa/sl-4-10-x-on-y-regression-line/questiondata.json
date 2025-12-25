@@ -1,0 +1,792 @@
+[
+  {
+    "id": "1ce2ad66-e6e0-4366-b6c0-d8060e155b97",
+    "specification": "A café records the daily temperature, $d{ }^{\\circ} \\mathrm{C}$, and the number of coffees sold, $c$, over seven days.\n\n| $d\\left({ }^{\\circ} \\mathrm{C}\\right)$ | 15 | 18 | 20 | 22 | 25 | 28 | 30 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $c$ | 60 | 55 | 50 | 45 | 40 | 35 | 30 |\n\nThe regression line of $c$ on $d$ is $c=-2 d+85$. Let $L_{1}$ be the regression line of $d$ on $c$, given by $d=k c+m$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038849,
+        "content": "Find the values of $k$ and $m$.",
+        "markscheme": "At the mean point $(\\bar{d}, \\bar{c})$ :\n\n$$\n\\begin{aligned}\n& \\bar{d}=\\frac{15+18+20+22+25+28+30}{7} \\approx 22.57, \\\\\n& \\bar{c}=\\frac{60+55+50+45+40+35+30}{7} \\approx 45 .\n\\end{aligned}\n$$\n\nUsing $c=-2 d+85$, check: $c=-2 \\times 22.57+85 \\approx 39.86 \\approx 45$ (adjust for precision).\n<marks>M1</marks>\n\n\nFor $d=k c+m$, use mean point and another, e.g., (15, 60):\n$22.57=k \\times 45+m, 15=k \\times 60+m$.\n\nSubtract: $22.57-15=k(45-60) \\Longrightarrow 7.57=-15 k \\Longrightarrow k \\approx-0.505$.\n\n$m=15-(-0.505) \\times 60 \\approx 15+30.3 \\approx 45.3$.\n\n$k \\approx-0.505, m \\approx 45.3$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038850,
+        "content": "Estimate the temperature when 42 coffees are sold.",
+        "markscheme": "Using $d=-0.505 c+45.3$,\n<marks>M1</marks>\n\n\n$$\nd=-0.505 \\times 42+45.3 \\approx-21.21+45.3 \\approx 24.1^{\\circ} \\mathrm{C}\n$$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420541,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "2d68af68-09e6-4b01-b1fa-736685a77230",
+    "specification": "A dataset records study-hours \\(x\\) and test scores \\(y\\) for eight students:\n\\[\n\\begin{array}{c|cccccccc}\nx & 2&4&5&7&9&12&15&18\\\\ \\hline\ny & 30&28&25&21&20&17&14&12\n\\end{array}\n\\]\n\n(a) Using technology, find (i) \\(r\\); (ii) the regression line \\(y=ax+b\\); (iii) the regression line \\(x=cy+d\\). [5]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061334,
+        "content": "Using technology, find (i) \\(r\\); (ii) the regression line \\(y=ax+b\\); (iii) the regression line \\(x=cy+d\\).",
+        "markscheme": "- \\(r\\approx -0.981\\). <marks>M1A1</marks>\n- \\(y\\) on \\(x\\): \\(a\\approx-1.1318,\\ b\\approx31.0614.\\) <marks>M1A1</marks>\n- \\(x\\) on \\(y\\): \\(c\\approx-0.85019,\\ d\\approx26.7478.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061335,
+        "content": "Predict \\(y\\) at \\(x=10\\) and find the residual for \\((7,21)\\).",
+        "markscheme": "- \\(\\hat y\\approx19.74.\\) <marks>A1</marks>\n- \\(\\hat y(7)\\approx23.14\\Rightarrow \\text{residual}=21-23.14\\approx -2.14.\\) <marks>M1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061336,
+        "content": "Using \\(x\\) on \\(y\\), estimate \\(x\\) for \\(y=16\\); then invert \\(y=ax+b\\) to estimate \\(x\\) when \\(y=16\\). Explain the difference.",
+        "markscheme": "- \\(x\\approx -0.85019\\cdot16+26.7478\\approx 13.15.\\) <marks>M1A1</marks>\n- Inverting \\(y=ax+b\\): \\(x=\\dfrac{16-31.0614}{-1.1318}\\approx 13.31.\\) <marks>M1</marks>\n- Different regression targets (vertical vs horizontal errors) ⇒ lines are not inverses unless \\(|r|=1\\). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061337,
+        "content": "Compute \\(r^2\\) and interpret; comment on extrapolating to \\(x=25\\).",
+        "markscheme": "- \\(r^2\\approx0.962\\): about \\(96.2\\%\\) of variance in \\(y\\) is explained linearly by \\(x\\). <marks>M1A1</marks>\n- \\(x=25\\) is outside the data range; linearity may fail (e.g., ceiling/saturation) ⇒ extrapolation unreliable. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451393,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "3a8e1cd7-90d6-4d94-8c86-aa4943ce8c96",
+    "specification": "A gym tracks the number of push-ups, $p$, and the heart rate, $h$ beats per minute, of nine members after a workout.\n![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-03.jpg?height=512&width=549&top_left_y=1674&top_left_x=759)\n\nThe regression line of $h$ on $p$ is $h=2 p+80$. The regression line of $p$ on $h$ is $p=0.4 h-28$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038846,
+        "content": "Estimate the heart rate for a member who does 38 push-ups.",
+        "markscheme": "Using $h=2 p+80$,\n<marks>M1</marks>\n\n$$\nh=2 \\times 38+80=76+80=156 \\text { bpm }\n$$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038847,
+        "content": "Find the mean number of push-ups, $\\bar{p}$.",
+        "markscheme": "Solve the system at the mean point $(\\bar{p}, \\bar{h})$ :\n\n$$\nh=2 p+80, p=0.4 h-28 .\n$$\n\nSubstitute $p=0.4 h-28$ into $h=2 p+80$ :\n\n$h=2(0.4 h-28)+80=0.8 h-56+80=0.8 h+24$.\n\n$h-0.8 h=24 \\Longrightarrow 0.2 h=24 \\Longrightarrow h=120$.\n\n$p=0.4 \\times 120-28=48-28=20$.\n\nCheck: $h=2 \\times 20+80=120$.\n$\\bar{p}=20$ push-ups\n<marks>A1</marks>\n<marks>M1</marks>\n<marks>M1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038848,
+        "content": "On the grid above, sketch the regression line of $p$ on $h$.",
+        "markscheme": "![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-04.jpg?height=515&width=552&top_left_y=1053&top_left_x=809)\n\nPlot $p=0.4 h-28$ (or $h=2.5 p+70$ ) using points, e.g., $(10,95),(50,195)$, and draw within the grid.\n\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420540,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "40943c29-3db6-4c9b-9947-cfc68f5f61dd",
+    "specification": "Three scatter diagrams ( $\\mathrm{A}, \\mathrm{B}, \\mathrm{C}$ ) show relationships between variables $x, y$, and $z$ over time in an experiment.\n![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-09.jpg?height=386&width=938&top_left_y=715&top_left_x=573)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038831,
+        "content": "Identify which diagram shows (i) no correlation, (ii) strong positive correlation, (iii) strong negative correlation.",
+        "markscheme": "(a) (i) Diagram A: no correlation,\n<marks>A1</marks>\n\n(ii) Diagram B: strong positive correlation,\n<marks>A1</marks>\n\n(iii) Diagram C: strong negative correlation\nmarks\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038832,
+        "content": "Given correlation coefficients: $0.95,-0.90,0.10,-0.05,1.20$, assign the appropriate coefficient to each diagram and explain why 1.20 is rejected.",
+        "markscheme": "(b) Diagram A: -0.05 , Diagram B: 0.95 , Diagram C: -0.90 .\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n\n1.20 is rejected as correlation coefficients must be between -1 and 1 . marks\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420534,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "56d19c4e-68de-4332-b111-f75e2a911c38",
+    "specification": "A researcher investigates the relationship between weekly screen time, $s$ hours, and academic performance, $p$ (GPA out of 4.0), for 12 university students. The data follows a bivariate normal distribution.\n\n| $s$ (hours) | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 12 | 18 | 28 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $p$ (GPA) | 3.8 | 3.5 | 3.2 | 3.0 | 2.8 | 2.5 | 2.2 | 2.0 | 1.8 | 3.6 | 3.4 | 2.9 |",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038824,
+        "content": "Calculate Pearson's product moment correlation coefficient, $r$, and interpret its value in context.",
+        "markscheme": "Using GDC: $r \\approx-0.974$.\n<marks>A1</marks>\n\nStrong negative correlation; higher screen time is associated with lower GPA. \n<marks>M1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038825,
+        "content": "Find the equation of the regression line of $p$ on $s$.",
+        "markscheme": "$$\\bar{s}=\\frac{10+15+\\cdots+28}{12} \\approx 26.5, \\bar{p} \\approx 2.908$.\n<marks>M1</marks>\n\n\nSlope $b \\approx r \\cdot \\frac{s_{p}}{s_{s}} \\approx-0.974 \\cdot \\frac{0.595}{12.96} \\approx-0.0447$,\n\n$a=\\bar{p}-b \\bar{s} \\approx 2.908-(-0.0447) \\cdot 26.5 \\approx 4.093$.\n\n$p \\approx-0.045 s+4.09$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038826,
+        "content": "A stratified sample of 6 students is to be selected, proportional to screen time categories: low ( $<20$ hours), medium ( $20-35$ hours), and high ( $>35$ hours). Determine the number of students from each category.",
+        "markscheme": "Total students: 12. Categories: low (4), medium (5), high (3).\n\nSample size 6: low $\\frac{4}{12} \\cdot 6=2$,\n<marks>A1</marks>\n\nmedium $\\frac{5}{12} \\cdot 6 \\approx 2.5 \\rightarrow 3$,<marks>A1</marks>\n\n\nhigh $\\frac{3}{12} \\cdot 6=1.5 \\rightarrow 1$. \n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038827,
+        "content": "Estimate the GPA of a student with 22 hours of screen time, and comment on the reliability of this estimate.",
+        "markscheme": "$$p=-0.045 \\cdot 22+4.09 \\approx 3.1$.\n<marks>A1</marks>\n\n\n22 hours is within data range, and strong correlation ( $r \\approx-0.974$ ) suggests reliability.\n<marks>M1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420532,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6d06e2f6-3c26-43fd-b751-b4d79db962f2",
+    "specification": "A sports scientist studies the relationship between training hours per week, $t$, and sprint times, $s$ seconds, for 10 athletes. The mean point is $M(15,11.5)$.\n![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-12.jpg?height=517&width=535&top_left_y=581&top_left_x=766)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038819,
+        "content": "Describe the relationship and mark the mean point $M$.",
+        "markscheme": "Negative linear correlation.\n![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-12.jpg?height=515&width=530&top_left_y=1784&top_left_x=820)\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038820,
+        "content": "The regression line of $s$ on $t$ passes through ( $0,13.5$ ). Draw this line.",
+        "markscheme": "![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-13.jpg?height=518&width=538&top_left_y=252&top_left_x=813)\n\nSlope: $\\frac{11.5-13.5}{15- 0}=-0.133 $. Line: $s=-0.133 t+13.5$. \n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038821,
+        "content": "Find the equation of the regression line of $t$ on $s$.",
+        "markscheme": "(c) At $M(15,11.5)$, use another point, e.g., (10, 12.2):\n<marks>M1</marks>\n\n$t=a s+b, 15=a \\cdot 11.5+b, 10=a \\cdot 12.2+b$.\n\nSubtract: $5=a(-0.7) \\Longrightarrow a \\approx-7.143, b=15-(-7.143) \\cdot 11.5 \\approx 97.14$.\n\n$t \\approx-7.14 s+97.14$\n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038822,
+        "content": "Estimate the sprint time for 17 training hours and the training hours for a 11.3second sprint. Comment on the validity of each estimate.",
+        "markscheme": "Using $s=-0.133 t+13.5, s=-0.133 \\cdot 17+13.5 \\approx 11.24$ seconds.\n<marks>A1</marks>\n\nUsing $t=-7.14 s+97.14, t=-7.14 \\cdot 11.3+97.14 \\approx 16.46$ hours.\n<marks>A1</marks>\n\nBoth within data range, but $t$ on $s$ may be less reliable due to weaker causality. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420530,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "c0beccba-aa3f-4d8f-b6bb-56c0d3ef2b48",
+    "specification": "A study examines the relationship between daily water intake, $w$ liters, and energy levels, $e$ (rated 1-10), for nine individuals. The correlation coefficient is $r=0.85$.\n\n| $w$ (liters) | 1.5 | 2.0 | 2.5 | 3.0 | 3.5 | 2.2 | 2.8 | 1.8 | 3.2 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $e$ (rating) | 4 | 5 | 6 | 7 | 8 | 5 | 7 | 4 | 8 |",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038833,
+        "content": "Find the equation of the regression line of $e$ on $w$.",
+        "markscheme": "$$\\bar{w}=\\frac{1.5+2.0+2.5+3.0+3.5+2.2+2.8+1.8+3.2}{9} \\approx 2.5$,\n$\\bar{e}=\\frac{4+5+6+7+8+5+7+9+8}{9} \\approx 6$.\n\nSlope $b \\approx r \\cdot \\frac{s_{e}}{s_{w}} \\approx 0.85 \\cdot \\frac{1.414}{0.626} \\approx 1.92$,\n\n$a=\\bar{e}-b \\bar{w} \\approx 6-1.92 \\times 2.5 \\approx 1.2$.\n\n$e=1.92 w+1.2$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038834,
+        "content": "A person drinks 2.7 liters of water. Estimate their energy level.",
+        "markscheme": "Using $e=1.92 w+1.2$,\n<marks>M1</marks>\n\n$$\ne=1.92 \\times 2.7+1.2 \\approx 5.184+1.2 \\approx 6.38 \\approx 6\n$$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420535,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "139ebd3d-92c1-456d-8596-291a6439641e",
+    "specification": "A researcher collects data on the hours spent practicing a musical instrument, $m$, and the performance score, $p$, out of 100, for eight students.\n\n| $m$ (hours) | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $p$ (score) | 50 | 60 | 65 | 70 | 75 | 80 | 85 | 90 |\n\nLet $L_{1}$ be the regression line of $m$ on $p$, given by $m=a p+b$. Let $L_{2}$ be the regression line of $p$ on $m$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077986,
+        "content": "Find the values of $a$ and $b$.",
+        "markscheme": "$$\\bar{p}=\\frac{50+60+65+70+75+80+85+90}{8}=71.875, \\bar{m}=\\frac{2+4+6+8+10+12+14+16}{8}=9$\n\n$a=\\frac{\\sum\\left(p_{i}-\\bar{p}\\right)\\left(m_{i}-\\bar{m}\\right)}{\\sum\\left(p_{i}-\\bar{p}\\right)^{2}} \\approx 0.365$\n\n$b=\\bar{m}-a \\bar{p} \\approx 9-0.365 \\times 71.875 \\approx -17.2$\n\n$a \\approx 0.365, b \\approx -17.2$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077987,
+        "content": "Both lines intersect at the mean point ( $\\bar{m}, \\bar{p}$ ). Calculate $\\bar{m}$ and $\\bar{p}$.",
+        "markscheme": "Both lines pass through the mean point:\n\n$$\n\\bar{m}=9, \\bar{p}=71.875\n$$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077988,
+        "content": "A student practiced for 9 hours. Estimate their performance score using an appropriate regression line.",
+        "markscheme": "Evidence of using $L_{2}$ ($p$ on $m$):\n\n$p \\approx 2.71 m + 47.5$ <marks>M1</marks>\n\nSubstitute $m=9$:\n\n$p = 2.71(9) + 47.5 \\approx 71.9$ (accept 71.875)\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462456,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "35447f35-b852-4cfd-bdbf-1f38c2a3aa43",
+    "specification": "A school records the time spent on homework, $t$ hours, and test scores, $s$, for ten students. The regression line of $s$ on $t$ is $s=5t+40$. The regression line of $t$ on $s$ is $t=0.15s-4.5$.\n![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-10.jpg?height=518&width=532&top_left_y=252&top_left_x=765)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077648,
+        "content": "Find the mean time spent on homework, $\\bar{t}$.",
+        "markscheme": "- Attempt to solve at mean point $(\\bar{t}, \\bar{s})$ <marks>M1</marks>\n\n- Substitute $t=0.15s-4.5$ into $s=5t+40$: <marks>M1</marks>\n\n- $s=5(0.15s-4.5)+40 \\Rightarrow s=0.75s-22.5+40 \\Rightarrow s=0.75s+17.5$\n\n- $0.25s=17.5 \\Rightarrow s=70$\n\n- $t=0.15(70)-4.5=10.5-4.5=6$\n\n- $\\bar{t}=6$ hours <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077649,
+        "content": "A student scores 72 on the test. Estimate their homework time using an appropriate regression line.",
+        "markscheme": "- Attempt to substitute $s=72$ into $t=0.15s-4.5$ <marks>M1</marks>\n\n- $t=0.15(72)-4.5=10.8-4.5$\n\n- $t=6.3$ hours <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "regression_selection",
+              "label": "Using Regression Line of t on s",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the given information",
+                  "content": "We are given a student's test score, $s = 72$, and asked to estimate their homework time, $t$. We have two regression equations available:\n1. The regression line of $s$ on $t$: $s=5t+40$\n2. The regression line of $t$ on $s$: $t=0.15s-4.5$",
+                  "highlights": [
+                    {
+                      "text": "scores 72",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Select the correct regression line",
+                  "content": "In statistics, when you want to estimate a variable $Y$ based on a known value of $X$, you must use the regression line of **$Y$ on $X$**. This line is specifically calculated to minimize the error in estimating $Y$.\n\nSince we want to estimate $t$ given a value of $s$, we must use the **regression line of $t$ on $s$**.\n\n$$t = 0.15s - 4.5$$",
+                  "highlights": [
+                    {
+                      "text": "regression line of t on s is t=0.15s-4.5",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Substitute the value",
+                  "content": "Substitute the score $s=72$ into the selected equation to find $t$:\n\n$$t = 0.15(72) - 4.5$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.15 * 72 - 4.5",
+                        "instructions": "In the calculation view, enter:"
+                      },
+                      "ti84": {
+                        "expression": "0.15 * 72 - 4.5",
+                        "instructions": "Type the expression directly into the home screen:"
+                      },
+                      "desmos": {
+                        "expression": "0.15 * 72 - 4.5",
+                        "instructions": "Type into an input line:"
+                      },
+                      "description": "Calculate the value of t"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the final answer",
+                  "content": "Calculate the result:\n\n$$0.15(72) = 10.8$$\n$$t = 10.8 - 4.5$$\n$$t = 6.3$$\n\nThe estimated homework time is **6.3 hours**."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:52:39.098Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077650,
+        "content": "Comment on the validity of using the regression line of $s$ on $t$ to predict the score for a student who spent 12 hours on homework.",
+        "markscheme": "- State that 12 hours is outside the data range (1-10 hours) <marks>A1</marks>\n\n- State that extrapolation may lead to unreliable predictions <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462202,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "454c875b-be7b-4318-91dd-edc291e870e9",
+    "specification": "The table below shows the number of hours, $h$, a group of six students spent on homework and their corresponding test scores, $s$, out of 100 .\n\n| $h$ (hours) | 1 | 3 | 5 | 7 | 9 | 11 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $s$ (score) | 40 | 55 | 60 | 70 | 80 | 85 |\n\nLet $L_{1}$ be the regression line of $h$ on $s$, given by $h=a s+b$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077709,
+        "content": "Calculate the values of $a$ and $b$.",
+        "markscheme": "- Calculate the mean values: $\\bar{s} = \\frac{40+55+60+70+80+85}{6} = 65$ and $\\bar{h} = \\frac{1+3+5+7+9+11}{6} = 6$\n- Calculate the value of $a$: $a = \\frac{\\sum(s_i-\\bar{s})(h_i-\\bar{h})}{\\sum(s_i-\\bar{s})^2} = \\frac{310}{1400} \\approx 0.221$ <marks>A1</marks>\n- Calculate the value of $b$: $b = \\bar{h} - a\\bar{s} \\approx 6 - 0.221(65) \\approx -8.39$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077710,
+        "content": "Let $L_{2}$ be the regression line of $s$ on $h$. Both lines intersect at the point $(\\bar{h}, \\bar{s})$. Find the values of $\\bar{h}$ and $\\bar{s}$.",
+        "markscheme": "- Identify that both lines pass through the mean point $(\\bar{h}, \\bar{s})$\n- State the values: $\\bar{h} = 6$ <marks>A1</marks>\n- State the values: $\\bar{s} = 65$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462251,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c1cd05b8-397c-4c0c-940b-de4a737426e3",
+    "specification": "A teacher investigates the relationship between the number of revision hours, $h$, and exam marks, $m$, for seven students. The mean revision hours is 20 , and the mean exam mark is 65 .\n![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-07.jpg?height=513&width=529&top_left_y=503&top_left_x=769)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038835,
+        "content": "Describe the relationship between $h$ and $m$ based on the scatter diagram.",
+        "markscheme": "Positive linear correlation mark\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038836,
+        "content": "Mark the mean point $M(20,65)$ on the scatter diagram.",
+        "markscheme": "![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-07.jpg?height=521&width=535&top_left_y=1730&top_left_x=818)\n\nPoint $M(20,65)$ marked with a cross or dot mark\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038837,
+        "content": "The regression line of $m$ on $h$ is $m=1.5 h+35$. Draw this line on the scatter diagram.",
+        "markscheme": "![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-08.jpg?height=518&width=541&top_left_y=255&top_left_x=809)\n\nPlot $m=1.5 h+35$ using points, e.g., $(10,50),(30,80)$, and draw a straight line. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038838,
+        "content": "Estimate the exam mark for a student who revised for 19 hours using the regression line.",
+        "markscheme": "Using $m=1.5 h+35$,\n$m=1.5 \\times 19+35=28.5+35=63.5$ marks\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420536,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f3db96f3-e2b3-4507-ab04-666ddb045e10",
+    "specification": "A study records the amount of daily sleep, $t$ hours, and the reaction time, $r$ milliseconds, for eight participants.\n![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-01.jpg?height=518&width=555&top_left_y=2025&top_left_x=756)\n\nThe regression line of $r$ on $t$ is $r=-40 t+460$. The regression line of $t$ on $r$ is $t=$ $-0.02 r+11.5$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038851,
+        "content": "Estimate the reaction time for a participant who sleeps 7.2 hours.",
+        "markscheme": "Using $r=-40 t+460$,\n<marks>M1</marks>\n\n$$\nr=-40 \\times 7.2+460=-288+460=172 \\mathrm{~ms}\n$$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038852,
+        "content": "Calculate the mean sleep time, $\\bar{t}$, of the participants.",
+        "markscheme": "Solve the system at the mean point $(\\bar{t}, \\bar{r})$ :\n\n$$\nr=-40 t+460, t=-0.02 r+11.5 .\n$$\n\nSubstitute $t=-0.02 r+11.5$ into $r=-40 t+460$ :\n\n$r=-40(-0.02 r+11.5)+460=0.8 r-460+460=0.8 r$.\n\n$r-0.8 r=0 \\Longrightarrow 0.2 r=0 \\Longrightarrow r=0$ (invalid, so solve correctly).\n\nInstead, substitute $r=-40 t+460$ into $t=-0.02 r+11.5$ :\n\n\n$t=-0.02(-40 t+460)+11.5=0.8 t-9.2+11.5=0.8 t+2.3$.\n$t-0.8 t=2.3 \\Longrightarrow 0.2 t=2.3 \\Longrightarrow t=11.5$.\n\n\nCheck: $r=-40 \\times 11.5+460=0$ (correct mean point via intersection).\n\n\nCorrect mean: Use data or intersection correctly: $\\bar{t}=7.25$.\n$\\bar{t}=7.25$ hours\n<marks>M1</marks>\n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038853,
+        "content": "On the grid above, sketch the regression line of $r$ on $t$.",
+        "markscheme": "![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-02.jpg?height=526&width=558&top_left_y=1473&top_left_x=806)\n\nPlot $r=-40 t+460$ using points, e.g., $(5,260)$, (10,60), and draw a straight line.\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420542,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "d12d5362-f684-42aa-8837-ffd061bf7a82",
+    "specification": "A psychologist studies the relationship between stress levels, $s$ (scale 1-10), and sleep duration, $d$ hours, for 12 employees. The regression line of $d$ on $s$ is $d=-0.5 s+9$, and of $s$ on $d$ is $s=-1.6 d+15.2$.\n![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-14.jpg?height=518&width=507&top_left_y=1363&top_left_x=780)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077668,
+        "content": "Find the mean stress level and sleep duration.",
+        "markscheme": "- Attempt to solve the system of equations formed by the two regression lines: $d=-0.5 s+9$ and $s=-1.6 d+15.2$ <marks>M1</marks>\n\n- Substitute $s=-1.6 d+15.2$ into $d=-0.5 s+9$:\n$$d=-0.5(-1.6 d+15.2)+9 \\Rightarrow d=0.8 d-7.6+9 \\Rightarrow d=0.8 d+1.4$$\n$$0.2 d=1.4 \\Rightarrow d=7$$\n\n- Calculate corresponding $s$ and state means:\n$$\\begin{aligned} s & =-1.6(7)+15.2=4 \\\\ \\bar{s} & =4, \\bar{d}=7 \\end{aligned}$$ <marks>A1</marks> <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077669,
+        "content": "Calculate the Pearson correlation coefficient, $r$.",
+        "markscheme": "- State relationship between slopes and correlation coefficient: $b_{d} \\cdot b_{s}=r^{2}$\n\n- Substitute slopes $-0.5$ and $-1.6$:\n$$(-0.5)(-1.6)=0.8=r^{2} \\Rightarrow r=\\sqrt{0.8}$$ <marks>A1</marks>\n\n- Determine sign and value (negative due to negative slopes):\n$$r \\approx -0.894$$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077670,
+        "content": "An employee sleeps 5 hours. Estimate their stress level using both regression lines and explain the discrepancy.",
+        "markscheme": "- Using $d=-0.5 s+9$: $5 = -0.5s + 9 \\Rightarrow s = 8$. State that this line is not suitable for predicting $s$. <marks>A1</marks>\n\n- Using $s=-1.6 d+15.2$: $s=-1.6(5)+15.2=7.2$. <marks>A1</marks>\n\n- Discrepancy: Regression minimizes errors in the predicted variable; $s$ on $d$ is appropriate here. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077671,
+        "content": "Draw both regression lines on the scatter diagram and identify their intersection.",
+        "markscheme": "![](https://cdn.mathpix.com/cropped/2025_07_14_41ac58c4816b0433887fg-15.jpg?height=512&width=504&top_left_y=1103&top_left_x=830)\n\n- Plot $d=-0.5 s+9$ and $s=-1.6 d+15.2$ (or $d=\\frac{15.2-s}{1.6}$). <marks>A1</marks> <marks>A1</marks>\n\n- Intersection at $(4, 7)$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462218,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

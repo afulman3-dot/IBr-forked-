@@ -1,0 +1,2965 @@
+[
+  {
+    "id": "294a6ad1-47fd-40aa-966a-a0363e066f55",
+    "specification": "Two urns contain red (R) and blue (B) balls:\n\n- Urn A: 5 R, 7 B (12 balls)  \n- Urn B: 4 R, 6 B (10 balls)\n\nAn experiment proceeds as follows (independently each time it is run).\n\n- With probability \\(0.6\\) (Procedure I): draw two balls without replacement from Urn A.  \n- With probability \\(0.4\\) (Procedure II): transfer one ball chosen uniformly at random from Urn A to Urn B, then draw two balls without replacement from Urn B.\n\nLet \\(E\\) be the event “the two drawn balls are both red”.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061350,
+        "content": "Under Procedure I, find \\(P(\\text{both red})\\) and \\(P(\\text{at least one red})\\).",
+        "markscheme": "- Procedure I (Urn A: \\(5\\) R, \\(7\\) B, total \\(12\\))  \n\n- $ P(\\text{both red})=\\frac{\\binom{5}{2}}{\\binom{12}{2}}=\\frac{10}{66}=\\frac{5}{33}$\n- $P(\\text{both blue})=\\frac{\\binom{7}{2}}{\\binom{12}{2}}=\\frac{21}{66}=\\frac{7}{22}.\n$\n- Hence \\(P(\\text{at least one red})=1-\\frac{7}{22}=\\frac{15}{22}\\). <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061351,
+        "content": "Under Procedure II, find \\(P(\\text{both red})\\).",
+        "markscheme": "- Transfer probabilities from Urn A: \n- \\(P(\\text{R})=\\frac{5}{12},\\ P(\\text{B})=\\frac{7}{12}\\).  \n- If R transferred → Urn B: \\(5\\) R, \\(6\\) B → \\(P(\\text{both red})=\\dfrac{10}{55}=\\dfrac{2}{11}\\).  \n- If B transferred → Urn B: \\(4\\) R, \\(7\\) B → \\(P(\\text{both red})=\\dfrac{6}{55}\\).  \n- Thus\n\\[\nP(\\text{both red}\\mid \\text{Proc II})=\\frac{5}{12}\\cdot\\frac{10}{55}+\\frac{7}{12}\\cdot\\frac{6}{55}\n=\\frac{23}{165}.\n\\]\n<marks>M1M1A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061352,
+        "content": "Find the overall probability \\(P(E)\\).",
+        "markscheme": "\\[\nP(E)=0.6\\cdot\\frac{5}{33}+0.4\\cdot\\frac{23}{165}\n=\\frac{3}{5}\\cdot\\frac{5}{33}+\\frac{2}{5}\\cdot\\frac{23}{165}\n=\\frac{121}{825}\\ (\\approx 0.147).\n\\] <marks>M1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061353,
+        "content": "Given that the two drawn balls are both red, find the posterior probability that Procedure II was used.",
+        "markscheme": "\\[\nP(\\text{II}\\mid E)=\\frac{P(E\\mid \\text{II})P(\\text{II})}{P(E)}\n=\\frac{\\left(\\frac{23}{165}\\right)\\left(\\frac{2}{5}\\right)}{\\frac{121}{825}}\n=\\frac{46}{121}\\approx 0.380.\n\\] <marks>M1A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061354,
+        "content": "Under Procedure II, given that the two drawn balls are both blue, find the probability that the transferred ball was blue.",
+        "markscheme": "- $\nP(\\text{both blue}\\mid \\text{R tr.})=\\frac{15}{55}$\n\n- $P(\\text{both blue}\\mid \\text{B tr.})=\\frac{21}{55}.\n$\n$\nP(\\text{B tr.}\\mid \\text{both blue})=\\frac{(7/12)(21/55)}{(5/12)(15/55)+(7/12)(21/55)}=\\frac{49}{74}\\approx 0.662.\n$ <marks>M1A1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061355,
+        "content": "The experiment is performed twice independently. Find the probability that exactly one run results in both red.",
+        "markscheme": "Let \\(p=\\dfrac{121}{825}\\). Then \\(P(\\text{exactly one})=2p(1-p)=\\dfrac{242}{825}\\cdot\\dfrac{704}{825}\\approx 0.250.\\)  \n(Exact: \\(170{,}368/680{,}625\\).) <marks>M1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451396,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3cc67880-60d8-42cc-ac26-a1a591e68fed",
+    "specification": "At a tech firm’s internship intake, each applicant may have a portfolio \\(P\\) and/or a recommendation \\(R\\). From historical records:\n\\[\nP(P)=0.55,\\quad P(R)=0.65,\\quad P(P\\cap R)=0.30.\n\\]\nInterview pass probabilities:\n\\[\nP(I\\mid P\\cap R)=0.80,\\; P(I\\mid P\\cap R')=0.60,\\; P(I\\mid P'\\cap R)=0.50,\\; P(I\\mid P'\\cap R')=0.30.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061875,
+        "content": "Compute \\(P(P\\cup R)\\) and complete the four-region table.",
+        "markscheme": "- \\(P(P\\cup R)=0.55+0.65-0.30=0.90.\\) <marks>M1A1</marks>\n- Table: \\(P\\cap R=0.30,\\;P\\cap R'=0.25,\\;P'\\cap R=0.35,\\;P'\\cap R'=0.10.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061876,
+        "content": "Find \\(P(P'\\mid R)\\) and \\(P(R'\\mid P)\\).",
+        "markscheme": "- \\(P(P'\\mid R)=0.35/0.65\\approx0.538.\\) <marks>M1A1</marks>\n- \\(P(R'\\mid P)=0.25/0.55\\approx0.455.\\) <marks>M1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061877,
+        "content": "Test whether \\(P\\) and \\(R\\) are independent.",
+        "markscheme": "- \\(P(P)P(R)=0.3575\\neq P(P\\cap R)=0.30\\). <marks>M1</marks>\n- Not independent. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061878,
+        "content": "With \\(400\\) applicants, find the expected number with neither.",
+        "markscheme": "- \\(0.10\\times400=40.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061879,
+        "content": "Find the probability that two out of 400 applicants chosen without replacement have a recommendation letter.",
+        "markscheme": "\\(P(\\text{both }R)=\\frac{260}{400}\\cdot\\frac{259}{399}\\approx0.422.\\) <marks>M1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061880,
+        "content": "Find \\(P(I)\\).",
+        "markscheme": "- \\(P(I)=0.30(0.80)+0.25(0.60)+0.35(0.50)+0.10(0.30)=0.595.\\) <marks>M1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061881,
+        "content": "Given an applicant passed and had a portfolio, find \\(P(R\\mid P\\cap I)\\).",
+        "markscheme": "- \\(P(P\\cap I)=0.30(0.80)+0.25(0.60)=0.39.\\) <marks>M1</marks>\n- \\(P(P\\cap R\\cap I)=0.30(0.80)=0.24.\\) <marks>M1</marks>\n- \\(P(R\\mid P\\cap I)=0.24/0.39\\approx0.615.\\) <marks>A1</marks>",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1453823,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "476f174b-2154-4c76-88c0-b128ea19425a",
+    "specification": "In a factory, each item may have a cosmetic defect \\(A\\) and/or a functional defect \\(B\\). From long-run monitoring:\n\\[\nP(A)=0.30, P(B)=0.25, P(A\\cup B)=0.46.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061338,
+        "content": "Determine \\(P(A\\cap B)\\), \\(P(A\\text{ only})\\), \\(P(B\\text{ only})\\), and \\(P(\\text{neither }A\\text{ nor }B)\\).",
+        "markscheme": "Using the inclusion–exclusion principle:  \n\\[\nP(A\\cap B)=P(A)+P(B)-P(A\\cup B)=0.30+0.25-0.46=0.09.\n\\]\n<marks>M1A1</marks>  \nThen  \n- \\[\nP(A\\text{ only})=0.30-0.09=0.21\\]\n- \\[P(B\\text{ only})=0.25-0.09=0.16\\] \n- \\[P(\\text{neither})=1-0.46=0.54.\\]\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061339,
+        "content": "Find \\(P(B\\mid A)\\) and \\(P(A'\\mid B)\\).",
+        "markscheme": "- By definition of conditional probability:  \n\\[\nP(B\\mid A)=\\frac{P(A\\cap B)}{P(A)}=\\frac{0.09}{0.30}=0.30.\n\\]\n<marks>M1A1</marks>  \n- Similarly,  \n\\[\nP(A'\\mid B)=\\frac{P(B\\text{ only})}{P(B)}=\\frac{0.16}{0.25}=0.64.\n\\]\n<marks>M1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061340,
+        "content": "Test whether \\(A\\) and \\(B\\) are independent, justifying your answer numerically.",
+        "markscheme": "If independent, \\(P(A\\cap B)=P(A)P(B)=0.30\\times0.25=0.075\\). Since \\(0.075\\neq0.09\\), \\(A\\) and \\(B\\) are not independent.  \n<marks>M1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061341,
+        "content": "A shipment of 1000 items has proportions matching these probabilities exactly. Two items are selected at random without replacement.  \n\nFind the probability that both selected items are free of defects \\(A\\) and \\(B\\).",
+        "markscheme": "- There are \\(1000\\times0.54=540\\) items with no defects. \n- \\[\nP(\\text{both defect-free})=\\frac{540}{1000}\\cdot\\frac{539}{999}\\approx0.291.\n\\]\n<marks>M1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061342,
+        "content": "Find the probability that exactly one of the two selected items has defect \\(B\\) (regardless of whether it also has defect \\(A\\)).",
+        "markscheme": "- There are  \\(1000\\times0.25=250\\) items with defect \\(B\\).\n  \n- \\[\nP(\\text{exactly one with }B)=2\\cdot\\frac{250}{1000}\\cdot\\frac{750}{999}\\approx0.375.\n\\]\n<marks>M1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061343,
+        "content": "Three items are selected with replacement. Find the probability that at least one of the three items has both defects \\(A\\) and \\(B\\).",
+        "markscheme": "\\[\nP(\\text{at least one }A\\cap B)=1-(1-P(A\\cap B))^3=1-(1-0.09)^3=1-0.91^3\\approx0.246.\n\\]\n<marks>M1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061344,
+        "content": "Two items are selected without replacement. Let \\(C\\) be the event that the sample contains at least one item with defect \\(A\\) and no items with defect \\(B\\). Find \\(P(C)\\).",
+        "markscheme": "- Without any \\(B\\), both items must come from the \\(A\\text{ only}\\) or “neither” categories, which together make up \\(0.21+0.54=0.75\\) of the shipment.  \n- Hence,  \n\\[\nP(C)=P(\\text{no }B)\\times P(\\text{at least one }A\\mid\\text{no }B)\n=\\left(\\frac{750}{1000}\\cdot\\frac{749}{999}\\right)\\left[1-\\frac{540}{750}\\cdot\\frac{539}{749}\\right]\n\\approx 0.5623\\times0.4819\\approx0.271.\n\\]\n<marks>M1A1A1</marks>",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451394,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "0252edce-88bb-463a-a216-177b4ac3f8cc",
+    "specification": "Let $A$ and $B$ be two events",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062826,
+        "content": "Let $P(A) = P(B) = 0.4$ and $P(A \\cap B) = 0.2$. Find $P(B|A)$.",
+        "markscheme": "- Correct identification of conditional probability formula: $P(B|A) = \\frac{P(A \\cap B)}{P(A)}$ <marks>M1</marks>\n- Substitution of values: $P(B|A) = \\frac{0.2}{0.4} = 0.5$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062827,
+        "content": "Find $P(A|B)$.",
+        "markscheme": "- Correct identification of conditional probability formula: $P(A|B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0.2}{0.4}= 0.5$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062828,
+        "content": "Show that for any two events $A$ and $B$ where $P(A) = P(B)$, the conditional probabilities $P(A|B)$ and $P(B|A)$ are equal.",
+        "markscheme": "- Since $P(A) = P(B)$, substituting:\n  $P(A|B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{P(A \\cap B)}{P(A)} = P(B|A)$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454831,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "0f63c1f6-6d25-4158-b649-15960ef4eb4c",
+    "specification": "A store sells two types of coffee: Arabica and Robusta. The probability that a customer buys Arabica is $\\frac{3}{5}$. If a customer buys Arabica, the probability they purchase a large size is $\\frac{2}{3}$. If they buy Robusta, the probability they purchase a large size is $\\frac{1}{4}$. The following tree diagram represents these events.\n![](https://cdn.mathpix.com/cropped/2025_07_11_da4eb138be3caa53479dg-05.jpg?height=346&width=563&top_left_y=678&top_left_x=752)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077168,
+        "content": "Complete the tree diagram by finding the values of $p, q, r$, and $s$.",
+        "markscheme": "correct probabilities for $p$ and $q$\n\n$p=\\frac{2}{3}, q=\\frac{1}{3}$\n<marks>A1</marks>\n\ncorrect probabilities for $r$ and $s$\n\n$r=\\frac{1}{4}, s=\\frac{3}{4}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077169,
+        "content": "Find the probability that a customer buys a large coffee.",
+        "markscheme": "valid approach to find probability of large coffee\n<marks>M1</marks>\n\ne.g., $\\frac{3}{5} \\times \\frac{2}{3}+\\frac{2}{5} \\times \\frac{1}{4}$\n\ncorrect products\ne.g., $\\frac{6}{15}+\\frac{2}{20}=\\frac{24}{60}+\\frac{6}{60}=\\frac{30}{60}$\n<marks>A1</marks>\n\n$\\frac{1}{2}$ (0.5)\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077170,
+        "content": "Given that a customer buys a large coffee, find the probability they purchased Arabica.",
+        "markscheme": "valid approach using conditional probability\n\ne.g., $\\mathrm{P}(\\text{Arabica} \\mid \\text{Large}) = \\frac{\\mathrm{P}(\\text{Arabica} \\cap \\text{Large})}{\\mathrm{P}(\\text{Large})}$\n<marks>M1</marks>\n\ncorrect substitution\n<marks>M1</marks>\n\ne.g., $\\frac{\\frac{3}{5} \\times \\frac{2}{3}}{\\frac{1}{2}}=\\frac{\\frac{6}{15}}{\\frac{1}{2}}=\\frac{6}{15} \\times \\frac{2}{1}=\\frac{4}{5}$\n\n$\\frac{4}{5}$ (0.8)\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461858,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "18d9869b-c23f-4901-84cf-8d7dd7f64ff0",
+    "specification": "Events $X$ and $Y$ are such that $P(X \\cup Y) = 0.95$, $P(X \\cap Y) = 0.6$ and $P(X|Y) = 0.75$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066199,
+        "content": "Find $P(Y)$.",
+        "markscheme": "- Use the definition of conditional probability: $P(X|Y) = \\frac{P(X \\cap Y)}{P(Y)}$\n- Substitute values: $0.75 = \\frac{0.6}{P(Y)}$ <marks>M1</marks>\n- Solve for $P(Y)$: $P(Y) = \\frac{0.6}{0.75} = 0.8$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "conditional_formula",
+              "label": "Conditional Probability Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Select conditional probability formula",
+                  "content": "To find $P(Y)$, we use the formula for conditional probability found in the **Statistics** section of the data booklet. This relates the conditional probability $P(X|Y)$ to the intersection $P(X \na Y)$ and the condition $P(Y)$.\n\n$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$\n\nApplying this to our specific events $X$ and $Y$:\n\n$$P(X|Y) = \\frac{P(X \\cap Y)}{P(Y)}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Substitute given values",
+                  "content": "Substitute the given values from the question into the formula. We are given $P(X \\cap Y) = 0.6$ and $P(X|Y) = 0.75$.\n\n$$0.75 = \\frac{0.6}{P(Y)}$$",
+                  "highlights": [
+                    {
+                      "text": "P(X \\cap Y) = 0.6",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "P(X|Y) = 0.75",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for P(Y)",
+                  "content": "Rearrange the equation to solve for $P(Y)$ by multiplying both sides by $P(Y)$ and dividing by $0.75$.\n\n$$\\begin{aligned} 0.75 \\times P(Y) &= 0.6 \\\\ P(Y) &= \\frac{0.6}{0.75} \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate final answer",
+                  "content": "Perform the division to find the final probability.\n\n$$P(Y) = 0.8$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Type 0.6 / 0.75 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Type 0.6 / 0.75 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Type 0.6 / 0.75"
+                      },
+                      "description": "Calculate the division"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:48:43.635Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1066200,
+        "content": "Find $P(X)$.",
+        "markscheme": "- Use the addition rule: $P(X \\cup Y) = P(X) + P(Y) - P(X \\cap Y)$\n- Substitute values: $0.95 = P(X) + 0.8 - 0.6$ <marks>M1</marks>\n- Solve for $P(X)$: $P(X) = 0.75$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "formulaic",
+              "label": "Using Probability Formulas",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify relevant formulas",
+                  "content": "To find $P(X)$, we need to use the addition rule. However, we first need to find $P(Y)$. We can do this using the conditional probability formula provided in the data booklet under **Statistics**.\n\n$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$\n\nAnd the addition rule:\n\n$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    },
+                    {
+                      "text": "$$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate P(Y)",
+                  "content": "Using the conditional probability definition with events $X$ and $Y$:\n\n$$P(X|Y) = \\frac{P(X \\cap Y)}{P(Y)}$$\n\nSubstitute the given values $P(X|Y) = 0.75$ and $P(X \\cap Y) = 0.6$:\n\n$$0.75 = \\frac{0.6}{P(Y)}$$\n\nRearranging to solve for $P(Y)$:\n\n$$P(Y) = \\frac{0.6}{0.75} = 0.8$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the division"
+                      },
+                      "ti84": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the division"
+                      },
+                      "desmos": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the division"
+                      },
+                      "description": "Calculate P(Y)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$P(X \\cap Y) = 0.6$$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "$$P(X|Y) = 0.75$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply the addition rule",
+                  "content": "Now we substitute our known values into the addition rule formula:\n\n$$P(X \\cup Y) = P(X) + P(Y) - P(X \\cap Y)$$\n\nSubstituting $P(X \\cup Y) = 0.95$, $P(Y) = 0.8$, and $P(X \\cap Y) = 0.6$:\n\n$$0.95 = P(X) + 0.8 - 0.6$$",
+                  "highlights": [
+                    {
+                      "text": "$$P(X \\cup Y) = 0.95$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve for P(X)",
+                  "content": "Simplify the right side and solve for $P(X)$:\n\n$$\\begin{aligned} 0.95 &= P(X) + 0.2 \\\\ P(X) &= 0.95 - 0.2 \\\\ P(X) &= 0.75 \\end{aligned}$$\n\nTherefore, the probability of event $X$ is **0.75**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.95 - 0.2",
+                        "instructions": "Subtract 0.2 from 0.95"
+                      },
+                      "ti84": {
+                        "expression": "0.95 - 0.2",
+                        "instructions": "Subtract 0.2 from 0.95"
+                      },
+                      "desmos": {
+                        "expression": "0.95 - 0.2",
+                        "instructions": "Subtract 0.2 from 0.95"
+                      },
+                      "description": "Solve for P(X)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "venn-diagram",
+              "label": "Venn Diagram Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Visualize the Venn diagram",
+                  "content": "Using the Venn Diagram Approach, we can visualize the probabilities as three disjoint regions that make up the union $X \text{ } ∪ \text{ } Y$:\n1.  **X only** ($X \\cap Y'$)\n2.  **Intersection** ($X \\cap Y$)\n3.  **Y only** ($Y \\cap X'$)\n\nWe know the intersection $P(X \\cap Y) = 0.6$. Our goal is to find the other regions to calculate $P(X)$.",
+                  "highlights": [
+                    {
+                      "text": "$$P(X \\cap Y) = 0.6$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate P(Y)",
+                  "content": "First, we find $P(Y)$ using the conditional probability formula from the data booklet. \n\n$$P(X|Y) = \\frac{P(X \\cap Y)}{P(Y)}$$\n\nSubstituting the known values:\n\n$$0.75 = \\frac{0.6}{P(Y)}$$\n\n$$P(Y) = \\frac{0.6}{0.75} = 0.8$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the value:"
+                      },
+                      "ti84": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the value:"
+                      },
+                      "desmos": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the value:"
+                      },
+                      "description": "Calculate P(Y)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find the 'Y only' region",
+                  "content": "Now we calculate the probability of the region containing outcomes that are **only in Y** (and not in X). We subtract the intersection from the total $P(Y)$:\n\n$$P(Y \\cap X') = P(Y) - P(X \\cap Y)$$\n\n$$P(Y \\cap X') = 0.8 - 0.6 = 0.2$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Find the 'X only' region",
+                  "content": "We know the total probability of the union $P(X \\cup Y) = 0.95$. The union is the sum of the three disjoint regions: 'X only', 'Intersection', and 'Y only'.\n\n$$P(X \\cup Y) = P(X \\cap Y') + P(X \\cap Y) + P(Y \\cap X')$$\n$$0.95 = P(X \\cap Y') + 0.6 + 0.2$$\n\nSolving for the 'X only' region:\n$$0.95 = P(X \\cap Y') + 0.8$$\n$$P(X \\cap Y') = 0.15$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.95 - 0.6 - 0.2",
+                        "instructions": "Subtract the known regions from the union:"
+                      },
+                      "ti84": {
+                        "expression": "0.95 - 0.6 - 0.2",
+                        "instructions": "Subtract the known regions from the union:"
+                      },
+                      "desmos": {
+                        "expression": "0.95 - 0.6 - 0.2",
+                        "instructions": "Subtract the known regions from the union:"
+                      },
+                      "description": "Find 'X only' region"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$P(X \\cup Y) = 0.95$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate P(X)",
+                  "content": "Finally, $P(X)$ is the sum of the 'X only' region and the intersection:\n\n$$P(X) = P(X \\cap Y') + P(X \\cap Y)$$\n\n$$P(X) = 0.15 + 0.6 = 0.75$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.15 + 0.6",
+                        "instructions": "Add 'X only' and intersection:"
+                      },
+                      "ti84": {
+                        "expression": "0.15 + 0.6",
+                        "instructions": "Add 'X only' and intersection:"
+                      },
+                      "desmos": {
+                        "expression": "0.15 + 0.6",
+                        "instructions": "Add 'X only' and intersection:"
+                      },
+                      "description": "Sum the regions to find P(X)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:53:12.248Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1066201,
+        "content": "Hence show that events $X'$ and $Y$ are independent.",
+        "markscheme": "**METHOD 1**\n- Calculate conditional probability: $P(X'|Y) = \\frac{P(X' \\cap Y)}{P(Y)} = \\frac{0.2}{0.8} = 0.25$ <marks>A1</marks>\n- Compare with marginal probability: $P(X'|Y) = P(X')$ <marks>R1</marks>\n- Conclude independence: hence $X'$ and $Y$ are independent <marks>AG</marks>\n\n**METHOD 2**\n- Compare $P(X)$ and $P(X|Y)$: $P(X) = 0.75$ and $P(X|Y) = 0.75$ <marks>A1</marks>\n- State that $X$ and $Y$ are independent: Since $P(X) = P(X|Y)$, $X$ and $Y$ are independent <marks>R1</marks>\n- Conclude that $X'$ and $Y$ are independent <marks>AG</marks>\n\n**METHOD 3**\n- Calculate product of probabilities: $P(X') \\times P(Y) = 0.25 \\times 0.80 = 0.2$ <marks>A1</marks>\n- Compare with intersection: $P(X') \\times P(Y) = P(X' \\cap Y)$ <marks>R1</marks>\n- Conclude independence: hence $X'$ and $Y$ are independent <marks>AG</marks>\n\n2 marks total\n\n<note>If there is evidence that the student has calculated $P(X' \\cap Y) = 0.2$ by assuming independence in the first place, award A0R0.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456085,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "226c719e-979a-4f36-ac65-cb2ee17fcb4c",
+    "specification": "In a game show, a contestant chooses one of three doors at random. The probability that a prize is behind door A is $\\frac{1}{4}$, behind door B is $\\frac{1}{3}$, and behind door C is $\\frac{5}{12}$. The host, who knows where the prize is, opens one of the other doors which does not contain the prize. The contestant can then either stay with their choice or switch to the remaining closed door.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1098166,
+        "content": "Calculate the probability that the contestant wins if they stay with their initial choice.",
+        "markscheme": "- Valid approach to find probability of winning by staying <marks>M1</marks>\n  e.g., $\\frac{1}{3}\\left(\\frac{1}{4}\\right) + \\frac{1}{3}\\left(\\frac{1}{3}\\right) + \\frac{1}{3}\\left(\\frac{5}{12}\\right)$\n\n- Correct calculation <marks>M1</marks>\n  $\\frac{3}{36} + \\frac{4}{36} + \\frac{5}{36} = \\frac{12}{36}$\n\n- $\\frac{1}{3}$ (0.333) <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098167,
+        "content": "Determine whether the events \"choosing door A\" and \"winning by switching\" are independent.",
+        "markscheme": "- Valid approach to check independence <marks>M1</marks>\n  e.g., Check if $\\mathrm{P}(A \\cap \\text{win by switch}) = \\mathrm{P}(A) \\times \\mathrm{P}(\\text{win by switch})$\n\n- Correct calculation of intersection and product <marks>M1</marks>\n  $\\mathrm{P}(A \\cap \\text{win by switch}) = \\frac{1}{3} \\times \\left(1 - \\frac{1}{4}\\right) = \\frac{1}{4}$ and $\\mathrm{P}(A) \\times \\mathrm{P}(\\text{win by switch}) = \\frac{1}{3} \\times \\frac{2}{3} = \\frac{2}{9}$\n\n- State conclusion with reason <marks>A1</marks>\n  The events are not independent because $\\frac{1}{4} \\neq \\frac{2}{9}$\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1479224,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2de20b61-d985-4df7-8dff-e03ddeb915fa",
+    "specification": "Events $X$ and $Y$ are independent and $P(X) = 3P(Y)$. Given that $P(X \\cup Y) = 0.68$, find $P(Y)$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066408,
+        "content": "Find $P(Y)$.",
+        "markscheme": "- **State** formula for union of events: $P(X \\cup Y) = P(X) + P(Y) - P(X \\cap Y) = 0.68$ <marks>M1</marks>\n\n- **Substitute** independence condition $P(X \\cap Y) = P(X)P(Y)$ <marks>M1</marks>\n\n- $P(X) + P(Y) - P(X)P(Y) = 0.68$\n\n- **Substitute** $3P(Y)$ for $P(X)$ <marks>M1</marks>\n\n- **State** correct quadratic equation: $3P(Y) + P(Y) - 3[P(Y)]^2 = 0.68$ (or equivalent) <marks>A1</marks>\n\n- **Attempt** to solve quadratic equation <marks>M1</marks>\n\n- Roots: $P(Y) = 0.2$ or $P(Y) = 1.133\\dots \\left(\\frac{17}{15}\\right)$\n\n- **State** final answer: $P(Y) = 0.2 \\left(\\text{or } \\frac{1}{5}\\right)$ <marks>A1</marks>\n\n6 marks total\n\n<note>The first two M marks are independent of each other.</note>\n<note>Do not award the final A1 if the invalid solution is included in the final answer.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456169,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "38fb3ce3-1042-445b-9322-b0b4e2906e0c",
+    "specification": "Consider two events $A$ and $B$ that are mutually exclusive.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076997,
+        "content": "Given that $P(A \\cup B) < 1$, show that $A'$ and $B'$ are not mutually exclusive.",
+        "markscheme": "- State the definition of mutually exclusive events: $P(A \\cap B) = 0$ and the given condition $P(A \\cup B) < 1$ <marks>M1</marks>\n- Apply De Morgan's laws to the intersection of complements: $P(A' \\cap B') = P((A \\cup B)')$ <marks>M1</marks>\n- Use the complement rule: $P(A' \\cap B') = 1 - P(A \\cup B)$ <marks>A1</marks>\n- Apply the given inequality $P(A \\cup B) < 1$: $1 - P(A \\cup B) > 0$ <marks>A1</marks>\n- Determine the value of the intersection: $P(A' \\cap B') > 0$ <marks>A1</marks>\n- Conclude that since $P(A' \\cap B') \\neq 0$, $A'$ and $B'$ are not mutually exclusive <marks>R1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461724,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "680500f1-6235-4046-bb8a-278ccb922844",
+    "specification": "In a group of 60 students, 35 study French, 30 study Spanish, and 10 study both languages. Let $F$ represent the event \"studies French\" and $S$ represent the event \"studies Spanish\". The following Venn diagram shows these events, with $x, y$, and $z$ representing numbers of students.\n\n![](https://pub-images.revisiondojo.com/plots/4faa70a9-7fee-42ae-8c9f-af888769928c.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1098052,
+        "content": "Find the values of $x, y$, and $z$.",
+        "markscheme": "- Attempt to find $x$ and $y$: $x = 35 - 10$ and $y = 30 - 10$ <marks>M1</marks>\n\n- Correct values: $x=25, y=20$ <marks>A1</marks>\n\n- Attempt to find $z$: $25 + 10 + 20 + z = 60$ <marks>M1</marks>\n\n- Correct value: $z=5$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098053,
+        "content": "Calculate the probability that a randomly selected student studies exactly one language.",
+        "markscheme": "- Attempt to find number of students studying exactly one language: $x + y = 25 + 20$ <marks>M1</marks>\n\n- Calculate probability: $\\frac{45}{60} = \\frac{3}{4}$ ($0.75$) <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098054,
+        "content": "Determine whether the events $F$ and $S$ are independent.",
+        "markscheme": "- State condition for independence: $\\mathrm{P}(F \\cap S) = \\mathrm{P}(F) \\times \\mathrm{P}(S)$ <marks>M1</marks>\n\n- Calculate probabilities: $\\mathrm{P}(F) = \\frac{35}{60} = \\frac{7}{12}$, $\\mathrm{P}(S) = \\frac{30}{60} = \\frac{1}{2}$ and $\\mathrm{P}(F) \\times \\mathrm{P}(S) = \\frac{7}{24}$ <marks>M1</marks>\n\n- Compare and conclude: $\\frac{1}{6} \\neq \\frac{7}{24}$, therefore events are not independent <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1479157,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9a8906f2-d577-4f51-82e7-d8de4fc0e5f5",
+    "specification": "A spinner is divided into four equal sectors labeled $\\mathrm{A}, \\mathrm{B}, \\mathrm{C}$, and D . The spinner is spun twice, and the outcomes are recorded. The probability of landing on each sector is $\\frac{1}{4}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1024214,
+        "content": "Complete the following table to show the probabilities of all possible outcomes for two spins.\n\n|  | A | B | C | D |\n| :---: | :---: | :---: | :---: | :---: |\n| A | $\\frac{1}{16}$ |  |  |  |\n| B |  |  |  |  |\n| C |  |  |  |  |\n| D |  |  |  |  |",
+        "markscheme": "valid approach to complete table\n<marks>M1</marks>\n\ne.g., each cell probability $=\\frac{1}{4} \\times \\frac{1}{4}=\\frac{1}{16}$ \n\ncorrect table\n<marks>A1</marks>\n<marks>A1</marks>\n\n|  | A | B | C | D |\n| :---: | :---: | :---: | :---: | :---: |\n| A | $\\frac{1}{16}$ | $\\frac{1}{16}$ | $\\frac{1}{16}$ | $\\frac{1}{16}$ |\n| B | $\\frac{1}{16}$ | $\\frac{1}{16}$ | $\\frac{1}{16}$ | $\\frac{1}{16}$ |\n| C | $\\frac{1}{16}$ | $\\frac{1}{16}$ | $\\frac{1}{16}$ | $\\frac{1}{16}$ |\n| D | $\\frac{1}{16}$ | $\\frac{1}{16}$ | $\\frac{1}{16}$ | $\\frac{1}{16}$ |",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024215,
+        "content": "Find the probability that the spinner lands on the same sector twice.",
+        "markscheme": "valid approach to find same sector twice\n<marks>M1</marks>\n\ne.g., $\\frac{1}{16}+\\frac{1}{16}+\\frac{1}{16}+\\frac{1}{16}$\n\n$\\frac{4}{16}=\\frac{1}{4}(0.25)$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024216,
+        "content": "Find the probability that at least one spin lands on sector A.",
+        "markscheme": "valid approach to find at least one A\n<marks>M1</marks>\n\ne.g., $1-\\mathrm{P}($ no A$)=1-\\left(\\frac{3}{4}\\right)^{2}$\n\ncorrect calculation\n<marks>M1</marks>\n\ne.g., $1-\\frac{9}{16}=\\frac{7}{16}$\n\n$\\frac{7}{16}$ (0.4375)\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1409518,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b3b5fa22-2957-4e9e-9f24-a074aaab2051",
+    "specification": "A medical test for a rare disease has a $99 \\%$ accuracy rate for detecting the disease in infected individuals and a $97 \\%$ accuracy rate for correctly identifying non-infected individuals. It is known that $2 \\%$ of the population has the disease. The following tree diagram represents the test outcomes.\n![](https://cdn.mathpix.com/cropped/2025_07_11_da4eb138be3caa53479dg-11.jpg?height=346&width=595&top_left_y=1803&top_left_x=736)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1024226,
+        "content": "Complete the tree diagram by finding the values of $a, b, c$, and $d$.",
+        "markscheme": "$$a=0.99, b=0.01$\n$c=0.03, d=0.97$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024227,
+        "content": "Find the probability that a randomly selected individual tests positive.",
+        "markscheme": "valid approach\n<marks>M1</marks>\n\ne.g., $0.02 \\times 0.99+0.98 \\times 0.03$\n\ncorrect calculation\n<marks>M1</marks>\n\ne.g., $0.0198+0.0294=0.0492$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024228,
+        "content": "Find the probability that an individual is infected given that they test positive.",
+        "markscheme": "valid approach\n<marks>M1</marks>\n\ne.g., $\\frac{0.02 \\times 0.99}{0.0492}$\n\ncorrect calculation\n<marks>M1</marks>\n\ne.g., $\\frac{0.0198}{0.0492}=\\frac{198}{492}=\\frac{33}{82}$\n\n0.4024... (0.402)\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024229,
+        "content": "Two individuals are tested independently. Find the probability that both test negative.",
+        "markscheme": "valid approach\n<marks>M1</marks>\n\ne.g., $(0.02 \\times 0.01+0.98 \\times 0.97)^{2}$\n\ncorrect calculation\n<marks>M1</marks>\n\ne.g., $(0.0002+0.9506)^{2}=(0.9508)^{2}=0.9040 \\ldots$\n\n0.9040 (90.40\\%)\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024230,
+        "content": "Among 500 tested individuals, estimate the expected number who are infected and test positive.",
+        "markscheme": "valid approach\n<marks>M1</marks>\n\ne.g., $0.02 \\times 0.99 \\times 500=0.0198 \\times 500$\n\n9.9\n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024231,
+        "content": "Determine whether the events \"testing positive\" and \"being infected\" are independent.",
+        "markscheme": "valid approach\n\ne.g., P (Positive $\\cap$ Infected) $=\\mathrm{P}($ Positive $) \\times \\mathrm{P}($ Infected $)$\n<marks>M1</marks>\n\ncorrect calculation\n<marks>M1</marks>\n\ne.g., $\\mathrm{P}($ Positive $\\cap$ Infected $)=0.0198, \\mathrm{P}($ Positive $) \\times \\mathrm{P}($ Infected $)=0.0492 \\times 0.02=0.000984$\n\n$0.0198 \\neq 0.000984$, so not independent \n<marks>A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1409522,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "7169a03e-09bd-4210-bdf0-e707e2c84cf5",
+    "specification": "At a university, 70% of the students participate in a club and 20% of the students are involved in drama. 18% of the students do neither activity.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068131,
+        "content": "Find the probability that the student participates in a club and is involved in drama.",
+        "markscheme": "**EITHER**\n\n- Attempt to use valid probability formula (e.g. $P(C \\cup D) = P(C) + P(D) - P(C \\cap D)$) <marks>M1</marks>\n\n**OR**\n\n- Use a clearly labelled Venn diagram with correct regions <marks>M1</marks>\n\n**THEN**\n\n- Correct answer: $0.08$ (accept $8\\%$) <marks>A1</marks>\n\n2 marks total\n\n<note>To obtain the M1 for the Venn diagram all labels must be correct and in the correct sections.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068132,
+        "content": "Find the probability that the student is involved in drama, but does not participate in a club.",
+        "markscheme": "**EITHER**\n\n- Attempt to use formula $P(D \\cap C') = P(D) - P(D \\cap C)$ or $P(D \\cap C') = P(C \\cup D) - P(C)$ <marks>M1</marks>\n\n**OR**\n\n- Use a clearly labelled Venn diagram including $P(C)$, $P(D)$ and $P(C \\cap D)$ <marks>M1</marks>\n\n**THEN**\n\n- Correct answer: $0.12$ (accept $12\\%$) <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068133,
+        "content": "At the university 48% of the students are female, and 25% of the females are involved in drama. A student is selected at random. Let $F$ be the event \"the student is female\" and let $D$ be the event \"the student is involved in drama\". Find $P(F \\cap D)$.",
+        "markscheme": "- Attempt to use conditional probability formula $P(F \\cap D) = P(D|F) \\times P(F)$ <marks>M1</marks>\n- Correct substitution: $0.25 \\times 0.48$\n- Correct answer: $0.12$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068134,
+        "content": "Determine if the events $F$ and $D$ are independent. Justify your answer.",
+        "markscheme": "**METHOD 1**\n\n- Calculate $P(F) \\times P(D)$ ($0.48 \\times 0.2$) or state values to compare <marks>A1</marks>\n- Compare with $P(F \\cap D)$: $0.096 \\neq 0.12$\n- State that $F$ and $D$ are not independent <marks>R1</marks>\n\n**METHOD 2**\n\n- Calculate/state $P(D|F)$ and $P(D)$ <marks>A1</marks>\n- Compare values: $0.25 \\neq 0.2$\n- State that $F$ and $D$ are not independent <marks>R1</marks>\n\n2 marks total\n\n<note>Do not award A0R1.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "product-rule-test",
+              "label": "Product Rule Test",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the probabilities",
+                  "content": "First, we define our events based on the question text and identify their probabilities. Let $F$ be the event of participating in a club and $D$ be the event of being involved in drama.\n\n$$P(F) = 0.70$$\n$$P(D) = 0.20$$\n\nWe are also told that 18% do neither, which means the probability of being in neither club nor drama is 0.18.",
+                  "highlights": [
+                    {
+                      "text": "70% of the students participate in a club",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "20% of the students are involved in drama",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "18% of the students do neither activity",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate intersection probability",
+                  "content": "To perform the product rule test, we first need the actual probability of the intersection, $P(F \\cap D)$. We can find this using the \"neither\" value.\n\nThe probability of the union (at least one activity) is:\n$$P(F \\cup D) = 1 - P(\\text{neither}) = 1 - 0.18 = 0.82$$\n\nNow, we use the combined events formula to solve for the intersection:\n$$\\begin{aligned} P(F \\cup D) &= P(F) + P(D) - P(F \\cap D) \\\\ 0.82 &= 0.70 + 0.20 - P(F \\cap D) \\\\ 0.82 &= 0.90 - P(F \\cap D) \\\\ P(F \\cap D) &= 0.08 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1-0.18",
+                        "instructions": "Calculate the union and then the intersection:"
+                      },
+                      "ti84": {
+                        "expression": "1-0.18",
+                        "instructions": "Calculate the union and then the intersection:"
+                      },
+                      "desmos": {
+                        "expression": "1-0.18",
+                        "instructions": "Calculate the union and then the intersection:"
+                      },
+                      "description": "Calculate the intersection probability"
+                    },
+                    {
+                      "gdc": {
+                        "expression": "0.7+0.2-0.82",
+                        "instructions": "Subtract the union from the sum of individual probabilities:"
+                      },
+                      "ti84": {
+                        "expression": "0.7+0.2-0.82",
+                        "instructions": "Subtract the union from the sum of individual probabilities:"
+                      },
+                      "desmos": {
+                        "expression": "0.7+0.2-0.82",
+                        "instructions": "Subtract the union from the sum of individual probabilities:"
+                      },
+                      "description": "Solve for the intersection"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate product of probabilities",
+                  "content": "The definition of independent events states that events $A$ and $B$ are independent if and only if $P(A \\cap B) = P(A) \\times P(B)$.\n\nWe calculate the product of the individual probabilities for $F$ and $D$:\n\n$$P(F) \\times P(D) = 0.70 \\times 0.20 = 0.14$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.7*0.2",
+                        "instructions": "Multiply P(F) by P(D):"
+                      },
+                      "ti84": {
+                        "expression": "0.7*0.2",
+                        "instructions": "Multiply P(F) by P(D):"
+                      },
+                      "desmos": {
+                        "expression": "0.7*0.2",
+                        "instructions": "Multiply P(F) by P(D):"
+                      },
+                      "description": "Calculate the product of individual probabilities"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Compare and conclude",
+                  "content": "Finally, we compare the calculated product with the actual intersection probability we found in Step 1.\n\n- Product: $P(F) \\times P(D) = 0.14$\n- Intersection: $P(F \\cap D) = 0.08$\n\nSince $0.14 \\neq 0.08$, the condition for independence is **not** met.\n\nTherefore, the events $F$ and $D$ are **not independent**."
+                }
+              ]
+            },
+            {
+              "id": "conditional-probability-test",
+              "label": "Conditional Probability Test",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify given probabilities",
+                  "content": "First, let's identify the probabilities given in the question for the two events. We will assign $F$ to the event \"participate in a club\" and $D$ to the event \"involved in drama\".\n\n*   $$P(F) = 0.70$$ (70% participate in a club)\n*   $$P(D) = 0.20$$ (20% involved in drama)\n*   $$P((F \\cup D)') = 0.18$$ (18% do neither activity)",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "70% of the students participate in a club",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "20% of the students are involved in drama",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "18% of the students do neither activity",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate the intersection",
+                  "content": "To calculate the conditional probability, we first need to find the probability of the intersection $$P(F \\cap D)$$. We start by finding the probability of the union $$P(F \\cup D)$$, which represents students who do at least one activity.\n\n$$P(F \\cup D) = 1 - P(\\text{neither}) = 1 - 0.18 = 0.82$$\n\nNow, we use the combined events formula from the data booklet to solve for the intersection:\n\n$$P(F \\cup D) = P(F) + P(D) - P(F \\cap D)$$\n\nSubstituting our values:\n\n$$0.82 = 0.70 + 0.20 - P(F \\cap D)$$\n\n$$P(F \\cap D) = 0.90 - 0.82 = 0.08$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.7+0.2-0.82",
+                        "instructions": "Calculate 0.7 + 0.2 - 0.82"
+                      },
+                      "ti84": {
+                        "expression": "0.7+0.2-0.82",
+                        "instructions": "Calculate 0.7 + 0.2 - 0.82"
+                      },
+                      "desmos": {
+                        "expression": "0.7+0.2-0.82",
+                        "instructions": "Calculate 0.7 + 0.2 - 0.82"
+                      },
+                      "description": "Calculate the intersection probability"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate conditional probability",
+                  "content": "Using the Conditional Probability Test approach, we need to calculate the probability of $D$ given $F$, written as $$P(D|F)$$. This tells us the probability of a student being involved in drama *given* they are already in a club.\n\nUsing the conditional probability formula:\n\n$$P(D|F) = \\frac{P(F \\cap D)}{P(F)}$$\n\n$$P(D|F) = \\frac{0.08}{0.70} \\approx 0.114$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.08/0.7",
+                        "instructions": "Divide the intersection by P(F)"
+                      },
+                      "ti84": {
+                        "expression": "0.08/0.7",
+                        "instructions": "Divide the intersection by P(F)"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{0.08}{0.7}",
+                        "instructions": "Divide the intersection by P(F)"
+                      },
+                      "description": "Calculate the conditional probability"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Compare and conclude",
+                  "content": "The test for independence requires us to compare the conditional probability $$P(D|F)$$ with the independent probability $$P(D)$$. If they are equal, the events are independent.\n\n*   $$P(D|F) \\approx 0.114$$\n*   $$P(D) = 0.20$$\n\nSince $$0.114 \\neq 0.20$$, the probability of being involved in drama changes depending on whether the student is in a club.\n\nTherefore, the events $F$ and $D$ are **not independent**.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:49:43.795Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456799,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9a510c3a-cca2-4c91-b158-8d228f99a133",
+    "specification": "A student throws a dart at a board with two regions. Let $A$ be the event that the dart lands in region 1, and $B$ be the event that the dart lands in region 2.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069023,
+        "content": "Given $P(A) = 0.4$, $P(B|A) = 0.5$, and $P(A|B) = 0.4$, find $P(A \\cup B)$.",
+        "markscheme": "- Attempt to find intersection: $P(A\\cap B) = P(B|A)P(A) = 0.5 \\times 0.4 = 0.2$ <marks>A1</marks>\n- Attempt to find $P(B)$: $P(A|B) = \\frac{P(A\\cap B)}{P(B)} \\Rightarrow 0.4 = \\frac{0.2}{P(B)} \\Rightarrow P(B) = 0.5$ <marks>A1</marks>\n- Use addition rule: $P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$ <marks>M1</marks>\n- Substitute and calculate: $0.4 + 0.5 - 0.2 = 0.7$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "formula_approach",
+              "label": "Standard Formula Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the relevant formula",
+                  "content": "To find the probability of the union of two events, $P(A \\cup B)$, we use the addition rule found in the **Statistics** section of the data booklet. \n\nWe are given $P(A) = 0.4$, but we still need to calculate the values for $P(B)$ and the intersection $P(A \\cap B)$ before we can use this formula.",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate the intersection",
+                  "content": "First, we calculate the intersection $P(A \\cap B)$ using the conditional probability formula. Although the booklet shows the formula for $P(A|B)$, the relationship holds for $P(B|A)$ as well: $P(B|A) = \\frac{P(A \\cap B)}{P(A)}$.\n\nRearranging to solve for the intersection:\n$$P(A \\cap B) = P(A) \\times P(B|A)$$\n\nSubstituting the given values:\n$$P(A \\cap B) = 0.4 \\times 0.5 = 0.2$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "ti84": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "desmos": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "description": "Calculate intersection"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate P(B)",
+                  "content": "Next, we find $P(B)$ using the definition of conditional probability for $P(A|B)$.\n\nStarting with the formula $\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$, we rearrange it to solve for $P(B)$:\n$$P(B) = \\frac{P(A \\cap B)}{P(A|B)}$$\n\nSubstituting the intersection we just found ($0.2$) and the given value for $P(A|B)$ ($0.4$):\n$$P(B) = \\frac{0.2}{0.4} = 0.5$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "ti84": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "desmos": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "description": "Calculate P(B)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply the addition rule",
+                  "content": "Now that we have all the necessary components ($P(A)$, $P(B)$, and $P(A \\cap B)$), we substitute them into the addition rule equation:\n\n$$\\begin{aligned} P(A \\cup B) &= P(A) + P(B) - P(A \\cap B) \\\\ &= 0.4 + 0.5 - 0.2 \\\\ &= 0.7 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "ti84": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "desmos": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "description": "Calculate union"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Final Answer",
+                  "content": "The probability that the dart lands in region 1 or region 2 is $0.7$.\n\n$$P(A \\cup B) = 0.7$$"
+                }
+              ]
+            },
+            {
+              "id": "independence_recognition",
+              "label": "Independence Property",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze given probabilities",
+                  "content": "First, let's list the values provided in the question:\n\n- $$P(A) = 0.4$$\n- $$P(A|B) = 0.4$$\n- $$P(B|A) = 0.5$$\n\nThis question relates to **Topic 4.11: Conditional and independent probabilities**. A key observation here is comparing $P(A)$ and $P(A|B)$.",
+                  "highlights": [
+                    {
+                      "text": "Given $P(A) = 0.4$, $P(B|A) = 0.5$, and $P(A|B) = 0.4$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify independent events",
+                  "content": "Notice that the probability of $A$ occurring is the same whether or not $B$ has occurred:\n\n$$P(A) = 0.4 \\quad \\text{and} \\quad P(A|B) = 0.4$$\n\nSince $$P(A) = P(A|B)$$, the events $A$ and $B$ are **statistically independent**. This is a fundamental property of independence that allows us to solve the problem efficiently."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Deduce P(B) using independence",
+                  "content": "Because the events are independent, the probability of $B$ occurring is not affected by whether $A$ has occurred. Therefore, $P(B)$ must equal $P(B|A)$:\n\n$$P(B) = P(B|A) = 0.5$$",
+                  "highlights": [
+                    {
+                      "text": "$$P(B|A) = 0.5$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the intersection",
+                  "content": "For independent events, the probability of the intersection is the product of individual probabilities. We calculate $P(A \\cap B)$:\n\n$$P(A \\cap B) = P(A) \\times P(B)$$\n\nSubstituting our values:\n\n$$P(A \\cap B) = 0.4 \\times 0.5 = 0.2$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "ti84": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "desmos": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "description": "Calculate the intersection probability"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Apply addition rule",
+                  "content": "Now we use the addition rule formula from the data booklet to find the union of the events.\n\n$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Calculate final answer",
+                  "content": "Substitute the values into the formula:\n\n$$\\begin{aligned} P(A \\cup B) &= 0.4 + 0.5 - 0.2 \\\\ &= 0.7 \\end{aligned}$$\n\nTherefore, the probability that the dart lands in region 1 or region 2 is $0.7$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "ti84": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "desmos": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "description": "Calculate the final probability"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "venn_diagram",
+              "label": "Venn Diagram",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Strategy: Venn Diagram Approach",
+                  "content": "To find the probability of the union $P(A \\cup B)$ using a Venn Diagram, we need to determine the probability of three disjoint (non-overlapping) regions:\n1. The region \"A only\"\n2. The intersection $P(A \\cap B)$\n3. The region \"B only\"\n\nSumming these three regions will give us the total area of the union. This relates to **Topic 4: Statistics & Probability**, specifically working with Venn diagrams and conditional probability."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate the intersection",
+                  "content": "First, we find the intersection $P(A \\cap B)$. We are given $P(A) = 0.4$ and $P(B|A) = 0.5$. Using the conditional probability formula from the data booklet:\n\n$$P(B|A) = \\frac{P(A \\cap B)}{P(A)}$$\n\nRearranging to solve for the intersection:\n\n$$\\begin{aligned} P(A \\cap B) &= P(B|A) \\times P(A) \\\\ &= 0.5 \\times 0.4 \\\\ &= 0.2 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.5 * 0.4",
+                        "instructions": "Calculate 0.5 * 0.4"
+                      },
+                      "ti84": {
+                        "expression": "0.5 * 0.4",
+                        "instructions": "Calculate 0.5 * 0.4"
+                      },
+                      "desmos": {
+                        "expression": "0.5 * 0.4",
+                        "instructions": "Calculate 0.5 * 0.4"
+                      },
+                      "description": "Calculate intersection"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate P(B)",
+                  "content": "To find the \"B only\" region later, we first need the total probability $P(B)$. We are given $P(A|B) = 0.4$. Using the conditional probability formula again:\n\n$$P(A|B) = \\frac{P(A \\cap B)}{P(B)}$$\n\nSubstituting the values we know ($0.4$ and intersection $0.2$):\n\n$$\\begin{aligned} 0.4 &= \\frac{0.2}{P(B)} \\\\ P(B) &= \\frac{0.2}{0.4} \\\\ P(B) &= 0.5 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "ti84": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "desmos": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "description": "Calculate P(B)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Find disjoint regions",
+                  "content": "Now we calculate the probabilities for the specific regions of the Venn Diagram:\n\n1. **Intersection**: $P(A \\cap B) = 0.2$\n2. **A only**: $P(A) - P(A \\cap B) = 0.4 - 0.2 = 0.2$\n3. **B only**: $P(B) - P(A \\cap B) = 0.5 - 0.2 = 0.3$\n\nThese three values represent the non-overlapping parts of the circles in the Venn diagram.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.4-0.2",
+                        "instructions": "Subtract intersection from totals"
+                      },
+                      "ti84": {
+                        "expression": "0.4-0.2",
+                        "instructions": "Subtract intersection from totals"
+                      },
+                      "desmos": {
+                        "expression": "0.4-0.2",
+                        "instructions": "Subtract intersection from totals"
+                      },
+                      "description": "Calculate regions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Sum regions for Union",
+                  "content": "Finally, we find $P(A \\cup B)$ by summing the probabilities of these three disjoint regions:\n\n$$\\begin{aligned} P(A \\cup B) &= P(\\text{A only}) + P(\\text{intersection}) + P(\\text{B only}) \\\\ &= 0.2 + 0.2 + 0.3 \\\\ &= 0.7 \\end{aligned}$$\n\nThis method visualizes adding the area of the two circles without double-counting the intersection.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.2 + 0.2 + 0.3",
+                        "instructions": "Sum the three calculated probabilities"
+                      },
+                      "ti84": {
+                        "expression": "0.2 + 0.2 + 0.3",
+                        "instructions": "Sum the three calculated probabilities"
+                      },
+                      "desmos": {
+                        "expression": "0.2 + 0.2 + 0.3",
+                        "instructions": "Sum the three calculated probabilities"
+                      },
+                      "description": "Sum the regions"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:49:19.657Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1069024,
+        "content": "If the student repeated this experiment 50 times, what is the probability that it lands on the second region at least 20 times?",
+        "markscheme": "- Recognize that the number of times the dart lands in region 2 follows a binomial distribution $X \\sim \\text{B}(50, 0.5)$ <marks>M1</marks>\n- Calculate the probability: $P(X \\geq 20) \\approx 0.941$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457140,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ae8c8bc0-27f8-4608-be9c-26cadf8ada97",
+    "specification": "Events $X$ and $Y$ are independent with $P(X \\cap Y) = 0.2$ and $P(X' \\cap Y) = 0.6$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069699,
+        "content": "Find $P(Y)$.",
+        "markscheme": "- Attempt valid interpretation (may be seen on a Venn diagram) <marks>M1</marks>\n  eg $P(X \\cap Y) + P(X' \\cap Y)$, $0.2 + 0.6$\n\n- State final answer: $P(Y) = 0.8$ <marks>A1</marks>\n\n2 marks total\n\n<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069700,
+        "content": "Find $P(X \\cup Y)$.",
+        "markscheme": "- Attempt to find $P(X)$ <marks>M1</marks>\n  eg $P(X \\cap Y) = P(X) \\times P(Y)$, $0.8 \\times P(X) = 0.2$\n\n- Correct working for $P(X)$ <marks>A1</marks>\n  eg $0.25$, $\\frac{0.2}{0.8}$\n\n- Correct working for $P(X \\cup Y)$ <marks>A1</marks>\n  eg $0.25 + 0.8 - 0.2$, $0.6 + 0.2 + 0.05$\n\n- State final answer: $P(X \\cup Y) = 0.85$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457386,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d6ad1fbf-153d-4879-b843-804ce77ea12f",
+    "specification": "80 students are asked about whether they like Burgers, Pizza or Tacos. All 80 students like at least 1 of the foods. 15 students like all 3 foods. 14 students like Burgers and Pizza, but do not like Tacos. 23 students like Pizza and Tacos. 21 students like Burgers and Tacos. 44 students like Pizza. 12 students only like Burgers.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070802,
+        "content": "Draw a Venn diagram to represent the information given about the students' food preferences.",
+        "markscheme": "![Venn Diagram](https://pub-images.revisiondojo.com/plots/411a3067-e22c-4c96-860c-858324f514d5.png)\n\n- Draw three intersecting circles labeled B, P, and T\n\n- Correctly place 15 in the central region ($B \\cap P \\cap T$) and correctly place 14 in $B \\cap P$ region (excluding center) <marks>A1</marks>\n\n- Correctly place 8 in $P \\cap T$ region excluding center ($23 - 15$) and correctly place 6 in $B \\cap T$ region ($21 - 15$) excluding center <marks>M1 A1</marks>\n\n- Correctly place 12 in B only region and correctly place 7 in P only region ($44 - 29 - 23 + 15$) <marks>A1</marks>\n\n- Correctly place 18 in T only region (by subtraction from total) <marks>M1 A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "logical-deduction",
+              "label": "Logical Region Deduction",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the Venn diagram",
+                  "content": "First, draw a rectangle representing the universal set ($U$) containing three intersecting circles labeled **B** (Burgers), **P** (Pizza), and **T** (Tacos). \n\nThe Logical Region Deduction method requires us to fill the diagram from the center outwards. We will start with the intersection of all three sets, then find the exclusive intersections between pairs, and finally determine the regions for single sets."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Fill the central intersection",
+                  "content": "The central region represents students who like all three foods ($B \thickspace \text{and} \thickspace P \thickspace \text{and} \thickspace T$). The question explicitly gives this value.\n\nPlace **15** in the very center where all three circles overlap.",
+                  "highlights": [
+                    {
+                      "text": "15 students like all 3 foods",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify B and P exclusive",
+                  "content": "Next, we look for the region where students like Burgers and Pizza but **not** Tacos ($B \thickspace \text{and} \thickspace P \thickspace \text{only}$). \n\nThe question provides this specific value directly, so no subtraction is needed here. Place **14** in the overlap between B and P that is outside of T.",
+                  "highlights": [
+                    {
+                      "text": "14 students like Burgers and Pizza, but do not like Tacos",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate P and T exclusive",
+                  "content": "We are given the total number of students who like Pizza and Tacos ($P \thickspace \text{and} \thickspace T$). This total includes those who like Burgers as well (the center 15).\n\nTo find the number of students who like **only** Pizza and Tacos (excluding Burgers), we subtract the center value from the given total:\n\n$$23 - 15 = 8$$\n\nPlace **8** in the intersection of P and T, outside of B.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "23 - 15",
+                        "instructions": "Calculate the difference"
+                      },
+                      "ti84": {
+                        "expression": "23 - 15",
+                        "instructions": "Calculate the difference"
+                      },
+                      "desmos": {
+                        "expression": "23 - 15",
+                        "instructions": "Calculate the difference"
+                      },
+                      "description": "Calculate exclusive intersection for Pizza and Tacos"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "23 students like Pizza and Tacos",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate B and T exclusive",
+                  "content": "Similarly, we are given the total for Burgers and Tacos ($B \thickspace \text{and} \thickspace T$). To find the region for Burgers and Tacos **only**:\n\n$$21 - 15 = 6$$\n\nPlace **6** in the intersection of B and T, outside of P.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "21 - 15",
+                        "instructions": "Calculate the difference"
+                      },
+                      "ti84": {
+                        "expression": "21 - 15",
+                        "instructions": "Calculate the difference"
+                      },
+                      "desmos": {
+                        "expression": "21 - 15",
+                        "instructions": "Calculate the difference"
+                      },
+                      "description": "Calculate exclusive intersection for Burgers and Tacos"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "21 students like Burgers and Tacos",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Fill B only region",
+                  "content": "Now we move to the single-set regions. The question tells us directly how many students like **only** Burgers.\n\nPlace **12** in the part of circle B that does not overlap with any other circle.",
+                  "highlights": [
+                    {
+                      "text": "12 students only like Burgers",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Calculate P only region",
+                  "content": "For the Pizza-only region, we know the total number of students who like Pizza is 44. We must subtract all other regions inside circle P ($P \thickspace \text{and} \thickspace B \thickspace \text{only}$, $P \thickspace \text{and} \thickspace T \thickspace \text{only}$, and the center).\n\n$$44 - 14 - 8 - 15 = 7$$\n\nPlace **7** in the Pizza-only region.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "44 - 14 - 8 - 15",
+                        "instructions": "Subtract the known regions from the total for Pizza"
+                      },
+                      "ti84": {
+                        "expression": "44 - 14 - 8 - 15",
+                        "instructions": "Subtract the known regions from the total for Pizza"
+                      },
+                      "desmos": {
+                        "expression": "44 - 14 - 8 - 15",
+                        "instructions": "Subtract the known regions from the total for Pizza"
+                      },
+                      "description": "Calculate the Pizza only region"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "44 students like Pizza",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 7,
+                  "title": "Calculate T only region",
+                  "content": "Finally, we find the Tacos-only region. We know there are 80 students in total, and since everyone likes at least one food, the sum of all regions must be 80.\n\nFirst, calculate the sum of the regions we have filled so far:\n$$12 + 7 + 14 + 6 + 8 + 15 = 62$$\n\nNow, subtract this sum from the total number of students:\n$$80 - 62 = 18$$\n\nPlace **18** in the Tacos-only region.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "80 - (12 + 7 + 14 + 6 + 8 + 15)",
+                        "instructions": "Subtract the sum of known regions from the total population"
+                      },
+                      "ti84": {
+                        "expression": "80 - (12 + 7 + 14 + 6 + 8 + 15)",
+                        "instructions": "Subtract the sum of known regions from the total population"
+                      },
+                      "desmos": {
+                        "expression": "80 - (12 + 7 + 14 + 6 + 8 + 15)",
+                        "instructions": "Subtract the sum of known regions from the total population"
+                      },
+                      "description": "Calculate the remaining students for Tacos only"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "80 students are asked",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 8,
+                  "title": "Review final diagram",
+                  "content": "Your final Venn diagram should contain the following values in the respective regions:\n\n*   **Center** ($B \thickspace \text{and} \thickspace P \thickspace \text{and} \thickspace T$): 15\n*   **B and P only**: 14\n*   **P and T only**: 8\n*   **B and T only**: 6\n*   **B only**: 12\n*   **P only**: 7\n*   **T only**: 18\n\nEnsure all numbers are placed clearly in their distinct regions."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:46:46.704Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1070803,
+        "content": "Calculate the probability that a randomly selected student likes only Pizza OR Pizza and Burgers",
+        "markscheme": "- 7 only like Pizza, 14 like Pizza and Burgers but not Tacos, and 15 like all three. Hence $7 + 14 + 15 = 36$ satisfy the condition <marks>M1</marks>\n- Hence probability is $\\frac{36}{80} = \\frac{9}{20} = 0.45$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457802,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "dcb46a43-364e-4a73-bc2e-dda3a9440fb2",
+    "specification": "A bag contains 6 red marbles and 4 blue marbles. Two marbles are drawn at random without replacement.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077322,
+        "content": "Complete the following tree diagram to show the probabilities for the two draws.\n\n![](https://cdn.mathpix.com/cropped/2025_07_11_da4eb138be3caa53479dg-07.jpg?height=346&width=518&top_left_y=575&top_left_x=775)",
+        "markscheme": "- Attempt to determine probabilities with non-replacement (denominators of 9): <marks>M1</marks>\n- Correct probabilities for the top branch: $a=\\frac{5}{9}, b=\\frac{4}{9}$ <marks>A1</marks>\n- Correct probabilities for the bottom branch: $c=\\frac{6}{9}, d=\\frac{3}{9}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "logical_counting",
+              "label": "Logical Counting of Remaining Items",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the initial setup",
+                  "content": "First, we identify the initial contents of the bag. The problem states there are 6 red marbles and 4 blue marbles. \n\nTotal marbles initially:\n$$6 + 4 = 10$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "6 red marbles",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "4 blue marbles",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Adjust total for second draw",
+                  "content": "Since the marbles are drawn **without replacement**, the marble taken in the first draw is not put back. This means for any second draw, the total number of marbles in the bag decreases by 1.\n\nNew total for second draw:\n$$10 - 1 = 9$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "without replacement",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate top branch probabilities",
+                  "content": "For the top branch, the first marble drawn was **Red**. Using the logical counting method, we reduce the count of red marbles by 1.\n\n**Remaining Marbles:**\n*   **Red:** $6 - 1 = 5$\n*   **Blue:** $4$ (unchanged)\n*   **Total:** $9$\n\nThe new probabilities are:\n$$a = P(\\text{Red}) = \\frac{5}{9}$$\n$$b = P(\\text{Blue}) = \\frac{4}{9}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate bottom branch probabilities",
+                  "content": "For the bottom branch, the first marble drawn was **Blue**. We reduce the count of blue marbles by 1.\n\n**Remaining Marbles:**\n*   **Red:** $6$ (unchanged)\n*   **Blue:** $4 - 1 = 3$\n*   **Total:** $9$\n\nThe new probabilities are:\n$$c = P(\\text{Red}) = \\frac{6}{9}$$\n$$d = P(\\text{Blue}) = \\frac{3}{9}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Final Answer",
+                  "content": "The completed probabilities for the tree diagram are:\n\n*   $$a = \\frac{5}{9}$$ (Red given Red)\n*   $$b = \\frac{4}{9}$$ (Blue given Red)\n*   $$c = \\frac{6}{9}$$ (Red given Blue)\n*   $$d = \\frac{3}{9}$$ (Blue given Blue)\n\nThese fractions can be simplified (e.g., $\\frac{6}{9}=\\frac{2}{3}$), but leaving them over 9 is standard for tree diagrams to make checking sums easier.",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "complement_rule",
+              "label": "Using Complementary Probabilities",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify first draw probabilities",
+                  "content": "First, we look at the initial draw. We are given that the probability of drawing a red marble is $\\frac{6}{10}$. Since the sum of probabilities for all branches from a single point must equal 1, we can find the probability of drawing a blue marble using the **Complementary Probabilities** approach.\n\n$$\\begin{aligned} \\text{P(Blue)} &= 1 - \\text{P(Red)} \\\\ \\text{P(Blue)} &= 1 - \\frac{6}{10} \\\\ \\text{P(Blue)} &= \\frac{4}{10} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1 - 6/10",
+                        "instructions": "Type 1 - 6/10"
+                      },
+                      "ti84": {
+                        "expression": "1 - 6/10",
+                        "instructions": "Type 1 - 6/10"
+                      },
+                      "desmos": {
+                        "expression": "1 - 6/10",
+                        "instructions": "Type 1 - 6/10"
+                      },
+                      "description": "Calculate the complementary probability for the blue marble"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "6 red marbles and 4 blue marbles",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Adjust for non-replacement",
+                  "content": "The problem states the marbles are drawn **without replacement**. This means for the second draw, the total number of marbles in the bag decreases from 10 to 9.\n\nThis change in the total number of outcomes (the denominator) is crucial for calculating the probabilities in the second stage of the tree.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "without replacement",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Complete the top branch (after Red)",
+                  "content": "If a red marble was drawn first, there are now 5 red marbles and 4 blue marbles left (Total = 9).\n\nFirst, we count to find the probability of drawing a second Red marble ($a$):\n$$a = \\text{P(Red } | \\text{ Red)} = \\frac{5}{9}$$\n\nNext, we use the complementary property to find the probability of drawing a Blue marble ($b$):\n$$\\begin{aligned} b &= 1 - a \\\\ b &= 1 - \\frac{5}{9} \\\\ b &= \\frac{4}{9} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1 - 5/9",
+                        "instructions": "Type 1 - 5/9"
+                      },
+                      "ti84": {
+                        "expression": "1 - 5/9",
+                        "instructions": "Type 1 - 5/9"
+                      },
+                      "desmos": {
+                        "expression": "1 - 5/9",
+                        "instructions": "Type 1 - 5/9"
+                      },
+                      "description": "Calculate the complementary probability for the second branch"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Complete the bottom branch (after Blue)",
+                  "content": "If a blue marble was drawn first, there are now 6 red marbles and 3 blue marbles left (Total = 9).\n\nFirst, we count to find the probability of drawing a Red marble ($c$):\n$$c = \\text{P(Red } | \\text{ Blue)} = \\frac{6}{9}$$\n\nNext, we use the complementary property to find the probability of drawing a second Blue marble ($d$):\n$$\\begin{aligned} d &= 1 - c \\\\ d &= 1 - \\frac{6}{9} \\\\ d &= \\frac{3}{9} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1 - 6/9",
+                        "instructions": "Type 1 - 6/9"
+                      },
+                      "ti84": {
+                        "expression": "1 - 6/9",
+                        "instructions": "Type 1 - 6/9"
+                      },
+                      "desmos": {
+                        "expression": "1 - 6/9",
+                        "instructions": "Type 1 - 6/9"
+                      },
+                      "description": "Calculate the complementary probability for the bottom branch"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final values",
+                  "content": "We can now fill in the tree diagram with our calculated values.\n\n**Top branch probabilities:**\n- $$a = \\frac{5}{9}$$ (Red)\n- $$b = \\frac{4}{9}$$ (Blue)\n\n**Bottom branch probabilities:**\n- $$c = \\frac{6}{9}$$ (Red)\n- $$d = \\frac{3}{9}$$ (Blue)",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:47:54.608Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077323,
+        "content": "Find the probability that both marbles are red.",
+        "markscheme": "- Attempt to find the probability of both red marbles: $\\frac{6}{10} \\times \\frac{5}{9}$ <marks>M1</marks>\n- Calculate the probability: $\\frac{30}{90} = \\frac{1}{3} (0.333\\dots)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077324,
+        "content": "Find the probability that the second marble is blue.",
+        "markscheme": "- Recognize two paths for the second marble being blue: $P(\\text{Red then Blue}) + P(\\text{Blue then Blue})$ <marks>M1</marks>\n- Substitute correct probabilities: $\\left(\\frac{6}{10} \\times \\frac{4}{9}\\right) + \\left(\\frac{4}{10} \\times \\frac{3}{9}\\right)$ <marks>M1</marks>\n- Calculate the final probability: $\\frac{24}{90} + \\frac{12}{90} = \\frac{36}{90} = \\frac{2}{5} (0.4)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461969,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "dd6ebd8d-94fe-404b-b5e9-5a723f214011",
+    "specification": "Events $X$ and $Y$ are such that $P(X) = 0.3$ and $P(Y) = 0.8$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070967,
+        "content": "Determine the value of $P(X \\cap Y)$ in the case where the events $X$ and $Y$ are independent.",
+        "markscheme": "- State the condition for independence: $P(X \\cap Y) = P(X) \\times P(Y)$\n- Calculate the value: $0.3 \\times 0.8 = 0.24$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "product-rule",
+              "label": "Product Rule for Independence",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify independent events formula",
+                  "content": "Since the question states that events $X$ and $Y$ are **independent**, we use the definition of independence where the probability of the intersection is the product of the individual probabilities.\n\n$$P(X \\cap Y) = P(X) \\times P(Y)$$",
+                  "highlights": [
+                    {
+                      "text": "independent",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Substitute the probabilities",
+                  "content": "Substitute the given values $P(X) = 0.3$ and $P(Y) = 0.8$ into the equation:\n\n$$P(X \\cap Y) = 0.3 \\times 0.8$$",
+                  "highlights": [
+                    {
+                      "text": "P(X) = 0.3",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "P(Y) = 0.8",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the result",
+                  "content": "Multiply the values to find the intersection probability:\n\n$$P(X \\cap Y) = 0.24$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.3 * 0.8",
+                        "instructions": "Type 0.3 * 0.8 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "0.3 * 0.8",
+                        "instructions": "Type 0.3 * 0.8 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "0.3 * 0.8",
+                        "instructions": "Type 0.3 * 0.8"
+                      },
+                      "description": "Calculate the product of the probabilities"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:47:33.668Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1070968,
+        "content": "Determine the minimum possible value of $P(X \\cap Y)$.",
+        "markscheme": "- Use the addition rule: $P(X \\cup Y) = P(X) + P(Y) - P(X \\cap Y)$ OR $P(X \\cap Y) = 1.1 - P(X \\cup Y)$ <marks>M1</marks>\n- Recognize that $P(X \\cup Y) \\leq 1$\n- Calculate the minimum value: $1.1 - 1 = 0.1$ <marks>A1</marks>\n\n2 marks total\n\n<note>This may be conveyed in a clearly labelled diagram or written explanation where $P(X \\cup Y)=1$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070969,
+        "content": "Determine the maximum possible value of $P(X \\cap Y)$, justifying your answer.",
+        "markscheme": "- Recognize that for maximum intersection, one event must be a subset of the other ($X \\subseteq Y$) <marks>R1</marks>\n- State that $P(X \\cap Y) = P(X)$ in this case <marks>M1</marks>\n- The maximum value is $0.3$ <marks>A1</marks>\n\n3 marks total\n\n<note>This may be conveyed in a clearly labelled diagram where $X$ is completely inside $Y$. Do not award R0A1.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457854,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "df037e99-b49a-4d84-a9d9-6d8b6cdd1428",
+    "specification": "A global survey on response time is conducted on volunteers in two age brackets. The volunteers in Group A are younger than 40 years. Their response times are normally distributed with mean $0.489$ seconds and standard deviation $0.07$ seconds.\n\nThe volunteers in Group B are 40 years or older. Their response times are normally distributed with mean $0.592$ seconds and standard deviation $\\sigma$ seconds.\n\nIn the survey, $38\\%$ of the volunteers are in Group A.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071121,
+        "content": "An individual is chosen at random from Group A. Find the probability that their response time is greater than $0.65$ seconds.",
+        "markscheme": "- Calculate the probability: $P(T > 0.65) = 0.010724\\ldots$ <marks>A2</marks>\n- $0.0107$\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071122,
+        "content": "The probability that the response time of a person in Group B is greater than $0.65$ seconds is $0.396$. Find the value of $\\sigma$.",
+        "markscheme": "- Find the z-score corresponding to the upper tail probability of $0.396$: $z = 0.263714\\ldots$ <marks>A1</marks>\n- Attempt to set up the standardization equation: *eg* $\\frac{0.65 - 0.592}{\\sigma} = z$ <marks>M1</marks>\n- Substitute values: $0.263714\\ldots = \\frac{0.65 - 0.592}{\\sigma}$ <marks>A1</marks>\n- Solve for $\\sigma$: $\\sigma = \\frac{0.058}{0.263714\\ldots}$\n- $\\sigma = 0.219934\\ldots$\n- $\\sigma = 0.220$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071123,
+        "content": "A randomly selected volunteer has a response time greater than $0.65$ seconds. Find the probability that the volunteer is in Group A.",
+        "markscheme": "- Correct work for numerator $P(A \\cap T > 0.65)$ or $P(B \\cap T > 0.65)$ <marks>A1</marks>\n  *eg* $P(A) \\times P(T > 0.65|A)$, $0.0107\\ldots \\times 0.38$ (= $0.004075\\ldots$)\n  $P(B \\cap T > 0.65) = 0.396 \\times 0.62$\n- Recognize conditional probability: *eg* $P(A|T > 0.65)$, $P(A|B) = \\frac{P(A \\cap B)}{P(B)}$ <marks>M1</marks>\n- Valid approach to find $P(T > 0.65)$: *eg* $P(A \\cap T > 0.65) + P(B \\cap T > 0.65)$ <marks>M1</marks>\n- Correct work for $P(T > 0.65)$: *eg* $0.0107\\ldots \\times 0.38 + 0.396 \\times 0.62$, $0.249595\\ldots$ <marks>A1</marks>\n- Correct substitution into conditional probability formula: *eg* $\\frac{0.0107\\ldots \\times 0.38}{0.0107\\ldots \\times 0.38 + 0.396 \\times 0.62}$, $\\frac{0.004075\\ldots}{0.249595\\ldots}$ <marks>A1</marks>\n- Calculate final probability: $0.016327\\ldots$ <marks>A1</marks>\n\n6 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457914,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e01ffa2c-4537-4016-a154-8bfe43c2cb02",
+    "specification": "Consider two events $X$ and $Y$ such that $\\text{P}(X) = k$, $\\text{P}(Y) = 3k$, $\\text{P}(X \\cap Y) = k^2$ and $\\text{P}(X \\cup Y) = 0.5$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071007,
+        "content": "Calculate $k$.",
+        "markscheme": "- Use the formula for the probability of the union of two events: $\\text{P}(X \\cup Y) = \\text{P}(X) + \\text{P}(Y) - \\text{P}(X \\cap Y)$ <marks>M1</marks>\n\n- Substitute the given values into the formula: $0.5 = k + 3k - k^2$ <marks>A1</marks>\n\n- Rearrange to form a quadratic equation: $k^2 - 4k + 0.5 = 0$\n\n- Solve for $k$: $k = 0.129$ <marks>A1</marks>\n\n3 marks total\n\n<note>Do not award the final <marks>A1</marks> if two solutions are given.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071008,
+        "content": "Find ${\\text{P}}(X' \\cap Y)$.",
+        "markscheme": "- Use the formula $\\text{P}(X' \\cap Y) = \\text{P}(Y) - \\text{P}(X \\cap Y)$ or alternative <marks>M1</marks>\n\n- Substitute the expressions in terms of $k$: $\\text{P}(X' \\cap Y) = 3k - k^2$ <marks>A1</marks>\n\n- Calculate the final value: $0.371$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457871,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e5ab6e5f-7677-4b2f-abd3-0a95773104fd",
+    "specification": "A screening programme serves two sub-populations: high-risk \\(H\\) and low-risk \\(L\\). A randomly chosen person comes from \\(H\\) with probability \\(0.25\\) and from \\(L\\) with probability \\(0.75\\). Disease prevalence differs by group: $\nP(D\\mid H)=0.08, P(D\\mid L)=0.01.$\nEveryone takes a diagnostic test \\(T\\) with sensitivity \\(P(T^+\\mid D)=0.92\\) and specificity \\(P(T^-\\mid D')=0.96\\) (assume test accuracy is the same in both groups and tests are independent of \\(H/L\\) given \\(D\\)).  \nIn addition, a short survey flag \\(S\\) is recorded with \\(P(S^+\\mid H)=0.70\\) and \\(P(S^+\\mid L)=0.20\\) (assume \\(S\\) depends only on \\(H/L\\), not directly on \\(D\\) once group is known).",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061251,
+        "content": "Draw a clearly labelled tree for \\(H/L\\to D/D'\\to T^+/T^-\\). Hence find the overall disease prevalence \\(P(D)\\).",
+        "markscheme": "- By total probability, \\(P(D)=0.25(0.08)+0.75(0.01)=0.0275\\). Tree shows \\(H/L\\), then \\(D/D'\\), then \\(T^\\pm\\) with given conditionals. <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061252,
+        "content": "Find the overall positive rate \\(P(T^+)\\).",
+        "markscheme": "- \\(P(T^+)=P(D)0.92+P(D')0.04=0.0275(0.92)+0.9725(0.04)\\approx 0.0642.\\) <marks>M1A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061253,
+        "content": "Compute the positive predictive value \\(P(D\\mid T^+)\\).",
+        "markscheme": "\\(\\displaystyle P(D\\mid T^+)=\\frac{0.0275\\cdot0.92}{0.0642}\\approx 0.394.\\) <marks>M1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061254,
+        "content": "A person is observed with \\(S^+\\) and \\(T^+\\). Compute \\(P(D\\mid T^+,S^+)\\).",
+        "markscheme": "- \\(P(S^+)=0.25(0.70)+0.75(0.20)=0.325\\Rightarrow P(H\\mid S^+)=0.175/0.325\\approx 0.5385,\\ P(L\\mid S^+)\\approx 0.4615.\\) <marks>M1A1</marks>  \n- \\(P(D\\mid S^+)=0.5385(0.08)+0.4615(0.01)\\approx 0.04769.\\) <marks>M1A1</marks>  \n- \\(P(T^+\\mid S^+)=0.92(0.04769)+0.04(1-0.04769)\\approx 0.08196.\\) <marks>M1</marks>  \n- \\(\\displaystyle P(D\\mid T^+,S^+)=\\frac{0.04769\\cdot0.92}{0.08196}\\approx 0.536.\\) <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061255,
+        "content": "Suppose the test is repeated independently and “screen-positive” means **both** tests are positive. Compute \\(P(D\\mid T_1^+,T_2^+)\\) (no \\(S\\) used).",
+        "markscheme": "- \\(P(T_1^+,T_2^+\\mid D)=0.92^2,\\ P(T_1^+,T_2^+\\mid D')=0.04^2.\\) <marks>M1</marks>  \n- \\(\\displaystyle P(D\\mid T_1^+,T_2^+)=\\frac{0.0275\\cdot0.92^2}{0.0275\\cdot0.92^2+0.9725\\cdot0.04^2}\\approx 0.938.\\) <marks>A1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061256,
+        "content": "With \\(n=2000\\) people and the rule “positive if at least one test is positive”, find the expected number of screen-positives.",
+        "markscheme": "- \\(P(\\text{flag}\\mid D)=1-0.08^2=0.9936,\\ P(\\text{flag}\\mid D')=1-0.96^2=0.0784.\\) <marks>M1</marks>  \n- Overall flag rate \\(=0.0275(0.9936)+0.9725(0.0784)\\approx 0.1036\\). \n- Expected count \\(=2000\\times 0.1036\\approx 207.\\) <marks>A1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061257,
+        "content": "Comment on the trade-off between part 5 and 6.",
+        "markscheme": "Both-positive rule yields higher PPV but fewer flags; at-least-one rule yields many more flags (lower PPV, more false positives). This is the sensitivity–specificity trade-off. <marks>M1A1</marks>",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451379,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e86fa034-5b7c-4951-94e9-81256f14e1e1",
+    "specification": "A game show uses four doors: exactly one hides a car and the others hide goats. The contestant chooses one door uniformly at random. The host then opens one of the remaining doors showing a goat, according to the following rule:\n\n- If the contestant’s initial choice is correct (picked the car), the host chooses uniformly at random among the three goat doors.  \n- If the contestant’s initial choice is incorrect (picked a goat), the host chooses uniformly at random among the two remaining goat doors (never opening the car).\n\nLet \\(C\\) be the event “the initial choice is correct”, and \\(H_j\\) the event “the host opens door \\(j\\)”, where \\(j\\) is one of the three doors not initially chosen. The contestant observes which door is opened and then may either stick with the initial choice or switch to one of the remaining two unopened doors (chosen uniformly if switching).",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061245,
+        "content": "Draw a clearly labelled tree diagram capturing the host’s conditional behaviour in both cases \\(C\\) and \\(C'\\). Hence find \\(P(H_j\\mid C)\\) and \\(P(H_j\\mid C')\\).",
+        "markscheme": "If \\(C\\): \\(P(H_j\\mid C)=\\tfrac{1}{3}\\). If \\(C'\\): \\(P(H_j\\mid C')=\\tfrac{1}{2}\\). The tree shows the initial split \\(C\\) (prob \\(\\tfrac{1}{4}\\)) / \\(C'\\) (prob \\(\\tfrac{3}{4}\\)) then host choice as above. <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061246,
+        "content": "Show that \\(P(C)=\\tfrac{1}{4}\\) and \\(P(C')=\\tfrac{3}{4}\\). Then compute the unconditional probability \\(P(H_j)\\).",
+        "markscheme": "\\(P(C)=\\tfrac{1}{4},\\ P(C')=\\tfrac{3}{4}\\).  \n\\(P(H_j)=\\tfrac{1}{3}\\cdot\\tfrac{1}{4}+\\tfrac{1}{2}\\cdot\\tfrac{3}{4}=\\tfrac{11}{24}.\\) <marks>M1A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061247,
+        "content": "Suppose the host opens door \\(j\\). Use Bayes’ theorem to compute \\(P(C\\mid H_j)\\). Interpret this value.",
+        "markscheme": "\\(\\displaystyle P(C\\mid H_j)=\\frac{(\\tfrac{1}{3})(\\tfrac{1}{4})}{11/24}=\\frac{2}{11}\\approx 0.182\\). Interpretation: after observing \\(H_j\\), the initial pick is correct with probability \\(2/11\\), so switching is favoured. <marks>M1A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061248,
+        "content": "The contestant adopts strategy **S**: “If the host opens door \\(j\\), switch to one of the two unopened doors chosen uniformly at random.” Find the probability of **winning the car** under strategy S.",
+        "markscheme": "Switch loses if \\(C\\) (prob \\(\\tfrac{1}{4}\\)), wins with prob \\(\\tfrac{1}{2}\\) if \\(C'\\) (prob \\(\\tfrac{3}{4}\\)). Hence \\(P(\\text{win})=\\tfrac{3}{4}\\cdot \\tfrac{1}{2}=\\tfrac{3}{8}.\\) <marks>M1A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061249,
+        "content": "Now the host is **biased**: if the initial choice is correct, the host picks among the three goat doors with probabilities \\(p_1,p_2,p_3\\) (sum \\(1\\)); if incorrect, the host still chooses uniformly among the two goat doors. Given that the host opened door \\(j\\), compute \\(P(C\\mid H_j)\\) in terms of \\(p_j\\). Hence determine for which values of \\(p_j\\) the observation \\(H_j\\) increases the posterior chance that the initial choice was correct relative to part (c).",
+        "markscheme": "\\(\\displaystyle P(C\\mid H_j)=\\frac{p_j\\cdot \\tfrac{1}{4}}{p_j\\cdot \\tfrac{1}{4}+\\tfrac{1}{2}\\cdot \\tfrac{3}{4}}=\\frac{p_j}{p_j+\\tfrac{3}{2}}.\\)  \nIt exceeds \\(\\tfrac{2}{11}\\) iff \\(p_j>\\tfrac{1}{3}\\); it is smaller if \\(p_j<\\tfrac{1}{3}\\). <marks>M1A1A1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061250,
+        "content": "Under this biased host, strategy **S\\(_w\\)** sticks with probability \\(w\\), otherwise switches uniformly. Find \\(w\\) (as a function of \\(p_j\\)) that maximizes the win probability after observing \\(H_j\\), and give the maximum value.",
+        "markscheme": "\\(P(\\text{win}\\mid H_j,w)=\\dfrac{1}{p_j+3/2}\\big(w p_j + (1-w)\\cdot \\tfrac{3}{4}\\big).\\)  \nDerivative wrt \\(w\\) has sign \\(\\operatorname{sgn}(p_j-\\tfrac{3}{4})\\).  \n- If \\(p_j>\\tfrac{3}{4}\\): optimal \\(w=1\\) (stick), win \\(=\\dfrac{p_j}{p_j+3/2}\\).  \n- If \\(p_j<\\tfrac{3}{4}\\): optimal \\(w=0\\) (switch), win \\(=\\dfrac{3}{4(p_j+3/2)}\\).  \n- If \\(p_j=\\tfrac{3}{4}\\): any \\(w\\) optimal; both give \\(\\dfrac{1}{3}\\).  \nFor the unbiased host \\(p_j=\\tfrac{1}{3}\\), optimal switching yields \\(\\dfrac{9}{22}\\approx 0.409\\) when conditioned on the observed \\(H_j\\). <marks>M1A1A1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451378,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e18f4d17-f732-4703-bab2-38c969db7abe",
+    "specification": "On a given day, the probability that it rains in the morning is $\\frac{2}{3}$. If it rains in the morning, the probability that Sarah takes the bus to school is $\\frac{3}{4}$. If it does not rain in the morning, the probability that Sarah takes the bus is $\\frac{1}{5}$. The following tree diagram represents these events.\n![](https://cdn.mathpix.com/cropped/2025_07_11_da4eb138be3caa53479dg-02.jpg?height=341&width=598&top_left_y=555&top_left_x=735)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077237,
+        "content": "Complete the tree diagram by finding the values of $a, b, c$, and $d$.",
+        "markscheme": "correct probabilities for $a$ and $b$\n\n$a=\\frac{3}{4}, \\quad b=\\frac{1}{4}$\n<marks>A1</marks>\n\ncorrect probabilities for $c$ and $d$\n\n$c=\\frac{1}{5}, \\quad d=\\frac{4}{5}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "direct_interpretation",
+              "label": "Direct Interpretation & Complements",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify branch a",
+                  "content": "First, we identify the probability for the top branch $a$. This branch represents Sarah taking the bus **given** that it rains.\n\nThe question directly gives us this conditional probability:",
+                  "highlights": [
+                    {
+                      "text": "If it rains in the morning, the probability that Sarah takes the bus to school is $\\frac{3}{4}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "State value for a",
+                  "content": "Mapping this text directly to the tree diagram:\n\n$$a = \\frac{3}{4}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate branch b",
+                  "content": "The branches from a single node represent all possible mutually exclusive outcomes and must sum to 1. For the \"Rain\" node, the two outcomes are taking the bus ($a$) and not taking the bus ($b$).\n\nWe calculate $b$ using the complement rule:\n\n$$\\begin{aligned} a + b &= 1 \\\\ \\frac{3}{4} + b &= 1 \\\\ b &= 1 - \\frac{3}{4} \\\\ b &= \\frac{1}{4} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1 - 3/4",
+                        "instructions": "Calculate 1 - 3/4"
+                      },
+                      "ti84": {
+                        "expression": "1 - 3/4",
+                        "instructions": "Calculate 1 - 3/4"
+                      },
+                      "desmos": {
+                        "expression": "1 - 3/4",
+                        "instructions": "Calculate 1 - 3/4"
+                      },
+                      "description": "Verify the complement calculation"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Identify branch c",
+                  "content": "Next, we look at the bottom section of the tree, which corresponds to the case where it does **not** rain. Branch $c$ represents taking the bus given it does not rain.\n\nThe question provides this probability directly:",
+                  "highlights": [
+                    {
+                      "text": "If it does not rain in the morning, the probability that Sarah takes the bus is $\\frac{1}{5}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State value for c",
+                  "content": "Mapping this text directly to the tree diagram:\n\n$$c = \\frac{1}{5}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Calculate branch d",
+                  "content": "Finally, we find $d$ using the complement rule for the \"No Rain\" node. The probabilities $c$ and $d$ must sum to 1.\n\n$$\\begin{aligned} c + d &= 1 \\\\ \\frac{1}{5} + d &= 1 \\\\ d &= 1 - \\frac{1}{5} \\\\ d &= \\frac{4}{5} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1 - 1/5",
+                        "instructions": "Calculate 1 - 1/5"
+                      },
+                      "ti84": {
+                        "expression": "1 - 1/5",
+                        "instructions": "Calculate 1 - 1/5"
+                      },
+                      "desmos": {
+                        "expression": "1 - 1/5",
+                        "instructions": "Calculate 1 - 1/5"
+                      },
+                      "description": "Verify the complement calculation"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Final Answer",
+                  "content": "The values completing the tree diagram are:\n\n$$\\begin{aligned} a &= \\frac{3}{4} & b &= \\frac{1}{4} \\\\ c &= \\frac{1}{5} & d &= \\frac{4}{5} \\end{aligned}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:47:22.968Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077238,
+        "content": "Calculate the probability that Sarah takes the bus to school on a given day.",
+        "markscheme": "valid approach to find probability of taking the bus\n<marks>M1</marks>\n\ne.g., $\\frac{2}{3} \\times \\frac{3}{4}+\\frac{1}{3} \\times \\frac{1}{5}$\n\ncorrect products\ne.g., $\\frac{6}{12}+\\frac{1}{15}=\\frac{30}{60}+\\frac{4}{60}=\\frac{34}{60}$\n<marks>A1</marks>\n\n$\\frac{17}{30}$ (0.5666...)\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461908,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e94a9d0e-3234-4b60-9cf5-ee6928cf01a9",
+    "specification": "Consider two mutually exclusive events $A$ and $B$ in a probability space.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077137,
+        "content": "Show that if events $A$ and $B$ have non-zero probability, they are not independent.",
+        "markscheme": "State the conditions for mutually exclusive and independent events: $P(A \\cap B) = 0$ and $P(A \\cap B) = P(A)P(B)$ <marks>A1</marks>\n\nEquate the expressions: $0 = P(A)P(B)$ <marks>A1</marks>\n\nIdentify that this implies $P(A) = 0$ or $P(B) = 0$ <marks>M1</marks>\n\nConclude that since $A$ and $B$ have non-zero probability ($P(A) \\neq 0$ and $P(B) \\neq 0$), they cannot be both mutually exclusive and independent <marks>R1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "product-rule",
+              "label": "Using Product Rule Definition",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define mutually exclusive events",
+                  "content": "For **mutually exclusive** events, it is impossible for both events to occur at the same time. This means their intersection probability is zero:\n\n$$P(A \\cap B) = 0$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "mutually exclusive",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "State independence condition",
+                  "content": "For two events to be **independent**, the probability of them occurring together must equal the product of their individual probabilities:\n\n$$P(A \\cap B) = P(A)P(B)$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Equate the expressions",
+                  "content": "To check if the events can be both mutually exclusive and independent, we compare the two values for $P(A \\cap B)$.\n\nSubstituting $0$ for $P(A \\cap B)$ in the independence equation gives:\n\n$$0 = P(A)P(B)$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply non-zero constraint",
+                  "content": "The question specifies that events $A$ and $B$ have **non-zero probability**. This means $P(A) \\neq 0$ and $P(B) \\neq 0$.\n\nSince the product of two non-zero numbers is always non-zero:\n\n$$P(A)P(B) \\neq 0$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "non-zero probability",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Conclusion",
+                  "content": "We have a contradiction: mutually exclusive events require $P(A \\cap B) = 0$, but independence requires $P(A \\cap B) = P(A)P(B)$, which we found to be non-zero.\n\n$$0 \\neq P(A)P(B)$$ \n\nTherefore, if $A$ and $B$ are mutually exclusive and have non-zero probabilities, they cannot be independent.",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "conditional-probability",
+              "label": "Using Conditional Probability",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "State condition for independence",
+                  "content": "To determine if events are independent using conditional probability, we check if the occurrence of event $B$ affects the probability of event $A$. The condition for independence is:\n\n$$P(A|B) = P(A)$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply mutual exclusivity",
+                  "content": "The question states that events $A$ and $B$ are **mutually exclusive**. This means they cannot occur at the same time, so their intersection is zero:\n\n$$P(A \\cap B) = 0$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "mutually exclusive events",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate conditional probability",
+                  "content": "Now, we calculate the conditional probability $P(A|B)$ using the formula from the **Statistics** section of the data booklet:\n\n$$P(A|B) = \\frac{P(A \\cap B)}{P(B)}$$\n\nSubstituting $P(A \\cap B) = 0$:\n\n$$P(A|B) = \\frac{0}{P(B)} = 0$$\n\nNote that this division is valid because the question specifies $P(B)$ is non-zero.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Compare and conclude",
+                  "content": "For the events to be independent, we would need $P(A|B) = P(A)$.\n\n- We found that $$P(A|B) = 0$$\n- The question states that $$P(A) \\neq 0$$ (non-zero probability)\n\nSince $0 \\neq P(A)$, the condition for independence is not met. Therefore, mutually exclusive events with non-zero probabilities cannot be independent.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "non-zero probability",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:47:03.009Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461836,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ead3689c-8887-4c86-abaa-b1fc1297362a",
+    "specification": "Consider two independent events $E$ and $F$ where $P(E) = 0.5$ and $P(F) = 0.3$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077536,
+        "content": "Calculate the probability of the intersection of events $E$ and $F$.",
+        "markscheme": "- State formula for independent events: $P(E \\cap F) = P(E) \\times P(F)$ <marks>M1</marks>\n- Substitute values: $P(E \\cap F) = 0.5 \\times 0.3= 0.15$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077537,
+        "content": "Let $C$ be the number of chocolate chips on a cookie that is normally distributed with mean $\\mu =25$ and standard deviation of $\\sigma$. The probability that a cookie has less than $22$ chocolate chips is equal to $P(E\\cap F)$. Find the value of $\\sigma$.",
+        "markscheme": "- Calculate z-score using inverse normal distribution: $z \\approx -1.0364$ <marks>A1</marks>\n- Substitute values into standardization formula: $-1.0364 \\approx z = \\frac{22-25}{\\sigma} = \\frac{-3}{\\sigma}$ <marks>M1</marks>\n- Calculate $\\sigma$: $\\sigma \\approx 2.89$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077538,
+        "content": "There are 10 cookies. What is the probability that none of them have less than 22 chocolate chips?",
+        "markscheme": "- Recognize binomial distribution: $X \\sim B(n=10, p=0.15)$ <marks>M1</marks>\n- Calculate probability: $P(X=0) \\approx 0.197$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077539,
+        "content": "Find the standard deviation of the number of cookies that have less than 22 chocolate chips.",
+        "markscheme": "- Calculate variance: $V(X) = np(1-p) = 10 \\times 0.15 \\times 0.85 = 1.275$ <marks>M1 A1</marks>\n- Calculate standard deviation: $\\sqrt{V(X)} = \\sqrt{1.275} \\approx 1.129$ <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462111,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f64683d4-dcba-4530-b544-9bcd3a9b3f33",
+    "specification": "A student is playing with cards of 4 colors: Blue, Green, Orange and Red. Let $B, G, O$ and $R$ be the events of getting a Blue, Green, Orange and Red card respectively. There are 7 blue cards in the deck, twice as many green cards as blue cards, three times as many orange cards as blue cards, and the same number of red cards as blue cards. There are 15 cards that have other colors.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077492,
+        "content": "Find $P(O)$.",
+        "markscheme": "- Calculate total number of cards: $7 \\text{ (blue)} + 14 \\text{ (green)} + 21 \\text{ (orange)} + 7 \\text{ (red)} + 15 \\text{ (others)} = 64$\n- Use probability formula: $P(O)=\\frac{n(O)}{n(S)}=\\frac{21}{64}$ <marks>M1</marks>\n- State final answer: $\\frac{21}{64} = 0.328125 \\approx 0.328$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077493,
+        "content": "Calculate the probability of pulling a blue card or an orange card.",
+        "markscheme": "- State relationship for mutually exclusive events: $P(B\\cup O)=P(B)+P(O)$\n- Substitute values: $P(B)+P(O)=\\frac{7}{64}+\\frac{21}{64}$ <marks>M1</marks>\n- Calculate final probability: $\\frac{28}{64} = \\frac{7}{16} = 0.4375$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077494,
+        "content": "The student asks 20 friends to each pick a card at random, note the color, and replace it in the deck. What is the probability that at least 5 of them selected a blue or an orange card?",
+        "markscheme": "- Let $X$ be the number of friends selecting a blue or orange card.\n- Recognize binomial distribution $X \\sim \\text{B}(20, 0.4375)$ <marks>M1</marks>\n- Set up calculation for at least 5 friends: $P(X \\ge 5)$ or $1 - P(X \\le 4)$ <marks>A1</marks>\n- Calculate result: $0.975$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077495,
+        "content": "What is the expected number of friends selecting an orange or blue card?",
+        "markscheme": "- State expected value formula: $E(X) = np$ <marks>M1</marks>\n- Calculate value: $E(X)=20\\times0.4375=8.75$ <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462074,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

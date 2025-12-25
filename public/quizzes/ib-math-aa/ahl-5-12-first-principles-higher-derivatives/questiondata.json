@@ -1,0 +1,506 @@
+[
+  {
+    "id": "3c797f9f-0822-40fe-8623-6389b6b02647",
+    "specification": "This question involves the introduction of differential calculus and focuses on finding the derivative of a function using first principles and applying basic differentiation rules.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073579,
+        "content": "Consider the function $$f(x) = 3x^2 - 2x + 4$$. Using the definition of the derivative, find $$f'(x)$$.",
+        "markscheme": "- Use the limit definition of the derivative:\n  $$f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}$$ <marks>M1</marks>\n\n- Calculate $f(x+h)$:\n  $$ \\begin{aligned} f(x+h) &= 3(x+h)^2 - 2(x+h) + 4 \\\\ &= 3(x^2 + 2xh + h^2) - 2x - 2h + 4 \\\\ &= 3x^2 + 6xh + 3h^2 - 2x - 2h + 4 \\end{aligned} $$ <marks>A1</marks>\n\n- Substitute into the limit definition:\n  $$f'(x) = \\lim_{h \\to 0} \\frac{(3x^2 + 6xh + 3h^2 - 2x - 2h + 4) - (3x^2 - 2x + 4)}{h}$$ <marks>M1</marks>\n\n- Simplify and factor out $h$:\n  $$f'(x) = \\lim_{h \\to 0} \\frac{6xh + 3h^2 - 2h}{h} = \\lim_{h \\to 0} (6x + 3h - 2)$$ <marks>A1</marks>\n\n- Take the limit as $h$ approaches 0:\n  $$f'(x) = 6x - 2$$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073580,
+        "content": "Using the result from part 1, find the slope of the tangent to the curve $$y = f(x)$$ at the point where $$x = 1$$.",
+        "markscheme": "- Substitute $x = 1$ into $f'(x)$:\n  $$f'(1) = 6(1) - 2$$ <marks>M1</marks>\n\n- Evaluate:\n  $$f'(1) = 4$$ <marks>A1</marks>\n\n- Conclusion: The slope of the tangent to the curve at $x = 1$ is 4.\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073581,
+        "content": "Find the equation of the tangent line to the curve $$y = f(x)$$ at the point where $$x = 1$$.",
+        "markscheme": "- Use point-slope form of line equation: $y - y_1 = m(x - x_1)$ <marks>M1</marks>\n\n- Find $y$ when $x = 1$:\n  $y = f(1) = 3(1)^2 - 2(1) + 4 = 5$. Point is $(1, 5)$.\n\n- Substitute $m = 4$, $x_1 = 1$, and $y_1 = 5$ into point-slope form:\n  $$y - 5 = 4(x - 1)$$ <marks>M1</marks>\n\n- Simplify to get equation of tangent line:\n  $$ \\begin{aligned} y - 5 &= 4x - 4 \\\\ y &= 4x + 1 \\end{aligned} $$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073582,
+        "content": "Determine the x-coordinate where the tangent to the curve $$y = f(x)$$ is horizontal.",
+        "markscheme": "- A horizontal tangent line occurs where the derivative $f'(x) = 0$. <marks>M1</marks>\n\n- From part 1, we have $f'(x) = 6x - 2$. Set the derivative equal to zero and solve for $x$:\n  $$ \\begin{aligned} 6x - 2 &= 0 \\\\ 6x &= 2 \\\\ x &= \\frac{1}{3} \\end{aligned} $$ <marks>A1</marks>\n\n- Therefore, the x-coordinate where the tangent to the curve is horizontal is $x = \\frac{1}{3}$.\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459175,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3dcf8c20-3faa-45f1-ba80-2aa2b2ba3d8d",
+    "specification": "Given the function $g(x)=e^{2x}$:",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066650,
+        "content": "Find the derivative of $g(x)$ from first principles.",
+        "markscheme": "- State the definition of the derivative from first principles:\n\n$$\ng^{\\prime}(x)=\\lim _{h \\rightarrow 0} \\frac{g(x+h)-g(x)}{h}\n$$\n<marks>M1</marks>\n\n- Substitute $g(x)=e^{2 x}$ into the expression:\n\n$$\ng(x+h)=e^{2(x+h)}=e^{2 x+2 h}=e^{2 x} \\cdot e^{2 h}\n$$\n<marks>M1</marks>\n\n- Calculate the difference and factor out $e^{2 x}$:\n\n$$\ng(x+h)-g(x)=e^{2 x} \\cdot e^{2 h}-e^{2 x} = e^{2 x}\\left(e^{2 h}-1\\right)\n$$\n<marks>A1</marks>\n\n- Set up the difference quotient:\n\n$$\n\\frac{g(x+h)-g(x)}{h}=\\frac{e^{2 x}\\left(e^{2 h}-1\\right)}{h}\n$$\n<marks>M1</marks>\n\n- Take the limit as $h \\rightarrow 0$, using the standard limit $\\lim _{h \\rightarrow 0} \\frac{e^{2 h}-1}{h}=2$:\n\n$$\ng^{\\prime}(x)=e^{2 x} \\cdot 2=2 e^{2 x}\n$$\n<marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066651,
+        "content": "Determine the intervals where $g(x)$ is increasing or decreasing.",
+        "markscheme": "- State the behavior of the exponential function:\n\n$$\ne^{2 x} > 0 \\text{ for all } x \\in \\mathbb{R}\n$$\n<marks>R1</marks>\n\n- Analyze the sign of $g^{\\prime}(x)=2 e^{2 x}$:\nSince $e^{2 x}$ is always positive and $2$ is positive, $g^{\\prime}(x)>0$ for all $x$.\n<marks>A1</marks>\n\n- Conclude the intervals of increase/decrease:\nThe function is increasing for all $x \\in(-\\infty, \\infty)$ because $g^{\\prime}(x)>0$ for all $x$.\n<marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456264,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "46f7f9ad-56b2-4c30-b15f-dc35a2d084eb",
+    "specification": "The power rule used for differentiation is $\\frac{d}{dx}x^n=nx^{n-1}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066914,
+        "content": "Prove the power rule for a real exponent $n$ using first principles.",
+        "markscheme": "- State the first principles formula:\n  $$ \\frac{d}{dx}(x^n) = \\lim_{h \\\to 0}\\frac{(x+h)^n - x^n}{h} $$ <marks>M1</marks>\n\n- Apply the general binomial expansion (since $n \\in \\mathbb{R}$):\n  $$ \\begin{aligned} \\lim_{h \\\to 0}\\frac{(x+h)^n - x^n}{h} \\u0026= \\lim_{h \\\to 0}\\frac{x^n((1+\\frac{h}{x})^n-1)}{h} \\\\ \\u0026= \\lim_{h \\\to 0}\\frac{x^n(1+n\\frac{h}{x}+\\frac{n(n-1)}{2!}(\\frac{h}{x})^2+\\dots-1)}{h} \\end{aligned} $$ <marks>A1</marks>\n\n- Justify convergence: The general binomial expansion is valid because as $h \\\to 0$, $|\\frac{h}{x}| < 1$. <marks>R1</marks>\n\n- Simplify the expression:\n  $$ \\begin{aligned} \\lim_{h \\\to 0}\\frac{x^n(n\\frac{h}{x}+\\frac{n(n-1)}{2!}(\\frac{h}{x})^2+\\dots)}{h} \\u0026= \\lim_{h \\\to 0}x^n\\left(n\\frac{1}{x}+\\frac{n(n-1)}{2!}\\frac{h}{x^2}+\\dots\\\right) \\end{aligned} $$ <marks>A1</marks>\n\n- Evaluate the limit (terms with $h$ vanish):\n  $$ \\lim_{h \\\to 0}\\frac{nx^n}{x} $$ <marks>M1</marks>\n\n- Conclude the proof:\n  $$ \\frac{d}{dx}x^n = nx^{n-1} $$ <marks>A1</marks>\n\n6 marks total\n\n<note>Award full marks only if all steps are clearly shown and justified.</note>58:T509,- Find the derivative of $g(y)$: $g'(y) = e^{2y} + 2y e^{2y}$ <marks>A1</marks>\n\n<note>This must be obtained from the candidate differentiating $g(y)$.</note>\n\n- Show the result matches the formula for $m=1$: $= \\left( 2^1 y + 1 \\\times 2^{1-1} \\\right) e^{2y}$ <marks>A1</marks>\n\n(hence true for $m = 1$)\n\n- Assume true for $m = k$: $g^{(k)}(y) = \\left( 2^k y + k \\, 2^{k-1} \\\right) e^{2y}$ <marks>M1</marks>\n\n<note>Award M1 if truth is assumed. Do not allow \"let $m = k$\".</note>\n\n- Consider $m = k + 1$:\n\n$g^{(k + 1)}(y) = \\frac{d}{dy}\\left( \\left( 2^k y + k \\, 2^{k-1} \\\right) e^{2y} \\\right)$\n\n- Attempt to differentiate $g^{(k)}(y)$ <marks>M1</marks>\n\n- Apply product rule: $g^{(k + 1)}(y) = 2^k e^{2y} + 2\\left( 2^k y + k \\, 2^{k-1} \\\right) e^{2y}$ <marks>A1</marks>\n\n- Simplify: $g^{(k + 1)}(y) = \\left( 2^k + 2^{k+1}y + k \\, 2^k \\\right) e^{2y}$\n\n- Factorise to required form: $g^{(k + 1)}(y) = \\left( 2^{k + 1}y + (k + 1)2^{(k + 1) - 1} \\\right) e^{2y}$ <marks>A1</marks>\n\n- Conclusion: True for $m = 1$ and $m = k$ true implies true for $m = k + 1$. Therefore the statement is true for all $m \\in \\mathbb{Z}^+$ <marks>R1</marks>\n\n<note>Do not award final R1 if the two previous M1s are not awarded. Allow full marks for candidates who use the base case $m = 0$.</note>\n\n7 marks total59:T62e,**Method 1: Product expansion**\n\n- Substitution of $f(x+h) = \\sin(x+h)\\cos(x+h)$ and $f(x) = \\sin(x)\\cos(x)$ into the definition of the derivative <marks>M1</marks>\n\n- Expansion using angle addition formulae:\n  $$ f(x+h) = (\\sin x \\cos h + \\cos x \\sin h)(\\cos x \\cos h - \\sin x \\sin h) $$\n  $$ f(x+h) = \\sin x \\cos x \\cos^2 h - \\sin^2 x \\sin h \\cos h + \\cos^2 x \\sin h \\cos h - \\sin x \\cos x \\sin^2 h $$ <marks>A1</marks>\n\n- Substitute into the difference quotient and group terms:\n  $$ \\lim_{h \\\to 0} \\frac{\\sin x \\cos x (\\cos^2 h - 1) + (\\cos^2 x - \\sin^2 x)\\sin h \\cos h - \\sin x \\cos x \\sin^2 h}{h} $$ <marks>M1</marks>\n\n- Evaluate limits: $\\lim_{h \\\to 0}\\frac{\\cos^2 h - 1}{h} = 0$, $\\lim_{h \\\to 0}\\frac{\\sin h}{h} = 1$, $\\lim_{h \\\to 0}\\sin h = 0$ <marks>A1</marks>\n\n- Simplify to obtain $\\cos^2 x - \\sin^2 x$ <marks>A1</marks>\n\n- Final answer: $f'(x) = \\cos(2x)$ or equivalent <marks>A1</marks>\n\n**Method 2: Double angle identity**\n\n- Use identity $2\\sin A \\cos A = \\sin 2A$ to write $f(x) = \\frac{1}{2}\\sin(2x)$ <marks>M1</marks>\n\n- Substitute into definition: $f'(x) = \\lim_{h \\\to 0} \\frac{\\frac{1}{2}\\sin(2(x+h)) - \\frac{1}{2}\\sin(2x)}{h}$ <marks>M1</marks>\n\n- Expand $\\sin(2x+2h) = \\sin 2x \\cos 2h + \\cos 2x \\sin 2h$ <marks>A1</marks>\n\n- Group terms to isolate limits:\n  $$ \\frac{1}{2} \\left[ \\sin 2x \\left(\\frac{\\cos 2h - 1}{h}\\\right) + \\cos 2x \\left(\\frac{\\sin 2h}{h}\\\right) \\\right] $$ <marks>M1</marks>\n\n- Evaluate limits: $\\frac{\\cos 2h - 1}{h} \\\to 0$ and $\\frac{\\sin 2h}{h} \\\to 2$ <marks>A1</marks>\n\n- Final answer: $f'(x) = \\cos(2x)$ <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456362,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2f08647f-321b-476f-b6fc-1952272b5585",
+    "specification": "An art gallery hangs a painting on a vertical wall. The bottom edge of the painting is $a$ metres above the eye level of an observer, and the top edge is $b$ metres above eye level, where $b > a > 0$. The observer stands $x$ metres horizontally from the wall ($x>0$).\n\nLet $\\theta(x)$ be the vertical angle subtended by the painting at the observer's eye.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074269,
+        "content": "Show that $\\theta(x) = \\arctan\\left(\\frac{b}{x}\\right) - \\arctan\\left(\\frac{a}{x}\\right)$.",
+        "markscheme": "- Let $\\alpha$ be the angle of elevation to the top edge: $\\tan \\alpha = \\frac{b}{x} \\Rightarrow \\alpha = \\arctan\\left(\\frac{b}{x}\\right)$\n- Let $\\beta$ be the angle of elevation to the bottom edge: $\\tan \\beta = \\frac{a}{x} \\Rightarrow \\beta = \\arctan\\left(\\frac{a}{x}\\right)$ <marks>M1</marks>\n- Conclude the result: $\\theta = \\alpha - \\beta = \\arctan\\left(\\frac{b}{x}\\right) - \\arctan\\left(\\frac{a}{x}\\right)$ <marks>AG</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "geometric-difference",
+              "label": "Difference of Elevation Angles",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Visualize the geometry",
+                  "content": "First, let's visualize the situation using the **Difference of Elevation Angles** approach.\n\nWe can model this as two right-angled triangles sharing a common horizontal base (the line of sight from the observer's eye to the wall):\n\n1. A large triangle formed by the observer, the wall, and the **top** of the painting.\n2. A smaller triangle formed by the observer, the wall, and the **bottom** of the painting.\n\nThe horizontal distance for both triangles is $x$. The vertical heights separate the two triangles.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "observer stands $x$ metres horizontally",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find angle to top",
+                  "content": "Let $\\alpha$ be the angle of elevation from the observer's eye to the top of the painting.\n\nIn this right-angled triangle:\n*   The **opposite** side is the height of the top edge above eye level: $b$.\n*   The **adjacent** side is the horizontal distance: $x$.\n\nUsing the definition of tangent from basic trigonometry:\n\n$$\\tan(\\alpha) = \\frac{\\text{opposite}}{\\text{adjacent}} = \\frac{b}{x}$$\n\nSolving for the angle $\\alpha$:\n\n$$\\alpha = \\arctan\\left(\\frac{b}{x}\\right)$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "top edge is $b$ metres above eye level",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find angle to bottom",
+                  "content": "Similarly, let $\\beta$ be the angle of elevation from the observer's eye to the bottom of the painting.\n\nIn this smaller right-angled triangle:\n*   The **opposite** side is the height of the bottom edge above eye level: $a$.\n*   The **adjacent** side is still the horizontal distance: $x$.\n\nUsing tangent again:\n\n$$\\tan(\\beta) = \\frac{a}{x}$$\n\nSolving for the angle $\\beta$:\n\n$$\\beta = \\arctan\\left(\\frac{a}{x}\\right)$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "bottom edge of the painting is $a$ metres above the eye level",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the subtended angle",
+                  "content": "The angle subtended by the painting, $\\theta(x)$, is the difference between the angle to the top edge and the angle to the bottom edge.\n\n$$\\theta(x) = \\alpha - \\beta$$\n\nSubstituting the expressions we found for $\\alpha$ and $\\beta$:\n\n$$\\theta(x) = \\arctan\\left(\\frac{b}{x}\\right) - \\arctan\\left(\\frac{a}{x}\\right)$$\n\nThis matches the required expression.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Show that $\\theta(x) = \\arctan\\left(\\frac{b}{x}\\right) - \\arctan\\left(\\frac{a}{x}\\right)$",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:57:23.061Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1074270,
+        "content": "Find $\\theta'(x)$.",
+        "markscheme": "- Recall the derivative of arctan: $\\frac{d}{dx}(\\arctan u) = \\frac{u'}{1+u^2}$\n- Differentiate $\\arctan(b/x)$ with $u = bx^{-1}$: $\\frac{d}{dx}\\left(\\arctan\\left(\\frac{b}{x}\\right)\\right) = \\frac{-bx^{-2}}{1 + (bx^{-1})^2} = \\frac{-b/x^2}{1 + b^2/x^2} = \\frac{-b}{x^2 + b^2}$ <marks>M1 A1</marks>\n- Similarly, differentiate $\\arctan(a/x)$: $\\frac{d}{dx}\\left(\\arctan\\left(\\frac{a}{x}\\right)\\right) = \\frac{-a}{x^2 + a^2}$\n- State the final derivative: $\\theta'(x) = \\frac{a}{x^2 + a^2} - \\frac{b}{x^2 + b^2}$ <marks>A1 A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074271,
+        "content": "Hence, find the exact distance $x$ that maximizes the viewing angle $\\theta$.",
+        "markscheme": "- Set $\\theta'(x) = 0$ for maximum: $\\frac{a}{x^2 + a^2} = \\frac{b}{x^2 + b^2}$ <marks>M1</marks>\n- Cross multiply to solve: $a(x^2 + b^2) = b(x^2 + a^2) \\Rightarrow ax^2 + ab^2 = bx^2 + ba^2$ <marks>A1</marks>\n- Rearrange terms: $ab^2 - ba^2 = bx^2 - ax^2 \\Rightarrow ab(b - a) = x^2(b - a)$ <marks>M1</marks>\n- Solve for $x$: $x^2 = ab \\Rightarrow x = \\sqrt{ab}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459554,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5bb52fe8-0ddb-4a1a-a078-56888631be18",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1086834,
+        "content": "Consider the function $g(y) = y e^{2y}$, where $y \\in \\mathbb{R}$. The $m^{\\text{th}}$ derivative of $g(y)$ is denoted by $g^{(m)}(y)$.\n\nProve, by mathematical induction, that $g^{(m)}(y) = \\left( 2^m y + m \\, 2^{m-1} \\right) e^{2y}$, for $m \\in \\mathbb{Z}^+$.",
+        "markscheme": "$58",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469152,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "704654d0-ea13-4680-a2d7-a169816e3d76",
+    "specification": "Given the function $f(x)=x^2+3x$:",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073649,
+        "content": "Find the derivative of $f(x)$ from first principles.",
+        "markscheme": "- **State** the definition of the derivative from first principles:\n$$\nf^{\\prime}(x)=\\lim _{h \\rightarrow 0} \\frac{f(x+h)-f(x)}{h}\n$$\n<marks>M1</marks>\n\n- **Substitute** $f(x)=x^2+3x$ into the expression:\n$$\nf(x+h)=(x+h)^2+3(x+h)=x^2+2xh+h^2+3x+3h\n$$\n<marks>A1</marks>\n\n- **Simplify** the numerator $f(x+h)-f(x)$:\n$$\n\\begin{aligned}\nf(x+h)-f(x) &= \\left(x^2+2xh+h^2+3x+3h\\right)-\\left(x^2+3x\\right) \\\\\n&= 2xh+h^2+3h\n\\end{aligned}\n$$\n<marks>A1</marks>\n\n- **Divide** by $h$:\n$$\n\\frac{f(x+h)-f(x)}{h}=\\frac{h(2x+h+3)}{h}=2x+h+3\n$$\n<marks>A1</marks>\n\n- **Calculate** the limit as $h \\rightarrow 0$:\n$$\nf^{\\prime}(x)=\\lim _{h \\rightarrow 0}(2x+h+3)=2x+3\n$$\n<marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073650,
+        "content": "Determine the intervals where $f(x)$ is increasing or decreasing.",
+        "markscheme": "- **Find** the critical points by setting $f^{\\prime}(x)=0$:\n$$\n2x+3=0 \\implies x=-\\frac{3}{2}\n$$\n<marks>A1</marks>\n\n- **Determine** the sign of $f^{\\prime}(x)$ in each interval by testing values:\n  Test values in the intervals $\\left(-\\infty,-\\frac{3}{2}\\right)$ and $\\left(-\\frac{3}{2}, \\infty\\right)$.\n\n  For $x=-2$: $f^{\\prime}(-2)=2(-2)+3=-1$ (negative)\n\n  For $x=0$: $f^{\\prime}(0)=2(0)+3=3$ (positive)\n<marks>M1</marks>\n\n- **Conclude** the intervals where the function is increasing or decreasing:\n  The function is decreasing on $\\left(-\\infty,-\\frac{3}{2}\\right)$ because $f^{\\prime}(x)<0$.\n  The function is increasing on $\\left(-\\frac{3}{2}, \\infty\\right)$ because $f^{\\prime}(x)>0$.\n<marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459219,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8a665fe6-4c46-4ac1-9268-3553c5148b15",
+    "specification": "Consider the trigonometric function $f(x)=\\cos(x)\\sin(x)$",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068746,
+        "content": "Find the derivative of $f(x)$ using the definition of the derivative.",
+        "markscheme": "$59",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457037,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a5c5aa48-a147-454d-943e-1c622ed84d4f",
+    "specification": "Let $f(x) = \\cos x$, $g(x) = x^k$, where $k \\in \\mathbb{Z}^+$ and $h(x) = f^{(19)}(x) \\times g^{(19)}(x)$.",
+    "questionType": "LA",
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074107,
+        "content": "(i) Find the first three derivatives of $g(x)$.\n\n(ii) Given that $g^{(19)}(x) = \\frac{k!}{(k - p)!}(x^{k - 19})$, find $p$.",
+        "markscheme": "- Use power rule to find derivatives:\n- $g'(x) = kx^{k-1}$ <marks>A1</marks>\n- $g''(x) = k(k-1)x^{k-2}$ <marks>A1</marks>\n- $g'''(x) = k(k-1)(k-2)x^{k-3}$ <marks>A1</marks>\n- Given that $g^{(19)}(x) = \\frac{k!}{(k-p)!}(x^{k-19})$, we need to find $p$.\n- Comparing with the general form of the derivatives, $g'(x) = \\frac{k!}{(k-1)!}x^{k-1}$, $g''(x) = \\frac{k!}{(k-2)!}x^{k-2}$, and so on. <marks>A1</marks>\n- Therefore $p=19$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074108,
+        "content": "(i) Find the first four derivatives of $f(x)$.\n\n(ii) Find $f^{(19)}(x)$.",
+        "markscheme": "- $f'(x) = -\\sin x$ <marks>A1</marks>\n- $f''(x) = -\\cos x$\n- $f'''(x) = \\sin x$\n- $f^{(4)}(x) = \\cos x = f(x)$ <marks>A1</marks>\n- $f^{(4)}(x)=f(x) \\implies f^{(16)}(x)=f(x) \\implies f^{(19)}(x) = f'''(x)=\\sin(x)$ <marks>A2</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074109,
+        "content": "(i) Find $h'(x)$.\n\n(ii) For $k=21$ show that $h'(\\pi) = \\frac{-21!}{2}\\pi^2$.",
+        "markscheme": "- Valid approach using product rule <marks>M1</marks>\n  e.g., $h'(x) = f^{(20)}(x)g^{(19)}(x) + f^{(19)}(x)g^{(20)}(x)$\n- Correct 20th derivatives (must be seen in product rule) <marks>A1</marks>\n  e.g., $g^{(20)}(x) = \\frac{k!}{(k - 20)!}x^{(k-20)}$\n  $f^{(20)}(x) = \\cos x$\n- $h'(x) = \\cos x\\frac{k!}{(k - 19)!}x^{(k-19)} + \\sin x\\frac{k!}{(k - 20)!}x^{(k-20)}$ <marks>A1</marks>\n\n(ii)\n- Substituting $x = \\pi$ into $h'(x)$ <marks>A1</marks>\n  e.g., $f^{(20)}(\\pi)g^{(19)}(\\pi) + f^{(19)}(\\pi)g^{(20)}(\\pi)$, $\\cos \\pi \\frac{21!}{2!}\\pi^2 + \\sin \\pi \\frac{21!}{1!}\\pi$\n- Evidence of one correct value for $\\sin \\pi$ or $\\cos \\pi$ (seen anywhere) <marks>A1</marks>\n  e.g., $\\sin \\pi = 0$, $\\cos \\pi = -1$\n- Evidence of correct values substituted into $h'(\\pi)$ <marks>A1</marks>\n  e.g., $(-1)\\frac{21!}{2}\\pi^2 + 0$\n- $\\frac{-21!}{2}\\pi^2$ <marks>AG</marks>\n\n6 marks total\n\n<note>No marks for answer only.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459458,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d038386f-47ab-4a28-a753-934599e102fa",
+    "specification": "Differentiate from first principles the function $g(y) = 3y^3 - y$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076021,
+        "content": "Differentiate from first principles the function $g(y) = 3y^3 - y$.",
+        "markscheme": "**METHOD 1**\n\n- **Substitute** into the difference quotient formula:\n  \\[ \\dfrac{g(y + h) - g(y)}{h} = \\dfrac{(3(y + h)^3 - (y + h)) - (3y^3 - y)}{h} \\] <marks>M1</marks>\n\n- **Expand** the numerator:\n  \\[ = \\dfrac{3(y^3 + 3y^2h + 3yh^2 + h^3) - y - h - 3y^3 + y}{h} \\] <marks>A1</marks>\n\n- **Simplify** the numerator:\n  \\[ = \\dfrac{9y^2h + 9yh^2 + 3h^3 - h}{h} \\] <marks>A1</marks>\n\n- **Cancel** the factor $h$:\n  \\[ = 9y^2 + 9yh + 3h^2 - 1 \\] <marks>M1</marks>\n\n- **Evaluate** the limit as $h \\\to 0$:\n  \\[ \\lim_{h \\\to 0} (9y^2 + 9yh + 3h^2 - 1) = 9y^2 - 1 \\] <marks>A1</marks>\n\n<note>Final <marks>A1</marks> dependent on all previous marks.</note>\n\n**METHOD 2**\n\n- **Substitute** into the difference quotient formula:\n  \\[ \\dfrac{g(y + h) - g(y)}{h} = \\dfrac{(3(y + h)^3 - (y + h)) - (3y^3 - y)}{h} \\] <marks>M1</marks>\n\n- **Factorize** the numerator using difference of cubes:\n  \\[ = \\dfrac{3h((y + h)^2 + y(y + h) + y^2) - h}{h} \\] <marks>A1</marks>\n\n- **Cancel** the factor $h$:\n  \\[ = 3((y + h)^2 + y(y + h) + y^2) - 1 \\] <marks>M1</marks>\n\n- **Evaluate** the limit as $h \\\to 0$:\n  \\[ \\lim_{h \\\to 0} (3((y + h)^2 + y(y + h) + y^2) - 1) \\] <marks>A1</marks>\n  \\[ = 9y^2 - 1 \\] <marks>A1</marks>\n\n5 marks total\n\n<note>Final <marks>A1</marks> dependent on all previous marks.</note>5b:T4b2,- **Consider** the case $n=1$:\n  $$ \\\text{LHS} = \\frac{d}{dz}(z e^{pz}) = 1 \\cdot e^{pz} + z \\cdot p e^{pz} = (1+pz)e^{pz} $$\n  $$ \\\text{RHS} = p^{1-1}(pz+1)e^{pz} = 1 \\cdot (pz+1)e^{pz} = (pz+1)e^{pz} $$\n  Since LHS = RHS, the statement is true for $n=1$ <marks>A1</marks>\n\n- **Assume** proposition true for $n=k$, i.e.\n  $$ \\frac{d^k}{dz^k}(z e^{pz}) = p^{k-1}(pz+ k)e^{pz} $$ <marks>M1</marks>\n\n<note>Do not award M1 if using n instead of k. Assumption of truth must be present.</note>\n\n- **Consider** $n=k+1$:\n  $$ \\frac{d^{k+1}}{dz^{k+1}}(z e^{pz}) = \\frac{d}{dz}\\left(\\frac{d^k}{dz^k}(z e^{pz})\\\right) $$ <marks>M1</marks>\n\n- Substitute assumption:\n  $$ = \\frac{d}{dz}\\left(p^{k-1}(pz+ k)e^{pz}\\\right) $$ <marks>M1</marks>\n\n- Apply product rule:\n  $$ = p^{k-1} [p e^{pz} + (pz+k)p e^{pz}] $$\n  $$ = p^{k-1} p e^{pz} [1 + pz + k] $$\n  $$ = p^k(pz+ k + 1)e^{pz} $$ <marks>A1</marks>\n\n- Rewrite in required form:\n  $$ = p^{(k+1)-1}(pz+ (k+1))e^{pz} $$ <marks>A1</marks>\n\n- **Conclude**:\n  True for $n=1$ and $n=k \\Rightarrow n=k+1$ true.\n  Therefore true for all $n \\in \\mathbb{Z}^+$ <marks>R1</marks>\n\n<note>Only award the final R1 if the three method marks have been awarded.</note>\n\n7 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460961,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "de0628a0-5dec-476c-912b-a74d1f286b84",
+    "specification": "Consider the function $f(z) = z e^{pz}$ where $p$ is a rational number.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1086761,
+        "content": "Use mathematical induction to prove that ${\\frac{d^n}{dz^n}\\left(z e^{pz}\\right) = p^{n-1}(pz+n)e^{pz}}$ for $n \\in \\mathbb{Z}^+$, $p \\in \\mathbb{Q}$.",
+        "markscheme": "$5b",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469085,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

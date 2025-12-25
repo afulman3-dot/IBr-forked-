@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useParams, Link, useLocation, useNavigate } from 'react-router-dom'
 import { toast } from 'sonner'
-import { ArrowUturnLeftIcon, ArrowDownTrayIcon, ShareIcon, ChevronRightIcon, LinkIcon, HomeIcon } from '@heroicons/react/24/outline'
+import { ArrowUturnLeftIcon, ArrowDownTrayIcon, ChevronRightIcon, LinkIcon, HomeIcon, MoonIcon, SunIcon } from '@heroicons/react/24/outline'
 import NotFound from './NotFound.jsx'
 import fullData from '../full.json'
 
@@ -72,6 +72,7 @@ export default function ContentPage() {
   const [allNotes, setAllNotes] = useState([])
   const [currentNoteIndex, setCurrentNoteIndex] = useState(-1)
   const [iframeLoaded, setIframeLoaded] = useState(false)
+  const [isDarkMode, setIsDarkMode] = useState(true)
 
   // Check if we're on notes page
   const isNotesPage = location.pathname.includes('/ib/') && location.pathname.includes('/notes')
@@ -196,6 +197,19 @@ export default function ContentPage() {
     }
   }, [subject, topicPath, location.pathname, isSubjectPage, isTopicPage, isNotesPage, subtopic])
 
+  useEffect(() => {
+    const iframe = document.querySelector('iframe[title="Notes"]')
+    if (iframe && iframe.contentDocument && iframe.contentDocument.body) {
+      if (isDarkMode) {
+        iframe.contentDocument.body.classList.add('dark')
+        iframe.contentDocument.documentElement.classList.add('dark')
+      } else {
+        iframe.contentDocument.body.classList.remove('dark')
+        iframe.contentDocument.documentElement.classList.remove('dark')
+      }
+    }
+  }, [isDarkMode, iframeLoaded])
+
   // Reset iframe loaded state when navigating to a new note
   useEffect(() => {
     if (isNotesPage && subtopic) {
@@ -210,10 +224,8 @@ export default function ContentPage() {
     const nextNote = currentNoteIndex >= 0 && currentNoteIndex < allNotes.length - 1 ? allNotes[currentNoteIndex + 1] : null
     const formattedSubject = subjectData?.formattedName
     
-    // Find the note title and coverImage from the JSON data
     let noteTitle = `${subject} / ${subtopic}`
     let formattedSubtopic = subtopic // fallback if not found in JSON
-    let coverImage = subjectData?.coverImage || null
     
     if (subjectData) {
       function findNoteItem(items, targetSlug, path = []) {
@@ -237,20 +249,12 @@ export default function ContentPage() {
         const pathParts = found.path.map(item => item.title)
         noteTitle = pathParts.join(' / ')
         
-        coverImage = subjectData.coverImage || null
       }
     }
     
     return (
       <div className="w-full h-screen flex flex-col relative overflow-y-hidden overflow-x-hidden">
-        {coverImage && (
-          <>
-            <div 
-              className="absolute inset-0 -z-10"
-            />
-            <div className="absolute inset-0 -z-10 bg-black/40" />
-          </>
-        )}
+        
         <div className="px-4 py-2 bg-black/20 border-b border-white/10 grid grid-cols-3 items-center relative z-10">
           {/* Mobile layout: Previous, Home, Next */}
           <div className="flex items-center gap-4 justify-start md:hidden">
@@ -271,6 +275,19 @@ export default function ContentPage() {
             >
               <HomeIcon className="w-5 h-5" />
             </Link>
+            <button
+              onClick={() => setIsDarkMode(mode => !mode)}
+              className="text-neutral-400 bg-transparent border-none cursor-pointer hover:text-neutral-300 transition-colors duration-200 flex items-center gap-2"
+              title={isDarkMode ? "Switch to Light Mode" : "Switch to Dark Mode"}
+              style={{ padding: 0 }}
+              tabIndex={0}
+              >
+                {isDarkMode ? (
+                  <SunIcon className="w-5 h-5" />
+                ) : (
+                  <MoonIcon className="w-5 h-5" />
+                )}
+            </button>
           </div>
           <div className="flex items-center gap-4 justify-end md:hidden">
             {nextNote && (
@@ -283,7 +300,7 @@ export default function ContentPage() {
             )}
           </div>
           
-          {/* Desktop layout: Back/Download/Share, Link/URL, Previous/Next */}
+          {/* Desktop layout: Back/Dark, Link/URL, Previous/Next */}
           <div className="hidden md:flex items-center gap-4 justify-start">
             <button
               onClick={() => {
@@ -296,35 +313,15 @@ export default function ContentPage() {
               Back
             </button>
             <button
-              onClick={() => {
-                const htmlPath = `/notes/${subject}/${subtopic}/notes.html`
-                const link = document.createElement('a')
-                link.href = htmlPath
-                link.download = `${subject}-${subtopic}.html`
-                document.body.appendChild(link)
-                link.click()
-                document.body.removeChild(link)
-                toast.success('File downloaded')
-              }}
-              className="bg-transparent border-none text-neutral-400 cursor-pointer text-base py-1 px-2 hover:text-neutral-300 transition-colors duration-200 flex items-center gap-2"
+              onClick={() => setIsDarkMode(!isDarkMode)}
+              className="text-neutral-400 bg-transparent border-none cursor-pointer text-base py-1 px-2 hover:text-neutral-300 transition-colors duration-200 flex items-center gap-2"
             >
-              <ArrowDownTrayIcon className="w-4 h-4" />
-              Download
-            </button>
-            <button
-              onClick={async () => {
-                if (navigator.share) {
-                  await navigator.share({
-                    title: `${subject} - ${subtopic}`,
-                    url: window.location.href,
-                  })
-                  toast.message('❤️ Thank you for sharing!')
-                }
-              }}
-              className="bg-transparent border-none text-neutral-400 cursor-pointer text-base py-1 px-2 hover:text-neutral-300 transition-colors duration-200 flex items-center gap-2"
-            >
-              <ShareIcon className="w-4 h-4" />
-              Share
+              {isDarkMode ? (
+                <SunIcon className="w-4 h-4" />
+              ) : (
+                <MoonIcon className="w-4 h-4" />
+              )}
+              {isDarkMode ? 'Light' : 'Dark'}
             </button>
           </div>
           <div className="hidden md:flex items-center justify-center">
@@ -362,13 +359,14 @@ export default function ContentPage() {
         </div>
         <div className="relative w-full h-full flex-1">
           {!iframeLoaded && (
-            <div 
-              className="absolute inset-0 w-full h-full"
-              style={{ 
-                backgroundColor: '#0A0A0A',
-                animation: 'pulse-loading 1.5s ease-in-out infinite'
-              }}
-            />
+            <div className="absolute inset-0 w-full h-full flex items-center justify-center bg-[#0A0A0A]">
+              <div className="text-center">
+                <div className="inline-block animate-spin rounded-full h-8 w-8 border-t-2 border-b-2 border-blue-400 mb-4"></div>
+                <div className="text-neutral-300 text-lg font-medium">
+                  Loading...
+                </div>
+              </div>
+            </div>
           )}
           <iframe
             src={htmlPath}

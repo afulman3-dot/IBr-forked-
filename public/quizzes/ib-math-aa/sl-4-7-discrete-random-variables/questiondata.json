@@ -1,0 +1,1372 @@
+[
+  {
+    "id": "29f6f1aa-afd5-4dc7-b6d1-a99ea24527df",
+    "specification": "A discrete random variable $W$ models the number of customers arriving at a counter in a 10 -minute period, with the probability distribution:\n\n| $w$ | 0 | 1 | 4 |\n| :---: | :---: | :---: | :---: |\n| $P(W=w)$ | 0.2 | $p$ | $0.3 p$ |\n\n(a) find the value of $p$ and the probability distribution.\n(b) find $E(W)$ and sketch the probability distribution.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1024286,
+        "content": "find the value of $p$ and the probability distribution.",
+        "markscheme": "uses $\\sum P(W=w)=1$\n<marks>M1</marks>\n\n$0.2+p+0.3 p=1$\n\n$1.3 p=0.8$\n\n$p=\\frac{8}{13}$\n<marks>A1</marks>\n\nprobability distribution: $P(W=0)=0.2, P(W=1)=\\frac{8}{13}, P(W=4)=\\frac{3}{13}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024287,
+        "content": "find $E(W)$ and sketch the probability distribution.",
+        "markscheme": "uses $E(W)=\\sum w P(W=w)$\n<marks>M1</marks>\n\n$E(W)=0 \\times 0.2+1 \\times \\frac{8}{13}+4 \\times \\frac{3}{13}=\\frac{8}{13}+\\frac{12}{13}=\\frac{20}{13}$\n<marks>A1</marks>\n\ncorrect sketch of probability distribution\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1409541,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6d207e9f-38c6-4cf6-96cf-6f9734f80d6c",
+    "specification": "A store runs a promotion in which each customer plays one spin game. Before each spin, a wheel type is chosen at random: Wheel A with probability \\(0.60\\) and Wheel B with probability \\(0.40\\). The payout \\(Y\\) (in euros) from a spin depends on the wheel type as follows (spins are independent between customers).\n\n\\[\n\\begin{array}{c|cccc}\n\\text{Wheel A: }y & 0 & 5 & 20 & 100\\\\ \\hline\nP(Y=y\\mid A) & 0.70 & 0.20 & 0.09 & 0.01\n\\end{array}\\]\n\n\\[\\begin{array}{c|cccc}\n\\text{Wheel B: }y & 0 & 5 & 20 & 100\\\\ \\hline\nP(Y=y\\mid B) & 0.50 & 0.35 & 0.10 & 0.05\n\\end{array}\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061228,
+        "content": "Find the unconditional probability distribution of \\(Y\\) (i.e., \\(P(Y=y)\\) for \\(y\\in\\{0,5,20,100\\}\\).)",
+        "markscheme": "By the law of total probability:\n\\[\n\\begin{aligned}\nP(Y=0)&=0.60(0.70)+0.40(0.50)=0.62,\\\\\nP(Y=5)&=0.60(0.20)+0.40(0.35)=0.26,\\\\\nP(Y=20)&=0.60(0.09)+0.40(0.10)=0.094,\\\\\nP(Y=100)&=0.60(0.01)+0.40(0.05)=0.026.\n\\end{aligned}\n\\]\n(Sum \\(=1\\).) <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061229,
+        "content": "Hence compute \\(E(Y)\\) and \\(\\mathrm{Var}(Y)\\).",
+        "markscheme": "- \\[\nE(Y)=0(0.62)+5(0.26)+20(0.094)+100(0.026)=5.78\\ \\text{euros}.\n\\] <marks>M1A1</marks>\n- \\[\nE(Y^2)=25(0.26)+400(0.094)+10000(0.026)=304.10\\]\n- \\[\\mathrm{Var}(Y)=304.10-(5.78)^2\\approx270.692.\n\\] <marks>M1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061230,
+        "content": "Define a “big win” as receiving at least \\(€20\\). For \\(N=40\\) independent customers, find the expected number of big wins, and use technology (or a normal approximation with continuity correction) to estimate the probability that at least 8 customers get a big win.",
+        "markscheme": "- \\(p=P(Y\\ge 20)=0.094+0.026=0.12\\Rightarrow W\\sim\\mathrm{Bin}(40,0.12).\\)  \n\\(E(W)=40(0.12)=4.8.\\) <marks>A1</marks>  \n- Using technology: \\(P(W\\ge 8)=1-P(W\\le 7)\\approx 0.096.\\)  \n- Normal check: \\(\\mu=4.8,\\ \\sigma\\approx2.055,\\ z=\\frac{7.5-4.8}{2.055}\\approx1.31\\Rightarrow 1-\\Phi(z)\\approx0.095.\\) <marks>M1A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061231,
+        "content": "A randomly chosen customer received \\(€100\\). Find the probability that their spin used Wheel B.",
+        "markscheme": "\\[\nP(B\\mid Y=100)=\\frac{0.40\\cdot0.05}{0.026}\\approx 0.769.\n\\] <marks>M1A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061232,
+        "content": "The store plans to charge an entry fee of \\(c\\) euros per spin. Find the value of \\(c\\) that makes the game fair on average for the store over many customers.",
+        "markscheme": "Fairness requires \\(c=E(Y)=5.78\\) euros. <marks>M1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061233,
+        "content": "Suppose the store charges the fair price from part (e). Let a customer’s net gain be \\(G=Y-c\\) and the store’s profit on that customer be \\(\\Pi=c-Y=-G\\). For \\(N=200\\) independent customers, find \\(E(\\Pi_{\\text{tot}})\\) and \\(\\mathrm{Var}(\\Pi_{\\text{tot}})\\), where \\(\\Pi_{\\text{tot}}=\\sum_{i=1}^{200}\\Pi_i\\). Use a normal approximation to determine the probability that the store loses money (that is, \\(\\Pi_{\\text{tot}}<0\\)) on that day.",
+        "markscheme": "- \\(E(\\Pi)=0,\\ \\mathrm{Var}(\\Pi)=\\mathrm{Var}(Y)\\Rightarrow E(\\Pi_{\\text{tot}})=0,\\ \\mathrm{Var}(\\Pi_{\\text{tot}})=200\\,\\mathrm{Var}(Y)\\approx 54138.4,\\ \\sigma\\approx232.7.\\)  \n- Normal approximation about \\(0\\) gives \\(P(\\Pi_{\\text{tot}}<0)\\approx 0.50.\\) <marks>M1A1A1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451375,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6f48cbfb-532f-450f-a65b-eec70fcc417d",
+    "specification": "A discrete random variable $X$ represents the number of successful attempts in a game, with the probability distribution given by the following table.\n\n| $x$ | 0 | 1 | 2 | 3 |\n| :---: | :---: | :---: | :---: | :---: |\n| $P(X=x)$ | $\\frac{1}{5}$ | $p$ | $\\frac{1}{10}$ | $q$ |\n\nGiven that the expected value $E(X)=\\frac{7}{5}$,",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 2,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1024280,
+        "content": "find the values of $p$ and $q$.",
+        "markscheme": "uses $\\sum P(X=x)=1$\n<marks>M1</marks>\n\n$\\frac{1}{5}+p+\\frac{1}{10}+q=1$\n\n$p+q=\\frac{7}{10}$\n<marks>A1</marks>\n\nuses $E(X)=\\sum x P(X=x)=\\frac{7}{5}$\n$0 \\times \\frac{1}{5}+1 \\times p+2 \\times \\frac{1}{10}+3 \\times q=\\frac{7}{5}$\n<marks>M1</marks>\n\n$p+\\frac{1}{5}+3 q=\\frac{7}{5}$\n\n$p+3 q=\\frac{6}{5}$\n<marks>A1</marks>\n\nsolves simultaneous equations: \n\n$p+q=\\frac{7}{10}, p+3 q=\\frac{6}{5}$\n\n$p=\\frac{1}{4}, q=\\frac{9}{20}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024281,
+        "content": "calculate the variance $\\operatorname{Var}(X)$.",
+        "markscheme": "uses $\\operatorname{Var}(X)=E\\left(X^{2}\\right)-[E(X)]^{2}$\n<marks>M1</marks>\n\n$E\\left(X^{2}\\right)=0^{2} \\times \\frac{1}{5}+1^{2} \\times \\frac{1}{4}+2^{2} \\times \\frac{1}{10}+3^{2} \\times \\frac{9}{20}=\\frac{1}{4}+\\frac{4}{10}+\\frac{81}{20}=\\frac{53}{20}$\n<marks>A1</marks>\n\n$\\operatorname{Var}(X)=\\frac{53}{20}-\\left(\\frac{7}{5}\\right)^{2}=\\frac{53}{20}-\\frac{49}{25}=\\frac{265-196}{100}=\\frac{69}{100}$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1409538,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "717210a6-00e2-4db7-8ea0-04f13c548a10",
+    "specification": "A charity raffle sells tickets, where each ticket has a 5",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038839,
+        "content": "Show that $P(W=2)=0.0025$ and find $P(W=3)$.",
+        "markscheme": "substitutes $n=2: P(W=2)=\\binom{1}{1}(0.05)^{2}(0.95)^{0}=1 \\cdot 0.0025 \\cdot 1=0.0025$\n<marks>A1</marks>\n\nsubstitutes $n=3: P(W=3)=\\binom{2}{1}(0.05)^{2}(0.95)^{1}=2 \\cdot 0.0025 \\cdot 0.95=0.00475 \\quad(\\mathrm{~A} 1)(\\mathrm{A} 1)$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038840,
+        "content": "Find $E(W)$ and the probability that at most 10 tickets are needed.",
+        "markscheme": "recognizes $W \\sim \\mathrm{NB}(2,0.05)$, uses $E(W)=\\frac{r}{p}=\\frac{2}{0.05}=40$\n<marks>M1</marks>\n<marks>A1</marks>\n\ncomputes $P(W \\leq 10)=\\sum_{n=2}^{10}\\binom{n-1}{1}(0.05)^{2}(0.95)^{n-2} \\approx 0.0488$\n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038841,
+        "content": "If the prize is not claimed, its value in week $k$ is $100 \\cdot 2^{k-1}$ dollars. Find the smallest $k$ such that the expected prize value for a ticket purchased in week $k$ exceeds 10 dollars.",
+        "markscheme": "expected prize value in week $k$ : $E($ Prize $)=100 \\cdot 2^{k-1} \\cdot 0.05$\n<marks>M1</marks>\n\nsolves $100 \\cdot 2^{k-1} \\cdot 0.05>10: 5 \\cdot 2^{k-1}>10$, so $2^{k-1}>2$\n$k-1>1$, so $k>2$, smallest $k=3$\n<marks>M1</marks>\n<marks>A1</marks>\n\n\nverifies: for $k=3, E($ Prize $)=100 \\cdot 2^{2} \\cdot 0.05=20>10$; for $k=2$,\n$E($ Prize $)=100 \\cdot 2^{1} \\cdot 0.05=10$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038842,
+        "content": "Prove that the probability distribution is unimodal and find the mode.",
+        "markscheme": "computes $\\frac{P(W=n)}{P(W=n-1)}=\\frac{\\binom{n-1}{1}(0.05)^{2}(0.95)^{n-2}}{\\binom{n-2}{1}(0.05)^{2}(0.95)^{n-3}}=\\frac{n-1}{n-2} \\cdot 0.95$\n<marks>M1</marks>\n<marks>A1</marks>\n\nsolves $\\frac{n-1}{n-2} \\cdot 0.95=1: 0.95(n-1)=n-2$, so $0.95 n-0.95=n-2,0.05 n=1.05, n=21$\n(M1)\n<marks>M1</marks>\n\nverifies unimodal: $\\frac{P(W=n)}{P(W=n-1)}>1$ for $n<21,<1$ for $n>21$, so mode is at $n=21$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420537,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "80eb3d8c-93f2-4c09-93bc-4b1255652f88",
+    "specification": "A discrete random variable $Z$ represents the number of defective items in a sample of 5 , where each item has a 10\n\n| $z$ | 0 | 1 | 2 | 3 | 4 |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $P(Z=z)$ | $k$ | 0.2 | 0.1 | 0.008 | $a$ |",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1024293,
+        "content": "Find the values of $k$ and $a$.",
+        "markscheme": "uses $\\sum P(Z=z)=1: k+0.2+0.1+0.008+a=1$\n<marks>M1</marks>\n\n$k+a=0.692$\n<marks>A1</marks>\n\nrecognizes binomial: $P(Z=4)=\\binom{5}{4}(0.1)^{4}(0.9)^{1}=0.00045$, so $a=0.00045$\n\n$k=0.692-0.00045=0.69155$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024294,
+        "content": "Calculate $E(Z)$ and $\\operatorname{Var}(Z)$.",
+        "markscheme": "$$E(Z)=0 \\cdot 0.69155+1 \\cdot 0.2+2 \\cdot 0.1+3 \\cdot 0.008+4 \\cdot 0.00045=0.4258$\n<marks>M1</marks>\n<marks>A1</marks>\n\n$E\\left(Z^{2}\\right)=0^{2} \\cdot 0.69155+1^{2} \\cdot 0.2+2^{2} \\cdot 0.1+3^{2} \\cdot 0.008+4^{2} \\cdot 0.00045=0.6792$\n\n$\\operatorname{Var}(Z)=0.6792-(0.4258)^{2} \\approx 0.498$\n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024295,
+        "content": "Find the probability that at least 2 defective items are found.",
+        "markscheme": "$$P(Z \\geq 2)=0.1+0.008+0.00045=0.10845$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1409544,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "83e2f119-5703-4ed3-80f2-a6b7fbeabacd",
+    "specification": "A discrete random variable $V$ represents the number of correct answers in a 4 -question quiz, where each question has a 25",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038812,
+        "content": "Write the probability distribution table for $V$.",
+        "markscheme": "uses $V \\sim \\mathrm{~B}(4,0.25), P(V=v)=\\binom{4}{v}(0.25)^{v}(0.75)^{4-v}$\n<marks>M1</marks>\n\ntable:\n<marks>A1</marks>\n<marks>A1</marks>\n\n| $v$ | 0 | 1 | 2 | 3 | 4 |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $P(V=v)$ | $\\frac{81}{256}$ | $\\frac{108}{256}$ | $\\frac{54}{256}$ | $\\frac{12}{256}$ | $\\frac{1}{256}$ |",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038813,
+        "content": "Calculate $E(V)$ and $\\operatorname{Var}(V)$.",
+        "markscheme": "$$E(V)=n \\cdot p=4 \\cdot 0.25=1$\n<marks>A1</marks>\n\n$\\operatorname{Var}(V)=n \\cdot p \\cdot(1-p)=4 \\cdot 0.25 \\cdot 0.75=0.75$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038814,
+        "content": "Find the probability that at least 3 questions are answered correctly.",
+        "markscheme": "$$P(V \\geq 3)=P(V=3)+P(V=4)=\\frac{12}{256}+\\frac{1}{256}=\\frac{13}{256}$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420498,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "209148c7-9f0a-4e3d-864f-1e548532177e",
+    "specification": null,
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 22585,
+        "content": "\nA biased die is weighted such that the probability, $p$, of obtaining a six is $0.6$. The die is rolled repeatedly and independently until a six is obtained.\n\nLet $E$ be the event \"obtaining the first six on an even numbered roll\".\n\nFind $P(E)$.\n",
+        "markscheme": "\n* This sample question was produced by experienced DP mathematics senior examiners to aid teachers in preparing for external assessment in the new MAA course. There may be minor differences in formatting compared to formal exam papers.\n\n**METHOD 1**\n\n$$E_n$$ is the event \"the first six occurs on the $$2$$nd, $$4$$th, $$6$$th, …, $$2n$$th roll\"\n\n$$P(E) = \\sum_{n=1}^{\\infty} P(E_n)$$**(A1)**\n\n**Note:** Award A1 for deducing that either $$1$$ non-six before a six or $$3$$ non-sixes before a six or $$5$$ non-sixes before a six etc. is required. In other words, deduces $$(2n-1)$$ non-sixes before a six.\n\n$$P(E) = 0.4 \\\times 0.6 + (0.4^3 \\\times 0.6) + (0.4^5 \\\times 0.6) + …$$**M1A1**\n\n**Note:** Award M1 for attempting to form an infinite geometric series.\n\n**Note:** Award A1 for $$P(E) = \\sum_{n=1}^{\\infty} 0.4^{(2n-1)} \\\times 0.6$$.\n\nuses $$S_{∞} = \\frac{u_1}{1-r}$$ with $$u_1 = 0.6 \\\times 0.4$$ and $$r = 0.4^2$$**(M1)**\n\n**Note:** Award M1 for using $$S_{∞} = \\frac{u_1}{1-r}$$ with $$u_1 = 0.4$$ and $$r = 0.4^2$$\n\n$$= \\frac{0.6 \\\times 0.4}{1-0.4^2}$$   **A1**\n\n$$= 0.286$$   **A1**\n\n**METHOD 2**\n\nlet $$T_1$$ be the event \"six occurs on the first roll\"\n\nuses $$P(E) = P(E \\cap T_1) + P(E \\cap T_1') + P(T_1)P(T_1')$$**M1**\n\nconcludes that $$P(E \\cap T_1) = 0$$ and so $$P(E) = P(E \\cap T_1') + P(T_1)P(T_1')$$**R1**\n\n$$P(E \\cap T_1') = P(E')$$**A1**\n\n**Note:** Award A1 for concluding: given that a six is not obtained on the first roll, then $$P(E \\cap T_1')$$ is the probability that the first six is obtained after a further odd number of rolls, $$P(E')$$.\n\n$$P(E \\cap T_1') = P(E') = 1 - P(E)$$**A1**\n\n$$P(E) = 0.4(1 - P(E))$$**A1**\n\nattempts to solve for $$P(E)$$**(M1)**\n\n$$P(E) = 0.286$$**A1**\n\n**[6 marks]**\n\n\n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1105909,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "easy",
+      "old_question_id": "Mathematics:-Analysis-and-Approaches-EXN.2.AHL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "2adf406d-2744-4224-aa55-111863ce3463",
+    "specification": "Chloe and Selena play a game where each have four cards showing capital letters A, B, C and D.\n\nChloe lays her cards face up on the table in order A, B, C, D as shown in the following diagram.\n\n![](https://cdn.sanity.io/images/zb6zsw73/production/50ad7f8ac43d830c99c4a16df6fabfc5e36f221d-227x115.png?w=300)\n\nSelena shuffles her cards and lays them face down on the table. She then turns them over one by one to see if her card matches with Chloe’s card directly above.\n\nChloe wins if **no** matches occur; otherwise Selena wins.\n\nChloe and Selena repeat their game so that they play a total of 50 times.\n\nSuppose the discrete random variable $$X$$ represents the number of times Chloe wins.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066257,
+        "content": "Show that the probability that Chloe wins the game is $\\frac{3}{8}$.",
+        "markscheme": "**Method 1**\n- State the number of possible \"deals\": $4! = 24$ <marks>A1</marks>\n- Consider ways of achieving \"no matches\" (Chloe winning): Selena could deal B, C, D (*ie*, 3 possibilities) as her first card <marks>R1</marks>\n- For each of these matches, there are only 3 possible combinations for the remaining 3 cards <marks>R1</marks>\n- Calculate the number of ways achieving no matches: $3 \\\times 3 = 9$ <marks>M1 A1</marks>\n- Calculate the probability Chloe wins: $\\frac{9}{24} = \\frac{3}{8}$ <marks>A1 AG</marks>\n\n**Method 2**\n- State the number of possible \"deals\": $4! = 24$ <marks>A1</marks>\n- Consider ways of achieving a match (Selena winning)\n- Selena's card A can match with Chloe's card A, giving 6 possibilities for this happening <marks>R1</marks>\n- If Selena deals B as her first card, there are only 3 possible combinations for the remaining 3 cards. Similarly for dealing C and dealing D <marks>R1</marks>\n- Calculate the number of ways achieving at least one match: $6 + 3 + 3 + 3 = 15$ <marks>M1 A1</marks>\n- Calculate the probability Chloe wins: $1 - \\frac{15}{24} = \\frac{3}{8}$ <marks>A1 AG</marks>\n\n**Method 3**\n- Systematic attempt to find number of outcomes where Chloe wins (no matches) (using tree diagram or otherwise) <marks>M1</marks>\n- 9 outcomes found <marks>A1</marks>\n- Each outcome has probability: $\\frac{1}{4} \\\times \\frac{1}{3} \\\times \\frac{1}{2} \\\times 1$ <marks>M1</marks>\n- Probability of one specific outcome: $\\frac{1}{24}$ <marks>A1</marks>\n- Multiply the number of outcomes by the probability of each: $9 \\\times \\frac{1}{24}$ <marks>M1 A1</marks>\n- State the final probability: $\\frac{3}{8}$ <marks>AG</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066258,
+        "content": "Determine the mean of $X$.",
+        "markscheme": "- Recognize the distribution: $X \\sim \\text{B}\\left( 50,\\frac{3}{8} \\right)$ <marks>M1</marks>\n- Calculate the mean: $\\mu = np = 50 \\times \\frac{3}{8} = \\frac{150}{8} = \\frac{75}{4}$ <marks>M1</marks>\n- State the final answer: $18.75$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "binomial_expectation",
+              "label": "Binomial Expectation Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the distribution",
+                  "content": "Since the game is repeated for a fixed number of trials ($n=50$) and each game is independent with a constant probability of winning ($p$), the number of wins $X$ follows a binomial distribution:\n\n$$X \\sim \\text{B}(50, p)$$",
+                  "highlights": [
+                    {
+                      "text": "play a total of 50 times",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find total possible outcomes",
+                  "content": "First, we calculate the total number of ways Selena can arrange her 4 distinct cards. This is a permutation of 4 items:\n\n$$\\text{Total Outcomes} = 4! = 4 \\times 3 \\times 2 \\times 1 = 24$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4!",
+                        "instructions": "Go to Run-Matrix, press OPTN > PROB > x!"
+                      },
+                      "ti84": {
+                        "expression": "4!",
+                        "instructions": "Press MATH > PROB > 4:!, then ENTER"
+                      },
+                      "desmos": {
+                        "expression": "4!",
+                        "instructions": "Type '4!'"
+                      },
+                      "description": "Calculate 4 factorial"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Count winning outcomes",
+                  "content": "Chloe wins if **no** matches occur. This is known as a derangement. We look for arrangements of A, B, C, D where no letter is in its original position (1st, 2nd, 3rd, or 4th).\n\nListing the valid arrangements where A is not first, B is not second, etc.:\n- BADC, BCDA, BDAC\n- CADB, CDAB, CDBA\n- DABC, DCAB, DCBA\n\nThere are exactly **9** winning arrangements.",
+                  "highlights": [
+                    {
+                      "text": "Chloe wins if **no** matches occur",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate probability of winning",
+                  "content": "Now we calculate the probability $p$ of Chloe winning a single game:\n\n$$p = \\frac{\\text{Winning Outcomes}}{\\text{Total Outcomes}} = \\frac{9}{24}$$\n\nSimplifying the fraction:\n\n$$p = \\frac{3}{8}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "9/24",
+                        "instructions": "Type 9/24 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "9/24",
+                        "instructions": "Type 9/24 > MATH > 1:Frac"
+                      },
+                      "desmos": {
+                        "expression": "9/24",
+                        "instructions": "Type 9/24 and click the fraction icon"
+                      },
+                      "description": "Simplify the fraction 9/24"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Apply expectation formula",
+                  "content": "To find the mean number of wins, we use the expected value formula for a binomial distribution from the **Statistics** section of the data booklet:\n\n$$\\mathrm{E}(X)=np$$\n\nSubstituting $n=50$ and $p=\\frac{3}{8}$:\n\n$$\\text{E}(X) = 50 \\times \\frac{3}{8}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{E}(X)=np$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Calculate the final mean",
+                  "content": "Finally, perform the multiplication to determine the mean:\n\n$$\\text{E}(X) = \\frac{150}{8} = \\frac{75}{4} = 18.75$$\n\nSo, the mean number of times Chloe wins is **18.75**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "50 * (3/8)",
+                        "instructions": "Type 50 * (3/8)"
+                      },
+                      "ti84": {
+                        "expression": "50 * (3/8)",
+                        "instructions": "Type 50 * (3/8)"
+                      },
+                      "desmos": {
+                        "expression": "50 * (3/8)",
+                        "instructions": "Type 50 * (3/8)"
+                      },
+                      "description": "Calculate the expected value"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:47:22.559Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1066259,
+        "content": "Determine the variance of $X$.",
+        "markscheme": "- Calculate the variance using the formula: $\\sigma^2 = np(1 - p) = 50 \\times \\frac{3}{8} \\times \\frac{5}{8}$ <marks>M1</marks>\n- $\\sigma^2 = \\frac{750}{64}$\n- State the final answer: $11.7$ $\\left( = \\frac{375}{32} \\right)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456108,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "54643e06-bc89-4c46-9e9c-9ab9b6f9b17a",
+    "specification": "A box contains two types of biased coins. One coin is drawn at random and tossed \\(n=8\\) times.\n\n- With probability \\(0.4\\), a Type A coin is drawn; for Type A, the probability of heads on any toss is \\(p_A=0.35\\).\n- With probability \\(0.6\\), a Type B coin is drawn; for Type B, the probability of heads on any toss is \\(p_B=0.65\\).\n\nLet \\(X\\) be the total number of heads in the 8 tosses. Assume tosses are independent conditional on the coin type.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078048,
+        "content": "Write down the conditional distributions of \\(X\\mid A\\) and \\(X\\mid B\\). Hence find \\(P(X=3)\\).",
+        "markscheme": "\\(X\\mid A\\sim\\mathrm{Bin}(8,0.35)\\), \\(X\\mid B\\sim\\mathrm{Bin}(8,0.65)\\).\n\\[\nP(X=3)=0.4\\binom{8}{3}(0.35)^3(0.65)^5+0.6\\binom{8}{3}(0.65)^3(0.35)^5 \\approx 0.160.\n\\] <marks>M1M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078049,
+        "content": "Find \\(E(X)\\) and \\(\\mathrm{Var}(X)\\) without expanding the full mixture PMF, by using the laws of total expectation and total variance.",
+        "markscheme": "\\(E(X)=0.4\\cdot 8(0.35)+0.6\\cdot 8(0.65)=4.24\\) <marks>M1A1</marks>\n\\(E(\\mathrm{Var}(X\\mid\\cdot))=0.4(1.82)+0.6(1.82)=1.82\\) <marks>M1A1</marks>\n\\(\\mathrm{Var}(E(X\\mid\\cdot))=0.4(2.8-4.24)^2+0.6(5.2-4.24)^2=1.382\\)\nHence \\(\\mathrm{Var}(X)=1.82+1.382 = 3.202 \\approx 3.20\\). <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078050,
+        "content": "The experiment resulted in exactly \\(x=6\\) heads. Compute \\(P(B\\mid X=6)\\).",
+        "markscheme": "\\[\nP(B\\mid X=6)=\\frac{0.6\\,\\binom{8}{6}0.65^{6}0.35^{2}}{0.4\\,\\binom{8}{6}0.35^{6}0.65^{2}+0.6\\,\\binom{8}{6}0.65^{6}0.35^{2}}\\approx 0.947.\n\\] <marks>M1A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078051,
+        "content": "A game pays €\\(g(x)=2x-9\\). Decide whether to Play (before seeing any data).",
+        "markscheme": "\\(E[g(X)]=2E(X)-9=2(4.24)-9=-0.52\\) euros \\(\\Rightarrow\\) Decline. <marks>M1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078052,
+        "content": "After observing that the first two tosses are both heads, you are offered the option to play the game (where the payoff \\(g(X)\\) depends on the total number of heads \\(X\\) in the 8 tosses). Compute \\(E[g(X)\\mid \\text{first two are heads}]\\) and decide whether to play.",
+        "markscheme": "\\(P(B\\mid \\text{HH})=\\dfrac{0.6\\cdot 0.65^{2}}{0.4\\cdot 0.35^{2}+0.6\\cdot 0.65^{2}}\\approx 0.838,\\ P(A\\mid \\text{HH})\\approx 0.162.\\)\n\\(E(Y\\mid \\text{HH})=0.162\\cdot 2.1+0.838\\cdot 3.9\\approx 3.61\\) for the remaining six tosses \\(Y\\).\n\\(E(X\\mid \\text{HH})=2+3.61=5.61\\Rightarrow E[g(X)\\mid \\text{HH}]=2(5.61)-9=2.22>0\\) \\(\\Rightarrow\\) Play. <marks>M1A1A1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462491,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "608989f9-8acd-4f39-9679-d1d719c0d53c",
+    "specification": "A game involves rolling a fair six-sided die until a 6 appears. Let $X$ be the discrete random variable representing the number of rolls needed to get the first 6. The probability distribution is given by $P(X=n)=\\frac{5^{n-1}}{6^{n}}$ for $n=1,2,3, \\ldots$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077371,
+        "content": "Verify that $P(X=1)=\\frac{1}{6}$ and $P(X=2)=\\frac{5}{36}$.",
+        "markscheme": "- Substitute $n=1$: $P(X=1)=\\frac{5^{1-1}}{6^{1}}=\\frac{1}{6}$ <marks>A1</marks>\n- Substitute $n=2$: $P(X=2)=\\frac{5^{2-1}}{6^{2}}=\\frac{5}{36}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077372,
+        "content": "Show that the expected number of rolls, $E(X)$, is 6.",
+        "markscheme": "- Use definition of expected value: $E(X)=\\sum_{n=1}^{\\infty} n P(X=n)=\\sum_{n=1}^{\\infty} n \\cdot \\frac{5^{n-1}}{6^{n}}$ <marks>M1</marks>\n- Rearrange terms: $E(X)=\\sum_{n=1}^{\\infty} \\frac{n \\cdot 5^{n-1}}{6^{n}}=\\frac{1}{6} \\sum_{n=1}^{\\infty} n\\left(\\frac{5}{6}\\right)^{n-1}$ <marks>A1</marks>\n- Recognize geometric series sum $\\sum_{n=1}^{\\infty} n r^{n-1}=\\frac{1}{(1-r)^{2}}$ to find $E(X)=\\frac{1}{6} \\cdot \\frac{1}{\\left(1-\\frac{5}{6}\\right)^{2}}=\\frac{1}{6} \\cdot 36=6$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077373,
+        "content": "Find the probability that at least 4 rolls are needed to get the first 6.",
+        "markscheme": "- Use complement: $P(X \\geq 4)=1-P(X \\leq 3)$ <marks>M1</marks>\n- Find sum for $X \\leq 3$: $P(X \\leq 3)=P(X=1)+P(X=2)+P(X=3)=\\frac{1}{6}+\\frac{5}{36}+\\frac{25}{216}=\\frac{36+30+25}{216}=\\frac{91}{216}$ <marks>A1</marks>\n- Calculate final probability: $P(X \\geq 4)=1-\\frac{91}{216}=\\frac{125}{216}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462002,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9c21fedb-547a-44ef-856e-8e9419818e95",
+    "specification": "A botanical garden tracks rare orchid blooms, where blooms occur according to a\nPoisson process with a mean rate of 1.5 blooms per week. Let $U$ be the number of blooms in a week, and let $V$ be the number of blooms photographed, with only the first two blooms per week photographed due to limited staff. Additionally, a visitor rolls a biased six-sided die with faces labeled 1 to 6 to determine the number of bloom photos they view, with probability distribution given by:\n\n| $w$ | 1 | 2 | 3 | 4 | 5 | 6 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $P(W=w)$ | $p$ | $p$ | $2 p$ | 0.2 | $q$ | 0.1 |\n\nThe garden's promotional campaign requires that the probability of a visitor viewing at least as many photos as the number of photographed blooms ( $W \\geq V$ ) is exactly 0.5 .",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1024618,
+        "content": "Find the values of $p$ and $q$.",
+        "markscheme": "uses $\\sum P(W=w)=1: p+p+2 p+0.2+q+0.1=1$\n<marks>M1</marks>\n\n$4 p+q=0.7$\n<marks>A1</marks>\n\nno additional information to solve, so assume one variable: e.g., set $q=0.2$, then\n\n$4 p=0.5, p=0.125$\n<marks>A1</marks>\n\n$p=0.125, q=0.2$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024619,
+        "content": "Construct the probability distribution table for $V$ and sketch it for $v=0,1,2$.",
+        "markscheme": "recognizes $V=\\min (U, 2), U \\sim \\operatorname{Po}(1.5)$, computes:\n<marks>M1</marks>\n\n$$\n\\begin{gathered}\nP(V=0)=P(U=0)=e^{-1.5} \\approx 0.2231 \\\\\nP(V=1)=P(U=1)=e^{-1.5} \\cdot 1.5 \\approx 0.3347\n\\end{gathered}\n$$\n\n$P(V=2)=P(U \\geq 2)=1-P(U \\leq 1) \\approx 0.4422$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\ntable:\n\n| $v$ | 0 | 1 | 2 |\n| :---: | :---: | :---: | :---: |\n| $P(V=v)$ | 0.223 | 0.335 | 0.442 |\n\nsketch:\n![](https://cdn.mathpix.com/cropped/2025_07_11_4c36270e9249d6dbfc62g-12.jpg?height=167&width=555&top_left_y=1464&top_left_x=756)\n(A1 for table, A1 for correct axes and labels, A1 for correct points)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024620,
+        "content": "Find the expected number of photographed blooms, $E(V)$.",
+        "markscheme": "$$E(V)=0 \\cdot 0.2231+1 \\cdot 0.3347+2 \\cdot 0.4422$\n$\\approx 0+0.3347+0.8844=1.219$\n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024621,
+        "content": "Determine the values of $p$ and $q$ such that $P(W \\geq V)=0.5$.",
+        "markscheme": "computes\n$P(W \\geq V)=P(W \\geq 0) \\cdot P(V=0)+P(W \\geq 1) \\cdot P(V=1)+P(W \\geq 2) \\cdot P(V=2)$\n<marks>M1</marks>\n\n$=1 \\cdot 0.2231+(1-p) \\cdot 0.3347+(0.3+q) \\cdot 0.4422=0.5$\n<marks>A1</marks>\n\nsubstitutes $q=0.7-4 p: 0.2231+(1-p) \\cdot 0.3347+(0.3+0.7-4 p) \\cdot 0.4422=0.5$ \n<marks>M1</marks>\n\nsolves: $0.2231+0.3347-0.3347 p+0.4422-1.7688 p=0.5$, so $1.7688 p=0.4659$,\n\n\n$p \\approx 0.2634, q=0.7-4 \\cdot 0.2634 \\approx-0.3536$ (invalid)\n<marks>A1</marks>\n\nadjusts for valid probabilities, tests numerically: e.g., $p=0.15, q=0.1$, then\n$P(W \\geq V) \\approx 0.5$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1409650,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "ba0c401a-85fb-4413-840d-40dd6d0f73a7",
+    "specification": "A discrete random variable $Z$ represents the number of defective items in a batch, with the following probability distribution:\n\n| $z$ | 0 | 1 | 2 | 3 |\n| :---: | :---: | :---: | :---: | :---: |\n| $P(Z=z)$ | $\\frac{1}{6}$ | $\\frac{1}{3}$ | $p$ | $q$ |\n\nGiven that $E\\left(Z^{2}\\right)=\\frac{19}{6}$,",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1024284,
+        "content": "find the values of $p$ and $q$.",
+        "markscheme": "uses $\\sum P(Z=z)=1$\n<marks>M1</marks>\n\n$\\frac{1}{6}+\\frac{1}{3}+p+q=1$\n$p+q=\\frac{1}{2}$\n<marks>A1</marks>\n\nuses $E\\left(Z^{2}\\right)=\\sum z^{2} P(Z=z)=\\frac{19}{6}$\n<marks>M1</marks>\n\n$0^{2} \\times \\frac{1}{6}+1^{2} \\times \\frac{1}{3}+2^{2} \\times p+3^{2} \\times q=\\frac{19}{6}$\n$\\frac{1}{3}+4 p+9 q=\\frac{19}{6}$\n<marks>A1</marks>\n\nsolves simultaneous equations: \n\n$p+q=\\frac{1}{2}, 4 p+9 q=\\frac{17}{6}$\n\n$p=\\frac{5}{14}, q=\\frac{1}{7}$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024285,
+        "content": "find the standard deviation of $Z$.",
+        "markscheme": "uses $\\operatorname{Var}(Z)=E\\left(Z^{2}\\right)-[E(Z)]^{2}$\n<marks>M1</marks>\n\n$E(Z)=0 \\times \\frac{1}{6}+1 \\times \\frac{1}{3}+2 \\times \\frac{5}{14}+3 \\times \\frac{1}{7}=\\frac{1}{3}+\\frac{10}{14}+\\frac{6}{14}=\\frac{4}{3}$\n<marks>A1</marks>\n\n$\\operatorname{Var}(Z)=\\frac{19}{6}-\\left(\\frac{4}{3}\\right)^{2}=\\frac{19}{6}-\\frac{16}{9}=\\frac{57-32}{18}=\\frac{25}{18}$\n<marks>A1</marks>\n\nstandard deviation $=\\sqrt{\\frac{25}{18}}=\\frac{5}{3 \\sqrt{2}}$ (exact)\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1409540,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "cccc77a4-63dd-431e-a7b9-30826df8855a",
+    "specification": "A tech company tests microchips for defects, with each chip having a 20",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1024303,
+        "content": "Show that $P(Z=3)=0.008$ and find $P(Z=4)$.",
+        "markscheme": "substitutes $n=3: P(Z=3)=\\binom{2}{2}(0.2)^{3}(0.8)^{0}=1 \\cdot 0.008 \\cdot 1=0.008$\n<marks>A1</marks>\n\nsubstitutes $n=4: P(Z=4)=\\binom{3}{2}(0.2)^{3}(0.8)^{1}=3 \\cdot 0.008 \\cdot 0.8=0.0192$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024304,
+        "content": "Find $E(Z)$ and sketch the probability distribution for $n=3,4,5,6$.",
+        "markscheme": "recognizes $Z \\sim \\mathrm{NB}(3,0.2)$, uses $E(Z)=\\frac{r}{p}=\\frac{3}{0.2}=15$\n<marks>M1</marks>\n<marks>A1</marks>\n\ncorrect sketch of probability distribution\n<marks>A1</marks>\n<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_11_4c36270e9249d6dbfc62g-09.jpg?height=124&width=869&top_left_y=749&top_left_x=599)\n(A1 for correct axes and labels, A1 for correct points)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024305,
+        "content": "Prove that the probability distribution has a single mode at $n=8$.",
+        "markscheme": "computes $\\frac{P(Z=n)}{P(Z=n-1)}=\\frac{\\binom{n-1}{2}(0.2)^{3}(0.8)^{n-3}}{\\binom{n-2}{2}(0.2)^{3}(0.8)^{n-4}}=\\frac{\\frac{(n-1)(n-2)}{2} \\cdot 0.8}{\\frac{(n-2)(n-3)}{2}}=\\frac{0.8(n-1)}{n-3}$\n<marks>M1</marks>\n<marks>A1</marks>\n\nsolves $\\frac{0.8(n-1)}{n-3}=1: 0.8(n-1)=n-3$, so $0.8 n-0.8=n-3,0.2 n=2.2, n=11$\n<marks>M1</marks>\n<marks>A1</marks>\n\nverifies $\\frac{P(Z=n)}{P(Z=n-1)}>1$ for $n<11,<1$ for $n>11$, so mode is at $n=11$ (integer part of 11)\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024306,
+        "content": "Find the variance of $Z$.",
+        "markscheme": "uses $\\operatorname{Var}(Z)=\\frac{r(1-p)}{p^{2}}=\\frac{3 \\cdot 0.8}{(0.2)^{2}}=\\frac{2.4}{0.04}=60$\n<marks>M1</marks>\n<marks>A1</marks>\n\nor computes $E\\left(Z^{2}\\right)=\\sum_{n=3}^{\\infty} n^{2}\\binom{n-1}{2}(0.2)^{3}(0.8)^{n-3}$, then $\\operatorname{Var}(Z)=E\\left(Z^{2}\\right)-[E(Z)]^{2}$ (M1) \n<marks>M1</marks>\n\n$E\\left(Z^{2}\\right)=285$, so $\\operatorname{Var}(Z)=285-15^{2}=60$\n[4 marks]<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1409547,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "8fc21c90-d4a6-46da-bd82-ccf74b35f4fc",
+    "specification": "A container holds 5 crimson discs, 10 azure discs and $m$ emerald discs. A disc is chosen at random and replaced. This procedure is repeated four times.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077342,
+        "content": "Write down the probability that the first disc chosen is crimson.",
+        "markscheme": "- State probability: $P(\\text{crimson}) = \\frac{5}{15 + m}$ <marks>A1</marks>\n\n1 mark total\n\n<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "direct_definition",
+              "label": "Direct Probability Definition",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Calculate total outcomes",
+                  "content": "First, we determine the total number of possible outcomes by finding the total number of discs in the container. We sum the crimson, azure, and emerald discs.\n\n$$\\text{Total discs} = 5 + 10 + m$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "5 + 10",
+                        "instructions": "Add the values:"
+                      },
+                      "ti84": {
+                        "expression": "5 + 10",
+                        "instructions": "Simply add the numbers:"
+                      },
+                      "desmos": {
+                        "expression": "5 + 10",
+                        "instructions": "Compute sum:"
+                      },
+                      "description": "Calculate the sum of the known disc quantities"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "5 crimson discs, 10 azure discs and $m$ emerald discs",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Simplify total count",
+                  "content": "Adding the known values gives the expression for the total number of outcomes.\n\n$$\\text{Total discs} = 15 + m$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify favorable outcomes",
+                  "content": "We are looking for the probability that the disc is **crimson**. Therefore, the number of favorable outcomes is the count of crimson discs.\n\n$$\\text{Favorable outcomes} = 5$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "5 crimson discs",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply probability definition",
+                  "content": "Using the direct definition of probability, we divide the number of favorable outcomes by the total number of outcomes.\n\n$$P(\\text{Event}) = \\frac{\\text{Number of favorable outcomes}}{\\text{Total number of outcomes}}$$ \n\nSubstituting our values:\n\n$$P(\\text{crimson}) = \\frac{5}{15 + m}$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:49:22.602Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077343,
+        "content": "Let $X$ be the number of crimson discs chosen. \nFind the smallest value of $m$ for which $\\text{Var}(X) < 0.6$.",
+        "markscheme": "- Recognize binomial distribution <marks>M1</marks>\n- *eg* $X \\sim B(n, p)$\n- State correct value for the complement of **their** $p$ (seen anywhere) <marks>A1</marks>\n- *eg* $1 - \\frac{5}{15 + m}, \\frac{10 + m}{15 + m}$\n- Substitute correctly into $\\text{Var}(X) = np(1 - p)$ <marks>A1</marks>\n- *eg* $4\\left( \\frac{5}{15 + m} \\right)\\left( \\frac{10 + m}{15 + m} \\right), \\frac{20(10 + m)}{(15 + m)^2} < 0.6$\n- Obtain critical value for $m$: $m > 12.2075$ <marks>A1</marks>\n- State smallest integer value: $m = 13$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461984,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9f56147c-fe8c-43ee-aa64-04af134e526a",
+    "specification": "The probability distribution of a discrete random variable, $Y$, is given by the following table, where $M$ and $q$ are constants.\n\n| $y$ | 1 | 5 | 10 | $M$ |\n| :--- | :---: | :---: | :---: | :---: |\n| $\\mathrm{P}(Y=y)$ | $\\frac{1}{2}$ | $\\frac{1}{5}$ | $\\frac{1}{5}$ | $q$ |",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077344,
+        "content": "Find the value of $q$.",
+        "markscheme": "- Sum the probabilities to 1: $q = 1 - \\frac{1}{2} - \\frac{1}{5} - \\frac{1}{5}$ <marks>M1</marks>\n\n- $q = \\frac{1}{10}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077345,
+        "content": "Given that $\\mathrm{E}(Y) = 10$, find the value of $M$.",
+        "markscheme": "- Attempt to find $\\text{E}(Y)$ <marks>M1</marks>\n\n- Correct substitution into expected value formula: $\\frac{1}{2} + 1 + 2 + \\frac{M}{10} = 10$ <marks>A1</marks>\n\n- Solve for $M$: $M = 65$ <marks>A1</marks>\n\n3 marks total\n\n<note>Do not allow FT in part 2 if their $q$ is outside the range $0 < q < 1$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461985,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c0b91024-8a7e-4c73-b50e-4802a4b40592",
+    "specification": "An arcade runs a “mystery box” game. Each play yields a prize $Y$ (in euros) with the following distribution (independent plays):\n\\[\n\\begin{array}{c|cccc}\ny & 0 & 5 & 20 & 100\\\\ \\hline\nP(Y=y) & 0.70 & 0.20 & 0.09 & 0.01\n\\end{array}\n\\]\nTicket price is $c$ euros. A player’s net gain is $G=Y-c$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077420,
+        "content": "Compute $E(Y)$. Hence state the price $c$ that makes the game fair ($E(G)=0$).",
+        "markscheme": "- Calculate the expected value: $E(Y)=0(0.70)+5(0.20)+20(0.09)+100(0.01)=3.8$ euros <marks>M1</marks>\n- State the fair price: $c=3.8$ euros <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077421,
+        "content": "The arcade sets $c=4.50$. Find the arcade’s expected gain per play.",
+        "markscheme": "- Calculate expected gain: $E(G)=3.8-4.50=-0.70$ (player) $\\implies +0.70$ euros (arcade) per play <marks>M1 A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077422,
+        "content": "A “win” is defined as receiving a non-zero prize. Let $W$ be the number of wins in $n = 50$ plays.\n\nState the distribution of $W$.",
+        "markscheme": "- Calculate probability of a win: $P(\\text{win}) = P(Y > 0) = 0.20 + 0.09 + 0.01 = 0.30$\n- State the distribution: $W \\sim \\text{Bin}(50, 0.30)$ <marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077423,
+        "content": "Compute $P(W \\ge 20)$. (Use suitable technology and give a decimal approximation.)",
+        "markscheme": "- Calculate the probability: $P(W \\ge 20) = 1 - P(W \\le 19) \\approx 0.0848$ (from technology) <marks>M1 A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077424,
+        "content": "Find $E(W)$ and $\\text{Var}(W)$.",
+        "markscheme": "- Calculate expected value: $E(W) = np = 50 \\times 0.30 = 15$\n- Calculate variance: $\\text{Var}(W) = np(1 - p) = 50 \\times 0.30 \\times 0.70 = 10.5$ <marks>M1 A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "binomial_formulas",
+              "label": "Binomial Distribution Formulas",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Calculate probability of success",
+                  "content": "First, we determine the probability of success, $p$, which corresponds to winning a prize (where $Y > 0$). We sum the probabilities for all non-zero prize values from the distribution table:\n\n$$p = P(Y=5) + P(Y=20) + P(Y=100)$$\n$$p = 0.20 + 0.09 + 0.01 = 0.30$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.20 + 0.09 + 0.01",
+                        "instructions": "Type the sum of the probabilities:"
+                      },
+                      "ti84": {
+                        "expression": "0.20 + 0.09 + 0.01",
+                        "instructions": "Type the sum of the probabilities:"
+                      },
+                      "desmos": {
+                        "expression": "0.20 + 0.09 + 0.01",
+                        "instructions": "Type the sum of the probabilities:"
+                      },
+                      "description": "Calculate sum of probabilities"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "0.20",
+                      "index": 0,
+                      "location": "specification"
+                    },
+                    {
+                      "text": "0.09",
+                      "index": 0,
+                      "location": "specification"
+                    },
+                    {
+                      "text": "0.01",
+                      "index": 0,
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify binomial distribution",
+                  "content": "Since $W$ represents the number of wins in $n=50$ independent plays (as implied by the context of this question part), $W$ follows a binomial distribution with parameters $n=50$ and $p=0.30$.\n\n$$W \\sim B(50, 0.30)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate expected value",
+                  "content": "We use the expected value formula for a binomial distribution from the data booklet:\n\n$$E(W) = np$$\n\nSubstituting our values:\n\n$$E(W) = 50 \\times 0.30 = 15$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "50 * 0.30",
+                        "instructions": "Calculate n times p:"
+                      },
+                      "ti84": {
+                        "expression": "50 * 0.30",
+                        "instructions": "Calculate n times p:"
+                      },
+                      "desmos": {
+                        "expression": "50 * 0.30",
+                        "instructions": "Calculate n times p:"
+                      },
+                      "description": "Calculate expected value"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "Binomial: $\\mathrm{E}(X)=np$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate variance",
+                  "content": "Next, we calculate the variance using the formula from the data booklet:\n\n$$\\text{Var}(W) = np(1 - p)$$\n\nSubstituting $n=50$ and $p=0.30$:\n\n$$\\begin{aligned} \\text{Var}(W) &= 50 \\times 0.30 \\times (1 - 0.30) \\\\ &= 15 \\times 0.70 \\\\ &= 10.5 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "50 * 0.30 * (1 - 0.30)",
+                        "instructions": "Calculate np(1-p):"
+                      },
+                      "ti84": {
+                        "expression": "50 * 0.30 * (1 - 0.30)",
+                        "instructions": "Calculate np(1-p):"
+                      },
+                      "desmos": {
+                        "expression": "50 * 0.30 * (1 - 0.30)",
+                        "instructions": "Calculate np(1-p):"
+                      },
+                      "description": "Calculate variance"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$\\mathrm{Var}(X)=np(1-p)$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State final answer",
+                  "content": "The expected number of wins and the variance are:\n\n$$E(W) = 15$$\n$$\\text{Var}(W) = 10.5$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:51:27.310Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077425,
+        "content": "Find $E(Y \\mid Y>0)$.",
+        "markscheme": "- Formulate conditional expectation: $E(Y \\mid Y>0)=\\dfrac{5(0.20)+20(0.09)+100(0.01)}{0.30}$ <marks>M1</marks>\n- Substitute values: $\\dfrac{3.8}{0.30}$ <marks>A1</marks>\n- Calculate final value: $12.\\overline{6}$ euros <marks>A1</marks>\n\n3 marks total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077426,
+        "content": "In a $50$-play session at $c=4.50$, exactly $20$ wins occurred. Find the arcade’s expected net revenue.",
+        "markscheme": "- Calculate payout and revenue: $\\text{Payout} = 20 \\times 12.\\overline{6} = 253.\\overline{3}$ euros; $\\text{Revenue} = 50 \\times 4.50 = 225$ euros <marks>M1</marks>\n- Calculate net revenue: $225 - 253.\\overline{3} \\approx -28.33$ euros <marks>A1</marks>\n\n2 marks total",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462037,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d29a117d-f132-490c-a3ac-2792fca3318c",
+    "specification": "A city's traffic monitoring system records vehicles passing through a busy intersection.\nLet $X$ be the discrete random variable representing the number of electric vehicles (EVs) passing per hour, modeled by a Poisson distribution with mean 3.2. Due to limited charging stations nearby, only the first three EVs each hour are recorded as \"serviced\" (able to charge). Let $Y$ be the number of serviced EVs per hour. The city uses this data to plan infrastructure upgrades, but the system's accuracy is affected by occasional sensor failures, which occur independently with probability 0.05 per hour.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077380,
+        "content": "Find the probability that exactly two EVs pass the intersection in a given hour.",
+        "markscheme": "Evidence of using $X \\sim \\operatorname{Po}(3.2)$\n$P(X=2)=\\frac{e^{-3.2} \\cdot 3.2^{2}}{2!}$\n<marks>M1</marks>\n$=e^{-3.2} \\cdot \\frac{10.24}{2} \\approx 0.209$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077381,
+        "content": "Construct the probability distribution table for $Y$.",
+        "markscheme": "Recognizes $Y=\\min (X, 3)$ and computes probabilities:\n<marks>M1</marks>\n\n$$ \\begin{aligned} P(Y=0) &= P(X=0)=e^{-3.2} \\approx 0.04076 \\\\ P(Y=1) &= P(X=1)=e^{-3.2} \\cdot 3.2 \\approx 0.1304 \\\\ P(Y=2) &= P(X=2)=e^{-3.2} \\cdot \\frac{3.2^{2}}{2} \\approx 0.2087 \\end{aligned} $$\n\n$P(Y=3)=P(X \\geq 3)=1-P(X \\leq 2) \\approx 0.6201$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n\ntable:\n\n| $y$ | 0 | 1 | 2 | 3 |\n| :---: | :---: | :---: | :---: | :---: |\n| $P(Y=y)$ | 0.0408 | 0.130 | 0.209 | 0.620 |",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077382,
+        "content": "Calculate the expected number of serviced EVs per hour, $E(Y)$.",
+        "markscheme": "$$E(Y)=0 \\cdot 0.04076+1 \\cdot 0.1304+2 \\cdot 0.2087+3 \\cdot 0.6201$\n<marks>M1</marks>\n\n$\\approx 0+0.1304+0.4174+1.8603 \\approx 2.41$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077383,
+        "content": "In a 24-hour period, find the probability that there are at most 5 hours with sensor failures.",
+        "markscheme": "Recognizes sensor failures $F \\sim \\operatorname{B}(24,0.05)$ and considers $P(F \\leq 5)$\n<marks>M1</marks>\n\n$P(F \\leq 5) \\approx 0.999$ (using binomial CDF)\n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462009,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e648b400-f473-40d2-8d6b-1443ce1c99c0",
+    "specification": "A discrete random variable $Y$ models the number of items sold in a shop per transaction, with the probability distribution given by:\n\n| $y$ | 1 | 2 | 3 |\n| :---: | :---: | :---: | :---: |\n| $P(Y=y)$ | $2 k$ | $k$ | 0.4 |\n\n(a) Find the value of $k$.\n(b) Find $E(Y)$ and represent the probability distribution graphically.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077347,
+        "content": "Find the value of $k$.",
+        "markscheme": "Uses $\\sum P(Y=y)=1$\n<marks>M1</marks>\n\n$2 k+k+0.4=1$\n<marks>A1</marks>\n\n$3 k=0.6$\n\n$k=0.2$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077348,
+        "content": "Find $E(Y)$ and represent the probability distribution graphically.",
+        "markscheme": "Uses $E(Y)=\\sum y P(Y=y)$\n<marks>M1</marks>\n\n$E(Y)=1 \\times 0.4+2 \\times 0.2+3 \\times 0.4=0.4+0.4+1.2=2$\n<marks>A1</marks>\n\nCorrect graphical representation of probability distribution\n<marks>A1</marks><marks>A1</marks>\n\n![](https://pub-images.revisiondojo.com/plots/5580d25d-3cdc-4e63-a48c-0dbf2321a756.png)\n\nNote: A1 for correct axes and labels, A1 for correct points.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461987,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

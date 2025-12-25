@@ -1,0 +1,3183 @@
+[
+  {
+    "id": "06876e6d-ba99-48fb-96d1-189943b232ed",
+    "specification": "An account credits a fixed annual interest rate $r>0$ compounded once per year.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049803,
+        "content": "A lump sum $P$ is invested today. Write the value after $n$ years.",
+        "markscheme": "- Recognize geometric growth with factor $(1+r)$ over $n$ years. <marks>M1</marks>  \n- $V(n)=P(1+r)^n$. <marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049804,
+        "content": "A target $k>1$ is set so that the balance must reach $kP$. Find the least integer $n$ required, using logarithms.",
+        "markscheme": "- Set $(1+r)^n\\ge k$. <marks>M1</marks>  \n- Take logs: $n\\log(1+r)\\ge \\log k$. <marks>M1</marks>  \n- $n_{\\min}=\\left\\lceil\\dfrac{\\log k}{\\log(1+r)}\\right\\rceil$. <marks>A1</marks>  ",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049805,
+        "content": "Two different rates $r_1,r_2>0$ are offered for the same horizon $n$. Prove using log/exponent laws that $P(1+r_1)^n>P(1+r_2)^n$ iff $r_1>r_2$.",
+        "markscheme": "- Divide both sides by $P>0$ and take $n$th roots: $(1+r_1)^n>(1+r_2)^n\\iff 1+r_1>1+r_2$. <marks>M1</marks>  \n- Equivalently $r_1>r_2$. <marks>M1</marks>  \n- Note monotonicity of $x\\mapsto x^n$ for $x>0$ and integer $n$. <marks>A1</marks>  ",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431691,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "0ae30d0c-c940-45b1-aaa4-ba35294c97d7",
+    "specification": "A company records annual revenue as $R_n=R_0(1+g)^n$ with growth rate $g$ (could be negative).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049791,
+        "content": "If $g>0$, find $n$ so that $R_n=2R_0$.",
+        "markscheme": "- Solve $(1+g)^n=2$. <marks>M1</marks>  \n- $n=\\dfrac{\\log 2}{\\log(1+g)}$. <marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049796,
+        "content": "If $g<0$ (decline), show that the half-life $H$ (time until $R_H=\\tfrac12 R_0$) equals $H=\\dfrac{\\log(\\tfrac12)}{\\log(1+g)}$. Explain why $H>0$.",
+        "markscheme": "- $(1+g)^H=\\tfrac12$. <marks>M1</marks>  \n- $H=\\dfrac{\\log(\\tfrac12)}{\\log(1+g)}$. <marks>M1</marks>  \n- Since $0<1+g<1\\Rightarrow \\log(1+g)<0$ while $\\log(\\tfrac12)<0$, their ratio is positive. <marks>A1</marks>  ",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049797,
+        "content": "Prove the law $\\log_a(xy)=\\log_a x+\\log_a y$ from the exponential identity $a^{u+v}=a^u a^v$ using part 1’s reasoning structure.",
+        "markscheme": "- Let $u=\\log_a x$, $v=\\log_a y$ so $a^u=x$, $a^v=y$. <marks>M1</marks>  \n- Multiply: $xy=a^u a^v=a^{u+v}$. <marks>M1</marks>  \n- Apply $\\log_a$ to both sides: $\\log_a(xy)=u+v=\\log_a x+\\log_a y$. <marks>A1</marks>  ",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431684,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "03a2c4a0-246d-42fc-bbeb-c3624254f68f",
+    "specification": "Two savings plans for the same horizon $n$ years with annual rate $r>0$:\n\n- Plan A: invest all \\$P today.  \n- Plan B: invest $\\frac{P}{n}$ at each year-end for $n$ years.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1072922,
+        "content": "Write the future values $V_A,V_B$ and simplify $V_B$.",
+        "markscheme": "- State $V_A$: $V_A=P(1+r)^n$ <marks>M1</marks>\n- State $V_B$ as a sum: $V_B=\\dfrac{P}{n}\\left((1+r)^{n-1}+\\cdots+1\\right)$ <marks>M1</marks>\n- Simplify $V_B$ using geometric series sum: $V_B=\\dfrac{P}{n}\\cdot\\dfrac{(1+r)^n-1}{r}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072923,
+        "content": "Prove that $V_A>V_B$ for $n\\ge2$.",
+        "markscheme": "- Attempt to compare $V_A$ and $V_B$ (e.g. comparing sums term-by-term or analyzing the ratio $V_A/V_B$) <marks>M1</marks>\n- Valid reasoning step, for example noting that $(1+r)^n > (1+r)^k$ for all $0 \\le k < n$ since $r > 0$ <marks>R1</marks>\n- Conclude $V_A>V_B$ <marks>A1</marks>\n\n3 marks total\n\n<note>Accept any valid proof, including those using Bernoulli's inequality correctly.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072924,
+        "content": "Show that the relative shortfall $\\dfrac{V_A-V_B}{V_A}$ equals $1-\\dfrac{(1+r)^n-1}{nr(1+r)^n}$ and decreases as $r$ decreases, and increases as $n$ increases.",
+        "markscheme": "- Formulate the ratio: $\\dfrac{P(1+r)^n - V_B}{P(1+r)^n} = 1 - \\dfrac{V_B}{V_A}$ <marks>M1</marks>\n- Substitute and simplify to obtain the given expression: $1-\\dfrac{\\frac{P}{n}\\frac{(1+r)^n-1}{r}}{P(1+r)^n} = 1-\\dfrac{(1+r)^n-1}{nr(1+r)^n}$ <marks>A1</marks>\n- State correct trends: decreases as $r$ decreases and increases as $n$ increases <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458731,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "157bdf93-ea10-4425-9978-28f77a280cb2",
+    "specification": "Maria is planning for her future and wants to invest in an account that offers a 4% interest rate per year, compounded annually.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066091,
+        "content": "Calculate the amount Maria needs to invest today to reach a future value of $20,000 in 10 years. Give your answer to the nearest dollar.",
+        "markscheme": "- Rearrange the compound interest formula to solve for $P$: $P = \\frac{A}{(1 + r)^t}$ <marks>M1</marks>\n\n- Substitute $A=20,000$, $r=0.04$, and $t=10$: $P = \\frac{20,000}{(1 + 0.04)^{10}}$ <marks>A1</marks>\n\n- Accurate calculation of the denominator: $(1.04)^{10} \\approx 1.4802$ <marks>A1</marks>\n\n- Final answer to the nearest dollar: $P \\approx 13,511$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066092,
+        "content": "After investing, Maria finds another fund that offers a 5% interest rate, compounded annually. Calculate how much less she would need to invest today with this higher interest rate to reach the same goal of $20,000 in 10 years.",
+        "markscheme": "- Substitute the values with the 5% rate into the formula: $P = \\frac{20,000}{(1 + 0.05)^{10}}$ <marks>M1</marks>\n\n- Calculate the present value with the 5% rate: $P = \\frac{20,000}{1.6289} \\approx 12,278$ <marks>A1</marks>\n\n- Calculate the difference between the two investment amounts: $13,511 - 12,278 = 1,233$ <marks>A1</marks>\n\nTherefore, Maria would need approximately $1,233 less with the 5% interest rate.\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456048,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "1a160dd2-c0cc-4b3a-b86e-4a724d5bdf72",
+    "specification": "After $7$ years of investing in an account that pays a fixed annual compound interest rate of $4.5\\%$, the total value of the investment has grown to \\$9500.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1083324,
+        "content": "Calculate the initial amount invested, correct to the nearest dollar.",
+        "markscheme": "- Identify the given values: $A = 9500$, $r = 4.5\\% = 0.045$, $n = 7$ <marks>M1</marks>\n\n- Rearrange the compound interest formula $A = P(1 + r)^n$ for $P$: $P = \\frac{A}{(1 + r)^n}$ <marks>M1</marks>\n\n- Substitute the values and calculate: $P = \\frac{9500}{(1.045)^7} \\approx 6980.87...$\n\n- $P = 6981$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466198,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "1f609a69-9f1b-4e71-a24c-33e37fb8be6f",
+    "specification": "Sania invests \\$6000 at a rate of $3.1\\%$ per year compound interest.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083179,
+        "content": "Work out the interest earned on the investment at the end of $2$ years.",
+        "markscheme": "- Formula for compound interest: $A = P(1 + r)^n$\n- Substitute $P = 6000$, $r = 0.031$, and $n = 2$: $A = 6000(1 + 0.031)^2$ <marks>M1</marks>\n- Calculate the total amount after 2 years: $A = 6377.766$ <marks>A1</marks>\n- Subtract the principal to find the interest earned: $377.766$ <marks>A1</marks>\n\n3 marks total\n\n<note>Accept $377.77$ (rounded to 2 d.p.).</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466065,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "202cb6b9-2783-4f56-9f53-e69935a4a575",
+    "specification": "An investor has two options:\n\nOption 1: Invest $P$ at an annual compound interest rate of $r_1\\%$. After 12 years, the investment grows to $2P$.\n\nOption 2: Invest $P$ at an annual compound interest rate of $r_2\\%$, compounded semi-annually.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083695,
+        "content": "Determine the value of $r_2$, correct to 2 decimal places, such that the total value of the investment under Option 2 after 10 years is equal to the total value of the investment under Option 1 after 10 years.",
+        "markscheme": "**Option 1**\n- Attempt to substitute into compound interest formula for doubling time <marks>M1</marks>\n  $$2P = P\\left(1 + \\frac{r_1}{100}\\right)^{12}$$\n\n- Calculate $r_1$ or express in terms of doubling time <marks>A1</marks>\n  $r_1 = 100(2^{\\frac{1}{12}} - 1) \\approx 5.946$ OR $1 + \\frac{r_1}{100} = 2^{\\frac{1}{12}}$\n\n- Express the value of Option 1 after 10 years <marks>A1</marks>\n  $$A_1 = P(2^{\\frac{1}{12}})^{10} = P(2^{\\frac{5}{6}}) \\approx 1.7818P$$\n\n**Option 2**\n- Attempt to substitute into compound interest formula for semi-annual compounding ($n=20$) <marks>M1</marks>\n  $$A_2 = P\\left(1 + \\frac{r_2}{200}\\right)^{20}$$\n\n**Equating**\n- Equate $A_1$ and $A_2$ <marks>M1</marks>\n  $$P(2^{\\frac{5}{6}}) = P\\left(1 + \\frac{r_2}{200}\\right)^{20}$$\n\n- Calculate final answer <marks>A1</marks>\n  $r_2 = 200(2^{\\frac{1}{24}} - 1) \\approx 5.86$\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466545,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "27ec9ffc-a090-4d33-8650-a13d7f562247",
+    "specification": "David invests \\$1200 at a rate of $2.5\\%$ per year compound interest.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083561,
+        "content": "Calculate the amount David has after $8$ years. Give your answer correct to the nearest dollar.",
+        "markscheme": "- **State** the compound interest formula: $A = P(1 + r)^n$, where $A$ is the amount after $n$ years, $P$ is the principal, $r$ is the annual interest rate, and $n$ is the number of years.\n- **Substitute** the values $P = 1200$, $r = 0.025$, and $n = 8$:\n  $A = 1200(1 + 0.025)^{8}$ <marks>M1</marks>\n- **Calculate** the final amount:\n  $A = 1200(1.025)^{8} = 1462.08...$\n  $A \\approx 1462$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466410,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "31811f67-9a0f-4ba7-bc48-b4debd7558d4",
+    "specification": "A gadget’s value follows $V_n=V_0(1-d)^n$ with $0<d<1$. A warranty requires $V_n\\ge \\beta V_0$ for $n$ years with $\\beta\\in(0,1)$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1072966,
+        "content": "Find the largest integer $n$ satisfying the warranty.",
+        "markscheme": "- State the warranty condition: $(1-d)^n\\ge \\beta$ <marks>M1</marks>\n- Solve for $n$ by taking logs, noting $\\log(1-d)<0$: $n\\le \\dfrac{\\log \\beta}{\\log(1-d)}$ <marks>M1</marks>\n- State the largest integer: $n_{\\max}=\\left\\lfloor\\dfrac{\\log \\beta}{\\log(1-d)}\\right\\rfloor$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "inequality_algebra",
+              "label": "Solving Inequality Algebraically",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the inequality",
+                  "content": "First, we substitute the expression for the gadget's value $V_n$ into the given warranty condition.\n\nWe are given:\n$$V_n = V_0(1-d)^n$$\n\nThe warranty requires:\n$$V_n \\ge \\beta V_0$$",
+                  "highlights": [
+                    {
+                      "text": "$$$V_n=V_0(1-d)^n$$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "$$$V_n\\ge \\beta V_0$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Simplify the expression",
+                  "content": "Substitute $V_n$ into the inequality:\n\n$$V_0(1-d)^n \\ge \\beta V_0$$\n\nSince $V_0$ represents an initial value, we assume $V_0 > 0$. We can divide both sides by $V_0$ without changing the inequality sign:\n\n$$(1-d)^n \\ge \\beta$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply logarithms",
+                  "content": "To solve for the exponent $n$, we take the logarithm of both sides. You can use logarithms with any base (like $\\ln$ or $\\log_{10}$).\n\n$$\\log((1-d)^n) \\ge \\log(\\beta)$$\n\nUsing the power law of logarithms $\\log(a^n) = n\\log(a)$, we can bring $n$ down:\n\n$$n \\log(1-d) \\ge \\log(\\beta)$$",
+                  "highlights": [
+                    {
+                      "text": "$$f(x)=\\ln x \\Rightarrow f'(x)=\\frac{1}{x}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Isolate n and reverse inequality",
+                  "content": "Now we divide by $\\log(1-d)$ to isolate $n$. \n\n**Crucial Step:** We are given that $0 < d < 1$. This means the term $(1-d)$ is between 0 and 1. The logarithm of a number between 0 and 1 is **negative**.\n\nWhen dividing an inequality by a negative number, you **must reverse the inequality sign**.\n\n$$n \\le \\frac{\\log(\\beta)}{\\log(1-d)}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log(0.9)",
+                        "instructions": "In Run-Matrix mode, press [log], enter 0.9, and execute."
+                      },
+                      "ti84": {
+                        "expression": "log(0.9)",
+                        "instructions": "Press [LOG], enter 0.9 (since 1-0.1=0.9), and press [ENTER]"
+                      },
+                      "desmos": {
+                        "expression": "log(0.9)",
+                        "instructions": "Type log(0.9)"
+                      },
+                      "description": "Verify that log(1-d) is negative by checking an example value where d=0.1"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "0<d<1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final integer",
+                  "content": "The question asks for the largest **integer** $n$. \n\nSince $n$ must be less than or equal to the calculated value, the largest integer is found by rounding down (taking the floor of the value).\n\n$$n_{\\text{max}} = \\left\\lfloor \\frac{\\log \\beta}{\\log(1-d)} \\right\\rfloor$$",
+                  "highlights": [
+                    {
+                      "text": "largest integer",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "critical_value",
+              "label": "Boundary Value Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the boundary equation",
+                  "content": "Using the **Boundary Value Approach**, we first find the exact value of $n$ where the gadget's value $V_n$ equals the warranty limit. The warranty requires $V_n \\ge \\beta V_0$, so the boundary occurs when:\n\n$$V_n = \\beta V_0$$\n\nSubstituting the given formula $$V_n=V_0(1-d)^n$$:\n\n$$V_0(1-d)^n = \\beta V_0$$",
+                  "highlights": [
+                    {
+                      "text": "V_n=V_0(1-d)^n",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "V_n\\ge \\beta V_0",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Simplify the equation",
+                  "content": "We divide both sides by $V_0$ (since $V_0 \\neq 0$) to simplify the boundary equation:\n\n$$(1-d)^n = \\beta$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for n using logarithms",
+                  "content": "To solve for the exponent $n$, we take the logarithm of both sides. We can use the power rule for logarithms, which states $$\\log_a(x^b) = b\\log_a x$$.\n\nTaking $\\log$ (or $\\ln$) of both sides:\n\n$$\\log((1-d)^n) = \\log(\\beta)$$\n\n$$n \\log(1-d) = \\log(\\beta)$$\n\n$$n = \\frac{\\log \\beta}{\\log(1-d)}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\log_a(x^b) = b\\log_a x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Prior Learning - SL 1.7 Laws of exponents and logs"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine the inequality direction",
+                  "content": "Since $0 < d < 1$, the base $(1-d)$ is less than 1. This means $V_n$ is a decaying function (the value decreases as $n$ increases).\n\nFor the value to remain **above or equal** to the limit ($V_n \\ge \\beta V_0$), $n$ must be less than or equal to our boundary value. As $n$ gets larger, the value drops below the warranty limit.\n\nTherefore:\n\n$$n \\le \\frac{\\log \\beta}{\\log(1-d)}$$",
+                  "highlights": [
+                    {
+                      "text": "0<d<1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the largest integer",
+                  "content": "The question asks for the **largest integer** $n$. Since $n$ must be less than or equal to the calculated boundary, we take the integer part (floor) of the result.\n\n$$n_{\\max} = \\left\\lfloor \\frac{\\log \\beta}{\\log(1-d)} \\right\\rfloor$$",
+                  "highlights": [
+                    {
+                      "text": "largest integer",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:44:33.083Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1072967,
+        "content": "If the firm upgrades to a two-stage schedule: first $k$ years at rate $d_1$, then at $d_2$ ($0<d_1,d_2<1$). Show \n$$\nV_n=\\begin{cases}\nV_0(1-d_1)^n,& n\\le k,\\\\\nV_0(1-d_1)^k(1-d_2)^{\\,n-k},& n>k.\n\\end{cases}\n$$",
+        "markscheme": "- Recognize the value after $k$ years: $V_k = V_0(1-d_1)^k$ <marks>M1</marks>\n- Apply the second decay rate $d_2$ for the remaining $(n-k)$ years: $V_n = V_k(1-d_2)^{n-k}$ <marks>M1</marks>\n- Express the complete piecewise function as stated <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072968,
+        "content": "Prove $\\log_a\\!\\left(\\dfrac{x}{y}\\right)=\\log_a x-\\log_a y$ and use it to linearize the inequality for the warranty in the two-stage case.",
+        "markscheme": "- Prove the log law: $\\log_a(x/y)=\\log_a(x \\cdot y^{-1})=\\log_a x+\\log_a(y^{-1})=\\log_a x-\\log_a y$ <marks>M1</marks>\n- Apply logs to the warranty inequality $V_n \\ge \\beta V_0$ for $n>k$: $\\log\\!\\left(\\dfrac{V_n}{V_0}\\right)=k\\log(1-d_1)+(n-k)\\log(1-d_2) \\ge \\log \\beta$ <marks>M1</marks>\n- Rearrange to linear form in $n$: $(n-k)\\log(1-d_2) \\ge \\log \\beta - k\\log(1-d_1)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458763,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4c4ad136-34ba-43d7-bd7e-0ebfffab9a59",
+    "specification": "A company purchases a machine for \\$25000. The machine depreciates at a rate of $8\\%$ per year.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083149,
+        "content": "Show that, at the end of 5 years, the machine will be worth approximately \\$16477, correct to the nearest dollar.",
+        "markscheme": "- State the depreciation formula:\n  $$V_n = V_0 (1 - r)^n$$\n  where $V_n$ is the value after $n$ years, $V_0$ is the initial value, and $r$ is the depreciation rate.\n- Substitute $V_0 = 25000$, $r = 0.08$, and $n = 5$ into the formula: <marks>M1</marks>\n  $$V_5 = 25000 (1 - 0.08)^5$$\n- Calculate the value: <marks>A1</marks>\n  $$V_5 = 25000 (0.92)^5$$\n  $$V_5 = 16477.03...$$\n- State the final value rounded to the nearest dollar: <marks>AG</marks>\n  $$V_5 \\approx 16477$$\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "depreciation_formula",
+              "label": "Depreciation Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the given values",
+                  "content": "First, we identify the initial value, depreciation rate, and time period from the question:\n\n*   Initial value: $$V_0 = 25000$$ \n*   Depreciation rate: $$r = 8\\% = 0.08$$\n*   Time period: $$n = 5$$ years\n\nThis problem uses concepts from **SL 1.4—Financial apps**, specifically annual depreciation.",
+                  "highlights": [
+                    {
+                      "text": "$$25000",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "8%",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "5 years",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply depreciation formula",
+                  "content": "Since the machine depreciates at a constant percentage rate, we use the compound depreciation formula:\n\n$$V_n = V_0(1 - r)^n$$\n\nSubstituting our values into the formula:\n\n$$V_5 = 25000(1 - 0.08)^5$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the value",
+                  "content": "Now we evaluate the expression. First simplify the term inside the brackets:\n\n$$V_5 = 25000(0.92)^5$$\n\nUsing a calculator to find the value:\n\n$$V_5 \\approx 16477.038...$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "25000 * (1 - 0.08)^5",
+                        "instructions": "Type the multiplication and power:"
+                      },
+                      "ti84": {
+                        "expression": "25000 * (1 - 0.08)^5",
+                        "instructions": "Enter the expression directly into the home screen:"
+                      },
+                      "desmos": {
+                        "expression": "25000(1-0.08)^5",
+                        "instructions": "Type the expression into a command line:"
+                      },
+                      "description": "Calculate the final value"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final answer",
+                  "content": "The question asks for the value correct to the nearest dollar. We round our result:\n\n$$V_5 \\approx 16477$$\n\nThis matches the required value.",
+                  "highlights": [
+                    {
+                      "text": "correct to the nearest dollar",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "geometric_sequence",
+              "label": "Geometric Sequence",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the sequence parameters",
+                  "content": "Since the machine depreciates by a constant percentage each year, we can model its value as a **geometric sequence**. \n\nThe first term $u_1$ represents the initial value of the machine:\n$$u_1 = 25000$$",
+                  "highlights": [
+                    {
+                      "text": "purchases a machine for $25000",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the common ratio",
+                  "content": "The machine depreciates at a rate of $8\\%$ per year. This means it retains $100\\% - 8\\% = 92\\%$ of its value each year.\n\nThe common ratio $r$ is:\n$$r = 1 - 0.08 = 0.92$$",
+                  "highlights": [
+                    {
+                      "text": "depreciates at a rate of 8% per year",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Determine the term to find",
+                  "content": "We need the value **at the end of 5 years**. \n\nIn a geometric sequence where $u_1$ is the value at the start (Year 0), the terms correspond to the timeline as follows:\n*   $u_1$: Value at start (Year 0)\n*   $u_2$: Value after 1 year\n*   ...\n*   $u_6$: Value after 5 years\n\nTherefore, we need to find the **6th term** ($u_6$).",
+                  "highlights": [
+                    {
+                      "text": "at the end of 5 years",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply geometric sequence formula",
+                  "content": "Use the formula for the $n$-th term of a geometric sequence from the data booklet:\n\n$$u_{n}=u_{1}r^{n-1}$$\n\nSubstitute $n=6$, $u_1=25000$, and $r=0.92$:\n\n$$u_6 = 25000(0.92)^{6-1}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$u_{n}=u_{1}r^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Sequences and Series"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Simplify the exponent",
+                  "content": "The exponent becomes $5$, which matches the number of years passed:\n\n$$u_6 = 25000(0.92)^5$$"
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Calculate the final value",
+                  "content": "Using your calculator:\n\n$$u_6 = 16477.038...$$\n\nRounding to the nearest dollar as required:\n\n$$u_6 \\approx 16477$$\n\nThis confirms the value stated in the question.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "25000 * (0.92)^5",
+                        "instructions": "Type the multiplication:"
+                      },
+                      "ti84": {
+                        "expression": "25000 * (0.92)^5",
+                        "instructions": "Enter the expression into the main screen:"
+                      },
+                      "desmos": {
+                        "expression": "25000 * (0.92)^5",
+                        "instructions": "Type into a new input line:"
+                      },
+                      "description": "Calculate the 6th term value"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "iterative_calculation",
+              "label": "Step-by-Step Calculation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Determine the depreciation multiplier",
+                  "content": "Since the machine depreciates at a rate of $8\\%$, it retains $100\\% - 8\\% = 92\\%$ of its value each year.\n\nTo find the value at the end of each year, we multiply the previous year's value by the decimal equivalent:\n$$0.92$$",
+                  "highlights": [
+                    {
+                      "text": "depreciates at a rate of 8% per year",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate value after Year 1",
+                  "content": "Starting with the initial value of $\\$25000$, we calculate the value at the end of the first year:\n\n$$V_1 = 25000 \\times 0.92 = 23000$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "25000 * 0.92",
+                        "instructions": "Type 25000 * 0.92 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "25000 * 0.92",
+                        "instructions": "Type 25000 * 0.92 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "25000 * 0.92",
+                        "instructions": "Type 25000 * 0.92"
+                      },
+                      "description": "Calculate Year 1 value"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$25000",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate value after Year 2",
+                  "content": "Take the Year 1 value and multiply by $0.92$ again:\n\n$$V_2 = 23000 \\times 0.92 = 21160$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "23000 * 0.92",
+                        "instructions": "Type 23000 * 0.92 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "23000 * 0.92",
+                        "instructions": "Type 23000 * 0.92 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "23000 * 0.92",
+                        "instructions": "Type 23000 * 0.92"
+                      },
+                      "description": "Calculate Year 2 value"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate value after Year 3",
+                  "content": "Continue for the third year:\n\n$$V_3 = 21160 \\times 0.92 = 19467.2$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "21160 * 0.92",
+                        "instructions": "Type 21160 * 0.92 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "21160 * 0.92",
+                        "instructions": "Type 21160 * 0.92 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "21160 * 0.92",
+                        "instructions": "Type 21160 * 0.92"
+                      },
+                      "description": "Calculate Year 3 value"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate value after Year 4",
+                  "content": "Continue for the fourth year:\n\n$$V_4 = 19467.2 \\times 0.92 = 17909.824$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "19467.2 * 0.92",
+                        "instructions": "Type 19467.2 * 0.92 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "19467.2 * 0.92",
+                        "instructions": "Type 19467.2 * 0.92 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "19467.2 * 0.92",
+                        "instructions": "Type 19467.2 * 0.92"
+                      },
+                      "description": "Calculate Year 4 value"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Calculate value after Year 5",
+                  "content": "Finally, calculate the value at the end of the 5th year:\n\n$$V_5 = 17909.824 \\times 0.92 = 16477.03808$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "17909.824 * 0.92",
+                        "instructions": "Type 17909.824 * 0.92 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "17909.824 * 0.92",
+                        "instructions": "Type 17909.824 * 0.92 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "17909.824 * 0.92",
+                        "instructions": "Type 17909.824 * 0.92"
+                      },
+                      "description": "Calculate Year 5 value"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "end of 5 years",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Round to the nearest dollar",
+                  "content": "The question asks for the value correct to the nearest dollar.\n\n$$16477.038... \\approx 16477$$\n\nThis confirms the value stated in the question. \n\n*Note: This step-by-step method is equivalent to using the compound depreciation formula $V_n = 25000(0.92)^5$.*",
+                  "highlights": [
+                    {
+                      "text": "worth approximately $16477",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:41:45.306Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1083150,
+        "content": "Another company also purchases a machine for \\$25000. At the end of 3 years, this machine is worth \\$18000. Find the yearly depreciation rate for this machine.",
+        "markscheme": "- Substitute the given values $V_3 = 18000$, $V_0 = 25000$, and $n = 3$ into the depreciation formula: <marks>M1</marks>\n  $$18000 = 25000 (1 - r)^3$$\n- Rearrange to isolate the term with $r$: <marks>M1</marks>\n  $$\\frac{18000}{25000} = (1 - r)^3$$\n  $$0.72 = (1 - r)^3$$\n- Calculate the value of $r$: <marks>A1</marks>\n  $$1 - r = \\sqrt[3]{0.72}$$\n  $$r = 1 - 0.89628...$$\n  $$r = 0.10371...$$\n  $$r \\approx 10.4\\%$$\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466040,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7a22454e-d583-404f-afe0-2e98e3f8eeda",
+    "specification": "An investment advertises “$p\\%$ per year compounded annually” and a competing one advertises an “effective annual multiplier $m>1$”.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049814,
+        "content": "Show that the nominal offer corresponds to multiplier $(1+\\tfrac{p}{100})$ and the effective offer corresponds to $(m)$.",
+        "markscheme": "- Annual compounding: factor $1+\\frac{p}{100}$. <marks>M1</marks>  \n- Effective annual rate is exactly the annual factor $m$. <marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049815,
+        "content": "For horizon $n$ years and principal $P$, write both future values and find the $n$ such that they are equal.",
+        "markscheme": "- Values: $P(1+\\tfrac{p}{100})^n$ and $Pm^n$. <marks>M1</marks>  \n- Equality $\\iff (1+\\tfrac{p}{100})^n=m^n$. <marks>M1</marks>  \n- For $m\\neq 1+\\tfrac{p}{100}$, equality holds only at $n=0$; otherwise they match for all $n$. <marks>A1</marks>  ",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049816,
+        "content": "Suppose instead the nominal is “$q\\%$ per month compounded monthly”. Show the effective annual multiplier is $(1+\\tfrac{q}{100})^{12}$; then solve for $q$ if this equals a given $m$ using logs.",
+        "markscheme": "- Monthly to annual: multiply 12 times $\\Rightarrow (1+\\tfrac{q}{100})^{12}$. <marks>M1</marks>  \n- Set $(1+\\tfrac{q}{100})^{12}=m$. <marks>M1</marks>  \n- Take logs: $12\\log(1+\\tfrac{q}{100})=\\log m$. <marks>M1</marks>  \n- $q=100\\left(10^{\\frac{\\log m}{12}}-1\\right)$ for base-10 logs, or $q=100\\left(e^{\\frac{\\ln m}{12}}-1\\right)$ for natural logs. <marks>A1</marks>  ",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431689,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "84a57d70-38b2-4067-bf6b-94d7f702aac8",
+    "specification": "Aisha deposits \\$800 into a savings account that earns simple interest at a rate of $3\\%$ per year.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999534,
+        "content": "Calculate the total amount Aisha will have in the account after $5$ years.",
+        "markscheme": "<marks> M1 </marks>: We use the simple interest formula: $A = P(1 + rt)$, where $A$ is the total amount, $P$ is the principal, $r$ is the annual interest rate, and $t$ is the number of years.\n\nSubstituting the given values: $P = 800$, $r = 0.03$, and $t = 5$.\n\n$A = 800(1 + (0.03 \\times 5))$\n\n$A = 800(1 + 0.15)$\n\n$A = 800(1.15)$\n\n$A = 920$\n\n<marks> A1 </marks>: Therefore, the total amount Aisha will have in the account after $5$ years is \\$920.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1325916,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "952ae7ea-ce09-4699-9c50-d0198d1b8407",
+    "specification": "A fund receives a single contribution $C$ at the end of each year for $n$ years. Interest rate is $r>0$, compounded annually.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049808,
+        "content": "Show that the accumulated value after the $n$th deposit is $C\\dfrac{(1+r)^n-1}{r}$.",
+        "markscheme": "- Terms at time $n$: $C(1+r)^{n-1},C(1+r)^{n-2},\\dots,C$. <marks>M1</marks>  \n- Recognize geometric series with ratio $(1+r)$. <marks>M1</marks>  \n- Sum to $C\\frac{(1+r)^n-1}{r}$. <marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049810,
+        "content": "If instead $C$ is paid at the start of each year (annuity-due), prove the value is $(1+r)$ times the value from part 1.",
+        "markscheme": "- Each payment earns one extra year: multiply by $(1+r)$. <marks>M1</marks>  \n- $V_{\\text{due}}=(1+r)\\,C\\dfrac{(1+r)^n-1}{r}$. <marks>A1</marks>  ",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049811,
+        "content": "A target $T$ must be reached with an annuity-due. Find the least integer $n$ required.",
+        "markscheme": "- Require $(1+r)\\,C\\dfrac{(1+r)^n-1}{r}\\ge T$. <marks>M1</marks>  \n- $(1+r)^n\\ge 1+\\dfrac{rT}{C(1+r)}$. <marks>M1</marks>  \n- $n_{\\min}=\\left\\lceil\\dfrac{\\log\\!\\left(1+\\frac{rT}{C(1+r)}\\right)}{\\log(1+r)}\\right\\rceil$. <marks>A1</marks>  ",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431686,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9ad155d3-9519-4bae-a3a2-12f6ef315b11",
+    "specification": "A trust fund is established with an initial investment of \\$10\\,000. The fund earns compound interest at a rate of $4\\%$ per year for the first $5$ years. After $5$ years, the interest rate changes to $3.5\\%$ per year for the next $8$ years.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999570,
+        "content": "Calculate the total amount in the trust fund at the end of the $13$-year period. Give your answer correct to the nearest dollar.",
+        "markscheme": "<marks> M1 </marks>: First 5 years (4% interest):\n\n$A_5 = 10000(1 + 0.04)^5$\n\n$A_5 = 10000(1.04)^5$\n\n$A_5 = 10000 \\times 1.21665...$\n\n$A_5 = 12166.53...$\n\n<marks> M1 </marks>: Next 8 years (3.5% interest):\n\nThe amount after 5 years becomes the new principal.\n\n$A_{13} = 12166.53...(1 + 0.035)^8$\n\n\n<marks> A1 </marks>:\n\n$A_{13} = 16020.99...$\n\nThe total amount at the end of 13 years is approximately \\$16\\,021.00.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999571,
+        "content": "Determine the total interest earned over the $13$-year period.",
+        "markscheme": "<marks> A1 </marks>: Total Interest Earned $= A_{13} - \\text{Initial Investment}$\n\nTotal Interest Earned $= 16021 - 10000$\n\nTotal Interest Earned = \\$6021",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999572,
+        "content": "If, at the end of the $13$ years, the beneficiary withdraws \\$5000, and the remaining amount continues to earn compound interest at a rate of $3\\%$ per year, how many additional full years will it take for the fund to grow back to at least the amount it held at the end of the initial $5$ years?",
+        "markscheme": "<marks> A1 </marks>:\nAmount after withdrawal $= 16021 - 5000 = 11021$\n\nWe want to find the number of years $n$ for this amount to grow to at least the amount after $5$ years \\$12166.53. The new interest rate is $3\\% = 0.03$.\n\n<marks> M1 </marks>:\n$11021(1 + 0.03)^n \\ge 12166.53$\n\n$(1.03)^n \\ge \\frac{12166.53}{11021}$\n\n$(1.03)^n \\ge 1.1038...$\n\n\n<marks> M1 </marks>:\nTaking the logarithm of both sides:\n$n \\ln(1.03) \\ge \\ln(1.1038...)$\n\n$n \\ge \\frac{\\ln(1.1038...)}{\\ln(1.03)}$\n\n\n$n \\ge \\frac{0.0988...}{0.0295...}$\n\n\n$n \\ge 3.35...$\n\n<marks> A1 </marks>: Since we need the number of full years, it will take $4$ additional full years for the fund to grow back to at least the amount it held at the end of the initial $5$ years.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1325948,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "586192fa-fb3e-42cd-b826-e5d39dc4fc5f",
+    "specification": "A monthly rate of interest is $i>0$. All deposits, unless stated otherwise, are made at the end of each month, and compounding is monthly.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1063867,
+        "content": "An investor places a lump sum $P$ at the start of month 1. Find the value after $n$ months.",
+        "markscheme": "- Recognize geometric growth with factor $(1+i)$ applied $n$ times to a single principal <marks>M1</marks>\n\n- State $V_A(n)=P(1+i)^n$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1063868,
+        "content": "Another investor pays a fixed amount $M$ at the end of each month for $n$ months at the same rate $i$. Using the geometric-series sum, write the future value after $n$ months in closed form.",
+        "markscheme": "- Identify the term values as $M(1+i)^{n-1},\\,M(1+i)^{n-2},\\,\\dots,\\,M$ <marks>M1</marks>\n\n- Recognize a geometric series of $n$ terms with ratio $(1+i)$ <marks>M1</marks>\n\n- Write $V_B(n)=M\\frac{(1+i)^n-1}{i}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1063869,
+        "content": "Suppose the same total principal $P$ is contributed over the $n$ months by splitting it equally: $M=\\dfrac{P}{n}$ paid at the end of each month. Prove that for all integers $n\\ge 2$, the lump-sum strategy in Part 1 yields a strictly larger future value than this split-payment strategy in Part 2 (You may use Bernoulli’s inequality: for $x>0$ and integer $n\\ge 2$, $(1+x)^n>1+nx$.)",
+        "markscheme": "- Write the two values: $V_A=P(1+i)^n$ and $V_B=\\dfrac{P}{n}\\dfrac{(1+i)^n-1}{i}$ <marks>M1</marks>\n\n- Show $V_A>V_B$ is equivalent to $ni(1+i)^n>(1+i)^n-1$ or $(ni-1)(1+i)^n + 1 > 0$ <marks>M1</marks>\n\n- Use Bernoulli's inequality, binomial expansion, or calculus to prove the inequality holds for $i>0, n\\ge 2$ <marks>M1</marks>\n\n- Conclude $V_A>V_B$ for all $i>0$ and integers $n\\ge 2$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1063870,
+        "content": "A target multiplier $k>1$ is set so that the lump sum in Part 1 must reach at least $kP$. Find the least integer $n$ satisfying the requirement, expressing your answer using logarithms (no numerical evaluation needed).",
+        "markscheme": "- Set $P(1+i)^n\\ge kP \\Rightarrow (1+i)^n\\ge k$ <marks>M1</marks>\n\n- Take logarithms: $n\\log(1+i)\\ge \\log k$ <marks>M1</marks>\n\n- State least integer $n=\\left\\lceil \\dfrac{\\log k}{\\log(1+i)}\\right\\rceil$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455218,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "61244397-c926-4b84-aabb-6b37ce520c4a",
+    "specification": "Emma is interested in growing her savings and decides to invest $5,000 in an account that earns 6% interest per year, compounded quarterly.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067830,
+        "content": "Calculate the value of Emma's investment after 8 years. Give your answer to the nearest dollar.",
+        "markscheme": "- State the compound interest formula:\n  $$A = P \\left(1 + \\frac{r}{n}\\right)^{nt}$$ <marks>M1</marks>\n\n- Substitute the given values ($P = 5000, r = 0.06, n = 4, t = 8$):\n  $$A = 5000 \\left(1 + \\frac{0.06}{4}\\right)^{4 \\times 8}$$ <marks>M1</marks>\n\n- Simplify the expression:\n  $$A = 5000(1.015)^{32}$$\n  $$A \\approx 5000 \\times 1.61032$$\n\n- Calculate final answer to the nearest dollar:\n  $$A = 8052$$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067831,
+        "content": "After 8 years, Emma decides to keep her investment in the account for another 5 years. However, the interest rate changes to 7% per year, compounded quarterly. Calculate the new value of her investment after the additional 5 years. Give your answer to the nearest dollar.",
+        "markscheme": "- State the formula with new parameters ($r = 0.07, n = 4, t = 5$):\n  $$A = P \\left(1 + \\frac{0.07}{4}\\right)^{4 \\times 5}$$ <marks>M1</marks>\n\n- Substitute the principal from part (a) (using exact value $8051.62\\dots$ or rounded $8052$):\n  $$A = 8051.62\\dots \\times \\left(1.0175\\right)^{20}$$ <marks>M1</marks>\n\n- Simplify the expression:\n  $$A \\approx 8051.62\\dots \\times 1.41478$$\n\n- Calculate final answer:\n  $11391$ (Accept $11392$ from use of rounded answer in part (a)) <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456678,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7c3d430e-42c3-4c9c-8d94-880a59365db6",
+    "specification": "A piece of equipment is leased with buyout price $B$ due after $n$ years. You save into a sinking fund at rate $r>0$ annually with contribution $S$ at each year-end.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084094,
+        "content": "Show that to exactly meet $B$ at year $n$, $S$ must satisfy $S=\\frac{Br}{(1+r)^n-1}$.",
+        "markscheme": "- State the future value of the sinking fund: $S\\frac{(1+r)^n-1}{r}$ <marks>M1</marks>\n- Set the expression equal to the buyout price $B$: $S\\frac{(1+r)^n-1}{r} = B$ <marks>M1</marks>\n- Solve for $S$: $S = \\frac{Br}{(1+r)^n-1}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "geometric_series",
+              "label": "Geometric Series Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze future value of contributions",
+                  "content": "To find the total value of the sinking fund, we calculate the future value of each individual contribution at year $n$. Since contributions $S$ are made at the end of each year:\n\n- The last contribution at year $n$ earns no interest. Value: $S$\n- The contribution at year $n-1$ earns interest for 1 year. Value: $S(1+r)$\n- The contribution at year $n-2$ earns interest for 2 years. Value: $S(1+r)^2$\n- ...\n- The first contribution at year 1 earns interest for $n-1$ years. Value: $S(1+r)^{n-1}$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Formulate the geometric series",
+                  "content": "The total value of the fund is the sum of these accumulated contributions. We can write this sum as:\n\n$$ \\text{Total Value} = S + S(1+r) + S(1+r)^2 + \\dots + S(1+r)^{n-1} $$\n\nThis expression represents a geometric series with $n$ terms."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify series parameters",
+                  "content": "Comparing our series to the standard geometric series form, we identify the key parameters needed for the sum formula:\n- The first term is $$u_1 = S$$\n- The common ratio is $1+r$\n- The number of terms is $n$\n\nThis relates to **Topic 1.3: Geometric sequences and series**.",
+                  "highlights": [
+                    {
+                      "text": "$$$u_{n}=u_{1}r^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Sequences and Series"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply geometric sum formula",
+                  "content": "We use the sum of a geometric sequence formula from the data booklet:\n\n$$S_{n}=\\frac{u_{1}(r_{ratio}^{n}-1)}{r_{ratio}-1}$$\n\nSubstituted our values ($u_1 = S$ and common ratio $r_{ratio} = 1+r$):\n\n$$ \\text{Total Value} = \\frac{S((1+r)^n - 1)}{(1+r) - 1} $$\n\nSimplifying the denominator:\n\n$$ \\text{Total Value} = S\\frac{(1+r)^n - 1}{r} $$",
+                  "highlights": [
+                    {
+                      "text": "$$$S_{n}=\\frac{u_{1}(r^{n}-1)}{r-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Sequences and Series"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for S",
+                  "content": "The question states the fund must exactly meet the buyout price $B$ at year $n$. We equate the total value to $B$ and solve for $S$:\n\n$$ B = S\\frac{(1+r)^n - 1}{r} $$\n\nMultiply both sides by $r$:\n\n$$ Br = S((1+r)^n - 1) $$\n\nDivide by $((1+r)^n - 1)$:\n\n$$ S = \\frac{Br}{(1+r)^n - 1} $$",
+                  "highlights": [
+                    {
+                      "text": "buyout price $B$ due after $n$ years",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:43:34.535Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1084095,
+        "content": "Prove $S<\\frac{B}{n}$ for all $r>0$, $n\\ge 2$ by using $(1+r)^n>1+nr$.",
+        "markscheme": "- State the expression for $S$ derived in Part 1: $S=\\frac{Br}{(1+r)^n-1}$ <marks>M1</marks>\n- Show that the denominator satisfies $(1+r)^n - 1 > (1+nr) - 1 = nr$ using Bernoulli's inequality <marks>M1</marks>\n- Conclude that $S < \\frac{Br}{nr} = \\frac{B}{n}$ since the denominator is greater than $nr$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084096,
+        "content": "If $S$ is fixed but $n$ can vary, show that $n$ is strictly increasing in $B$. Use logarithms to justify.",
+        "markscheme": "- Rearrange the equation from Part 1 to isolate the power term: $(1+r)^n = 1+\\frac{rB}{S}$ <marks>M1</marks>\n- Solve for $n$ using logarithms: $n = \\frac{\\ln\\left(1+\\frac{rB}{S}\\right)}{\\ln(1+r)}$ <marks>M1</marks>\n- State that $n$ increases as $B$ increases because the logarithmic function is strictly increasing and $r, S > 0$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466928,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "86523c9d-904f-4707-b262-57049c788bed",
+    "specification": "Sofia purchases an electric vehicle for $30,000. The car's value depreciates by 15% per year.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083397,
+        "content": "Calculate the value of the car after 7 years. Give your answer to the nearest dollar.",
+        "markscheme": "To find the value of the car after 7 years with an annual depreciation rate of 15%, use the formula:\n$$\\text{Value after }t\\text{ years}=\\text{Initial Value}\\times(1-\\text{Depreciation Rate})^t$$\n\n- State the depreciation formula: $V = P(1-r)^t$ <marks>M1</marks>\n\n- Substitute the values: $30\\,000(1-0.15)^7$ <marks>A1</marks>\n\n- Calculate the exact value: $30\\,000(0.85)^7 \\approx 9617.31$ <marks>A1</marks>\n\n- State the final answer to the nearest dollar: $9617$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1083398,
+        "content": "After 7 years, Sofia plans to sell the car and use the proceeds toward a new vehicle. She sells her car for $10,000 and buys a new one for the same price. She plans to keep the new vehicle for 10 years. She wants the value of the new vehicle at the end of this period to be equal to the difference between the selling price of her first car and its value calculated in part (a).\n\nCalculate the required annual depreciation rate. Give your answer as a percentage to the nearest integer.",
+        "markscheme": "- Calculate the difference (gain on sale): $10\\,000 - 9617 = 383$ <marks>A1</marks>\n\n- Substitute into the depreciation formula with $t=10$: $383 = 10\\,000(1-r)^{10}$ <marks>M1</marks>\n\n- Rearrange to solve for $r$: $r = 1 - \\left(\\frac{383}{10\\,000}\\right)^{\\frac{1}{10}}$ <marks>M1</marks>\n  $r = 1 - (0.0383)^{0.1}$\n  $r \\approx 1 - 0.7216$\n  $r \\approx 0.2784$\n\n- State the final answer rounded to the nearest integer: $28\\%$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award marks for correct method even if the intermediate value from part (a) was slightly different, provided the logic is correct (method mark).</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466266,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "89f69c6d-c861-4229-9555-a530710237b8",
+    "specification": "Sarah invests \\$1500 at a rate of $r\\%$ per year compound interest.\n\nAt the end of $5$ years the value of her investment is \\$1750.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1083289,
+        "content": "Calculate the value of $r$, correct to $2$ decimal places.",
+        "markscheme": "- **Substitute** into the compound interest formula: $1750 = 1500 \\left(1 + \\frac{r}{100}\\right)^5$ <marks>M1</marks>\n- **Attempt to isolate** $r$: $\\left(\\frac{7}{6}\\right)^{\\frac{1}{5}} = 1 + \\frac{r}{100}$ <marks>M1</marks>\n- **Calculate** the value of $r$: $r = 3.13$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466163,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "936766ca-1e27-4cc2-b639-acfe52bc4cc1",
+    "specification": "Aisha's salary increases exponentially at a rate of $5.5\\%$ each year.\nDuring $2020$ her salary was \\$75\\,000.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084735,
+        "content": "During $2025$, how much more does she earn than during $2020$?",
+        "markscheme": "- Let $S_0$ be the salary in the initial year ($2020$), $r$ be the annual growth rate, and $n$ be the number of years. From the problem, $S_0 = 75\\,000$, $r = 0.055$, and $n = 2025 - 2020 = 5$ years.\n- Substitute the correct values into the compound interest formula: $S_5 = 75\\,000(1 + 0.055)^5$ <marks>M1</marks>\n- Calculate the salary in $2025$: $S_5 = 98\\,022$ <marks>A1</marks>\n- Subtract the initial salary from the $2025$ salary: $98\\,022 - 75\\,000$ <marks>M1</marks>\n- State the final answer: \\$23\\,022 <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467426,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c94f3a1e-63a1-4e2f-9fac-9da99d707e4b",
+    "specification": "Lena invests \\$800 at a rate of $3\\%$ per year compound interest.\n\nOmar invests \\$800 at a rate of $3.2\\%$ per year simple interest.\n\nCalculate the difference between these two investments after $20$ years.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999564,
+        "content": "Give your answer in dollars correct to the nearest cent.",
+        "markscheme": "<marks> M1 </marks>: We use the formula $A = P(1 + r)^n$.\n\nSubstituting the values: $P = 800$, $r = 0.03$, $n = 20$.\n\n$A_{Lena} = 800(1 + 0.03)^{20}$\n\n$A_{Lena} = 800(1.03)^{20}$\n\n$A_{Lena} = 800 \\times 1.80611...$\n\n<marks> A1 </marks>: $A_{Lena} = 1444.89...$\n\n<marks> M1 </marks>: \nWe use the formula $A = P(1 + rt)$.\n\nSubstituting the values: $P = 800$, $r = 0.032$, $t = 20$.\n\n$A_{Omar} = 800(1 + 0.032 \\times 20)$\n\n$A_{Omar} = 800(1 + 0.64)$\n\n$A_{Omar} = 800 \\times 1.64$\n\n<marks> A1 </marks>: $A_{Omar} = 1312$\n\n<marks> M1 </marks>: Difference $= A_{Lena} - A_{Omar}$\n\nDifference $= 1444.89... - 1312$\n\n<marks> A1 </marks>: Difference $= 132.89...$\n\nTherefore, the difference between the two investments after 20 years is approximately \\$132.89, correct to the nearest cent.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1325944,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9b92f605-a509-41a2-bf65-df31a9acf7b7",
+    "specification": "An investment account grows according to the model\n$$A_n = A_0(1+i)^n$$\nwhere $A_0>0$ is the initial deposit, $i>0$ is the annual interest rate, and $n$ is the number of years.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1072528,
+        "content": "By expanding $(1+i)^n$ using the Binomial Theorem up to the quadratic term, show that for small $i$,\n$$A_n \\approx A_0\\left(1+ni+\\tfrac{n(n-1)}{2}i^2\\right).$$\nExplain briefly why this approximation is valid only when $i$ is small.",
+        "markscheme": "- State Binomial Theorem: $(1+i)^n=1+\\binom{n}{1}i+\\binom{n}{2}i^2+\\dots$ <marks>M1</marks>\n- Multiply by $A_0$: $A_n=A_0\\left(1+ni+\\tfrac{n(n-1)}{2}i^2+\\dots\\right)$ <marks>M1</marks>\n- Approximate by truncating after quadratic term <marks>M1</marks>\n- Justify: higher powers of $i$ are negligible when $i\\ll 1$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072529,
+        "content": "A bank offers an annual compound rate $i$. Alternatively, continuous compounding at rate $k$ gives\n$$A(t)=A_0e^{kt}.$$\nShow that for $n > 0$,\n$$(1+i)^n < e^{in}.$$\nHence show that continuous compounding at rate $i$ yields a greater return than annual compounding at rate $i$.",
+        "markscheme": "- Recall inequality $1+x < e^x$ for all $x > 0$ <marks>M1</marks>\n- Apply with $x=i$: $(1+i)^n < (e^i)^n = e^{in}$ <marks>M1</marks>\n- Compare with continuous model $A(t) = A_0 e^{kt}$ where $k=i$ <marks>M1</marks>\n- Conclude that since $(1+i)^n < e^{in}$, the continuous model yields a greater return <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072530,
+        "content": "Depreciation of an asset is modeled by $V_n=V_0q^n$, with $0<q<1$. A company requires that after $N$ years, the value remains at least $10^{-m}V_0$.\n\nDetermine the largest possible integer $N$ in terms of logarithms, and discuss how $N$ depends on both $q$ and $m$.",
+        "markscheme": "- State requirement: $V_N \\ge 10^{-m}V_0$ <marks>M1</marks>\n- Substitute: $V_0q^N \\ge 10^{-m}V_0 \\Rightarrow q^N \\ge 10^{-m}$ <marks>M1</marks>\n- Take logs: $N\\log q \\ge -m\\log 10$ <marks>M1</marks>\n- Since $\\log q < 0$, inequality reverses: $N \\le \\frac{-m\\log 10}{\\log q}$ <marks>M1</marks>\n- Conclude $N$ is the greatest integer less than or equal to that bound; discuss: larger $m$ lengthens lifespan, larger $q$ (closer to 1) lengthens lifespan <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458498,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a03b501f-104d-4ad8-b752-07d88e90744c",
+    "specification": "Mei invests $1,500 in a fund that offers an annual interest rate of 6%, compounded annually.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069278,
+        "content": "Calculate how many years it will take for Mei's investment to double.",
+        "markscheme": "For the investment to double, the future value $A$ must be twice the initial investment $P$: $A = 2P = 3,000$.\n\n- State the condition for doubling using the compound interest formula: $3,000 = 1,500(1.06)^t$ or $2 = (1.06)^t$ <marks>M1</marks>\n\n- Attempt to solve for $t$ using logarithms: $\\ln(2) = t \\ln(1.06)$ <marks>M1</marks>\n\n- Calculate the value of $t$: $t = \\frac{\\ln(2)}{\\ln(1.06)} \\approx 11.90$\n\n- State the final answer as a whole year: 12 years <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069279,
+        "content": "If Mei's goal changes to tripling her investment instead of doubling, calculate how long it would take at the same interest rate.",
+        "markscheme": "To find the time required for the investment to triple, set $A = 3P = 4,500$.\n\n- State the condition for tripling using the compound interest formula: $4,500 = 1,500(1.06)^t$ or $3 = (1.06)^t$ <marks>M1</marks>\n\n- Attempt to solve for $t$ using logarithms: $\\ln(3) = t \\ln(1.06)$ <marks>M1</marks>\n\n- Calculate the value of $t$ using exact values: $t = \\frac{\\ln(3)}{\\ln(1.06)} \\approx 18.85$\n\n- State the final answer as a whole year: 19 years <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457236,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a21ff90c-7421-428a-a5f0-9af0d74cc53d",
+    "specification": "Jamal invests \\$200 at a rate of $r\\%$ per year compound interest.\nAfter $2$ years the value of his investment is \\$208.08.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083403,
+        "content": "Show that $r^2 + 200r - 404 = 0$.",
+        "markscheme": "- Substitute into the compound interest formula: $208.08 = 200 \\left(1 + \\frac{r}{100}\\right)^2$ <marks>M1</marks>\n\n- Expand the expression $\\left(1 + \\frac{r}{100}\\right)^2$: $1.0404 = 1 + \\frac{2r}{100} + \\frac{r^2}{10000}$ <marks>M1</marks>\n\n- Simplify and multiply by $10000$: $404 = 200r + r^2$ <marks>A1</marks>\n\n- Rearrange to obtain the final equation: $r^2 + 200r - 404 = 0$ <marks>AG</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466270,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a275dc9b-deda-451f-9e4a-0262ddc936bd",
+    "specification": "A bond price grows with annual compound rate $r>0$. Coupons are ignored for this model.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073143,
+        "content": "Show that doubling time $T$ satisfies $(1+r)^T=2$. Express $T$ using logarithms.",
+        "markscheme": "- State the doubling condition: $P(1+r)^T = 2P \\Rightarrow (1+r)^T = 2$ <marks>M1</marks>\n- Attempt to solve for $T$ using logarithms: $T \\ln(1+r) = \\ln 2$ <marks>M1</marks>\n- State the final expression for $T$: $T = \\dfrac{\\ln 2}{\\ln(1+r)}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073144,
+        "content": "Prove that if $0<r<s$ then $T(r)>T(s)$.",
+        "markscheme": "- State that $\\ln(1+r)$ is an increasing function for $r > 0$, so the denominator increases as $r$ increases <marks>M1</marks>\n- Conclude that since the numerator is constant, $T$ decreases as the rate increases, so $T(r) > T(s)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073145,
+        "content": "Using Bernoulli’s inequality $(1+x)^n \\ge 1+nx$ for $x > -1$, show that $T < \\dfrac{1}{r}$ for $0 < r < 1$.",
+        "markscheme": "- Apply Bernoulli’s inequality with $n = \\frac{1}{r}$: $(1+r)^{1/r} > 1 + r\\left(\\frac{1}{r}\\right) = 2$ <marks>M1</marks>\n- Take logarithms: $\\frac{1}{r}\\ln(1+r) > \\ln 2 \\Rightarrow \\frac{\\ln(1+r)}{\\ln 2} > r \\Rightarrow \\frac{1}{T} > r$ <marks>M1</marks>\n- State the result: $T < \\dfrac{1}{r}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458846,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a297040b-ac6e-4855-99a9-c70c36420dd8",
+    "specification": "John is saving for a vacation and deposits $1000 in a savings account that earns an annual interest rate of 3%, compounded monthly.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069885,
+        "content": "Calculate the amount in John's account after 5 years. Give your answer to the nearest cent.",
+        "markscheme": "- State the formula for future value with monthly compounding:\n$$ A = P \\left(1 + \\frac{r}{n}\\right)^{nt} $$\n<marks>M1</marks>\n\n- Substitute the values $P=1000$, $r=0.03$, $n=12$, $t=5$:\n$$ A = 1000 \\left(1 + \\frac{0.03}{12}\\right)^{12 \\times 5} $$\n<marks>M1</marks>\n\n- Calculate the power term (using 5 decimal places for precision):\n$$ A = 1000(1.0025)^{60} \\approx 1000(1.16162) $$\n<marks>A1</marks>\n\n- Calculate the final amount to the nearest cent:\n$$ A \\approx 1161.62 $$\n<marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069886,
+        "content": "After 5 years, John wants to reach a total of $1200 in his account. If he continues with the same interest rate and monthly compounding, calculate how many additional months he will need to reach his goal.",
+        "markscheme": "- Set up the equation with the target amount of 1200:\n$$ 1200 = 1161.62(1.0025)^t $$\n<marks>M1</marks>\n\n- Rearrange and solve for $t$ using logarithms:\n$$ \\begin{aligned} (1.0025)^t &= \\frac{1200}{1161.62} \\\\ t \\ln(1.0025) &= \\ln\\left(\\frac{1200}{1161.62}\\right) \\\\ t &\\approx 13.02 \\end{aligned} $$\n<marks>M1</marks>\n\n- State the final answer rounded up to the nearest whole month:\n14 months\n<marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457456,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a5c3a515-27c1-4c29-99b9-cfde6170486d",
+    "specification": "The value of a collectible card decreased exponentially by $5\\%$ each year for the $4$ years from $2021$ to $2025$.\n\nIn $2025$ the value of the card was \\$405.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083326,
+        "content": "Find the value of the card in $2021$.",
+        "markscheme": "  - Let $V_0$ be the initial value in 2021, $r$ be the annual decrease rate ($5\\% = 0.05$), and $n$ be the number of years ($2025 - 2021 = 4$).\n\n  - State the formula for exponential decrease: $V_n = V_0(1 - r)^n$ <marks>M1</marks>\n\n  - Substitute the given values into the formula: $405 = V_0(1 - 0.05)^4$ <marks>M1</marks>\n\n  - Rearrange to solve for $V_0$: $V_0 = \\frac{405}{(0.95)^4}$\n\n  - Calculate the exact value: $V_0 = 497.233...$\n\n  - The value of the card in 2021 was approximately \\$497.23 <marks>A1</marks>\n\n  3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466200,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ac36a48e-2883-4140-9d74-b80e70a19348",
+    "specification": "A machine is purchased for a cost of $C$ and depreciates each year by a fixed rate $d$ (so value multiplies by $(1-d)$ each year), with $0<d<1$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1098085,
+        "content": "Show that the value after $n$ full years is $V_n=C(1-d)^n$.",
+        "markscheme": "- Recognize geometric decay with ratio $(1-d)$ <marks>M1</marks>\n- State the formula: $V_n=C(1-d)^n$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098086,
+        "content": "The resale threshold is $\\alpha C$ with $0<\\alpha<1$. Find the least $n$ such that $V_n\\le \\alpha C$.",
+        "markscheme": "- Set up the inequality: $(1-d)^n \\le \\alpha$ <marks>M1</marks>\n- Take natural logarithms: $n \\ln(1-d) \\le \\ln \\alpha$\n- Since $0 < 1-d < 1$, $\\ln(1-d)$ is negative, so dividing reverses the inequality: $n \\ge \\frac{\\ln \\alpha}{\\ln(1-d)}$ <marks>M1</marks>\n- State the minimum integer $n$: $n_{\\min} = \\left\\lceil \\dfrac{\\ln \\alpha}{\\ln(1-d)} \\right\\rceil$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098087,
+        "content": "Show that doubling the time to reach the resale threshold occurs when replacing $d$ by $1-\\sqrt{1-d}$ (i.e., two-year block depreciation). Justify via exponent laws.",
+        "markscheme": "- Identify the new yearly decay factor: $1 - d' = 1 - (1 - \\sqrt{1-d}) = \\sqrt{1-d}$ <marks>M1</marks>\n- Calculate the two-year decay factor for the new rate: $(\\sqrt{1-d})^2 = 1-d$ <marks>M1</marks>\n- Observe that the new rate takes two years to achieve the same depreciation as one year of the original rate ($1-d$) <marks>R1</marks>\n- Conclude that the time to reach the threshold doubles <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1479182,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ccd709fb-68bd-4aef-8752-c10f39ce4f95",
+    "specification": "The value of an antique increases exponentially at a rate of $y\\%$ every 10 years.\nIn 1950 the value was \\$800.\nIn 2010 the value was \\$2000.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084542,
+        "content": "Calculate the value of $y$, correct to 1 decimal place.",
+        "markscheme": "- Calculate the time difference: $2010 - 1950 = 60$ years\n- Find the number of 10-year periods: $n = \\frac{60}{10} = 6$ <marks>A1</marks>\n- Set up the equation: $2000 = 800(1 + r)^6$ OR $2000 = 800(1 + \\frac{y}{100})^6$ <marks>M1</marks>\n- Attempt to solve for $r$: $(1 + r)^6 = 2.5 \\Rightarrow 1 + r = (2.5)^{\\frac{1}{6}}$\n- Calculate the value: $1 + r \\approx 1.16499... \\Rightarrow r \\approx 0.16499...$\n- Convert to percentage: $y = 100 \\times 0.16499... \\approx 16.499...$\n- State the final answer: $y = 16.5$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467294,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d123ba17-dcdd-480a-b94b-518229423db7",
+    "specification": "A start-up's subscriber base follows $N_t = N_0(1+g)^t$ annually for $t \\ge 0$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1073104,
+        "content": "If $g = 15\\%$, find $t$ when the base triples.",
+        "markscheme": "- Set up the equation: $(1.15)^t = 3 \\Rightarrow t = \\dfrac{\\log 3}{\\log 1.15}$ <marks>M1</marks>\n- State the value: $t \\approx 7.86$ years <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073105,
+        "content": "If a competitor halves each year ($g = -0.5$), compute the time $h$ to drop to $5\\%$ of original.",
+        "markscheme": "- Set up the equation: $(0.5)^h = 0.05$ <marks>M1</marks>\n- Solve for $h$ using logarithms: $h = \\dfrac{\\log 0.05}{\\log 0.5}$ <marks>M1</marks>\n- State the value: $h \\approx 4.32$ years <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "logarithms",
+              "label": "Logarithmic Solution",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "We are given that the competitor's base halves each year, meaning the growth rate is $g = -0.5$. We need to find the time $h$ when the number of subscribers $N_t$ drops to $5\\%$ of the original value $N_0$.\n\nSubstituting these values into the given formula $N_t = N_0(1+g)^t$:\n$$0.05 N_0 = N_0(1 - 0.5)^h$$\n\nDividing both sides by $N_0$ simplifies this to:\n$$0.05 = (0.5)^h$$",
+                  "highlights": [
+                    {
+                      "text": "competitor halves each year ($g = -0.5$)",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "drop to $5\\%$ of original",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply logarithms",
+                  "content": "To solve for the exponent $h$, we take the logarithm of both sides. You can use either the common logarithm ($\\log$) or natural logarithm ($\\ln$).\n\n$$\\log(0.05) = \\log((0.5)^h)$$\n\nUsing the power rule for logarithms, $\\log(a^n) = n \\log a$, we can bring the exponent down to solve for $h$:\n$$\\begin{aligned} \\log(0.05) &= h \\log(0.5) \\\\ h &= \\frac{\\log(0.05)}{\\log(0.5)} \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the value",
+                  "content": "Now, compute the value using your calculator.\n\n$$h = \\frac{\\log(0.05)}{\\log(0.5)} \\approx 4.3219...$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log(0.05)/log(0.5)",
+                        "instructions": "Enter the fraction log(0.05) divided by log(0.5)."
+                      },
+                      "ti84": {
+                        "expression": "log(0.05)/log(0.5)",
+                        "instructions": "Press LOG, enter 0.05, close parenthesis. Press divide. Press LOG, enter 0.5, close parenthesis. Press ENTER."
+                      },
+                      "desmos": {
+                        "expression": "\\frac{\\log(0.05)}{\\log(0.5)}",
+                        "instructions": "Type log(0.05)/log(0.5) into the input bar."
+                      },
+                      "description": "Calculate the ratio of the logarithms"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final answer",
+                  "content": "The question asks for the time $h$. Rounding to 3 significant figures:\n\n$$h \\approx 4.32 \\text{ years}$$"
+                }
+              ]
+            },
+            {
+              "id": "graphical",
+              "label": "Graphical Method",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "First, we substitute the given values into the growth formula $N_t = N_0(1+g)^t$.\n\nThe competitor halves each year, so the growth rate is $g = -0.5$. We want to find the time $h$ when the subscriber base drops to $5\\%$ of the original value, meaning $N_h = 0.05 N_0$.\n\n$$N_0(1 - 0.5)^h = 0.05 N_0$$\n\nDividing both sides by $N_0$, we get:\n\n$$(0.5)^h = 0.05$$",
+                  "highlights": [
+                    {
+                      "text": "halves each year",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "drop to 5%",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Define functions to graph",
+                  "content": "To solve this equation graphically, we will plot the left-hand side and the right-hand side as two separate functions of $x$ (representing time $h$).\n\n- **Function 1:** $Y_1 = (0.5)^x$\n- **Function 2:** $Y_2 = 0.05$\n\nWe are looking for the $x$-coordinate where these two graphs intersect."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find intersection using calculator",
+                  "content": "Use your graphing calculator to plot both functions and find their intersection point.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Go to Graph menu.\n2. Enter y1 = 0.5^x and y2 = 0.05.\n3. Set View Window to x: [0, 10] and y: [0, 1].\n4. Draw the graph.\n5. Select G-SOLV (F5) > ISCT (F5) to find the intersection."
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [Y=].\n2. Enter Y1 = 0.5^X.\n3. Enter Y2 = 0.05.\n4. Press [WINDOW] and set Xmin=0, Xmax=10, Ymin=0, Ymax=1 to see the intersection clearly.\n5. Press [GRAPH].\n6. Press [2nd] [TRACE] (CALC) and select 5: intersect.\n7. Press [ENTER] for 'First curve?', 'Second curve?', and 'Guess?'."
+                      },
+                      "desmos": {
+                        "instructions": "1. Type y = 0.5^x in the first line.\n2. Type y = 0.05 in the second line.\n3. Click on the point where the two lines cross to reveal the coordinates."
+                      },
+                      "description": "Finding the intersection of Y1 = 0.5^x and Y2 = 0.05"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the solution",
+                  "content": "The calculator shows the intersection point at approximately $(4.32, 0.05)$.\n\nThe $x$-coordinate represents the time $h$. Therefore:\n\n$$h \\approx 4.32$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log(0.05)/log(0.5)",
+                        "instructions": "Calculate log(0.05)/log(0.5) to verify the intersection value."
+                      },
+                      "ti84": {
+                        "expression": "log(0.05)/log(0.5)",
+                        "instructions": "Calculate log(0.05)/log(0.5) to verify the intersection value."
+                      },
+                      "desmos": {
+                        "expression": "\\frac{\\ln(0.05)}{\\ln(0.5)}",
+                        "instructions": "Calculate \\frac{\\ln(0.05)}{\\ln(0.5)} to verify."
+                      },
+                      "description": "Calculate exact value to verify graph reading"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Final answer",
+                  "content": "The time required to drop to $5\\%$ of the original subscriber base is approximately **4.32 years**."
+                }
+              ]
+            },
+            {
+              "id": "solver",
+              "label": "Numerical Solver",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "First, we identify the parameters given in the question. The competitor's base **halves each year**, which means the growth rate is $g = -0.5$. We are looking for the time $h$ when the base drops to $5\\%$ of the original value ($0.05 N_0$).\n\nSubstitute these into the given formula $$N_t = N_0(1+g)^t$$:\n\n$$0.05 N_0 = N_0(1 - 0.5)^h$$\n\nDivide both sides by $N_0$ to simplify:\n\n$$0.05 = (0.5)^h$$\n\nTo use the **Numerical Solver** on your GDC, rearrange the equation so that one side is zero:\n\n$$(0.5)^h - 0.05 = 0$$",
+                  "highlights": [
+                    {
+                      "text": "halves each year",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "drop to 5%",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Use Numerical Solver",
+                  "content": "Enter the equation into the numerical solver of your calculator to find the root.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(0.5)^x - 0.05 = 0",
+                        "instructions": "1. Go to Equation/Solver mode\n2. Select Solver (F3)\n3. Enter Eq: (0.5)^x - 0.05 = 0\n4. Press SOLVE"
+                      },
+                      "ti84": {
+                        "expression": "(0.5)^X - 0.05 = 0",
+                        "instructions": "1. Press [MATH] > [C] (Numeric Solver)\n2. Enter E1: (0.5)^X - 0.05\n3. Enter E2: 0\n4. Press [OK] or [GRAPH]\n5. Press [ALPHA] [ENTER] (SOLVE)"
+                      },
+                      "desmos": {
+                        "expression": "(0.5)^x - 0.05 = 0",
+                        "instructions": "1. Type (0.5)^x - 0.05 = 0\n2. Click the vertical line on the graph to see the x-intercept value"
+                      },
+                      "description": "Solve (0.5)^x - 0.05 = 0 for x"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the final answer",
+                  "content": "The calculator provides the solution for $h$:\n\n$$h \\approx 4.32192...$$\n\nRounding to 3 significant figures as per IB standards:\n\n$$h \\approx 4.32 \\text{ years}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:47:44.492Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073106,
+        "content": "Prove $\\log_a(x^n) = n\\log_a x$ for $x > 0$, $a > 0$, $a \\neq 1$, from $a^{\\log_a x} = x$ using exponent laws.",
+        "markscheme": "- Start with the identity: $x = a^{\\log_a x}$\n- Raise both sides to the power of $n$: $x^n = (a^{\\log_a x})^n$ <marks>M1</marks>\n- Apply power of a power law $(b^m)^n = b^{mn}$: $x^n = a^{n\\log_a x}$ <marks>M1</marks>\n- Apply $\\log_a$ to both sides (or use definition of log): $\\log_a(x^n) = n\\log_a x$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458829,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d41350b9-286e-4333-a519-c5e0df84cf64",
+    "specification": "At the start of July, a colony of bacteria has a population of $1500$.\n\nAfter $4$ hours, the population of the bacteria is $2100$.\n\nThe population of this colony can be calculated using the formula:\n$P = a \\cdot b^t$\n\nwhere $P$ is the population of the bacteria $t$ hours after the start of July.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999565,
+        "content": "By finding the value of $a$ and the value of $b$, calculate the population of the bacteria after $7$ hours from the start of July.\n\nGive your answer correct to the nearest integer.",
+        "markscheme": "<marks> M1 </marks>: Correctly identifying the initial population, $a$:\n       \n When $t = 0$, $P = 1500$, so $a = 1500$.\n    \n<marks> M1 </marks>: Correct substitution of the second data point ($t=4$, $P=2100$) and the value of $a$ into the formula:\n        \n$2100 = 1500 \\cdot b^4$\n    \n<marks> M1 </marks>: Correct algebraic manipulation to solve for $b$:\n        \n$\\frac{2100}{1500} = b^4$\n       \n$1.4 = b^4$\n        \n$b = (1.4)^{\\frac{1}{4}}$\n        \n$b \\approx 1.0877$\n\n<marks> M1 </marks>: Correct substitution of $a$, the calculated value of $b$, and $t=7$ into the formula to find the population after 7 hours:\n        \n$P = 1500 \\cdot (1.0877)^7$\n    \n<marks> A1 </marks>: Correct calculation of the population after $7$ hours, rounded to the nearest integer:\n        \n        \n$P = 2702.8...$\n        \nPopulation $\\approx 2703$ (nearest integer)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1325945,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e4f549e0-46db-4447-9f7c-acda5d5d6bb5",
+    "specification": "Sam is considering investing in a sustainable energy fund that promotes environmental responsibility. He has $10,000 to invest, and the fund offers an interest rate of 5% per year, compounded annually.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071553,
+        "content": "Calculate the value of Sam's investment after 6 years. Give your answer to the nearest dollar.",
+        "markscheme": "- Use correct formula $A = P(1 + r)^t$ <marks>M1</marks>\n- Correct substitution of values: $A = 10,000(1 + 0.05)^6$ <marks>A1</marks>\n- Correct exponent calculation: $A = 10,000(1.05)^6 = 10,000 \\times 1.3401$ <marks>A1</marks>\n- Correct multiplication by principal <marks>A1</marks>\n- Final answer $13,401 (rounded to nearest dollar) <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071554,
+        "content": "After the 6-year period, the fund presents Sam with an option to reinvest his total amount at a new interest rate of 6% per year, compounded annually. If Sam chooses this option, calculate the amount he will have after an additional 3 years. Give your answer to the nearest dollar.",
+        "markscheme": "- Use correct formula with new principal: $A = 13,401(1 + r)^t$ <marks>M1</marks>\n- Correct substitution of new values: $A = 13,401(1 + 0.06)^3$ <marks>A1</marks>\n- Correct calculation: $A = 13,401(1.06)^3 = 13,401 \\times 1.1910$ <marks>A1</marks>\n- Final answer $15,961 (rounded to nearest dollar) <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071555,
+        "content": "Interpret the effect of the higher interest rate on Sam's investment growth over the second period compared to the first period. Explain why compound interest has a greater impact as time progresses.",
+        "markscheme": "- State that Sam's investment grows at a faster rate (or earns more interest per year) in the second period than the first due to the higher interest rate <marks>A1</marks>\n- Explain that compound interest is calculated on the previous total amount (principal + accumulated interest), so each successive period grows faster <marks>R1</marks>\n- Conclude that compound interest has a cumulative effect, increasing more rapidly over time as it builds on an ever-growing principal <marks>R1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458081,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "eb476a70-1ac4-49fc-bcfa-3470a997d2cd",
+    "specification": "Liam buys a bicycle in a sale. He gets a discount of 30% off the original price and pays 560 Canadian dollars (CAD).\n\nTo buy the bicycle, Liam takes a loan of 560 CAD for 6 months at a nominal annual interest rate of 75%, **compounded monthly**. Liam believes that the total amount he will pay will be less than the original price of the bicycle.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1081846,
+        "content": "Calculate the original price of the bicycle.",
+        "markscheme": "- Attempt to find the original price: $\\frac{560}{70} \\times 100$ (or equivalent) <marks>M1</marks>\n\n- Calculate the price: $800\\text{ (CAD)}$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>M1</marks> for dividing 560 by 0.7 or equivalent.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_equation",
+              "label": "Algebraic Equation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the variable",
+                  "content": "Let $x$ be the original price of the bicycle in CAD.\n\nThe problem states that Liam gets a **30% discount**. This means he pays for the remaining percentage of the original price:\n\n$$100\\% - 30\\% = 70\\%$$",
+                  "highlights": [
+                    {
+                      "text": "discount of 30%",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Set up the equation",
+                  "content": "We know that 70% of the original price $x$ is equal to the amount Liam pays (560 CAD). We can write this as an algebraic equation:\n\n$$0.70x = 560$$",
+                  "highlights": [
+                    {
+                      "text": "pays 560 Canadian dollars",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for x",
+                  "content": "To find the original price $x$, divide both sides of the equation by 0.70:\n\n$$x = \\frac{560}{0.70}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "560/0.70",
+                        "instructions": "Type 560 / 0.70 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "560/0.70",
+                        "instructions": "Type 560 / 0.70 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "560/0.70",
+                        "instructions": "Type 560 / 0.70 in an input line"
+                      },
+                      "description": "Calculate the original price"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final answer",
+                  "content": "Perform the division to find the value of $x$:\n\n$$x = 800$$\n\nThe original price of the bicycle is **800 CAD**.\n\nThis matches the markscheme which awards marks for dividing 560 by 0.7 (M1) and finding the correct value (A1)."
+                }
+              ]
+            },
+            {
+              "id": "proportional_reasoning",
+              "label": "Proportional Reasoning",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the sale percentage",
+                  "content": "First, we determine what percentage of the original price Liam actually paid. The original price represents 100%. Since he receives a discount of 30%, the sale price corresponds to:\n\n$$100\\% - 30\\% = 70\\%$$",
+                  "highlights": [
+                    {
+                      "text": "discount of 30%",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the value of 1%",
+                  "content": "We know that 70% of the price is equal to 560 CAD. Using **proportional reasoning**, we can find the value of 1% by dividing the sale price by 70.\n\n$$\\text{Value of 1\\%} = \\frac{560}{70} = 8 \\text{ CAD}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "560 / 70",
+                        "instructions": "Enter 560 divided by 70"
+                      },
+                      "ti84": {
+                        "expression": "560 / 70",
+                        "instructions": "Enter 560 divided by 70"
+                      },
+                      "desmos": {
+                        "expression": "560 / 70",
+                        "instructions": "Type 560 / 70"
+                      },
+                      "description": "Calculate the value of 1%"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "pays 560 Canadian dollars",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate original price",
+                  "content": "To find the original price (which represents 100%), we multiply the value of 1% by 100.\n\n$$\\text{Original Price} = 8 \\times 100 = 800 \\text{ CAD}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "Ans * 100",
+                        "instructions": "Multiply result by 100"
+                      },
+                      "ti84": {
+                        "expression": "Ans * 100",
+                        "instructions": "Multiply the previous answer by 100"
+                      },
+                      "desmos": {
+                        "expression": "8 * 100",
+                        "instructions": "Type 8 * 100"
+                      },
+                      "description": "Calculate the total original price"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State final answer",
+                  "content": "The original price of the bicycle is 800 CAD."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-16T01:56:29.851Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1081847,
+        "content": "Calculate the difference between the original price of the bicycle and the total amount Liam will pay.",
+        "markscheme": "- Substitute into compound interest formula: $560{\\left( {1 + \\frac{75}{12 \\times 100}} \\right)^{12 \\times \\frac{1}{2}}}$ <marks>M1 A1</marks>\n\n**OR**\n\n- State TVM solver values: $\\text{N} = \\frac{1}{2}$; $I\\% = 75$; $\\text{PV} = (\\pm)560$; $\\text{P/Y} = 1$; $\\text{C/Y} = 12$ <marks>M1 A1</marks>\n\n**OR**\n\n- State TVM solver values: $\\text{N} = 6$; $I\\% = 75$; $\\text{PV} = (\\pm)560$; $\\text{P/Y} = 12$; $\\text{C/Y} = 12$ <marks>M1 A1</marks>\n\n**THEN**\n\n- Calculate total amount: $805.678 \\ldots \\text{ (CAD)}$ <marks>A1</marks>\n\n- Calculate the difference: $5.68 \\text{ (CAD)}$ ($5.67828 \\ldots \\text{ CAD}$) (more than the original price) <marks>A1</marks>\n\n4 marks total\n\n<note>Award <marks>M1</marks> for substitution into interest formula, <marks>A1</marks> for their correct substitution.</note>\n<note>For TVM solver: Award <marks>M1</marks> for all other entries correct, <marks>A1</marks> for $\\text{C/Y} = 12$ seen.</note>\n<note>Award <marks>A3</marks> for 805.678... (806) seen without working.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_formula",
+              "label": "Compound Interest Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the original price",
+                  "content": "First, determine the original price of the bicycle before the discount. Liam received a $30\\%$ discount, meaning he paid $70\\%$ (or $0.70$) of the original price.\n\nWe can set up the equation:\n$$0.70 \\times \\text{Original Price} = 560$$\n\nSolving for the original price:\n$$\\text{Original Price} = \\frac{560}{0.70} = 800 \\text{ CAD}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "560/0.7",
+                        "instructions": "Type 560 / 0.70 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "560/0.7",
+                        "instructions": "Type 560 / 0.70 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "560/0.7",
+                        "instructions": "Type 560 / 0.70"
+                      },
+                      "description": "Calculate the original price"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "discount of 30% off the original price",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "pays 560 Canadian dollars",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Set up compound interest formula",
+                  "content": "To find the total amount Liam pays back, we use the compound interest formula from **Topic 1: Number and Algebra**:\n\n$$FV = PV \\times \\left(1 + \\frac{r}{100k}\\right)^{kn}$$\n\nIdentify the values from the question:\n*   Principal ($PV$) = $560$ CAD\n*   Nominal annual interest rate ($r$) = $75\\%$\n*   Number of compounding periods per year ($k$) = $12$ (monthly)\n*   Number of years ($n$) = $\\frac{6}{12} = 0.5$ years",
+                  "highlights": [
+                    {
+                      "text": "loan of 560 CAD",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "6 months",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "annual interest rate of 75%",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "compounded monthly",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate total repayment",
+                  "content": "Substitute these values into the formula to calculate the future value ($FV$):\n\n$$\\begin{aligned} FV &= 560 \\times \\left(1 + \\frac{75}{100 \\times 12}\\right)^{12 \\times 0.5} \\\\ &= 560 \\times \\left(1 + \\frac{75}{1200}\\right)^{6} \\\\ &= 560 \\times (1.0625)^6 \\\\ &\\approx 805.678\\dots \\text{ CAD} \n\\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "560(1+75/1200)^6",
+                        "instructions": "Type 560(1 + 75/(100*12))^(12*0.5) and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "560 * (1 + 75 / 1200)^6",
+                        "instructions": "1. Enter the principal: 560\n2. Multiply by the interest factor: * (1 + 75 / (100 * 12))\n3. Raise to the power of total periods: ^ (12 * 0.5)\n4. Press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "560(1+75/1200)^6",
+                        "instructions": "Type 560(1 + 75/(100*12))^(12*0.5)"
+                      },
+                      "description": "Calculate the loan repayment amount"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the difference",
+                  "content": "Finally, calculate the difference between the original price ($800$) and the total amount Liam pays ($805.68$):\n\n$$\\begin{aligned} \\text{Difference} &= 805.678\\dots - 800 \\\\ &= 5.678\\dots \\end{aligned}$$\n\nRounding to 2 decimal places (standard for currency), the difference is **$5.68$ CAD**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "Ans - 800",
+                        "instructions": "Subtract 800 from previous answer"
+                      },
+                      "ti84": {
+                        "expression": "805.6782866 - 800",
+                        "instructions": "Subtract 800 from your previous answer: [ANS] - 800"
+                      },
+                      "desmos": {
+                        "expression": "805.6782866 - 800",
+                        "instructions": "Subtract 800 from previous result"
+                      },
+                      "description": "Find the difference"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "tvm_solver",
+              "label": "TVM Solver (GDC)",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the original price",
+                  "content": "First, we need to find the original price of the bicycle before the discount. We know the sale price is 560 CAD, which represents the price after a 30% discount.\n\nSince 30% was taken off, the sale price is 70% of the original price:\n\n$$\\begin{aligned} 0.70 \\times \\text{Original Price} &= 560 \\\\ \\text{Original Price} &= \\frac{560}{0.70} \\\\ \\text{Original Price} &= 800 \\text{ CAD} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "560/0.70",
+                        "instructions": "Calculate 560 / 0.70"
+                      },
+                      "ti84": {
+                        "expression": "560/0.70",
+                        "instructions": "Calculate 560 / 0.70"
+                      },
+                      "desmos": {
+                        "expression": "560/0.70",
+                        "instructions": "Calculate 560 / 0.70"
+                      },
+                      "description": "Calculate original price"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "discount of 30%",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "pays 560 Canadian dollars",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Set up TVM Solver",
+                  "content": "Next, we calculate the total amount Liam pays for the loan using the TVM (Time Value of Money) Solver on your GDC.\n\nSince the interest is **compounded monthly**, we set C/Y (Compounds per Year) to 12. For consistency, we also set P/Y (Payments per Year) to 12. \n\nThe loan is for 6 months, so the total number of periods ($N$) is 6.\n\nEnter the following values:\n- **N** = 6 (6 months)\n- **I%** = 75 (Annual interest rate)\n- **PV** = 560 (Present Value, amount borrowed)\n- **PMT** = 0 (No interim payments)\n- **P/Y** = 12\n- **C/Y** = 12",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Go to Financial App > Compound Interest\n2. Set:\n   N = 6\n   I% = 75\n   PV = 560\n   P/Y = 12\n   C/Y = 12\n3. Solve for FV"
+                      },
+                      "ti84": {
+                        "instructions": "1. Press APPS > 1:Finance > 1:TVM Solver\n2. Enter:\n   N = 6\n   I% = 75\n   PV = 560\n   PMT = 0\n   P/Y = 12\n   C/Y = 12\n3. Move cursor to FV and press ALPHA + ENTER (SOLVE)"
+                      },
+                      "desmos": {
+                        "expression": "560 * (1 + 0.75/12)^6",
+                        "instructions": "The TVM solver is a specific calculator feature. On Desmos, you would use the formula: 560 * (1 + 0.75/12)^6"
+                      },
+                      "description": "Calculate Future Value using TVM Solver"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "6 months",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "rate of 75%",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "compounded monthly",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate total amount paid",
+                  "content": "Solving for the Future Value (FV) gives the total amount Liam will pay back at the end of the 6 months.\n\nFrom the calculator:\n$$\\text{FV} \\approx -805.678\\ldots$$\n\nThe negative sign indicates a payment Liam must make. The magnitude is the amount paid:\n$$\\text{Total Amount} = 805.68 \\text{ CAD}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the difference",
+                  "content": "Finally, calculate the difference between the total amount paid and the original price of the bicycle.\n\n$$\\begin{aligned} \\text{Difference} &= \\text{Total Amount} - \\text{Original Price} \\\\ &= 805.678\\ldots - 800 \\\\ &= 5.678\\ldots \\end{aligned}$$\n\nRounding to 2 decimal places (standard for currency):\n$$\\text{Difference} = 5.68 \\text{ CAD}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "805.6782866 - 800",
+                        "instructions": "805.6782866 - 800"
+                      },
+                      "ti84": {
+                        "expression": "805.6782866 - 800",
+                        "instructions": "805.6782866 - 800"
+                      },
+                      "desmos": {
+                        "expression": "805.6782866 - 800",
+                        "instructions": "805.6782866 - 800"
+                      },
+                      "description": "Subtract original price from total amount"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-16T02:03:38.852Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1465082,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ed961261-60df-4883-8bd4-edce59078faf",
+    "specification": "Two friends Olivia and Jack, each set themselves a target of saving \\$20,000. They each have \\$9,000 to invest.\n\nOlivia invests her \\$9,000 in an account that offers an interest rate of 7% per annum compounded annually.\n\nA third friend Mia also wants to reach the \\$20,000 target. She puts her money in a safe where she does not earn any interest. Her system is to add more money to this safe each year. Each year she will add half the amount added in the previous year.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071711,
+        "content": "Find the value of Olivia’s investment after 5 years to the nearest hundred dollars.",
+        "markscheme": "**EITHER**\n\n- Substitute into compound interest formula: $9000\\times\\left(1+\\frac{7}{100}\\right)^5$ <marks>A1</marks>\n- Calculate the value: $12622.965\\ldots$ <marks>A1</marks>\n\n**OR**\n\n- Identify financial parameters:\n  $n=5$\n  $I\\%=7$\n  $PV=\\pm9000$\n  $P/Y=1$\n  $C/Y=1$ <marks>A1</marks>\n- Calculate the value: $\\pm12622.965\\ldots$ <marks>A1</marks>\n\n**THEN**\n\n- State the final answer rounded to the nearest hundred: \\$12600 <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071712,
+        "content": "Determine the number of years required for Olivia's investment to reach the target.",
+        "markscheme": "**EITHER**\n\n- Set up the equation: $9000\\left(1+\\frac{7}{100}\\right)^n=20000$ <marks>A1</marks>\n\n**OR**\n\n- Identify financial parameters:\n  $I\\%=7$\n  $PV=\\pm9000$\n  $FV=\\mp20000$\n  $P/Y=1$\n  $C/Y=1$ <marks>A1</marks>\n- $(n = 11.802\\ldots)$\n\n**THEN**\n\n- State the integer number of years: $12$ (years) <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071713,
+        "content": "Jack invests his \\$9000 in an account that offers an interest rate of $r$% per annum compounded **monthly**, where $r$ is set to two decimal places.\nFind the minimum value of $r$ needed for Jack to reach the target after $10$ years.",
+        "markscheme": "**METHOD 1**\n\n- Attempt to substitute into compound interest formula (condone absence of compounding periods): $9000\\left(1+\\frac{r}{{100 \\times 12}}\\right)^{12 \\times 10} = 20000$ <marks>M1</marks>\n- Calculate the precise rate: $8.01170\\ldots$ <marks>A1</marks>\n- State the final percentage: $r = 8.02\\%$ <marks>A1</marks>\n\n**METHOD 2**\n\n- Attempt to use a financial app in their technology with correct parameters:\n  $n = 10$\n  $PV = \\pm 9000$\n  $FV = \\mp 20000$\n  $P/Y = 1$\n  $C/Y = 12$ <marks>M1</marks>\n- Calculate the precise rate: $r = 8.01170\\ldots$ <marks>A1</marks>\n- State the final percentage: $r = 8.02\\%$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071714,
+        "content": "Show that Mia will never reach the target if her initial deposit is \\$9000.",
+        "markscheme": "- Recognise geometric series (seen anywhere) <marks>M1</marks>\n- Determine the common ratio: $r=\\frac{4500}{9000}$ (or $0.5$) <marks>A1</marks>\n\n**EITHER**\n\n- Consider sum to infinity $S_{\\infty}$ <marks>M1</marks>\n- Calculate the sum: $\\frac{9000}{1-0.5} = 18000$ <marks>A1</marks>\n- Correct reasoning that $18000 < 20000$ <marks>R1</marks>\n\n<note>Accept $S_{\\infty}<20000$ only if $S_{\\infty}$ has been calculated.</note>\n\n**OR**\n\n- Consider $S_n$ for a large value of $n$, $n\\geq 80$ <marks>M1</marks>\n\n<note>Award M1 only if the candidate gives a valid reason for choosing a value of $n$, where $50 \\leq n < 80$.</note>\n\n- Calculate correct value of $S_n$ for their $n$ <marks>A1</marks>\n- Valid reason why Mia will not reach the target, which involves their choice of $n$, their value of $S_n$ and Mia’s age OR using two large values of $n$ to recognize asymptotic behaviour of $S_n$ as $n\\\to\\infty$. <marks>R1</marks>\n\n<note>Do not award the R mark without the preceding A mark.</note>\n\n**THEN**\n\n- Conclude that Mia will never reach the target. <marks>AG</marks>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071715,
+        "content": "Find the amount Mia needs to deposit initially in order to reach the target after $5$ years. Give your answer to the nearest dollar.",
+        "markscheme": "- Recognise geometric sum formula <marks>M1</marks>\n- Substitute values into the formula: $\\frac{{u_1(1-0.5^5)}}{{0.5}}=20000$ <marks>A1</marks>\n- Calculate the value: $10322.58\\ldots$\n- State the final answer to the nearest dollar: \\$10323 <marks>A1</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458136,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f0d7b95c-95f8-4613-9172-8f86ef7f31f4",
+    "specification": "A car’s value depreciates by $12\\%$ per year for the first $t$ years, then by $8\\%$ per year afterwards.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1072973,
+        "content": "Express the value $V_n$ after $n$ years (for $n\\le t$ and for $n>t$) in terms of $V_0$.",
+        "markscheme": "- State the value for $n \\le t$: $V_n=V_0(0.88)^n$ <marks>M1</marks>\n- State the value for $n > t$: $V_n=V_0(0.88)^t(0.92)^{n-t}$ <marks>M1</marks>\n- Express both cases clearly as the final answer <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072974,
+        "content": "If the car must be replaced when it reaches $30\\%$ of its initial value, find the least $n$ using logarithms (treat the correct case depending on $t$).",
+        "markscheme": "- Set up the inequality for Case 1 ($n \\le t$): $(0.88)^n \\le 0.30 \\Rightarrow n \\ge \\frac{\\log 0.30}{\\log 0.88}$ <marks>M1</marks>\n- Set up the inequality for Case 2 ($n > t$): $(0.88)^t(0.92)^{n-t} \\le 0.30$ <marks>M1</marks>\n- Rearrange the inequality for Case 2: $n-t \\ge \\frac{\\log(0.30/(0.88)^t)}{\\log 0.92}$ <marks>M1</marks>\n- Determine the minimum integer $n$ for the appropriate case <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "inequality",
+              "label": "Algebraic Inequality Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Determine depreciation multipliers",
+                  "content": "First, we convert the percentage depreciation into multipliers.\n\n*   For the first $t$ years: $12\\%$ depreciation means the car retains $88\\%$ of its value each year. Multiplier: $1 - 0.12 = 0.88$.\n*   For subsequent years: $8\\%$ depreciation means it retains $92\\%$ of its value. Multiplier: $1 - 0.08 = 0.92$.\n\nWe want to find the number of years $n$ until the value is at most $30\\%$ ($0.30$) of the initial value $V_0$.",
+                  "highlights": [
+                    {
+                      "text": "12\\%",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "8\\%",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Check Case 1: n ≤ t",
+                  "content": "First, we check if the car reaches $30\\%$ value within the first $t$ years. In this case, we only use the first depreciation rate.\n\nSet up the inequality for $n \\le t$:\n$$0.88^n \\le 0.30$$\n\nTo solve, take logarithms:\n$$n \\log(0.88) \\le \\log(0.30)$$\n$$n \\ge \\frac{\\log(0.30)}{\\log(0.88)}$$\n\nIf the calculated $n$ is less than or equal to your given $t$, this is your answer. If not, proceed to Case 2.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log(0.30)/log(0.88)",
+                        "instructions": "Calculate log(0.30)/log(0.88)"
+                      },
+                      "ti84": {
+                        "expression": "log(0.30)/log(0.88)",
+                        "instructions": "Calculate log(0.30)/log(0.88)"
+                      },
+                      "desmos": {
+                        "expression": "log(0.30)/log(0.88)",
+                        "instructions": "Type log(0.30)/log(0.88)"
+                      },
+                      "description": "Calculate the threshold for Case 1"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$(0.88)^n \\le 0.30 \\Rightarrow n \\ge \\frac{\\log 0.30}{\\log 0.88}$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Set up inequality for Case 2",
+                  "content": "If the car hasn't reached $30\\%$ by year $t$, we enter the second phase. This corresponds to the **Case 2** method where $n > t$.\n\nThe value depreciates by $0.88$ for the first $t$ years, and then by $0.92$ for the remaining $(n-t)$ years.\n\nSet up the inequality:\n$$0.88^t \\times 0.92^{n-t} \\le 0.30$$",
+                  "highlights": [
+                    {
+                      "text": "$$(0.88)^t(0.92)^{n-t} \\le 0.30$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply logarithms",
+                  "content": "To solve for the unknown exponent $n$, take the logarithm of both sides. Using the product rule $\\log(ab) = \\log a + \\log b$:\n\n$$\\log(0.88^t) + \\log(0.92^{n-t}) \\le \\log(0.30)$$\n\nBring the exponents down using the power rule $\\log(x^k) = k \\log x$:\n\n$$t \\log(0.88) + (n-t) \\log(0.92) \\le \\log(0.30)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Isolate the (n - t) term",
+                  "content": "Rearrange the inequality to isolate the term with $n$. Subtract $t \\log(0.88)$ from both sides:\n\n$$(n-t) \\log(0.92) \\le \\log(0.30) - t \\log(0.88)$$\n\nUsing log laws, the right side can be written as $\\log(\\frac{0.30}{0.88^t})$, which matches the markscheme form.",
+                  "highlights": [
+                    {
+                      "text": "n-t \\ge \\frac{\\log(0.30/(0.88)^t)}{\\log 0.92}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Solve for n (flipping the sign)",
+                  "content": "Divide by $\\log(0.92)$ to solve for $(n-t)$.\n\n**CRITICAL STEP:** Since $\\log(0.92) \\approx -0.036$ is a **negative number**, you must **flip the inequality sign** from $\\le$ to $\\ge$.\n\n$$n - t \\ge \\frac{\\log(0.30) - t \\log(0.88)}{\\log(0.92)}$$\n\nFinally, add $t$ to both sides:\n\n$$n \\ge t + \\frac{\\log(0.30) - t \\log(0.88)}{\\log(0.92)}$$\n\nCalculate the value and round up to the nearest whole integer to find the least $n$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4 + (log(0.30) - 4*log(0.88)) / log(0.92)",
+                        "instructions": "Enter: 4 + (log(0.30) - 4*log(0.88)) / log(0.92)"
+                      },
+                      "ti84": {
+                        "expression": "4 + (log(0.30) - 4*log(0.88)) / log(0.92)",
+                        "instructions": "Enter: 4 + (log(0.30) - 4*log(0.88)) / log(0.92)"
+                      },
+                      "desmos": {
+                        "expression": "4 + (\\ln(0.30) - 4\\ln(0.88)) / \\ln(0.92)",
+                        "instructions": "Type 4 + (\\ln(0.30) - 4\\ln(0.88)) / \\ln(0.92)"
+                      },
+                      "description": "Calculate n for a specific t (e.g., if t=4)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "equation",
+              "label": "Equation & Boundary Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define depreciation factors",
+                  "content": "First, we determine the depreciation multipliers for each phase:\n\n*   **Phase 1 (first $t$ years):** Depreciates by $12\\%$, so the multiplier is $1 - 0.12 = 0.88$.\n*   **Phase 2 (after $t$ years):** Depreciates by $8\\%$, so the multiplier is $1 - 0.08 = 0.92$.\n\nWe need to find the total time $n$ (in years) when the value reaches $30\\%$ ($0.30$) of the initial value.",
+                  "highlights": [
+                    {
+                      "text": "depreciates by $12\\%$ per year",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "then by $8\\%$ per year afterwards",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Check Phase 1 boundary",
+                  "content": "Using the **Equation & Boundary Approach**, we first check if the car reaches $30\\%$ value during the first phase (only $12\\%$ depreciation).\n\nSet the value exactly to $0.30$ using the first rate:\n$$0.88^n = 0.30$$\n\nSolving for $n$:\n$$n = \\frac{\\log 0.30}{\\log 0.88} \\approx 9.42 \\text{ years}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log(0.30)/log(0.88)",
+                        "instructions": "Calculate log(0.30)/log(0.88)"
+                      },
+                      "ti84": {
+                        "expression": "log(0.30)/log(0.88)",
+                        "instructions": "Calculate log(0.30)/log(0.88)"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{\\log(0.30)}{\\log(0.88)}",
+                        "instructions": "Type log(0.30)/log(0.88)"
+                      },
+                      "description": "Calculate the critical time for Phase 1"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Determine the correct case",
+                  "content": "This boundary value of $9.42$ years tells us which case to use depending on the given switching time $t$:\n\n*   **Case 1 ($t \\ge 10$):** The car reaches $30\\%$ *before* the rate changes. The answer is simply the least integer $n \\ge 9.42$, which is $10$.\n*   **Case 2 ($t < 9.42$):** The rate changes to $8\\%$ *before* the car reaches $30\\%$. We must set up a two-stage equation.\n\nSince depreciation problems usually involve the second phase, we proceed to derive the solution for **Case 2**."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Set up Case 2 equation",
+                  "content": "For Case 2 (where $n > t$), the car depreciates for $t$ years at $12\\%$ and then for the remaining $(n-t)$ years at $8\\%$.\n\nSet the total depreciated value equal to $0.30$:\n$$(0.88)^t \\times (0.92)^{n-t} = 0.30$$",
+                  "highlights": [
+                    {
+                      "text": "$$(0.88)^t(0.92)^{n-t} \\le 0.30$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for n using logs",
+                  "content": "To find $n$, we take logarithms of both sides and use the property $\\log(ab) = \\log a + \\log b$:\n\n$$\\log((0.88)^t) + \\log((0.92)^{n-t}) = \\log(0.30)$$\n\nBring down the exponents using $\\log(x^k) = k \\log x$:\n$$t \\log 0.88 + (n-t) \\log 0.92 = \\log 0.30$$\n\nRearrange to isolate $(n-t)$:\n$$(n-t) \\log 0.92 = \\log 0.30 - t \\log 0.88$$",
+                  "highlights": [
+                    {
+                      "text": "Rearrange the inequality for Case 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Final expression for n",
+                  "content": "Divide by $\\log 0.92$ and add $t$ to solve for $n$. Note that since $\\log 0.92$ is negative, if we were working with inequalities directly, the sign would flip.\n\n$$n - t = \\frac{\\log 0.30 - \\log(0.88^t)}{\\log 0.92}$$\n\n$$n = t + \\frac{\\log \\left( \\frac{0.30}{(0.88)^t} \\right)}{\\log 0.92}$$\n\nSubstitute the specific value of $t$ given in the question (e.g., if $t=4$) into this formula to find the exact non-integer time, then round **up** to the next integer to satisfy \"least $n$\".",
+                  "highlights": [
+                    {
+                      "text": "$$n-t \\ge \\frac{\\log(0.30/(0.88)^t)}{\\log 0.92}$$",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:43:19.207Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1072975,
+        "content": "Show that $(ab)^n=a^n b^n$ where $n$ is a positive integer.",
+        "markscheme": "- Expand using repeated multiplication: $(ab)^n = \\underbrace{(ab) \\cdot (ab) \\cdots (ab)}_{n \\text{ times}}$ <marks>M1</marks>\n- Regroup the terms to form $a^n b^n$: $\\underbrace{(a \\cdot a \\cdots a)}_{n \\text{ times}} \\cdot \\underbrace{(b \\cdot b \\cdots b)}_{n \\text{ times}} = a^n b^n$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458768,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f27eef8f-afc3-4961-b608-e02408f95bb1",
+    "specification": "A new car is purchased for \\$28000. Each year, the value of the car depreciates by $15\\%$ of its value at the beginning of that year.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083218,
+        "content": "Calculate the value of the car after $2$ years.",
+        "markscheme": "<ul>\n<li>Attempt to substitute values into the depreciation formula: $28000(1 - 0.15)^2$ <marks>M1</marks></li>\n<li>$20230$ <marks>A1</marks></li>\n</ul>\n<p>2 marks total</p>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466096,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "fa796ae7-8b97-4e4d-b894-ec14c809fce8",
+    "specification": "Alexis is saving money to buy a bicycle. The price of the bicycle, in Canadian Dollars (CAD), can be modelled by the equation\n\n$$P = 8500 \\cdot (0.95)^t.$$\n\nAlexis’s savings, in CAD, can be modelled by the equation\n\n$$S = 400t + 2000.$$\n\nIn both equations $t$ is the time in months since Alexis started saving for the bicycle.\n\n\nAlexis does not want to wait too long and wants to buy the bicycle two months after she started saving. She decides to ask her parents for the extra money that she needs.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1081340,
+        "content": "Write down the amount of money Alexis saves per month.",
+        "markscheme": "This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.\n\n* 400 (CAD) <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "linear-slope",
+              "label": "Linear Model Interpretation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the savings model",
+                  "content": "The question asks for the \"amount of money Alexis saves per month\". We need to analyze the given equation for Alexis's savings:\n\n$$S = 400t + 2000$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "S = 400t + 2000",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "amount of money Alexis saves per month",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Interpret the linear equation",
+                  "content": "This equation is a linear model of the form $$y = mx + c$$ where:\n\n*   $y$ is the savings ($S$)\n*   $x$ is the time in months ($t$)\n*   $m$ is the gradient (slope)\n*   $c$ is the $y$-intercept\n\nIn a linear model representing savings over time, the **gradient** ($m$) represents the constant rate of change—in this case, the amount of money saved per month.",
+                  "calculator": [],
+                  "highlights": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify the coefficient",
+                  "content": "By comparing $$S = 400t + 2000$$ to the standard form, we can identify the coefficient of $t$:\n\n$$m = 400$$\n\nThis means Alexis's savings increase by 400 CAD for every 1 month that passes. The constant term (2000) represents her initial savings at $t=0$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(400*1 + 2000) - (400*0 + 2000)",
+                        "instructions": "Calculate S(1) - S(0)"
+                      },
+                      "ti84": {
+                        "expression": "(400*1 + 2000) - (400*0 + 2000)",
+                        "instructions": "Calculate S(1) - S(0)"
+                      },
+                      "desmos": {
+                        "expression": "(400*1 + 2000) - (400*0 + 2000)",
+                        "instructions": "Calculate S(1) - S(0)"
+                      },
+                      "description": "Verify the monthly increase by calculating the difference between month 1 and month 0."
+                    }
+                  ],
+                  "highlights": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final answer",
+                  "content": "The amount Alexis saves per month is determined by the gradient of the linear equation.\n\nAnswer: **400 CAD**",
+                  "calculator": [],
+                  "highlights": []
+                }
+              ]
+            },
+            {
+              "id": "sequential-difference",
+              "label": "Calculating Sequential Difference",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the savings model",
+                  "content": "The question provides the equation for Alexis's savings $S$ in terms of time $t$ (in months):\n\n$$S = 400t + 2000$$",
+                  "highlights": [
+                    {
+                      "text": "$$$S = 400t + 2000.$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate savings at t = 0",
+                  "content": "To find the monthly saving rate using the **Sequential Difference** method, we first calculate the initial savings at $t=0$ months.\n\nSubstituting $t=0$ into the equation:\n\n$$S(0) = 400(0) + 2000$$\n$$S(0) = 0 + 2000 = 2000$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "400*0 + 2000",
+                        "instructions": "Calculate the value:"
+                      },
+                      "ti84": {
+                        "expression": "400*0 + 2000",
+                        "instructions": "Calculate the value:"
+                      },
+                      "desmos": {
+                        "expression": "400(0) + 2000",
+                        "instructions": "Type the expression:"
+                      },
+                      "description": "Calculate savings at t=0"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate savings at t = 1",
+                  "content": "Next, we calculate the total savings after one month by substituting $t=1$ into the equation:\n\n$$S(1) = 400(1) + 2000$$\n$$S(1) = 400 + 2000 = 2400$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "400*1 + 2000",
+                        "instructions": "Calculate the value:"
+                      },
+                      "ti84": {
+                        "expression": "400*1 + 2000",
+                        "instructions": "Calculate the value:"
+                      },
+                      "desmos": {
+                        "expression": "400(1) + 2000",
+                        "instructions": "Type the expression:"
+                      },
+                      "description": "Calculate savings at t=1"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Find the difference",
+                  "content": "The amount saved per month is the difference between the savings at month 1 and month 0:\n\n$$\\text{Savings per month} = S(1) - S(0)$$\n$$\\text{Savings per month} = 2400 - 2000$$\n$$\\text{Savings per month} = 400$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2400 - 2000",
+                        "instructions": "Subtract the values:"
+                      },
+                      "ti84": {
+                        "expression": "2400 - 2000",
+                        "instructions": "Subtract the values:"
+                      },
+                      "desmos": {
+                        "expression": "2400 - 2000",
+                        "instructions": "Subtract the values:"
+                      },
+                      "description": "Calculate the difference"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "Alexis saves $400 \\text{ CAD}$ per month.\n\nThis confirms that for a linear model $S = mt + c$, the coefficient $m$ (which is 400) represents the constant rate of change per unit time."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:11:25.432Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1081341,
+        "content": "Use your graphic display calculator to find how long it will take for Alexis to have saved enough money to buy the bicycle.",
+        "markscheme": "* Attempt to solve the equation: $8500(0.95)^t = 400t + 2000$ <marks>M1</marks>\n* Find the value of $t$: $t = 8.64$ months (8.6414... months) <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>M1</marks> for equating $8500(0.95)^t$ to $400t + 2000$ or for comparing the difference between the two expressions to zero or for showing a sketch of both functions.\nAccept 9 months.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081342,
+        "content": "Calculate how much extra money Alexis needs.",
+        "markscheme": "* Substitute $t=2$ and find difference: $8500(0.95)^2 - (400(2) + 2000)$ <marks>M1 M1</marks>\n* Calculate the result: 4870 (CAD) (4871.25) <marks>A1</marks>\n\n3 marks total\n\n<note>Award <marks>M1</marks> for correct substitution of $t = 2$ into equation for $P$.\nAward <marks>M1</marks> for finding the difference between a value/expression for $P$ and a value/expression for $S$. The first <marks>M1</marks> is implied if 7671.25 seen.\nAccept 4871.3.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464794,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

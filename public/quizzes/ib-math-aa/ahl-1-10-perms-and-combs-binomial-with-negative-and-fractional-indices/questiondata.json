@@ -1,0 +1,2845 @@
+[
+  {
+    "id": "28eaacf4-7032-4593-87bc-d63c62f878c7",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073415,
+        "content": "How many different ways can $4$ friends sit in a row of $4$ chairs?",
+        "markscheme": "- Recognizes that the problem involves arranging $4$ distinct items in $4$ positions, leading to a permutation calculation of $4!$ <marks>M1</marks>\n- Correctly calculates the number of ways: $4! = 4 \\times 3 \\times 2 \\times 1 = 24$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459031,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3c6945e7-f07a-46b7-a188-4060918a9ae7",
+    "specification": "(No specification provided)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073394,
+        "content": "Expand $(3 + 2x)^{-3}$ in ascending powers of $x$, up to and including the term in $x^2$, simplifying the coefficients.",
+        "markscheme": "- **Factor out** constant term: $(3 + 2x)^{-3} = \\left[3\\left(1 + \\frac{2x}{3}\\right)\\right]^{-3} = 3^{-3}\\left(1 + \\frac{2x}{3}\\right)^{-3} = \\frac{1}{27}\\left(1 + \\frac{2x}{3}\\right)^{-3}$ <marks>M1</marks>\n\n- **Apply** binomial expansion for the first two terms with $n=-3$ and $X = \\frac{2x}{3}$:\n  $1 + nX = 1 + (-3)\\left(\\frac{2x}{3}\\right) = 1 - 2x$ <marks>M1</marks>\n\n- **Apply** binomial expansion for the term in $x^2$:\n  $\\frac{n(n-1)}{2!}X^2 = \\frac{(-3)(-4)}{2}\\left(\\frac{2x}{3}\\right)^2 = 6\\left(\\frac{4x^2}{9}\\right) = \\frac{8x^2}{3}$ <marks>M1</marks>\n\n- **Obtain** the full expansion with simplified coefficients:\n  $\\frac{1}{27}\\left(1 - 2x + \\frac{8x^2}{3}\\right) = \\frac{1}{27} - \\frac{2}{27}x + \\frac{8}{81}x^2$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459014,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "460661ff-eeab-4dd6-baac-5e6c260c0202",
+    "specification": "When $(1 - 3x)(1 + ax)^{3/2}$, where $a$ is a constant, is expanded in ascending powers of $x$, the coefficient of the term in $x$ is zero.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1073400,
+        "content": "Find the value of $a$.",
+        "markscheme": "- Expand $(1 + ax)^{3/2}$ using binomial expansion: $(1 + ax)^{3/2} = 1 + \\frac{3}{2}(ax) + \\ldots = 1 + \\frac{3a}{2}x + \\ldots$ <marks>M1</marks>\n\n- Multiply expressions and identify terms contributing to the coefficient of $x$: $(1 - 3x)(1 + \\frac{3a}{2}x + \\ldots) \\implies 1(\\frac{3a}{2}x) - 3x(1)$ <marks>M1</marks>\n\n- Set the coefficient of $x$ to zero and solve for $a$: $\\frac{3a}{2} - 3 = 0 \\implies 3a = 6 \\implies a = 2$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073401,
+        "content": "When $a$ has this value, find the term in $x^2$ in the expansion of $(1 - 3x)(1 + ax)^{3/2}$, simplifying the coefficient.",
+        "markscheme": "- Substitute $a=2$ and expand $(1 + 2x)^{3/2}$ up to $x^2$: $(1 + 2x)^{3/2} = 1 + \\frac{3}{2}(2x) + \\frac{\\frac{3}{2}(\\frac{1}{2})}{2!}(2x)^2 + \\ldots$ <marks>M1</marks>\n\n- Simplify the expansion: $1 + 3x + \\frac{3}{8}(4x^2) + \\ldots = 1 + 3x + \\frac{3}{2}x^2 + \\ldots$\n\n- Multiply factors and identify terms in $x^2$: $(1 - 3x)(1 + 3x + \\frac{3}{2}x^2) \\implies 1(\\frac{3}{2}x^2) - 3x(3x)$ <marks>M1</marks>\n\n- Sum the coefficients of the $x^2$ terms: $\\frac{3}{2} - 9 = -\\frac{15}{2}$ <marks>A1</marks>\n\n- State the final term in $x^2$: $-\\frac{15}{2}x^2$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459018,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "54837fad-5c6f-4660-a4a4-3ab6355c8bba",
+    "specification": "A university committee is to be formed from $15$ professors: $7$ from the Science faculty, and $8$ from the Arts faculty. The committee must have $6$ members.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084915,
+        "content": "In how many different ways can the committee be chosen if it must consist of $3$ professors from Science and $3$ professors from Arts?",
+        "markscheme": "- Identify the correct combinations to choose $3$ Science and $3$ Arts professors: $\\binom{7}{3} \\times \\binom{8}{3}$ <marks>M1</marks>\n\n- Calculate the values for each group: $\\binom{7}{3} = 35$ and $\\binom{8}{3} = 56$\n\n- Calculate the total number of ways: $35 \\times 56 = 1960$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084916,
+        "content": "The $6$ chosen committee members are to be arranged in a row for a photograph. In how many ways can they be arranged if the $3$ Arts professors chosen must stand next to each other?",
+        "markscheme": "- Identify the method of grouping the $3$ Arts professors as a single unit, creating $4$ items to arrange ($3$ Science + $1$ Arts block): $4!$ ways <marks>M1</marks>\n\n- Account for the internal arrangement of the $3$ Arts professors within their block: $3!$ ways <marks>M1</marks>\n\n- Calculate the total number of arrangements: $4! \\times 3! = 24 \\times 6 = 144$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084917,
+        "content": "In another arrangement, the $3$ chosen Science professors and $3$ chosen Arts professors are to stand in a single line. How many arrangements are possible if no two Science professors stand next to each other?",
+        "markscheme": "- Arrange the $3$ Arts professors in a row first: $3! = 6$ ways <marks>M1</marks>\n\n- Identify the $4$ possible slots for the Science professors around the Arts professors $(\\_ A \\_ A \\_ A \\_)$ and choose $3$ slots: $\\binom{4}{3} = 4$ ways <marks>M1</marks>\n\n- Arrange the $3$ Science professors within the chosen slots: $3! = 6$ ways <marks>M1</marks>\n\n- Calculate the total number of arrangements: $6 \\times 4 \\times 6 = 144$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467569,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8747844d-d0af-4997-9717-391415b09f92",
+    "specification": "A student needs to complete five different homework assignments: Math, Physics, Chemistry, English, and History.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073367,
+        "content": "In how many different orders can the student complete all five assignments?",
+        "markscheme": "- Recognize that the problem involves permuting $5$ distinct items: $5!$ <marks>M1</marks>\n\n- Calculate the number of ways: $5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073368,
+        "content": "If the student decides that Math must be completed first, in how many different orders can the remaining assignments be completed?",
+        "markscheme": "- Recognize that one assignment is fixed and permute the remaining $4$ items: $4!$ <marks>M1</marks>\n\n- Calculate the number of ways: $4! = 4 \\times 3 \\times 2 \\times 1 = 24$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458999,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "880654a7-dad0-4944-8344-7882099d9a17",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084825,
+        "content": "Find the total number of different 3-digit numbers that can be formed using all the digits in the number $753$.",
+        "markscheme": "- Identify the number of permutations: $3!$ (or listing: $753$, $735$, $573$, $537$, $375$, $357$) <marks>M1</marks>\n\n- Calculate the total number of ways: $6$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467493,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8fa816da-071d-48b8-b1be-f88e5d1f9151",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084862,
+        "content": "Expand $(1 - x)\\sqrt[3]{(1 + 3x)}$ in ascending powers of $x$, up to and including the term in $x^2$, simplifying the coefficients.",
+        "markscheme": "- **Express** the radical term in index form:\n$$(1 - x)\\sqrt[3]{(1 + 3x)} = (1 - x)(1 + 3x)^{1/3}$$ <marks>M1</marks>\n\n- **Apply** binomial expansion for $(1 + 3x)^{1/3}$ up to the term in $x$:\nUsing the formula $(1+X)^n = 1 + nX + \\dots$ with $n = \\frac{1}{3}$ and $X = 3x$:\n$$(1 + 3x)^{1/3} = 1 + \\left(\\frac{1}{3}\\right)(3x) + \\dots = 1 + x + \\dots$$ <marks>M1</marks>\n\n- **Apply** binomial expansion for $(1 + 3x)^{1/3}$ up to the term in $x^2$:\nUsing the formula $(1+X)^n = \\dots + \\frac{n(n-1)}{2!}X^2 + \\dots$\nTerm in $x^2$:\n$$ \\frac{\\frac{1}{3}\\left(\\frac{1}{3}-1\\right)}{2!}(3x)^2 = \\frac{\\frac{1}{3}\\left(-\\frac{2}{3}\\right)}{2}(9x^2) = \\frac{-\\frac{2}{9}}{2}(9x^2) = -\\frac{1}{9}(9x^2) = -x^2 $$\nSo, $(1 + 3x)^{1/3} \\approx 1 + x - x^2$. <marks>M1</marks>\n\n- **Multiply** the expanded terms and simplify coefficients to get the final expression:\n$$ (1 - x)(1 + x - x^2) = 1(1 + x - x^2) - x(1 + x - x^2) $$\n$$ = 1 + x - x^2 - x - x^2 + x^3 $$\n$$ = 1 - 2x^2 $$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467521,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e2da8046-5429-4208-8af0-20c00b9f7281",
+    "specification": "A committee is to be formed consisting of 1 teacher and 2 students. There are 8 teachers and 10 students available.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084859,
+        "content": "In how many different ways can the 2 students be chosen?",
+        "markscheme": "- Recognize that the problem involves choosing 2 students from 10 and set up the combination formula: Number of ways $= \\binom{10}{2}$ <marks>M1</marks>\n- Calculate the number of ways: $\\binom{10}{2} = \\frac{10 \\times 9}{2 \\times 1} = 45$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084860,
+        "content": "How many different committees can be formed?",
+        "markscheme": "- Multiply the number of ways to choose teachers by the number of ways to choose students: Total number of committees $= \\binom{8}{1} \\times \\binom{10}{2}$ <marks>M1</marks>\n- Substitute the values: $= 8 \\times 45$\n- Calculate the total number of committees: $360$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467519,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "069dba36-f2a2-4c10-b226-b7dd555b7777",
+    "specification": "Consider the 7-letter word \"ALGEBRA\".",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073359,
+        "content": "How many distinct 5-letter team names (not necessarily meaningful) can be formed from the letters of \"ALGEBRA\" if no letter is repeated?",
+        "markscheme": "- Identify the distinct letters: A, L, G, E, B, R (6 distinct letters) <marks>M1</marks>\n- Calculate the number of arrangements of 5 letters chosen from 6 distinct letters:\n- ${}^{6}P_5 = 720$ words <marks>M1 A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073360,
+        "content": "How many distinct 5-letter team names can be formed if the name must start with an \"A\" and excluding the words that end with \"E\"? No repetition of letters is assumed.",
+        "markscheme": "**Method 1**\n\n- Identify valid starting letters: First letter is fixed as A\n- Calculate total arrangements starting with A (using remaining 5 distinct letters L, G, E, B, R):\n- ${}^{5}P_4 = 120$ <marks>M1</marks>\n- Identify arrangements starting with A and ending with E (First is A, Last is E, permute 3 from remaining 4):\n- ${}^{4}P_3 = 24$ <marks>A1</marks>\n- Subtract the exclusions from the total: $120 - 24$\n- $96$ words <marks>M1 A1</marks>\n\n**Method 2**\n\n- Identify valid starting and ending letters: First letter is A. Last letter cannot be E, so 4 choices (L, G, B, R) <marks>M1</marks>\n- Count arrangements for the middle 3 positions from the remaining 4 letters:\n- ${}^{4}P_3 = 24$ <marks>A1</marks>\n- Calculate total arrangements:\n- $4 \\times {}^{4}P_3 = 96$ words <marks>M1 A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458996,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "0f1cf521-b7f1-4da2-a012-56f66d516ada",
+    "specification": "Let $m, n \\in \\mathbb{N}$ and $k \\in \\{0, 1, \\dots, m+n\\}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1073044,
+        "content": "Prove Vandermonde’s identity\n\\[\n\\sum_{r=0}^k \\binom{m}{r}\\binom{n}{k-r}=\\binom{m+n}{k}.\n\\]",
+        "markscheme": "- Consider the expansion $(1+x)^m(1+x)^n=(1+x)^{m+n}$. <marks>M1</marks>\n- Compare coefficients of $x^k$ on both sides: LHS coefficient is $\\sum_{r=0}^k\\binom{m}{r}\\binom{n}{k-r}$, RHS is $\\binom{m+n}{k}$. <marks>M1</marks>\n- Conclude that the identity holds. <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "binomial_expansion",
+              "label": "Binomial Coefficient Comparison",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the expansion identity",
+                  "content": "To prove the identity, we start by considering the expansion of $(1+x)^{m+n}$ in two different ways. We use the law of exponents which states that:\n\n$$ (1+x)^{m+n} = (1+x)^m (1+x)^n $$\n\nThis fundamental algebraic relationship is the basis for the **Binomial Coefficient Comparison** method.",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find coefficient on the LHS",
+                  "content": "First, consider the Left Hand Side (LHS) expansion $(1+x)^{m+n}$. Using the Binomial Theorem, the general term is given by $\\binom{n}{r}a^{n-r}b^r$. Here, the exponent is $m+n$.\n\nThe term containing $x^k$ in the expansion of $(1+x)^{m+n}$ is simply:\n\n$$ \\binom{m+n}{k}x^k $$\n\nSo, the coefficient of $x^k$ is $\\binom{m+n}{k}$.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$\\binom{m+n}{k}$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Expand the RHS product",
+                  "content": "Now consider the Right Hand Side (RHS), which is the product of two binomial expansions:\n\n$$ (1+x)^m = \\binom{m}{0} + \\binom{m}{1}x + \\binom{m}{2}x^2 + \\dots + \\binom{m}{m}x^m $$\n\n$$ (1+x)^n = \\binom{n}{0} + \\binom{n}{1}x + \\binom{n}{2}x^2 + \\dots + \\binom{n}{n}x^n $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Form the term for $x^k$",
+                  "content": "To find the term containing $x^k$ in the product $(1+x)^m(1+x)^n$, we must multiply a term from the first bracket by a term from the second bracket such that their powers sum to $k$.\n\nIf we choose the term with $x^r$ from the first expansion (coefficient $\\binom{m}{r}$) and the term with $x^{k-r}$ from the second expansion (coefficient $\\binom{n}{k-r}$), their product is:\n\n$$ \\left[\\binom{m}{r}x^r\\right] \\times \\left[\\binom{n}{k-r}x^{k-r}\\right] = \\binom{m}{r}\\binom{n}{k-r} x^k $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Sum all possible coefficients",
+                  "content": "The total coefficient of $x^k$ is the sum of these products for all possible values of $r$, from $r=0$ to $r=k$:\n\n$$ \\text{Coefficient of } x^k = \\sum_{r=0}^k \\binom{m}{r}\\binom{n}{k-r} $$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "\\sum_{r=0}^k \\binom{m}{r}\\binom{n}{k-r}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Equate coefficients to conclude",
+                  "content": "Since $(1+x)^{m+n}$ is identically equal to $(1+x)^m(1+x)^n$, the coefficients of $x^k$ on both sides must be equal. Equating the results from Step 1 and Step 4 gives Vandermonde's identity:\n\n$$ \\sum_{r=0}^k \\binom{m}{r}\\binom{n}{k-r} = \\binom{m+n}{k} $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Verify with an example",
+                  "content": "It is helpful to verify this with concrete numbers. Let $m=3, n=2$, and $k=2$.\n\n**LHS:** $\\binom{m+n}{k} = \\binom{5}{2} = 10$\n\n**RHS:** sum for $r=0$ to $2$:\n- $r=0: \\binom{3}{0}\\binom{2}{2} = 1 \\times 1 = 1$\n- $r=1: \\binom{3}{1}\\binom{2}{1} = 3 \\times 2 = 6$\n- $r=2: \\binom{3}{2}\\binom{2}{0} = 3 \\times 1 = 3$\n\nSum $= 1 + 6 + 3 = 10$.\n\nBoth sides match, confirming the identity.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1 + 6 + 3",
+                        "instructions": "Calculate the sum of the products"
+                      },
+                      "ti84": {
+                        "expression": "1 + 6 + 3",
+                        "instructions": "Calculate the sum of the products"
+                      },
+                      "desmos": {
+                        "expression": "1 + 6 + 3",
+                        "instructions": "Calculate the sum of the products"
+                      },
+                      "description": "Verify the sum of coefficients"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "combinatorial_argument",
+              "label": "Combinatorial Counting Argument",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the scenario",
+                  "content": "To prove this identity using a combinatorial argument, we create a specific counting scenario. \n\nImagine we have a collection of two distinct types of objects:\n- A group of **$m$ red balls**\n- A group of **$n$ blue balls**\n\nThe total number of balls is $m + n$. Our goal is to select exactly **$k$ balls** from this combined collection."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Count directly (Right-Hand Side)",
+                  "content": "First, let's find the total number of ways to choose $k$ balls from the entire collection without worrying about their colors.\n\nSince there are $m + n$ balls in total, the number of ways to choose $k$ of them is given by the combination formula:\n\n$$ \\binom{m+n}{k} $$\n\nThis expression represents the **Right-Hand Side (RHS)** of the identity."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Count by splitting groups (Left-Hand Side)",
+                  "content": "Now, let's count the same selection by considering the colors. To get a total of $k$ balls, we can choose some number $r$ of red balls and the remainder must be blue balls.\n\nIf we choose **$r$ red balls** from the $m$ available, we must choose **$k-r$ blue balls** from the $n$ available to reach a total of $k$.\n\nThe number of ways to do this for a specific value of $r$ is:\n\n$$ \\binom{m}{r} \\times \\binom{n}{k-r} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Sum all possibilities",
+                  "content": "The number of red balls $r$ can range from $0$ (all blue balls) to $k$ (all red balls, assuming $k \\le m$).\n\nTo get the total number of ways to form the selection, we must sum the possibilities for every valid value of $r$:\n\n$$ \\sum_{r=0}^k \\binom{m}{r}\\binom{n}{k-r} $$\n\nThis expression represents the **Left-Hand Side (LHS)** of the identity.",
+                  "highlights": [
+                    {
+                      "text": "$$$\\sum_{r=0}^k \\binom{m}{r}\\binom{n}{k-r}=\\binom{m+n}{k}$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Conclusion",
+                  "content": "Since both methods count the exact same thing (the number of ways to select $k$ balls from $m+n$ balls), the two expressions must be equal.\n\nTherefore, we have proven:\n\n$$ \\sum_{r=0}^k \\binom{m}{r}\\binom{n}{k-r} = \\binom{m+n}{k} $$\n\n**Note on Markscheme:** The provided markscheme uses an algebraic method (comparing coefficients in $(1+x)^m(1+x)^n$). While the counting argument above is mathematically valid and intuitive, IB exams often look for the algebraic expansion method when the question implies using the Binomial Theorem."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:48:27.620Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073045,
+        "content": "Deduce $\\displaystyle \\sum_{r=0}^{n}\\binom{n}{r}^2=\\binom{2n}{n}$.",
+        "markscheme": "- Substitute $m=n$ and $k=n$ into Vandermonde's identity. <marks>M1</marks>\n- Apply the symmetry property $\\binom{n}{n-r}=\\binom{n}{r}$ to show $\\sum_{r=0}^{n}\\binom{n}{r}\\binom{n}{n-r}=\\sum_{r=0}^{n}\\binom{n}{r}^2=\\binom{2n}{n}$. <marks>M1</marks>\n- Conclude the result. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073046,
+        "content": "Expand $(1-x)^{-3}$ up to and including $x^3$.",
+        "markscheme": "- Apply the generalized binomial theorem with exponent $n=-3$ and $u=-x$. <marks>M1</marks>\n- Calculate coefficients: $\\binom{-3}{0}=1, \\binom{-3}{1}=-3, \\binom{-3}{2}=6, \\binom{-3}{3}=-10$. <marks>M1</marks>\n- State the expansion: $1+3x+6x^2+10x^3$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458802,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "114ec1d4-d7d0-4afc-8013-aedc97e48362",
+    "specification": "Let $n\\in\\mathbb{N}$ and $x$ be real.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084660,
+        "content": "Prove that\n\\[\n\\sum_{r=1}^n \\binom{n}{r}x^{r-1}=\\frac{(1+x)^n-1}{x}\\quad (x\\neq0).\n\\]",
+        "markscheme": "- **State** the binomial expansion: $(1+x)^n=\\sum_{r=0}^n\\binom{n}{r}x^r$ <marks>M1</marks>\n- **Subtract** $1$ and divide by $x$: $\\frac{(1+x)^n-1}{x}=\\sum_{r=1}^n\\binom{n}{r}x^{r-1}$ <marks>M1</marks>\n- **Conclude** the required identity <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084661,
+        "content": "Show that\n\\[\n\\sum_{r=1}^n r\\binom{n}{r}x^{r-1}=n(1+x)^{n-1}.\n\\]",
+        "markscheme": "- **Use** the identity $r\\binom{n}{r}=n\\binom{n-1}{r-1}$ to rewrite the sum as $n\\sum_{r=1}^n \\binom{n-1}{r-1}x^{r-1}$ <marks>M1</marks>\n- **Substitute** $s=r-1$ to shift the index: $n\\sum_{s=0}^{n-1}\\binom{n-1}{s}x^{s}$ <marks>M1</marks>\n- **Conclude** the result $n(1+x)^{n-1}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084662,
+        "content": "Expand $(1-x)^{-4}$ up to and including $x^3$.",
+        "markscheme": "- **Identify** the binomial expansion with exponent $-4$ and substitute $-x$ <marks>M1</marks>\n- **Calculate** the coefficients: $(-4)(-1)=4$, $\\frac{-4(-5)}{2}(-1)^2=10$, $\\frac{-4(-5)(-6)}{6}(-1)^3=20$ <marks>M1</marks>\n- **State** the expansion: $1+4x+10x^2+20x^3$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467383,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "1bae6741-043c-42dc-b172-840ce82b5c4e",
+    "specification": "Let $n\\in\\mathbb{N}$ and $x$ be real.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073383,
+        "content": "Prove that\n\\[\nr\\binom{n}{r}=n\\binom{n-1}{r-1}.\n\\]",
+        "markscheme": "- State the formula for $\\displaystyle \\binom{n}{r}$: $\\binom{n}{r}=\\frac{n!}{r!(n-r)!}$. <marks>M1</marks>\n- Multiply the expression by $r$ and simplify: $r\\binom{n}{r}=\\dfrac{n!}{(r-1)!(n-r)!}$. <marks>M1</marks>\n- Rewrite the expression to show the result: $n\\cdot\\dfrac{(n-1)!}{(r-1)!(n-r)!}=n\\binom{n-1}{r-1}$. <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073384,
+        "content": "Show that, for all real $x$,\n\\[\n\\sum_{r=0}^n r\\binom{n}{r}x^{r}=n\\,x(1+x)^{n-1}.\n\\]",
+        "markscheme": "- Apply the result from part 1: $\\sum r\\binom{n}{r}x^r=n\\sum \\binom{n-1}{r-1}x^r$. <marks>M1</marks>\n- Shift the index by substituting $s=r-1$: $=n\\,x\\sum_{s=0}^{n-1}\\binom{n-1}{s}x^{s}$. <marks>M1</marks>\n- Identify the binomial expansion for $(1+x)^{n-1}$: $\\sum_{s=0}^{n-1}\\binom{n-1}{s}x^{s} = (1+x)^{n-1}$. <marks>M1</marks>\n- State the final equality: $n x(1+x)^{n-1}$. <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073385,
+        "content": "Expand $(1-x)^{-3}$ up to and including $x^3$.",
+        "markscheme": "- Attempt to apply the binomial expansion for $(1+u)^p$ with $u=-x$ and $p=-3$. <marks>M1</marks>\n- Calculate the binomial coefficients: $\\binom{-3}{1}=-3$, $\\binom{-3}{2}=6$, $\\binom{-3}{3}=-10$. <marks>M1</marks>\n- State the expansion: $(1-x)^{-3}=1+3x+6x^2+10x^3+\\cdots$. <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459008,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "28e447cc-7d10-4118-abf2-2a621ea69308",
+    "specification": "No specification provided",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1084865,
+        "content": "Express the binomial coefficient $\\binom{3k+1}{3k-2}$ as a polynomial in $k$.",
+        "markscheme": "- Use formula for the binomial coefficient:\n  $\\binom{3k+1}{3k-2} = \\frac{(3k+1)!}{(3k-2)!3!}$ <marks>M1</marks>\n\n- Simplify the factorials:\n  $= \\frac{(3k+1)(3k)(3k-1)}{3!}$ <marks>A1</marks>\n\n- Expand to find the polynomial:\n  $= \\frac{9}{2}k^3 - \\frac{1}{2}k$ (or equivalent) <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "factorial_definition",
+              "label": "Factorial Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Recall the binomial coefficient formula",
+                  "content": "To solve this problem using the Factorial Formula approach, we use the standard definition of the binomial coefficient from **Topic 1.9** (Binomial theorem).\n\nThe formula for $\\binom{n}{r}$ is:\n\n$$\\binom{n}{r} = \\frac{n!}{r!(n-r)!}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Substitute expressions for n and r",
+                  "content": "We substitute $n = 3k+1$ and $r = 3k-2$ into the formula. \n\nFirst, let's find the difference $(n-r)$ for the denominator:\n$$(3k+1) - (3k-2) = 3k + 1 - 3k + 2 = 3$$\n\nNow, substitute everything into the formula:\n\n$$\\binom{3k+1}{3k-2} = \\frac{(3k+1)!}{(3k-2)!3!}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Expand the larger factorial",
+                  "content": "To simplify the fraction, we expand the larger factorial $(3k+1)!$ in the numerator until it matches the factorial in the denominator $(3k-2)!$. \n\nUsing the property $n! = n \\times (n-1)!$, we get:\n\n$$(3k+1)! = (3k+1)(3k)(3k-1)(3k-2)!$$\n\nSubstituting this back into our expression allows us to cancel the $(3k-2)!$ terms:\n\n$$\\begin{aligned} \\binom{3k+1}{3k-2} &= \\frac{(3k+1)(3k)(3k-1)(3k-2)!}{(3k-2)!3!} \\\\ &= \\frac{(3k+1)(3k)(3k-1)}{3!} \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify the expression",
+                  "content": "We know that $3! = 3 \\times 2 \\times 1 = 6$. We can rewrite the expression and simplify the fraction by canceling common factors.\n\n$$\\begin{aligned} \\frac{3k(3k+1)(3k-1)}{6} &= \\frac{3k}{6} (3k+1)(3k-1) \\\\ &= \\frac{k}{2} (3k+1)(3k-1) \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Expand into a polynomial",
+                  "content": "Finally, we expand the brackets to find the polynomial in $k$. Notice that $(3k+1)(3k-1)$ is a difference of squares.\n\n$$\\begin{aligned} (3k+1)(3k-1) &= (3k)^2 - 1^2 \\\\ &= 9k^2 - 1 \\end{aligned}$$\n\nNow multiply by $\\frac{k}{2}$:\n\n$$\\begin{aligned} \\frac{k}{2} (9k^2 - 1) &= \\frac{k}{2}(9k^2) - \\frac{k}{2}(1) \\\\ &= \\frac{9}{2}k^3 - \\frac{1}{2}k \\end{aligned}$$\n\nThis matches the required polynomial form.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "nCr(7, 4)",
+                        "instructions": "Calculate nCr(7, 4) and compare with the polynomial result"
+                      },
+                      "ti84": {
+                        "expression": "7 nCr 4",
+                        "instructions": "Calculate nCr(7, 4) and compare with the polynomial result"
+                      },
+                      "desmos": {
+                        "expression": "nCr(7, 4)",
+                        "instructions": "Calculate nCr(7, 4) and compare with the polynomial result"
+                      },
+                      "description": "Verify the expansion for a test value (e.g., k=2)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "symmetry_identity",
+              "label": "Symmetry Property",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the Symmetry Property",
+                  "content": "To simplify the binomial coefficient, we can use the **Symmetry Property** of combinations, which states that choosing $r$ items is equivalent to choosing the $n-r$ items not to include.\n\n$$\\binom{n}{r} = \\binom{n}{n-r}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply symmetry to the expression",
+                  "content": "In our expression $\\binom{3k+1}{3k-2}$, we have $n = 3k+1$ and $r = 3k-2$. Let's calculate $n-r$ to find the simpler lower index:\n\n$$\\begin{aligned} n - r &= (3k+1) - (3k-2) \\\\ &= 3k + 1 - 3k + 2 \\\\ &= 3 \\end{aligned}$$\n\nUsing the symmetry property, we can rewrite the coefficient:\n\n$$\\binom{3k+1}{3k-2} = \\binom{3k+1}{3}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Expand using the combination formula",
+                  "content": "Now we calculate $\\binom{3k+1}{3}$ using the standard formula $\\binom{n}{3} = \\frac{n(n-1)(n-2)}{3!}$.\n\nSubstituting $n = 3k+1$:\n\n$$\\binom{3k+1}{3} = \\frac{(3k+1)(3k+1-1)(3k+1-2)}{3!}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify the numerator and denominator",
+                  "content": "We simplify the terms in the numerator and evaluate $3! = 6$:\n\n$$\\begin{aligned} \\binom{3k+1}{3} &= \\frac{(3k+1)(3k)(3k-1)}{6} \\end{aligned}$$\n\nNotice that we can cancel the factor of $3$ in the numerator with the $6$ in the denominator:\n\n$$= \\frac{k(3k+1)(3k-1)}{2}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Expand to find the polynomial",
+                  "content": "Finally, we expand the expression to get the polynomial form. We recognize $(3k+1)(3k-1)$ as a difference of squares:\n\n$$\\begin{aligned} \\frac{k}{2}[(3k+1)(3k-1)] &= \\frac{k}{2}[9k^2 - 1] \\\\ &= \\frac{9}{2}k^3 - \\frac{1}{2}k \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "nCr(16, 13)",
+                        "instructions": "Calculate nCr(16, 13) and compare with the polynomial result."
+                      },
+                      "ti84": {
+                        "expression": "16 nCr 13",
+                        "instructions": "Calculate nCr(16, 13) and compare with the polynomial result."
+                      },
+                      "desmos": {
+                        "expression": "nCr(16, 13)",
+                        "instructions": "Calculate nCr(16, 13) and compare with the polynomial result."
+                      },
+                      "description": "Verify the expansion for k=5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-16T01:55:54.824Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1084866,
+        "content": "Hence find the least integer value of $k$ for which $\\binom{3k+1}{3k-2} > 10^6$",
+        "markscheme": "- Attempt to solve the inequality:\n  $\\frac{9}{2}k^3 - \\frac{1}{2}k > 10^6$ <marks>M1</marks>\n\n- Find the critical value:\n  $k > 60.57\\ldots$ <marks>A1</marks>\n\n- State the least integer value:\n  $k = 61$ <marks>A1</marks>\n\n3 marks total\n\n<note>Allow equality for the critical value step.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "gdc_solver",
+              "label": "GDC Solver or Graphing",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the inequality",
+                  "content": "From the previous part of the question (as implied by the \"Hence\" command), the binomial coefficient simplifies to an algebraic expression involving $k$. We set this greater than $10^6$:\n\n$$4.5k^3 - 0.5k > 10^6$$\n\nTo find the boundary where this inequality becomes true, we consider the equation:\n\n$$4.5k^3 - 0.5k = 10^6$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Hence",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "10^6",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the critical value",
+                  "content": "Use a graphing calculator (GDC) to find the value of $k$ that satisfies the equation. You can do this by finding the intersection of two graphs or using a numerical equation solver.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4.5*x^3 - 0.5*x = 1000000",
+                        "instructions": "1. Go to Graph menu\n2. Set y1 = 4.5x^3 - 0.5x and y2 = 1000000\n3. Set view window to see the intersection (x from 0 to 70, y up to 1.2x10^6)\n4. Draw the graph\n5. Use G-Solve > ISCT (Intersect) to find the x-value"
+                      },
+                      "ti84": {
+                        "expression": "4.5*x^3 - 0.5*x = 1000000",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = 4.5X^3 - 0.5X\n3. Enter Y2 = 1000000\n4. Press [Window] and adjust settings (e.g., Xmin=0, Xmax=70, Ymin=0, Ymax=1200000)\n5. Press [Graph]\n6. Press [2nd] [Trace] (Calc) and select 5: intersect\n7. Move cursor near the intersection and press [Enter] three times"
+                      },
+                      "desmos": {
+                        "expression": "4.5x^3 - 0.5x = 10^6",
+                        "instructions": "1. Type y = 4.5x^3 - 0.5x\n2. Type y = 1000000\n3. Click the point where the lines cross to see the coordinate"
+                      },
+                      "description": "Find the intersection of the function and the target value"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the critical value",
+                  "content": "From the calculator, the precise intersection point is:\n\n$$k ≈ 60.57$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine the least integer",
+                  "content": "The question asks for the **least integer value** of $k$. Since the function $4.5k^3 - 0.5k$ is increasing for positive $k$, any value greater than $60.57$ will satisfy the inequality.\n\nWe round up to the next integer:\n\n$$k = 61$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4.5(61)^3 - 0.5(61)",
+                        "instructions": "Calculate value at k=61"
+                      },
+                      "ti84": {
+                        "expression": "4.5*61^3 - 0.5*61",
+                        "instructions": "Check k=61 vs k=60"
+                      },
+                      "desmos": {
+                        "expression": "4.5(61)^3 - 0.5(61) = 1,021,384",
+                        "instructions": "Evaluate at k=61"
+                      },
+                      "description": "Verify the result"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "least integer value",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "table_search",
+              "label": "Table of Values",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Simplify the binomial coefficient",
+                  "content": "First, we simplify the binomial coefficient $\\binom{3k+1}{3k-2}$. Using the symmetry property $\\binom{n}{r} = \\binom{n}{n-r}$, we can rewrite the term to simplify the calculation:\n\n$$ \\binom{3k+1}{3k-2} = \\binom{3k+1}{(3k+1)-(3k-2)} = \\binom{3k+1}{3} $$\n\nNow, applying the definition of the binomial coefficient:\n\n$$ \\binom{3k+1}{3} = \\frac{(3k+1)(3k)(3k-1)}{3!} $$\n\n$$ = \\frac{3k(9k^2-1)}{6} $$\n\n$$ = \\frac{k(9k^2-1)}{2} $$\n\n$$ = 4.5k^3 - 0.5k $$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\binom{n}{r} = \\frac{n!}{r!(n-r)!}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Prior learning"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Set up the inequality",
+                  "content": "We need to find the least integer $k$ for which the expression exceeds $10^6$. Substituting our simplified expression into the given inequality:\n\n$$ 4.5k^3 - 0.5k > 10^6 $$\n\nThis matches the form of the function $f(x)$ we will use in the calculator.",
+                  "highlights": [
+                    {
+                      "text": "$$\\binom{3k+1}{3k-2} > 10^6$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Use Table of Values",
+                  "content": "Since we need an integer value for $k$, the **Table of Values** method on your GDC is efficient. \n\nEnter the function $y = 4.5x^3 - 0.5x$ and scroll through integer values of $x$ to find when $y$ first exceeds $1,000,000$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4.5x^3 - 0.5x",
+                        "instructions": "1. Go to Table mode\n2. Enter the function: f(x) = 4.5x^3 - 0.5x\n3. Set the table step to 1\n4. Scroll through values to find when f(x) > 10^6"
+                      },
+                      "ti84": {
+                        "expression": "4.5x^3 - 0.5x",
+                        "instructions": "1. Press [Y=] and enter \\Y1 = 4.5X^3 - 0.5X\\\n2. Press [2nd] [WINDOW] (TBLSET)\n3. Set \\TblStart = 55\\ (to start near the likely answer) and \\\\Delta Tbl = 1\\\n4. Press [2nd] [GRAPH] (TABLE)\n5. Scroll down to find where Y1 > 1000000"
+                      },
+                      "desmos": {
+                        "expression": "4.5x^3 - 0.5x",
+                        "instructions": "1. Define f(x) = 4.5x^3 - 0.5x\n2. Create a table with column x = [58, 59, 60, 61, 62]\n3. Observe the values of f(x) for each integer"
+                      },
+                      "description": "Using Table of Values to solve the inequality"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Analyze the table results",
+                  "content": "Examining the table outputs for integers near the critical value:\n\nFor $k = 60$:\n$$ 4.5(60)^3 - 0.5(60) = 971,970 $$\n(This is less than $1,000,000$)\n\nFor $k = 61$:\n$$ 4.5(61)^3 - 0.5(61) = 1,021,384 $$\n(This is greater than $1,000,000$)\n\nThe threshold is crossed between $k=60$ and $k=61$."
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "The inequality holds true for $k=61$ but not for $k=60$. Therefore, the least integer value is:\n\n$$ k = 61 $$"
+                }
+              ]
+            },
+            {
+              "id": "approximation",
+              "label": "Approximation and Verification",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Simplify the binomial coefficient",
+                  "content": "First, we simplify the binomial coefficient $\\binom{3k+1}{3k-2}$ using the symmetry property $\\binom{n}{r} = \\binom{n}{n-r}$. This makes the expansion much easier to handle algebraically.\n\n$$\\binom{3k+1}{3k-2} = \\binom{3k+1}{(3k+1)-(3k-2)} = \\binom{3k+1}{3}$$",
+                  "highlights": [
+                    {
+                      "text": "$$\\binom{3k+1}{3k-2} > 10^6$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Expand into a polynomial",
+                  "content": "Next, we expand $\\binom{3k+1}{3}$ using the formula $\\binom{n}{r} = \\frac{n!}{r!(n-r)!}$.\n\n$$\\begin{aligned} \\binom{3k+1}{3} &= \\frac{(3k+1)(3k)(3k-1)}{3 \\times 2 \\times 1} \\\\ &= \\frac{3k(9k^2-1)}{6} \\\\ &= \\frac{k(9k^2-1)}{2} \\\\ &= \\frac{9}{2}k^3 - \\frac{1}{2}k \\end{aligned}$$\n\nSubstituting this back into the inequality:\n\n$$4.5k^3 - 0.5k > 10^6$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Approximation method",
+                  "content": "For large values of $k$, the cubic term $4.5k^3$ will be much larger than the linear term $0.5k$. To find an estimate for $k$, we can ignore the $-0.5k$ term and solve the simplified inequality:\n\n$$4.5k^3 \\approx 10^6$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve for k",
+                  "content": "Isolate $k$ and calculate its approximate value:\n\n$$\\begin{aligned} k^3 &\\approx \\frac{10^6}{4.5} \\\\ k &\\approx \\sqrt[3]{\\frac{10^6}{4.5}} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(10^6/4.5)^(1/3)",
+                        "instructions": "1. Type (10^6 / 4.5)^(1/3)\n2. Press [EXE]"
+                      },
+                      "ti84": {
+                        "expression": "(10^6/4.5)^(1/3)",
+                        "instructions": "1. Press [MATH] > 4 to select cubic root or type expression directly\n2. Enter (10^6 / 4.5)^(1/3)\n3. Press [ENTER]"
+                      },
+                      "desmos": {
+                        "expression": "(10^6/4.5)^(1/3)",
+                        "instructions": "Type (10^6 / 4.5)^(1/3) in the input bar"
+                      },
+                      "description": "Calculate the approximate value of k"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Verify integer values",
+                  "content": "The calculation gives $k \\approx 60.57$. Since $k$ must be an integer, we test the closest integers, $k=60$ and $k=61$, in the full expression $4.5k^3 - 0.5k$ to find the exact crossover point.\n\nFor $k=60$:\n$$4.5(60)^3 - 0.5(60) = 971,970$$\nThis is less than $10^6$, so $k=60$ is too small.\n\nFor $k=61$:\n$$4.5(61)^3 - 0.5(61) = 1,021,384$$\nThis is greater than $10^6$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4.5*61^3 - 0.5*61",
+                        "instructions": "1. Enter 4.5*60^3 - 0.5*60\n2. Press [EXE]\n3. Enter 4.5*61^3 - 0.5*61\n4. Press [EXE]"
+                      },
+                      "ti84": {
+                        "expression": "4.5*61^3 - 0.5*61",
+                        "instructions": "1. Enter 4.5*60^3 - 0.5*60\n2. Press [ENTER]\n3. Enter 4.5*61^3 - 0.5*61\n4. Press [ENTER]"
+                      },
+                      "desmos": {
+                        "expression": "4.5(61)^3 - 0.5(61)",
+                        "instructions": "Type 4.5(60)^3 - 0.5(60) and 4.5(61)^3 - 0.5(61)"
+                      },
+                      "description": "Verify values for k=60 and k=61"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "least integer value of $k$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final answer",
+                  "content": "Since $k=61$ is the smallest integer that satisfies the inequality, that is our answer.\n\n$$k = 61$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-16T01:58:01.058Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467524,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "358c5ebe-94e3-4596-8659-1556ac80b5a7",
+    "specification": "In a card game, players often form hands of cards to compete against each other. A player wants to create a 5-card hand that contains exactly 3 aces from a standard deck of 52 cards.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084787,
+        "content": "Determine the number of aces and non-aces in the deck.",
+        "markscheme": "- Identify number of aces and non-aces: 4 aces and 48 non-aces <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "direct_deduction",
+              "label": "Direct Deduction",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify deck composition",
+                  "content": "First, we identify the basic properties of the deck given in the question. A standard deck contains 52 cards in total. Within this deck, there are 4 suits, and each suit contains one ace. Therefore, there are 4 aces.",
+                  "highlights": [
+                    {
+                      "text": "standard deck of 52 cards",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate non-aces",
+                  "content": "Using the **Direct Deduction** approach, we subtract the number of aces from the total number of cards to determine the number of non-aces:\n\n$$ \\text{Non-aces} = \\text{Total cards} - \\text{Aces} $$\n\n$$ \\text{Non-aces} = 52 - 4 $$\n\n$$ \\text{Non-aces} = 48 $$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "52-4",
+                        "instructions": "Type 52 - 4 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "52-4",
+                        "instructions": "Type 52 - 4 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "52-4",
+                        "instructions": "Type 52 - 4"
+                      },
+                      "description": "Calculate the number of non-aces"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the final counts",
+                  "content": "We have determined the composition of the deck relevant to the problem:\n\n*   **Aces:** 4\n*   **Non-aces:** 48\n\nThis provides the necessary values to solve probability or combination problems involving this deck."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:50:01.335Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1084788,
+        "content": "Calculate the number of ways to select 3 aces from the 4 available aces in the deck.",
+        "markscheme": "- Recognise need to choose 3 out of the 4 aces\n- Calculate ways to choose aces: $\\binom{4}{3} = 4$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084789,
+        "content": "Find the number of ways to select 2 non-aces from the remaining 48 cards in the deck.",
+        "markscheme": "- Recognise need to choose 2 more cards from the 48 non-ace cards\n- Setup calculation: $\\binom{48}{2}$ <marks>M1</marks>\n- Calculate number of ways to choose non-aces: $\\frac{48 \\times 47}{2} = 1128$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084790,
+        "content": "Calculate the total number of distinct 5-card hands that contain exactly 3 aces.",
+        "markscheme": "- Apply multiplication principle (ways to choose aces $\\times$ ways to choose non-aces)\n- Calculate total hands: $4 \\times 1128 = 4512$ <marks>A1</marks>\n\n1 mark total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "combinations_product",
+              "label": "Product of Combinations",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Break down the requirements",
+                  "content": "To form a 5-card hand with exactly 3 aces, we need to choose cards from two distinct groups within the standard 52-card deck:\n\n1.  **Aces**: We need to choose **3** cards from the **4** available aces.\n2.  **Non-Aces**: The remaining $5-3=2$ cards must be chosen from the non-ace cards. There are $52 - 4 = 48$ non-ace cards available.\n\nSince the order of cards in a hand does not matter, we use **combinations** ($^nC_r$ or $\\binom{n}{r}$) rather than permutations.",
+                  "highlights": [
+                    {
+                      "text": "exactly 3 aces",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "standard deck of 52 cards",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate ways to choose Aces",
+                  "content": "First, calculate the number of ways to select 3 aces from the 4 aces in the deck.\n\n$$\\binom{4}{3} = \\frac{4!}{3!(4-3)!} = 4$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4C3",
+                        "instructions": "Go to Run-Matrix > OPTN > PROB > nCr. Enter 4, then nCr, then 3."
+                      },
+                      "ti84": {
+                        "expression": "4 nCr 3",
+                        "instructions": "Press MATH > PROB > nCr. Enter 4, then nCr, then 3."
+                      },
+                      "desmos": {
+                        "expression": "nCr(4, 3)",
+                        "instructions": "Type nCr(4, 3)"
+                      },
+                      "description": "Calculate nCr for Aces"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate ways to choose Non-Aces",
+                  "content": "Next, calculate the number of ways to select the remaining 2 cards from the 48 non-ace cards.\n\n$$\\binom{48}{2} = \\frac{48!}{2!(48-2)!} = \\frac{48 \\times 47}{2} = 1128$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "48C2",
+                        "instructions": "Go to Run-Matrix > OPTN > PROB > nCr. Enter 48, then nCr, then 2."
+                      },
+                      "ti84": {
+                        "expression": "48 nCr 2",
+                        "instructions": "Press MATH > PROB > nCr. Enter 48, then nCr, then 2."
+                      },
+                      "desmos": {
+                        "expression": "nCr(48, 2)",
+                        "instructions": "Type nCr(48, 2)"
+                      },
+                      "description": "Calculate nCr for Non-Aces"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply multiplication principle",
+                  "content": "To find the total number of distinct hands, multiply the number of ways to choose the aces by the number of ways to choose the non-aces. This is known as the **product rule** for independent selections.\n\n$$\\text{Total Hands} = \\binom{4}{3} \\times \\binom{48}{2}$$ \n\n$$\\text{Total Hands} = 4 \\times 1128$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4 * 1128",
+                        "instructions": "Multiply the previous results."
+                      },
+                      "ti84": {
+                        "expression": "4 * 1128",
+                        "instructions": "Multiply the previous results."
+                      },
+                      "desmos": {
+                        "expression": "4 * 1128",
+                        "instructions": "Multiply the results."
+                      },
+                      "description": "Calculate the final product"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "The total number of distinct 5-card hands containing exactly 3 aces is:\n\n$$4512$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:51:34.693Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467465,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "38b5276a-966c-4b59-bc3d-1ac4b0a8b702",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084911,
+        "content": "Three cats and four dogs are seated randomly on a straight bench. Find the probability that the cats sit together and the dogs sit together.",
+        "markscheme": "### Method 1\n- State the total number of arrangements: $7!$ <marks>A1</marks>\n- Calculate the number of ways for cats and dogs to sit together: $3! \\\times 4! \\\times 2$ <marks>M1 A1</marks>\n- Find the probability: $\\frac{3! \\\times 4! \\\times 2}{7!}$ <marks>M1</marks>\n- Simplify the expression: $\\frac{2 \\\times 3 \\\times 4! \\\times 2}{7 \\\times 6 \\\times 5 \\\times 4!}$\n- State the final answer: $\\frac{2}{35}$ <marks>A1</marks>\n\n### Method 2\n- Calculate the probability by summing the two mutually exclusive cases:\n$$ \\frac{3}{7} \\\times \\frac{2}{6} \\\times \\frac{1}{5} + \\frac{4}{7} \\\times \\frac{3}{6} \\\times \\frac{2}{5} \\\times \\frac{1}{4} $$ <marks>M1 A1 A1</marks>\n- State the final answer: $\\frac{2}{35}$ <marks>M1 A1</marks>\n\n5 marks total\n\n<note>Method 1: Award M1 A0 for the second step if the factor of 2 is missing.</note>\n<note>Method 1: Award M1 for attempting to write as a probability.</note>\n<note>Method 2: Accept $\\frac{3}{7} \\\times \\frac{2}{6} \\\times \\frac{1}{5} \\\times 2$ or $\\frac{4}{7} \\\times \\frac{3}{6} \\\times \\frac{2}{5} \\\times \\frac{1}{4} \\\times 2$.</note>\n<note>Both Methods: Award A0 for the final answer if not fully simplified.</note>59:T660,**METHOD 1**\n\n* **State** the total number of arrangements of all papers: $18!$ <marks>A1</marks>\n* **Calculate** the number of arrangements where pairs of the specific papers are adjacent: $3! \\\times 17!$ <marks>A1</marks>\n* **Recognize** that this includes two copies of each \"triple\" <marks>R1</marks>\n* **Calculate** the number of arrangements where all three specific papers are adjacent: $3! \\\times 16!$ <marks>A1</marks>\n* **Subtract** the invalid cases from the total: $18! - 3! \\\times 17! + 3! \\\times 16!$ <marks>M1</marks><marks>A1</marks>\n  $= 4.39 \\\times 10^{15}$\n\n**METHOD 2**\n\n* **Consider** the 15 papers that are not subject to restrictions <marks>M1</marks>\n* **State** that these 15 papers can be arranged in $15!$ ways <marks>A1</marks>\n* **Calculate** the number of ways to position the three specific papers in the available gaps: $16 \\\times 15 \\\times 14 = 3360$ <marks>M1</marks><marks>A1</marks>\n* **Calculate** the total number of arrangements: $16 \\\times 15 \\\times 14 \\\times 15!$ <marks>M1</marks><marks>A1</marks>\n  $= 4.39 \\\times 10^{15}$\n\n**METHOD 3**\n\n* **State** the total number of arrangements of all papers: $18!$ <marks>A1</marks>\n* **Calculate** the number of arrangements with exactly two of the specific papers adjacent: $3! \\\times 15! \\\times 16 \\\times 15$ <marks>M1</marks><marks>A1</marks>\n* **Calculate** the number of arrangements with all three specific papers adjacent: $3! \\\times 16!$ <marks>A1</marks>\n* **Subtract** the restricted cases from the total: $18! - 3! \\\times 16! - 3! \\\times 15! \\\times 16 \\\times 15$ <marks>M1</marks><marks>A1</marks>\n  $= 4.39 \\\times 10^{15}$\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467565,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "492bb793-5c56-4409-960b-f3be995409ea",
+    "specification": "A password consists of 6 characters, each of which can be a digit (0-9) or a letter (A-Z).",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1084843,
+        "content": "Find how many different passwords can be created if repetition of characters is allowed.",
+        "markscheme": "- Identify total available characters: $10 \\text{ digits} + 26 \\text{ letters} = 36$ characters <marks>A1</marks>\n\n- Recognize that since repetition is allowed, each position has 36 choices <marks>M1</marks>\n\n- Calculate total number of passwords: $36^6$ (or $2{,}176{,}782{,}336$) <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct final answer with clear working shown</note>\n\n<examTip>Remember to identify whether repetition is allowed or not as this affects the calculation method</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084844,
+        "content": "Find how many different passwords can be created if repetition of characters is not allowed.",
+        "markscheme": "- Identify total available characters: $10 \\text{ digits} + 26 \\text{ letters} = 36$ characters <marks>A1</marks>\n\n- Use permutation formula for 6 characters without repetition: $P(36,6) = 36 \\times 35 \\times 34 \\times 33 \\times 32 \\times 31$ <marks>M1</marks>\n\n2 marks total\n\n<note>Award full marks for correct answer with clear working. The evaluated answer is $1{,}402{,}410{,}240$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467507,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "49bb6e5f-532f-4266-81da-058329db382d",
+    "specification": "For $n\\in\\mathbb{N}$, consider the identity\n$$\\sum_{r=1}^n r\\binom{n}{r}=n2^{\\,n-1}.$$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073671,
+        "content": "Show algebraically that\n$$r\\binom{n}{r}=n\\binom{n-1}{r-1}.$$",
+        "markscheme": "- State the definition of the binomial coefficient: $\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}$ <marks>M1</marks>\n- Substitute into the LHS expression: $r\\binom{n}{r} = r \\dfrac{n!}{r!(n-r)!} = \\dfrac{n!}{(r-1)!(n-r)!}$ <marks>M1</marks>\n- Factor $n$ from $n!$ and identify terms for the RHS: $\\dfrac{n(n-1)!}{(r-1)!((n-1)-(r-1))!} = n\\binom{n-1}{r-1}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "lhs-factorial-expansion",
+              "label": "Working from LHS (Decomposition)",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "State the binomial coefficient definition",
+                  "content": "To solve this algebraically, we first need the definition of the binomial coefficient $\\binom{n}{r}$. This is a fundamental formula in the **Topic 1: Number and Algebra** syllabus.\n\n$$\\binom{n}{r} = \\frac{n!}{r!(n-r)!}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Substitute into the LHS",
+                  "content": "We are working from the left-hand side (LHS). Substitute the definition of $\\binom{n}{r}$ into the expression $r\\binom{n}{r}$.\n\n$$\\text{LHS} = r \\times \\frac{n!}{r!(n-r)!}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Decompose the factorials",
+                  "content": "We need to expand the factorials to find common terms. Use the factorial property $x! = x \\times (x-1)!$ to decompose $n!$ and $r!$.\n\n- Replace $n!$ with $n(n-1)!$\n- Replace $r!$ with $r(r-1)!$\n\nSubstituting these back into our expression:\n\n$$= r \\times \\frac{n(n-1)!}{r(r-1)!(n-r)!}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify the expression",
+                  "content": "Now we can simplify the fraction. The $r$ in the numerator cancels out with the $r$ in the denominator. We can also move the factor $n$ to the front of the expression.\n\n$$= n \\times \\frac{(n-1)!}{(r-1)!(n-r)!}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Identify the RHS form",
+                  "content": "To match the right-hand side, we need to recognize that the remaining fraction is a binomial coefficient. \n\nNotice that the denominator term $(n-r)$ can be written as $(n-1) - (r-1)$.\n\n$$= n \\times \\frac{(n-1)!}{(r-1)!((n-1)-(r-1))!}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final result",
+                  "content": "The fraction is exactly the definition of $\\binom{n-1}{r-1}$. Substituting this notation back in gives us the required right-hand side.\n\n$$= n\\binom{n-1}{r-1}$$",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "rhs-factorial-combination",
+              "label": "Working from RHS (Composition)",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "State the Right-Hand Side",
+                  "content": "We will start with the expression on the right-hand side (RHS) and transform it to match the left-hand side (LHS).\n\n$$ \\text{RHS} = n\\binom{n-1}{r-1} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply binomial coefficient definition",
+                  "content": "Using the definition of the binomial coefficient $\\binom{n}{k} = \\frac{n!}{k!(n-k)!}$, we substitute for $\\binom{n-1}{r-1}$ by replacing $n$ with $n-1$ and $k$ with $r-1$:\n\n$$ \\binom{n-1}{r-1} = \\frac{(n-1)!}{(r-1)!((n-1)-(r-1))!} $$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\binom{n}{r}=\\frac{n!}{r!(n-r)!}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Prior learning"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify the denominator",
+                  "content": "Simplify the term $((n-1)-(r-1))$ in the denominator:\n\n$$ (n-1-r+1) = n-r $$\n\nSo the expression becomes:\n\n$$ n\\binom{n-1}{r-1} = n \\times \\frac{(n-1)!}{(r-1)!(n-r)!} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Combine terms in numerator",
+                  "content": "Use the factorial property $n \\times (n-1)! = n!$ to combine the terms in the numerator:\n\n$$ \\frac{n(n-1)!}{(r-1)!(n-r)!} = \\frac{n!}{(r-1)!(n-r)!} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Adjust denominator to match LHS",
+                  "content": "To match the Left-Hand Side form $r\\binom{n}{r}$, we need $r!$ in the denominator. We multiply the numerator and denominator by $r$:\n\n$$ \\frac{n!}{(r-1)!(n-r)!} \\times \\frac{r}{r} = \\frac{r \\cdot n!}{r(r-1)!(n-r)!} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Form the binomial coefficient",
+                  "content": "Recognizing that $r(r-1)! = r!$ in the denominator, we can rewrite the expression:\n\n$$ \\frac{r \\cdot n!}{r!(n-r)!} = r \\left( \\frac{n!}{r!(n-r)!} \\right) $$\n\nSubstitute the definition of $\\binom{n}{r}$ back into the expression:\n\n$$ r \\left( \\binom{n}{r} \\right) = r\\binom{n}{r} = \\text{LHS} $$\n\nWe have successfully shown that RHS = LHS."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:57:39.102Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073672,
+        "content": "Use the result from part 1 to deduce that\n$$\\sum_{r=1}^n r\\binom{n}{r} = n2^{\\,n-1}.$$",
+        "markscheme": "- Substitute the identity from part 1 into the summation: $\\sum_{r=1}^n n\\binom{n-1}{r-1}$ <marks>M1</marks>\n- Factor out the constant $n$: $n\\sum_{r=1}^n \\binom{n-1}{r-1}$ <marks>A1</marks>\n- Apply change of index $k=r-1$ or recognize the sum of binomial coefficients: $n\\sum_{k=0}^{n-1} \\binom{n-1}{k}$ <marks>M1</marks>\n- Apply the binomial theorem $\\sum_{k=0}^m \\binom{m}{k} = 2^m$ with $m=n-1$ to obtain $n(2^{n-1})$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073673,
+        "content": "Use the extended binomial theorem to expand $(1+x)^{-3}$ up to and including the term in $x^3$.",
+        "markscheme": "- State the general binomial expansion formula for negative powers: $(1+x)^p = 1 + px + \\dfrac{p(p-1)}{2!}x^2 + \\dots$ <marks>M1</marks>\n- Substitute $p=-3$ into the formula: $1 + (-3)x + \\dfrac{-3(-4)}{2}x^2 + \\dfrac{-3(-4)(-5)}{6}x^3$ <marks>M1</marks>\n- Simplify coefficients to find the expansion: $1 - 3x + 6x^2 - 10x^3$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "extended_binomial_formula",
+              "label": "Extended Binomial Theorem Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "State the expansion formula",
+                  "content": "Since the power $n = -3$ is a negative integer, we must use the extended binomial theorem formula (found in **Topic 1.10: Binomial with negative indices**). For any rational $n$, the expansion is:\n\n$$(1+x)^n = 1 + nx + \\frac{n(n-1)}{2!}x^2 + \\frac{n(n-1)(n-2)}{3!}x^3 + \\dots$$",
+                  "highlights": [
+                    {
+                      "text": "extended binomial theorem",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Substitute the power",
+                  "content": "Substitute $n = -3$ into the formula up to the term in $x^3$:\n\n$$(1+x)^{-3} = 1 + (-3)x + \\frac{-3(-3-1)}{2!}x^2 + \\frac{-3(-3-1)(-3-2)}{3!}x^3$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify the expressions",
+                  "content": "Simplify the numerators and factorials to find the coefficients:\n\n$$\\begin{aligned} (1+x)^{-3} &= 1 - 3x + \\frac{-3(-4)}{2}x^2 + \\frac{-3(-4)(-5)}{6}x^3 \\\\ &= 1 - 3x + \\frac{12}{2}x^2 + \\frac{-60}{6}x^3 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(-3*-4)/2\n(-3*-4*-5)/6",
+                        "instructions": "Calculate the fractions directly:"
+                      },
+                      "ti84": {
+                        "expression": "(-3*-4)/2\n(-3*-4*-5)/6",
+                        "instructions": "Calculate the fractions directly:"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{-3(-4)}{2}\n\\frac{-3(-4)(-5)}{6}",
+                        "instructions": "Type the expressions into empty lines:"
+                      },
+                      "description": "Calculate the coefficients for the x² and x³ terms"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final expansion",
+                  "content": "Perform the final division to write the expanded form:\n\n$$(1+x)^{-3} = 1 - 3x + 6x^2 - 10x^3$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:51:51.392Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459227,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4a2f8072-8e9d-43a8-b62f-12d1f7b5840d",
+    "specification": "Let $n\\in\\mathbb{N}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084667,
+        "content": "(a) Show algebraically that\n\\[\n(n-r)\\binom{n}{r}=n\\binom{n-1}{r}.\n\\]",
+        "markscheme": "- **State** the definition of the binomial coefficient: $\\binom{n}{r}=\\frac{n!}{r!(n-r)!}$ <marks>M1</marks>\n\n- **Multiply** by $(n-r)$ to get $(n-r)\\binom{n}{r}=\\dfrac{n!}{r!(n-r-1)!}$ <marks>M1</marks>\n\n- **Rewrite** the numerator as $n(n-1)!$ and identify the result: $n\\cdot\\dfrac{(n-1)!}{r!(n-1-r)!}=n\\binom{n-1}{r}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084668,
+        "content": "(b) Hence evaluate\n\\[\n\\sum_{r=0}^n (n-r)\\binom{n}{r}.\n\\]",
+        "markscheme": "- **Substitute** the identity from part (a): sum becomes $n\\sum_{r=0}^n \\binom{n-1}{r}$ <marks>M1</marks>\n\n- **Recognize** that $\\binom{n-1}{n}=0$, so the sum is effectively $n\\sum_{r=0}^{n-1}\\binom{n-1}{r}$ <marks>M1</marks>\n\n- **Conclude** the value using $\\sum \\binom{m}{k}=2^m$: $n 2^{\\,n-1}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084669,
+        "content": "(c) Expand $(1-x)^{-2}$ up to and including $x^3$.",
+        "markscheme": "- **Attempt** to use binomial expansion with exponent $-2$ and substitute $-x$: $1 + (-2)(-x) + \\frac{-2(-3)}{2!}(-x)^2 + \\dots$ <marks>M1</marks>\n\n- **Calculate** the correct unsimplified terms: $1 + 2x + \\frac{6}{2}x^2 + \\frac{24}{6}x^3$ <marks>M1</marks>\n\n- **State** the correct expansion: $1+2x+3x^2+4x^3$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467386,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4b54cdb6-ab4c-43c9-98ed-fdaee678d27b",
+    "specification": "In a trial examination session a student at a college has to take 18 examination papers including the Mathematics paper, the History paper and the Geography paper. No two of these three papers may be taken consecutively. There is no restriction on the order in which the other examination papers may be taken.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1085171,
+        "content": "Find the number of different orders in which these 18 examination papers may be taken.",
+        "markscheme": "$59",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467792,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "55298c7d-3aae-4ead-b0fa-442163d720e7",
+    "specification": "Let $n\\in\\mathbb{N}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084950,
+        "content": "Show that\n\\[\n\\sum_{r=0}^n \\binom{n}{r}r^2 = n(n+1)2^{\\,n-2}.\n\\]",
+        "markscheme": "- Decompose $r^2$ into $r(r-1)+r$ <marks>M1</marks>\n- Substitute known results $\\sum r(r-1)\\binom{n}{r}=n(n-1)2^{\\,n-2}$ and $\\sum r\\binom{n}{r}=n2^{\\,n-1}$ <marks>M1</marks>\n- Obtain final result $n(n-1)2^{n-2}+n2^{n-1}=n(n+1)2^{n-2}$ <marks>A1</marks>\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084951,
+        "content": "Hence find $\\displaystyle \\sum_{r=0}^n \\binom{n}{r}\\left(r-\\frac{n}{2}\\right)^2$.",
+        "markscheme": "- Expand $\\left(r-\\frac{n}{2}\\right)^2=r^2-nr+\\frac{n^2}{4}$ <marks>M1</marks>\n- Use results: $\\sum r^2\\binom{n}{r}=n(n+1)2^{n-2}$, $\\sum r\\binom{n}{r}=n2^{n-1}$, and $\\sum \\binom{n}{r}=2^n$ <marks>M1</marks>\n- Compute $n(n+1)2^{n-2}-n^2 2^{n-1}+ \\frac{n^2}{4}2^n= n2^{n-2}$ <marks>A1</marks>\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084952,
+        "content": "Expand $(1-x)^{-5}$ up to and including $x^3$.",
+        "markscheme": "- Attempt binomial expansion with $n=-5$ and substituting $-x$ for $x$ <marks>M1</marks>\n- Identify correct coefficients/terms leading to positive series (e.g., $1, (-5)(-x), \\frac{-5(-6)}{2}(-x)^2$) <marks>M1</marks>\n- State the expansion: $1+5x+15x^2+35x^3$ <marks>A1</marks>\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467595,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "640ff496-4bb0-4ae6-8576-bb4384374403",
+    "specification": "A librarian is arranging $10$ different books on a shelf. Among these, there are $5$ novels, $3$ biographies, and $2$ poetry books. How many possible arrangements are there if:",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084808,
+        "content": "all the novels must be next to each other?",
+        "markscheme": "- Treat the $5$ novels as a single block to create $6$ items ($1$ novel block + $3$ biographies + $2$ poetry books) to arrange: $6!$ <marks>M1</marks>\n- Consider the internal arrangement of the $5$ novels within their block: $5!$ <marks>M1</marks>\n- Calculate the total number of arrangements: $6! \\times 5! = 86400$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084809,
+        "content": "the two poetry books must be separated from each other?",
+        "markscheme": "- Calculate the total number of arrangements of all $10$ books without any restrictions: $10! = 3628800$ <marks>M1</marks>\n- Treat the $2$ poetry books as a single block to count arrangements where they are together ($9$ items): $9!$ <marks>M1</marks>\n- Consider the internal arrangement of the $2$ poetry books: $2!$ <marks>M1</marks>\n- Calculate the number of separated arrangements by subtracting the \"together\" arrangements from the total: $3628800 - (9! \\times 2!) = 2903040$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084810,
+        "content": "the biographies must be next to each other, and the poetry books must also be next to each other?",
+        "markscheme": "- Treat the $3$ biographies as one block and the $2$ poetry books as another block, creating $7$ items ($5$ novels + $1$ biography block + $1$ poetry block) to arrange: $7!$ <marks>M1</marks>\n- Consider the internal arrangement of the $3$ biographies within their block: $3!$ <marks>M1</marks>\n- Consider the internal arrangement of the $2$ poetry books within their block: $2!$ <marks>M1</marks>\n- Calculate the total number of arrangements: $7! \\times 3! \\times 2! = 60480$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467482,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7076249f-0388-40c7-aaa4-ffa6060b2aef",
+    "specification": "The researchers are interested in the arrangements of letters in the word \"MISSISSIPPI\".",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1073399,
+        "content": "Determine the total number of distinct arrangements of the letters in the word \"MISSISSIPPI\".",
+        "markscheme": "- Identify the letter counts: M (1), I (4), S (4), P (2) with total $n=11$.\n- Apply the formula for permutations with repetition: $\\frac{11!}{4! \\cdot 4! \\cdot 2!}$ <marks>M1</marks>\n- Simplify and calculate the final result: $\\frac{11 \\times 10 \\times 9 \\times 8 \\times 7 \\times 6 \\times 5}{24 \\times 2} = 34\\,650$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459017,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "716af8e2-3e17-4b07-a1e3-004e31b6aa68",
+    "specification": "A health research team is analyzing the function $(1-2x)^{-3}$ to model the effects of a new treatment.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068097,
+        "content": "Expand this function up to the term in $x^2$.",
+        "markscheme": "- State the binomial expansion formula for negative indices: $(1+u)^n = 1 + nu + \\frac{n(n-1)}{2!}u^2 + \\dots$\n- Attempt to substitute $n = -3$ and $u = -2x$ into the formula <marks>M1</marks>\n- Correct unsimplified expansion: $1 + (-3)(-2x) + \\frac{-3(-4)}{2!} (-2x)^2$ <marks>A1</marks>\n- Calculate the term in $x$: $6x$ <marks>A1</marks>\n- Calculate the term in $x^2$: $24x^2$ <marks>A1</marks>\n- State the final expansion: $1 + 6x + 24x^2$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456784,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "74d4c5b5-6e3d-4eb1-8ff4-504d706d1a07",
+    "specification": "Let $n\\in\\mathbb{N}$ and $x$ be real with $|x|<1$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073342,
+        "content": "Show that\n\\[\n\\sum_{r=0}^n \\binom{n}{r}x^{r}=(1+x)^n.\n\\]",
+        "markscheme": "- State the binomial theorem for $(1+x)^n$: $(1+x)^n = \\binom{n}{0} + \\binom{n}{1}x + \\cdots + \\binom{n}{n}x^n$ <marks>M1</marks>\n- Identify the general term as $\\binom{n}{r}x^r$ <marks>M1</marks>\n- Conclude the sum equals $(1+x)^n$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073343,
+        "content": "Using part 1, prove\n\\[\n\\sum_{r=0}^n r\\binom{n}{r}x^{r-1}=n(1+x)^{n-1}\\quad (x\\neq0).\n\\]",
+        "markscheme": "- Differentiate both sides of the identity in Part 1 with respect to $x$ <marks>M1</marks>\n- Find the derivative of the sum: $\\frac{d}{dx}\\left(\\sum_{r=0}^n \\binom{n}{r}x^r\\right) = \\sum_{r=0}^n r\\binom{n}{r}x^{r-1}$ <marks>A1</marks>\n- Find the derivative of the term $(1+x)^n$: $n(1+x)^{n-1}$ <marks>A1</marks>\n- Equate the results to prove the statement <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073344,
+        "content": "Expand $(1+x)^{-1}$ up to and including $x^3$.",
+        "markscheme": "- Apply the generalized binomial theorem with $p=-1$: $(1+x)^{-1} = 1 + (-1)x + \\frac{(-1)(-2)}{2!}x^2 + \\frac{(-1)(-2)(-3)}{3!}x^3 + \\cdots$ <marks>M1</marks>\n- Calculate coefficients: $1, -1, 1, -1$ <marks>M1</marks>\n- State the expansion: $(1+x)^{-1}=1-x+x^2-x^3+\\cdots$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458981,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7ebc639f-31ea-4e04-84a1-5434b4f3511a",
+    "specification": "A data analyst is tasked with creating unique identification numbers for a new software application. Using the digits $1, 2, 3, 5, 7$ and $9$, they need to determine how many distinct 4-digit identification numbers greater than 5000 can be formed without repeating any digits.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068386,
+        "content": "Find the total number of distinct 4-digit identification numbers that can be formed using these digits, with no restriction on value.",
+        "markscheme": "- Calculate the number of ways to choose 4 digits from the 6 available: $\\binom{6}{4} = 15$ <marks>M1 A1</marks>\n\n- Calculate the number of ways to arrange the 4 selected digits: $4! = 24$ <marks>M1 A1</marks>\n\n- Calculate the total number of distinct 4-digit identification numbers: $15 \\times 24 = 360$ <marks>A1</marks>\n\n<note>Award <marks>M1</marks> for using the permutation formula $^6P_4$ or product principle $6 \\times 5 \\times 4 \\times 3$.</note>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068387,
+        "content": "Determine how many of these identification numbers are greater than 5000.",
+        "markscheme": "- Identify the possible digits for the thousands place ($5, 7, 9$): 3 choices <marks>A1</marks>\n\n- Calculate the number of ways to arrange the remaining 3 digits from the 5 remaining options: $\\binom{5}{3} \\times 3! = 10 \\times 6 = 60$ OR $5 \\times 4 \\times 3 = 60$ <marks>M1</marks>\n\n- Calculate the total number of identification numbers greater than 5000: $3 \\times 60 = 180$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456892,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "82f34de0-41b9-4d3f-aa0f-ce94f0d7eb48",
+    "specification": "For $n\\in\\mathbb{N}$, consider\n\\[\nr(r-1)\\binom{n}{r}=n(n-1)\\binom{n-2}{r-2}.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073369,
+        "content": "Show algebraically that\n\\[\nr(r-1)\\binom{n}{r}=n(n-1)\\binom{n-2}{r-2}.\n\\]",
+        "markscheme": "- Use factorials: $\\displaystyle \\binom{n}{r}=\\frac{n!}{r!(n-r)!}$ and $\\displaystyle \\binom{n-2}{r-2}=\\frac{(n-2)!}{(r-2)!(n-r)!}$. <marks>M1</marks>\n- Compute $r(r-1)\\binom{n}{r}=\\dfrac{n!}{(r-2)!(n-r)!}$. <marks>M1</marks>\n- Note $n(n-1)\\binom{n-2}{r-2}=\\dfrac{n(n-1)(n-2)!}{(r-2)!(n-r)!}=\\dfrac{n!}{(r-2)!(n-r)!}$; equal to the previous expression. <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073370,
+        "content": "Deduce that\n\\[\n\\sum_{r=0}^n r(r-1)\\binom{n}{r}=n(n-1)2^{n-2}.\n\\]",
+        "markscheme": "- From part 1, rewrite the sum as $n(n-1)\\sum_{r=0}^n \\binom{n-2}{r-2}$. <marks>M1</marks>\n- Shift index $s=r-2$ to obtain $n(n-1)\\sum_{s=0}^{n-2}\\binom{n-2}{s}$. <marks>M1</marks>\n- Evaluate via binomial theorem: $\\sum_{s=0}^{n-2}\\binom{n-2}{s}=2^{n-2}$. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073371,
+        "content": "Expand $(1+x)^{-4}$ up to and including $x^3$.",
+        "markscheme": "- Use $(1+x)^p$ coefficients with $p=-4$. <marks>M1</marks>\n- Calculate coefficients: $-4,\\ \\frac{(-4)(-5)}{2}=10,\\ \\frac{(-4)(-5)(-6)}{6}=-20$. <marks>M1</marks>\n- State expansion: $(1+x)^{-4}=1-4x+10x^2-20x^3+\\cdots$. <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459000,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "887816b5-1f1f-4c5d-9aee-52718f4d328d",
+    "specification": "Eight runners compete in a race where there are no tied finishes. Maria and Tom are two of the eight competitors in this race.\nFind the total number of possible ways in which the eight runners can finish if Tom finishes",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068608,
+        "content": "in the position immediately after Maria.",
+        "markscheme": "- State that Tom and Maria finish in that order (as a unit) so we are considering the arrangement of $7$ objects <marks>M1</marks>\n- Calculate the number of ways: $7! = 5040$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068609,
+        "content": "in any position after Maria.",
+        "markscheme": "**METHOD 1**\n\n- State that the number of ways that Maria finishes in front of Tom is equal to the number of ways that Tom finishes in front of Maria <marks>M1</marks>\n- Calculate total number of ways: $8!$ <marks>A1</marks>\n- Calculate the final answer: $\\frac{8!}{2} = 20160$ <marks>A1</marks>\n\n**METHOD 2**\n\n- Calculate the ways the other six runners can finish: $6! = 720$ <marks>A1</marks>\n- When Maria finishes first, Tom can finish in $7$ different positions\n- When Maria finishes second, Tom can finish in $6$ different positions etc\n- Calculate the sum of positions: $7+6+5+4+3+2+1 = 28$ <marks>A1</marks>\n- Hence there are $(7+6+5+4+3+2+1) \\times 6!$ ways\n- Calculate the final answer: $28 \\times 6! = 20160$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456982,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8dce9d43-5ffd-4e5e-bada-3b7f82725d7a",
+    "specification": "Consider the symmetry identity\n\\[\n\\binom{n}{r}=\\binom{n}{n-r}.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073066,
+        "content": "Prove $\\displaystyle \\binom{n}{r}=\\binom{n}{n-r}$ using factorials.",
+        "markscheme": "- Substitute the formula for $\\binom{n}{r}$: $\\binom{n}{r} = \\frac{n!}{r!(n-r)!}$ <marks>M1</marks>\n\n- Substitute the formula for $\\binom{n}{n-r}$: $\\binom{n}{n-r} = \\frac{n!}{(n-r)!(n-(n-r))!} = \\frac{n!}{(n-r)!r!}$ <marks>M1</marks>\n\n- Conclude that both sides are identical <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "factorial_expansion",
+              "label": "Factorial Formula Expansion",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the LHS using factorials",
+                  "content": "First, let's write down the definition of the binomial coefficient for the left-hand side (LHS), $\\binom{n}{r}$, using factorials. This formula is fundamental in **Topic 1: Number and Algebra**.\n\n$$ \\text{LHS} = \\binom{n}{r} = \\frac{n!}{r!(n-r)!} $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply formula to the RHS",
+                  "content": "Now, we apply the same definition to the right-hand side (RHS), $\\binom{n}{n-r}$. \n\nIn the formula $\\frac{n!}{k!(n-k)!}$, we replace the lower value $k$ with $n-r$:\n\n$$ \\text{RHS} = \\binom{n}{n-r} = \\frac{n!}{(n-r)!(n-(n-r))!} $$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Substitute the formula for $\\binom{n}{n-r}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify the denominator",
+                  "content": "Next, we simplify the expression in the denominator. Specifically, look at the term $(n-(n-r))!$.\n\nWe calculate the subtraction inside the parenthesis:\n$$ n - (n - r) = n - n + r = r $$\n\nSo, the term simplifies to $r!$.",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Substitute back and reorder",
+                  "content": "Now we substitute this simplified term back into our RHS equation:\n\n$$ \\text{RHS} = \\frac{n!}{(n-r)!r!} $$\n\nSince multiplication is commutative (meaning $a \\times b = b \\times a$), we can swap the order of the terms in the denominator to match the LHS:\n\n$$ \\text{RHS} = \\frac{n!}{r!(n-r)!} $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Conclusion",
+                  "content": "Comparing our results:\n\n$$ \\text{LHS} = \\frac{n!}{r!(n-r)!} $$\n$$ \\text{RHS} = \\frac{n!}{r!(n-r)!} $$\n\nSince the LHS is identical to the RHS, we have proven the identity:\n\n$$ \\binom{n}{r} = \\binom{n}{n-r} $$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:50:16.109Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073067,
+        "content": "Hence, or otherwise, show that $\\displaystyle \\sum_{r=0}^n \\binom{n}{r}=2^n$.",
+        "markscheme": "- Recognize $\\sum_{r=0}^n \\binom{n}{r}$ as the binomial expansion of $(1+1)^n$ <marks>M1</marks>\n\n- Apply the binomial theorem with $a=1$ and $b=1$ <marks>M1</marks>\n\n- State the final result: $2^n$ <marks>A1</marks>\n\n3 marks total\n\n<note>Accept valid alternative methods, such as symmetry arguments, if fully justified.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073068,
+        "content": "Expand $(1+x)^{-5}$ in ascending powers of $x$, up to and including the term in $x^3$.",
+        "markscheme": "- State the general binomial expansion formula for a negative exponent <marks>M1</marks>\n\n- Calculate the coefficients: $\\binom{-5}{1}=-5$, $\\binom{-5}{2}=\\frac{-5(-6)}{2}=15$, $\\binom{-5}{3}=\\frac{-5(-6)(-7)}{6}=-35$ <marks>M1</marks>\n\n- State the expansion: $1 - 5x + 15x^2 - 35x^3 + \\cdots$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458810,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8ebecf40-c425-4f17-af1b-68893228c989",
+    "specification": "A community organization is forming a volunteer committee of 5 members from a pool of 6 men and 4 women.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068822,
+        "content": "In how many ways can this committee be formed if it must include at least 2 women?",
+        "markscheme": "- Identify the possible cases: 2 women (and 3 men), 3 women (and 2 men), 4 women (and 1 man)\n- Sum the number of ways for each case: $\\binom{4}{2}\\binom{6}{3} + \\binom{4}{3}\\binom{6}{2} + \\binom{4}{4}\\binom{6}{1}$ <marks>M1</marks>\n- Calculate the values: $120 + 60 + 6$ <marks>A1</marks>\n- State the final answer: $186$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457068,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9c7b7699-9b3e-409b-9a40-e50755255987",
+    "specification": "For $n \\in \\mathbb{Z}^+$ and integer $r$ where $0 \\le r \\le n$, consider the identity\n\\[\n(r+1)\\binom{n}{r+1}=(n-r)\\binom{n}{r}.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1073020,
+        "content": "Prove algebraically that\n\\[\n(r+1)\\binom{n}{r+1}=(n-r)\\binom{n}{r}.\n\\]",
+        "markscheme": "- State factorial forms: $\\displaystyle \\binom{n}{r+1}=\\frac{n!}{(r+1)!(n-r-1)!}$ and $\\displaystyle \\binom{n}{r}=\\frac{n!}{r!(n-r)!}$. <marks>M1</marks>\n- Show LHS simplifies: $(r+1)\\binom{n}{r+1} = \\frac{n!(r+1)}{(r+1)!(n-r-1)!} = \\frac{n!}{r!(n-r-1)!}$.\n- Show RHS simplifies: $(n-r)\\binom{n}{r} = \\frac{n!(n-r)}{r!(n-r)!} = \\frac{n!}{r!(n-r-1)!}$. <marks>M1</marks>\n- Conclude the two expressions are equal. <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073021,
+        "content": "Hence show that\n\\[\n\\sum_{r=0}^n (n-r)\\binom{n}{r}=n\\,2^{\\,n-1}.\n\\]",
+        "markscheme": "- From part 1, substitute $(n-r)\\binom{n}{r}=(r+1)\\binom{n}{r+1}$. <marks>M1</marks>\n- Sum over $r=0,\\dots,n$ and shift index $s=r+1$ to get $\\sum_{r=0}^n(n-r)\\binom{n}{r}=\\sum_{s=1}^{n+1} s\\binom{n}{s}$. <marks>M1</marks>\n- Recognize that $\\binom{n}{n+1}=0$, so the sum is $\\sum_{s=0}^n s\\binom{n}{s}$.\n- Use $\\sum_{s=0}^n s\\binom{n}{s}=n2^{\\,n-1}$ (using $s\\binom{n}{s}=n\\binom{n-1}{s-1}$). <marks>M1</marks>\n- Conclude the required sum equals $n2^{\\,n-1}$. <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073022,
+        "content": "Use the generalized binomial theorem to expand $(1+x)^{-2}$ up to and including the term in $x^3$.",
+        "markscheme": "- State the generalized binomial theorem: $(1+x)^p=1+px+\\frac{p(p-1)}{2}x^2+\\frac{p(p-1)(p-2)}{6}x^3+\\cdots$. <marks>M1</marks>\n- Substitute $p=-2$ to find coefficients: $-2,\\ \\frac{(-2)(-3)}{2}=3,\\ \\frac{(-2)(-3)(-4)}{6}=-4$. <marks>M1</marks>\n- State the expansion: $(1+x)^{-2}=1-2x+3x^2-4x^3+\\cdots$. <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458790,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a29119a8-ee09-4f40-9a48-c2d7cbc5e857",
+    "specification": "A school club has $15$ members: $7$ boys and $8$ girls. A committee of $5$ members is to be selected from the club. Calculate the number of ways the committee can be selected if:",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1001247,
+        "content": "there are no restrictions,",
+        "markscheme": "<marks> M1 </marks>: Identifies that $5$ members are chosen from a total of $15$ members, and sets up the combination as $\\binom{15}{5}$.\n            \nNumber of ways = $\\binom{15}{5}$\n\n<marks> A1 </marks>: Correctly calculates the number of ways.\n            \n$\\binom{15}{5} = 3003$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1001248,
+        "content": "a particular boy must be included,",
+        "markscheme": "<marks> M1 </marks>: Adjusts the total number of members and the number to be chosen, as one particular boy is already included. So, $4$ members must be chosen from the remaining $14$ members ($6$ boys and $8$ girls).\n            \nNumber of ways = $\\binom{14}{4}$\n\n<marks> A1 </marks>: Correctly calculates the number of ways.\n            \n$\\binom{14}{4} = 1001$.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1001249,
+        "content": "there must be exactly $3$ girls,",
+        "markscheme": "<marks> M1 </marks>: Calculates the number of ways to choose exactly $3$ girls from $8$: $\\binom{8}{3}$.\n            \n$\\binom{8}{3} = 56$.\n        \n<marks> M1 </marks>: Calculates the number of ways to choose the remaining $2$ members (boys) from $7$ boys: $\\binom{7}{2}$.\n            \n$\\binom{7}{2} = 21$.\n\n\n<marks> A1 </marks>: Multiplies the number of ways for choosing girls and boys to find the total.\n            \nTotal ways = $\\binom{8}{3} \\times \\binom{7}{2} = 56 \\times 21 = 1176$.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1001250,
+        "content": "there must be more boys than girls.",
+        "markscheme": "<marks> M1 </marks>: Identifies the possible combinations of boys and girls for a committee of $5$ where the number of boys is greater than the number of girls.\n            \nPossible compositions: $(5 \\text{ boys}, 0 \\text{ girls})$, $(4 \\text{ boys}, 1 \\text{ girl})$, $(3 \\text{ boys}, 2 \\text{ girls})$.\n\n<marks> M1 </marks>: Sets up the calculations for each possible combination.\n            \nWays for $(5 \\text{ boys}, 0 \\text{ girls})$: $\\binom{7}{5} \\times \\binom{8}{0}$\n\nWays for $(4 \\text{ boys}, 1 \\text{ girl})$: $\\binom{7}{4} \\times \\binom{8}{1}$\n\nWays for $(3 \\text{ boys}, 2 \\text{ girls})$: $\\binom{7}{3} \\times \\binom{8}{2}$\n\n<marks> A1 </marks>: Correctly calculates the number of ways for each case.\n            \n$\\binom{7}{5} \\times \\binom{8}{0} = 21$.\n            \n$\\binom{7}{4} \\times \\binom{8}{1} = 280$.\n            \n$\\binom{7}{3} \\times \\binom{8}{2} = 980$.\n\n<marks> A1 </marks>: Sums the number of ways for all identified cases.\n            \nTotal ways = $21 + 280 + 980 = 1281$.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1327008,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "ba55cee2-d4ae-4d8c-bb34-faf14a3fc549",
+    "specification": "Let $n\\in\\mathbb{N}$ and $k\\in\\mathbb{Z}$ with $0\\le k\\le n$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049657,
+        "content": "Prove the alternating identity\n\\[\n\\sum_{r=0}^k (-1)^r\\binom{n}{r}=(-1)^k\\binom{n-1}{k}.\n\\]",
+        "markscheme": "- Consider $(1-1)^n=0=\\sum_{r=0}^n(-1)^r\\binom{n}{r}$ and split at $k$. <marks>M1</marks>  \n- Use $(r+1)\\binom{n}{r+1}=(n-r)\\binom{n}{r}$ or telescoping with Pascal $\\binom{n}{r}=\\binom{n-1}{r}+\\binom{n-1}{r-1}$ to show partial sums equal $(-1)^k\\binom{n-1}{k}$. <marks>M1</marks>  \n- State the result. <marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049660,
+        "content": "Deduce $\\displaystyle \\sum_{r=0}^n (-1)^r\\,r\\binom{n}{r}=0$.  ",
+        "markscheme": "- Note $\\sum (-1)^r r\\binom{n}{r}=n\\sum (-1)^r\\binom{n-1}{r-1}$. <marks>M1</marks>  \n- Shift index to apply part 1 with $k=n-1$: the alternating sum over all $r-1$ from $0$ to $n-1$ is $0$. <marks>M1</marks>  \n- Conclude the total is $0$. <marks>A1</marks>  ",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049661,
+        "content": "Expand $(1+x)^{-3}$ up to and including $x^3$.  ",
+        "markscheme": "- Generalized binomial with $p=-3$. <marks>M1</marks>  \n- Coefficients $-3,6,-10$. <marks>M1</marks>  \n- $(1+x)^{-3}=1-3x+6x^2-10x^3+\\cdots$. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431643,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "9cec8dab-6aa9-4c78-b76b-28a96f003115",
+    "specification": "A football team manager needs to select $11$ players for the starting lineup from a squad of $16$ players.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084832,
+        "content": "Find the number of different starting lineups possible.",
+        "markscheme": "- Recognize valid approach using combinations: $\\binom{16}{11}$ <marks>M1</marks>\n- $\\binom{16}{11} = 4368$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467500,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "aae3ab59-671a-495f-ac0d-5c1338222a0f",
+    "specification": "A biotechnology company is developing a new treatment and needs to analyze the effectiveness of a specific formula represented by the expression $(1 + 3x)^{\\frac{5}{2}}$. They want to find the coefficient of $x^2$ in the expansion of this expression to understand its impact on treatment outcomes.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1069642,
+        "content": "Calculate the coefficient of $x^2$ in the expansion of $(1 + 3x)^{\\frac{5}{2}}$.",
+        "markscheme": "- **Attempt** to apply the binomial expansion for $(1 + x)^n$ with $n = \\frac{5}{2}$ and replacing $x$ with $3x$. <marks>M1</marks>\n- **State** the general term: $$\\binom{\\frac{5}{2}}{r}(3x)^r$$ <marks>A1</marks>\n- **Substitute** $r = 2$ for the $x^2$ term: $$\\binom{\\frac{5}{2}}{2}(3x)^2 = \\frac{\\frac{5}{2} \\cdot \\frac{3}{2}}{2!} \\cdot 9x^2$$ <marks>A1</marks>\n- **Simplify** the expression: $$= \\frac{15 \\cdot 9}{8}x^2$$ <marks>A1</marks>\n- **State** the coefficient of $x^2$: $$\\frac{135}{8}$$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457367,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "aed336f7-018c-498e-bbdf-3c5ee2e9a21b",
+    "specification": "A team of $12$ scientists is going on an expedition. They need to be divided into three specialized teams: a research team of $6$ scientists, a logistics team of $4$ scientists, and a communication team of $2$ scientists.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1073390,
+        "content": "Find the number of ways the scientists can be assigned to these teams.",
+        "markscheme": "- Recognition of choosing 6 scientists for the research team from 12: $\\binom{12}{6}$ <marks>M1</marks>\n\n- Recognition of choosing 4 scientists for the logistics team from the remaining 6: $\\binom{6}{4}$ <marks>M1</marks>\n\n- Recognition of choosing 2 scientists for the communication team from the remaining 2: $\\binom{2}{2}$ <marks>M1</marks>\n\n- Correct calculation of values: $924$, $15$, $1$ <marks>A1</marks>\n\n- Total number of ways: $924 \\times 15 \\times 1 = 13860$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459012,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "b0a26af4-7341-4e39-ba08-fbf2e8ba3eea",
+    "specification": "Consider a group of 10 people who are planning to form a committee.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084845,
+        "content": "How many different committees of 4 people can be formed from this group?",
+        "markscheme": "- Identify correct combination formula: $\\binom{10}{4}$ <marks>M1</marks>\n\n- Substitute values into formula: $\\binom{10}{4} = \\frac{10!}{4!(10-4)!}$ <marks>A1</marks>\n\n- Simplify: $\\frac{10!}{4!6!} = \\frac{10 \\times 9 \\times 8 \\times 7 \\times 6!}{4 \\times 3 \\times 2 \\times 1 \\times 6!}$\n\n- Calculate final answer: $\\frac{5040}{24} = 210$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084846,
+        "content": "If two specific people, Alice and Bob, must be in the committee, how many different committees of 4 people can be formed?",
+        "markscheme": "- Recognize that since Alice and Bob must be in the committee, select 2 more people from the remaining 8 people <marks>R1</marks>\n\n- Apply combination formula: $\\binom{8}{2} = \\frac{8!}{2!(8-2)!}$ <marks>M1</marks>\n\n- Substitute values: $\\frac{8!}{2!6!} = \\frac{8 \\times 7}{2 \\times 1} = 28$\n\n- Calculate final answer: 28 different possible committees <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct answer with clear working</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467508,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ca00e4f5-e247-48c5-9feb-1b17ce281e94",
+    "specification": "Find the number of ways to arrange the following in a row:",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084918,
+        "content": "$$3$ different books.",
+        "markscheme": "- Calculate number of ways: $3! = 3 \\times 2 \\times 1 = 6$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084919,
+        "content": "$$4$ different coloured balls.",
+        "markscheme": "- Calculate number of ways: $4! = 4 \\times 3 \\times 2 \\times 1 = 24$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467570,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ce863a4a-2336-4dd0-9c62-d6ac2d205dae",
+    "specification": "Let $n \\in \\mathbb{Z}^+$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073391,
+        "content": "Show that\n\\[\n\\sum_{r=0}^n \\binom{n}{r}(-1)^r=(1-1)^n=0.\n\\]",
+        "markscheme": "- Apply the binomial theorem to $(1-1)^n$ <marks>M1</marks>\n- Recognize the expansion equals $\\sum_{r=0}^n\\binom{n}{r}(-1)^r$ <marks>M1</marks>\n- Conclude the value $0$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073392,
+        "content": "Prove that $\\displaystyle \\sum_{r=0}^n (2r-n)\\binom{n}{r}=0$.",
+        "markscheme": "- Partition the sum: $\\sum (2r-n)\\binom{n}{r}=2\\sum r\\binom{n}{r}-n\\sum \\binom{n}{r}$ <marks>M1</marks>\n- Apply standard identities: $\\sum r\\binom{n}{r}=n2^{n-1}$ and $\\sum \\binom{n}{r}=2^n$ <marks>M1</marks>\n- Substitute and simplify: $2(n2^{n-1})-n(2^n)=n2^n-n2^n=0$ <marks>M1</marks>\n- State the conclusion <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073393,
+        "content": "Expand $(1+x)^{-6}$ up to and including $x^3$.",
+        "markscheme": "- Identify the exponent as $-6$ <marks>M1</marks>\n- Calculate the coefficients: $1, -6, 21, -56$ <marks>M1</marks>\n- State the expansion: $(1+x)^{-6}=1-6x+21x^2-56x^3+\\cdots$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459013,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "cfc5600d-c20a-4b7d-b5d1-59bc2f77a6bb",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073420,
+        "content": "Write down and simplify the first three terms, in ascending powers of $x$, in the extended binomial expansion of $(1 - x)^{\\frac{1}{3}}$.",
+        "markscheme": "- Use the binomial expansion formula: $(1 - x)^{\\frac{1}{3}} = 1 + \\frac{1}{3}(-x) + \\frac{\\frac{1}{3}(-\\frac{2}{3})}{2!}(-x)^2 + \\ldots$ <marks>M1</marks>\n- Simplify coefficients: $1 - \\frac{x}{3} - \\frac{x^2}{9}$ <marks>A1 A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073421,
+        "content": "By substituting $x = \\frac{1}{9}$, find a rational approximation to $\\sqrt[3]{9}$.",
+        "markscheme": "- Substitute $x = \\frac{1}{9}$ into the expansion: $1 - \\frac{1}{3}\\left(\\frac{1}{9}\\right) - \\frac{1}{9}\\left(\\frac{1}{9}\\right)^2$ <marks>M1</marks>\n- Simplify to obtain: $1 - \\frac{1}{27} - \\frac{1}{729} = \\frac{701}{729}$ <marks>A1</marks>\n- Equate to LHS and solve: $\\frac{2}{\\sqrt[3]{9}} \\approx \\frac{701}{729} \\Rightarrow \\sqrt[3]{9} \\approx \\frac{1458}{701}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459036,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d7734539-91d5-453c-a2db-d89a7c3e392c",
+    "specification": "No specification provided",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073387,
+        "content": "Express $\\frac{4 + x - 5x^2}{(1+x)(1-2x)(1+3x)}$ in partial fractions.",
+        "markscheme": "- Attempt to set up partial fractions: $\\frac{4 + x - 5x^2}{(1+x)(1-2x)(1+3x)} = \\frac{A}{1+x} + \\frac{B}{1-2x} + \\frac{C}{1+3x}$\n- Multiply by the common denominator: $4 + x - 5x^2 = A(1-2x)(1+3x) + B(1+x)(1+3x) + C(1+x)(1-2x)$ <marks>M1",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073388,
+        "content": "Hence obtain the expansion of $\\frac{4 + x - 5x^2}{(1+x)(1-2x)(1+3x)}$ in ascending powers of $x$, up to and including the term in $x^2$.",
+        "markscheme": "$59",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459010,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "df776cf9-10f5-44e9-ad87-765d872541c6",
+    "specification": "Consider the collection of six-digit positive integers that can be created from the digits $0, 1, 2, 3, 4, 5, 6, 7, 8,$ and $9$.\nDetermine the total number of six-digit positive integers that can be constructed such that:",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084958,
+        "content": "the digits are unique.",
+        "markscheme": "- Attempt to calculate the number of arrangements: $9 \\times 9 \\times 8 \\times 7 \\times 6 \\times 5$ <marks>M1</marks>\n\n- Calculate the final result: $136080$ $\\left( = 9 \\times \\frac{9!}{4!} \\right)$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>M1A0</marks> for $10 \\times 9 \\times 8 \\times 7 \\times 6 \\times 5 = {}^{10}P_6 = 151200 = \\frac{10!}{4!}$</note>\n<note>Award <marks>M1A0</marks> for ${}^{9}P_6 = 60480$</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084959,
+        "content": "the digits are unique and are in ascending order.",
+        "markscheme": "**METHOD 1**\n\n- EITHER: State that every unordered subset of $6$ digits from the set of $9$ non-zero digits can be arranged in exactly one way into a $6$-digit number with the digits in ascending order OR state $\\binom{9}{6} \\times 1$ <marks>A1</marks>\n\n- Calculate the result: $84$ <marks>A1</marks>\n\n**METHOD 2**\n\n- EITHER: State that removing $3$ digits from the set of $9$ non-zero digits leaves remaining digits that can be arranged in exactly one way OR state $\\binom{9}{3} \\times 1$ <marks>A1</marks>\n\n- Calculate the result: $84$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467599,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e7a44f52-40e8-4687-bb8d-d5e3aac5a4b3",
+    "specification": "At a gathering of $12$ instructors, seven are male and five are female. A group of five of these instructors go out for a meal together. Determine the possible number of groups in each of the following situations:",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071138,
+        "content": "There are more males than females in the group.",
+        "markscheme": "- Identify two or three possible cases <marks>M1</marks>\n\n- Calculate the total number of possible groups: $\\binom{7}{5} + \\binom{7}{4}\\binom{5}{1} + \\binom{7}{3}\\binom{5}{2}$ <marks>A1 A1</marks>\n\n- $= 21 + 35 \\times 5 + 35 \\times 10$\n\n- State the final answer: $546$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award <marks>A1</marks> for any two correct cases, <marks>A1</marks> for the other one.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071139,
+        "content": "Two of the instructors, Liam and Noah, refuse to go out for a meal together.",
+        "markscheme": "**METHOD 1**\n\n- Identify at least two of the three possible cases: Liam goes, Noah goes, or neither goes <marks>M1</marks>\n\n- Calculate the total number of possible groups: $\\binom{10}{5} + \\binom{10}{4} + \\binom{10}{4}$ <marks>A1</marks>\n\n- $= 252 + 210 + 210$\n\n- State the final answer: $672$ <marks>A1</marks>\n\n**METHOD 2**\n\n- Identify the overall number of groups and the number of cases where both Liam and Noah go <marks>M1</marks>\n\n- Calculate the total number of possible groups: $\\binom{12}{5} - \\binom{10}{3}$ <marks>A1</marks>\n\n- $= 792 - 120$\n\n- State the final answer: $672$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457922,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f097ac03-2030-489f-aaf8-f832b5057c71",
+    "specification": "A renewable energy company models the efficiency of a new solar panel design using the expression $(2 - x)^{-2}$. They want to find the first three terms in the expansion of this expression to evaluate its performance under different conditions.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073416,
+        "content": "Find the first three terms in the expansion of $(2 - x)^{-2}$.",
+        "markscheme": "- Attempt to use binomial expansion for negative indices with $a = 2$, $b = -x$, and $n = -2$ <marks>M1</marks>\n\n- The general formula for the first three terms is $a^n + na^{n-1}b + \\frac{n(n-1)}{2!}a^{n-2}b^2$\n\n- Calculate the first term: $2^{-2} = \\frac{1}{4}$ <marks>A1</marks>\n\n- Calculate the second term: $(-2)(2^{-3})(-x) = \\frac{1}{4}x$ <marks>A1</marks>\n\n- Calculate the third term: $\\frac{(-2)(-3)}{2}(2^{-4})x^2 = \\frac{3}{16}x^2$ <marks>A1</marks>\n\n- State the final expansion: $(2 - x)^{-2} = \\frac{1}{4} + \\frac{1}{4}x + \\frac{3}{16}x^2 + \\ldots$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459032,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

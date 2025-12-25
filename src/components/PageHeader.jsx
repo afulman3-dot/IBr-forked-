@@ -9,10 +9,10 @@ export default function PageHeader() {
   
   // Determine current page type
   const isCheatsheetsPage = location.pathname === '/cheatsheets'
-  const isDownloadsPage = location.pathname === '/downloads'
+  const isQuestionbankPage = location.pathname.includes('/questionbank')
   let currentPage = 'Notes'
   if (isCheatsheetsPage) currentPage = 'Cheatsheets'
-  else if (isDownloadsPage) currentPage = 'Downloads'
+  else if (isQuestionbankPage) currentPage = 'Questionbanks'
 
   const handleOptionClick = (path) => {
     setIsOpen(false)
@@ -36,17 +36,29 @@ export default function PageHeader() {
       <h2
         className="text-white mb-5 sm:mb-20 text-4xl sm:text-2xl font-medium tracking-tight text-center cursor-pointer"
       >
-        <a href="https://pirateib.xyz" target="_blank" rel="noopener noreferrer" className="no-underline hover:underline">
+        <a href="https://pirateib.su" target="_blank" rel="noopener noreferrer" className="no-underline hover:underline">
           Provided by pirateIB
         </a>
+
+        {location.pathname !== '/questionbanks' && (
+          <>
+            <br />
+            <br />
+            <span className="text-xl sm:text-lg">
+              Try out the NEW  <a href="/questionbanks" className="text-red-500 no-underline hover:underline">
+                Questionbanks with AI-powered grading </a> for FREE!
+            </span>
+          </>
+        )}
         
       </h2>
+
+      
 
       {isOpen && (
         <div 
           className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center !mb-0"
           onClick={() => setIsOpen(false)}
-          style={{ animation: 'fade-in 0.3s ease-out' }}
         >
           <div 
             className="flex flex-col gap-6 items-center mb-6"
@@ -54,31 +66,21 @@ export default function PageHeader() {
           >
             <button
               onClick={() => handleOptionClick('/')}
-              className="text-white text-5xl sm:text-7xl font-medium tracking-tight hover:opacity-80 transition-all duration-300 ease-out hover:scale-110 cursor-pointer"
-              style={{ 
-                animation: 'bounce-in 0.3s ease-out'
-              }}
+              className="text-white text-5xl sm:text-7xl font-medium tracking-tight hover:opacity-80 hover:scale-110 cursor-pointer"
             >
               Notes
             </button>
             <button
               onClick={() => handleOptionClick('/cheatsheets')}
-              className="text-white text-5xl sm:text-7xl font-medium tracking-tight hover:opacity-80 transition-all duration-300 ease-out hover:scale-110 cursor-pointer"
-              style={{ 
-                animation: 'bounce-in 0.3s ease-out 0.1s both'
-              }}
+              className="text-white text-5xl sm:text-7xl font-medium tracking-tight hover:opacity-80 hover:scale-110 cursor-pointer"
             >
               Cheatsheets
             </button>
             <button
-              onClick={() => handleOptionClick('/downloads')}
-              className="text-white text-5xl sm:text-7xl font-medium tracking-tight hover:opacity-80 transition-all duration-300 ease-out hover:scale-110 cursor-pointer"
-              style={{ 
-                filter: 'drop-shadow(0 0 30px #ffffff80)',
-                animation: 'bounce-in 0.6s ease-out 0.2s both'
-              }}
+              onClick={() => handleOptionClick('/questionbanks')}
+              className="text-white text-5xl sm:text-7xl font-medium tracking-tight hover:opacity-80 hover:scale-110 cursor-pointer"
             >
-              Downloads
+              Questionbanks
             </button>
           </div>
         </div>

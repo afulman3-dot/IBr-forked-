@@ -1,0 +1,2686 @@
+[
+  {
+    "id": "06b6769c-f57f-4846-bc05-fb999845b59a",
+    "specification": "A car accelerates from rest with an acceleration given by $a(t) = 4t - 2$, where $a$ is in meters per second squared and $t$ is in seconds.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 37607,
+        "content": "Find the velocity of the car as a function of time.",
+        "markscheme": "- Recognize that $v(t) = \\int a(t) \\, dt$ <marks>M1</marks>\n\n- Integrate $a(t) = 4t - 2$ correctly:\n  $v(t) = \\int (4t - 2) \\, dt = 2t^2 - 2t + C$ <marks>A1</marks>\n\n- Use initial condition $v(0) = 0$ to find $C$:\n  $0 = 2(0)^2 - 2(0) + C$\n  Therefore $C = 0$ <marks>M1</marks>\n\n- Final answer: $v(t) = 2t^2 - 2t$ <marks>A1</marks>\n\n<marks>4 marks total</marks>\n\n<note>Award full marks for correct final answer with clear working shown</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37606,
+        "content": "Calculate the distance traveled by the car in the first 5 seconds.",
+        "markscheme": "- Correct identification of integration of velocity function: $\\int_{0}^{5} (2t^2 - 2t) \\, dt$ <marks>M1</marks>\n\n- Correct antiderivative: $\\left[ \\frac{2}{3}t^3 - t^2 \\right]_{0}^{5}$ <marks>A1</marks>\n\n- Substitution of limits: $\\left( \\frac{2}{3}(125) - 25 \\right) - (0 - 0)$ <marks>M1</marks>\n\n- Correct simplification: $\\frac{250}{3} - 25 = \\frac{175}{3}$ <marks>A1</marks>\n\n- Final answer: Distance traveled = $\\frac{175}{3}$ meters <marks>A1</marks>\n\n<note>Award full marks for correct answer with clear working shown</note>\n\n<examTip>Remember to include units in your final answer</examTip>\n\n<marks>5 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1316446,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "27350fa3-f496-4ceb-a9e4-fc276b8a26a3",
+    "specification": "A particle is moving along the curve defined by the function $$y = x^3 - 3x + 2$$. The position of the particle at any time $$t$$ is given by $$(x(t), y(t))$$ where $$x(t)$$ and $$y(t)$$ are the coordinates of the particle at time $$t$$. The following questions explore the motion of the particle along the curve.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075636,
+        "content": "Find the velocity of the particle at time $$t$$ in terms of $$x(t)$$ and $$\\frac{dx}{dt}$$.",
+        "markscheme": "- Recognize that velocity is given by the vector $\\left(\\frac{dx}{dt}, \\frac{dy}{dt}\\right)$ and apply the chain rule $\\frac{dy}{dt} = \\frac{dy}{dx} \\cdot \\frac{dx}{dt}$ <marks>M1</marks>\n\n- Find $\\frac{dy}{dx} = 3x^2 - 3$\n\n- Express the velocity as $\\left(\\frac{dx}{dt}, (3x^2 - 3) \\frac{dx}{dt}\\right)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075637,
+        "content": "Determine the acceleration of the particle at time $$t$$ in terms of $$x(t)$$, $$\\frac{dx}{dt}$$, and $$\\frac{d^2x}{dt^2}$$.",
+        "markscheme": "- Attempt to differentiate the vertical component $\\frac{dy}{dt} = (3x^2 - 3)\\frac{dx}{dt}$ using the product rule <marks>M1</marks>\n\n- Obtain the correct expression for the vertical acceleration:\n  $\\frac{d^2y}{dt^2} = (3x^2 - 3)\\frac{d^2x}{dt^2} + \\frac{dx}{dt} \\cdot (6x)\\frac{dx}{dt} = (3x^2 - 3)\\frac{d^2x}{dt^2} + 6x\\left(\\frac{dx}{dt}\\right)^2$ <marks>A1</marks>\n\n- State the acceleration vector:\n  $\\left( \\frac{d^2x}{dt^2}, (3x^2 - 3)\\frac{d^2x}{dt^2} + 6x\\left(\\frac{dx}{dt}\\right)^2 \\right)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075638,
+        "content": "Find the coordinates of the points on the curve where the vertical component of the velocity is zero, assuming that $$\\frac{dx}{dt} \\neq 0$$.",
+        "markscheme": "- Set the vertical velocity equal to zero: $\\frac{dy}{dt} = (3x^2 - 3)\\frac{dx}{dt} = 0$\n  Since $\\frac{dx}{dt} \\neq 0$, this implies $3x^2 - 3 = 0$ <marks>M1</marks>\n\n- Solve for $x$ to get $x = 1$ and $x = -1$\n\n- Substitute these values into $y = x^3 - 3x + 2$ to find the corresponding $y$-coordinates:\n  $y(1) = 0$ and $y(-1) = 4$\n\n- State the coordinates: $(1, 0)$ and $(-1, 4)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460632,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4d414a11-8afc-4daa-b9b7-742a0bc223bf",
+    "specification": "An object travels along a linear path. Its displacement, $s$ metres, at time $t$ seconds is given by $s = t + \\cos 2t$, $t \\geqslant 0$. The first two times when the object is stationary are denoted by $t_1$ and $t_2$, where $t_1 < t_2$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067521,
+        "content": "Find $t_1$ and $t_2$.",
+        "markscheme": "- Attempt to differentiate displacement with respect to time: $v = \\frac{ds}{dt}$ <marks>M1</marks>\n\n- Correct derivative: $v = 1 - 2\\sin 2t$ <marks>A1</marks>\n\n- Set velocity equal to zero for stationary points: $1 - 2\\sin 2t = 0$ <marks>M1</marks>\n\n- Solve for $2t$: $\\sin 2t = \\frac{1}{2} \\Rightarrow 2t = \\frac{\\pi}{6}, \\frac{5\\pi}{6}$ <marks>A1</marks>\n\n- State correct values for $t$: $t_1 = \\frac{\\pi}{12}$ and $t_2 = \\frac{5\\pi}{12}$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award full marks for correct answers with clear working.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067522,
+        "content": "Find the displacement of the object when $t = t_1$.",
+        "markscheme": "- Attempt to substitute $t_1 = \\frac{\\pi}{12}$ into the expression for $s$: $s = \\frac{\\pi}{12} + \\cos\\left(2 \\cdot \\frac{\\pi}{12}\\right)$ <marks>M1</marks>\n\n- State correct exact value: $s = \\frac{\\pi}{12} + \\frac{\\sqrt{3}}{2}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456570,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "51709455-eb66-49b4-acc0-f36703d2de64",
+    "specification": "**In this question, all lengths are in metres and time is in seconds.**\nConsider two particles, $A_1$ and $A_2$, which start to move at the same time.\nParticle $A_1$ moves in a straight line such that its displacement from a fixed point is given by $s(t) = 10 - \\frac{7}{4}t^2$, for $t \\geq 0$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067427,
+        "content": "Find an expression for the velocity of $A_1$ at time $t$.",
+        "markscheme": "- Recognizing velocity is the derivative of displacement <marks>M1</marks>\n  $v = \\frac{d}{dt}s$ or $\\frac{d}{dt}\\left(10-\\frac{7}{4}t^2\\right)$\n\n- Velocity $= -\\frac{14}{4}t$ or $-\\frac{7}{2}t$ <marks>A1</marks>\n\n2 marks total\n\n<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067428,
+        "content": "Particle $A_2$ also moves in a straight line. The position of $A_2$ is given by $\\mathbf{r} = t\\begin{pmatrix} 4 \\\\ -3 \\end{pmatrix}$.\nThe speed of $A_1$ is greater than the speed of $A_2$ when $t > q$.\nFind the value of $q$.",
+        "markscheme": "- Valid approach to find speed of $A_2$ <marks>M1</marks>\n  e.g., $|\\mathbf{v}|$, $\\sqrt{4^2 + (-3)^2}$\n\n- Correct speed of $A_2$: $5 \\, \\mathrm{m \\, s^{-1}}$ <marks>A1</marks>\n\n- Recognizing relationship between speed and velocity (may be seen in inequality/equation) <marks>R1</marks>\n  e.g., $|-\\frac{7}{2}t|$, speed $= |\\text{velocity}|$, graph of $A_1$ speed, $A_1$ speed $= \\frac{7}{2}t$\n\n- Correct inequality or equation that compares speed or velocity (accept any variable for $q$) <marks>A1</marks>\n  e.g., $|-\\frac{7}{2}t| > 5$, $-\\frac{7}{2}q < -5$, $\\frac{7}{2}q > 5$, $\\frac{7}{2}q = 5$\n\n- $q = \\frac{10}{7}$ (seconds) (accept $t > \\frac{10}{7}$, do not accept $t = \\frac{10}{7}$) <marks>A1</marks>\n\n5 marks total\n\n<note>Do not award the last two A1 marks without the R1.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456537,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "0cee1244-35f8-4fc0-9e03-d52aa05e3f22",
+    "specification": "In this question, all lengths are in metres and time is in seconds.\nA particle moves in a straight line such that its displacement from a fixed point is given by $s(t)=5 t-\\frac{1}{3} t^{3}$, for $t \\geq 0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038524,
+        "content": "Find an expression for the velocity of the particle at time $t$.",
+        "markscheme": "Recognizing velocity is the derivative of displacement\n<marks>M1</marks>\n\ne.g. $v=\\frac{d s}{d t}, \\frac{d}{d t}\\left(5 t-\\frac{1}{3} t^{3}\\right)$\nvelocity $=5-t^{2}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038525,
+        "content": "Find the time $t$ when the particle is at rest.",
+        "markscheme": "Setting velocity equal to zero\n<marks>M1</marks>\n\ne.g. $5-t^{2}=0$\n$t=\\sqrt{5} \\approx 2.24$ seconds\nNote: Accept only the positive root since $t \\geq 0$.\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038526,
+        "content": "Calculate the acceleration of the particle at $t=2$.",
+        "markscheme": "Recognizing acceleration is the derivative of velocity\n<marks>M1</marks>\n\ne.g. $a=\\frac{d v}{d t}, \\frac{d}{d t}\\left(5-t^{2}\\right)$\nacceleration $=-2 t$\nAt $t=2$, acceleration $=-2 \\cdot 2=-4 \\mathrm{~m} \\mathrm{~s}^{-2}$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420380,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "2bda1b70-7cc9-4f02-a6b3-d995259327aa",
+    "specification": "In this question, all lengths are in metres and time is in seconds.\nA particle moves along a straight line with acceleration given by $a(t)=6 \\cos \\left(\\frac{\\pi}{4} t\\right)-\\frac{2}{(t+1)^{2}}$, for $t \\geq 0$. The particle starts from rest at the origin at $t=0$. At times $t_{1}, t_{2}, t_{3}$, where $0<t_{1}<t_{2}<t_{3}<4$, the particle's velocity is zero, and the corresponding displacements $s_{1}, s_{2}, s_{3}$ form an arithmetic sequence.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038565,
+        "content": "Find an expression for the velocity $v(t)$ of the particle.",
+        "markscheme": "Recognizing velocity is the integral of acceleration\n<marks>M1</marks>\n\n$v(t)=\\int\\left(6 \\cos \\left(\\frac{\\pi}{4} t\\right)-\\frac{2}{(t+1)^{2}}\\right) d t=\\frac{6}{\\pi / 4} \\sin \\left(\\frac{\\pi}{4} t\\right)+\\frac{2}{t+1}+c=\\frac{24}{\\pi} \\sin \\left(\\frac{\\pi}{4} t\\right)+\\frac{2}{t+1}+c$\n<marks>A1</marks>\n\nAt $t=0, v(0)=0: 0=\\frac{24}{\\pi} \\sin (0)+\\frac{2}{1}+c, c=-2$\n<marks>M1</marks>\n\n$v(t)=\\frac{24}{\\pi} \\sin \\left(\\frac{\\pi}{4} t\\right)+\\frac{2}{t+1}-2$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038566,
+        "content": "Determine the times $t_{1}, t_{2}, t_{3}$ when the particle is at rest in $0 \\leq t<4$.",
+        "markscheme": "Set $v(t)=0: \\frac{24}{\\pi} \\sin \\left(\\frac{\\pi}{4} t\\right)+\\frac{2}{t+1}-2=0$\n<marks>M1</marks>\n\n$\\frac{24}{\\pi} \\sin \\left(\\frac{\\pi}{4} t\\right)=2-\\frac{2}{t+1}=\\frac{2 t}{t+1}$\n<marks>A1</marks>\n\nNumerically solve for $0 \\leq t<4$ (e.g., graphing): $t_{1} \\approx 0.405, t_{2} \\approx 1.915, t_{3} \\approx 3.412$ <marks>A1</marks>\n<marks>A1</marks>\n\nNote: Award A1 for two correct times, A0 if solutions outside $0 \\leq t<4$ are included.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038567,
+        "content": "Show that $s_{2}-s_{1}=s_{3}-s_{2}$, and find the common difference of the arithmetic sequence.",
+        "markscheme": "Displacement: $s(t)=\\int v(t) d t=\\int\\left(\\frac{24}{\\pi} \\sin \\left(\\frac{\\pi}{4} t\\right)+\\frac{2}{t+1}-2\\right) d t=-\\frac{96}{\\pi^{2}} \\cos \\left(\\frac{\\pi}{4} t\\right)+$ \n\n$2 \\ln (t+1)-2 t+c, s(0)=0$ gives $c=\\frac{96}{\\pi^{2}}$\n<marks>M1</marks>\n\n$s(t)=-\\frac{96}{\\pi^{2}} \\cos \\left(\\frac{\\pi}{4} t\\right)+2 \\ln (t+1)-2 t+\\frac{96}{\\pi^{2}}$\n<marks>A1</marks>\n\nEvaluate at $t_{1}, t_{2}, t_{3}: s_{1} \\approx-0.514, s_{2} \\approx-0.759, s_{3} \\approx-1.004$. Check: $s_{2}-s_{1} \\approx$\n\n$-0.245, s_{3}-s_{2} \\approx-0.245$, so $s_{2}-s_{1}=s_{3}-s_{2}$\n<marks>A1</marks>\n\nCommon difference $\\approx-0.245$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038568,
+        "content": "Calculate the total distance travelled by the particle from $t=0$ to $t=4$.",
+        "markscheme": "Distance $=\\int_{0}^{0.405} v(t) d t-\\int_{0.405}^{1.915} v(t) d t+\\int_{1.915}^{3.412} v(t) d t-\\int_{3.412}^{4} v(t) d t$\n<marks>M1</marks>\n\nUse $s(t): \\approx s(0.405)-[s(1.915)-s(0.405)]+[s(3.412)-s(1.915)]-[s(4)-s(3.412)]$\n<marks>A1</marks>\n\n$\\approx-0.514-(-0.759+0.514)+(-1.004+0.759)-(-1.208+1.004) \\approx 0.694$\n<marks>A1</marks>\n\nVerify velocity signs at intervals\n<marks>A1</marks>\n\nTotal distance $\\approx 0.694 \\mathrm{~m}$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420394,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "311ab52b-ce2c-4350-a11e-b747d8ffe881",
+    "specification": "In this question, all lengths are in metres and time is in seconds.\n\nTwo particles, A and B , move along the same straight line. Particle A has velocity $v_{A}(t)=t e^{-0.5 t}+2 \\cos \\left(\\frac{\\pi}{6} t\\right)$, for $0 \\leq t \\leq 12$. Particle B has displacement $s_{B}(t)=6 t-\\frac{1}{3} t^{2}$, for $t \\geq 0$. Both particles start at the origin at $t=0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038559,
+        "content": "Find the time when particle A's acceleration is zero in $0 \\leq t \\leq 12$.",
+        "markscheme": "Acceleration: $a_{A}(t)=\\frac{d}{d t}\\left(t e^{-0.5 t}+2 \\cos \\left(\\frac{\\pi}{6} t\\right)\\right)=e^{-0.5 t}-0.5 t e^{-0.5 t}-\\frac{2 \\pi}{6} \\sin \\left(\\frac{\\pi}{6} t\\right)=$ \n\n\n$e^{-0.5 t}(1-0.5 t)-\\frac{\\pi}{3} \\sin \\left(\\frac{\\pi}{6} t\\right)$\n<marks>M1</marks>\n\nSet $a_{A}(t)=0: e^{-0.5 t}(1-0.5 t)=\\frac{\\pi}{3} \\sin \\left(\\frac{\\pi}{6} t\\right)$\n<marks>A1</marks>\n\nNumerically solve (e.g., graphing or iteration), find $t \\approx 2.83$\n<marks>A1</marks><marks>A1</marks>\n\nVerify single solution in $0 \\leq t \\leq 12$ (e.g., test endpoints or second derivative)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038560,
+        "content": "Determine the times when particles A and B have the same velocity.",
+        "markscheme": "Velocity of B: $v_{B}(t)=\\frac{d}{d t}\\left(6 t-\\frac{1}{3} t^{2}\\right)=6-\\frac{2}{3} t$\n<marks>M1</marks>\n\nSet $v_{A}(t)=v_{B}(t): t e^{-0.5 t}+2 \\cos \\left(\\frac{\\pi}{6} t\\right)=6-\\frac{2}{3} t$\n<marks>A1</marks>\n\nNumerically solve, find $t \\approx 1.45,7.73$\n<marks>A1</marks>\n<marks>A1</marks>\n\nNote: Award A1 for each correct time, A0 if solutions outside $0 \\leq t \\leq 12$ are included.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038561,
+        "content": "Find the time when the distance between particles A and B is minimized in $0 \\leq$ $t \\leq 12$.",
+        "markscheme": "Displacement of A: $s_{A}(t)=\\int\\left(t e^{-0.5 t}+2 \\cos \\left(\\frac{\\pi}{6} t\\right)\\right) d t=-2 t e^{-0.5 t}-4 e^{-0.5 t}+\\frac{12}{\\pi} \\sin \\left(\\frac{\\pi}{6} t\\right)+$ \n\n$c, c=0\\left(\\right.$ since $\\left.s_{A}(0)=0\\right)$\n<marks>M1</marks>\n\n\nDistance: $\\left|s_{A}(t)-s_{B}(t)\\right|=\\left|-2 t e^{-0.5 t}-4 e^{-0.5 t}+\\frac{12}{\\pi} \\sin \\left(\\frac{\\pi}{6} t\\right)-\\left(6 t-\\frac{1}{3} t^{2}\\right)\\right|$\n<marks>A1</marks>\n\nMinimize by setting derivative to zero: $v_{A}(t)-v_{B}(t)=t e^{-0.5 t}+2 \\cos \\left(\\frac{\\pi}{6} t\\right)-$ \n\n$\\left(6-\\frac{2}{3} t\\right)=0$ (from part (b))\n<marks>A1</marks>\n\n\nSolutions $t \\approx 1.45,7.73$. Check endpoints: distance at $t=0,12$ larger. Minimum\nat $t \\approx 1.45$ or 7.73 (e.g., compare values)\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420392,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "05d6c47f-b5e3-42f1-8624-b686aee59ab7",
+    "specification": "An object moves in a straight path such that its speed, $v \\text{ m s}^{-1}$, at time $t$ seconds is given by \n\n$$v=4t^2-6t+9-2\\sin(4t), \\quad 0 \\leq t \\leq 1$$\n\nThe object’s acceleration is zero at $t=T$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1065860,
+        "content": "Determine the value of $T$.",
+        "markscheme": "- Attempt to find the value of $t$ when $\\frac{dv}{dt} = 0$ <marks>M1</marks>\n\n- $T = 0.465$ s <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1065861,
+        "content": "Let $d_1$ be the distance covered by the object from $t=0$ to $t=T$ and let $d_2$ be the distance covered by the object from $t=T$ to $t=1$.\nDemonstrate that $d_2 > d_1$.",
+        "markscheme": "- Attempt to find the value of either $d_1=\\int_0^{0.46496}v\\,dt$ or $d_2=\\int_{0.46496}^1v\\,dt$ <marks>M1</marks>\n\n- $d_1=3.02758...$ <marks>A1</marks>\n\n- $d_2=3.47892...$ <marks>A1</marks>\n\n- So $d_2 > d_1$ <marks>AG</marks>\n\n3 marks total\n\n<note>Award as above for obtaining, for example, $d_2-d_1=0.45133...$ or $\\frac{d_2}{d_1}=1.14907...$</note>\n\n<note>Award a maximum of M1A1A0FT for use of an incorrect value of $T$ from part (a).</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455955,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "153a69cb-8b99-4827-a4b3-2e712892a3dc",
+    "specification": "The velocity of a particle is given by $v(t) = 4t - 5$, where $t$ is in seconds and $v$ is in $\\text{m s}^{-1}$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074792,
+        "content": "Find the displacement of the particle from $t = 0$ to $t = 4$.",
+        "markscheme": "- Recognize that displacement is the integral of velocity: $s = \\int v(t) \\, dt$ <marks>M1</marks>\n\n- Set up the definite integral: $\\int_{0}^{4} (4t - 5) \\, dt$ <marks>A1</marks>\n\n- Integrate the expression: $\\left[ 2t^2 - 5t \\right]_{0}^{4}$ <marks>A1</marks>\n\n- Substitute the limits: $(2(4)^2 - 5(4)) - (2(0)^2 - 5(0)) = 12$ <marks>M1</marks>\n\n- State final answer with units: $12 \\text{ m}$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award full marks for correct answer with clear working shown.</note>\n\n<examTip>Remember to include units in your final answer for displacement.</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459930,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "23e0f888-1b2e-4e69-bb9f-4106c39935cb",
+    "specification": "A small marble is free to move along a smooth wire in the shape of the curve $$y=\\frac{10}{3-2e^{-0.5x}}, \\quad x \\geq 0$$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074680,
+        "content": "At the point on the curve where $x=4$, it is given that $\\frac{dy}{dt}=-0.1\\,\\mathrm{m\\,s^{-1}}$.\n\nFind the value of $\\frac{dx}{dt}$ at this instant.",
+        "markscheme": "Valid attempt to use chain rule: $\\frac{dy}{dt} = \\frac{dy}{dx} \\times \\frac{dx}{dt}$ <marks>M1</marks>\n\nCorrect calculation: $\\frac{dx}{dt} = \\frac{-0.1}{\\left(\\frac{-10e^{-2}}{(3-2e^{-2})^2}\\right)}$ OR $\\frac{dx}{dt} = \\frac{-0.1}{-0.181676\\dots}$ <marks>A1</marks>\n\n$\\frac{dx}{dt} = 0.550 \\,\\mathrm{m\\,s^{-1}}$ <marks>A1</marks>\n\n<examTip>Remember to include units in your final answer</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074681,
+        "content": "Find an expression for $\\frac{dy}{dx}$.",
+        "markscheme": "Valid attempt to use chain rule or quotient rule <marks>M1</marks>\n\n$\\frac{dy}{dx} = \\frac{-10e^{-0.5x}}{(3-2e^{-0.5x})^2}$ <marks>A1</marks><marks>A1</marks>\n\nOR\n\n$\\frac{dy}{dx} = -10e^{-0.5x} (3-2e^{-0.5x})^{-2}$ <marks>A1</marks><marks>A1</marks>\n\n<note>Award A1 for numerator and A1 for denominator, or A1 for each part if the second alternative given.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459864,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4544b0a5-3511-4f33-82f4-96ed4e280d0f",
+    "specification": "A particle moves along a straight line with velocity $v(t)=2 t^{2}-8 t+6$, for $0 \\leq t \\leq 5$, where velocity is in metres per second and time is in seconds. The particle is at the origin at $t=0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038536,
+        "content": "Find the time when the particle is at rest.",
+        "markscheme": "Recognizing particle is at rest when $v=0$\ne.g. $2 t^{2}-8 t+6=0, t^{2}-4 t+3=0$\n<marks>M1</marks>\n\nSolving: $(t-1)(t-3)=0$\n<marks>A1</marks>\n\n$t=1,3$ seconds\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038537,
+        "content": "Calculate the displacement of the particle at $t=5$.",
+        "markscheme": "Integrating velocity to find displacement\n<marks>M1</marks>\n\n$s=\\int_{0}^{5}\\left(2 t^{2}-8 t+6\\right) d t=\\left[\\frac{2}{3} t^{3}-4 t^{2}+6 t\\right]_{0}^{5}$\n<marks>A1</marks>\n\n$=\\left(\\frac{250}{3}-100+30\\right)-0=\\frac{40}{3} \\approx 13.3 \\mathrm{~m}$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038538,
+        "content": "Sketch the velocity-time graph, indicating the intercepts and vertex.",
+        "markscheme": "Recognizing quadratic shape (concave up parabola)\n<marks>M1</marks>\n\nIntercepts at $t=1,3$ (from part (a)) and $v=6$ at $t=0$\n<marks>A1</marks>\n\nVertex at $t=\\frac{-b}{2 a}=\\frac{8}{4}=2, v(2)=2 \\cdot 4-8 \\cdot 2+6=-2$\n<marks>A1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_07_14_cbb802c102f5fd4f9bfbg-05.jpg?height=469&width=735&top_left_y=471&top_left_x=255)\n\nNote: Award A1 for correct intercepts and A1 for vertex at $(2,-2)$ with correct domain $0 \\leq t \\leq 5$.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420385,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "87f1a00e-0449-48c3-ab84-d8b1776f0905",
+    "specification": "Two particles, P and Q , move along the same straight line. Particle P has velocity $v_{P}(t)=3 t-\\frac{1}{2} t^{2}$, and particle Q has constant velocity $v_{Q}=4 \\mathrm{~m} \\mathrm{~s}^{-1}$, for $t \\geq 0$. Particle P is at the origin at $t=0$. All lengths are in metres and time is in seconds.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038539,
+        "content": "Find the time when particle P 's velocity equals particle Q 's velocity.",
+        "markscheme": "Setting velocities equal\ne.g. $3 t-\\frac{1}{2} t^{2}=4$\n<marks>M1</marks>\n\nSolving: $t^{2}-6 t+8=0,(t-2)(t-4)=0$\n$t=2$, 4 seconds\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038540,
+        "content": "Find the time $t$ when the distance between particles P and Q is at a minimum. [\n![](https://cdn.mathpix.com/cropped/2025_07_14_cbb802c102f5fd4f9bfbg-06.jpg?height=500&width=703&top_left_y=241&top_left_x=251)",
+        "markscheme": "Displacement of P: $s_{P}(t)=\\int\\left(3 t-\\frac{1}{2} t^{2}\\right) d t=\\frac{3}{2} t^{2}-\\frac{1}{6} t^{3}+c, c=0$ (at $t=0, s_{P}=0$ ) \n<marks>M1</marks>\n\nDisplacement of Q: $s_{Q}(t)=4 t$\n\nDistance between particles: $\\left|s_{P}(t)-s_{Q}(t)\\right|=\\left|\\frac{3}{2} t^{2}-\\frac{1}{6} t^{3}-4 t\\right|$\n<marks>A1</marks>\n\nMinimize by finding critical points: $\\frac{d}{d t}\\left(\\frac{3}{2} t^{2}-\\frac{1}{6} t^{3}-4 t\\right)=3 t-\\frac{1}{2} t^{2}-4=0$\n<marks>A1</marks>\n\nSolving: $t^{2}-6 t+8=0, t=2,4$ seconds\n<marks>A1</marks>\n\nNote: Award A1 for either correct time, but both must be given for full marks.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420386,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "40848ff5-aeb5-4df3-a2e0-ffe97fa478d7",
+    "specification": "A particle $P$ moves along a straight line such that its velocity, $v$ m s$^{-1}$, at time $t$ seconds is given by\n\\[\nv(t) = e^{\\sin t} - 2\\sin(3t), \\quad 0 \\le t \\le 5.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075914,
+        "content": "Find the initial acceleration of the particle.",
+        "markscheme": "- Attempt to differentiate $v(t)$ with respect to $t$ <marks>M1</marks>\n- Correct derivative: $a(t) = v'(t) = e^{\\sin t}(\\cos t) - 6\\cos(3t)$ <marks>A1</marks>\n- Substitute $t=0$ into $a(t)$ <marks>M1</marks>\n- $a(0) = e^0(1) - 6(1) = 1 - 6 = -5$ m s$^{-2}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075915,
+        "content": "Find the times $t \\in [0, 5]$ when the particle is at rest.",
+        "markscheme": "- Set $v(t) = 0$ using a GDC <marks>M1</marks>\n- $t \\approx 0.225, 0.657, 2.48, 2.92, 4.26$ (Accept 3 sf) <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075916,
+        "content": "Find the total distance travelled by the particle in the first 4 seconds.",
+        "markscheme": "- Recognize distance is the integral of absolute velocity (speed): $d = \\int_0^4 |v(t)| \\, dt$ <marks>M1</marks>\n- Evaluate using GDC\n- $d \\approx 7.16$ m <marks>A2</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075917,
+        "content": "Given that the particle starts at the origin at $t=0$, determine the displacement of the particle from the origin at $t=5$.",
+        "markscheme": "- Formulate displacement integral: $s = \\int_0^5 v(t) \\, dt$ <marks>M1</marks>\n- Evaluate using GDC\n- $s \\approx 6.02$ m <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460877,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4e575cbb-12a1-4eb8-b1e5-012f34458c4f",
+    "specification": "A particle moves along a straight line with velocity $v(t)=t^{2} e^{-t}$, where $t \\geq 0$ is time in seconds and $v$ is in $\\mathrm{m\\,s^{-1}}$. Assume the particle is at the origin when $t=0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076176,
+        "content": "Show that the acceleration of the particle is given by $a(t)=t e^{-t}(2-t)$, and find the times when the acceleration is zero.",
+        "markscheme": "- State the velocity function: $v(t)=t^{2} e^{-t}$ <marks>M1</marks>\n\n- Find the acceleration by differentiating $v(t)$ using the product rule: $a(t)=v'(t)=2 t e^{-t}-t^{2} e^{-t}=t e^{-t}(2-t)$ <marks>A1</marks>\n\n- Set the acceleration to zero to find the times: $t e^{-t}(2-t)=0 \\implies t=0$ or $t=2$ <marks>A1</marks> <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076177,
+        "content": "Prove that the position-time graph has exactly one point of inflection, and find its coordinates.",
+        "markscheme": "- State the condition for a point of inflection: $a(t)=0$ and changes sign. From Part 1, $a(t)=0$ at $t=0$ and $t=2$\n\n- Check for change in concavity around $t=2$: $a(1)=e^{-1}(2-1) > 0$ and $a(3)=3e^{-3}(2-3) < 0$ <marks>M1</marks> <marks>A1</marks>\n\n- Conclude that the sign change confirms exactly one point of inflection at $t=2$ <marks>R1</marks>\n\n- Integrate velocity to find position: $s(t)=\\int t^{2} e^{-t} \\, d t$. Using integration by parts with $u=t^{2}, \\, d v=e^{-t} \\, d t$: $s(t)=-t^{2} e^{-t}+\\int 2 t e^{-t} \\, d t$\n\n- Perform second integration: $\\int 2 t e^{-t} \\, d t=-2 t e^{-t}-2 e^{-t}$. Combine terms: $s(t)=-t^{2} e^{-t}-2 t e^{-t}-2 e^{-t}+C$\n\n- Use initial condition $s(0)=0$ to find $C$: $0 = -2 + C \\implies C=2$ <marks>A1</marks>\n\n- Calculate coordinates at $t=2$: $s(2)=-4 e^{-2}-4 e^{-2}-2 e^{-2}+2 = 2 - 10 e^{-2}$. Coordinates: $\\left(2, 2-10 e^{-2}\\right)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076178,
+        "content": "Find the maximum velocity of the particle.",
+        "markscheme": "- Identify that maximum velocity occurs when $v'(t)=a(t)=0$. From Part 1, $t=0$ or $t=2$ <marks>M1</marks>\n\n- Test values or use second derivative to confirm maximum: $v(0) = 0$, $v(2) = 4 e^{-2} \\approx 0.541$. Since $v(t) \\geq 0$, the maximum is at $t=2$ <marks>M1</marks> <marks>A1</marks>\n\n- State the maximum velocity: $4 e^{-2} \\, \\mathrm{m\\,s^{-1}}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461079,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "60cb2227-931e-481c-942d-5d42893100d5",
+    "specification": "A point Q moves in a straight path with velocity $v(t) = e^{-t} - 8t^2 e^{-2t} \\, \\text{m\\,s}^{-1}$ at time $t$ seconds, where $t \\ge 0$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087832,
+        "content": "Find an expression for the acceleration of Q at time $t$.",
+        "markscheme": "- Attempt to differentiate $v(t)$ using the product rule <marks>M1</marks>\n\n- State correct expression: $a(t) = -e^{-t} - 16te^{-2t} + 16t^2e^{-2t}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087833,
+        "content": "Determine the first time $t_1$ at which Q has zero velocity.",
+        "markscheme": "- Attempt to solve $v(t) = 0$ for $t$: $e^{-t} - 8t^2 e^{-2t} = 0$ <marks>M1</marks>\n\n- State the value of $t_1$: $t_1 = 0.441 \\, \\text{s}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087834,
+        "content": "Find the value of the acceleration of Q at time $t_1$.",
+        "markscheme": "- Calculate the acceleration at $t_1$: $a(t_1) = -2.28 \\, \\text{m\\,s}^{-2}$ <marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469750,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "661760f2-7432-43fd-9b48-7f4e8953e1e0",
+    "specification": "A car travels along a straight road with its velocity at time $t$ given by the function $v(t) = 3t^2 - 12t + 9$, where $v$ is in meters per second and $t$ is in seconds.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067844,
+        "content": "Find the displacement of the car from $t = 0$ to $t = 4$.",
+        "markscheme": "- Recognize that displacement = $\\int v(t) \\, dt$\n\n- Integrate velocity function:\n  - $\\int (3t^2 - 12t + 9) \\, dt$\n  - $= t^3 - 6t^2 + 9t + C$ <marks>A1</marks>\n\n- Evaluate displacement from $t=0$ to $t=4$:\n  - $s(4) = 4^3 - 6(4^2) + 9(4)$\n  - $= 64 - 96 + 36$\n  - $= 4$ <marks>A1</marks>\n\n- $s(0) = 0^3 - 6(0^2) + 9(0) = 0$\n\n- Total displacement = $s(4) - s(0) = 4$ meters <marks>A1</marks>\n\n<note>All integration steps must be shown for full marks</note>\n\n<marks>3 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "analytical_integration",
+              "label": "Analytical Integration",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the relationship",
+                  "content": "To find the displacement, we must integrate the velocity function over the given time interval. This concept connects kinematics with calculus, specifically covered in **SL 5.9—Kinematics problems**.\n\n$$s = \\int_{t_1}^{t_2} v(t) \\, dt$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Set up the definite integral",
+                  "content": "We need to integrate $v(t) = 3t^2 - 12t + 9$ from $t = 0$ to $t = 4$.\n\n$$\\text{Displacement} = \\int_{0}^{4} (3t^2 - 12t + 9) \\, dt$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "∫(3x^2 - 12x + 9, 0, 4)",
+                        "instructions": "In Run-Matrix mode, press OPTN > CALC > ∫dx. Enter ∫(3x^2 - 12x + 9, 0, 4)."
+                      },
+                      "ti84": {
+                        "expression": "fnInt(3X^2-12X+9, X, 0, 4)",
+                        "instructions": "Press MATH > 9:fnInt. Enter fnInt(3X^2 - 12X + 9, X, 0, 4)."
+                      },
+                      "desmos": {
+                        "expression": "\\int_{0}^{4} (3t^2 - 12t + 9) dt",
+                        "instructions": "Type int(0, 4, 3t^2 - 12t + 9 dt)."
+                      },
+                      "description": "Evaluate the integral to check the expected result."
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "v(t) = 3t^2 - 12t + 9",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find the antiderivative",
+                  "content": "We find the indefinite integral using the power rule formula from the **Calculus** section of the data booklet.\n\n$$\\int x^{n}dx=\\frac{x^{n+1}}{n+1}+C$$\n\nApplying this to each term of our function:\n- $\\int 3t^2 \\, dt = 3\\left(\\frac{t^3}{3}\\right) = t^3$\n- $\\int -12t \\, dt = -12\\left(\\frac{t^2}{2}\\right) = -6t^2$\n- $\\int 9 \\, dt = 9t$\n\nSo, the antiderivative is:\n$$[t^3 - 6t^2 + 9t]_{0}^{4}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\int x^{n}dx=\\frac{x^{n+1}}{n+1}+C$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply Fundamental Theorem of Calculus",
+                  "content": "Now we substitute the upper limit ($t=4$) and lower limit ($t=0$) into our expression $s(t) = t^3 - 6t^2 + 9t$ and subtract.\n\n$$\\begin{aligned} s(4) &= (4)^3 - 6(4)^2 + 9(4) \\\\ &= 64 - 6(16) + 36 \\\\ &= 64 - 96 + 36 \\\\ &= 4 \\end{aligned}$$\n\n$$\\begin{aligned} s(0) &= (0)^3 - 6(0)^2 + 9(0) \\\\ &= 0 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4^3 - 6*4^2 + 9*4",
+                        "instructions": "Calculate 4^3 - 6*4^2 + 9*4"
+                      },
+                      "ti84": {
+                        "expression": "4^3 - 6*4^2 + 9*4",
+                        "instructions": "Calculate 4^3 - 6*4^2 + 9*4"
+                      },
+                      "desmos": {
+                        "expression": "4^3 - 6(4^2) + 9(4)",
+                        "instructions": "Type 4^3 - 6*4^2 + 9*4"
+                      },
+                      "description": "Calculate the value at the upper limit t=4"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate final displacement",
+                  "content": "Subtracting the lower limit value from the upper limit value gives the total displacement.\n\n$$\\begin{aligned} \\text{Displacement} &= s(4) - s(0) \\\\ &= 4 - 0 \\\\ &= 4 \\text{ meters} \\end{aligned}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:02:40.333Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1067845,
+        "content": "Determine the total distance traveled by the car from $t = 0$ to $t = 4$.",
+        "markscheme": "- Find points where $v(t) = 0$:\n$$\n\\begin{aligned}\n3t^2 - 12t + 9 &= 0 \\\\\n(3t - 3)(t - 3) &= 0 \\\\\nt = 1 \\text{ or } t &= 3\n\\end{aligned}\n$$\n\n- Calculate positions at key times:\n  - $s(0) = 0$\n  - $s(1) = 1^3 - 6(1)^2 + 9(1) = 4$\n  - $s(3) = 3^3 - 6(3)^2 + 9(3) = 0$\n  - $s(4) = 4^3 - 6(4)^2 + 9(4) = 4$ <marks>A1</marks>\n\n- Total distance = sum of absolute position changes:\n  $|s(1) - s(0)| + |s(3) - s(1)| + |s(4) - s(3)|$ <marks>M1</marks>\n\n- Substitute values:\n  $|4 - 0| + |0 - 4| + |4 - 0| = 4 + 4 + 4 = 12$ meters <marks>A1</marks>\n\n<note>All working must be shown to receive full marks</note>\n\n<marks>3 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456685,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "68a62396-24ae-4a87-bcae-c4a183082879",
+    "specification": "The velocity $v$ (in $\\text{m}\\,\\text{s}^{-1}$) of a particle moving along a straight line is given by $v(t) = t^{3}-6 t^{2}+9 t+2$, where $t$ is time in seconds, $t \\geq 0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074722,
+        "content": "Find the acceleration of the particle as a function of $t$ and determine when the acceleration is zero.",
+        "markscheme": "- **Find** the derivative of velocity: $a(t) = v'(t) = \\frac{d}{dt}(t^{3}-6 t^{2}+9 t+2) = 3 t^{2}-12 t+9$ <marks>A1</marks>\n\n- **Set** $a(t)=0$: $3 t^{2}-12 t+9 = 3(t-3)(t-1) = 0$ <marks>A1</marks>\n\n- **Solve** for $t$: $t=1, 3$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074723,
+        "content": "Show that the particle has a point of inflection on its velocity-time graph at $t=2$ and find the velocity at this point.",
+        "markscheme": "- **Identify** that a point of inflection on the velocity-time graph occurs where $v''(t) = 0$\n\n- **Calculate** $v''(t)$: $v'(t) = a(t) = 3t^2 - 12t + 9 \\Rightarrow v''(t) = a'(t) = 6t - 12$\n\n- **Set** $v''(t)=0$ and solve: $6t - 12 = 0 \\Rightarrow t = 2$ <marks>M1</marks>\n\n- **Verify** the change in concavity: $v''(1) = -6 < 0$ and $v''(3) = 6 > 0$, confirming a point of inflection <marks>A1</marks>\n\n- **Calculate** velocity at $t=2$: $v(2) = 2^3 - 6(2)^2 + 9(2) + 2 = 4 \\, \\text{m}\\,\\text{s}^{-1}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074724,
+        "content": "Determine whether the velocity is increasing or decreasing at $t=2$. Justify your answer.",
+        "markscheme": "- **State** condition: Velocity is increasing if $a(t)>0$ and decreasing if $a(t)<0$\n\n- **Calculate** $a(2)$: $a(2) = 3(2)^2 - 12(2) + 9 = -3$ <marks>M1</marks>\n\n- **Conclude** that since $a(2) = -3 < 0$, the velocity is decreasing <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459888,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "6bf108b3-cf0b-465d-b809-e60c17c06b53",
+    "specification": "A particle moves in a straight line with velocity $v(t)=3 \\cos \\left(\\frac{\\pi}{2} t\\right)$, for $0 \\leq t \\leq 4$, where velocity is in metres per second and time is in seconds.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075250,
+        "content": "Find the acceleration of the particle at $t=1$.",
+        "markscheme": "- **Recognize** acceleration is the derivative of velocity <marks>M1</marks>\n  e.g. $a=\\frac{d}{dt}\\left(3 \\cos \\left(\\frac{\\pi}{2} t\\right)\\right)$\n\n- $a = -3 \\cdot \\frac{\\pi}{2} \\sin \\left(\\frac{\\pi}{2} t\\right) = -\\frac{3 \\pi}{2} \\sin \\left(\\frac{\\pi}{2} t\\right)$\n\n- **Calculate** the acceleration at $t=1$: $a = -\\frac{3 \\pi}{2} \\sin \\left(\\frac{\\pi}{2}\\right) = -\\frac{3 \\pi}{2} \\approx -4.71 \\text{ m s}^{-2}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075251,
+        "content": "Calculate the total distance travelled by the particle from $t=0$ to $t=2$.",
+        "markscheme": "- **Recognize** that total distance requires absolute value of velocity <marks>M1</marks>\n  Distance $= \\int_{0}^{2} \\left|3 \\cos \\left(\\frac{\\pi}{2} t\\right)\\right| dt$\n\n- **Identify** that $v(t)$ changes sign at $t=1$:\n  Distance $= \\int_{0}^{1} 3 \\cos \\left(\\frac{\\pi}{2} t\\right) dt - \\int_{1}^{2} 3 \\cos \\left(\\frac{\\pi}{2} t\\right) dt$ <marks>A1</marks>\n\n- $= \\left[\\frac{6}{\\pi} \\sin \\left(\\frac{\\pi}{2} t\\right)\\right]_{0}^{1} - \\left[\\frac{6}{\\pi} \\sin \\left(\\frac{\\pi}{2} t\\right)\\right]_{1}^{2}$\n\n- $= \\frac{6}{\\pi}(1-0) - \\frac{6}{\\pi}(0-1) = \\frac{12}{\\pi} \\approx 3.82 \\text{ m}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460301,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "88e86cee-54f7-4895-8b86-4f763d519f8e",
+    "specification": "A spacecraft is moving in a straight path, with an initial speed of $140$ m$\\,s^{-1}$. It speeds up to a new speed of $500$ m$\\,s^{-1}$ in two phases.\n\nDuring the first phase its acceleration, $a$ m$\\,s^{-2}$, after $t$ seconds is given by $a(t) = 240\\sin(2t)$, where $0 \\leq t \\leq k$.\n\nThe first phase continues for $k$ seconds until the speed of the spacecraft reaches $375$ m$\\,s^{-1}$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1068721,
+        "content": "Find an expression for the speed, $v$ m$\\,s^{-1}$, of the spacecraft during the first phase.",
+        "markscheme": "- Recognizing that $v = \\int a$ <marks>M1</marks>\n\n- Correct integration: $v = -120\\cos(2t) + c$ <marks>A1</marks>\n\n- Attempt to find $c$ using their $v(t)$ (initial speed is $140$): <marks>M1</marks>\n  $-120\\cos(0) + c = 140$\n\n- Final expression: $v(t) = -120\\cos(2t) + 260$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068722,
+        "content": "Find the distance that the spacecraft travels during the first phase.",
+        "markscheme": "- Evidence of valid approach to find time taken in first phase <marks>M1</marks>\n  e.g., graph, $-120\\cos(2t) + 260 = 375$\n\n- $k = 1.42595\\dots$ <marks>A1</marks>\n\n- Attempt to substitute their $v$ and/or their limits into distance formula <marks>M1</marks>\n  e.g., $\\int_0^{1.42595} |v| dt$, $\\int (260 - 120\\cos(2t)) dt$, $\\int_0^k (260 - 120\\cos(2t)) dt$\n\n- $353.608\\dots$\n\n- Distance is $354$ (m) <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068723,
+        "content": "During the second phase, the spacecraft accelerates at a constant rate. The distance which the spacecraft travels during the second phase is the same as the distance it travels during the first phase.\n\nFind the total time taken for the two phases.",
+        "markscheme": "- Recognizing speed of second phase is linear (seen anywhere) <marks>R1</marks>\n  e.g., graph, $s = \\frac{1}{2}h(a + b)$, $v = mt + c$\n\n- Valid approach <marks>M1</marks>\n  e.g., $\\int v dt = 353.608$\n\n- Correct equation <marks>A1</marks>\n  e.g., $\\frac{1}{2}h(375 + 500) = 353.608$\n\n- Time for phase two $= 0.808248\\dots$ ($0.809142\\dots$ from 3 sf distance) <marks>A2</marks>\n\n- Total time: $2.23420\\dots$ ($2.23914\\dots$ from 3 sf)\n\n- Final answer: $2.23$ seconds ($2.24$ from 3 sf) <marks>A1</marks>\n\n6 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457028,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8ac54a41-d55e-4eb4-b9e6-91a2a907c861",
+    "specification": "A particle moves in a straight line such that its velocity, $v$ ms$^{-1}$, at time $t$ seconds is given by $v(t) = 3t^2 - 12t + 9$ for $0 \n\\leq t \\leq 6$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1073601,
+        "content": "Find the values of $t$ when the particle is at rest.",
+        "markscheme": "- Set $v(t) = 0$:\n  $$3t^2 - 12t + 9 = 0$$ <marks>M1</marks>\n\n- Solve the quadratic equation:\n  $$t^2 - 4t + 3 = 0 \\implies (t - 1)(t - 3) = 0$$\n\n- Conclude: $t = 1$ or $t = 3$ seconds <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073602,
+        "content": "Determine the acceleration of the particle at $t = 2$ seconds.",
+        "markscheme": "- The acceleration $a(t)$ is the derivative of the velocity $v(t)$:\n  $$a(t) = \\frac{dv}{dt} = \\frac{d}{dt}(3t^2 - 12t + 9) = 6t - 12$$ <marks>A1</marks>\n\n- Substitute $t = 2$:\n  $$a(2) = 6(2) - 12 = 12 - 12 = 0$$\n\n- Thus, the acceleration at $t = 2$ seconds is $0$ ms$^{-2}$. <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073603,
+        "content": "Calculate the displacement of the particle from $t = 0$ to $t = 4$ seconds.",
+        "markscheme": "- Recognize that displacement is the integral of velocity: $s(t) = \\int v(t) \\, dt$ <marks>M1</marks>\n\n- Correctly integrate the velocity function:\n  $$s(t) = \\int (3t^2 - 12t + 9) \\, dt = t^3 - 6t^2 + 9t + C$$ <marks>A1</marks>\n\n- Calculate the displacement from $t = 0$ to $t = 4$:\n  $$s(4) - s(0) = (4^3 - 6(4)^2 + 9(4)) - (0) = 64 - 96 + 36 = 4$$ meters <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073604,
+        "content": "Sketch the graph of $v(t)$ against $t$ for $0 \\leq t \\leq 6$, indicating the points where the particle is at rest.",
+        "markscheme": "![Graph](https://pub-images.revisiondojo.com/plots/fc174ad4-b631-41d7-a1d0-6e3dcd51c9bf.png)\n- Correct identification of the graph as a parabola opening upwards <marks>A1</marks>\n\n- Correct identification of roots (particle at rest) at $t = 1$ and $t = 3$ seconds <marks>A1</marks>\n\n- Accurate sketch of the parabola: <marks>A1</marks>\n  - Vertex at $(2, -3)$\n  - $y$-intercept at $(0, 9)$\n  - Roots at $t = 1$ and $t = 3$\n  - Correct shape (opening upwards)\n\n3 marks total\n\n<note>Full marks require all key features to be correctly represented</note>\n\n<examTip>Label the key points on your graph, including the roots, vertex, and y-intercept</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073605,
+        "content": "Find the total distance travelled by the particle from $t = 0$ to $t = 6$ seconds.",
+        "markscheme": "- To find the total distance travelled, consider areas under the velocity-time graph where velocity is positive and negative. <marks>M1</marks>\n\n- From $t = 0$ to $t = 1$ and $t = 3$ to $t = 6$, velocity is positive. From $t = 1$ to $t = 3$, velocity is negative.\n\n- Calculate the integrals separately and sum their absolute values:\n  $$\\int_0^1 (3t^2 - 12t + 9) \\, dt + \\left| \\int_1^3 (3t^2 - 12t + 9) \\, dt \\\right| + \\int_3^6 (3t^2 - 12t + 9) \\, dt$$\n\n- First integral:\n  $$\\int_0^1 (3t^2 - 12t + 9) \\, dt = \\left[ t^3 - 6t^2 + 9t \\\right]_0^1 = (1 - 6 + 9) - (0) = 4$$ <marks>A1</marks>\n\n- Second integral:\n  $$\\int_1^3 (3t^2 - 12t + 9) \\, dt = \\left[ t^3 - 6t^2 + 9t \\\right]_1^3 = (27 - 54 + 27) - (1 - 6 + 9) = 0 - 4 = -4$$ <marks>A1</marks>\n\n- Absolute value: $|-4| = 4$\n\n- Third integral:\n  $$\\int_3^6 (3t^2 - 12t + 9) \\, dt = \\left[ t^3 - 6t^2 + 9t \\\right]_3^6 = (216 - 216 + 54) - (27 - 54 + 27) = 54 - 0 = 54$$ <marks>A1</marks>\n\n- Total distance: $4 + 4 + 54 = 62$\n\n- Therefore, the total distance travelled by the particle is 62 meters. <marks>A1</marks>\n\n5 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459189,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "924fb9b7-ecbf-4d0b-8c98-a91a8c68c652",
+    "specification": "In this question, all lengths are in metres and time is in seconds.\nA particle moves in a straight line with velocity given by $v(t)=2 \\sin \\left(\\frac{\\pi}{3} t\\right)+3 \\cos \\left(\\frac{\\pi}{3} t\\right)$, for $0 \\leq t \\leq 6$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038541,
+        "content": "Find the acceleration of the particle at $t=1.5$.",
+        "markscheme": "Recognizing acceleration is the derivative of velocity\n<marks>M1</marks>\n\ne.g. $a=\\frac{d}{d t}\\left(2 \\sin \\left(\\frac{\\pi}{3} t\\right)+3 \\cos \\left(\\frac{\\pi}{3} t\\right)\\right)$\n\n\n$a(t)=2 \\cdot \\frac{\\pi}{3} \\cos \\left(\\frac{\\pi}{3} t\\right)-3 \\cdot \\frac{\\pi}{3} \\sin \\left(\\frac{\\pi}{3} t\\right)=\\frac{2 \\pi}{3} \\cos \\left(\\frac{\\pi}{3} t\\right)-\\pi \\sin \\left(\\frac{\\pi}{3} t\\right)$\n<marks>A1</marks>\n\nAt $t=1.5, a(1.5)=\\frac{2 \\pi}{3} \\cos \\left(\\frac{\\pi}{3} \\cdot 1.5\\right)-\\pi \\sin \\left(\\frac{\\pi}{3} \\cdot 1.5\\right)=\\frac{2 \\pi}{3} \\cos \\left(\\frac{\\pi}{2}\\right)-\\pi \\sin \\left(\\frac{\\pi}{2}\\right)=$\n\n$0-\\pi \\approx-3.14 \\mathrm{~m} \\mathrm{~s}^{-2}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038542,
+        "content": "Determine the time $t$ when the particle is at rest in the interval $0 \\leq t \\leq 6$.",
+        "markscheme": "Recognizing particle is at rest when $v=0$\n<marks>M1</marks>\n\ne.g. $2 \\sin \\left(\\frac{\\pi}{3} t\\right)+3 \\cos \\left(\\frac{\\pi}{3} t\\right)=0$\n\n$\\tan \\left(\\frac{\\pi}{3} t\\right)=-\\frac{3}{2}, \\frac{\\pi}{3} t=\\tan ^{-1}\\left(-\\frac{3}{2}\\right)+k \\pi$\n<marks>A1</marks>\n\n$\\frac{\\pi}{3} t \\approx-0.9828+k \\pi, t \\approx-0.937+3 k$\nFor $0 \\leq t \\leq 6$, test $k=1: t \\approx-0.937+3 \\approx 2.06$ seconds\n<marks>A1</marks>\n\nNote: Award A0 if additional solutions outside $0 \\leq t \\leq 6$ are included.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038543,
+        "content": "Calculate the total distance travelled by the particle from $t=0$ to $t=3$.",
+        "markscheme": "Recognizing total distance requires absolute value of velocity\n<marks>M1</marks>\n\nVelocity changes sign at $t \\approx 2.06$ (from part (b)).\n\nDistance $=\\int_{0}^{2.06}\\left(2 \\sin \\left(\\frac{\\pi}{3} t\\\right)+3 \\cos \\left(\\frac{\\pi}{3} t\\\right)\\\right) d t-$ \n\n$\\int_{2.06}^{3}\\left(2 \\sin \\left(\\frac{\\pi}{3} t\\\right)+3 \\cos \\left(\\frac{\\pi}{3} t\\\right)\\\right) d t$\n<marks>A1</marks>\n\nAntiderivative: $\\int\\left(2 \\sin \\left(\\frac{\\pi}{3} t\\\right)+3 \\cos \\left(\\frac{\\pi}{3} t\\\right)\\\right) d t=2 \\cdot \\frac{3}{\\pi} \\cos \\left(\\frac{\\pi}{3} t\\\right)-3 \\cdot \\frac{3}{\\pi} \\sin \\left(\\frac{\\pi}{3} t\\\right)=\\frac{6}{\\pi} \\cos \\left(\\frac{\\pi}{3} t\\\right)-$ \n\n$\\frac{9}{\\pi} \\sin \\left(\\frac{\\pi}{3} t\\\right)$\n<marks>A1</marks>\n\nEvaluate: $\\left[\\frac{6}{\\pi} \\cos \\left(\\frac{\\pi}{3} t\\\right)-\\frac{9}{\\pi} \\sin \\left(\\frac{\\pi}{3} t\\\right)\\\right]_{0}^{2.06}-\\left[\\frac{6}{\\pi} \\cos \\left(\\frac{\\pi}{3} t\\\right)-\\frac{9}{\\pi} \\sin \\left(\\frac{\\pi}{3} t\\\right)\\\right]_{2.06}^{3} \\approx 4.81+0.955 \\approx$ 5.77 m\n<marks>A1</marks>58:T404,### Method #1\n\n- Substituting for $x$ and attempting to solve for $y$ <marks>M1</marks>\n\n- $y = \\pm 0.11821 \\dots$ <marks>A1</marks>\n\n- **EITHER**\n  $145x + 143y \\frac{dy}{dx} = 0$ (or $\\frac{dy}{dx} = -\\frac{145x}{143y}$) <marks>M1A1</marks>\n\n- **OR**\n  $145x \\frac{dx}{dt} + 143y \\frac{dy}{dt} = 0$ <marks>M1A1</marks>\n\n- Substituting numerical values to find $\\frac{dy}{dt}$:\n  $\\frac{dy}{dt} = -\\frac{145(3.2 \\\times 10^{-3})}{143(\\pm 0.11821 \\dots)} \\\times (7.75 \\\times 10^{-5})$ <marks>M1</marks>\n\n- $\\frac{dy}{dt} = \\pm 2.13 \\\times 10^{-6}$ <marks>A1</marks>\n\n<note>Award all marks except the final A1 to candidates who do not consider $\\pm$</note>\n\n### Method #2\n\n- $y = \\pm \\sqrt{\\frac{1 - 72.5x^2}{71.5}}$ <marks>M1A1</marks>\n\n- $\\frac{dy}{dx} = \\pm 0.0274 \\dots$ <marks>M1A1</marks>\n\n- $\\frac{dy}{dt} = \\pm 0.0274 \\dots \\\times 7.75 \\\times 10^{-5}$ <marks>M1</marks>\n\n- $\\frac{dy}{dt} = \\pm 2.13 \\\times 10^{-6}$ <marks>A1</marks>\n\n<note>Award all marks except the final A1 to candidates who do not consider $\\pm$</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420387,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a93b1d4b-43d0-432c-a15f-4273df352889",
+    "specification": "In this question, all lengths are in metres and time is in seconds.\nA particle moves in a straight line with velocity $v(t)=t^{2}-4 t+\\frac{1}{t+1}$, for $0 \\leq t \\leq 4$. The particle is at the origin at $t=0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038549,
+        "content": "Find the time when the particle's acceleration is zero.",
+        "markscheme": "Recognizing acceleration is the derivative of velocity\n<marks>M1</marks>\n\n$a(t)=\\frac{d}{d t}\\left(t^{2}-4 t+\\frac{1}{t+1}\\right)=2 t-4-\\frac{1}{(t+1)^{2}}$\n<marks>A1</marks>\n\nSet $a(t)=0: 2 t-4-\\frac{1}{(t+1)^{2}}=0,(2 t-4)(t+1)^{2}=-1$\nSince $(t+1)^{2}>0$ and $2 t-4 \\geq-4$ for $t \\geq 0$, no real solutions exist <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038550,
+        "content": "Calculate the displacement of the particle at $t=4$.",
+        "markscheme": "Integrating velocity to find displacement\n<marks>M1</marks>\n\n$s(t)=\\int_{0}^{4}\\left(t^{2}-4 t+\\frac{1}{t+1}\\right) d t=\\left[\\frac{1}{3} t^{3}-2 t^{2}+\\ln (t+1)\\right]_{0}^{4}$\n<marks>A1</marks>\n\n$=\\left(\\frac{64}{3}-32+\\ln 5\\right)-(0) \\approx-8.01 \\mathrm{~m}$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038551,
+        "content": "Find the time when the particle's speed is at its minimum in $0 \\leq t \\leq 4$.",
+        "markscheme": "Speed is $|v(t)|$, minimum speed occurs when $v^{\\prime}(t)=0($ since $v(t)>0$ for $0 \\leq t \\leq 4)$ \n<marks>M1</marks>\n\n$v^{\\prime}(t)=2 t-4-\\frac{1}{(t+1)^{2}}=0$ (from part (a)), no real solutions\n<marks>A1</marks>\n\nCheck endpoints: $v(0)=1, v(4)=\\frac{17}{5} \\approx 3.4$, minimum at $t=0$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420389,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ab7cf001-3fb0-4ccb-a358-ead26be05164",
+    "specification": "In this question, all lengths are in metres and time is in seconds.\nA particle moves in a straight line with displacement from a fixed origin given by $s(t)=$ $6 t-t^{2}+\\frac{1}{6} t^{3}$, for $0 \\leq t \\leq 6$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038533,
+        "content": "Find the velocity of the particle at time $t$.",
+        "markscheme": "Recognizing velocity is the derivative of displacement\n<marks>M1</marks>\n\ne.g. $v=\\frac{d s}{d t}, \\frac{d}{d t}\\left(6 t-t^{2}+\\frac{1}{6} t^{3}\\right)$\n\nvelocity $=6-2 t+\\frac{1}{2} t^{2}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038534,
+        "content": "Determine the time $t$ when the particle changes direction.",
+        "markscheme": "Recognizing change of direction occurs when $v=0$\ne.g. $6-2 t+\\frac{1}{2} t^{2}=0, \\frac{1}{2} t^{2}-2 t+6=0, t^{2}-4 t+12=0$\n<marks>M1</marks>\n\nDiscriminant: $(-4)^{2}-4 \\cdot 1 \\cdot 12=16-48=-32$\n<marks>A1</marks>\n\nNo real roots, so particle does not change direction in $0 \\leq t \\leq 6$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038535,
+        "content": "Calculate the total distance travelled by the particle from $t=0$ to $t=6$.",
+        "markscheme": "Recognizing total distance requires absolute value of velocity\n<marks>M1</marks>\n\nSince velocity $6-2 t+\\frac{1}{2} t^{2} \\geq 0$ for $0 \\leq t \\leq 6$ (discriminant negative), distance $=$ $\\int_{0}^{6}\\left(6-2 t+\\frac{1}{2} t^{2}\\right) d t$\n<marks>A1</marks>\n\n$=\\left[6 t-t^{2}+\\frac{1}{6} t^{3}\\right]_{0}^{6}$\n<marks>A1</marks>\n\n$=\\left(36-36+\\frac{216}{6}\\right)-0=36 \\mathrm{~m}$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420384,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "92ce3a29-6b25-45d1-87ca-c6b375e461f6",
+    "specification": "A particle moves along a straight line with velocity $v(t)=2 t^{3}-9 t^{2}+12 t$, where $t \\\\\\geq 0$ is time in seconds and $v$ is in $\\text{m s}^{-1}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074998,
+        "content": "Find the acceleration of the particle as a function of $t$ and the times when the acceleration is zero.",
+        "markscheme": "- Acceleration is the derivative of velocity: $a(t)=v'(t)=\\frac{d}{dt}(2 t^{3}-9 t^{2}+12 t) = 6 t^{2}-18 t+12$ <marks>A1</marks>\n- Set acceleration to zero: $6 t^{2}-18 t+12=6(t-1)(t-2)=0 \\Rightarrow t=1, 2$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074999,
+        "content": "Sketch the graph of the acceleration function, clearly indicating the x-intercepts and y-intercept.",
+        "markscheme": "- Y-intercept: $a(0)=12$. X-intercepts: $t=1, 2$ <marks>A1</marks>\n\n![](https://pub-images.revisiondojo.com/plots/ff8069fc-5d73-47d1-bbf8-f97264f3cb47.png)\n\n- Correct parabolic shape with positive leading coefficient <marks>A1</marks>\n- Correct intercepts clearly indicated <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075000,
+        "content": "Given that the particle is at the origin when $t=0$, find the position of the particle at the time when its velocity-time graph has a point of inflection.",
+        "markscheme": "- Point of inflection of the velocity-time graph occurs when $a'(t)=0$: $12 t-18=0 \\Rightarrow t=1.5$ <marks>M1</marks>\n- Integrate $v(t)$ to find position: $s(t)=\\int(2 t^{3}-9 t^{2}+12 t) dt = \\frac{1}{2} t^{4}-3 t^{3}+6 t^{2}+C$\n- Using initial condition $s(0)=0 \\Rightarrow C=0$, so $s(t)=\\frac{1}{2} t^{4}-3 t^{3}+6 t^{2}$ <marks>A1</marks>\n- Substitute $t=1.5$:\n  $s(1.5)=\\frac{1}{2}(1.5)^{4}-3(1.5)^{3}+6(1.5)^{2} \\approx 5.91$ (or $\\frac{189}{32}$) <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460086,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a993aaab-6716-4144-822b-48c6ea938ed7",
+    "specification": "A particle moves in a straight line with velocity given by $v(t)=6 t-t^{2}$, for $t ≥ 0$, where velocity is in metres per second and time is in seconds.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074281,
+        "content": "Find the time when the particle reaches its maximum velocity.",
+        "markscheme": "- Recognize that maximum velocity occurs when $\\frac{dv}{dt}=0$ <marks>M1</marks>\n- Calculate derivative: $6-2t=0$\n- $t=3$ seconds <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074282,
+        "content": "Calculate the displacement of the particle from $t=0$ to $t=4$.\n![](https://pub-images.revisiondojo.com/plots/ae9e55cb-ae75-4c47-933d-ce3b5fe7a0b2.png)",
+        "markscheme": "- Attempt to integrate velocity to find displacement <marks>M1</marks>\n- $s=\\int_{0}^{4} (6t-t^2) \\, dt$\n- Correct integration: $\\left[3t^2 - \\frac{1}{3}t^3\\right]_0^4$ <marks>A1</marks>\n- Substitute limits: $\\left(3(16) - \\frac{64}{3}\\right) - 0$\n- $s = \\frac{80}{3} \\approx 26.7 \\text{ m}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459557,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ab96f96c-4798-49fe-9da2-98508f708377",
+    "specification": "A particle moves in a straight line such that its velocity, $v$ m s⁻¹, at time $t$ seconds is given by $v = \\frac{(t^2 + 1) \\cos t}{4}$, $0 \\le t \\le 3$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069923,
+        "content": "Determine when the particle changes its direction of motion.",
+        "markscheme": "- Recognize that the direction changes when $v = 0$ <marks>M1</marks>\n\n- Solve $\\frac{(t^2 + 1) \\cos t}{4} = 0$ to find $t = \\frac{\\pi}{2}$ (or $t \\approx 1.57$ s) <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069924,
+        "content": "Find the times when the particle's acceleration is -1.9 m s⁻².",
+        "markscheme": "- Differentiate $v$ with respect to $t$ to find acceleration:\n  $a = \\frac{dv}{dt} = \\frac{2t \\cos t - (t^2 + 1) \\sin t}{4}$ <marks>A1</marks>\n\n- Set acceleration equal to -1.9:\n  $\\frac{2t \\cos t - (t^2 + 1) \\sin t}{4} = -1.9$ <marks>M1</marks>\n\n- Solve the equation numerically:\n  $t \\approx 2.26$ s and $t \\approx 2.96$ s <marks>A1</marks>\n\n3 marks total\n\n<examTip>Remember to show your working, especially the differentiation step, even if using a calculator for the final solution.</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069925,
+        "content": "Find the particle's acceleration when its speed is at its greatest.",
+        "markscheme": "- Recognize that maximum speed (greatest $|v|$) occurs at a critical point ($a=0$) or an endpoint <marks>M1</marks>\n\n- Check speed values: At $t \\approx 0.768$, $|v| \\approx 0.29$; at $t = 3$, $|v| \\approx 2.47$.\n  Therefore, speed is greatest at $t = 3$.\n\n- Substitute $t = 3$ into the acceleration formula:\n  $a(3) = \\frac{2(3)\\cos(3) - (3^2+1)\\sin(3)}{4} \\approx -1.84$ m s⁻² <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to include units in your final answer</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457465,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b4a82078-b50b-4964-9610-c69e7a5c9d90",
+    "specification": "An object moves along a straight path so that its velocity, $v \\, \\text{m s}^{-1}$, after $t$ seconds is given by $v(t) = 1.4^t - 2.7$, for $0 \\leq t \\leq 5$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075619,
+        "content": "Calculate the total distance covered by the object.",
+        "markscheme": "- Correct approach: $\\int_0^5 |v(t)| \\, dt$ OR $\\int_0^{2.95} (-v(t)) \\, dt + \\int_{2.95}^5 v(t) \\, dt$ <marks>M1</marks>\n\n- Calculation: $5.3479\\dots$ <marks>A1</marks>\n\n- Final answer: distance $= 5.35 \\, \\text{m}$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075620,
+        "content": "Determine when the object is stationary.",
+        "markscheme": "- Valid approach: Set $v(t) = 0$ or sketch the graph <marks>M1</marks>\n\n- $1.4^t - 2.7 = 0$\n\n- $1.4^t = 2.7$\n\n- $t = \\log_{1.4}2.7$ (exact)\n\n- $t \\approx 2.95 \\, \\text{s}$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075621,
+        "content": "Calculate the acceleration of the object when $t = 2$.",
+        "markscheme": "- Valid approach: Recognize that $a(t) = v'(t)$ <marks>M1</marks>\n\n- $a(2) = \\frac{d}{dt}(1.4^t - 2.7) \\big|_{t=2}$\n\n- $a(2) = 1.4^2 \\ln(1.4)$\n\n- $a(2) = 1.96 \\ln(1.4)$ (exact)\n\n- $a(2) \\approx 0.659 \\, \\text{m s}^{-2}$ <marks>A1</marks>\n\n<note>Award marks for correct value with consistent units.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460619,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "be9d637b-3a3a-40f0-8247-6606c3e2fe9b",
+    "specification": "A particle moves along a straight line such that its displacement, $s(t)$ meters, from a fixed point O at time $t$ seconds is given by the function $$s(t) = t^3 - 6t^2 + 9t + 2$$\n\nThe following diagram shows the graph of the displacement function.\n\n![Graph of the displacement function s(t) = t^3 - 6t^2 + 9t + 2, with the x-axis labeled as time t and the y-axis labeled as displacement s(t). The graph has a local maximum and minimum, and intersects the y-axis at s(0) = 2.](https://wccyusoueahdpdicsyrg.supabase.co/storage/v1/object/public/question-images/generated/4a82d084-c33c-4306-8df5-e0055f60c2d3.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1070529,
+        "content": "Find the velocity of the particle at time $t$.",
+        "markscheme": "- Attempt to differentiate $s(t)$ with respect to time. <marks>M1</marks>\n\n- State the derivative: $v(t) = 3t^2 - 12t + 9$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070530,
+        "content": "Determine the acceleration of the particle at time $t$.",
+        "markscheme": "- Attempt to find the second derivative of displacement. <marks>M1</marks>\n\n- State the derivative: $a(t) = 6t - 12$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070531,
+        "content": "Find the times when the particle is at rest.",
+        "markscheme": "- Recognize that the particle is at rest when $v(t) = 0$. <marks>M1</marks>\n\n- Set the expression for velocity to zero: $3t^2 - 12t + 9 = 0$ <marks>M1</marks>\n\n- Solve for $t$: $3(t-1)(t-3) = 0 \n\\Rightarrow t = 1$ or $t = 3$ seconds <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070532,
+        "content": "Determine the displacement of the particle at the times when it is at rest.",
+        "markscheme": "- Attempt to substitute $t=1$ and $t=3$ into $s(t)$. <marks>M1</marks>\n\n- Calculate displacement at $t=1$: $s(1) = 1^3 - 6(1)^2 + 9(1) + 2 = 6$ meters <marks>A1</marks>\n\n- Calculate displacement at $t=3$: $s(3) = 3^3 - 6(3)^2 + 9(3) + 2 = 2$ meters <marks>A1</marks>\n\n3 marks total\n\n<examTip>Remember to state the units (meters) in your final answer</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070533,
+        "content": "Find the total distance traveled by the particle in the first 4 seconds.",
+        "markscheme": "- Calculate displacement at key points:\n- $s(0) = 2$ <marks>A1</marks>\n- $s(1) = 6$ <marks>A1</marks>\n- $s(3) = 2$ <marks>A1</marks>\n- $s(4) = 4^3 - 6(4)^2 + 9(4) + 2 = 6$ <marks>A1</marks>\n\n- Calculate total distance traveled:\n$$\n\\begin{aligned}\n\\text{Distance} &= |s(1) - s(0)| + |s(3) - s(1)| + |s(4) - s(3)| \\\\\n&= |6 - 2| + |2 - 6| + |6 - 2| \\\\\n&= 4 + 4 + 4 \\\\\n&= 12 \\text{ meters}\n\\end{aligned}\n$$\n<marks>A1</marks>\n\n5 marks total\n\n<examTip>Pay attention to the direction of movement when calculating total distance</examTip>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457694,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "cb96a2d0-c178-48f4-876c-9c8e047fad0f",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070554,
+        "content": "A particle moves along a horizontal path such that at time $t$ seconds, $t \\geq 0$, its acceleration $a$ is given by $a = 2t - 1$. When $t = 6$, its displacement $s$ from a fixed point P is 18.25 m. When $t = 15$, its displacement from P is 922.75 m. Find an expression for $s$ in terms of $t$.",
+        "markscheme": "- Attempt to integrate $a$ to find $v$ <marks>M1</marks>\n\n- $v = \\int a\\,dt = \\int (2t - 1) \\,dt$\n\n- State velocity function: $v = t^2 - t + c$ <marks>A1</marks>\n\n- $s = \\int v\\,dt = \\int (t^2 - t + c) \\,dt$\n\n- State general displacement function: $s = \\frac{t^3}{3} - \\frac{t^2}{2} + ct + d$ <marks>A1</marks>\n\n- Attempt at substitution of given values <marks>M1</marks>\n\n- At $t = 6$, $18.25 = 72 - 18 + 6c + d$\n\n- At $t = 15$, $922.75 = 1125 - 112.5 + 15c + d$\n\n- Solve simultaneously <marks>M1</marks>\n\n- $c = -6, d = 0.25$\n\n- State final expression: $s = \\frac{t^3}{3} - \\frac{t^2}{2} - 6t + \\frac{1}{4}$ <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "indefinite-integration",
+              "label": "Sequential Indefinite Integration",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Recall kinematics relationships",
+                  "content": "To find the displacement $s$ from acceleration $a$, we must integrate acceleration twice. \n\n1. Integrating acceleration $a$ gives velocity $v$: \n   $$v = \\int a \\, dt$$\n\n2. Integrating velocity $v$ gives displacement $s$:\n   $$s = \\int v \\, dt$$\n\nWe will perform these integrations sequentially, adding a constant of integration each time ($c$ and $d$)."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Integrate acceleration to find velocity",
+                  "content": "First, we integrate the given acceleration function $a = 2t - 1$ with respect to $t$ to find the velocity $v$. Using the power rule for integration $\\int x^n dx = \\frac{x^{n+1}}{n+1}$:\n\n$$\\begin{aligned} v &= \\int (2t - 1) \\, dt \\\\ v &= 2\\left(\\frac{t^2}{2}\\right) - 1(t) + c \\\\ v &= t^2 - t + c \\end{aligned}$$\n\nHere, $c$ is our first constant of integration representing the initial velocity.",
+                  "highlights": [
+                    {
+                      "text": "a = 2t - 1",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "$$$\\int x^{n}dx=\\frac{x^{n+1}}{n+1}+C$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Integrate velocity to find displacement",
+                  "content": "Next, we integrate the velocity expression $v = t^2 - t + c$ to find the displacement $s$. We introduce a second constant of integration $d$:\n\n$$\\begin{aligned} s &= \\int (t^2 - t + c) \\, dt \\\\ s &= \\frac{t^3}{3} - \\frac{t^2}{2} + ct + d \\end{aligned}$$\n\nThis is our general expression for displacement. We now have two unknown constants, $c$ and $d$."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply first boundary condition",
+                  "content": "We use the information given in the question to find $c$ and $d$. \n\nWhen $t = 6$, displacement $s = 18.25$. Substituting these values into our general displacement equation:\n\n$$\\begin{aligned} 18.25 &= \\frac{6^3}{3} - \\frac{6^2}{2} + c(6) + d \\\\ 18.25 &= \\frac{216}{3} - \\frac{36}{2} + 6c + d \\\\ 18.25 &= 72 - 18 + 6c + d \\\\ 18.25 &= 54 + 6c + d \\end{aligned}$$\n\nRearranging for the constants:\n$$6c + d = 18.25 - 54$$\n$$6c + d = -35.75 \\quad \\text{(Equation 1)}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6^3/3 - 6^2/2",
+                        "instructions": "Calculate the value of the numeric terms"
+                      },
+                      "ti84": {
+                        "expression": "6^3/3 - 6^2/2",
+                        "instructions": "Calculate the value of the numeric terms"
+                      },
+                      "desmos": {
+                        "expression": "6^3/3 - 6^2/2",
+                        "instructions": "Calculate the value of the numeric terms"
+                      },
+                      "description": "Calculate the constant terms for Equation 1"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "When $t = 6$, its displacement $s$ from a fixed point P is 18.25 m",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Apply second boundary condition",
+                  "content": "Now we use the second condition: when $t = 15$, displacement $s = 922.75$. Substituting these into the general equation:\n\n$$\\begin{aligned} 922.75 &= \\frac{15^3}{3} - \\frac{15^2}{2} + c(15) + d \\\\ 922.75 &= \\frac{3375}{3} - \\frac{225}{2} + 15c + d \\\\ 922.75 &= 1125 - 112.5 + 15c + d \\\\ 922.75 &= 1012.5 + 15c + d \\end{aligned}$$\n\nRearranging for the constants:\n$$15c + d = 922.75 - 1012.5$$\n$$15c + d = -89.75 \\quad \\text{(Equation 2)}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "15^3/3 - 15^2/2",
+                        "instructions": "Calculate the value of the numeric terms"
+                      },
+                      "ti84": {
+                        "expression": "15^3/3 - 15^2/2",
+                        "instructions": "Calculate the value of the numeric terms"
+                      },
+                      "desmos": {
+                        "expression": "15^3/3 - 15^2/2",
+                        "instructions": "Calculate the value of the numeric terms"
+                      },
+                      "description": "Calculate the constant terms for Equation 2"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "When $t = 15$, its displacement from P is 922.75 m",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Solve simultaneous equations",
+                  "content": "We now have a system of two linear equations with two unknowns:\n1. $$6c + d = -35.75$$\n2. $$15c + d = -89.75$$\n\nSubtract Equation 1 from Equation 2 to eliminate $d$:\n$$\\begin{aligned} (15c + d) - (6c + d) &= -89.75 - (-35.75) \\\\ 9c &= -54 \\\\ c &= -6 \\end{aligned}$$\n\nSubstitute $c = -6$ back into Equation 1 to find $d$:\n$$\\begin{aligned} 6(-6) + d &= -35.75 \\\\ -36 + d &= -35.75 \\\\ d &= 0.25 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(-89.75 - -35.75) / (15 - 6)",
+                        "instructions": "Divide the difference in values by the difference in coefficients"
+                      },
+                      "ti84": {
+                        "expression": "(-89.75 - -35.75) / (15 - 6)",
+                        "instructions": "Divide the difference in values by the difference in coefficients"
+                      },
+                      "desmos": {
+                        "expression": "(-89.75 - -35.75) / (15 - 6)",
+                        "instructions": "Divide the difference in values by the difference in coefficients"
+                      },
+                      "description": "Solve for c"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "State final expression",
+                  "content": "Finally, we substitute the values of $c = -6$ and $d = 0.25$ (or $\\frac{1}{4}$) back into our general displacement expression:\n\n$$s = \\frac{t^3}{3} - \\frac{t^2}{2} - 6t + 0.25$$\n\nAlternatively, using fractions:\n$$s = \\frac{t^3}{3} - \\frac{t^2}{2} - 6t + \\frac{1}{4}$$"
+                }
+              ]
+            },
+            {
+              "id": "definite-integration",
+              "label": "Definite Integration Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the velocity function",
+                  "content": "To find the displacement, we first need the velocity. We know that velocity is the integral of acceleration with respect to time.\n\nUsing the power rule for integration $\\int x^n dx = \\frac{x^{n+1}}{n+1} + C$:\n\n$$\\begin{aligned} v &= \\int a \\, dt \\\\ &= \\int (2t - 1) \\, dt \\\\ &= t^2 - t + c \\end{aligned}$$\n\nHere, $c$ is the constant of integration representing the initial velocity or a constant shift.",
+                  "highlights": [
+                    {
+                      "text": "$$$a = 2t - 1$$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "$$$\\int x^{n}dx=\\frac{x^{n+1}}{n+1}+C$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Set up definite integral for displacement",
+                  "content": "Instead of finding the general solution immediately, we can use the **Definite Integration Approach**. The definite integral of velocity from $t_1$ to $t_2$ equals the change in displacement between those times.\n\nWe are given $s(6) = 18.25$ and $s(15) = 922.75$.\n\n$$\\int_{6}^{15} v \\, dt = s(15) - s(6)$$\n\nSubstituting our expression for $v$ and the given values:\n\n$$\\int_{6}^{15} (t^2 - t + c) \\, dt = 922.75 - 18.25$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "922.75 - 18.25",
+                        "instructions": "Calculate 922.75 - 18.25"
+                      },
+                      "ti84": {
+                        "expression": "922.75 - 18.25",
+                        "instructions": "Calculate 922.75 - 18.25"
+                      },
+                      "desmos": {
+                        "expression": "922.75 - 18.25",
+                        "instructions": "Type 922.75 - 18.25"
+                      },
+                      "description": "Calculate the change in displacement"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "When $t = 6$, its displacement $s$ from a fixed point P is 18.25 m",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "When $t = 15$, its displacement from P is 922.75 m",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for the velocity constant c",
+                  "content": "Now we evaluate the integral to solve for $c$. We can split the integral into the variable part and the constant part:\n\n$$\\int_{6}^{15} (t^2 - t) \\, dt + \\int_{6}^{15} c \\, dt = 904.5$$\n\nEvaluating the first part:\n$$\\left[ \\frac{t^3}{3} - \\frac{t^2}{2} \\right]_6^{15} = \\left(\\frac{15^3}{3} - \\frac{15^2}{2}\\right) - \\left(\\frac{6^3}{3} - \\frac{6^2}{2}\\right)$$\n$$= (1125 - 112.5) - (72 - 18)$$\n$$= 1012.5 - 54 = 958.5$$\n\nEvaluating the constant part:\n$$\\int_{6}^{15} c \\, dt = c(15 - 6) = 9c$$\n\nPutting it all together:\n$$958.5 + 9c = 904.5$$\n$$9c = 904.5 - 958.5$$\n$$9c = -54$$\n$$c = -6$$\n\nSo, the velocity function is $v = t^2 - t - 6$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "∫(x^2-x, 6, 15)",
+                        "instructions": "In Run-Matrix, select OPTN > CALC > ∫dx. Enter X^2-X, 6, 15."
+                      },
+                      "ti84": {
+                        "expression": "fnInt(X^2-X, X, 6, 15)",
+                        "instructions": "Press MATH > 9:fnInt. Enter (X^2 - X), X, 6, 15."
+                      },
+                      "desmos": {
+                        "expression": "\\int_{6}^{15} (t^2 - t) dt",
+                        "instructions": "Type int(6, 15, t^2 - t) dt"
+                      },
+                      "description": "Evaluate the definite integral of (t^2 - t) from 6 to 15"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Integrate velocity to find displacement",
+                  "content": "Now we integrate the complete velocity function to find the general expression for displacement $s$.\n\n$$\\begin{aligned} s &= \\int v \\, dt \\\\ &= \\int (t^2 - t - 6) \\, dt \\\\ &= \\frac{t^3}{3} - \\frac{t^2}{2} - 6t + d \\end{aligned}$$\n\nWe have a new constant of integration, $d$."
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for the displacement constant d",
+                  "content": "Use one of the given boundary conditions to find $d$. We know $s = 18.25$ when $t = 6$.\n\n$$18.25 = \\frac{6^3}{3} - \\frac{6^2}{2} - 6(6) + d$$\n\nCalculate the values:\n$$18.25 = \\frac{216}{3} - \\frac{36}{2} - 36 + d$$\n$$18.25 = 72 - 18 - 36 + d$$\n$$18.25 = 18 + d$$\n$$d = 0.25$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6^3/3 - 6^2/2 - 6*6",
+                        "instructions": "Calculate 6^3/3 - 6^2/2 - 6*6"
+                      },
+                      "ti84": {
+                        "expression": "6^3/3 - 6^2/2 - 6*6",
+                        "instructions": "Calculate 6^3/3 - 6^2/2 - 6*6"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{6^3}{3} - \\frac{6^2}{2} - 6(6)",
+                        "instructions": "Type 6^3/3 - 6^2/2 - 6*6"
+                      },
+                      "description": "Calculate the value of the expression at t=6"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "When $t = 6$, its displacement $s$ from a fixed point P is 18.25 m",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final expression",
+                  "content": "Substitute $d = 0.25$ (or $\\frac{1}{4}$) back into the displacement equation.\n\n$$s = \\frac{t^3}{3} - \\frac{t^2}{2} - 6t + 0.25$$\n\nOr using fractions:\n$$s = \\frac{t^3}{3} - \\frac{t^2}{2} - 6t + \\frac{1}{4}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:01:10.945Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457704,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "cf58e44a-1590-4f6f-81c0-b6a2e2834a6f",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075146,
+        "content": "A lunar satellite moves in a path that can be described by the curve $72.5x^2 + 71.5y^2 = 1$ where $x = x(t)$ and $y = y(t)$ are in thousands of kilometres and $t$ is time in seconds.\n\nGiven that $\\frac{dx}{dt} = 7.75 \\times 10^{-5}$ when $x = 3.2 \\times 10^{-3}$, find the possible values of $\\frac{dy}{dt}$.\n\nGive your answers in standard form.",
+        "markscheme": "$58",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460208,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d51b0615-a040-4753-bf0d-3138bbb01a31",
+    "specification": "In this question, all lengths are in metres and time is in seconds.\nA particle moves along a straight line with velocity $v(t)=\\frac{2 t}{1+t^{2}}+3 \\sin \\left(\\frac{\\pi}{4} t\\right)$, for $0 \\leq t \\leq 8$. The particle is at the origin at $t=0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038562,
+        "content": "Find the times when the particle's speed is at its maximum in $0 \\leq t \\leq 8$.",
+        "markscheme": "Speed is $|v(t)|$, maximum when $v^{\\prime}(t)=0$ and $v(t)$ is positive or negative extreme \n<marks>M1</marks>\n\n$v^{\\prime}(t)=\\frac{d}{d t}\\left(\\frac{2 t}{1+t^{2}}+3 \\sin \\left(\\frac{\\pi}{4} t\\right)\\right)=\\frac{2\\left(1-t^{2}\\right)}{\\left(1+t^{2}\\right)^{2}}+\\frac{3 \\pi}{4} \\cos \\left(\\frac{\\pi}{4} t\\right)$\n<marks>A1</marks>\n\nSolve $v^{\\prime}(t)=0$ numerically, find $t \\approx 0.72,4.28$. Evaluate $v(t): v(0.72) \\approx 2.93$,\n\n$v(4.28) \\approx-2.93$\n<marks>A1</marks>\n\nMaximum speed at $t \\approx 0.72,4.28$ (speed $\\approx 2.93 \\mathrm{~m} \\mathrm{~s}^{-1}$ )\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038563,
+        "content": "Calculate the total distance travelled by the particle from $t=0$ to $t=8$.",
+        "markscheme": "Distance $=\\int_{0}^{8}\\left|\\frac{2 t}{1+t^{2}}+3 \\sin \\left(\\frac{\\pi}{4} t\\right)\\right| d t$. Zeros of $v(t)$ at $t \\approx 2.59,6.68$ (numerical solution)\n<marks>M1</marks>\n\nSplit integral: $\\int_{0}^{2.59} v(t) d t-\\int_{2.59}^{6.68} v(t) d t+\\int_{6.68}^{8} v(t) d t$\n<marks>A1</marks>\n\nAntiderivative: $\\int\\left(\\frac{2 t}{1+t^{2}}+3 \\sin \\left(\\frac{\\pi}{4} t\\right)\\right) d t=\\ln \\left(1+t^{2}\\right)-\\frac{12}{\\pi} \\cos \\left(\\frac{\\pi}{4} t\\right)$. Evaluate at intervals\n<marks>A1</marks>\n\n$\\approx 2.79-(-7.66)+2.79 \\approx 13.2 \\mathrm{~m}$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038564,
+        "content": "Find the displacement of the particle when its acceleration is zero for the second time in $0 \\leq t \\leq 8$.",
+        "markscheme": "Acceleration: $a(t)=v^{\\prime}(t)=\\frac{2\\left(1-t^{2}\\right)}{\\left(1+t^{2}\\right)^{2}}+\\frac{3 \\pi}{4} \\cos \\left(\\frac{\\pi}{4} t\\right)$. Solve $a(t)=0$, find $t \\approx 1.40,4.99$ <marks>M1</marks>\n<marks>A1</marks>\n\nDisplacement: $s(t)=\\ln \\left(1+t^{2}\\right)-\\frac{12}{\\pi} \\cos \\left(\\frac{\\pi}{4} t\\right)$. At $t \\approx 4.99, s(4.99) \\approx \\ln \\left(1+4.99^{2}\\right)-$ \n\n$\\frac{12}{\\pi} \\cos \\left(\\frac{\\pi}{4} \\cdot 4.99\\right) \\approx 3.25 \\mathrm{~m}$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420393,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e3d5c516-c0d8-4b73-aeb7-b3b15aa52471",
+    "specification": "In this question, all lengths are in metres and time is in seconds.\nA particle moves along a straight line with velocity given by\n\n$$\nv(t)= \\begin{cases}3 t-\\frac{1}{2} t^{2}, & 0 \\leq t \\leq 2 \\\\ 2 \\sin \\left(\\frac{\\pi}{4}(t-2)\\right)+\\frac{4}{t-1}, & t>2\\end{cases}\n$$\n\nThe particle is at the origin at $t=0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038555,
+        "content": "Find the displacement of the particle at $t=2$.",
+        "markscheme": "Integrating velocity for $0 \\leq t \\leq 2$\n<marks>M1</marks>\n\n$s(t)=\\int_{0}^{2}\\left(3 t-\\frac{1}{2} t^{2}\\right) d t=\\left[\\frac{3}{2} t^{2}-\\frac{1}{6} t^{3}\\right]_{0}^{2}$\n<marks>A1</marks>\n\n$=\\left(\\frac{3}{2} \\cdot 4-\\frac{1}{6} \\cdot 8\\right)-0=6-\\frac{4}{3}=\\frac{14}{3} \\approx 4.67 \\mathrm{~m}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038556,
+        "content": "Determine the time $t>2$ when the particle first comes to rest.",
+        "markscheme": "Recognizing particle is at rest when $v(t)=0$ for $t>2$\n<marks>M1</marks>\n\nSolve $2 \\sin \\left(\\frac{\\pi}{4}(t-2)\\right)+\\frac{4}{t-1}=0$\n\n\nLet $u=t-2$, so $t-1=u+1$, equation becomes $2 \\sin \\left(\\frac{\\pi}{4} u\\right)+\\frac{4}{u+1}=0$\n\n\nNumerically solve for $u \\in[0,2]$ (since $t \\in[2,4]$ ), find $u \\approx 1.112$ (e.g., using graphing or numerical methods)\n<marks>A1</marks>\n\n$t=2+1.112 \\approx 3.11$ seconds\n<marks>A1</marks>\n\nNote: Award A0 if solutions outside $t>2$ are included.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038557,
+        "content": "Calculate the total distance travelled by the particle from $t=0$ to $t=4$.",
+        "markscheme": "Distance $=\\int_{0}^{2}\\left|3 t-\\frac{1}{2} t^{2}\\right| d t+\\int_{2}^{4}\\left|2 \\sin \\left(\\frac{\\pi}{4}(t-2)\\right)+\\frac{4}{t-1}\\right| d t$\n<marks>M1</marks>\n\nFor $0 \\leq t \\leq 2, v(t) \\geq 0($ since $v(2)=0)$, so $\\int_{0}^{2}\\left(3 t-\\frac{1}{2} t^{2}\\right) d t=\\frac{14}{3}($ from part (a) $)$ <marks>A1</marks>\n\nFor $t>2$, velocity zero at $t \\approx 3.11$ (from part (b)). Distance $=\\int_{2}^{3.11}\\left(2 \\sin \\left(\\frac{\\pi}{4}(t-2)\\right)+\\frac{4}{t-1}\\right) d t-$ \n\n$\\int_{3.11}^{4}\\left(2 \\sin \\left(\\frac{\\pi}{4}(t-2)\\right)+\\frac{4}{t-1}\\right) d t$\n<marks>A1</marks>\n\nAntiderivative: $\\int\\left(2 \\sin \\left(\\frac{\\pi}{4}(t-2)\\right)+\\frac{4}{t-1}\\right) d t=-\\frac{8}{\\pi} \\cos \\left(\\frac{\\pi}{4}(t-2)\\right)+4 \\ln |t-1|$. Evaluate: $\\approx 2.77-(-1.07) \\approx 3.84$\n<marks>M1</marks>\n\nTotal distance $\\approx \\frac{14}{3}+3.84 \\approx 8.51 \\mathrm{~m}$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038558,
+        "content": "Find the acceleration of the particle at $t=3$.",
+        "markscheme": "For $t>2, a(t)=\\frac{d}{d t}\\left(2 \\sin \\left(\\frac{\\pi}{4}(t-2)\\right)+\\frac{4}{t-1}\\right)=\\frac{2 \\pi}{4} \\cos \\left(\\frac{\\pi}{4}(t-2)\\right)-\\frac{4}{(t-1)^{2}}=\\frac{\\pi}{2} \\cos \\left(\\frac{\\pi}{4}(t-2)\\right)-$ \n\n\n$\\frac{4}{(t-1)^{2}}$\n<marks>M1</marks>\n\nAt $t=3, a(3)=\\frac{\\pi}{2} \\cos \\left(\\frac{\\pi}{4}\\right)-\\frac{4}{(3-1)^{2}}=\\frac{\\pi}{2} \\cdot \\frac{\\sqrt{2}}{2}-\\frac{4}{4} \\approx 1.11-1 \\approx 0.11 \\mathrm{~m} \\mathrm{~s}^{-2}$\n<marks>A1</marks>\n\nVerify continuity at $t=2: \\lim _{t \\rightarrow 2^{+}} v(t)=2 \\sin (0)+4=4, \\lim _{t \\rightarrow 2^{-}} v(t)=3 \\cdot 2-\\frac{1}{2} \\cdot 4=$\n\n4, so $a(3)$ is valid\n\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420391,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e5caca66-ca3d-4165-93d6-46bf80ac9d22",
+    "specification": "Two particles, A and B, move in a straight line. Particle A has displacement $s_{A}(t)=$ $4 t-\\frac{1}{2} t^{2}$, and particle B moves with constant velocity $v_{B}=2 \\mathrm{~m} \\mathrm{~s}^{-1}$, for $t \\geq 0$. All lengths are in metres and time is in seconds.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038529,
+        "content": "Find the velocity of particle A at time $t$.",
+        "markscheme": "Recognizing velocity is the derivative of displacement\n<marks>M1</marks>\n\ne.g. $v_{A}=\\frac{d}{d t}\\left(4 t-\\frac{1}{2} t^{2}\\right)$\nvelocity $=4-t$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038530,
+        "content": "Determine the time $t$ when the speeds of particles A and B are equal.\n![](https://cdn.mathpix.com/cropped/2025_07_14_cbb802c102f5fd4f9bfbg-02.jpg?height=472&width=698&top_left_y=1957&top_left_x=251)",
+        "markscheme": "Recognizing speed of A is $|4-t|$ and speed of B is 2\n<marks>M1</marks>\n\nSetting up equation $|4-t|=2$\n<marks>A1</marks>\n\nSolving: $4-t=2$ or $4-t=-2$\n$t=2$ or $t=6$ seconds\n\nNote: Award A1 for either correct time, but both must be given for full marks. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420382,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "f4effc1f-77fd-4fc6-a607-40d9b2ac76f1",
+    "specification": "In this question, all lengths are in metres and time is in seconds.\nA particle moves in a straight line with velocity $v(t)=\\frac{3 t^{2}}{1+t^{3}}+2 \\sin \\left(\\frac{\\pi}{3} t\\right) e^{-0.2 t}$, for $0 \\leq t \\leq 6$. The particle is at the origin at $t=0$. The particle's acceleration is zero at times $t_{1}, t_{2}$, where $0<t_{1}<t_{2}<6$, and the corresponding velocities $v_{1}, v_{2}$ satisfy $v_{2}=-k v_{1}$ for some constant $k>0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038569,
+        "content": "Find the times when the particle is at rest in $0 \\leq t \\leq 6$.",
+        "markscheme": "Set $v(t)=\\frac{3 t^{2}}{1+t^{3}}+2 \\sin \\left(\\frac{\\pi}{3} t\\right) e^{-0.2 t}=0$\n<marks>M1</marks>\n\nNumerically solve (e.g., graphing): $t \\approx 0.847,2.966,5.082$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\nNote: Award A1 for each correct time, A0 if solutions outside $0 \\leq t \\leq 6$ are included.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038570,
+        "content": "Derive an expression for the displacement $s(t)$.",
+        "markscheme": "Displacement: $s(t)=\\int\\left(\\frac{3 t^{2}}{1+t^{3}}+2 \\sin \\left(\\frac{\\pi}{3} t\\right) e^{-0.2 t}\\right) d t$\n<marks>M1</marks>\n\nFirst term: $\\int \\frac{3 t^{2}}{1+t^{3}} d t=\\ln \\left(1+t^{3}\\right)$ (substitution $u=1+t^{3}$ )\n<marks>A1</marks>\n\nSecond term: $\\int 2 \\sin \\left(\\frac{\\pi}{3} t\\right) e^{-0.2 t} d t$. Use integration by parts twice: $\\approx-\\frac{30}{\\pi^{2}+0.36}\\left[\\frac{\\pi}{3} \\cos \\left(\\frac{\\pi}{3} t\\right) e^{-0.2 t}+0\\right.$ \n<marks>A1</marks>\n<marks>A1</marks>\n\n$s(t)=\\ln \\left(1+t^{3}\\right)-\\frac{30}{\\pi^{2}+0.36}\\left[\\frac{\\pi}{3} \\cos \\left(\\frac{\\pi}{3} t\\right) e^{-0.2 t}+0.2 \\sin \\left(\\frac{\\pi}{3} t\\right) e^{-0.2 t}\\right]+c, s(0)=0$ gives $c \\approx 3.013$\n<marks>M1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038571,
+        "content": "Find $t_{1}, t_{2}$, and the constant $k$.",
+        "markscheme": "Acceleration: $a(t)=\\frac{d}{d t} v(t)=\\frac{6 t\\left(1-t^{3}\\right)}{\\left(1+t^{3}\\right)^{2}}+2\\left[\\frac{\\pi}{3} \\cos \\left(\\frac{\\pi}{3} t\\right) e^{-0.2 t}-0.2 \\sin \\left(\\frac{\\pi}{3} t\\right) e^{-0.2 t}\\right]$.\n<marks>M1</marks>\n\nSolve $a(t)=0: t_{1} \\approx 0.523, t_{2} \\approx 3.663$\n<marks>A1</marks>\n\n\nVelocities: $v_{1} \\approx 0.805, v_{2} \\approx-0.614$. Compute $k: k=-\\frac{v_{2}}{v_{1}} \\approx \\frac{0.614}{0.805} \\approx 0.763$ \n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038572,
+        "content": "Determine the total distance travelled by the particle from $t=0$ to $t=t_{2}$.",
+        "markscheme": "Distance $=\\int_{0}^{0.847} v(t) d t-\\int_{0.847}^{2.966} v(t) d t+\\int_{2.966}^{3.663} v(t) d t$\n<marks>M1</marks>\n\nUse $s(t): \\approx s(0.847)-[s(2.966)-s(0.847)]+[s(3.663)-s(2.966)] \\approx 0.346-(-0.955+$ \n<marks>A1</marks>\n\n$0.346)+(0.149+0.955) \\approx 2.41$\n<marks>A1</marks>\n\nTotal distance $\\approx 2.41 \\mathrm{~m}$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420395,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ffbfa7bf-4306-41fc-9c68-8188f9d8f736",
+    "specification": "In this question, all lengths are in metres and time is in seconds.\nA particle moves in a straight line such that its velocity, $v \\mathrm{~m} \\mathrm{~s}^{-1}$, at time $t$ seconds is given by $v(t)=\\left\\{\\begin{array}{ll}2 t, & 0 \\leq t \\leq 3 \\\\ 6-\\frac{1}{t-2}, & t>3\\end{array}\\right.$. The particle is at the origin at $t=0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038552,
+        "content": "Find the velocity of the particle at $t=5$.",
+        "markscheme": "Using the velocity function for $t>3$\n<marks>M1</marks>\n\n$v(5)=6-\\frac{1}{5-2}=6-\\frac{1}{3}=\\frac{17}{3} \\approx 5.67 \\mathrm{~m} \\mathrm{~s}^{-1}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038553,
+        "content": "Calculate the total distance travelled by the particle from $t=0$ to $t=5$.",
+        "markscheme": "Distance $=\\int_{0}^{3}|2 t| d t+\\int_{3}^{5}\\left|6-\\frac{1}{t-2}\\right| d t$\n<marks>M1</marks>\n\nFor $0 \\leq t \\leq 3, v(t)=2 t \\geq 0$, so $\\int_{0}^{3} 2 t d t=\\left[t^{2}\\right]_{0}^{3}=9$\n<marks>A1</marks>\n\nFor $3<t \\leq 5, v(t)=6-\\frac{1}{t-2}$, zero at $t=\\frac{19}{6} \\approx 3.167$. \n\nDistance $=\\int_{3}^{19 / 6}\\left(6-\\frac{1}{t-2}\\right) d t-$ $\\int_{19 / 6}^{5}\\left(6-\\frac{1}{t-2}\\right) d t$\n<marks>A1</marks>\n\nAntiderivative: $\\int\\left(6-\\frac{1}{t-2}\\right) d t=6 t-\\ln |t-2|$. Evaluate: $[6 t-\\ln (t-2)]_{3}^{19 / 6}-$ $[6 t-\\ln (t-2)]_{19 / 6}^{5} \\approx 0.693+8.79 \\approx 9.48$. Total distance $\\approx 9+9.48=18.5 \\mathrm{~m} \\quad$ \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038554,
+        "content": "Determine the acceleration of the particle at $t=4$.",
+        "markscheme": "For $t>3, a(t)=\\frac{d}{d t}\\left(6-\\frac{1}{t-2}\\right)=\\frac{d}{d t}\\left(-(t-2)^{-1}\\right)=(t-2)^{-2}=\\frac{1}{(t-2)^{2}}$\n<marks>M1</marks>\n\nAt $t=4, a(4)=\\frac{1}{(4-2)^{2}}=\\frac{1}{4}=0.25 \\mathrm{~m} \\mathrm{~s}^{-2}$\n<marks>A1</marks>\n\nVerify continuity at $t=3: \\lim _{t \\rightarrow 3^{+}} v(t)=6, \\lim _{t \\rightarrow 3^{-}} v(t)=6$, so $a(4)$ is valid $\\quad$ \n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420390,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "d3617bd6-7a13-417e-b018-0cd25f135ada",
+    "specification": "A particle moves along a straight line with its acceleration given as a function of time.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070665,
+        "content": "Given the acceleration of the particle is $a(t) = 3t^2 - 2t + 1$, find the velocity function $v(t)$ if the initial velocity $v(0) = 4$.",
+        "markscheme": "- Attempt to integrate acceleration function: $v(t) = \\int (3t^2 - 2t + 1) \\, dt$\n\n- Obtain correct integrated function: $v(t) = t^3 - t^2 + t + C$ <marks>A1</marks>\n\n- Substitute initial condition $v(0) = 4$ to find $C$:\n  $4 = 0^3 - 0^2 + 0 + C \\Rightarrow C = 4$\n\n- State final velocity function: $v(t) = t^3 - t^2 + t + 4$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to include the constant of integration C when integrating</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070666,
+        "content": "Using the velocity function $v(t) = t^3 - t^2 + t + 4$, find the displacement function $s(t)$ if the initial displacement $s(0) = 0$.",
+        "markscheme": "- Attempt to integrate velocity function: $s(t) = \\int (t^3 - t^2 + t + 4) \\, dt$\n\n- Obtain correct integrated function: $s(t) = \\frac{t^4}{4} - \\frac{t^3}{3} + \\frac{t^2}{2} + 4t + C$ <marks>A1</marks>\n\n- Substitute initial condition $s(0) = 0$ to find $C$:\n  $0 = 0 - 0 + 0 + 0 + C \\Rightarrow C = 0$\n\n- State final displacement function: $s(t) = \\frac{t^4}{4} - \\frac{t^3}{3} + \\frac{t^2}{2} + 4t$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct final answer with clear working shown</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457748,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "d828f944-675b-4a4b-94af-c5bafa51ec72",
+    "specification": "A conical tank with height 12 metres and base radius 4 metres is being filled with water at a rate of 2 cubic metres per minute. The water forms a smaller cone within the tank. The height of the water is increasing as the tank is being filled.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078160,
+        "content": "Find the rate at which the height of the water is increasing when the height of the water is 6 metres.",
+        "markscheme": "- **Express** radius in terms of height: $\\frac{r}{h} = \\frac{4}{12} \\Rightarrow r = \\frac{1}{3} h$ <marks>A1</marks>\n\n- **Substitute** into volume formula ($V = \\frac{1}{3} \\pi r^2 h$): $V = \\frac{1}{3} \\pi \\left(\\frac{h}{3}\\right)^2 h = \\frac{\\pi}{27} h^3$ <marks>A1</marks>\n\n- **Differentiate** with respect to $t$: $\\frac{dV}{dt} = \\frac{\\pi}{9} h^2 \\frac{dh}{dt}$ <marks>M1 A1</marks>\n\n- **Substitute** given values ($h=6, \\frac{dV}{dt}=2$): $2 = \\frac{\\pi}{9} (6)^2 \\frac{dh}{dt}$ <marks>M1</marks>\n\n- **Solve** for $\\frac{dh}{dt}$: $\\frac{dh}{dt} = \\frac{1}{2\\pi}$ metres per minute <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "single_variable",
+              "label": "Substitute then Differentiate",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the given information",
+                  "content": "First, let's list the information given in the question and what we need to find.\n\n**Given:**\n*   Tank dimensions: Height $H = 12$ m, Radius $R = 4$ m\n*   Rate of change of volume: $\\frac{dV}{dt} = 2$ m$^3$/min\n*   Current water height: $h = 6$ m\n\n**Goal:**\n*   Find the rate of change of height: $\\frac{dh}{dt}$",
+                  "highlights": [
+                    {
+                      "text": "height 12 metres",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "base radius 4 metres",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "rate of 2 cubic metres per minute",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "height of the water is 6 metres",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Express radius in terms of height",
+                  "content": "Since the water forms a cone similar to the tank, the ratio of the radius to the height is constant. We use similar triangles to express the water's radius $r$ in terms of its height $h$.\n\n$$\\begin{aligned} \\frac{r}{h} &= \\frac{\\text{tank radius}}{\\text{tank height}} \\\\ \\frac{r}{h} &= \\frac{4}{12} \\\\ r &= \\frac{1}{3}h \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Substitute into the volume formula",
+                  "content": "The volume of a cone is given by $V = \\frac{1}{3}\\pi r^2 h$. \n\nWe substitute our expression $r = \\frac{1}{3}h$ into this formula to create an equation for Volume solely in terms of height ($h$).\n\n$$\\begin{aligned} V &= \\frac{1}{3}\\pi \\left(\\frac{h}{3}\\right)^2 h \\\\ V &= \\frac{1}{3}\\pi \\left(\\frac{h^2}{9}\\right) h \\\\ V &= \\frac{\\pi}{27}h^3 \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Differentiate with respect to time",
+                  "content": "Now we differentiate both sides with respect to time $t$. Since $h$ is a function of time, we must use the chain rule (implicit differentiation) for the right-hand side.\n\n$$\\begin{aligned} \\frac{d}{dt}(V) &= \\frac{d}{dt}\\left(\\frac{\\pi}{27}h^3\\right) \\\\ \\frac{dV}{dt} &= \\frac{\\pi}{27} \\cdot 3h^2 \\cdot \\frac{dh}{dt} \\\\ \\frac{dV}{dt} &= \\frac{\\pi}{9}h^2 \\frac{dh}{dt} \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Substitute values and solve",
+                  "content": "We substitute the known values $\\frac{dV}{dt} = 2$ and $h = 6$ into our differentiated equation to solve for $\\frac{dh}{dt}$.\n\n$$\\begin{aligned} 2 &= \\frac{\\pi}{9}(6)^2 \\frac{dh}{dt} \\\\ 2 &= \\frac{\\pi}{9}(36) \\frac{dh}{dt} \\\\ 2 &= 4\\pi \\frac{dh}{dt} \\\\ \\frac{dh}{dt} &= \\frac{2}{4\\pi} \\\\ \\frac{dh}{dt} &= \\frac{1}{2\\pi} \\end{aligned}$$\n\nThe rate at which the height is increasing is $\\frac{1}{2\\pi}$ m/min.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2/(4*pi)",
+                        "instructions": "Calculate 2 divided by (4*pi)"
+                      },
+                      "ti84": {
+                        "expression": "2/(4*pi)",
+                        "instructions": "Calculate 2 divided by (4*pi) to verify the decimal value if needed"
+                      },
+                      "desmos": {
+                        "expression": "2/(4\\pi)",
+                        "instructions": "Type 2/(4pi)"
+                      },
+                      "description": "Verify the algebraic simplification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "multi_variable",
+              "label": "Differentiate then Substitute",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify given information",
+                  "content": "First, let's list the values and rates given in the question. We are dealing with a cone and looking for the rate of change of height.\n\n*   Rate of change of volume: $\\frac{dV}{dt} = 2$ m$^3$/min\n*   Tank dimensions: Height $12$ m, Radius $4$ m\n*   Current water height: $h = 6$ m\n*   Target: Find $\\frac{dh}{dt}$",
+                  "highlights": [
+                    {
+                      "text": "height 12 metres and base radius 4 metres",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "rate of 2 cubic metres per minute",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "height of the water is 6 metres",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "State the volume formula",
+                  "content": "The volume of a cone is given by the formula:\n\n$$V = \\frac{1}{3}\\pi r^2 h$$\n\nSince we are using the **Differentiate then Substitute** method, we will differentiate this formula directly with respect to time $t$, treating both $r$ and $h$ as functions of time."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Differentiate volume with respect to time",
+                  "content": "Using the product rule on the terms $r^2$ and $h$, we differentiate implicitly with respect to time:\n\n$$\\frac{dV}{dt} = \\frac{\\pi}{3} \\left( \\underbrace{2r \\frac{dr}{dt} \\cdot h}_{\\text{derivative of } r^2 \\times h} + \\underbrace{r^2 \\cdot \\frac{dh}{dt}}_{r^2 \\times \\text{derivative of } h} \\right)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Relate radius and height",
+                  "content": "We need to find $r$ and $\\frac{dr}{dt}$ to substitute into our equation. We use similar triangles formed by the water cone and the tank cone.\n\n$$\\frac{r}{h} = \\frac{\\text{radius of tank}}{\\text{height of tank}} = \\frac{4}{12}$$\n\nSimplifying this gives:\n\n$$r = \\frac{1}{3}h$$",
+                  "highlights": [
+                    {
+                      "text": "height 12 metres and base radius 4 metres",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Relate the rates of change",
+                  "content": "Now we differentiate the relationship $r = \\frac{1}{3}h$ with respect to time to find the relationship between the rates:\n\n$$\\frac{dr}{dt} = \\frac{1}{3} \\frac{dh}{dt}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Determine values at h = 6",
+                  "content": "At the specific instant when $h = 6$, we calculate the corresponding radius:\n\n$$r = \\frac{1}{3}(6) = 2$$\n\nNow we have all the components to substitute into our differentiated volume equation:\n*   $\\frac{dV}{dt} = 2$\n*   $h = 6$\n*   $r = 2$\n*   $\\frac{dr}{dt} = \\frac{1}{3}\\frac{dh}{dt}$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6/3",
+                        "instructions": "Calculate 6 divided by 3"
+                      },
+                      "ti84": {
+                        "expression": "6/3",
+                        "instructions": "Calculate 6 divided by 3"
+                      },
+                      "desmos": {
+                        "expression": "6/3",
+                        "instructions": "Calculate 6 divided by 3"
+                      },
+                      "description": "Calculate radius at height 6"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Substitute and solve",
+                  "content": "Substitute these values into the equation from Step 2:\n\n$$2 = \\frac{\\pi}{3} \\left( 2(2)\\left(\\frac{1}{3}\\frac{dh}{dt}\\right)(6) + (2)^2\\frac{dh}{dt} \\right)$$\n\nSimplify the terms inside the brackets:\n\n$$\\begin{aligned} 2 &= \\frac{\\pi}{3} \\left( 4(2)\\frac{dh}{dt} + 4\\frac{dh}{dt} \\right) \\\\ 2 &= \\frac{\\pi}{3} \\left( 8\\frac{dh}{dt} + 4\\frac{dh}{dt} \\right) \\\\ 2 &= \\frac{\\pi}{3} \\left( 12\\frac{dh}{dt} \\right) \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 7,
+                  "title": "Final calculation",
+                  "content": "Finally, solve for $\\frac{dh}{dt}$:\n\n$$2 = 4\\pi \\frac{dh}{dt}$$\n\n$$\\frac{dh}{dt} = \\frac{2}{4\\pi} = \\frac{1}{2\\pi} \\text{ m min}^{-1}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(pi/3) * 12",
+                        "instructions": "Check that (pi/3) * 12 equals 4*pi"
+                      },
+                      "ti84": {
+                        "expression": "(pi/3) * 12",
+                        "instructions": "Check that (pi/3) * 12 equals 4*pi"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{\\pi}{3} \\cdot 12",
+                        "instructions": "Check that (pi/3) * 12 equals 4*pi"
+                      },
+                      "description": "Verify the algebraic simplification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "via_radius",
+              "label": "Solving via Radius Rate",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Strategy: Solving via Radius Rate",
+                  "content": "This is a related rates problem. We are given the rate of change of volume $\\frac{dV}{dt}$ and need to find the rate of change of height $\\frac{dh}{dt}$.\n\nUsing the **Solving via Radius Rate** approach, we will:\n1. Find the relationship between radius $r$ and height $h$.\n2. Express the volume $V$ in terms of the radius $r$ only.\n3. Differentiate to find $\\frac{dr}{dt}$.\n4. Convert $\\frac{dr}{dt}$ to $\\frac{dh}{dt}$ using the geometric relationship."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Establish the geometric relationship",
+                  "content": "The water forms a cone similar to the tank itself. We use similar triangles to relate the radius $r$ and height $h$. \n\nThe tank has a total height of 12 m and a radius of 4 m.\n\n$$ \\frac{r}{h} = \\frac{\\text{radius of tank}}{\\text{height of tank}} = \\frac{4}{12} $$\n\nSimplifying this ratio:\n$$ \\frac{r}{h} = \\frac{1}{3} \\implies h = 3r $$",
+                  "highlights": [
+                    {
+                      "text": "height 12 metres and base radius 4 metres",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Express Volume in terms of radius",
+                  "content": "The formula for the volume of a cone is:\n\n$$ V = \\frac{1}{3} \\pi r^2 h $$\n\nSince we want to find the rate for the radius first, we substitute $h = 3r$ into the volume formula to express $V$ entirely in terms of $r$:\n\n$$ V = \\frac{1}{3} \\pi r^2 (3r) $$\n$$ V = \\pi r^3 $$",
+                  "highlights": [
+                    {
+                      "text": "Volume of a cone formula",
+                      "location": "data_booklet",
+                      "sectionName": "Prior Learning - Area and Volume"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Differentiate with respect to time",
+                  "content": "Now we differentiate the volume equation $V = \\pi r^3$ with respect to time $t$ using the chain rule.\n\n$$ \\frac{dV}{dt} = \\frac{d}{dt}(\\pi r^3) $$\n\n$$ \\frac{dV}{dt} = 3\\pi r^2 \\frac{dr}{dt} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate the radius at the specific instant",
+                  "content": "We need to evaluate this rate when the water height is 6 metres. First, we must find the radius $r$ at this instant using our relationship $r = \\frac{h}{3}$.\n\nWhen $h = 6$:\n$$ r = \\frac{6}{3} = 2 \\text{ metres} $$",
+                  "highlights": [
+                    {
+                      "text": "height of the water is 6 metres",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Solve for the rate of change of radius",
+                  "content": "We are given that water fills the tank at 2 cubic metres per minute, so $\\frac{dV}{dt} = 2$. Substitute $r=2$ and $\\frac{dV}{dt}=2$ into our differentiated equation:\n\n$$ 2 = 3\\pi (2)^2 \\frac{dr}{dt} $$\n\n$$ 2 = 12\\pi \\frac{dr}{dt} $$\n\nSolving for $\\frac{dr}{dt}$:\n$$ \\frac{dr}{dt} = \\frac{2}{12\\pi} = \\frac{1}{6\\pi} \\text{ m/min} $$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1/(6*π)",
+                        "instructions": "Enter 1/(6*pi)"
+                      },
+                      "ti84": {
+                        "expression": "1/(6*π)",
+                        "instructions": "Enter 1 divided by (6*pi)"
+                      },
+                      "desmos": {
+                        "expression": "1/(6\\pi)",
+                        "instructions": "Type 1/(6pi)"
+                      },
+                      "description": "Calculate the numerical value of dr/dt to verify logic (Optional)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "rate of 2 cubic metres per minute",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Convert radius rate to height rate",
+                  "content": "Finally, we convert $\\frac{dr}{dt}$ to the required $\\frac{dh}{dt}$.\n\nRecall the relationship $h = 3r$. Differentiating this with respect to $t$ gives:\n\n$$ \\frac{dh}{dt} = 3 \\frac{dr}{dt} $$\n\nSubstitute our value for $\\frac{dr}{dt}$:\n\n$$ \\frac{dh}{dt} = 3 \\left( \\frac{1}{6\\pi} \\right) $$\n\n$$ \\frac{dh}{dt} = \\frac{3}{6\\pi} = \\frac{1}{2\\pi} \\text{ metres per minute} $$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "3*(1/(6*π))",
+                        "instructions": "Calculate 3 * (1/(6*pi))"
+                      },
+                      "ti84": {
+                        "expression": "3*(1/(6*π))",
+                        "instructions": "Calculate 3 * (1/(6*pi))"
+                      },
+                      "desmos": {
+                        "expression": "3 \\cdot \\frac{1}{6\\pi}",
+                        "instructions": "Type 3 * (1/(6pi))"
+                      },
+                      "description": "Verify the final numerical answer"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 7,
+                  "title": "Final Answer",
+                  "content": "The rate at which the height of the water is increasing is:\n\n$$ \\frac{dh}{dt} = \\frac{1}{2\\pi} \\text{ m/min} $$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:22:47.432Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462579,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f8ff61a0-4e48-4188-a488-11b83730129b",
+    "specification": "\nA particle $Q$ moves in a straight path such that after time $t$ seconds, its velocity, $v$ in $m s^{-1}$, is given by $v = e^{-3t}\\,\\sin(6t)$, where $0 < t < \\frac{\\pi}{2}$.\n\nAt time $t$, $Q$ has displacement $s(t)$; at time $t=0$, $s(0) = 0$.\n\nAt successive times when the acceleration of $Q$ is $0\\,m s^{-2}$, the velocities of $Q$ form a geometric sequence. The acceleration of $Q$ is zero at times $t_1,$ $t_2,$ $t_3,$ where $t_1 < t_2 < t_3$ and the respective velocities are $v_1,$ $v_2,$ $v_3$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 37578,
+        "content": "\nFind the times when ${Q}$ comes to instantaneous rest.\n",
+        "markscheme": "- $Q$ comes to instantaneous rest when $v = 0$\n\n- $e^{-3t}\\,\\sin(6t) = 0$\n\n- This occurs when $\\sin(6t) = 0$ (since $e^{-3t} \\neq 0$ for finite $t$)\n\n- $6t = n\\pi$, where $n$ is an integer\n\n- $t = \\frac{n\\pi}{6}$\n\n- Given $0 < t < \\frac{\\pi}{2}$, the possible values for $n$ are 1 and 2\n\n- For $n = 1$: $t = \\frac{\\pi}{6} = 0.524$ <marks>A1</marks>\n\n- For $n = 2$: $t = \\frac{\\pi}{3} = 1.05$ <marks>A1</marks>\n\n<marks>2 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37579,
+        "content": "Find the total distance travelled by $Q$ in the first $1.5$ seconds of its motion.\n",
+        "markscheme": "### Method #1\n\n- Distance required = $\\int_0^{1.5} \\left| e^{-3t} \\sin 6t \\right| dt$ <marks>M1</marks>\n\nOR\n\n- Distance required = $\\int_0^{\\frac{\\pi}{6}} e^{-3t} \\sin 6t \\ dt + \\left| \\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}} e^{-3t} \\sin 6t \\ dt \\right| +  \\int_{\\frac{\\pi}{3}}^{1.5} e^{-3t} \\sin 6t \\ dt$ <marks>M1</marks>\n\n- $= 0.16105... + 0.033479... + 0.006806...$\n\n- $= 0.201 \\ \\text{m}$ <marks>A1</marks>\n\n### Method #2\n\n- Using successive minimum and maximum values on the displacement graph <marks>M1</marks>\n\n- $0.16105... + (0.16105... - 0.12757...) + (0.13453... - 0.12757...)$\n\n- $= 0.201 \\ \\text{m}$ <marks>A1</marks>\n\n<marks>2 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37580,
+        "content": "\n\nFind an expression for $s$ in terms of $t$.\n\n",
+        "markscheme": "- $s = \\int v \\, dt = \\int e^{-3t} \\sin(6t) \\, dt$ <marks>M1</marks>\n\n- Using integration by parts:\n  $u = \\sin(6t)$, $du = 6\\cos(6t)dt$\n  $dv = e^{-3t}dt$, $v = -\\frac{1}{3}e^{-3t}$\n\n- $s = -\\frac{1}{3}e^{-3t}\\sin(6t) - \\int (-\\frac{1}{3}e^{-3t}) \\cdot 6\\cos(6t)dt$ <marks>M1</marks>\n\n- $s = -\\frac{1}{3}e^{-3t}\\sin(6t) + 2\\int e^{-3t}\\cos(6t)dt$ <marks>A1</marks>\n\n- Integrating the second part again by parts:\n  $u = \\cos(6t)$, $du = -6\\sin(6t)dt$\n  $dv = e^{-3t}dt$, $v = -\\frac{1}{3}e^{-3t}$\n\n- $s = -\\frac{1}{3}e^{-3t}\\sin(6t) + 2[-\\frac{1}{3}e^{-3t}\\cos(6t) - 2\\int e^{-3t}\\sin(6t)dt]$ <marks>M1</marks>\n\n- $s = -\\frac{1}{3}e^{-3t}\\sin(6t) - \\frac{2}{3}e^{-3t}\\cos(6t) - 4s$ <marks>A1</marks>\n\n- $5s = -\\frac{1}{3}e^{-3t}\\sin(6t) - \\frac{2}{3}e^{-3t}\\cos(6t)$\n\n- $s = -\\frac{1}{15}e^{-3t}\\sin(6t) - \\frac{2}{15}e^{-3t}\\cos(6t)$ <marks>A1</marks>\n\n- $s = \\frac{1}{15}e^{-3t}[-\\sin(6t) - 2\\cos(6t)] + C$ <marks>A1</marks>\n\n<note>C = 0 since s(0) = 0</note>\n\n<marks>7 marks total</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37581,
+        "content": "\n\nShow that, at these times, ${\\tan 6t = 2}$.\n\n",
+        "markscheme": "- Attempt to evaluate $t_1, t_2, t_3$ in exact form <marks>M1</marks>\n\n- $6t_1 = \\arctan 2 \\Rightarrow t_1 = \\frac{1}{6} \\arctan 2$\n\n- $6t_2 = \\pi + \\arctan 2 \\Rightarrow t_2 = \\frac{\\pi}{6} + \\frac{1}{6} \\arctan 2$\n\n- $6t_3 = 2\\pi + \\arctan 2 \\Rightarrow t_3 = \\frac{\\pi}{3} + \\frac{1}{6} \\arctan 2$\n\n<note>The A1 is for any two consecutive correct, or showing that $6t_2 = \\pi + 6t_1$ or $6t_3 = 2\\pi + 6t_2$.</note>\n\n- Showing that $\\sin 6t_{n+1} = -\\sin 6t_n$ <marks>M1</marks>\n\n- e.g., $\\tan 6t = 2 \\Rightarrow \\sin 6t = \\pm \\frac{2}{\\sqrt{5}}$ <marks>A1</marks>\n\n- Showing that $\\frac{e^{-3(t_{n+1})}}{e^{-3t_n}} = e^{-\\frac{\\pi}{2}}$ <marks>M1</marks>\n\n- e.g., $e^{-3(\\frac{\\pi}{6}+k)} \\div e^{-3k} = e^{-\\frac{\\pi}{2}}$\n\n<note>Award the A1 for any two consecutive terms.</note>\n\n- $\\frac{v_3}{v_2} = \\frac{v_2}{v_1} = -e^{-\\frac{\\pi}{2}}$ <marks>AG</marks>\n\n<marks>5 marks total</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1316440,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "fb87c2ef-d910-4403-b5ae-35c6d4f83b34",
+    "specification": "A person is trying to get his bike out of the parking spot. For the first 5 seconds, the velocity can be modelled by the function $v(t)=50t^2e^{-t^2}\\ln(\\frac{t}{10}+t^t)$ where $v$ is in $\\text{m}\\,\\text{s}^{-1}$ and $t$ is in $\\text{s}$. This function is given in the graph below.\n![Image](https://pub-images.revisiondojo.com/plots/657407cf-c9f0-4da6-9bbb-d636f23ee7eb.png)",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071949,
+        "content": "Find the first point in time $t>0$ where the bicycle is at rest.",
+        "markscheme": "Evidence of valid approach (e.g., graph or solver) to find $v(t)=0$\n$t = 0.901 \\text{ s}$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071950,
+        "content": "Hence, find the total distance travelled between $t=0$ and the time you found in part 1.",
+        "markscheme": "Attempt to evaluate definite integral of absolute velocity\n$\\int_0^{0.901} |v(t)| \\, dt$ <marks>M1</marks>\nDistance $= 1.37 \\text{ m}$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071951,
+        "content": "Find the change in velocity and the change in time between the first two times $t>0$ where the acceleration is $0$.",
+        "markscheme": "Recognize $a(t) = v'(t) = 0$ to find extrema <marks>M1</marks>\nLocal minimum at $(0.580, -2.88)$ and local maximum at $(1.55, 8.21)$ <marks>A1</marks>\n$\\Delta t = 0.974 \\text{ s}$ and $\\Delta v = 11.1 \\text{ m}\\,\\text{s}^{-1}$ <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458214,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

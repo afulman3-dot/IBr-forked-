@@ -1,0 +1,3601 @@
+[
+  {
+    "id": "0095a286-98f3-444b-b58a-c7ed9e66d0c2",
+    "specification": "Consider the function $g(x) = e^x \\cos(x)$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073703,
+        "content": "Find the derivative of the function $g(x) = e^x \\cos(x)$.",
+        "markscheme": "- Let $u = e^x$ and $v = \\cos(x)$\n\n- State product rule formula: $\\frac{d}{dx}[u \\cdot v] = u\\frac{dv}{dx} + v\\frac{du}{dx}$\n\n- Calculate derivatives: $\\frac{du}{dx} = e^x$ and $\\frac{dv}{dx} = -\\sin(x)$\n\n- Substitute into product rule: $g'(x) = e^x(-\\sin(x)) + \\cos(x)e^x$ <marks>M1</marks>\n\n- State simplified derivative: $g'(x) = e^x(\\cos(x) - \\sin(x))$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct answer even if steps not shown</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073704,
+        "content": "Determine the equation of the tangent line to the curve $g(x) = e^x \\cos(x)$ at the point where $x = 0$.",
+        "markscheme": "- State derivative: $g'(x) = e^x \\cos(x) - e^x \\sin(x)$\n\n- Calculate gradient at $x=0$: $g'(0) = 1 \\cdot 1 - 1 \\cdot 0 = 1$\n\n- Calculate y-coordinate at $x=0$: $g(0) = 1 \\cdot 1 = 1$ <marks>A1</marks>\n\n- State point-slope form: $y - y_1 = m(x - x_1)$\n\n- Substitute values: $y - 1 = 1(x - 0)$\n\n- State equation of tangent: $y = x + 1$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct final answer with clear working shown</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073705,
+        "content": "Find the equation of the normal line to the curve $g(x) = e^x \\cos(x)$ at the point where $x = 0$.",
+        "markscheme": "- State relationship between gradients: $m_{normal} = -\\frac{1}{m_{tangent}}$\n\n- Calculate normal gradient using $m_{tangent} = 1$: $m_{normal} = -1$ <marks>A1</marks>\n\n- Substitute point $(0, 1)$ and gradient into line equation: $y - 1 = -1(x - 0)$\n\n- State equation of normal: $y = -x + 1$ <marks>A1</marks>\n\n2 marks total\n\n<note>Full marks require both correct method and final answer in appropriate form</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459244,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "02b18d54-4b40-4f68-9edd-a1bea12525c5",
+    "specification": "The function $j$ is defined for all $x \\in \\mathbb{R}$. The line with equation $y = 6x - 1$ is the tangent to the graph of $j$ at $x = 4$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1065856,
+        "content": "Write down the value of $j'(4)$.",
+        "markscheme": "- State the value: $j'(4) = 6$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "geometric_interpretation",
+              "label": "Geometric Interpretation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Geometric meaning of derivative",
+                  "content": "In calculus, the geometric interpretation of the derivative $j'(a)$ is the **gradient** (slope) of the tangent line to the curve at $x=a$.\n\nTherefore, to find $j'(4)$, we simply need to find the gradient of the tangent line at $x = 4$."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify gradient from equation",
+                  "content": "The question gives us the equation of the tangent line:\n\n$$y = 6x - 1$$\n\nThis is written in the slope-intercept form $$y = mx + c$$, where $m$ represents the gradient. By comparing the two equations, we can identify the value of the gradient directly from the coefficient of $x$:\n\n$$m = 6$$",
+                  "highlights": [
+                    {
+                      "text": "y = 6x - 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the value",
+                  "content": "Since $j'(4)$ is defined as the gradient of the tangent line at $x=4$, we have:\n\n$$j'(4) = 6$$\n\nThe command term \"Write down\" implies that no calculation is needed and the answer can be obtained by inspection."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:54:58.149Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1065857,
+        "content": "Find $j(4)$.",
+        "markscheme": "- Substitute $x=4$ into the tangent equation: $j(4) = 6(4) - 1 = 23$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "tangent-substitution",
+              "label": "Substitution into Tangent Equation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Understand the tangency property",
+                  "content": "A key property of a tangent line is that it touches the curve at the point of tangency. This means that at the specific $x$-value where they touch, the function $j(x)$ and the line share the exact same $(x, y)$ coordinates.\n\nThe question states that the line is tangent to the graph at $x = 4$. Therefore, $j(4)$ is equal to the $y$-value of the line at that point.",
+                  "highlights": [
+                    {
+                      "text": "The line with equation $y = 6x - 1$ is the tangent",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "at $x = 4$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Substitute into the equation",
+                  "content": "Since the point lies on the line, we can find the value of $j(4)$ by directly substituting $x = 4$ into the tangent equation $y = 6x - 1$.\n\n$$j(4) = 6(4) - 1$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6 * 4 - 1",
+                        "instructions": "In the calculation scratchpad, type:"
+                      },
+                      "ti84": {
+                        "expression": "6 * 4 - 1",
+                        "instructions": "Enter the expression directly on the home screen:"
+                      },
+                      "desmos": {
+                        "expression": "6 * 4 - 1",
+                        "instructions": "Type the expression into a new line:"
+                      },
+                      "description": "Calculate the value of the expression"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the final answer",
+                  "content": "Perform the calculation to find the final value:\n\n$$j(4) = 24 - 1 = 23$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:54:31.852Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1065858,
+        "content": "The function $k$ is defined for all $x \\in \\mathbb{R}$ where $k(x) = x^2 - 3x$ and $m(x) = j(k(x))$. Find $m(4)$.",
+        "markscheme": "- Attempt to use composite function rule: $m(4) = j(k(4))$ <marks>M1</marks>\n- Calculate intermediate value: $k(4) = 4^2 - 3(4) = 4$ <marks>A1</marks>\n- Final answer: $m(4) = j(4) = 23$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "direct_composition",
+              "label": "Direct Composition and Evaluation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the composite function",
+                  "content": "The function $m(x)$ is defined as the composite function $m(x) = j(k(x))$. To find $m(4)$, we first substitute $x=4$ into the expression:\n\n$$m(4) = j(k(4))$$",
+                  "highlights": [
+                    {
+                      "text": "m(x) = j(k(x))",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Evaluate the inner function",
+                  "content": "First, we evaluate the inner function $k(x)$ at $x = 4$. Using the definition $k(x) = x^2 - 3x$:\n\n$$k(4) = 4^2 - 3(4)$$\n\n$$k(4) = 16 - 12 = 4$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4^2 - 3*4",
+                        "instructions": "Calculate 4^2 - 3(4)"
+                      },
+                      "ti84": {
+                        "expression": "4^2 - 3*4",
+                        "instructions": "Calculate 4^2 - 3(4)"
+                      },
+                      "desmos": {
+                        "expression": "4^2 - 3(4)",
+                        "instructions": "Type 4^2 - 3(4)"
+                      },
+                      "description": "Calculate the value of the inner function k(4)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "k(x) = x^2 - 3x",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Substitute back into composition",
+                  "content": "Now we substitute the value $k(4) = 4$ back into our composite function equation:\n\n$$m(4) = j(4)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Use tangent line property",
+                  "content": "To find $j(4)$, we use the information about the tangent line. The tangent touches the graph of $j$ at $x = 4$, which means the value of the function $j(4)$ is equal to the value of the tangent line equation at $x = 4$.\n\nSubstituting $x = 4$ into the tangent equation $y = 6x - 1$:\n\n$$j(4) = 6(4) - 1$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6*4 - 1",
+                        "instructions": "Calculate 6(4) - 1"
+                      },
+                      "ti84": {
+                        "expression": "6*4 - 1",
+                        "instructions": "Calculate 6(4) - 1"
+                      },
+                      "desmos": {
+                        "expression": "6(4) - 1",
+                        "instructions": "Type 6(4) - 1"
+                      },
+                      "description": "Calculate the value of j(4) using the tangent equation"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "tangent to the graph of j at x = 4",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "y = 6x - 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "Calculating the final value:\n\n$$j(4) = 24 - 1 = 23$$\n\nTherefore, $m(4) = 23$."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:57:15.555Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1065859,
+        "content": "Hence find the equation of the tangent to the graph of $m$ at $x = 4$.",
+        "markscheme": "- Attempt to use chain rule to find $m'$ <marks>M1</marks>\n- Correct derivative expression: $m'(x) = j'(k(x)) \\times k'(x)$ OR $m'(x) = (2x-3)j'(x^2-3x)$ <marks>A1</marks>\n- Substitute $x=4$ into derivative: $m'(4) = (2(4)-3)j'(4^2-3(4))$ <marks>M1</marks>\n- Calculate gradient: $m'(4) = 5 \\times j'(4) = 5 \\times 6 = 30$ <marks>A1</marks>\n- State equation of tangent: $y - 23 = 30(x - 4)$ OR $y = 30x - 97$ <marks>A1</marks>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455954,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "12d1ef93-ec0e-4409-9b0f-3ca3266830fd",
+    "specification": "The equation of a curve is $y = \\frac{1}{2}x^4 - \\frac{3}{2}x^2 + 7$.\n\nThe gradient of the tangent to the curve at a point Q is $-10$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074208,
+        "content": "Find $\\frac{dy}{dx}$.",
+        "markscheme": "- Find the derivative: $\\frac{dy}{dx} = 2x^3 - 3x$ <marks>A1 A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks> for $2x^3$ and <marks>A1</marks> for $-3x$. Award at most <marks>A1 A0</marks> if there are any extra terms.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074209,
+        "content": "Find the coordinates of Q.",
+        "markscheme": "- Equate the derivative to $-10$: $2x^3 - 3x = -10$ <marks>M1</marks>\n- Solve for $x$: $x = -2$ <marks>A1</marks>\n- Substitute $x = -2$ into the original function: $y = \\frac{1}{2}(-2)^4 - \\frac{3}{2}(-2)^2 + 7$ <marks>M1</marks>\n- Calculate the $y$-coordinate: $y = 9$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award <marks>M1</marks> for equating the answer from part 1 to $-10$.\nFollow through from part 1.\nAward <marks>M0 A0</marks> for $-2$ seen without working.\nAward <marks>M1</marks> for substituting $-2$ into the original function.\nAccept $(-2, 9)$.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459532,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "1b52fa66-3855-4e32-83ac-2572d16e6099",
+    "specification": "Consider the function $f(x) = \\sin(x) + \\cos(x)$, where $x$ is in radians.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066168,
+        "content": "Find the derivative of the function $f(x) = \\sin(x) + \\cos(x)$.",
+        "markscheme": "- Attempt to differentiate using sum rule: $f'(x) = \\frac{d}{dx}[\\sin(x)] + \\frac{d}{dx}[\\cos(x)]$ <marks>M1</marks>\n\n- State the derivative: $f'(x) = \\cos(x) - \\sin(x)$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember that $\\frac{d}{dx}\\sin(x) = \\cos(x)$ and $\\frac{d}{dx}\\cos(x) = -\\sin(x)$</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066169,
+        "content": "Determine the critical points of the function $f(x) = \\sin(x) + \\cos(x)$ in the interval $[0, 2\\pi]$.",
+        "markscheme": "- Set derivative equal to zero: $\\cos(x) - \\sin(x) = 0$ <marks>M1</marks>\n\n- Rearrange to obtain $\\tan(x) = 1$ OR $\\sin(x) = \\cos(x)$ <marks>M1</marks>\n\n- Determine critical points in the interval: $x = \\frac{\\pi}{4}, \\frac{5\\pi}{4}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Both critical points must be stated correctly for the final mark</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066170,
+        "content": "Classify the critical points found in Part 2 as local maxima, minima, or inflection points.",
+        "markscheme": "- Find second derivative $f''(x) = -\\sin(x) - \\cos(x)$ and substitute $x = \\frac{\\pi}{4}$: $f''(\\frac{\\pi}{4}) = -\\sqrt{2} < 0$ <marks>M1</marks>\n\n- Conclude local maximum at $x = \\frac{\\pi}{4}$ <marks>A1</marks>\n\n- Substitute $x = \\frac{5\\pi}{4}$ into $f''(x)$: $f''(\\frac{5\\pi}{4}) = \\sqrt{2} > 0$ <marks>M1</marks>\n\n- Conclude local minimum at $x = \\frac{5\\pi}{4}$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks only if both classifications are correct with proper justification using second derivative test</note>\n\n<examTip>Remember that $f''(x) < 0$ indicates a local maximum and $f''(x) > 0$ indicates a local minimum</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456076,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "1bcd0f66-888b-44b0-97f7-4f12d41f389a",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 427496,
+        "content": "Let $g'(x) = \\frac{{8x}}{{\\sqrt{{2x^2 + 1}}}}$. Given that $g(0) = 5$, find $g(x)$.\n",
+        "markscheme": "- Attempt to integrate <marks>M1</marks>\n\n- Substitution: $u = 2x^2 + 1 \\Rightarrow \\frac{du}{dx} = 4x$ <marks>A1</marks>\n\n### Method #1\n\n- $\\int \\frac{8x}{\\sqrt{2x^2 + 1}} dx = \\int \\frac{2}{\\sqrt{u}} du$ <marks>A1</marks>\n\n### Method #2\n\n- $= 4\\sqrt{u} + C$ <marks>A1</marks>\n\n- Correct substitution into their integrated function (must have C):\n  $5 = 4 + C \\Rightarrow C = 1$ <marks>A1</marks>\n\n- $g(x) = 4\\sqrt{2x^2 + 1} + 1$ <marks>A1</marks>\n\n<marks>5 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1139258,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Mathematics:-Analysis-and-Approaches-SPM.1.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "3392318d-1a1f-4bb0-9bae-4416c07f5da2",
+    "specification": "Consider the homogeneous differential equation $\\frac{dy}{dx} = \\frac{y^2-2x^2}{xy}$, where $x, y \\neq 0$. It is given that $y = 2$ when $x = 1$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074055,
+        "content": "By using the substitution $y = vx$, solve the differential equation. Give your answer in the form $y^2 = f(x)$.",
+        "markscheme": "- Substitute $y = vx$ into the differential equation:\n\n  $$ \\frac{dy}{dx} = \\frac{(vx)^2 - 2x^2}{x(vx)} = \\frac{v^2x^2 - 2x^2}{vx^2} = \\frac{x^2(v^2 - 2)}{vx^2} = \\frac{v^2 - 2}{v} $$ <marks>A1</marks>\n\n- Using the product rule:\n\n  $$ \\frac{dy}{dx} = v + x\\frac{dv}{dx} $$ <marks>A1</marks>\n\n- Equating the two expressions for $\\frac{dy}{dx}$:\n\n  $$ v + x\\frac{dv}{dx} = \\frac{v^2 - 2}{v} $$ <marks>M1</marks>\n\n- Rearranging and separating variables:\n\n  $$ x\\frac{dv}{dx} = \\frac{v^2 - 2}{v} - v = \\frac{v^2 - 2 - v^2}{v} = -\\frac{2}{v} $$ <marks>A1</marks>\n\n- Separating variables:\n\n  $$ v \\, dv = -\\frac{2}{x} \\, dx $$ <marks>M1</marks>\n\n- Integrating both sides:\n\n  $$ \\int v \\, dv = -2\\int \\frac{1}{x} \\, dx $$\n\n  $$ \\frac{v^2}{2} = -2\\ln|x| + C $$ <marks>A1</marks>\n\n- Substituting back $v = \\frac{y}{x}$ and simplifying:\n\n  $$ y^2 = -4x^2\\ln|x| + C_1x^2 $$ <marks>M1</marks>\n\n- Using the initial condition $y = 2$ when $x = 1$ to find $C_1 = 4$\n\n- Final solution:\n\n  $$ y^2 = -4x^2\\ln|x| + 4x^2 $$ <marks>A1</marks>\n\n8 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074056,
+        "content": "The points of zero gradient on the curve $y^2 = f(x)$ lie on two straight lines of the form $y = mx$ where $m \\in \\mathbb{R}$. Find the values of $m$.",
+        "markscheme": "- Set $\\frac{dy}{dx} = 0$ in the differential equation: <marks>M1</marks>\n\n  $$ \\frac{dy}{dx} = \\frac{y^2 - 2x^2}{xy} = 0 $$\n\n- Solve for $y$:\n\n  $$\n  \\begin{aligned}\n  y^2 - 2x^2 &= 0 \\\\\n  y^2 &= 2x^2 \\\\\n  y &= \\pm \\sqrt{2}x\n  \\end{aligned}\n  $$\n\n- Conclude that the values of $m$ are $\\pm \\sqrt{2}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459424,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "35d63ac8-70a2-4c7f-b688-ef5e1052c62d",
+    "specification": "Consider the function $g(x)=\\frac{\\sin(2x)}{2}\\left(\\frac{1}{\\tan(x)}+2\\right)-\\sin^2(x)$",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074042,
+        "content": "Show that $g(x)=\\sin(2x)+\\cos(2x)$",
+        "markscheme": "- Substitute double angle identity $\\sin(2x)=2\\sin(x)\\cos(x)$ and definition $\\tan(x)=\\frac{\\sin(x)}{\\cos(x)}$ <marks>M1</marks>\n- Obtain expression:\n$$g(x)=\\sin(x)\\cos(x)\\left(\\frac{\\cos(x)}{\\sin(x)}+2\\right)-\\sin^2(x)$$ <marks>A1</marks>\n- Expand and rearrange terms: $g(x)=\\cos^2(x)+2\\sin(x)\\cos(x)-\\sin^2(x)$ <marks>A1</marks>\n- Apply double angle identities: $\\cos^2(x)-\\sin^2(x)=\\cos(2x)$ and $2\\sin(x)\\cos(x)=\\sin(2x)$ <marks>M1</marks>\n- State final result: $g(x)=\\cos(2x)+\\sin(2x)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074043,
+        "content": "Show that $g''(x)=-4g(x)$",
+        "markscheme": "- Find first derivative: $g'(x)=2\\cos(2x)-2\\sin(2x)$ <marks>A1</marks>\n- Find second derivative: $g''(x)=-4\\sin(2x)-4\\cos(2x)$ <marks>A1</marks>\n- Factorize to show result: $g''(x)=-4(\\sin(2x)+\\cos(2x))=-4g(x)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074044,
+        "content": "Hence, using your answer from Part 2, find $\\int\\!g(x)\\,dx$ in terms of $g'(x)$",
+        "markscheme": "- Substitute relationship from Part 2: $\\int\\!g(x)\\,dx=\\int\\frac{-4g(x)}{-4}\\,dx=\\int\\frac{g''(x)}{-4}\\,dx$ <marks>M1</marks>\n- Extract constant: $\\int\\!g(x)\\,dx=-\\frac{1}{4}\\int g''(x)\\,dx$ <marks>A1</marks>\n- Integrate $g''(x)$ to find: $-\\frac{1}{4}g'(x)+C$ <marks>A1</marks>\n- State final answer: $\\int\\!g(x)\\,dx=-\\frac{1}{4}g'(x)+C$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459419,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3bb7f05a-474f-4161-b3e3-e026b3db2b1f",
+    "specification": "Given the function $g(x) = \\tan(x)$, where $x$ is in radians and $x \\neq \\frac{\\pi}{2} + n\\pi$, $n \\in \\mathbb{Z}$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073802,
+        "content": "Find the derivative of the function $g(x) = \\tan(x)$.",
+        "markscheme": "- State the derivative: $g'(x) = \\sec^2(x)$ <marks>A2</marks>\n\n2 marks total\n\n<note>Award A2 for the correct answer with no working. Accept equivalent forms such as $g'(x) = \\frac{1}{\\cos^2(x)}$ or $g'(x) = 1 + \\tan^2(x)$</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073803,
+        "content": "Determine the equation of the tangent line to the curve $g(x) = \\tan(x)$ at the point where $x = \\frac{\\pi}{4}$.",
+        "markscheme": "- Calculate the $y$-coordinate at $x = \\frac{\\pi}{4}$: $g(\\frac{\\pi}{4}) = \\tan(\\frac{\\pi}{4}) = 1$ <marks>A1</marks>\n\n- Calculate the gradient at $x = \\frac{\\pi}{4}$: $g'(\\frac{\\pi}{4}) = \\sec^2(\\frac{\\pi}{4}) = 2$ <marks>A1</marks>\n\n- Substitute the point $(\\frac{\\pi}{4}, 1)$ and gradient $m = 2$ into the point-slope form $y - y_1 = m(x - x_1)$ to get $y - 1 = 2(x - \\frac{\\pi}{4})$ <marks>M1</marks>\n\n- State the final equation: $y - 1 = 2(x - \\frac{\\pi}{4})$ <marks>A1</marks>\n\n4 marks total\n\n<note>Accept equivalent forms such as $y = 2x - \\frac{\\pi}{2} + 1$ or $2x - y + 1 - \\frac{\\pi}{2} = 0$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459291,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4ee3fc91-d71c-4e8c-b391-9ed8a61c4bf0",
+    "specification": "A sculptor sells $$x$$ sculptures per month.\nHer monthly profit in Canadian dollars (CAD) can be modelled by\n$$P(x) = -\\frac{1}{5}x^3 + 7x^2 - 120,\\,\\,x \\geqslant 0.$$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074246,
+        "content": "Differentiate $$P(x)$$.",
+        "markscheme": "- Find the derivative of $P(x)$:\n\n  $P'(x) = -\\frac{3}{5}x^2 + 14x$ <marks>A1 A1</marks>\n\n2 marks total\n\n<note>Award A1 for each correct term. Award at most A1 A0 for extra terms seen.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074247,
+        "content": "**Hence**, find the number of sculptures that will maximize the profit.",
+        "markscheme": "- Set the derivative equal to zero:\n\n  $-\\frac{3}{5}x^2 + 14x = 0$ <marks>M1</marks>\n\n- Solve the equation for $x$:\n\n  $x(-\\frac{3}{5}x + 14) = 0$\n\n  $x = 0$ or $x = \\frac{70}{3} = 23\\,\\frac{1}{3}$ <marks>A1</marks>\n\n- State the integer number of sculptures:\n\n  23 <marks>A1</marks>\n\n3 marks total\n\n<note>Award M1 for equating their derivative to zero.</note>\n<note>Accept 23.3, 23.3333..., or $\\frac{70}{3}$ for the solving step.</note>\n<note>Follow through from their solution. Award full marks for 23 seen without working.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074248,
+        "content": "Find the value of $$P$$ if no sculptures are sold.",
+        "markscheme": "- Identify the value of $x$ when no sculptures are sold:\n\n  $x = 0$\n\n- Substitute $x = 0$ into the profit function:\n\n  $P(0) = -\\frac{1}{5}(0)^3 + 7(0)^2 - 120$\n\n- Calculate the final value:\n\n  $P(0) = -120$ (CAD) <marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459545,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "51709455-eb66-49b4-acc0-f36703d2de64",
+    "specification": "**In this question, all lengths are in metres and time is in seconds.**\nConsider two particles, $A_1$ and $A_2$, which start to move at the same time.\nParticle $A_1$ moves in a straight line such that its displacement from a fixed point is given by $s(t) = 10 - \\frac{7}{4}t^2$, for $t \\geq 0$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067427,
+        "content": "Find an expression for the velocity of $A_1$ at time $t$.",
+        "markscheme": "- Recognizing velocity is the derivative of displacement <marks>M1</marks>\n  $v = \\frac{d}{dt}s$ or $\\frac{d}{dt}\\left(10-\\frac{7}{4}t^2\\right)$\n\n- Velocity $= -\\frac{14}{4}t$ or $-\\frac{7}{2}t$ <marks>A1</marks>\n\n2 marks total\n\n<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067428,
+        "content": "Particle $A_2$ also moves in a straight line. The position of $A_2$ is given by $\\mathbf{r} = t\\begin{pmatrix} 4 \\\\ -3 \\end{pmatrix}$.\nThe speed of $A_1$ is greater than the speed of $A_2$ when $t > q$.\nFind the value of $q$.",
+        "markscheme": "- Valid approach to find speed of $A_2$ <marks>M1</marks>\n  e.g., $|\\mathbf{v}|$, $\\sqrt{4^2 + (-3)^2}$\n\n- Correct speed of $A_2$: $5 \\, \\mathrm{m \\, s^{-1}}$ <marks>A1</marks>\n\n- Recognizing relationship between speed and velocity (may be seen in inequality/equation) <marks>R1</marks>\n  e.g., $|-\\frac{7}{2}t|$, speed $= |\\text{velocity}|$, graph of $A_1$ speed, $A_1$ speed $= \\frac{7}{2}t$\n\n- Correct inequality or equation that compares speed or velocity (accept any variable for $q$) <marks>A1</marks>\n  e.g., $|-\\frac{7}{2}t| > 5$, $-\\frac{7}{2}q < -5$, $\\frac{7}{2}q > 5$, $\\frac{7}{2}q = 5$\n\n- $q = \\frac{10}{7}$ (seconds) (accept $t > \\frac{10}{7}$, do not accept $t = \\frac{10}{7}$) <marks>A1</marks>\n\n5 marks total\n\n<note>Do not award the last two A1 marks without the R1.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456537,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5ef3991f-fb1c-4f87-a0e8-5460b55c8d31",
+    "specification": "Consider the curve with equation $y=(2x-1)e^{kx}$, where $x \\in \\mathbb{R}$ and $k \\in \\mathbb{Q}$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087696,
+        "content": "The tangent to the curve at the point where $x=1$ is parallel to the line $y=5e^{k}\\,x$.\n\nFind the value of $k$.",
+        "markscheme": "- **Attempt** to use product rule to differentiate $y=(2x-1)e^{kx}$ <marks>M1</marks>\n\n- **State** the derivative: $\\frac{dy}{dx} = 2e^{kx} + k(2x-1)e^{kx}$ <marks>A1</marks>\n\n- **Substitute** $x=1$ into the derivative: $\\frac{dy}{dx}\\Big|_{x=1} = 2e^k + k(2(1)-1)e^k = 2e^k + ke^k$ <marks>A1</marks>\n\n- **Equate** the derivative at $x=1$ to the gradient of the line ($5e^k$): $(k+2)e^k = 5e^k$ <marks>M1</marks>\n\n- **Solve** for $k$: $k = 3$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469664,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "60418e0d-98e8-47db-be12-e105397290ac",
+    "specification": "This question involves understanding the basics of differential calculus and applying the concept of derivatives to solve problems.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073798,
+        "content": "Consider the function $f(x) = x^3 - 3x^2 + 2x + 5$.\n\nFind the derivative of the function $f(x)$ with respect to $x$.",
+        "markscheme": "- Apply the power rule to each term: $\\frac{d}{dx}(x^3) = 3x^2$, $\\frac{d}{dx}(-3x^2) = -6x$, $\\frac{d}{dx}(2x) = 2$, $\\frac{d}{dx}(5) = 0$ <marks>M1</marks>\n\n- Combine terms to get the final derivative: $f'(x) = 3x^2 - 6x + 2$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to apply the power rule correctly for each term, including the constant term</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073799,
+        "content": "Determine the critical points of the function $f(x)$.",
+        "markscheme": "- Set the derivative equal to zero: $3x^2 - 6x + 2 = 0$ <marks>M1</marks>\n\n- Use the quadratic formula to solve:\n$$\n\\begin{aligned}\nx &= \\frac{-(-6) \\pm \\sqrt{(-6)^2 - 4(3)(2)}}{2(3)} \\\\\nx &= \\frac{6 \\pm \\sqrt{36 - 24}}{6} \\\\\nx &= \\frac{6 \\pm \\sqrt{12}}{6} \\\\\nx &= 1 \\pm \\frac{\\sqrt{3}}{3}\n\\end{aligned}\n$$\n<marks>M1</marks>\n\n- Correctly identify the two critical points: $x = 1 + \\frac{\\sqrt{3}}{3}$ and $x = 1 - \\frac{\\sqrt{3}}{3}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073800,
+        "content": "Determine whether each critical point is a local maximum, local minimum, or neither.",
+        "markscheme": "- Calculate the second derivative: $f''(x) = \\frac{d}{dx}(3x^2 - 6x + 2) = 6x - 6$ <marks>M1</marks>\n\n- For $x = 1 + \\frac{\\sqrt{3}}{3}$:\n  $f''(1 + \\frac{\\sqrt{3}}{3}) = 6(1 + \\frac{\\sqrt{3}}{3}) - 6 = 2\\sqrt{3}$\n  Since $f''(1 + \\frac{\\sqrt{3}}{3}) > 0$, this critical point is a local minimum. <marks>A1</marks>\n\n- For $x = 1 - \\frac{\\sqrt{3}}{3}$:\n  $f''(1 - \\frac{\\sqrt{3}}{3}) = 6(1 - \\frac{\\sqrt{3}}{3}) - 6 = -2\\sqrt{3}$\n  Since $f''(1 - \\frac{\\sqrt{3}}{3}) < 0$, this critical point is a local maximum. <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073801,
+        "content": "Sketch the graph of the function $f(x) = x^3 - 3x^2 + 2x + 5$, indicating the critical points and their nature.",
+        "markscheme": "- Sketch showing correct cubic shape (positive coefficient) <marks>A1</marks>\n\n- Critical points clearly labeled at $x = 1 \\pm \\frac{\\sqrt{3}}{3}$ with correct nature (max/min) <marks>A1</marks>\n\n- y-intercept at $(0, 5)$ indicated <marks>A1</marks>\n\n![Graph of f(x)](https://pub-images.revisiondojo.com/plots/4c54606f-b43c-4e8d-bf5d-7fb3bad1f457.png)\n\n3 marks total\n\n<examTip>Remember to clearly label the critical points on your sketch</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "first-derivative-test",
+              "label": "First Derivative Test",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the y-intercept",
+                  "content": "To sketch the graph, we first identify where it crosses the y-axis. This occurs when $x = 0$.\n\nSubstitute $x = 0$ into $f(x)$:\n$$f(0) = 0^3 - 3(0)^2 + 2(0) + 5 = 5$$\n\nSo, the **y-intercept is at $(0, 5)$**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0^3 - 3*0^2 + 2*0 + 5",
+                        "instructions": "Calculate the value of f(x) at x=0"
+                      },
+                      "ti84": {
+                        "expression": "0^3 - 3*0^2 + 2*0 + 5",
+                        "instructions": "Calculate the value of f(x) at x=0"
+                      },
+                      "desmos": {
+                        "expression": "0^3 - 3*0^2 + 2*0 + 5",
+                        "instructions": "Calculate the value of f(x) at x=0"
+                      },
+                      "description": "Calculate f(0)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the derivative",
+                  "content": "To find the critical points, we need the first derivative $f'(x)$. We use the power rule for each term.\n\n$$f(x) = x^3 - 3x^2 + 2x + 5$$\n$$f'(x) = 3x^2 - 6x + 2$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find critical values",
+                  "content": "Set the derivative to zero to find stationary points:\n$$3x^2 - 6x + 2 = 0$$\n\nSince this does not factor easily, use the **quadratic formula** with $a=3$, $b=-6$, and $c=2$:\n\n$$x = \\frac{-(-6) \\pm \\sqrt{(-6)^2 - 4(3)(2)}}{2(3)}$$\n\nSimplify the expression:\n$$\\begin{aligned} x &= \\frac{6 \\pm \\sqrt{36 - 24}}{6} \\\\ &= \\frac{6 \\pm \\sqrt{12}}{6} \\\\ &= \\frac{6 \\pm 2\\sqrt{3}}{6} \\\\ &= 1 \\pm \\frac{\\sqrt{3}}{3} \\end{aligned}$$\n\nThe critical x-values are approximately $x_1 \\approx 0.42$ and $x_2 \\approx 1.58$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1 - sqrt(3)/3",
+                        "instructions": "Compute the two roots"
+                      },
+                      "ti84": {
+                        "expression": "1 - sqrt(3)/3",
+                        "instructions": "Compute the two roots"
+                      },
+                      "desmos": {
+                        "expression": "1 - sqrt(3)/3",
+                        "instructions": "Compute the two roots"
+                      },
+                      "description": "Calculate exact roots"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine nature of points",
+                  "content": "We use the **First Derivative Test** (sign diagram) to classify these points. The derivative is a quadratic $3x^2 - 6x + 2$ which opens upwards (positive $x^2$ coefficient).\n\nThis means the derivative is **negative** between the roots and **positive** outside them.\n\n**Sign Diagram for $f'(x)$:**\n- For $x < 1 - \\frac{\\sqrt{3}}{3}$: $f'(x) > 0$ (Slope is positive $\\nearrow$)\n- At $x = 1 - \\frac{\\sqrt{3}}{3}$: $f'(x) = 0$ (Local **Maximum**)\n- For $1 - \\frac{\\sqrt{3}}{3} < x < 1 + \\frac{\\sqrt{3}}{3}$: $f'(x) < 0$ (Slope is negative $\\searrow$)\n- At $x = 1 + \\frac{\\sqrt{3}}{3}$: $f'(x) = 0$ (Local **Minimum**)\n- For $x > 1 + \\frac{\\sqrt{3}}{3}$: $f'(x) > 0$ (Slope is positive $\\nearrow$)",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate coordinates and sketch",
+                  "content": "Calculate the approximate y-values to place the points on the sketch:\n- **Maximum** at $x \\approx 0.42$: $y \\approx 5.38$\n- **Minimum** at $x \\approx 1.58$: $y \\approx 4.62$\n\n**Sketch features:**\n1.  **Shape:** Cubic curve starting from bottom-left, going to top-right (positive $x^3$ coefficient).\n2.  **Y-intercept:** Passes through $(0, 5)$.\n3.  **Maximum:** A peak at $x = 1 - \\frac{\\sqrt{3}}{3}$ (slightly right of y-axis, above $y=5$).\n4.  **Minimum:** A valley at $x = 1 + \\frac{\\sqrt{3}}{3}$ (further right, below the maximum but above the x-axis).\n\nLabel the critical points clearly as $x = 1 \\pm \\frac{\\sqrt{3}}{3}$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(0.42)^3 - 3*(0.42)^2 + 2*(0.42) + 5",
+                        "instructions": "Substitute x values into f(x)"
+                      },
+                      "ti84": {
+                        "expression": "(0.42)^3 - 3*(0.42)^2 + 2*(0.42) + 5",
+                        "instructions": "Substitute x values into f(x)"
+                      },
+                      "desmos": {
+                        "expression": "(0.42)^3 - 3*(0.42)^2 + 2*(0.42) + 5",
+                        "instructions": "Substitute x values into f(x)"
+                      },
+                      "description": "Calculate y-values for critical points"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "Sketch showing correct cubic shape",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "second-derivative-test",
+              "label": "Second Derivative Test",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find first and second derivatives",
+                  "content": "To find the critical points and determine their nature, we first need to find the first derivative $f'(x)$ and the second derivative $f''(x)$. \n\nWe use the power rule for differentiation:\n$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$\n\nApplying this to $f(x) = x^3 - 3x^2 + 2x + 5$:\n\n$$\\begin{aligned} f'(x) &= 3x^2 - 6x + 2 \\\\ f''(x) &= 6x - 6 \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find critical values",
+                  "content": "Set the first derivative to zero to find the critical values:\n\n$$3x^2 - 6x + 2 = 0$$\n\nSince this does not factor easily, we use the quadratic formula:\n$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$\n\nSubstituting $a=3$, $b=-6$, and $c=2$:\n\n$$\\begin{aligned} x &= \\frac{-(-6) \\pm \\sqrt{(-6)^2 - 4(3)(2)}}{2(3)} \\\\ &= \\frac{6 \\pm \\sqrt{36 - 24}}{6} \\\\ &= \\frac{6 \\pm \\sqrt{12}}{6} \\\\ &= \\frac{6 \\pm 2\\sqrt{3}}{6} \\\\ &= 1 \\pm \\frac{\\sqrt{3}}{3} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(6+sqrt(12))/6",
+                        "instructions": "Enter the expression for the positive root"
+                      },
+                      "ti84": {
+                        "expression": "(6+sqrt(12))/6",
+                        "instructions": "Enter the expression for the positive root"
+                      },
+                      "desmos": {
+                        "expression": "(6+\\sqrt{12})/6",
+                        "instructions": "Type the expression"
+                      },
+                      "description": "Calculate decimal approximations for the critical values to help with plotting"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply Second Derivative Test",
+                  "content": "Now we substitute these critical values into $f''(x) = 6x - 6$ to determine concavity.\n\n**Case 1:** $x = 1 - \\frac{\\sqrt{3}}{3}$\n$$f''\\left(1 - \\frac{\\sqrt{3}}{3}\\right) = 6\\left(1 - \\frac{\\sqrt{3}}{3}\\right) - 6 = 6 - 2\\sqrt{3} - 6 = -2\\sqrt{3}$$\nSince $f''(x) < 0$, the graph is concave down, indicating a **local maximum**.\n\n**Case 2:** $x = 1 + \\frac{\\sqrt{3}}{3}$\n$$f''\\left(1 + \\frac{\\sqrt{3}}{3}\\right) = 6\\left(1 + \\frac{\\sqrt{3}}{3}\\right) - 6 = 6 + 2\\sqrt{3} - 6 = 2\\sqrt{3}$$\nSince $f''(x) > 0$, the graph is concave up, indicating a **local minimum**."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine key coordinates",
+                  "content": "To sketch accurate positions, we need the $y$-intercept and approximate $y$-values for our critical points.\n\n**y-intercept:**  \nSet $x=0$: $f(0) = 0^3 - 3(0)^2 + 2(0) + 5 = 5$.  \nPoint: $(0, 5)$\n\n**Critical Points Coordinates:**  \nUsing approximations $\\frac{\\sqrt{3}}{3} \\approx 0.58$:\n- Maximum at $x \\approx 1 - 0.58 = 0.42$. The value $f(0.42) \\approx 5.38$.\n- Minimum at $x \\approx 1 + 0.58 = 1.58$. The value $f(1.58) \\approx 4.62$.\n\nNote that the maximum is slightly higher than the y-intercept, and the minimum is slightly lower than 5 but still positive.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.423^3 - 3*0.423^2 + 2*0.423 + 5",
+                        "instructions": "Calculate f(0.423)"
+                      },
+                      "ti84": {
+                        "expression": "0.423^3 - 3*0.423^2 + 2*0.423 + 5",
+                        "instructions": "Calculate f(0.423)"
+                      },
+                      "desmos": {
+                        "expression": "f(x) = x^3 - 3x^2 + 2x + 5; f(0.423)",
+                        "instructions": "Define f(x) and evaluate"
+                      },
+                      "description": "Calculate function values at critical points"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Sketch the graph",
+                  "content": "Combine all the information to draw the sketch:\n\n1.  **Shape:** It is a positive cubic function (starts bottom-left, goes to top-right).\n2.  **Intercept:** Mark the y-intercept at $(0, 5)$.\n3.  **Maximum:** Draw a peak at $x \\approx 0.42$ slightly above $y=5$. Label this $x = 1 - \\frac{\\sqrt{3}}{3}$.\n4.  **Minimum:** Draw a trough at $x \\approx 1.58$ slightly below $y=5$. Label this $x = 1 + \\frac{\\sqrt{3}}{3}$.\n\nThe curve should rise through $(0,5)$ to the maximum, go down to the minimum, and then rise indefinitely."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:57:00.218Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459290,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2ca6eebe-1772-4400-bbe7-9b531f6dad8e",
+    "specification": "Consider the function $f(x) = \\ln(1 + e^x)$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062005,
+        "content": "Find the first two derivatives of $f(x)$, $f'(x)$ and $f''(x)$.",
+        "markscheme": "- Chain rule: $f'(x) = \\frac{1}{1+e^x} \\cdot e^x = \\frac{e^x}{1+e^x}$. <marks>M1A1</marks>\n- Quotient rule or rewrite as $1 - \\frac{1}{1+e^x}$:\n  $f''(x) = \\frac{(1+e^x)e^x - e^x(e^x)}{(1+e^x)^2} = \\frac{e^x}{(1+e^x)^2}$. <marks>M1A1</marks>\n- Alternatively: $f'(x) = 1 - (1+e^x)^{-1} \\Rightarrow f''(x) = (1+e^x)^{-2}e^x$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062006,
+        "content": "Hence, find the Maclaurin series for $f(x)$ up to and including the term in $x^2$.",
+        "markscheme": "- $f(0) = \\ln(1+1) = \\ln 2$. <marks>A1</marks>\n- $f'(0) = \\frac{1}{1+1} = \\frac{1}{2}$.\n- $f''(0) = \\frac{1}{(1+1)^2} = \\frac{1}{4}$. <marks>A1</marks>\n- Maclaurin series: $f(x) \\approx f(0) + f'(0)x + \\frac{f''(0)}{2!}x^2$.\n  $f(x) \\approx \\ln 2 + \\frac{1}{2}x + \\frac{1}{8}x^2$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062007,
+        "content": "By substituting $x=1$ into your series, find an approximation for $\\ln(1+e)$.",
+        "markscheme": "- $\\ln(1+e) \\approx \\ln 2 + \\frac{1}{2} + \\frac{1}{8} = \\ln 2 + \\frac{5}{8}$. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062008,
+        "content": "The Maclaurin series for $\\ln(1+x)$ is $x - \\frac{x^2}{2} + \\dots$.\nDeduce the Maclaurin series for $\\ln(1+e^x)$ by substituting the series expansion for $e^x$, and verify your answer to part (b).",
+        "markscheme": "- $e^x \\approx 1 + x + \\frac{x^2}{2} + \\dots$.\n- $\\ln(1 + e^x) \\approx \\ln(1 + (1 + x + \\frac{x^2}{2})) = \\ln(2 + x + \\frac{x^2}{2}) = \\ln\\left[2\\left(1 + \\frac{x}{2} + \\frac{x^2}{4}\\right)\\right]$. <marks>M1</marks>\n- Expand log: $\\ln 2 + \\ln\\left(1 + \\left(\\frac{x}{2} + \\frac{x^2}{4}\\right)\\right)$. <marks>M1</marks>\n- Use $\\ln(1+u) \\approx u - \\frac{u^2}{2}$ with $u = \\frac{x}{2} + \\frac{x^2}{4}$. <marks>M1</marks>\n- $\\approx \\ln 2 + \\left(\\frac{x}{2} + \\frac{x^2}{4}\\right) - \\frac{1}{2}\\left(\\frac{x}{2} + \\frac{x^2}{4}\\right)^2$.\n- $\\approx \\ln 2 + \\frac{x}{2} + \\frac{x^2}{4} - \\frac{1}{2}\\left(\\frac{x^2}{4} + \\dots\\right)$. <marks>A1</marks>\n- $\\approx \\ln 2 + \\frac{x}{2} + \\frac{x^2}{4} - \\frac{x^2}{8} = \\ln 2 + \\frac{x}{2} + \\frac{x^2}{8}$. <marks>A1</marks>\n- Matches part (b). <marks>AG</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454599,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "009628e1-56eb-4466-8462-cba5d6822583",
+    "specification": "Let $f(x) = x - 8$, $g(x) = x^4 - 3$, and $h(x) = f(g(x))$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1065248,
+        "content": "Find $h(x)$.",
+        "markscheme": "- Attempt to form composite function $f(g(x))$ <marks>M1</marks>\n  \n  $f(x^4 - 3)$\n\n- Substitute to find $h(x)$: $h(x) = (x^4 - 3) - 8 = x^4 - 11$ <marks>A1</marks>\n\n<marks>2 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1065249,
+        "content": "Let $D$ be a point on the graph of $h$. The tangent to the graph of $h$ at $D$ is parallel to the graph of $f$.\nFind the $x$-coordinate of $D$.",
+        "markscheme": "- Recognize that the gradient of the tangent is the derivative $h'(x)$ <marks>M1</marks>\n\n- Find the derivative of $h$: $h'(x) = 4x^3$ <marks>A1</marks>\n\n- Identify the gradient of $f$: $m = 1$ <marks>A1</marks>\n\n- Set the derivative equal to 1: $4x^3 = 1$ <marks>M1</marks>\n\n- Calculate the $x$-coordinate: $x = \\sqrt[3]{\\frac{1}{4}}$ (exact) or $x \\approx 0.630$ <marks>A1</marks>\n\n<marks>5 marks total</marks>\n\n<note>Accept 0.629960 as well</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455709,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "1dc0f772-52df-45fc-bca6-96a61d7fc1bd",
+    "specification": "Consider the curve $y = 2x^3 - 9x^2 + 12x + 2$, for $-1 < x < 3$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1080239,
+        "content": "Sketch the curve for $-1 < x < 3$ and $-2 < y < 12$.",
+        "markscheme": "![Graph](https://pub-images.revisiondojo.com/plots/1658e62f-973b-4e1e-84f5-e8126448e751.png)\n\n- Correct curve sketched <marks>A1</marks>\n- Axes labelled correctly <marks>A1</marks>\n- Correct window shown $(-1 < x < 3, -2 < y < 12)$ <marks>A1</marks>\n- Appropriate scaling used <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080240,
+        "content": "Find $\\frac{dy}{dx}$.",
+        "markscheme": "- $\\frac{dy}{dx} = 6x^2 - 18x + 12$ <marks>A1A1A1</marks>\n\n<note>Award (A1) for each correct term. Award at most (A1)(A1)(A0) if extra terms seen.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "power-rule",
+              "label": "Power Rule Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Recall the Power Rule",
+                  "content": "To find the derivative $\\frac{dy}{dx}$, we differentiate each term of the polynomial individually using the **Power Rule**. This is a fundamental technique covered in **Topic 5.3: Differentiating polynomials**.\n\nThe standard formula from the data booklet is:\n\n$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate the first term",
+                  "content": "For the first term $2x^3$, we multiply the coefficient ($2$) by the power ($3$) and subtract $1$ from the power:\n\n$$\\begin{aligned} \\frac{d}{dx}(2x^3) &= 2 \\cdot (3x^{3-1}) \\\\ &= 6x^2 \\end{aligned}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "2x^3",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Differentiate the second term",
+                  "content": "For the second term $-9x^2$, we bring down the power ($2$) and reduce the exponent by $1$:\n\n$$\\begin{aligned} \\frac{d}{dx}(-9x^2) &= -9 \\cdot (2x^{2-1}) \\\\ &= -18x^1 \\\\ &= -18x \\end{aligned}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "- 9x^2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Differentiate linear and constant terms",
+                  "content": "For the linear term $12x$, the power is $1$, so the derivative is just the coefficient. For the constant term $2$, the derivative is always $0$:\n\n$$\\begin{aligned} \\frac{d}{dx}(12x) &= 12 \\\\ \\frac{d}{dx}(2) &= 0 \\end{aligned}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "+ 12x + 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final derivative",
+                  "content": "Combining all the differentiated terms gives the final gradient function:\n\n$$\\frac{dy}{dx} = 6x^2 - 18x + 12$$\n\nAccording to the markscheme, you earn **(A1)** for each correct term in the derivative ($6x^2$, $-18x$, and $12$).",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:56:36.863Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1080241,
+        "content": "Given that $y = 2x^3 - 9x^2 + 12x + 2 = k$ has three solutions, find the possible values of $k$.",
+        "markscheme": "- $6 < k < 7$ <marks>A1A1A1</marks>\n\n<note>Award (A1) for an inequality with 6, (A1)(ft) for an inequality with 7 from their working provided it is greater than 6, (A1) for their correct strict inequalities. Accept $]6, 7[$ or $(6, 7)$.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080242,
+        "content": "A professor asks her students to make some observations about the curve.\n\nThree students responded.\n**Liam** said *\"The $x$-intercept of the curve is between $-1$ and $0$\"*.\n**John** said *\"The curve is decreasing when $x < 1$\"*.\n**Emma** said *\"The gradient of the curve is less than zero between $x = 1$ and $x = 2$\"*.\n\nState the name of the student who made an **incorrect** observation.",
+        "markscheme": "- John made an incorrect observation. The curve is increasing when $x < 1$. <marks>A1</marks>\n\n<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080243,
+        "content": "Show that the stationary points of the curve are at $x = 1$ and $x = 2$.",
+        "markscheme": "- Differentiate: $\\frac{dy}{dx} = 6x^2 - 18x + 12$\n\n- Set derivative to zero: $6x^2 - 18x + 12 = 0$ <marks>M1</marks>\n\n- Factorize: $6(x - 1)(x - 2) = 0$ <marks>M1</marks>\n\n- Solve: $x = 1$ or $x = 2$\n\n<note>Award (M1) for equating their derivative to 0. If the derivative is not explicitly equated to 0, but a subsequent solving of their correct equation is seen, award (M1).</note>\n\n<note>Award (M1) for correct factorization. The final (M1) is awarded only if answers are clearly stated.</note>\n\n<note>Award (M0)(M0) for substitution of 1 and of 2 in their derivative.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464087,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "32e88baa-5958-4dd8-8c65-6bce56b19f91",
+    "specification": "Consider the function $h(x) = x^3 - 6x^2 + 9x + 1$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066524,
+        "content": "Find the coordinates of the stationary points and classify them as local maxima or minima.",
+        "markscheme": "- Find the derivative: $h'(x) = 3x^2 - 12x + 9$ <marks>A1</marks>\n\n- Solve $h'(x) = 0$ to find $x = 1$ and $x = 3$ <marks>A1</marks>\n\n- Calculate coordinates: $(1, 5)$ and $(3, 1)$ <marks>A1</marks>\n\n- Find $h''(x) = 6x - 12$ and substitute critical points <marks>M1</marks>\n\n- Classify: $(1, 5)$ is a local maximum ($h''(1) < 0$) and $(3, 1)$ is a local minimum ($h''(3) > 0$) <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066525,
+        "content": "Find the coordinates of the point of inflexion and justify your answer.",
+        "markscheme": "- Set $h''(x) = 0$ to find point of inflexion: $x = 2$ <marks>M1</marks>\n\n- Calculate coordinate: $(2, 3)$ <marks>A1</marks>\n\n- Justify inflexion: Sign change of $h''(x)$ around $x=2$ (e.g., $h''(1)=-6, h''(3)=6$) OR $h'''(2) = 6 \\neq 0$ <marks>R1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "sign_change_test",
+              "label": "Sign Change of Second Derivative",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the first derivative",
+                  "content": "To find the point of inflexion, we first need to determine the derivatives of the function $h(x) = x^3 - 6x^2 + 9x + 1$.\n\nUsing the power rule $\\frac{d}{dx}(x^n) = nx^{n-1}$, we find $h'(x)$:\n\n$$h'(x) = 3x^2 - 12x + 9$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the second derivative",
+                  "content": "Next, we differentiate $h'(x)$ again to find the second derivative, $h''(x)$. This derivative describes the concavity of the function.\n\n$$h''(x) = \\frac{d}{dx}(3x^2 - 12x + 9) = 6x - 12$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for the candidate x-coordinate",
+                  "content": "A point of inflexion occurs where the concavity changes. A necessary condition for this is $h''(x) = 0$.\n\nSetting the second derivative to zero:\n\n$$\\begin{aligned} 6x - 12 &= 0 \\\\ 6x &= 12 \\\\ x &= 2 \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the y-coordinate",
+                  "content": "Now we find the corresponding y-coordinate by substituting $x = 2$ back into the original function $h(x)$.\n\n$$\\begin{aligned} h(2) &= (2)^3 - 6(2)^2 + 9(2) + 1 \\\\ &= 8 - 24 + 18 + 1 \\\\ &= 3 \\end{aligned}$$\n\nSo, the potential point of inflexion is at $(2, 3)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2^3 - 6(2)^2 + 9(2) + 1",
+                        "instructions": "In Calculation mode, type:"
+                      },
+                      "ti84": {
+                        "expression": "2^3 - 6*2^2 + 9*2 + 1",
+                        "instructions": "Enter the expression directly in the home screen:"
+                      },
+                      "desmos": {
+                        "expression": "2^3 - 6(2)^2 + 9(2) + 1",
+                        "instructions": "Type the function definition or calculation:"
+                      },
+                      "description": "Calculate h(2)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "h(x) = x^3 - 6x^2 + 9x + 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Verify using sign change",
+                  "content": "To justify that this is indeed a point of inflexion, we must show that the sign of $h''(x)$ changes around $x = 2$. We test values slightly less than 2 and slightly greater than 2.\n\n**Test $x = 1$:**\n$$h''(1) = 6(1) - 12 = -6$$ \nSince $h''(1) < 0$, the graph is concave down.\n\n**Test $x = 3$:**\n$$h''(3) = 6(3) - 12 = 6$$\nSince $h''(3) > 0$, the graph is concave up.\n\nSince $h''(x)$ changes sign from negative to positive, $(2, 3)$ is a point of inflexion.",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Final Answer",
+                  "content": "The coordinates of the point of inflexion are $(2, 3)$.",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "higher_derivative_test",
+              "label": "Third Derivative Test",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the first and second derivatives",
+                  "content": "To find the point of inflexion, we first need to determine the second derivative of the function $h(x)$. We apply the power rule of differentiation $\\frac{d}{dx}(x^n) = nx^{n-1}$ twice.\n\nFirst derivative:\n$$h'(x) = 3x^2 - 12x + 9$$\n\nSecond derivative:\n$$h''(x) = 6x - 12$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the candidate x-value",
+                  "content": "A point of inflexion can occur where the second derivative is equal to zero. We set $h''(x) = 0$ and solve for $x$:\n\n$$\\begin{aligned} 6x - 12 &= 0 \\\\ 6x &= 12 \\\\ x &= 2 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6x - 12 = 0",
+                        "instructions": "1. Go to Graph menu\n2. Enter y = 6x - 12\n3. Draw the graph\n4. Select G-Solv > Root"
+                      },
+                      "ti84": {
+                        "expression": "6x - 12 = 0",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = 6X - 12\n3. Press [GRAPH]\n4. Press [2nd] [TRACE] (CALC)\n5. Select 2:zero\n6. Set Left Bound < 2, Right Bound > 2, and Guess close to 2"
+                      },
+                      "desmos": {
+                        "expression": "y = 6x - 12",
+                        "instructions": "1. Type y = 6x - 12\n2. Click on the x-intercept to see the value (2, 0)"
+                      },
+                      "description": "Find the root of the second derivative graphically"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply Third Derivative Test",
+                  "content": "To confirm that $x=2$ is a point of inflexion, we use the Third Derivative Test. If $h''(c) = 0$ and $h'''(c) \\neq 0$, then there is a point of inflexion at $x=c$.\n\nDifferentiating $h''(x) = 6x - 12$ gives:\n$$h'''(x) = 6$$\n\nEvaluating at $x=2$:\n$$h'''(2) = 6 \\neq 0$$\n\nSince the third derivative is non-zero, $x=2$ is confirmed as a point of inflexion."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the y-coordinate",
+                  "content": "Now we find the corresponding $y$-coordinate by substituting $x=2$ back into the original function $h(x) = x^3 - 6x^2 + 9x + 1$.\n\n$$\\begin{aligned} h(2) &= (2)^3 - 6(2)^2 + 9(2) + 1 \\\\ &= 8 - 6(4) + 18 + 1 \\\\ &= 8 - 24 + 18 + 1 \\\\ &= 3 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2^3 - 6*2^2 + 9*2 + 1",
+                        "instructions": "In Run-Matrix mode, type:\n2^3 - 6(2)^2 + 9(2) + 1"
+                      },
+                      "ti84": {
+                        "expression": "2^3 - 6*2^2 + 9*2 + 1",
+                        "instructions": "Enter the expression directly on the home screen:\n2^3 - 6(2)^2 + 9(2) + 1"
+                      },
+                      "desmos": {
+                        "expression": "2^3 - 6*2^2 + 9*2 + 1",
+                        "instructions": "Type h(x) = x^3 - 6x^2 + 9x + 1\nThen type h(2)"
+                      },
+                      "description": "Calculate h(2)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "The coordinates of the point of inflexion are:\n\n$$(2, 3)$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:01:02.195Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456212,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "40df8d2c-6ec9-408a-becc-09aecee40658",
+    "specification": "The derivative of a function $h$ is given by $h'(x) = 3x^2 + 5e^x$, where $x \\in \\mathbb{R}$. The graph of $h$ passes through the point $(0, 4)$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073681,
+        "content": "Find $h(x)$.",
+        "markscheme": "**Method 1**\n\n- Recognizes that $h(x)=\\int(3x^2+5e^x)\\,\\mathrm{d}x$ <marks>M1</marks>\n\n- $h(x)=x^3+5e^x+C$ <marks>A1A1</marks>\n\n<note>Award A1 for each integrated term.</note>\n\n- Substitutes $x=0$ and $y=4$ into their integrated function (must involve $+C$) <marks>M1</marks>\n\n- $4=0+5+C \\Rightarrow C=-1$\n\n- $h(x)=x^3+5e^x-1$ <marks>A1</marks>\n\n**Method 2**\n\n- Attempts to write both sides in the form of a definite integral <marks>M1</marks>\n\n- $\\int_{0}^{x} h'(t) \\,\\mathrm{d}t=\\int_{0}^{x}(3t^2+5e^t)\\,\\mathrm{d}t$\n\n- Correct integration of terms: $t^3+5e^t$ <marks>A1A1</marks>\n\n<note>Award A1 for each correct term.</note>\n\n- Substitutes limits: $h(x)-4=x^3+5e^x-5$ <marks>M1</marks>\n\n- $h(x)=x^3+5e^x-1$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459231,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "66072e21-f578-4cf4-a832-1bd9ff56adec",
+    "specification": "A manufacturing company wants to optimize its production and determine its charitable contributions based on its profit function.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1074249,
+        "content": "A company manufactures and sells $x$ units of a product per day. The cost, $C(x)$, in dollars, of producing $x$ units is given by the function:\n\n$$C(x) = 0.5x^2 + 20x + 500$$\n\nThe selling price, $p(x)$, in dollars per unit, is given by the function:\n\n$$p(x) = 100 - 0.4x$$\n\nCalculate the daily production level that will maximize the company's profit.",
+        "markscheme": "- Define the profit function: $P(x) = x \\cdot p(x) - C(x)$ <marks>M1</marks>\n\n- Expand the profit function:\n  $$P(x) = x(100 - 0.4x) - (0.5x^2 + 20x + 500)$$\n  $$P(x) = 100x - 0.4x^2 - 0.5x^2 - 20x - 500$$\n  $$P(x) = -0.9x^2 + 80x - 500$$ <marks>A1</marks>\n\n- Find $\\frac{dP}{dx}$ and set it to zero:\n  $$\\frac{dP}{dx} = -1.8x + 80 = 0$$ <marks>A1</marks>\n\n- Solve for $x$:\n  $$x = \\frac{80}{1.8} \\approx 44.44$$\n  The optimal production level is 44 units per day (nearest whole unit) <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074250,
+        "content": "Sketch the graph of the profit function $P(x)$ for $0 \\le x \\le 100$, clearly labeling the maximum point and the x-intercepts.",
+        "markscheme": "![Profit Function Graph](https://pub-images.revisiondojo.com/plots/962f57a3-8a49-4b5b-b9fa-48ebfa7dd3da.png)\n\n- Correct shape of parabola (opening downwards) <marks>A1</marks>\n\n- Maximum point correctly labeled $(44.4, 1278)$ <marks>A1</marks>\n\n- x-intercepts correctly shown:\n  Solve $P(x) = 0$:\n  $$-0.9x^2 + 80x - 500 = 0$$\n  $$x \\approx 6.8 \\text{ and } x \\approx 82.1$$\n  Correctly labeled points <marks>A1</marks>\n\n- Appropriate scaling of axes (x-axis from 0 to 100, y-axis approx -2000 to 1500) <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074251,
+        "content": "The company decides to donate 10% of its maximum daily profit to a local charity. Calculate the amount of the daily donation to the nearest dollar.",
+        "markscheme": "- Maximum profit occurs at $x = 44.4$ with value $y \\approx 1278$ (from part b)\n\n- 10% of 1278 is $0.1 \\times 1278 = 127.8$ <marks>M1</marks>\n\n- Rounded to the nearest dollar: \\$128 <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459546,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "6ffa0aca-218a-4c2e-bff5-0243b046d626",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068063,
+        "content": "The derivative of a function $f$ is given by $f'(x) = 3\\sqrt{x}$.\n\nGiven that $f(1) = 3$, find the value of $f(4)$.",
+        "markscheme": "- State the integral expression: $f(x) = \\int 3\\sqrt{x}\\,dx$ <marks>A1</marks>\n\n- Attempt to integrate <marks>M1</marks>\n\n- Obtain correct integrated function: $f(x) = 2x^{3/2} + C$ (or $2x\\sqrt{x}+C$) <marks>A1</marks>\n\n- Substitute $x = 1$ and $f(1) = 3$ to find $C$: $3 = 2(1)^{3/2}+C \\Rightarrow C = 1$ <marks>M1</marks>\n\n- Substitute $x = 4$ into the expression for $f(x)$ <marks>M1</marks>\n\n- Calculate final answer: $f(4) = 17$ <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456771,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7d076f48-bb2a-4175-892b-6278313d89b2",
+    "specification": "The function g is defined by $g(y) = \\cos^2 y - 3 \\sin^2 y, 0 \\le y \\le \\pi.$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1088646,
+        "content": "Find $g'(y).$",
+        "markscheme": "- Attempt to use the chain rule (may be evidenced by at least one $\\cos y \\sin y$ term) <marks>M1</marks>\n\n- Find the derivative: $g'(y) = -2\\cos y \\sin y - 6\\sin y \\cos y$ <marks>A1</marks>\n\n- Substitute to simplify: $(= -8\\sin y \\cos y = -4\\sin 2y)$\n\n2 marks total\n\n<note>Full marks can be awarded for any correct form of the final answer</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088647,
+        "content": "Hence find the coordinates of the points on the graph of $z = g(y)$ where $g'(y) = 0$.",
+        "markscheme": "### Method #1\n\n- Attempt to set $g'(y) = 0$ and solve for $y$ <marks>M1</marks>\n- $0 = -8\\sin y \\cos y$ (or equiv)\n- So $\\sin y = 0$ or $\\cos y = 0$\n- $y = 0, \\pi/2, \\pi$ <marks>A1</marks>\n- Coordinates: $(0, 1), (\\frac{\\pi}{2}, -3), (\\pi, 1)$ <marks>A1</marks>\n\n### Method #2\n\n- Attempt to set $g'(y) = 0$ and solve for $y$ <marks>M1</marks>\n- $0 = -4\\sin 2y$ (or equiv)\n- So $\\sin 2y = 0$\n- $y = 0, \\pi/2, \\pi$ <marks>A1</marks>\n- Coordinates: $(0, 1), (\\frac{\\pi}{2}, -3), (\\pi, 1)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "factor_trig",
+              "label": "Factoring Trigonometric Terms",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Differentiate the function",
+                  "content": "To find where the gradient is zero, we first need to find the derivative $g'(y)$. We apply the chain rule to differentiate the terms $\\cos^2 y$ and $-3\\sin^2 y$.\n\nRecall that $\\frac{d}{dy}(\\cos y) = -\\sin y$ and $\\frac{d}{dy}(\\sin y) = \\cos y$. Applying the power rule combined with these:\n\n$$\\begin{aligned} g(y) &= (\\cos y)^2 - 3(\\sin y)^2 \\\\ g'(y) &= 2(\\cos y)(-\\sin y) - 3 \\cdot 2(\\sin y)(\\cos y) \\\\ &= -2\\sin y \\cos y - 6\\sin y \\cos y \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "$$f(x)=\\sin x \\Rightarrow f'(x)=\\cos x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    },
+                    {
+                      "text": "$$f(x)=\\cos x \\Rightarrow f'(x)=-\\sin x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Simplify the derivative",
+                  "content": "Combine the like terms to get a simplified expression for the derivative:\n\n$$g'(y) = -8\\sin y \\cos y$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Set derivative to zero",
+                  "content": "To find the stationary points, we set the derivative equal to zero:\n\n$$-8\\sin y \\cos y = 0$$",
+                  "highlights": [
+                    {
+                      "text": "Attempt to set $g'(y) = 0$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve by factoring",
+                  "content": "Using the **Factoring Trigonometric Terms** approach, we observe that for the product $-8 \\sin y \\cos y$ to be zero, one of the individual trigonometric factors must be zero.\n\nSo, we solve for:\n$$\\sin y = 0 \\quad \\text{or} \\quad \\cos y = 0$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Find y-values in domain",
+                  "content": "We find the solutions within the given domain $0 \\le y \\le \\pi$:\n\n1.  For $\\sin y = 0$, the solutions are $y = 0$ and $y = \\pi$.\n2.  For $\\cos y = 0$, the solution is $y = \\frac{\\pi}{2}$.\n\nThus, the $y$-coordinates are $0, \\frac{\\pi}{2}, \\pi$.",
+                  "highlights": [
+                    {
+                      "text": "$$0 \\le y \\le \\pi$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Calculate z-coordinates",
+                  "content": "Now substitute these $y$-values back into the original function $g(y) = \\cos^2 y - 3 \\sin^2 y$ to find the corresponding coordinates $(y, z)$:\n\nFor $y = 0$:\n$$z = \\cos^2(0) - 3\\sin^2(0) = 1^2 - 0 = 1 \\quad \\Rightarrow (0, 1)$$ \n\nFor $y = \\frac{\\pi}{2}$:\n$$z = \\cos^2\\left(\\frac{\\pi}{2}\\right) - 3\\sin^2\\left(\\frac{\\pi}{2}\\right) = 0 - 3(1)^2 = -3 \\quad \\Rightarrow \\left(\\frac{\\pi}{2}, -3\\right)$$ \n\nFor $y = \\pi$:\n$$z = \\cos^2(\\pi) - 3\\sin^2(\\pi) = (-1)^2 - 0 = 1 \\quad \\Rightarrow (\\pi, 1)$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(cos(0))^2 - 3(sin(0))^2\n(cos(pi/2))^2 - 3(sin(pi/2))^2\n(cos(pi))^2 - 3(sin(pi))^2",
+                        "instructions": "In calculating mode, evaluate the function at the points:"
+                      },
+                      "ti84": {
+                        "expression": "(cos(0))^2 - 3(sin(0))^2\n(cos(pi/2))^2 - 3(sin(pi/2))^2\n(cos(pi))^2 - 3(sin(pi))^2",
+                        "instructions": "Enter the expressions to verify the z-values:"
+                      },
+                      "desmos": {
+                        "expression": "g(y) = (\\cos y)^2 - 3(\\sin y)^2\ng(0)\ng(\\pi/2)\ng(\\pi)",
+                        "instructions": "Define g(y) and evaluate at the points:"
+                      },
+                      "description": "Calculate the value of g(y) for each critical point"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "State final coordinates",
+                  "content": "The coordinates of the points where $g'(y) = 0$ are:\n\n$$(0, 1), \\quad \\left(\\frac{\\pi}{2}, -3\\right), \\quad (\\pi, 1)$$"
+                }
+              ]
+            },
+            {
+              "id": "double_angle",
+              "label": "Using Double Angle Identity",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the derivative",
+                  "content": "First, we find the derivative $g'(y)$ using the chain rule on the trigonometric terms.\n\nGiven $g(y) = \\cos^2 y - 3 \\sin^2 y$:\n\n$$\\begin{aligned} g'(y) &= \\frac{d}{dy}(\\cos y)^2 - 3\\frac{d}{dy}(\\sin y)^2 \\\\ &= 2\\cos y (-\\sin y) - 3(2\\sin y)(\\cos y) \\\\ &= -2\\sin y \\cos y - 6\\sin y \\cos y \\\\ &= -8\\sin y \\cos y \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply double angle identity",
+                  "content": "To solve for $g'(y) = 0$ more easily, we simplify the expression using the double angle identity from the data booklet.\n\nSince $g'(y) = -4(2\\sin y \\cos y)$, we can substitute $\\sin 2y$:\n\n$$g'(y) = -4\\sin 2y$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\sin 2\\theta=2\\sin\\theta\\cos\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for y",
+                  "content": "Set the derivative to zero and solve for $y$ within the given domain $0 \\le y \\le \\pi$.\n\n$$\\begin{aligned} -4\\sin 2y &= 0 \\\\ \\sin 2y &= 0 \\end{aligned}$$\n\nSince the domain is $0 \\le y \\le \\pi$, the range for the angle $2y$ is $0 \\le 2y \\le 2\\pi$. The sine function is zero at integer multiples of $\\pi$:\n\n$$\\begin{aligned} 2y &= 0, \\pi, 2\\pi \\\\ y &= 0, \\frac{\\pi}{2}, \\pi \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-4sin(2x)",
+                        "instructions": "1. Go to Graph menu\n2. Enter y = -4sin(2x)\n3. Set V-Window x from 0 to pi\n4. Use G-Solve > Root to find x-intercepts"
+                      },
+                      "ti84": {
+                        "expression": "-4sin(2x)",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = -4sin(2X)\n3. Press [WINDOW] and set Xmin=0, Xmax=pi\n4. Press [GRAPH]\n5. Find zeros: [2nd] [TRACE] (CALC) > 2:Zero"
+                      },
+                      "desmos": {
+                        "expression": "y = -4sin(2x) \\{0 <= x <= \\pi\\}",
+                        "instructions": "1. Type y = -4sin(2x)\n2. Click the wrench icon to set domain 0 <= x <= pi\n3. Click the x-intercepts to see solutions"
+                      },
+                      "description": "Visualize the solutions by graphing the derivative."
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "0 \\le y \\le \\pi",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate z-coordinates",
+                  "content": "Finally, substitute each $y$ value back into the original function $g(y)$ to find the corresponding $z$-coordinates.\n\nFor $y = 0$:\n$$z = \\cos^2(0) - 3\\sin^2(0) = 1^2 - 0 = 1$$\n\nFor $y = \\frac{\\pi}{2}$:\n$$z = \\cos^2\\left(\\frac{\\pi}{2}\\right) - 3\\sin^2\\left(\\frac{\\pi}{2}\\right) = 0 - 3(1)^2 = -3$$\n\nFor $y = \\pi$:\n$$z = \\cos^2(\\pi) - 3\\sin^2(\\pi) = (-1)^2 - 0 = 1$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. In Run-Matrix mode\n2. Calculate (cos(0))^2 - 3(sin(0))^2\n3. Repeat for pi/2 and pi"
+                      },
+                      "ti84": {
+                        "instructions": "1. Go to home screen [2nd] [MODE] (QUIT)\n2. Type: (cos(0))^2 - 3(sin(0))^2 [ENTER] -> 1\n3. Type: (cos(pi/2))^2 - 3(sin(pi/2))^2 [ENTER] -> -3\n4. Type: (cos(pi))^2 - 3(sin(pi))^2 [ENTER] -> 1"
+                      },
+                      "desmos": {
+                        "expression": "g(y) = \\cos^2 y - 3 \\sin^2 y",
+                        "instructions": "1. Define g(y) = (cos(y))^2 - 3(sin(y))^2\n2. Type g(0)\n3. Type g(pi/2)\n4. Type g(pi)"
+                      },
+                      "description": "Calculate function values at the critical points"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State final coordinates",
+                  "content": "The coordinates of the points where $g'(y) = 0$ are:\n\n$$(0, 1), \\left(\\frac{\\pi}{2}, -3\\right), (\\pi, 1)$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:57:20.520Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1088648,
+        "content": "Sketch the graph of $z = |g(y)|$, clearly showing the coordinates of any points where $g'(y) = 0$ and any points where the graph meets the coordinate axes.",
+        "markscheme": "- Attempt to reflect the negative part of the graph of $g$ in the horizontal axis <marks>M1</marks>\n\n- Endpoints have coordinates $(0,1)$ and $(\\pi, 1)$ <marks>A1</marks>\n\n- Smooth maximum at $(\\frac{\\pi}{2}, 3)$ <marks>A1</marks>\n\n- Sharp points (cusps) at intercepts $\\frac{\\pi}{6}$ and $\\frac{5\\pi}{6}$ <marks>A1</marks>\n\n![Image](https://pub-images.revisiondojo.com/plots/b845a074-3da1-4421-abe7-96aee47884c5.png)\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088649,
+        "content": "Hence or otherwise, solve the inequality $|g(y)| > 1.$",
+        "markscheme": "- Considers points of intersection of $z=|g(y)|$ and $z=1$ on graph or algebraically <marks>M1</marks>\n\n- Equate expressions: $-(\\cos^2 y-3\\sin^2 y)=1$ or $-(1-4\\sin^2 y)=1$ or $-(4\\cos^2 y-3)=1$ or $-(2\\cos 2y-1)=1$ <marks>A1</marks>\n\n- Solve for trigonometric value: $\\tan^2 y=1$ or $\\sin^2 y=\\frac{1}{2}$ or $\\cos^2 y=\\frac{1}{2}$ or $\\cos 2y=0$ <marks>A1</marks>\n\n- $y=\\frac{\\pi}{4}, \\frac{3\\pi}{4}$\n\n- State the solution for $|g(y)|>1$: $\\frac{\\pi}{4}<y<\\frac{3\\pi}{4}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088650,
+        "content": "Find the roots of the equation $g(y) = 0$.",
+        "markscheme": "- Valid attempt to reduce equation to one involving one trigonometric function:\n  $\\frac{\\sin^2 y}{\\cos^2 y} = \\frac{1}{3}$ OR $1 - \\sin^2 y - 3\\sin^2 y = 0$ OR $\\cos^2 y - 3(1 - \\cos^2 y) = 0$\n  OR $\\cos 2y - 1 + \\cos 2y = 0$ <marks>M1</marks>\n\n- Correct equation:\n  $\\\tan^2 y = \\frac{1}{3}$ OR $\\cos^2 y = \\frac{3}{4}$ OR $\\sin^2 y = \\frac{1}{4}$ OR $\\cos 2y = \\frac{1}{2}$ <marks>A1</marks>\n\n- Solve for function value: $\\\tan y = \\pm \\frac{1}{\\sqrt{3}}$ OR $\\cos y = \\pm \\frac{\\sqrt{3}}{2}$ OR $\\sin y = (\\pm) \\frac{1}{2}$ OR $2y = \\frac{\\pi}{3}(, \\frac{5\\pi}{3})$ <marks>A1</marks>\n\n- State the final answers: $y = \\frac{\\pi}{6}, y = \\frac{5\\pi}{6}$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award M1A0A1A0 for candidates who omit the $\\pm$ (for $\\\tan$ or $\\cos$) and give only $y = \\frac{\\pi}{6}$.</note>\n\n<note>Award M1A0A0A0 for candidates who omit the $\\pm$ (for $\\\tan$ or $\\cos$) and give only $y = 30^\\circ$.</note>\n\n<note>Award M1A1A1A0 for candidates who give both answers in degrees.</note>\n\n<note>Award M1A1A1A0 for candidates who give both correct answers in radians, but who include additional solutions outside the domain.</note>\n\n<note>Award a maximum of M1A0A0A1A1 for correct answers with no working.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470305,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7e0fe01f-d265-41fe-8413-d84b10e23f1f",
+    "specification": "A rectangular garden is to be enclosed by a fence. The garden will be adjacent to a straight river, so no fencing is needed along the river side. The area of the garden is to be 800 m². Let the width of the garden (parallel to the river) be $x$ meters and the length (perpendicular to the river) be $y$ meters.\n\n![Garden Layout](https://pub-images.revisiondojo.com/plots/073bea5f-1428-4499-8df3-d78dfbcb4182.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076059,
+        "content": "Express $y$ in terms of $x$.",
+        "markscheme": "- State the area equation: $xy = 800$ <marks>M1</marks>\n- Rearrange to solve for $y$: $y = \\frac{800}{x}$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076060,
+        "content": "The cost of the fencing is \\$25 per meter. Express the total cost $C$ of the fencing as a function of $x$.",
+        "markscheme": "- Recognize that the total length of fencing needed is $x + 2y$ (one width and two lengths) <marks>M1</marks>\n- Substitute $y = \\frac{800}{x}$ into the fencing length equation:\n  Total length $= x + 2\\left(\\frac{800}{x}\\right) = x + \\frac{1600}{x}$ <marks>A1</marks>\n- Multiply by the cost per meter to get the total cost function:\n  $C(x) = 25\\left(x + \\frac{1600}{x}\\right) = 25x + \\frac{40000}{x}$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076061,
+        "content": "Find the value of $x$ that minimizes the cost of fencing.",
+        "markscheme": "- Find the derivative $C'(x)$:\n  $C'(x) = 25 - \\frac{40000}{x^2}$ <marks>A1</marks>\n- Set $C'(x) = 0$ for a minimum:\n  $25 - \\frac{40000}{x^2} = 0$ <marks>M1</marks>\n- Solve for $x$:\n  $\\frac{40000}{x^2} = 25 \\Rightarrow x^2 = 1600 \\Rightarrow x = 40$ (since width must be positive) <marks>A1</marks>\n- Confirm minimum using second derivative or sign test:\n  $C''(x) = \\frac{80000}{x^3} > 0$ for $x > 0$, confirming a minimum <marks>R1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076062,
+        "content": "Calculate the minimum cost of fencing and the dimensions of the garden that achieve this minimum cost.",
+        "markscheme": "- Calculate the length $y$ using $x=40$:\n  $y = \\frac{800}{40} = 20$ m <marks>A1</marks>\n- Calculate the minimum cost using $C(40)$ or $25(x+2y)$:\n  $C(40) = 25(40) + \\frac{40000}{40} = 1000 + 1000$ <marks>M1</marks>\n- State the final answers:\n  Minimum cost is \\$2000. Dimensions are 40 m (width) by 20 m (length) <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460997,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "81606bde-4c93-4bc0-80af-6263bf79530f",
+    "specification": "The derivative of a function $g$ is given by $g'(x) = 2e^{-3x}$. The graph of $g$ passes through $\\left(\\frac{1}{3}, 5\\right)$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074019,
+        "content": "Find $g(x)$.",
+        "markscheme": "- Attempt to integrate $g'(x)$ <marks>M1</marks>\n\n- State correct integral: $-\\frac{2}{3}e^{-3x} + C$ <marks>A2</marks>\n\n- Substitute $\\left(\\frac{1}{3}, 5\\right)$ into the integrated expression: $-\\frac{2}{3}e^{-3\\left(\\frac{1}{3}\\right)} + C = 5$ <marks>M1</marks>\n\n- State final answer: $g(x) = -\\frac{2}{3}e^{-3x} + 5 + \\frac{2}{3}e^{-1}$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award M0 if they substitute into original or differentiated function.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459412,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8b635b4d-7ae8-4e7e-9950-016ffa64ef1a",
+    "specification": "A botanist conducted a nine-week experiment on two plants, $X$ and $Y$, of the same species. She wanted to determine the effect of using a new plant fertilizer. Plant $X$ was given fertilizer regularly, while Plant $Y$ was not.\n\nThe botanist found that the height of Plant $X$, in cm, at time $t$ weeks can be modelled by the function $h_X(t) = \\sin(2t+6)+9t+27$, where $0 \\leq t \\leq 9$.\n\nThe botanist found that the height of Plant $Y$, in cm, at time $t$ weeks can be modelled by the function $h_Y(t) = 8t+32$, where $0 \\leq t \\leq 9$.\n\nUse the botanist's models to find the initial height of",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076122,
+        "content": "Plant $X$ correct to three significant figures.",
+        "markscheme": "Attempt to substitute $t=0$ into $h_X(t)$ <marks>M1</marks>\n$h_X(0) = \\sin(6) + 27$\n$= 26.7205...$\n$= 26.7$ (cm) <marks>A1</marks>\n\n<examTip>Remember to include units (cm) in your final answer</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076123,
+        "content": "Plant $Y$.",
+        "markscheme": "Calculate the initial height of Plant $Y$ at $t = 0$ <marks>A1</marks>\n$h_Y(0) = 8(0) + 32$\n$= 32$ (cm)\n\n<examTip>Remember that the initial height corresponds to t = 0 in the given function</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076124,
+        "content": "Find the values of $t$ when $h_X(t) = h_Y(t)$.",
+        "markscheme": "Attempt to solve $h_X(t) = h_Y(t)$ for $t$ <marks>M1</marks>\n$\\sin(2t+6)+9t+27 = 8t+32$\n$t = 4.00746..., 4.70343..., 5.88332...$\n$t = 4.01, 4.70, 5.88$ (weeks) <marks>A2</marks>\n\n<note>Award A1 for two correct solutions and A2 for all three correct solutions.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076125,
+        "content": "For $0 \\leq t \\leq 9$, find the total amount of time when the rate of growth of Plant $Y$ was greater than the rate of growth of Plant $X$.",
+        "markscheme": "Recognize that $h_X'(t)$ and $h_Y'(t)$ are required <marks>M1</marks>\nAttempt to solve $h_X'(t) = h_Y'(t)$ for $t$ <marks>M1</marks>\n$t = 1.18879...$ and $2.23598...$ OR $4.33038...$ and $5.37758...$ OR $7.47197...$ and $8.51917...$ <marks>A1</marks>\nIdentify intervals where rate of growth of $Y > X$: $1.18879... < t < 2.23598...$ OR $4.33038... < t < 5.37758...$ OR $7.47197... < t < 8.51917...$ <marks>A1</marks>\nAttempt to calculate the total amount of time <marks>M1</marks>\n$3(2.2359...-1.1887...)$\n$=3\\left(\\frac{5\\pi}{3}-3-\\left(\\frac{4\\pi}{3}-3\\right)\\right)$\n$= \\pi$\n$= 3.14$ (weeks) <marks>A1</marks>\n\n<note>Award full marks for $t=\\frac{4\\pi}{3}-3,\\ \\frac{5\\pi}{3}-3,\\ \\frac{7\\pi}{3}-3,\\ \\frac{8\\pi}{3}-3,\\ \\frac{10\\pi}{3}-3,\\ \\frac{11\\pi}{3}-3$.</note>\n<note>Award subsequent marks for correct use of these exact values.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "graphical",
+              "label": "Graphical Calculator Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the rate of growth functions",
+                  "content": "To compare the rates of growth, we first need to find the derivative of the height functions with respect to time $t$.\n\nFor Plant $X$, $h_X(t) = \\sin(2t+6)+9t+27$. Using the chain rule for the sine term and the power rule for the linear term:\n$$h_X'(t) = \\frac{d}{dt}(\\sin(2t+6)) + \\frac{d}{dt}(9t) + \\frac{d}{dt}(27)$$\n$$h_X'(t) = \\cos(2t+6) \\cdot 2 + 9 = 2\\cos(2t+6) + 9$$\n\nFor Plant $Y$, $h_Y(t) = 8t+32$. This is a linear function, so its derivative is constant:\n$$h_Y'(t) = 8$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\sin x \\Rightarrow f'(x)=\\cos x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    },
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Set up the inequality",
+                  "content": "We need to find the total time where the rate of growth of Plant $Y$ is greater than that of Plant $X$. This gives us the inequality:\n$$h_Y'(t) > h_X'(t)$$\n$$8 > 2\\cos(2t+6) + 9$$\n\nTo solve this, we will graph both functions on our calculator and find where the line $y=8$ is above the curve $y=2\\cos(2t+6) + 9$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "In Graph mode, enter f1(x) = 2cos(2x+6) + 9 and f2(x) = 8.\nSet the View Window x-values from 0 to 9."
+                      },
+                      "ti84": {
+                        "instructions": "Press [Y=].\nEnter Y1 = 2*cos(2X+6) + 9\nEnter Y2 = 8\nPress [WINDOW] and set Xmin=0, Xmax=9 to match the domain.\nPress [GRAPH]."
+                      },
+                      "desmos": {
+                        "instructions": "Type y = 2cos(2x+6) + 9 and y = 8.\nSet the x-axis range from 0 to 9."
+                      },
+                      "description": "Graph the two rate functions to visualize the inequality."
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "rate of growth of Plant $Y$ was greater than the rate of growth of Plant $X$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find intersection points",
+                  "content": "Use the intersection function on your calculator to find the exact $t$ values where $h_X'(t) = h_Y'(t)$ within the domain $0 \\le t \\le 9$. These occur when the wave crosses the horizontal line.\n\nThe intersection points occur at:\n1.  $t_1 \\approx 1.18879$\n2.  $t_2 \\approx 2.23598$\n3.  $t_3 \\approx 4.33038$\n4.  $t_4 \\approx 5.37758$\n5.  $t_5 \\approx 7.47197$\n6.  $t_6 \\approx 8.51917$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "Use G-Solve > ISCT (Intersection) to find all points where the graphs cross."
+                      },
+                      "ti84": {
+                        "instructions": "Press [2nd] [TRACE] (CALC) and select 5:intersect.\nMove the cursor near the first intersection and press [ENTER] three times.\nRepeat for all intersection points in the window 0 to 9."
+                      },
+                      "desmos": {
+                        "instructions": "Click on the points where the two lines cross to reveal their coordinates."
+                      },
+                      "description": "Calculate the intersection points numerically."
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Identify valid intervals",
+                  "content": "Looking at the graph, we identify the intervals where the line ($y=8$) is **above** the curve ($y=2\\cos(2t+6) + 9$). This happens between the pairs of intersection points we found.\n\nThe valid time intervals are:\n-   $1.18879 < t < 2.23598$\n-   $4.33038 < t < 5.37758$\n-   $7.47197 < t < 8.51917$\n\nNotice that there are exactly three intervals within the 9-week period."
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate total time",
+                  "content": "To find the total amount of time, we calculate the duration of each interval and sum them up.\n\nDuration 1: $2.23598 - 1.18879 \\approx 1.04719$\nDuration 2: $5.37758 - 4.33038 \\approx 1.04720$\nDuration 3: $8.51917 - 7.47197 \\approx 1.04720$\n\nNotice that the duration of each interval is identical (due to the periodicity of the cosine function). The exact length of each interval is $\\frac{\\pi}{3}$.\n\nTotal Time:\n$$\\text{Total} = 3 \\times (2.23598... - 1.18879...)$$\n$$\\text{Total} \\approx 3 \\times 1.04719...$$\n$$\\text{Total} \\approx 3.14159...$$\n\nThe total time is $\\pi$ weeks, or approximately $3.14$ weeks.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "3 * (2.23598 - 1.18879)",
+                        "instructions": "Sum the differences of the x-coordinates found."
+                      },
+                      "ti84": {
+                        "expression": "(2.23598 - 1.18879) + (5.37758 - 4.33038) + (8.51917 - 7.47197)",
+                        "instructions": "Calculate (2.23598 - 1.18879) + (5.37758 - 4.33038) + (8.51917 - 7.47197)"
+                      },
+                      "desmos": {
+                        "expression": "3 * (2.23598 - 1.18879)",
+                        "instructions": "Calculate the sum of differences."
+                      },
+                      "description": "Sum the interval lengths."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "analytical",
+              "label": "Analytical Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the goal",
+                  "content": "The question asks for the total time when the **rate of growth** of Plant $Y$ is greater than that of Plant $X$. In calculus, the rate of growth is given by the derivative of the height function with respect to time.\n\nWe need to find the values of $t$ in the interval $0 \\leq t \\leq 9$ that satisfy:\n\n$$h_Y'(t) > h_X'(t)$$",
+                  "highlights": [
+                    {
+                      "text": "rate of growth",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "greater than",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate the functions",
+                  "content": "First, we find the derivatives of both height functions using the rules for polynomials and trigonometric functions.\n\nFor Plant $Y$, $h_Y(t) = 8t + 32$:\n$$h_Y'(t) = 8$$\n\nFor Plant $X$, $h_X(t) = \\sin(2t+6)+9t+27$. We use the chain rule for the sine term:\n$$h_X'(t) = \\cos(2t+6) \\cdot 2 + 9$$\n$$h_X'(t) = 2\\cos(2t+6) + 9$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\sin x \\Rightarrow f'(x)=\\cos x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    },
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Set up the inequality",
+                  "content": "We set the rate of Plant $Y$ greater than the rate of Plant $X$:\n\n$$8 > 2\\cos(2t+6) + 9$$\n\nNow, we solve this inequality for $\\cos(2t+6)$:\n\n$$\\begin{aligned} 8 - 9 &> 2\\cos(2t+6) \\\\ -1 &> 2\\cos(2t+6) \\\\ -0.5 &> \\cos(2t+6) \\end{aligned}$$\n\nSo, we are looking for where $$\\cos(2t+6) < -0.5$$."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve the trigonometric inequality",
+                  "content": "Let $\\theta = 2t+6$. We need to solve $\\cos(\\theta) < -0.5$.\n\nOn the unit circle, $\\cos(\\theta) = -0.5$ at the critical angles $\\frac{2\\pi}{3}$ and $\\frac{4\\pi}{3}$. The cosine function is less than $-0.5$ between these values (in the 2nd and 3rd quadrants).\n\nFor a general solution involving integer $k$, the inequality holds for:\n\n$$\\frac{2\\pi}{3} + 2\\pi k < 2t + 6 < \\frac{4\\pi}{3} + 2\\pi k$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "acos(-0.5)",
+                        "instructions": "Type acos(-0.5) and press Enter."
+                      },
+                      "ti84": {
+                        "expression": "acos(-0.5)",
+                        "instructions": "Press [2nd] [COS] (which is cos⁻¹), enter -0.5, then press [ENTER]. Ensure mode is set to RADIANS."
+                      },
+                      "desmos": {
+                        "expression": "arccos(-0.5)",
+                        "instructions": "Type arccos(-0.5) in the input bar."
+                      },
+                      "description": "Calculate the inverse cosine of -0.5 to find the principal value in radians"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Isolate t",
+                  "content": "Now we rearrange the inequality to solve for $t$. First, subtract $6$ from all parts:\n\n$$\\frac{2\\pi}{3} - 6 + 2\\pi k < 2t < \\frac{4\\pi}{3} - 6 + 2\\pi k$$\n\nThen, divide by $2$:\n\n$$\\frac{\\pi}{3} - 3 + \\pi k < t < \\frac{2\\pi}{3} - 3 + \\pi k$$\n\nThis gives us the general form for the time intervals where the condition is met. The length of each interval is:\n\n$$(\\frac{2\\pi}{3} - 3 + \\pi k) - (\\frac{\\pi}{3} - 3 + \\pi k) = \\frac{\\pi}{3}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Identify valid intervals",
+                  "content": "We check which integer values of $k$ produce intervals within the domain $0 \\leq t ≤ 9$.\n\n*   **For $k=1$:**\n    $$t_{\\text{start}} = \\frac{\\pi}{3} - 3 + \\pi = \\frac{4\\pi}{3} - 3 \\approx 1.19$$\n    $$t_{\\text{end}} = \\frac{2\\pi}{3} - 3 + \\pi = \\frac{5\\pi}{3} - 3 \\approx 2.24$$\n    (Valid, as $0 < 1.19 < 2.24 < 9$)\n\n*   **For $k=2$:**\n    $$t_{\\text{start}} = \\frac{\\pi}{3} - 3 + 2\\pi = \\frac{7\\pi}{3} - 3 \\approx 4.33$$\n    $$t_{\\text{end}} = \\frac{2\\pi}{3} - 3 + 2\\pi = \\frac{8\\pi}{3} - 3 \\approx 5.38$$\n    (Valid)\n\n*   **For $k=3$:**\n    $$t_{\\text{start}} = \\frac{\\pi}{3} - 3 + 3\\pi = \\frac{10\\pi}{3} - 3 \\approx 7.47$$\n    $$t_{\\text{end}} = \\frac{2\\pi}{3} - 3 + 3\\pi = \\frac{11\\pi}{3} - 3 \\approx 8.52$$\n    (Valid)\n\nChecking $k=4$ yields $t_{\\text{start}} \\approx 10.6$, which is outside the domain $t \\leq 9$. Checking $k=0$ yields negative values.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(4*pi/3) - 3",
+                        "instructions": "Enter (4*pi/3) - 3 and (5*pi/3) - 3."
+                      },
+                      "ti84": {
+                        "expression": "(4*pi/3) - 3",
+                        "instructions": "Enter (4*pi/3) - 3 and (5*pi/3) - 3 to check values."
+                      },
+                      "desmos": {
+                        "expression": "(4\\pi/3) - 3",
+                        "instructions": "Type (4pi/3) - 3 and (5pi/3) - 3."
+                      },
+                      "description": "Calculate the start and end times for k=1 to verify they are within [0, 9]"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Calculate total time",
+                  "content": "We found 3 valid intervals within the domain. Since each interval has a duration of $\\frac{\\pi}{3}$, we sum them to find the total time:\n\n$$\\text{Total Time} = 3 \\times \\frac{\\pi}{3} = \\pi$$\n\n$$\\text{Total Time} \\approx 3.14 \\text{ weeks}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "pi",
+                        "instructions": "Type pi and press Enter."
+                      },
+                      "ti84": {
+                        "expression": "pi",
+                        "instructions": "Press [2nd] [^] (for pi) then [ENTER]."
+                      },
+                      "desmos": {
+                        "expression": "\\pi",
+                        "instructions": "Type pi."
+                      },
+                      "description": "Verify the final calculation"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:58:57.672Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461044,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "93e001bb-17a3-4a98-a4b3-fcbc6cc3606c",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075144,
+        "content": "Let $g'(x) = \\frac{3x^2}{(x^3 + 1)^5}$.\nGiven that $g(0) = 1$, find $g(x)$.",
+        "markscheme": "- Attempt to integrate using u-substitution <marks>M1</marks>\n  $\\int g'(x) \\, dx = \\int \\frac{3x^2}{(x^3 + 1)^5} \\, dx$\n\n- State substitution $u = x^3 + 1$ such that $dx = \\frac{du}{3x^2}$ <marks>A1</marks>\n  $\\int \\frac{3x^2}{(x^3 + 1)^5} \\, dx = \\int \\frac{3x^2}{u^5} \\frac{du}{3x^2} = \\int u^{-5} \\, du$\n\n- Integrate with respect to $u$ <marks>A1</marks>\n  $-\\frac{1}{4}u^{-4} + c$\n\n- Substitute $g(0) = 1$ into the integrated function (must include $c$) <marks>M1</marks>\n  $1 = -\\frac{1}{4(0^3 + 1)^4} + c \\Rightarrow -\\frac{1}{4} + c = 1$\n\n- Calculate $c$ <marks>A1</marks>\n  $c = \\frac{5}{4}$\n\n- State the function $g(x)$ <marks>A1</marks>\n  $g(x) = -\\frac{1}{4}(x^3 + 1)^{-4} + \\frac{5}{4}$ OR $g(x) = \\frac{-1}{4(x^3 + 1)^4} + \\frac{5}{4}$ OR $g(x) = \\frac{5(x^3 + 1)^4 - 1}{4(x^3 + 1)^4}$\n\n6 marks total\n\n<note>Award M0 if candidates substitute into $g'$ or $g''$.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460206,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a5c5aa48-a147-454d-943e-1c622ed84d4f",
+    "specification": "Let $f(x) = \\cos x$, $g(x) = x^k$, where $k \\in \\mathbb{Z}^+$ and $h(x) = f^{(19)}(x) \\times g^{(19)}(x)$.",
+    "questionType": "LA",
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074107,
+        "content": "(i) Find the first three derivatives of $g(x)$.\n\n(ii) Given that $g^{(19)}(x) = \\frac{k!}{(k - p)!}(x^{k - 19})$, find $p$.",
+        "markscheme": "- Use power rule to find derivatives:\n- $g'(x) = kx^{k-1}$ <marks>A1</marks>\n- $g''(x) = k(k-1)x^{k-2}$ <marks>A1</marks>\n- $g'''(x) = k(k-1)(k-2)x^{k-3}$ <marks>A1</marks>\n- Given that $g^{(19)}(x) = \\frac{k!}{(k-p)!}(x^{k-19})$, we need to find $p$.\n- Comparing with the general form of the derivatives, $g'(x) = \\frac{k!}{(k-1)!}x^{k-1}$, $g''(x) = \\frac{k!}{(k-2)!}x^{k-2}$, and so on. <marks>A1</marks>\n- Therefore $p=19$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074108,
+        "content": "(i) Find the first four derivatives of $f(x)$.\n\n(ii) Find $f^{(19)}(x)$.",
+        "markscheme": "- $f'(x) = -\\sin x$ <marks>A1</marks>\n- $f''(x) = -\\cos x$\n- $f'''(x) = \\sin x$\n- $f^{(4)}(x) = \\cos x = f(x)$ <marks>A1</marks>\n- $f^{(4)}(x)=f(x) \\implies f^{(16)}(x)=f(x) \\implies f^{(19)}(x) = f'''(x)=\\sin(x)$ <marks>A2</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074109,
+        "content": "(i) Find $h'(x)$.\n\n(ii) For $k=21$ show that $h'(\\pi) = \\frac{-21!}{2}\\pi^2$.",
+        "markscheme": "- Valid approach using product rule <marks>M1</marks>\n  e.g., $h'(x) = f^{(20)}(x)g^{(19)}(x) + f^{(19)}(x)g^{(20)}(x)$\n- Correct 20th derivatives (must be seen in product rule) <marks>A1</marks>\n  e.g., $g^{(20)}(x) = \\frac{k!}{(k - 20)!}x^{(k-20)}$\n  $f^{(20)}(x) = \\cos x$\n- $h'(x) = \\cos x\\frac{k!}{(k - 19)!}x^{(k-19)} + \\sin x\\frac{k!}{(k - 20)!}x^{(k-20)}$ <marks>A1</marks>\n\n(ii)\n- Substituting $x = \\pi$ into $h'(x)$ <marks>A1</marks>\n  e.g., $f^{(20)}(\\pi)g^{(19)}(\\pi) + f^{(19)}(\\pi)g^{(20)}(\\pi)$, $\\cos \\pi \\frac{21!}{2!}\\pi^2 + \\sin \\pi \\frac{21!}{1!}\\pi$\n- Evidence of one correct value for $\\sin \\pi$ or $\\cos \\pi$ (seen anywhere) <marks>A1</marks>\n  e.g., $\\sin \\pi = 0$, $\\cos \\pi = -1$\n- Evidence of correct values substituted into $h'(\\pi)$ <marks>A1</marks>\n  e.g., $(-1)\\frac{21!}{2}\\pi^2 + 0$\n- $\\frac{-21!}{2}\\pi^2$ <marks>AG</marks>\n\n6 marks total\n\n<note>No marks for answer only.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459458,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a9c17d80-cebf-4907-9424-22f792d267fb",
+    "specification": "Consider the function $h(x) = e^x \\ln(x)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073746,
+        "content": "Determine the equation of the tangent to the graph of $h(x)$ at the point where $x = 1$ in the form $y=mx+c$.",
+        "markscheme": "- Differentiate $h(x)$ to find $h'(x)$ <marks>M1</marks>\n$$\nh'(x) = e^x \\ln(x) + \\frac{e^x}{x}\n$$\n\n- Substitute $x = 1$ into $h'(x)$ to find the gradient of the tangent <marks>M1</marks>\n$$\nh'(1) = e^1 \\ln(1) + \\frac{e^1}{1} = e\n$$\n\n- Substitute $x = 1$ into $h(x)$ to find the $y$-coordinate of the point of tangency <marks>M1</marks>\n$$\nh(1) = e^1 \\ln(1) = 0\n$$\n\n- Obtain the intermediate equation of the tangent <marks>A1</marks>\n$$\ny - 0 = e(x - 1)\n$$\n\n- State the equation of the tangent <marks>A1</marks>\n$$\ny = ex - e\n$$\n\n<commonMistake>Forgetting to substitute $x = 1$ into $h(x)$ to find the $y$-coordinate of the point of tangency.</commonMistake>\n\n<examTip>Remember to use the point-gradient form of a line to find the equation of the tangent.</examTip>\n\n<totalMarks>5</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "analytical-calculus",
+              "label": "Analytical Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the strategy",
+                  "content": "To find the equation of the tangent line in the form $y = mx + c$, we need two pieces of information:\n1. The **gradient** (slope) of the tangent, which is the value of the derivative $h'(x)$ at $x=1$.\n2. The **point of tangency** $(x_1, y_1)$, which we find by evaluating $h(x)$ at $x=1$.\n\nThis uses concepts from **Topic 5: Calculus**, specifically finding derivatives and equations of tangents.",
+                  "highlights": [
+                    {
+                      "text": "equation of the tangent",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "x = 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply the product rule",
+                  "content": "The function $h(x) = e^x \n\\ln(x)$ is the product of two functions, $u = e^x$ and $v = \\ln(x)$. We must use the **product rule**: $$(uv)' = u'v + uv'$$\n\nUsing the derivatives from the **Calculus** section of the data booklet:\n- For $f(x)=e^{x}$, the derivative is $f'(x)=e^{x}$.\n- For $f(x)=\\ln x$, the derivative is $f'(x)=\\frac{1}{x}$.\n\nApplying these:\n$$h'(x) = e^x \\ln(x) + e^x \\left(\\frac{1}{x}\\right)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$h(x) = e^x \\ln(x)$$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "$$$f(x)=e^{x} \\Rightarrow f'(x)=e^{x}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    },
+                    {
+                      "text": "$$$f(x)=\\ln x \\Rightarrow f'(x)=\\frac{1}{x}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the gradient",
+                  "content": "Substitute $x=1$ into the derivative $h'(x)$ to find the gradient $m$. Recall that $\\ln(1) = 0$.\n\n$$\\begin{aligned} h'(1) &= e^1 \\ln(1) + \\frac{e^1}{1} \\\\ &= e(0) + e \\\\ &= e \\end{aligned}$$\n\nSo, the gradient of the tangent is **$m = e$**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "d/dx(e^x * ln(x)) | x=1",
+                        "instructions": "In Run-Matrix, Optn > Calc > d/dx. Enter function and x-value."
+                      },
+                      "ti84": {
+                        "expression": "nDeriv(e^(X)*ln(X), X, 1)",
+                        "instructions": "Press MATH > 8 (nDeriv). Enter the function, variable, and value."
+                      },
+                      "desmos": {
+                        "expression": "f(x)=e^x * ln(x) -> f'(1)",
+                        "instructions": "Define f(x) and type f'(1)"
+                      },
+                      "description": "Calculate the value of the derivative at x=1"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Find the point of tangency",
+                  "content": "Now, substitute $x=1$ into the original function $h(x)$ to find the corresponding $y$-coordinate.\n\n$$\\begin{aligned} h(1) &= e^1 \\ln(1) \\\\ &= e(0) \\\\ &= 0 \\end{aligned}$$\n\nThe point of tangency is **$(1, 0)$**."
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Determine the line equation",
+                  "content": "Use the point-gradient form of a linear equation, $y - y_1 = m(x - x_1)$, with $m = e$ and point $(1, 0)$.\n\n$$\\begin{aligned} y - 0 &= e(x - 1) \\\\ y &= ex - e \\end{aligned}$$\n\nThis is in the required form $y = mx + c$."
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final answer",
+                  "content": "The equation of the tangent is:\n\n$$y = ex - e$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:54:49.549Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459257,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ba438078-841b-4060-be60-9fc0471f8b72",
+    "specification": "This question explores optimization and points of inflexion for the function $f(x) = x^3 - 6x^2 + 9x + 1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074020,
+        "content": "Find the first derivative $f'(x)$ of the function $f(x) = x^3 - 6x^2 + 9x + 1$.",
+        "markscheme": "- Find the first derivative: $f'(x) = 3x^2 - 12x + 9$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "power-rule",
+              "label": "Power Rule Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the method",
+                  "content": "To find the derivative $f'(x)$, we need to differentiate each term of the polynomial $f(x) = x^3 - 6x^2 + 9x + 1$ separately using the power rule."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Recall the Power Rule",
+                  "content": "According to the **Calculus** section of the data booklet, the derivative of a power function is given by:\n\n$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Differentiate the first term",
+                  "content": "For the first term $x^3$, apply the rule with $n=3$:\n\n$$\\frac{d}{dx}(x^3) = 3x^{3-1} = 3x^2$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Differentiate the remaining terms",
+                  "content": "For the other terms, multiply the coefficient by the power and reduce the power by 1:\n\n*   **$-6x^2$**: Multiply $-6$ by $2$ to get $-12$, then reduce the power to $x^1$. Result: $-12x$.\n*   **$9x$**: The derivative of $x$ is $1$. Result: $9(1) = 9$.\n*   **$1$**: The derivative of any constant is $0$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-6 * 2",
+                        "instructions": "Calculate -6 * 2"
+                      },
+                      "ti84": {
+                        "expression": "-6 * 2",
+                        "instructions": "Calculate -6 * 2"
+                      },
+                      "desmos": {
+                        "expression": "-6 * 2",
+                        "instructions": "Type -6 * 2"
+                      },
+                      "description": "Calculate coefficient for the second term"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "Combining all the differentiated terms gives the final derivative:\n\n$$f'(x) = 3x^2 - 12x + 9$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:02:33.735Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1074021,
+        "content": "Determine the critical points of the function by solving $f'(x) = 0$.",
+        "markscheme": "- Set the first derivative equal to zero: $3x^2 - 12x + 9 = 0$ <marks>M1</marks>\n\n- Divide by 3:\n  $x^2 - 4x + 3 = 0$\n\n- Factorize the quadratic equation:\n  $(x - 3)(x - 1) = 0$\n\n- State the critical points: $x = 3$ and $x = 1$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074022,
+        "content": "Find the second derivative $f''(x)$ of the function $f(x) = x^3 - 6x^2 + 9x + 1$.",
+        "markscheme": "- Find the second derivative: $f''(x) = 6x - 12$ <marks>A1</marks>\n\n1 mark total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074023,
+        "content": "Determine whether the critical points are local maxima or local minima.",
+        "markscheme": "- Calculate the second derivative: $f''(x) = 6x - 12$\n\n- Substitute $x = 3$ into $f''(x)$:\n  $f''(3) = 6(3) - 12 = 18 - 12 = 6$ (positive)\n  Conclude local minimum at $x = 3$ <marks>A1</marks>\n\n- Substitute $x = 1$ into $f''(x)$:\n  $f''(1) = 6(1) - 12 = 6 - 12 = -6$ (negative)\n  Conclude local maximum at $x = 1$ <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074024,
+        "content": "Determine the **coordinates** of the local maximum and local minimum points.",
+        "markscheme": "- Substitute $x = 3$ into $f(x)$:\n  $f(3) = 3^3 - 6(3)^2 + 9(3) + 1 = 27 - 54 + 27 + 1 = 1$\n  The local minimum point is $(3, 1)$\n\n- Substitute $x = 1$ into $f(x)$:\n  $f(1) = 1^3 - 6(1)^2 + 9(1) + 1 = 1 - 6 + 9 + 1 = 5$\n  The local maximum point is $(1, 5)$\n\n- State the coordinates: $(3, 1)$ and $(1, 5)$ <marks>A1</marks>\n\n1 mark total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459413,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c10681e6-e865-4e19-9604-20539d00832d",
+    "specification": "The Pythagorean identity is known as $\\sin^2(x)+\\cos^2(x)=1$",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078812,
+        "content": "Show that the double angle identities for cosine are consistent with the Pythagorean identity.",
+        "markscheme": "- Express $\\cos^2(x)$ and $\\sin^2(x)$ using the double angle identities: $\\cos^2(x)=\\frac{1+\\cos(2x)}{2}$ and $\\sin^2(x)=\\frac{1-\\cos(2x)}{2}$ <marks>A1</marks>\n- Substitute these expressions into the sum: $\\sin^2(x)+\\cos^2(x)=\\frac{1-\\cos(2x)}{2}+\\frac{1+\\cos(2x)}{2}$ <marks>A1</marks>\n- Simplify the expression to verify the identity: $\\frac{1-\\cos(2x)+1+\\cos(2x)}{2}=\\frac{2}{2}=1$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078813,
+        "content": "Hence show that the derivative of any constant $c$ is 0 using the double angle identities.",
+        "markscheme": "- Express the constant as $c=c(\\sin^2(x)+\\cos^2(x))$ and substitute the forms from Part 1: $c = c\\left(\\frac{1-\\cos(2x)}{2} + \\frac{1+\\cos(2x)}{2}\\right)$ <marks>M1</marks>\n- Differentiate with respect to $x$: $\\frac{dc}{dx} = c\\left(\\sin(2x) - \\sin(2x)\\right)$ <marks>A1</marks>\n- Conclude the result: $\\frac{dc}{dx} = 0$\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463031,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c831950c-d318-48d2-aaad-59893654eefe",
+    "specification": "Consider the function \n$$f(x) = \\frac{2x^3 - 3x^2 + 4x - 5}{x^2 - 1}$$",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087705,
+        "content": "Find the x-intercepts of the function $f(x)$.",
+        "markscheme": "- Set $f(x)=0$ <marks>M1</marks>\n\n- Find x-intercepts using technology: $x \\approx 1.37$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to check that these values make the original function zero, not just the numerator</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087706,
+        "content": "Determine the vertical asymptotes of the function $f(x)$.",
+        "markscheme": "- Set denominator equal to zero: $x^2 - 1 = 0 \\implies x = -1$ or $x = 1$ <marks>M1 A1</marks>\n\n- Since the numerator is not $0$ for either value, the asymptotes are at $x=1$ and $x=-1$ <marks>R1</marks>\n\n3 marks total\n\n<examTip>Remember to check if any x-values found actually give vertical asymptotes by examining behavior near these points</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087707,
+        "content": "Find the derivative of $f(x)$.",
+        "markscheme": "- Attempt to use the quotient rule <marks>M1</marks>\n\n- Correct substitution:\n$$f'(x) = \\frac{(6x^2-6x+4)(x^2-1) - (2x^3-3x^2+4x-5)(2x)}{(x^2-1)^2}$$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087708,
+        "content": "Find the x-coordinates of the stationary points of the function $f(x)$.",
+        "markscheme": "- Set $f'(x) = 0$ <marks>M1</marks>\n\n- Find critical points using technology: $x \\approx 0.308$ <marks>A1</marks>\n\n- $x \\approx -2.84$ <marks>A1</marks>\n\n3 marks total\n\n<examTip>Remember to check that these points are in the domain of the original function ($x \\neq \\pm 1$)</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469671,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c84e678d-6fb2-477b-b3fb-9551d74f08bd",
+    "specification": "A function $h$ is given by $h(x) = (2x + 2)(5 - x^2)$.\n\nThe graph of the function $j(x) = 5^x + 6x - 6$ intersects the graph of $h$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087318,
+        "content": "Expand the expression for $h(x)$.",
+        "markscheme": "- Attempt to expand the brackets: $h(x) = 10x - 2x^3 + 10 - 2x^2$\n\n- **Expand** the expression: $h(x) = -2x^3 - 2x^2 + 10x + 10$ <marks>A1</marks>\n\n<note>The expansion may be seen in Part 2.</note>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_expansion",
+              "label": "Algebraic Expansion",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the expression",
+                  "content": "We need to expand the function $h(x)$ by multiplying the two binomials together.\n\n$$h(x) = (2x + 2)(5 - x^2)$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "h(x) = (2x + 2)(5 - x^2)",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply distributive property",
+                  "content": "Using the distributive property (often called the FOIL method), multiply each term in the first bracket by each term in the second bracket:\n\n$$h(x) = (2x)(5) + (2x)(-x^2) + (2)(5) + (2)(-x^2)$$",
+                  "calculator": [],
+                  "highlights": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify terms",
+                  "content": "Perform the multiplication for each pair of terms:\n\n$$h(x) = 10x - 2x^3 + 10 - 2x^2$$",
+                  "calculator": [],
+                  "highlights": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Rearrange into standard form",
+                  "content": "Finally, rearrange the terms in descending order of powers of $x$ to match the standard polynomial form required for the final answer:\n\n$$h(x) = -2x^3 - 2x^2 + 10x + 10$$",
+                  "calculator": [],
+                  "highlights": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:00:39.903Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1087319,
+        "content": "Find $h'(x)$.",
+        "markscheme": "- **Differentiate** the $x^3$ term: $-6x^2$ <marks>A1</marks>\n\n- **Differentiate** the $x^2$ term: $-4x$ <marks>A1</marks>\n\n- **Differentiate** the $x$ term: $10$ <marks>A1</marks>\n\n<note>Follow through from Part 1. Award (A1) for each correct term.</note>\n\n<note>Award at most (A1)(A1)(A0) if extra terms are seen.</note>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087320,
+        "content": "Write down the coordinates of the point of intersection.",
+        "markscheme": "- **State** the $x$-coordinate: $x = 1.49$ <marks>A1</marks>\n\n- **State** the $y$-coordinate: $y = 13.9$ <marks>A1</marks>\n\n<note>Accept coordinates written as $(1.49, 13.9)$.</note>\n\n<note>Accept 4 s.f. values: $x=1.487, y=13.87$.</note>\n\n<examTip>Use a graphing calculator to find the intersection point if allowed in the exam</examTip>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469458,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d8286805-f18d-42b1-b8a7-8b504060dea0",
+    "specification": "Consider the function $g(x) = \\sin(x) - \\frac{1}{2}x$ on the interval $[0, 2\\pi]$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070871,
+        "content": "Find the derivative of the function $g(x)$.",
+        "markscheme": "- Attempt to differentiate terms of $g(x)$ <marks>M1</marks>\n\n- State the derivative: $g'(x) = \\cos(x) - \\frac{1}{2}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "direct-differentiation",
+              "label": "Direct Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the terms",
+                  "content": "To find the derivative of $g(x)$, we can differentiate each term separately using the Sum/Difference Rule. The function has two terms:\n\n$$g(x) = \\underbrace{\\sin(x)}_{\\text{Term 1}} - \\underbrace{\\frac{1}{2}x}_{\\text{Term 2}}$$ \n\nWe will find the derivative of each term and then combine them.",
+                  "highlights": [
+                    {
+                      "text": "g(x) = \\sin(x) - \\frac{1}{2}x",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate the sine term",
+                  "content": "First, let's differentiate the trigonometric term $\\sin(x)$. Looking at the **Calculus** section of the data booklet, we find the standard derivative for sine:\n\n$$f(x)=\\sin x \\Rightarrow f'(x)=\\cos x$$\n\nTherefore, the derivative of the first term is $\\cos(x)$.",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\sin x \\Rightarrow f'(x)=\\cos x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Differentiate the linear term",
+                  "content": "Next, we differentiate the linear term $-\\frac{1}{2}x$. This is a term of the form $kx$, where the power of $x$ is 1. We can use the power rule from the data booklet where $n=1$:\n\n$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$\n\nApplying this:\n$$\\frac{d}{dx}\\left(-\\frac{1}{2}x^1\\right) = -\\frac{1}{2}(1)x^{1-1} = -\\frac{1}{2}x^0 = -\\frac{1}{2}$$\n\nAlternatively, simply recall that the derivative of a linear term $mx$ is just the coefficient $m$.",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Combine the results",
+                  "content": "Now we combine the derivatives of the two terms to state the final answer. \n\n$$g'(x) = \\cos(x) - \\frac{1}{2}$$\n\nThis step corresponds to the **A1** mark for stating the correct derivative.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:00:30.252Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1070872,
+        "content": "Determine the critical points of the function $g(x)$ within the interval $[0, 2\\pi]$.",
+        "markscheme": "- Set $g'(x) = 0$ <marks>M1</marks>\n\n- Solve $\\cos(x) = \\frac{1}{2}$ <marks>M1</marks>\n\n- State critical points: $x = \\frac{\\pi}{3}$ and $x = \\frac{5\\pi}{3}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Both values are required for the final mark.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070873,
+        "content": "Determine the intervals on which the function $g(x)$ is increasing within the interval $[0, 2\\pi]$.",
+        "markscheme": "- Recognize function is increasing where $g'(x) > 0$ <marks>M1</marks>\n\n- State correct intervals: $[0, \\frac{\\pi}{3}) \\cup (\\frac{5\\pi}{3}, 2\\pi]$ <marks>A1</marks>\n\n2 marks total\n\n<note>Accept open intervals $(0, \\frac{\\pi}{3}) \\cup (\\frac{5\\pi}{3}, 2\\pi)$. Award A1 for correct unions of intervals.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070874,
+        "content": "Determine the intervals on which the function $g(x)$ is decreasing within the interval $[0, 2\\pi]$.",
+        "markscheme": "- Recognize function is decreasing where $g'(x) < 0$ <marks>M1</marks>\n\n- State correct interval: $(\\frac{\\pi}{3}, \\frac{5\\pi}{3})$ <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457823,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "de3954f5-6577-4906-b463-ade85b0ab7d4",
+    "specification": "A research vessel deploys a small sensor that begins to rise vertically from the seafloor at time $t=0$.  \nIts vertical velocity (in $\\text{m s}^{-1}$) is modelled by  \n$$ v(t) = A t \\mathrm{e}^{-k t}, \\quad A > 0, \\ k > 0, $$\nwhere $A$ and $k$ are constants.\n\nAt $t=0$ the sensor is at the seafloor.",
+    "questionType": "LA",
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074136,
+        "content": "Express the height $s(t)$ of the sensor above the seafloor as a function of $t$.",
+        "markscheme": "- Integrate velocity function: $s(t) = \\displaystyle\\int_0^t A u \\mathrm{e}^{-k u} \\, \\mathrm{d}u$ <marks>M1</marks>\n- Use integration by parts:\n  $$ s(t) = A \\left[ -\\frac{u}{k}\\mathrm{e}^{-k u} - \\frac{1}{k^2}\\mathrm{e}^{-k u} \\right]_0^t = \\frac{A}{k^2} \\left( 1 - \\mathrm{e}^{-k t}(1 + k t) \\right) $$ <marks>M1A1A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074137,
+        "content": "Determine the time $t_1$ when the velocity reaches its maximum, in terms of $k$.",
+        "markscheme": "- Differentiate $v(t)$: $v'(t) = A(\\mathrm{e}^{-k t} - k t \\mathrm{e}^{-k t}) = A \\mathrm{e}^{-k t}(1 - k t)$ <marks>M1</marks>\n- Set derivative to zero: $v'(t) = 0 \\Rightarrow 1 - k t = 0 \\Rightarrow t_1 = \\dfrac{1}{k}$ <marks>A1A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074138,
+        "content": "Find the corresponding maximum velocity $v_{\\max}$.",
+        "markscheme": "- Substitute $t_1$ into $v(t)$: $v_{\\max} = A t_1 \\mathrm{e}^{-k t_1} = A \\dfrac{1}{k} \\mathrm{e}^{-1} = \\dfrac{A}{k \\mathrm{e}}$ <marks>M1A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074139,
+        "content": "Using your expression for $s(t)$, find the limiting height of the sensor as $t \\to \\infty$, giving your answer in exact form.",
+        "markscheme": "- Consider limit as $t \\to \\infty$: As $t \\to \\infty$, $\\mathrm{e}^{-k t} \\to 0 \\Rightarrow s_{\\max} = \\dfrac{A}{k^2}$ <marks>M1A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "limit_evaluation",
+              "label": "Evaluating Limits at Infinity",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "State the displacement function",
+                  "content": "From the integration in the previous part (finding the area under the velocity-time graph), the displacement function $s(t)$ is:\n\n$$s(t) = \\frac{A}{k^2} - \\frac{A}{k}t \\mathrm{e}^{-kt} - \\frac{A}{k^2}\\mathrm{e}^{-kt}$$\n\nOr in factored form:\n\n$$s(t) = \\frac{A}{k^2} \\left( 1 - kt\\mathrm{e}^{-kt} - \\mathrm{e}^{-kt} \\right)$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Using your expression for $s(t)$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Set up the limit",
+                  "content": "To find the limiting height as time goes to infinity, we apply the limit $t \\to \\infty$ to the function:\n\n$$\\lim_{t \\to \\infty} s(t) = \\lim_{t \\to \\infty} \\left( \\frac{A}{k^2} - \\frac{A}{k} \\frac{t}{\\mathrm{e}^{kt}} - \\frac{A}{k^2} \\frac{1}{\\mathrm{e}^{kt}} \\right)$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "limiting height",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "as $t \\to \\infty$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Evaluate the decay terms",
+                  "content": "We analyze the behavior of the terms as $t$ becomes very large:\n\n1.  **Exponential decay:** The term $\\frac{1}{\\mathrm{e}^{kt}}$ approaches $0$ because the denominator grows infinitely large.\n2.  **Linear vs. Exponential:** For the term $\\frac{t}{\\mathrm{e}^{kt}}$, the exponential denominator $\\mathrm{e}^{kt}$ grows much faster than the linear numerator $t$. This means the exponential decay dominates, driving the term to zero:\n\n$$ \\lim_{t \\to \\infty} \\frac{t}{\\mathrm{e}^{kt}} = 0 $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine the final height",
+                  "content": "With both time-dependent terms approaching zero, only the constant term remains:\n\n$$ \\lim_{t \\to \\infty} s(t) = \\frac{A}{k^2} - 0 - 0 $$\n\n$$ \\text{Limiting height} = \\frac{A}{k^2} $$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:03:19.337Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1074140,
+        "content": "For $A=6$ and $k=0.5$, determine numerically the proportion of the limiting height reached when $t=t_1$.  \nGive your answer correct to three significant figures.",
+        "markscheme": "- Calculate limiting height: For $A=6, \\ k=0.5$: $s_{\\max} = \\dfrac{6}{(0.5)^2} = 24$ <marks>M1</marks>\n- Calculate height at $t_1$: $s(t_1) = \\dfrac{6}{0.25}\\left(1 - \\mathrm{e}^{-1}(1+1)\\right) = 24(1 - 2\\mathrm{e}^{-1})$ <marks>M1</marks>\n- Calculate proportion: $\\dfrac{s(t_1)}{s_{\\max}} = 1 - 2\\mathrm{e}^{-1} \\approx 0.264$ <marks>A1</marks>\n\n3 marks total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459478,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e42e0782-f1fe-4855-a8be-f5323686a398",
+    "specification": "\nConsider the function $g(x) = 2\\sin^2x + 7\\sin 2x + \\tan x - 9,\\quad 0 \\leqslant x < \\frac{\\pi}{2}$.\n\nLet $v = \\tan x$.\n",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 37631,
+        "content": "\nDetermine an expression for $g'(x)$ in terms of $x$.\n",
+        "markscheme": "- $g'(x) = 4\\sin x\\cos x + 14\\cos 2x + \\sec^2x$ <marks>M1A1</marks>\n\n<marks>2 marks total</marks>\n\n<note>Accept equivalent forms of the answer</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37636,
+        "content": "\nFind the $x$-coordinate(s) of the point(s) of inflexion of the graph of $y = g(x)$, labelling these clearly on the graph of $y = g'(x)$.\n",
+        "markscheme": "- $x = 0.0736$ <marks>A1</marks>\n\n- $x = 1.13$ <marks>A1</marks>\n\n<marks>2 marks total</marks>\n\n<note>Points of inflection occur where g''(x) = 0, which corresponds to the x-coordinates where g'(x) has local extrema.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37633,
+        "content": "Express $\\sin 2x$ in terms of $v$.",
+        "markscheme": "- $\\cos x = \\frac{1}{\\sqrt{1 + v^2}}$ <marks>A1</marks>\n\n- Attempt to use $\\sin 2x = 2\\sin x\\cos x$ <marks>M1</marks>\n\n  $\\sin 2x = 2\\frac{v}{\\sqrt{1 + v^2}} \\cdot \\frac{1}{\\sqrt{1 + v^2}}$\n\n- $\\sin 2x = \\frac{2v}{1 + v^2}$ <marks>A1</marks>\n\n<marks>3 marks total</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37635,
+        "content": "\nSolve the equation $g(x) = 0$, giving your answers in the form $\\arctan k$ where $k \\in \\mathbb{Z}$.\n\n",
+        "markscheme": "- Substituting $v = \\tan x$ and using trigonometric identities:\n  $2\\sin^2x + 7\\sin 2x + v - 9 = 0$\n  $2(\\frac{v^2}{1+v^2}) + 7(\\frac{2v}{1+v^2}) + v - 9 = 0$ <marks>M1</marks>\n\n- Simplifying and solving the equation:\n  $2v^2 + 14v + v(1+v^2) - 9(1+v^2) = 0$\n  $v^3 + 3v^2 + 14v - 9 = 0$\n  $(v-1)(v+3)(v+3) = 0$\n\n- Solutions:\n  $v = 1$ or $v = -3$ (discard as $\\tan x$ is positive in the given domain)\n\n- Final answers in the required form:\n  $x = \\arctan(1)$ <marks>A1</marks>\n  $x = \\arctan(3)$ <marks>A1</marks>\n\n<note>Only accept answers given in the required form.</note>\n\n<marks>3 marks total</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37632,
+        "content": "Express $\\sin x$ in terms of $v$.",
+        "markscheme": "- Attempt to write $\\sin x$ in terms of $v$ only <marks>M1</marks>\n\n- $\\sin x = \\frac{v}{\\sqrt{1 + v^2}}$ <marks>A1</marks>\n\n<marks>2 marks total</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37634,
+        "content": "Hence show that $g(x) = 0$ can be expressed as $v^3 - 7v^2 + 15v - 9 = 0$.",
+        "markscheme": "- $2\\sin^2x + 7\\sin 2x + \\tan x - 9 = 0$\n\n- $\\frac{2v^2}{1 + v^2} + \\frac{14v}{1 + v^2} + v - 9 = 0$ <marks>M1</marks>\n\n- $\\frac{2v^2 + 14v + v(1 + v^2) - 9(1 + v^2)}{1 + v^2} = 0$ (or equivalent) <marks>A1</marks>\n\n- $v^3 - 7v^2 + 15v - 9 = 0$ \n\n<marks>2 marks total</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1316454,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e93623fd-e1d6-4289-9547-eccba036c325",
+    "specification": "Consider the polynomial $p(x) = 2x^4 - 3x^3 + ax^2 + bx + c$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071329,
+        "content": "Given that $(x - 1)$ is a factor of $p(x)$, find the value of $c$.",
+        "markscheme": "- Since $(x - 1)$ is a factor of $p(x)$, we have $p(1) = 0$. <marks>A1</marks>\n\n- Substitute $x = 1$ into $p(x)$:\n\n  $$p(1) = 2(1)^4 - 3(1)^3 + a(1)^2 + b(1) + c = 0$$ <marks>M1</marks>\n\n- Simplify the equation:\n\n  $$2 - 3 + a + b + c = 0$$\n\n  $$-1 + a + b + c = 0$$\n\n- Therefore, $c = 1 - a - b$ <marks>A1</marks>\n\n<marks>3 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071330,
+        "content": "Given that $p(x)$ has a double root at $x = 2$, find the values of $a$ and $b$.",
+        "markscheme": "- Since $p(x)$ has a double root at $x = 2$, both $p(2) = 0$ and $p'(2) = 0$. <marks>M1</marks>\n\n- Find $p(2)$:\n  \n\t$$p(2) = 2(2)^4 - 3(2)^3 + a(2)^2 + b(2) + c = 0$$\n  \n\t$$32 - 24 + 4a + 2b + c = 0$$\n  \n\t$$8 + 4a + 2b + c = 0$$\n\n- Find $p'(x)$:\n  \n\t$$p'(x) = 8x^3 - 9x^2 + 2ax + b$$\n  \n\t$$p'(2) = 8(2)^3 - 9(2)^2 + 2a(2) + b = 0$$\n  \n\t\n$$64 - 36 + 4a + b = 0$$\n\n$$28 + 4a + b = 0$$ <marks>M1</marks>\n\n- Solve the system of equations:\n\n$$8 + 4a + 2b + c = 0$$\n\n$$28 + 4a + b = 0$$\n\n- Eliminate $c$ and solve for $a$ and $b$:\n  $$a = -19$$\n  $$b = 48$$ <marks>A2</marks>\n\n<marks>4 marks total</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071331,
+        "content": "Using the values of $a$ and $b$ from part 2, find the value of $c$.",
+        "markscheme": "- Using $c = 1 - a - b$: <marks>A1</marks>\n\n- $$c = 1 - (-19) - 48$$\n\n- $$c = 1 + 19 - 48$$\n\n- $$c = 20 - 48$$\n\n- $$c = -28$$\n\n- Therefore, $c = -28$\n\n<marks>1 mark total</marks>\n\n<note>Award full mark for correct final answer with clear working shown</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071332,
+        "content": "Factorize $p(x)$ completely.",
+        "markscheme": "- Using the values of $a$, $b$, and $c$ from previous parts, we have:\n  $p(x) = 2x^4 - 3x^3 - 19x^2 + 48x - 28$ <marks>A1</marks>\n\n- Since $p(x)$ has a double root at $x = 2$, we can write $p(x)$ as:\n  $p(x) = (x - 2)^2 (2x^2 + kx + m)$ <marks>A1</marks>\n\n- Expanding and comparing coefficients:\n  $(x - 2)^2 (2x^2 + kx + m) = 2x^4 + (k - 8)x^3 + (m - 4k + 8)x^2 + (-4m + 4k)x + 4m$\n\n- Solving for $k$ and $m$:\n  $$\n  \\begin{aligned}\n  k - 8 &= -3 \\implies k = 5 \\\\\n  m - 4(5) + 8 &= -19 \\implies m = -7\n  \\end{aligned}\n  $$\n\n- Factorizing the quadratic $2x^2 + 5x - 7$:\n  Since $(x-1)$ is a factor (from Part 1), $2x^2 + 5x - 7 = (2x+7)(x-1)$\n\n- Complete factorization:\n  $p(x) = (x - 2)^2 (x - 1) (2x + 7)$ <marks>A2</marks>\n\n<marks>4 marks total</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457996,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ecda7ed3-cbca-4ffd-ad4f-f871f5c0a032",
+    "specification": "Consider the function $f(x) = \\sin(2x)\\cos(2x)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074075,
+        "content": "Find the derivative $f'(x)$ in terms of $a\\cos(bx)$.",
+        "markscheme": "- **Attempt** to use product rule: $\\frac{d}{dx}[u \\cdot v] = u \\frac{dv}{dx} + v \\frac{du}{dx}$ <marks>M1</marks>\n\n- **State** derivative of first term: $\\frac{d}{dx}[\\sin(2x)]\\cos(2x) = 2\\cos(2x)\\cos(2x)$ <marks>A1</marks>\n\n- **State** derivative of second term: $\\sin(2x)\\frac{d}{dx}[\\cos(2x)] = \\sin(2x)(-2\\sin(2x))$ <marks>A1</marks>\n\n- **Simplify** expression using double angle identity: <marks>A1</marks>\n$$\n\\begin{aligned}\nf'(x) &= 2\\cos^2(2x) - 2\\sin^2(2x) \\\\\n&= 2(\\cos^2(2x) - \\sin^2(2x)) \\\\\n&= 2\\cos(4x)\n\\end{aligned}\n$$\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074076,
+        "content": "Solve $f'(x) = 0$ for $x \\in \\left[0, \\frac{\\pi}{2}\\right]$.",
+        "markscheme": "- **Set** derivative equal to zero: $2\\cos(4x)=0 \\Rightarrow \\cos(4x)=0$ <marks>M1</marks>\n\n- Identify general solution: $4x = \\frac{\\pi}{2} + n\\pi$\n\n- **Find** values in the interval $x \\in \\left[0, \\frac{\\pi}{2}\\right]$: <marks>A1</marks>\n$$\nx = \\frac{\\pi}{8} \\text{ or } x = \\frac{3\\pi}{8}\n$$\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459435,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ee47b546-99fe-46a1-a056-17d3d2cf912e",
+    "specification": "Consider the function $f(x) = x^3 - 6x^2 + 9x + 15$. The following questions explore the properties and behavior of this function.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1080082,
+        "content": "Find the critical points of the function $f(x)$ and determine their nature (i.e., local maximum, local minimum, or stationary point of inflection).",
+        "markscheme": "- Find the derivative: $f'(x) = 3x^2 - 12x + 9$ <marks>M1</marks>\n\n- Set the derivative equal to zero and solve for $x$:\n$$\n\\begin{aligned}\n3x^2 - 12x + 9 &= 0 \\implies x^2 - 4x + 3 = 0 \\\\\n(x-3)(x-1) &= 0 \\implies x = 1, x = 3\n\\end{aligned}\n$$\n<marks>A1</marks>\n\n- To determine the nature of the critical points, use the second derivative test or a sign chart: <marks>M1</marks>\n  \n  **Method A (Second Derivative):**\n  $f''(x) = 6x - 12$\n  At $x = 1$, $f''(1) = -6 < 0$ (local maximum)\n  At $x = 3$, $f''(3) = 6 > 0$ (local minimum)\n\n  **Method B (First Derivative/Sign Chart):**\n  For $x < 1$, $f'(x) > 0$ and for $1 < x < 3$, $f'(x) < 0$ (local maximum at $x=1$)\n  For $1 < x < 3$, $f'(x) < 0$ and for $x > 3$, $f'(x) > 0$ (local minimum at $x=3$)\n\n- Local maximum at $x = 1$, Local minimum at $x = 3$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080083,
+        "content": "Determine the inflection points of the function $f(x)$.",
+        "markscheme": "- Set $f''(x) = 0$ and solve:\n  $6x - 12 = 0 \\implies x = 2$ <marks>M1</marks>\n\n- Confirm change of concavity/sign of $f''(x)$ around $x = 2$:\n  For $x < 2$: $f''(x) < 0$ (concave down)\n  For $x > 2$: $f''(x) > 0$ (concave up)\n\n- Inflection point at $x = 2$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080084,
+        "content": "Sketch the graph of the function $f(x)$, showing the critical points, inflection points, and the end behavior.",
+        "markscheme": "- Local maximum at $x = 1$ with $f(1) = 19$ <marks>A1</marks>\n\n- Local minimum at $x = 3$ with $f(3) = 15$ <marks>A1</marks>\n\n- Inflection point at $x = 2$ with $f(2) = 17$ and correct end behavior <marks>A1</marks>\n\n![Graph of f(x)](https://pub-images.revisiondojo.com/plots/698934c7-c034-4ae0-a085-7f25ef587c6b.png)\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463980,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f0dca25f-569d-4739-bf86-83a00917c3e9",
+    "specification": "A rectangular piece of cardboard with dimensions 20 cm by 30 cm is to be made into an open box by cutting squares of side length $x$ cm from each corner and folding up the sides.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074100,
+        "content": "Find the volume $V$ of the box in terms of $x$.",
+        "markscheme": "- Identify dimensions after cutting and folding:\n  Length: $(30 - 2x)$\n  Width: $(20 - 2x)$\n  Height: $x$ <marks>A1</marks>\n\n- State correct expression for the volume:\n  $V = x(30 - 2x)(20 - 2x)$ <marks>A1</marks>\n\n- Expansion of the expression:\n  $V = x(600 - 100x + 4x^2)$\n  $V = 4x^3 - 100x^2 + 600x$\n\n2 marks total\n\n<note>No marks are awarded for the expansion, but it should be shown for completeness</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "geometric_modeling",
+              "label": "Geometric Modeling",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Visualize the cutting process",
+                  "content": "To model the box geometrically, imagine the flat rectangular sheet. We start with the original dimensions and cut a square of side length $x$ from every corner.\n\nSince we remove a corner from **both** ends of each side, the length and width will both decrease by $2x$.",
+                  "highlights": [
+                    {
+                      "text": "dimensions 20 cm by 30 cm",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "cutting squares of side length x",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Deduce the new dimensions",
+                  "content": "Let's determine the dimensions of the folded box:\n\n*   **Length:** The original length is $30 \\text{ cm}$. Cutting $x$ from both the left and right sides leaves us with $(30 - 2x)$.\n*   **Width:** The original width is $20 \\text{ cm}$. Cutting $x$ from both the top and bottom sides leaves us with $(20 - 2x)$.\n*   **Height:** When the sides are folded up, the height of the box equals the side length of the cut squares, which is $x$."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Formulate the volume",
+                  "content": "The volume of a rectangular box is given by the product of its dimensions: $$V = \\text{length} \\times \\text{width} \\times \\text{height}$$\n\nSubstituting our expressions for the dimensions:\n$$V = (30 - 2x)(20 - 2x)(x)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Expand the expression",
+                  "content": "While the factored form is correct, expanding it is often useful for differentiation in later steps. \n\nFirst, expand the brackets for length and width:\n$$(30 - 2x)(20 - 2x) = 600 - 60x - 40x + 4x^2 = 4x^2 - 100x + 600$$\n\nNow, multiply by the height $x$:\n$$V = x(4x^2 - 100x + 600)$$\n$$V = 4x^3 - 100x^2 + 600x$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(30-2*2)*(20-2*2)*2",
+                        "instructions": "Calculate the value of both the factored and expanded forms for a test value like x=2 to verify they are equivalent."
+                      },
+                      "ti84": {
+                        "expression": "(30-2*2)*(20-2*2)*2",
+                        "instructions": "Calculate the value of both the factored and expanded forms for a test value like x=2 to verify they are equivalent."
+                      },
+                      "desmos": {
+                        "expression": "V(x) = x(30-2x)(20-2x)",
+                        "instructions": "Define the volume function V(x) and check the value at x=2."
+                      },
+                      "description": "Verify the algebraic expansion (substituting x=2 as a test case)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:58:35.794Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1074101,
+        "content": "Determine the value of $x$ that maximizes the volume of the box.",
+        "markscheme": "- Express the volume of the box in terms of $x$:\n  $V = x(20-2x)(30-2x)$\n  $V = x(600 - 100x + 4x^2)$\n  $V = 600x - 100x^2 + 4x^3$ <marks>A1</marks>\n\n- Find the derivative of $V$ with respect to $x$:\n  $\\frac{dV}{dx} = 600 - 200x + 12x^2$ <marks>A1</marks>\n\n- Set the derivative equal to zero and solve for $x$:\n  $12x^2 - 200x + 600 = 0$\n  \n  Using the quadratic formula:\n  $x = \\frac{200 \\pm \\sqrt{40000 - 28800}}{24}$\n  $x = \\frac{200 \\pm \\sqrt{11200}}{24}$\n  $x = \\frac{100 \\pm 10\\sqrt{28}}{12}$\n  \n  Taking the smaller root (as $x$ must be between 0 and 10):\n  $x = \\frac{100 - 10\\sqrt{28}}{12} \\approx 3.92$ cm <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074102,
+        "content": "Verify that the value of $x$ found in part 2 is a maximum by using the second derivative test.",
+        "markscheme": "- Find the second derivative of $V$: $\\frac{d^2V}{dx^2} = 24x - 200$ <marks>A1</marks>\n\n- Substitute $x = \\frac{100 - 10\\sqrt{28}}{12}$ into the second derivative:\n  $\\frac{d^2V}{dx^2} = 24\\left(\\frac{100 - 10\\sqrt{28}}{12}\\right) - 200$\n\n- Simplify:\n  $\\frac{d^2V}{dx^2} = 200 - 20\\sqrt{28} - 200 = -20\\sqrt{28}$\n\n- Conclude that since $-20\\sqrt{28} < 0$, the second derivative is negative, indicating that the critical point is a maximum. <marks>R1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074103,
+        "content": "Calculate the maximum volume of the box.",
+        "markscheme": "- Substitute $x \\approx 3.92$ into the volume formula:\n  $V = 4(3.92)^3 - 100(3.92)^2 + 600(3.92)$ <marks>M1</marks>\n\n- Calculate the maximum volume:\n  $V \\approx 1056$ cm³ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to include units in your final answer</examTip>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459454,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f6f62b54-d73d-438e-98fc-34469506e52b",
+    "specification": "Consider the functions $f(x) = -(x-j)^2 + 2m$ and $g(x) = e^{x-2} + m$ where $j, m \\in \\mathbb{R}$.\n\nThe graphs of $f$ and $g$ have a common tangent at $x=3$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074059,
+        "content": "Find $f'(x)$.",
+        "markscheme": "- Find derivative: $f'(x) = -2(x - j)$ <marks>A1</marks>\n\n<marks>1 mark total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074060,
+        "content": "Show that $j = \\frac{e+6}{2}$.",
+        "markscheme": "- Find derivative of $g$: $g'(x) = e^{x-2}$ or $g'(3) = e^{3-2}$ <marks>A1</marks>\n\n<note>The derivative of $g$ must be explicitly seen, either in terms of $x$ or $3$.</note>\n\n- Recognize gradients are equal: $f'(3) = g'(3)$ <marks>M1</marks>\n\n- $-2(3-j) = e^{3-2}$\n\n- Solve for $j$: $-6 + 2j = e$ or $3-j = -\\frac{e}{2}$ <marks>A1</marks>\n\n<note>The final A1 is dependent on one of the previous marks being awarded.</note>\n\n- State final answer: $j = \\frac{e+6}{2}$ <marks>AG</marks>\n\n<marks>3 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074061,
+        "content": "Hence, show that $m=e+\\frac{e^2}{4}$.",
+        "markscheme": "- Attempt to equate functions at $x=3$: $f(3) = g(3)$ <marks>M1</marks>\n\n- $-(3-j)^2 + 2m = e^{3-2} + m$\n\n- Correct equation in $m$\n\n**METHOD 1**\n\n- Substitute $j$: $-(3-\\frac{e+6}{2})^2 + 2m = e^{3-2} + m$ <marks>A1</marks>\n\n- $m = e + \\left(\\frac{6-e-6}{2}\\right)^2$\n\n- $m = e + \\left(\\frac{-e}{2}\\right)^2$ <marks>A1</marks>\n\n**METHOD 2**\n\n- Rearrange for $m$: $m = e + \\left(3-\\frac{e+6}{2}\\right)^2$\n\n- $m = e + 9 - 3e - 18 + \\frac{e^2 + 12e + 36}{4}$ <marks>A1</marks>\n\n**THEN**\n\n- $m = e + \\frac{e^2}{4}$ <marks>AG</marks>\n\n<marks>3 marks total</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459427,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "fc6454a9-1d11-46df-a9e4-611cca8da0ca",
+    "specification": "Consider the curve defined by the function $f(x) = x^3 - 3x + 1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071941,
+        "content": "Find the equation of the tangent to the curve at the point where $x = 2$.",
+        "markscheme": "- **Find** the derivative of $f(x)$:\n  $f'(x) = 3x^2 - 3$ <marks>A1</marks>\n\n- **Evaluate** the derivative at $x = 2$:\n  $f'(2) = 3(2)^2 - 3 = 9$ <marks>A1</marks>\n\n- **Calculate** the y-coordinate on the curve where $x = 2$:\n  $f(2) = (2)^3 - 3(2) + 1 = 3$\n  Point: $(2, 3)$ <marks>A1</marks>\n\n- **Determine** the equation of the tangent using point-slope form:\n  $$ \\begin{aligned} y - 3 &= 9(x - 2) \\\\ y &= 9x - 18 + 3 \\\\ y &= 9x - 15 \\end{aligned} $$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071942,
+        "content": "Find the equation of the normal to the curve at the same point.",
+        "markscheme": "- **State** the relationship between the slopes of the normal and tangent:\n  $m_{\\text{normal}} = -\\frac{1}{m_{\\text{tangent}}}$ <marks>M1</marks>\n\n- **Calculate** the slope of the normal:\n  $m_{\\text{normal}} = -\\frac{1}{9}$ <marks>A1</marks>\n\n- **Determine** the equation of the normal using point-slope form:\n  $$ \\begin{aligned} y - 3 &= -\\frac{1}{9}(x - 2) \\\\ y &= -\\frac{1}{9}x + \\frac{2}{9} + 3 \\\\ y &= -\\frac{1}{9}x + \\frac{29}{9} \\end{aligned} $$ <marks>M1 A1</marks>\n\n4 marks total\n\n<examTip>Remember to use the point (2, 3) from the curve in your calculations</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071943,
+        "content": "Verify that the tangent and normal lines intersect at the point $(2, 3)$.",
+        "markscheme": "- **Substitute** $x = 2$ into the tangent line equation:\n  $y = 9(2) - 15 = 3$ <marks>M1</marks>\n\n- **Substitute** $x = 2$ into the normal line equation:\n  $y = -\\frac{1}{9}(2) + \\frac{29}{9} = \\frac{27}{9} = 3$ <marks>M1</marks>\n\n- **Conclude** that the lines intersect:\n  Since both lines pass through $(2, 3)$, they intersect at this point. <marks>R1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458211,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "fc83fd33-fd33-4927-8ad7-d354ab2a3b0f",
+    "specification": "Consider the differential equation\n\\[\n\\frac{dy}{dx} + y = 2xe^{-x}, \\text{given } y=1 \\text{ when } x=0.\n\\]\nThis is a linear differential equation of the form $\\frac{dy}{dx} + P(x)y = Q(x)$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076355,
+        "content": "Determine the integrating factor $I(x) = e^{\\int P(x) \\, dx}$.",
+        "markscheme": "- Identify the function $P(x) = 1$ <marks>M1</marks>\n- Calculate the integrating factor: $I(x) = e^{\\int 1 \\, dx} = e^x$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076356,
+        "content": "Hence, find the exact solution $y = f(x)$ to the differential equation.",
+        "markscheme": "- Multiply the differential equation by $e^x$: $e^x \\frac{dy}{dx} + e^x y = 2x$ <marks>M1</marks>\n- Recognize the LHS as the derivative of a product: $\\frac{d}{dx}(y e^x) = 2x$ <marks>M1</marks>\n- Integrate both sides with respect to $x$: $y e^x = \\int 2x \\, dx \\implies y e^x = x^2 + C$ <marks>A1</marks>\n- Apply the initial condition ($x=0, y=1$): $1 \\cdot e^0 = 0 + C \\implies C = 1$ <marks>M1</marks>\n- Substitute $C=1$ and solve for $y$: $y = (x^2 + 1)e^{-x}$ <marks>A1 A1</marks>\n\n6 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076357,
+        "content": "Find the $x$-coordinates of the points of inflection of the graph of $y = f(x)$.",
+        "markscheme": "- Find the first derivative:\n$$\ny' = 2xe^{-x} - (x^2+1)e^{-x} = e^{-x}(2x - x^2 - 1) = -e^{-x}(x-1)^2\n$$\n<marks>M1</marks>\n- Find the second derivative using the product rule:\n$$\ny'' = e^{-x}(x-1)^2 + (-e^{-x})(2(x-1))\n$$\n<marks>M1</marks>\n- Factorize the expression: $y'' = e^{-x}(x-1)[(x-1) - 2] = e^{-x}(x-1)(x-3)$ <marks>A1</marks>\n- Set $y'' = 0$ to identify potential inflection points: $x=1$ or $x=3$ <marks>A1</marks>\n- State the $x$-coordinates: $x = 1, x = 3$ <marks>A1</marks>\n\n5 marks total\n\n<note>At $x=1$, $y' = 0$ (stationary inflection point). At $x=3$, $y' \\neq 0$ (non-stationary inflection point). Both are valid inflection points.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461225,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

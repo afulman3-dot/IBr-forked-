@@ -1,0 +1,789 @@
+[
+  {
+    "id": "01a10ccb-d89d-4625-ab69-28f3ba81ffc4",
+    "specification": "A school currently has a cabled network but wants to add wireless networking across the whole campus.\n\nThere are concerns that unauthorized people could access the data on the wireless network.\n\nThe school has decided to implement a virtual private network (VPN) to provide access to its network.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 24828,
+        "content": "Describe **two** hardware components the school will need to implement the wireless network.",
+        "markscheme": "_Award **\\[4 max\\]**_\n\n(Wireless) router;  \nA central hub for all the computers to connect to;  \nEnables wireless network packet forwarding and routing;\n\nWireless Network Interface Card (NIC);  \nTo allow the computer to ‘talk to’ the (wireless) router;\n\nWireless access points;  \nallow Wi-Fi devices to connect to a wired network;\n\nWireless repeaters;  \nTo expand the reach of the network;\n\nMark as 2 and 2.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 24829,
+        "content": "Identify **two** advantages to the students of the new wireless network.",
+        "markscheme": "_Award **\\[2 max\\]**_  \nThe ability to use their own devices at school;  \nThe ability to access the school network from anywhere in the school;  \nNo cables laid, so reduces the risk of tripping over cables;  \nNumbers of connections are not limited to cable ports, so greater numbers of students can connect at any given time;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 24830,
+        "content": "Outline **two** methods the school could employ to prevent network data from being accessed over their wireless system.",
+        "markscheme": "_Award **\\[4 max\\]**_\n\nUse of encryption;  \nSo that data cannot be understood if it is intercepted;\n\nUse of user authentication/usernames and passwords;  \nTo prevent unauthorized access to the system;\n\nSetting up a file of accepted MAC addresses;  \nTo only allow access to the network by registered mobile devices;\n\nHide network ID;  \nSo that the wireless network is not publicly seen;\n\nMark as 2 and 2.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 24831,
+        "content": "Identify **two** technologies the school would require to provide a VPN.",
+        "markscheme": "_Award **\\[2 max\\]**_  \nClient VPN software (to make a secure remote connection);  \nVPN-aware routers and firewalls (to permit VPN traffic to pass);  \nVPN appliance/server (to handle incoming VPN traffic);  \nEncryption protocol IPSec or SSL;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 24832,
+        "content": "Explain **one** benefit to the staff of using a VPN to remotely access the school network.",
+        "markscheme": "_Award **\\[3 max\\]**_  \nEnhanced security of data;  \nfor example, using encryption;  \nThis prevents unauthorised access;\n\nRemote access to data and resources (from any location);  \nNormal access of materials on the network;  \nas though the user was using the network on site;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1111108,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-Science-21M.1.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "02dc2706-bac2-47a1-9822-1062a87f5ebd",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 21410,
+        "content": "Outline the reason for compression when transmitting data.",
+        "markscheme": "Award **[2 max]**\n\nThe reason for compression when transmitting data is to save on transfer times;\nAs it reduces the number of bits needed to represent data (when compared with the original data);\n\nCompressing data involves modifying/restructuring files, so that they take up less space;\nAnd this results in cost savings in cloud storage;\n\nTo take up less bandwidth;\nBecause data compression reduces the size of files to be transmitted over a network;\n\n*Note to examiners: Award **[1]** for a reason (for example, to save data usage for sending files over the internet, to save storage capacity, to speed up file transfer, to decrease costs for network bandwidth, etc.), and award **[1]** for an expansion.*",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1101384,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-Science-22M.1.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "2ba501e3-f520-489c-8497-5ed40b66db5e",
+    "specification": "A medium-sized company operates from two separate buildings. Each building has its own local area network (LAN), and the two buildings are connected via a wide area network (WAN). The company is considering moving part of its services to a cloud computing provider.\n",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 952271,
+        "content": "Define the terms local area network (LAN) and wide area network (WAN).",
+        "markscheme": "**LAN** \n\n- A network that connects computers and devices within a limited geographical area, such as a building or campus. <marks>1 mark</marks>\n- Typically uses private infrastructure like Ethernet or Wi-Fi. <marks>1 mark</marks>\n\n**WAN** \n\n- A network that spans a large geographical area, often connecting multiple LANs. <marks>1 mark</marks>\n- Typically uses public communication links, such as leased lines or the internet. <marks>1 mark</marks>\n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 952272,
+        "content": "Explain two advantages and one disadvantage for the company of using a client-server network instead of a peer-to-peer model.",
+        "markscheme": "Ea**ch valid advantage explained (2 × 2 marks):**\n\n- Centralized management: easier to manage updates, backups, and security. <marks>1 mark + 1 mark</marks>\n- Enhanced security: access rights and permissions are controlled by the server. <marks>1 mark + 1 mark</marks>\n- Scalability: easier to add users and manage resources. <marks>1 mark + 1 mark</marks>\n\n**One valid disadvantage explained (1 × 2 marks):**\n\n- Higher cost: requires dedicated hardware and IT personnel. <marks>1 mark + 1 mark</marks>\n- Single point of failure: if the server fails, clients may lose access. <marks>1 mark + 1 mark</marks>\n- Complexity: more difficult to set up and maintain than peer-to-peer. <marks>1 mark + 1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107796,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21M.1.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "38a804db-f0bc-45f2-9497-63a59c0da3cc",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 21252,
+        "content": "Identify **two** characteristics of a data packet.",
+        "markscheme": "A data packet:\n\n- Contains a set amount of data\n- Contains a fixed structure (or identify elements of the structure other than data)\n- Contains data that is to be sent via a communications channel\n- Contains specific details for transmission e.g. address of sender and receiver, error codes etc.\n\n_Award 2 marks if **two** of the contents of a packet are given and expanded_.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 838655,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.1.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3be28ab1-d562-4b21-a1cf-c025b3054f47",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856623,
+        "content": "Identify **two** characteristics of a personal area network (PAN).",
+        "markscheme": "### Characteristics of a personal area network (PAN)\n\n- Smallest type of network <marks>1 mark</marks>\n- Consists of connected devices in close proximity to the individual using them <marks>1 mark</marks>\n- Connected via Bluetooth/wireless <marks>1 mark</marks>\n- <examTip>Suitable example: smartphone to car connection</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107344,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.1.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "486983b8-e0a3-47f0-9c36-bb262b963884",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998948,
+        "content": "Outline **one** reason why protocols are used in communications between computers.",
+        "markscheme": "- To provide a set of rules/procedures <marks>1 mark</marks>\n\n- To enable two or more different electronic devices/computers/entities to understand each other during data transfer / enable successful communication <marks>1 mark</marks>\n\n<note>Award [2 max]</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323834,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "4ff10905-6329-442d-a0f0-2fdc1841ac16",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331351,
+        "content": "Outline what is meant by the term computer network.",
+        "markscheme": "Award [1] for identifying the nature of a network and [1] for a development of the first point up to [2] max.\n\nA group of computers and other computing hardware devices that are linked together through communication channels/cables/wirelessly;\n\nTo enable communication (sharing files, sharing information) between systems/among a wide range of users;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 779552,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18N.1.SL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5bb36cb4-db57-4903-842d-0090661ba5d6",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856663,
+        "content": "Define the term _data encryption_.",
+        "markscheme": "### Definition\n\nData encryption refers to ${latex}$calculations/algorithms$$ that transform plain text into a non-readable form for unauthorized parties. The authorized recipient uses a key and the algorithm to decrypt the data and transform it back to the original plain text version. <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856664,
+        "content": "Outline why protocols are necessary.",
+        "markscheme": "_Award **\\[2 max\\]**_  \nProtocols define the rules that govern network communication (for example, packet format, type and size, what happens when an error occurs, and which part of the network is supposed to handle the error and how);\n\nComputer networks consists of various types of equipment (such as routers, switches, hubs and network interface cards) and the equipment comes from different vendors, but they must all work together or the network does not operate correctly;\n\nProtocols work in layers (the highest being what the user sees, and the lowest being the wire that the information is transferred along) and these layers communicate with each other according to the rules (allowing communication to occur accurately and efficiently);",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856665,
+        "content": "Evaluate the use of trusted media access control (MAC) addresses as **one** method of network security.",
+        "markscheme": "### Method #1\n\nEach (wireless network) adapter has a unique label called a MAC address; <marks>1 mark</marks>\n\nRouters uses these addresses to identify/authenticate computers (routers include an option to whitelist or blacklist certain devices based on MAC addresses, so access could be restricted to any device which is not in the whitelist); <marks>1 mark</marks>\n\nOne disadvantage is that the whitelist should be amended any time a new device is purchased / when access to guests should be granted; <marks>1 mark</marks>\n\nAlso this method is useless against hackers who use programs which intercept data passing through network and report the MAC address of any device communicating on the network; <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856666,
+        "content": "Describe the purpose of the following hardware component of a network: Network interface card (NIC)",
+        "markscheme": "### Method #1\n\nA network interface card (NIC) is used to <marks>1 mark</marks>:\n\n- Connect each computer to the network\n- Allow the computer to communicate with the network router and receive information packets\n\nAdditionally, NICs <marks>1 mark</marks>:\n\n- Determine the infrastructure of a local area network (LAN)\n- Allow all computers to connect to the network",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856667,
+        "content": "Outline **two** advantages of a school using a computer network.",
+        "markscheme": "_Award **\\[4 max\\]**_  \nFile sharing/resource sharing;  \ninstead of using a disk or USB key to carry files from one computer to another files can be shared directly using a network/all computers in the network can share resources such as printers, scanners;\n\nCommunication;  \nstudents/teachers can communicate with people around the world via the network;\n\nInteractive teamwork;  \nsoftware (like Microsoft Office) enables many users to contribute to a document concurrently;\n\nFlexible access;  \nnetwork allows students to access files from different computers (throughout the network) (one can begin work on a project on one computer and finish up on another);\n\nSoftware cost;  \nsoftware products are available for networks at a substantial savings in comparison to buying individually licensed software;\n\nSoftware management;  \nload software on the server saves time compared to installing and tracking files on independent computers/upgrades are also easier because changes only have to be done once on the file server instead of on individual computers;\n\nImproved network security;  \nif the school has its own network, it can monitor network traffic / can create a security culture (everyone who has a username and password is responsible for keeping data secure);\n\n_Mark as **\\[2\\]** and **\\[2\\]**_.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856668,
+        "content": "Describe the purpose of the following hardware component of a network: Router",
+        "markscheme": "### Describe the purpose of the following hardware component of a network: Router\n\n- A network router is a hardware device that is connected to multiple channels for different networks through an interface that is situated on each network. <marks>1 mark</marks>\n\n- Router acts as a processing unit for information packets; it duplicates information packets for use during transmission from one network to another. <marks>1 mark</marks>\n\n- The router uses a protocol or set of rules to determine which information packets are to be routed to certain interfaces within the network. <marks>1 mark</marks>\n\n<totalMarks>3</totalMarks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 877407,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.1.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "62eff9cb-858b-4241-a983-886eb2b80ee0",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 825052,
+        "content": "Give two advantages of using fiber optic cable instead of wireless connectivity.",
+        "markscheme": "_Award **[2 max]**_\n\n- Fibre optics allow faster transmission speeds\n- Fibre optic cables are more secure/harder to break into\n- Fibre optic cable transmission is more reliable/less likely to suffer interference\n- Fibre optics allow transmission over longer distance\n- Fibre optics allow greater bandwidth",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1117133,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21M.1.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6c35cb96-eb38-4405-b22f-b7cbea01f782",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 2,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 26813,
+        "content": "Identify **two** differences between a wide area network (WAN) and a local area network (LAN).",
+        "markscheme": "Award **[2 max]**.\n\n- WAN covers a much larger area (national/international), LANs usually cover a smaller area (such as a single site)\n\n- Nodes connected to WANs often make use of connections through public networks (such as the telephone system), nodes connected to LANs are usually connected through private infrastructure\n\n- LANs are more secure than WANs (due to how WANs transmit the data /how far the data would need to travel)\n\n- A higher bandwidth is available for transmission in a LAN than a WAN/ LANs can have a higher data transfer rate than a WAN\n\n- LAN is typically cheaper than WAN to implement/ maintain (as the equipment required for LAN is less expensive)\n\n- WAN includes a large number of devices connected together, LAN includes less\n\n- WANs are typically slower than LANs due to the distance data must travel\n\n- WAN requires hardware to connect different networks, such as a router, LAN can be simple and does not need to connect to other networks",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107387,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.1.SL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6ed0af8b-0992-4770-8dbd-ff73f17ece38",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 21702,
+        "content": "Outline what is meant by the term computer network.",
+        "markscheme": "A group of computers and other computing hardware devices that are linked together through communication channels/cables/wirelessly.\n\nTo enable communication (sharing files, sharing information) between systems/among a wide range of users.\n\n_Award [1] for identifying the nature of a network and [1] for a development of the first point up to [2 max]._",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 21703,
+        "content": "Describe **one** problem resulting from low bandwidth in a computer network.",
+        "markscheme": "Bandwidth indicates the maximum amount of data that can be transferred from one point to another in a unit of time;\n\nLow bandwidth means slow network performance / extended duration when transferring large amounts of data / loss of users' time (money) / the whole area (of the users) is not covered;\n\n_Award **[1]** for a definition of the term bandwidth and **[1]** for a description of an issue caused by low bandwidth up to **[2 max]**_.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109134,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.HL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "754c1e8a-31db-4d8d-a664-ccd88f7a6b1f",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331010,
+        "content": "Describe how data is transmitted by packet switching.",
+        "markscheme": "Award [4 max].\n\nPacket switching entails data being separated into specially formatted units (packets); Each packet contains data and information such as packet number, address that identifies the sending computer and intended recipient, etc;\nPackets are routed from source to destination using (different) network switches and routers;\nUsing these addresses, network switches and routers determine how best to transfer the packet on the path to its destination;\nPackets are reassembled at the destination (using packet numbers);\nIf any of packets is missing it should be retransmitted;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 884217,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.HL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "76415655-8c7a-490d-bbf1-02192bb4cf07",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856622,
+        "content": "Explain why protocols are used in network communications.",
+        "markscheme": "### Protocols are used in network communications for the following reasons:\n\n- Protocols are a set of rules <marks>1 mark</marks>\n- (That are used) so that both sender and receiver are using/expecting the same formats/methods <marks>1 mark</marks>\n- To allow data to be transmitted successfully / without errors <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107338,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.1.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a24317e2-5424-4e96-ad93-ee014ef94908",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 483742,
+        "content": "In the context of the networked world, state the role of a server.",
+        "markscheme": "A program/host computer that awaits and fulfills requests from client programs (in the same or other computers).\n\nThe role of a server is to fulfill requests from client programs (which can reside in the same or in other computers).\n\n**Note**: The term server is to be understood only from the computing perspective, i.e. this is not a human.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 483743,
+        "content": "In the context of the networked world, state the role of a client.",
+        "markscheme": "A piece of computer hardware or software that accesses a service made available by a server.\n\nThe role of a client is to access a service made available by a server by sending a request for service.\n\n**Note**: the term client is to be understood only from the computing perspective, i.e. this is not a human.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157469,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.1.SL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a9ba449c-36a3-42bc-a13c-6f85f8cc9cd2",
+    "specification": "A school has a local area network (LAN) connecting its computers and peripheral devices. The LAN also provides access to the internet.\n\nUsers have been troubled by slow speeds when accessing the internet.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 483596,
+        "content": "Describe the role of a router in this network.",
+        "markscheme": "### Role of a router\n\n- Controls the flow of data in the network <marks>1 mark</marks>\n- Inspects address of data packets <marks>1 mark</marks>\n- Directs to the appropriate network path/selects a path between networks (by inspecting address of data packets) <marks>1 mark</marks>\n- Securely transmits data packets (across that path toward the intended destination) <marks>1 mark</marks>\n\n<note>Award maximum 3 marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 483597,
+        "content": "Outline **two** reasons why there might be a reduction in data transmission speed at certain times.",
+        "markscheme": "- Malicious software/spyware/malware/viruses\n  - Attacking the system <marks>2 marks</marks>\n\n- The type of connection\n  - Valid outline for the slow down (depending on the type of connection) <marks>2 marks</marks>\n\n<note>There are many types of internet connection: wireless connections, wireless hotspots, mobile internet, broadband connections, fixed wireless and satellite connection, cable, DSL</note>\n\n- Hardware malfunction\n  - Internet speed can considerably slow down if modem-router configuration is not correct/updated <marks>2 marks</marks>\n\n- External factors\n  - During the peak hours of daytime the most visited websites encounter more network traffic than what has been anticipated <marks>2 marks</marks>\n\n<note>Accept examples. For example, too many students try to connect to an e-learning site at the same time.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 483598,
+        "content": "Outline **two** measures that the school could take to safeguard its data from unlawful access via the internet.",
+        "markscheme": "- Preventing unauthorized access/No access without user names/passwords;\n  which should be regularly changed/made difficult to guess; <marks>2 marks</marks>\n\n- Data should be encrypted;\n  Allowing only those with decrypting code access; <marks>2 marks</marks>\n\n- Teachers/students should be trained for safe practices;\n  to create a risk-conscious/security-aware culture within the school; <marks>2 marks</marks>\n\n- Installation of virus checkers/spyware software;\n  to prevent damage to data files or the system/to prevent data being extracted from the files/system; <marks>2 marks</marks>\n\n<note>Accept appropriate measures such as physical security measures/access control/data security/network and communication security/user awareness and education, etc.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1174674,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.1.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e9f59be1-385c-4204-9096-685582f95d14",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856638,
+        "content": "Outline what is meant by the term computer network.",
+        "markscheme": "### Method #1\n\nA computer network is a group of computers and other computing hardware devices that are linked together through communication channels/cables/wirelessly. <marks>1 mark</marks>\n\nIt enables communication (sharing files, sharing information) between systems/among a wide range of users. <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107346,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.SL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f1d35eb1-2500-4d33-a41a-b3d4d5778b8f",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 20491,
+        "content": "Explain how data is transmitted by packet switching.",
+        "markscheme": "_Award **[3 max]**_\n\nA message/the data is broken into a number of parts;\n\nWhich are sent independently;\n\n...over the optimum route for each packet;\n\nThe individual parts are reassembled at the destination;\n\nEach packet contains the (IP) address of both the sender and recipient;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109243,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.1.SL.TZ0.13"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

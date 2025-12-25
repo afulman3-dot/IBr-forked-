@@ -1,0 +1,1571 @@
+[
+  {
+    "id": "157b6c9d-49a0-4e9d-8430-6fed0d75d28d",
+    "specification": "Consider the functions $f(x)=|\\ln | \\frac{x}{x-k}| |, x \\in \\mathbb{R} \\backslash\\{0, k\\}$, and $g(x)=\\arctan (|x-2 k|)$, $x \\in \\mathbb{R}$, where $k \\in \\mathbb{R}, k>3$. The graphs of $y=f(x)$ and $y=g(x)$ intersect at a point $P$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007506,
+        "content": "Describe the transformation that maps the graph of $y=\\ln \\left|\\frac{x}{x-1}\\right|$ to $y=\\ln \\left|\\frac{x}{x-k}\\right|$.",
+        "markscheme": "- Horizontal stretch by a factor of $k$ relative to $x=0$<marks>A1</marks>\n\n- Translation $k$ units to the right<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007507,
+        "content": "State the range of $f$.",
+        "markscheme": "- Since $\\ln \\left|\\frac{x}{x-k}\\right|$ can take any real value and the outer modulus ensures nonnegativity<marks>M1</marks>\n- Range: $[0, \\infty)$<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007508,
+        "content": "On the set of axes below, sketch the graphs of $y=f(x)$ and $y=g(x)$. Clearly indicate any asymptotes, points of intersection with the axes, and the coordinates of point $P$.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-18.jpg?height=609&width=924&top_left_y=958&top_left_x=623)",
+        "markscheme": "- Correct V-shaped graph of $y=|\\ln | \\frac{x}{x-k}| |$, with vertical asymptotes at $x=0$, $x=k$<marks>A1</marks>\n- Graph of $y=\\arctan (|x-2 k|)$, with horizontal asymptote at $y=\\frac{\\pi}{2}$<marks>A1</marks>\n- $y=f(x)$ has no $x$-intercepts, $y$-intercept at $\\left(0, \\ln \\left|\\frac{1}{k}\\right|\\right)$<marks>A1</marks>\n- $y=g(x)$ has $y$-intercept at $(0, \\arctan (2 k))$<marks>A1</marks>\n- Point $P$ at approximately $\\left(\\frac{k}{2}, \\ln 2\\right)$ (for $k=3$ )<marks>A1</marks>\n- Correct asymptotic behavior for both graphs<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-19.jpg?height=557&width=858&top_left_y=541&top_left_x=653)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007509,
+        "content": "Find the coordinates of $P$.",
+        "markscheme": "- Attempt to solve $|\\ln | \\frac{x}{x-k}|\\mid=\\arctan (|x-2 k|)$<marks>M1</marks>\n- Solve ln $\\left|\\frac{x}{x-k}\\right|= \\pm \\arctan (|x-2 k|)$, leading to $x=\\frac{k}{2}$<marks>A1</marks>\n- Coordinates of $P:\\left(\\frac{k}{2}, \\ln 2\\right)$<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007510,
+        "content": "Find $\\int f(x) \\sin x d x$.",
+        "markscheme": "- Attempt integration by parts: $\\int|\\ln | \\frac{x}{x-k}|\\mid \\sin x d x$<marks>M1</marks>\n- Consider piecewise definition, e.g., for $x>k, f(x)=\\ln \\left(\\frac{x}{x-k}\\right)$, so $\\int \\ln \\left(\\frac{x}{x-k}\\right) \\sin x d x$ <marks>A1</marks>\n- Result: $\\ln \\left(\\frac{x}{x-k}\\right)(-\\cos x)+\\int \\frac{k}{(x-k) x} \\cos x d x$<marks>A1</marks>\n- Partial fraction decomposition or numerical approximation required, so answer may be left as an integral expression.<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332101,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1d787005-87c0-4b8f-9eff-43f42a1a9865",
+    "specification": "Let $f(x)=\\left|x^{2}-2 k x+k^{2}\\right|, x \\in \\mathbb{R}$, and $g(x)=\\frac{1}{\\left|\\frac{x-k}{x+k}\\right|+1}, x \\in \\mathbb{R} \\backslash\\{-k\\}$, where $k>2$. The function $h$ is defined as $h(x)=\\arctan (f(x))$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007501,
+        "content": "Express $f(x)$ in the form\n\n$$\nf(x)= \\begin{cases}a x^{2}+b x+c & \\text { if } x<k \\\\ d & \\text { if } x=k \\\\ e x^{2}+f x+g & \\text { if } x>k\\end{cases}\n$$",
+        "markscheme": "- Since $x^{2}-2 k x+k^{2}=(x-k)^{2}$, so $f(x)=(x-k)^{2}$ for all $x$<marks>A1</marks>\n\n- For $x<k, f(x)=(x-k)^{2}$<marks>A1</marks>\n- For $x=k, f(x)=0$; for $x>k, f(x)=(x-k)^{2}$<marks>A1</marks>\n\n$$\nf(x)= \\begin{cases}x^{2}-2 k x+k^{2} & \\text { if } x<k \\\\ 0 & \\text { if } x=k \\\\ x^{2}-2 k x+k^{2} & \\text { if } x>k\\end{cases}\n$$",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007502,
+        "content": "Find the equations of the vertical and horizontal asymptotes of $y=g(x)$.",
+        "markscheme": "- Vertical asymptote: $x=-k$ (where $\\left|\\frac{x-k}{x+k}\\right|$ is undefined)<marks>A1</marks>\n\n- Horizontal asymptote: $y=1$ (as $x \\rightarrow \\pm \\infty, g(x) \\rightarrow \\frac{1}{1}=1$ )<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007503,
+        "content": "On the set of axes below, sketch the graph of $y=g(x)+h(x)$. Clearly indicate any asymptotes, intercepts with the axes, and any local minima or maxima.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-20.jpg?height=624&width=943&top_left_y=376&top_left_x=605)",
+        "markscheme": "- Graph of $y=\\frac{1}{\\left|\\frac{x-k}{x+k}\\right|+1}+\\arctan \\left((x-k)^{2}\\right)$, with vertical asymptote at $x=-k$, horizontal asymptote at $y=1+\\frac{\\pi}{2}$<marks>A1</marks>\n- $y$-intercept at $\\left(0, \\frac{1}{1+\\frac{k}{k}}+\\arctan \\left(k^{2}\\right)\\right) \\approx\\left(0,1+\\frac{\\pi}{2}\\right)($ for large $k)$<marks>A1</marks>\n- Local minimum at $x=k$<marks>A1</marks>\n- No $x$-intercepts<marks>A1</marks>\n- Correct asymptotic behaviour <marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-21.jpg?height=552&width=943&top_left_y=241&top_left_x=619)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007504,
+        "content": "Find the range of $y=g(x)+h(x)$.",
+        "markscheme": "- Minimum at $x=k$, where $f(x)=0, g(x)=1$, so $g(x)+h(x)=1+\\arctan (0)=$ 1<marks>M1</marks>\n- As $x \\rightarrow-k, g(x) \\rightarrow \\infty$, and $h(x) \\rightarrow \\frac{\\pi}{2}$, so $g(x)+h(x) \\rightarrow \\infty$<marks>A1</marks>\n- Range: $[1, \\infty)$<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007505,
+        "content": "Solve the inequality $g(x)+h(x) \\leq 1$. Give your answer in interval notation.",
+        "markscheme": "- Attempt to solve $\\frac{1}{\\left|\\frac{x-k}{x+k}\\right|+1}+\\arctan \\left((x-k)^{2}\\right) \\leq 1$<marks>M1</marks>\n- Since $g(x) \\geq \\frac{1}{2}, h(x) \\geq 0$, equality holds only at $x=k$<marks>A1</marks>\n- Solution: $\\{k\\}$<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332100,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "3db21890-c44e-4c79-8a33-bda94a9192c3",
+    "specification": "Let $f(x)=|2 x+1|-3, x \\in \\mathbb{R}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007497,
+        "content": "Sketch the graph of $y=f(x)$ on the axes below. Clearly indicate any intercepts with the axes and the vertex of the graph.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-10.jpg?height=518&width=735&top_left_y=252&top_left_x=712)",
+        "markscheme": "- V-shaped graph of $y=|2 x+1|-3$, with correct shape and vertex at $\\left(-\\frac{1}{2},-3\\right)$ <marks>A1</marks>\n\n- $x$-intercepts at $(-2,0)$ and $(1,0)$<marks>A1</marks>\n- $y$-intercept at $(0,-1)$<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-10.jpg?height=452&width=650&top_left_y=1816&top_left_x=760)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007498,
+        "content": "Write down the range of $f$.",
+        "markscheme": "- Minimum value of $f(x)=-3$ at $x=-\\frac{1}{2}$<marks>M1</marks>\n- Range: $[-3, \\infty)$<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007499,
+        "content": "Express $f(x)$ in the form\n\n$$\nf(x)= \\begin{cases}a x+b & \\text { if } x<-\\frac{1}{2} \\\\ c & \\text { if } x=-\\frac{1}{2} \\\\ d x+e & \\text { if } x>-\\frac{1}{2}\\end{cases}\n$$",
+        "markscheme": "- For $x<-\\frac{1}{2}, f(x)=-(2 x+1)-3=-2 x-4$<marks>A1</marks>\n- For $x=-\\frac{1}{2}, f(x)=-3$<marks>A1</marks>\n- For $x>-\\frac{1}{2}, f(x)=2 x+1-3=2 x-2$<marks>A1</marks>\n\n$$\nf(x)= \\begin{cases}-2 x-4 & \\text { if } x<-\\frac{1}{2} \\\\ -3 & \\text { if } x=-\\frac{1}{2} \\\\ 2 x-2 & \\text { if } x>-\\frac{1}{2}\\end{cases}\n$$",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007500,
+        "content": "Solve the inequality $f(x) \\geq-1$.",
+        "markscheme": "- Solve $|2 x+1|-3 \\geq-1 \\Longrightarrow|2 x+1| \\geq 2$<marks>M1</marks>\n\n- Solution: $(-\\infty,-1.5] \\cup[0.5, \\infty)$<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332099,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "44e5a43b-87f6-40df-b7bb-ef1ae0ee2b15",
+    "specification": "Let $f(x)=\\left|\\frac{2 x+1}{x-3}\\right|, x \\in \\mathbb{R} \\backslash\\{3\\}$, and $g(x)=\\arctan (|x-1|), x \\in \\mathbb{R}$. The inverse of $f$ restricted to $x>3$ is $f^{-1}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007531,
+        "content": "Find the equations of the vertical and horizontal asymptotes of $y=f(x)$.",
+        "markscheme": "- Vertical asymptote: $x=3$<marks>A1</marks>\n\n- Horizontal asymptote: $y=2$<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007532,
+        "content": "On the set of axes below, sketch the graph of $y=f(x)$. Clearly indicate the asymptotes, any points of intersection with the axes, and any local minima or maxima.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-15.jpg?height=635&width=955&top_left_y=245&top_left_x=605)",
+        "markscheme": "- Correct graph of $y=\\left|\\frac{2 x+1}{x-3}\\right|$, with two branches reflecting negative parts, vertical asymptote at $x=3$, and horizontal asymptote at $y=2 \\quad$ <marks>A1</marks>\n- $x$-intercept at $\\left(-\\frac{1}{2}, 0\\right)$<marks>A1</marks>\n- $y$-intercept at $\\left(0, \\frac{1}{3}\\right)$<marks>A1</marks>\n- Local minimum at $\\left(\\frac{1}{2}, \\frac{1}{2}\\right)$<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-15.jpg?height=555&width=860&top_left_y=1830&top_left_x=655)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007533,
+        "content": "Show that $f^{-1}(x)=\\frac{3 x+1}{x+2}$ for $x>0$.",
+        "markscheme": "- Let $y=\\frac{2 x+1}{x-3}$, interchange $x$ and $y: x=\\frac{2 y+1}{y-3}$<marks>M1</marks>\n- Solve: $x(y-3)=2 y+1 \\Longrightarrow x y-3 x=2 y+1 \\Longrightarrow x y-2 y=3 x+1 \\Longrightarrow$ $y(x-2)=3 x+1$<marks>A1</marks>\n- $y=\\frac{3 x+1}{x-2}$<marks>A1</marks>\n- Since $x>3, y>0$, and the positive root is taken for the modulus, so $f^{-1}(x)=\\frac{3 x+1}{x+2}$<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007534,
+        "content": "Solve the inequality $f(x) \\leq g(x)$. Give your answer in interval notation.",
+        "markscheme": "- Attempt to solve $\\left|\\frac{2 x+1}{x-3}\\right| \\leq \\arctan (|x-1|)$ by finding intersection points or testing intervals<marks>M1</marks>\n- Critical points at approximately $x \\approx-0.5,1.5$ (numerical or graphical analysis)<marks>A1</marks>\n- Solution: $[-0.5,1.5] \\cup(3, \\infty)$<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332109,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "4c5a0394-3d6c-4763-a3b8-745b4a6d01c5",
+    "specification": "Let $f(x)=\\left|x^{2}-4 x+3\\right|, x \\in \\mathbb{R}$, and $g(x)=\\frac{2}{|x-2|+1}, x \\in \\mathbb{R}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007511,
+        "content": "Express $f(x)$ in the form\n\n$$\nf(x)= \\begin{cases}a x^{2}+b x+c & \\text { if } x<1 \\\\ d & \\text { if } x=1 \\\\ e x^{2}+f x+g & \\text { if } 1<x<3 \\\\ h x^{2}+i x+j & \\text { if } x>3\\end{cases}\n$$",
+        "markscheme": "- For $x<1, x^{2}-4 x+3>0$, so $f(x)=x^{2}-4 x+3$<marks>A1</marks>\n\n- For $x=1, f(1)=|1-4+3|=0$<marks>A1</marks>\n- For $1<x<3, x^{2}-4 x+3<0$, so $f(x)=-\\left(x^{2}-4 x+3\\right)=-x^{2}+4 x-3$ <marks>A1</marks>\n- For $x>3, x^{2}-4 x+3>0$, so $f(x)=x^{2}-4 x+3$<marks>A1</marks>\n\n$$\nf(x)= \\begin{cases}x^{2}-4 x+3 & \\text { if } x<1 \\\\ 0 & \\text { if } x=1 \\\\ -x^{2}+4 x-3 & \\text { if } 1<x<3 \\\\ x^{2}-4 x+3 & \\text { if } x>3\\end{cases}\n$$",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007512,
+        "content": "On the set of axes below, sketch the graph of $y=f(x)+g(x)$. Clearly indicate any asymptotes, intercepts with the axes, and any local minima or maxima.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-16.jpg?height=632&width=943&top_left_y=1700&top_left_x=605)",
+        "markscheme": "- Correct graph of $y=\\left|x^{2}-4 x+3\\right|+\\frac{2}{|x-2|+1}$, with vertical asymptote at $x=2$ <marks>A1</marks>\n\n- $x$-intercepts at approximately $(0.27,0),(3.73,0)$<marks>A1</marks>\n- $y$-intercept at $(0,4)$<marks>A1</marks>\n- Local minima at approximately $(1,2),(3,2)$<marks>A1</marks>\n- Correct asymptotic behavior approaching $x=2$<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-17.jpg?height=555&width=858&top_left_y=1424&top_left_x=653)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007513,
+        "content": "Find the range of $y=f(x)+g(x)$.",
+        "markscheme": "- Minimum value of $f(x)=0$ at $x=1,3 ; g(x) \\geq 1$, so minimum $f(x)+g(x)=2$ at $x=1,3$<marks>M1</marks>\n- As $x \\rightarrow 2, g(x) \\rightarrow \\infty$, so $f(x)+g(x) \\rightarrow \\infty$<marks>A1</marks>\n- Range: $[2, \\infty)$<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007514,
+        "content": "Solve the inequality $f(x)+g(x)<2$. Give your answer in interval notation.",
+        "markscheme": "- Attempt to solve $\\left|x^{2}-4 x+3\\right|+\\frac{2}{|x-2|+1}<2$ by analyzing critical points <marks>M1</marks>\n- No solutions, as $f(x)+g(x) \\geq 2$ for all $x$<marks>A1</marks>\n- Solution: $\\emptyset$<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332102,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6d6c9950-a224-46e3-bccd-6e76e621ed01",
+    "specification": "A function $g$ is defined by $g(x)=\\frac{2 x-3}{x+1}$, where $x \\in \\mathbb{R}, x \\neq-1$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007444,
+        "content": "Find the equations of the vertical and horizontal asymptotes of the graph of $y=$ $g(x)$.",
+        "markscheme": "- Vertical asymptote: $x=-1$<marks>A1</marks>\n\n- Horizontal asymptote: $y=2$<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007445,
+        "content": "On the set of axes below, sketch the graph of $y=|g(x)|+1$. Clearly indicate the asymptotes, any points of intersection with the axes, and any local minima or maxima.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-06.jpg?height=530&width=741&top_left_y=1511&top_left_x=709)",
+        "markscheme": "- Modulus graph with two branches, reflecting negative parts of $y=\\frac{2 x-3}{x+1}$ and shifting up by 1 , with correct asymptotic behavior at $x=-1$ and $y=3 \\quad$<marks>A1</marks>\n- $y$-intercept at $(0,4), x$-intercept at $(1.5,0)$<marks>A1</marks>\n- Local minimum at $(0,4)$<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-07.jpg?height=453&width=650&top_left_y=396&top_left_x=760)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007446,
+        "content": "Solve the inequality $|g(x)|+1 \\geq 3$. Give your answer in interval notation.",
+        "markscheme": "- Solve $\\left|\\frac{2 x-3}{x+1}\\right|+1 \\geq 3$ : attempt to solve $\\left|\\frac{2 x-3}{x+1}\\right| \\geq 2$<marks>M1</marks>\n- Solution: $(-\\infty,-1) \\cup\\left[\\frac{1}{4}, \\infty\\right)$<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332088,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "382b654e-b286-4bbf-b8bb-145d99bc2a1b",
+    "specification": "The diagram below shows the graph of $y=h(x)$, where $h(x)=x-1$. The graph crosses the $x$-axis at $x=1$ and the $y$-axis at $y=-1$.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-02.jpg?height=458&width=655&top_left_y=2210&top_left_x=706)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088658,
+        "content": "On the same set of axes, sketch the graph of $y=|h(x)|-1$, clearly showing the coordinates of any intercepts and vertices.",
+        "markscheme": "- Correct V-shaped graph, reflecting $y=x-1$ below $y=0$ and shifting down by $1$ <marks>A1</marks>\n\n- Correct vertex at $(1,-1)$ <marks>A1</marks>\n\n- Correct $x$-intercepts at $(0,0)$ and $(2,0)$ <marks>A1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-03.jpg?height=458&width=655&top_left_y=793&top_left_x=758)\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088659,
+        "content": "Solve the equation $|h(x)|=1$, giving exact solutions.",
+        "markscheme": "- Attempt to solve $|x-1|=1 \\Rightarrow x-1= \\pm 1$ <marks>M1</marks>\n\n- State solutions: $x=0, 2$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470313,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3b195cee-43d7-4d87-aa79-f58bb3783547",
+    "specification": "A company is analyzing the cost penalty $C(x)$ in thousands of dollars, where $x$ is the number of units, given by the equation $C(x) = |5x - 20|$ for $x \\ge 0$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088492,
+        "content": "Find the number of units where the cost penalty is zero.",
+        "markscheme": "- Set $C(x) = 0$: $|5x - 20| = 0$ <marks>M1</marks>\n\n- Solve $5x - 20 = 0$ <marks>M1</marks>\n\n- $x = 4$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088493,
+        "content": "Determine the range of units where the company incurs a cost penalty.",
+        "markscheme": "- Recognize that a penalty occurs when $C(x) > 0$ <marks>M1</marks>\n\n- Solve $5x - 20 \\neq 0$ to get $x \\neq 4$ <marks>A1</marks>\n\n- Apply logical domain constraint $x \\ge 0$ <marks>R1</marks>\n\n- Final answer: $x \\in [0, 4) \\cup (4, \\infty)$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct intervals with clear reasoning</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088494,
+        "content": "Sketch the graph of $C(x)$.",
+        "markscheme": "![Image](https://pub-images.revisiondojo.com/plots/28ace78d-3c7f-4257-80c5-a722613c6733.png)\n\n- Correctly identifies and plots vertex at $(4, 0)$ <marks>A1</marks>\n\n- Graph clearly starts at $x=0$ (domain constraint) <marks>A1</marks>\n\n- $y$-intercept shown at $(0, 20)$ <marks>A1</marks>\n\n- V-shape drawn with correct upward orientation <marks>A1</marks>\n\n- Correct slopes of $\\pm 5$ indicated or clearly shown <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470214,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "6b3d8066-29ab-4625-8d55-fc484b35f130",
+    "specification": "Consider the function $f(x) = |2x - 3|$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088544,
+        "content": "Sketch the graph of $f(x) = |2x - 3|$.",
+        "markscheme": "![Graph of f(x) = |2x - 3|](https://pub-images.revisiondojo.com/plots/a0acd05c-ced1-4959-bac5-df790500375d.png)\n\n- Identify vertex at $(\\frac{3}{2}, 0)$ <marks>A1</marks>\n\n- Show correct positive slope of 2 for $x > \\frac{3}{2}$ <marks>A1</marks>\n\n- Show correct negative slope of -2 for $x < \\frac{3}{2}$ <marks>A1</marks>\n\n- Draw V-shape with correct orientation (opens upward) <marks>A1</marks>\n\n4 marks total\n\n<note>Graph must be clearly labeled with vertex point and show correct linear behavior on both sides.</note>\n\n<examTip>Remember to show the vertex point clearly and ensure the slopes are equal in magnitude but opposite in sign.</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088545,
+        "content": "Find the x-intercepts and y-intercepts of the graph.",
+        "markscheme": "- Attempt to solve for x-intercept: $f(x) = 0 \\implies |2x - 3| = 0$ <marks>M1</marks>\n\n- State x-coordinate: $x = \\frac{3}{2}$ <marks>A1</marks>\n\n- Calculate y-intercept: $f(0) = |2(0) - 3| = 3$ <marks>A1</marks>\n\n- State intercepts as coordinates: x-intercept $(\\frac{3}{2}, 0)$, y-intercept $(0, 3)$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088546,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "- Recognize that absolute value function is always non-negative <marks>R1</marks>\n\n- State that $f(x) \\ge 0$ for all $x$ (establishes lower bound) <marks>R1</marks>\n\n- Reason that $|2x - 3|$ can take any non-negative real value <marks>R1</marks>\n\n- State range: $[0,\\infty)$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct answer with clear reasoning.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470248,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7d076f48-bb2a-4175-892b-6278313d89b2",
+    "specification": "The function g is defined by $g(y) = \\cos^2 y - 3 \\sin^2 y, 0 \\le y \\le \\pi.$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1088646,
+        "content": "Find $g'(y).$",
+        "markscheme": "- Attempt to use the chain rule (may be evidenced by at least one $\\cos y \\sin y$ term) <marks>M1</marks>\n\n- Find the derivative: $g'(y) = -2\\cos y \\sin y - 6\\sin y \\cos y$ <marks>A1</marks>\n\n- Substitute to simplify: $(= -8\\sin y \\cos y = -4\\sin 2y)$\n\n2 marks total\n\n<note>Full marks can be awarded for any correct form of the final answer</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088647,
+        "content": "Hence find the coordinates of the points on the graph of $z = g(y)$ where $g'(y) = 0$.",
+        "markscheme": "### Method #1\n\n- Attempt to set $g'(y) = 0$ and solve for $y$ <marks>M1</marks>\n- $0 = -8\\sin y \\cos y$ (or equiv)\n- So $\\sin y = 0$ or $\\cos y = 0$\n- $y = 0, \\pi/2, \\pi$ <marks>A1</marks>\n- Coordinates: $(0, 1), (\\frac{\\pi}{2}, -3), (\\pi, 1)$ <marks>A1</marks>\n\n### Method #2\n\n- Attempt to set $g'(y) = 0$ and solve for $y$ <marks>M1</marks>\n- $0 = -4\\sin 2y$ (or equiv)\n- So $\\sin 2y = 0$\n- $y = 0, \\pi/2, \\pi$ <marks>A1</marks>\n- Coordinates: $(0, 1), (\\frac{\\pi}{2}, -3), (\\pi, 1)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "factor_trig",
+              "label": "Factoring Trigonometric Terms",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Differentiate the function",
+                  "content": "To find where the gradient is zero, we first need to find the derivative $g'(y)$. We apply the chain rule to differentiate the terms $\\cos^2 y$ and $-3\\sin^2 y$.\n\nRecall that $\\frac{d}{dy}(\\cos y) = -\\sin y$ and $\\frac{d}{dy}(\\sin y) = \\cos y$. Applying the power rule combined with these:\n\n$$\\begin{aligned} g(y) &= (\\cos y)^2 - 3(\\sin y)^2 \\\\ g'(y) &= 2(\\cos y)(-\\sin y) - 3 \\cdot 2(\\sin y)(\\cos y) \\\\ &= -2\\sin y \\cos y - 6\\sin y \\cos y \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "$$f(x)=\\sin x \\Rightarrow f'(x)=\\cos x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    },
+                    {
+                      "text": "$$f(x)=\\cos x \\Rightarrow f'(x)=-\\sin x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Simplify the derivative",
+                  "content": "Combine the like terms to get a simplified expression for the derivative:\n\n$$g'(y) = -8\\sin y \\cos y$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Set derivative to zero",
+                  "content": "To find the stationary points, we set the derivative equal to zero:\n\n$$-8\\sin y \\cos y = 0$$",
+                  "highlights": [
+                    {
+                      "text": "Attempt to set $g'(y) = 0$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve by factoring",
+                  "content": "Using the **Factoring Trigonometric Terms** approach, we observe that for the product $-8 \\sin y \\cos y$ to be zero, one of the individual trigonometric factors must be zero.\n\nSo, we solve for:\n$$\\sin y = 0 \\quad \\text{or} \\quad \\cos y = 0$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Find y-values in domain",
+                  "content": "We find the solutions within the given domain $0 \\le y \\le \\pi$:\n\n1.  For $\\sin y = 0$, the solutions are $y = 0$ and $y = \\pi$.\n2.  For $\\cos y = 0$, the solution is $y = \\frac{\\pi}{2}$.\n\nThus, the $y$-coordinates are $0, \\frac{\\pi}{2}, \\pi$.",
+                  "highlights": [
+                    {
+                      "text": "$$0 \\le y \\le \\pi$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Calculate z-coordinates",
+                  "content": "Now substitute these $y$-values back into the original function $g(y) = \\cos^2 y - 3 \\sin^2 y$ to find the corresponding coordinates $(y, z)$:\n\nFor $y = 0$:\n$$z = \\cos^2(0) - 3\\sin^2(0) = 1^2 - 0 = 1 \\quad \\Rightarrow (0, 1)$$ \n\nFor $y = \\frac{\\pi}{2}$:\n$$z = \\cos^2\\left(\\frac{\\pi}{2}\\right) - 3\\sin^2\\left(\\frac{\\pi}{2}\\right) = 0 - 3(1)^2 = -3 \\quad \\Rightarrow \\left(\\frac{\\pi}{2}, -3\\right)$$ \n\nFor $y = \\pi$:\n$$z = \\cos^2(\\pi) - 3\\sin^2(\\pi) = (-1)^2 - 0 = 1 \\quad \\Rightarrow (\\pi, 1)$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(cos(0))^2 - 3(sin(0))^2\n(cos(pi/2))^2 - 3(sin(pi/2))^2\n(cos(pi))^2 - 3(sin(pi))^2",
+                        "instructions": "In calculating mode, evaluate the function at the points:"
+                      },
+                      "ti84": {
+                        "expression": "(cos(0))^2 - 3(sin(0))^2\n(cos(pi/2))^2 - 3(sin(pi/2))^2\n(cos(pi))^2 - 3(sin(pi))^2",
+                        "instructions": "Enter the expressions to verify the z-values:"
+                      },
+                      "desmos": {
+                        "expression": "g(y) = (\\cos y)^2 - 3(\\sin y)^2\ng(0)\ng(\\pi/2)\ng(\\pi)",
+                        "instructions": "Define g(y) and evaluate at the points:"
+                      },
+                      "description": "Calculate the value of g(y) for each critical point"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "State final coordinates",
+                  "content": "The coordinates of the points where $g'(y) = 0$ are:\n\n$$(0, 1), \\quad \\left(\\frac{\\pi}{2}, -3\\right), \\quad (\\pi, 1)$$"
+                }
+              ]
+            },
+            {
+              "id": "double_angle",
+              "label": "Using Double Angle Identity",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the derivative",
+                  "content": "First, we find the derivative $g'(y)$ using the chain rule on the trigonometric terms.\n\nGiven $g(y) = \\cos^2 y - 3 \\sin^2 y$:\n\n$$\\begin{aligned} g'(y) &= \\frac{d}{dy}(\\cos y)^2 - 3\\frac{d}{dy}(\\sin y)^2 \\\\ &= 2\\cos y (-\\sin y) - 3(2\\sin y)(\\cos y) \\\\ &= -2\\sin y \\cos y - 6\\sin y \\cos y \\\\ &= -8\\sin y \\cos y \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply double angle identity",
+                  "content": "To solve for $g'(y) = 0$ more easily, we simplify the expression using the double angle identity from the data booklet.\n\nSince $g'(y) = -4(2\\sin y \\cos y)$, we can substitute $\\sin 2y$:\n\n$$g'(y) = -4\\sin 2y$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\sin 2\\theta=2\\sin\\theta\\cos\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for y",
+                  "content": "Set the derivative to zero and solve for $y$ within the given domain $0 \\le y \\le \\pi$.\n\n$$\\begin{aligned} -4\\sin 2y &= 0 \\\\ \\sin 2y &= 0 \\end{aligned}$$\n\nSince the domain is $0 \\le y \\le \\pi$, the range for the angle $2y$ is $0 \\le 2y \\le 2\\pi$. The sine function is zero at integer multiples of $\\pi$:\n\n$$\\begin{aligned} 2y &= 0, \\pi, 2\\pi \\\\ y &= 0, \\frac{\\pi}{2}, \\pi \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-4sin(2x)",
+                        "instructions": "1. Go to Graph menu\n2. Enter y = -4sin(2x)\n3. Set V-Window x from 0 to pi\n4. Use G-Solve > Root to find x-intercepts"
+                      },
+                      "ti84": {
+                        "expression": "-4sin(2x)",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = -4sin(2X)\n3. Press [WINDOW] and set Xmin=0, Xmax=pi\n4. Press [GRAPH]\n5. Find zeros: [2nd] [TRACE] (CALC) > 2:Zero"
+                      },
+                      "desmos": {
+                        "expression": "y = -4sin(2x) \\{0 <= x <= \\pi\\}",
+                        "instructions": "1. Type y = -4sin(2x)\n2. Click the wrench icon to set domain 0 <= x <= pi\n3. Click the x-intercepts to see solutions"
+                      },
+                      "description": "Visualize the solutions by graphing the derivative."
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "0 \\le y \\le \\pi",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate z-coordinates",
+                  "content": "Finally, substitute each $y$ value back into the original function $g(y)$ to find the corresponding $z$-coordinates.\n\nFor $y = 0$:\n$$z = \\cos^2(0) - 3\\sin^2(0) = 1^2 - 0 = 1$$\n\nFor $y = \\frac{\\pi}{2}$:\n$$z = \\cos^2\\left(\\frac{\\pi}{2}\\right) - 3\\sin^2\\left(\\frac{\\pi}{2}\\right) = 0 - 3(1)^2 = -3$$\n\nFor $y = \\pi$:\n$$z = \\cos^2(\\pi) - 3\\sin^2(\\pi) = (-1)^2 - 0 = 1$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. In Run-Matrix mode\n2. Calculate (cos(0))^2 - 3(sin(0))^2\n3. Repeat for pi/2 and pi"
+                      },
+                      "ti84": {
+                        "instructions": "1. Go to home screen [2nd] [MODE] (QUIT)\n2. Type: (cos(0))^2 - 3(sin(0))^2 [ENTER] -> 1\n3. Type: (cos(pi/2))^2 - 3(sin(pi/2))^2 [ENTER] -> -3\n4. Type: (cos(pi))^2 - 3(sin(pi))^2 [ENTER] -> 1"
+                      },
+                      "desmos": {
+                        "expression": "g(y) = \\cos^2 y - 3 \\sin^2 y",
+                        "instructions": "1. Define g(y) = (cos(y))^2 - 3(sin(y))^2\n2. Type g(0)\n3. Type g(pi/2)\n4. Type g(pi)"
+                      },
+                      "description": "Calculate function values at the critical points"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State final coordinates",
+                  "content": "The coordinates of the points where $g'(y) = 0$ are:\n\n$$(0, 1), \\left(\\frac{\\pi}{2}, -3\\right), (\\pi, 1)$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:57:20.520Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1088648,
+        "content": "Sketch the graph of $z = |g(y)|$, clearly showing the coordinates of any points where $g'(y) = 0$ and any points where the graph meets the coordinate axes.",
+        "markscheme": "- Attempt to reflect the negative part of the graph of $g$ in the horizontal axis <marks>M1</marks>\n\n- Endpoints have coordinates $(0,1)$ and $(\\pi, 1)$ <marks>A1</marks>\n\n- Smooth maximum at $(\\frac{\\pi}{2}, 3)$ <marks>A1</marks>\n\n- Sharp points (cusps) at intercepts $\\frac{\\pi}{6}$ and $\\frac{5\\pi}{6}$ <marks>A1</marks>\n\n![Image](https://pub-images.revisiondojo.com/plots/b845a074-3da1-4421-abe7-96aee47884c5.png)\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088649,
+        "content": "Hence or otherwise, solve the inequality $|g(y)| > 1.$",
+        "markscheme": "- Considers points of intersection of $z=|g(y)|$ and $z=1$ on graph or algebraically <marks>M1</marks>\n\n- Equate expressions: $-(\\cos^2 y-3\\sin^2 y)=1$ or $-(1-4\\sin^2 y)=1$ or $-(4\\cos^2 y-3)=1$ or $-(2\\cos 2y-1)=1$ <marks>A1</marks>\n\n- Solve for trigonometric value: $\\tan^2 y=1$ or $\\sin^2 y=\\frac{1}{2}$ or $\\cos^2 y=\\frac{1}{2}$ or $\\cos 2y=0$ <marks>A1</marks>\n\n- $y=\\frac{\\pi}{4}, \\frac{3\\pi}{4}$\n\n- State the solution for $|g(y)|>1$: $\\frac{\\pi}{4}<y<\\frac{3\\pi}{4}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088650,
+        "content": "Find the roots of the equation $g(y) = 0$.",
+        "markscheme": "- Valid attempt to reduce equation to one involving one trigonometric function:\n  $\\frac{\\sin^2 y}{\\cos^2 y} = \\frac{1}{3}$ OR $1 - \\sin^2 y - 3\\sin^2 y = 0$ OR $\\cos^2 y - 3(1 - \\cos^2 y) = 0$\n  OR $\\cos 2y - 1 + \\cos 2y = 0$ <marks>M1</marks>\n\n- Correct equation:\n  $\\\tan^2 y = \\frac{1}{3}$ OR $\\cos^2 y = \\frac{3}{4}$ OR $\\sin^2 y = \\frac{1}{4}$ OR $\\cos 2y = \\frac{1}{2}$ <marks>A1</marks>\n\n- Solve for function value: $\\\tan y = \\pm \\frac{1}{\\sqrt{3}}$ OR $\\cos y = \\pm \\frac{\\sqrt{3}}{2}$ OR $\\sin y = (\\pm) \\frac{1}{2}$ OR $2y = \\frac{\\pi}{3}(, \\frac{5\\pi}{3})$ <marks>A1</marks>\n\n- State the final answers: $y = \\frac{\\pi}{6}, y = \\frac{5\\pi}{6}$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award M1A0A1A0 for candidates who omit the $\\pm$ (for $\\\tan$ or $\\cos$) and give only $y = \\frac{\\pi}{6}$.</note>\n\n<note>Award M1A0A0A0 for candidates who omit the $\\pm$ (for $\\\tan$ or $\\cos$) and give only $y = 30^\\circ$.</note>\n\n<note>Award M1A1A1A0 for candidates who give both answers in degrees.</note>\n\n<note>Award M1A1A1A0 for candidates who give both correct answers in radians, but who include additional solutions outside the domain.</note>\n\n<note>Award a maximum of M1A0A0A1A1 for correct answers with no working.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470305,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "88b6b97a-5edd-4bd6-95e2-82a3ae50f241",
+    "specification": "The diagram below shows the graph of $y=k(x)$, where $k(x)=-x+3$. The graph crosses the $x$-axis at $x=3$ and the $y$-axis at $y=3$.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-03.jpg?height=461&width=664&top_left_y=1814&top_left_x=699)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007432,
+        "content": "On the same set of axes, sketch the graph of $y=2|k(x)|$, clearly showing the coordinates of any intercepts and vertices.",
+        "markscheme": "- V-shaped graph, reflecting $y=-x+3$ below $y=0$ and scaling vertically by 2<marks>A1</marks>\n\n- Vertex at $(3,0)$<marks>A1</marks>\n- $y$-intercept at $(0,6)$<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-04.jpg?height=449&width=649&top_left_y=598&top_left_x=758)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007433,
+        "content": "Solve the inequality $2|k(x)|<6$, giving your answer in interval notation.",
+        "markscheme": "- Solve 2 $|-x+3|<6 \\Longrightarrow|-x+3|<3 \\Longrightarrow-3<-x+3<3 \\Longrightarrow-6<$ $-x<0 \\Longrightarrow 0<x<6$<marks>A1</marks>\n- Answer: $(0,6)$<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332083,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "9055e15b-04da-4e15-bf23-a05e0a5e936b",
+    "specification": "Consider the functions $f(x)=\\ln |x-1|, x \\in \\mathbb{R} \\backslash\\{1\\}$, and $g(x)=\\ln |x-k|, x \\in \\mathbb{R} \\backslash\\{k\\}$, where $k \\in \\mathbb{R}, k>3$.\n\nThe graphs of $y=f(x)$ and $y=g(x)$ intersect at the point $P$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007489,
+        "content": "Describe the transformation that maps the graph of $y=f(x)$ to $y=g(x)$.",
+        "markscheme": "Translation $k-1$ units to the right <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007490,
+        "content": "State the range of $g$.",
+        "markscheme": "Range is $\\mathbb{R}$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007491,
+        "content": "On the set of axes below, sketch the graphs of $y=f(x)$ and $y=g(x)$. Clearly indicate the asymptotes and the coordinates of any points of intersection with the axes.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-08.jpg?height=515&width=729&top_left_y=2027&top_left_x=721)",
+        "markscheme": "- Correct V-shaped graph of $y=\\ln |x-1|$, with vertical asymptote at $x=1$ <marks>A1</marks>\n\n- Graph of $y=\\ln |x-k|$, translated $k-1$ units to the right, with vertical asymptote at $x=k$<marks>A1</marks>\n- $y=f(x)$ intersects $x$-axis at $(0,0)$ and $(2,0)$<marks>A1</marks>\n- $y=g(x)$ intersects $x$-axis at $(k-1,0)$ and $(k+1,0)$<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-09.jpg?height=455&width=652&top_left_y=1160&top_left_x=759)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007492,
+        "content": "Find the coordinates of the point $P$.",
+        "markscheme": "- Attempt to solve $\\ln |x-1|=\\ln |x-k| \\Longrightarrow|x-1|=|x-k|$<marks>M1</marks>\n- Coordinates of P: $\\left(\\frac{k+1}{2}, \\ln \\left|\\frac{k-1}{2}\\right|\\right)$<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332096,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9192b6cf-49cf-40fb-b138-4ddf2bf2b84b",
+    "specification": "The diagram below shows the graph of $y=f(x)$, where $f(x)=x+2$. The graph crosses the $x$-axis at $x=-2$ and the $y$-axis at $y=2$.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-01.jpg?height=450&width=646&top_left_y=643&top_left_x=711)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007420,
+        "content": "On the same set of axes, sketch the graph of $y=|f(x)|$, clearly showing the coordinates of any intercepts and vertices.",
+        "markscheme": "- V-shaped graph due to modulus, reflecting $y=x+2$ below $y=0$ about the $x$-axis<marks>A1</marks>\n\n- Vertex at $(-2,0)$<marks>A1</marks>\n- $y$-intercept at $(0,2)$<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-01.jpg?height=446&width=646&top_left_y=1716&top_left_x=762)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007421,
+        "content": "Solve the inequality $|f(x)| \\leq 2$, giving your answer in interval notation.",
+        "markscheme": "$$\\quad \\bullet$ Solve $|x+2| \\leq 2 \\Longrightarrow-2 \\leq x+2 \\leq 2 \\Longrightarrow-4 \\leq x \\leq 0$<marks>A1</marks>\n- Answer: $[-4,0]$<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332077,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "c5be4526-88e3-4ed8-a23b-00e9f37c16ba",
+    "specification": "Let $f(x)=|x-2|, g(x)=|x+1|$, and $h(x)=\\frac{3}{x-1}, x \\in \\mathbb{R} \\backslash\\{1\\}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007543,
+        "content": "Solve the inequality $f(x)>g(x)$.",
+        "markscheme": "- Solve $|x-2|>|x+1|$ : attempt to find critical points by solving $x-2= \\pm(x+1)$ <marks>M1</marks>\n\n- Critical points: $x=0.5, x=-3$<marks>A1</marks>\n- Solution: $(-\\infty,-3) \\cup(0.5, \\infty)$<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007544,
+        "content": "On the set of axes below, sketch the graph of $y=|h(x)|$. Clearly indicate any asymptotes, intercepts with the axes, and any local minima or maxima.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-11.jpg?height=526&width=743&top_left_y=1342&top_left_x=711)",
+        "markscheme": "- V-shaped graph of $y=\\left|\\frac{3}{x-1}\\right|$, reflecting negative parts of $y=\\frac{3}{x-1}$, with vertical asymptote at $x=1$ and horizontal asymptote at $y=0$<marks>A1</marks>\n- $y$-intercept at $(0,3)$, no $x$-intercepts<marks>A1</marks>\n- No local minima or maxima<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-12.jpg?height=458&width=655&top_left_y=382&top_left_x=758)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007545,
+        "content": "Solve the inequality $g(x) \\leq|h(x)|$.",
+        "markscheme": "- Solve $|x+1| \\leq\\left|\\frac{3}{x-1}\\right|$ : attempt to analyze critical points or graph intersection <marks>M1</marks>\n- Solution: $(-2,1) \\cup(1,4)$<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332112,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "8c4db7c2-9222-4b26-bb0d-2d2b8a683f82",
+    "specification": "Consider the equation $|x^2 - 4| + |x + 1| = 5$",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068788,
+        "content": "Solve this equation algebraically, showing all your working.",
+        "markscheme": "- Identify points where modulus changes sign:\n  - For $|x^2 - 4|$: at $x = -2$ and $x = 2$\n  - For $|x + 1|$: at $x = -1$ <marks>M1</marks>\n\n- Region 1: $x \\leq -2$\n  - $(x^2 - 4) - (x + 1) = 5$\n  - $x^2 - 4 - x - 1 = 5 \\Rightarrow x^2 - x - 10 = 0$\n  - $x=\\frac{1\\pm\\sqrt{1-4(-10)}}{2}=\\frac{1\\pm\\sqrt{41}}{2}$\n  - $x=\\frac{1-\\sqrt{41}}{2}$ since $x\\leq-2$ in this case <marks>M1</marks> <marks>A1</marks>\n\n- Region 2: $-2 < x \\leq -1$\n  - $-(x^2 - 4) - (x + 1) = 5$\n  - $-x^2 + 4 - x - 1 = 5 \\Rightarrow -x^2 - x + 3 = 5$\n  - $-x^2 -x -2 = 0 \\Rightarrow x^2+x+2 = 0$\n  - $x=\\frac{-1\\pm\\sqrt{1-4(2)}}{2}$\n  - Doesn't exist (no real solutions) <marks>M1</marks> <marks>A1</marks>\n\n- Region 3: $-1 < x < 2$\n  - $-(x^2 - 4) + (x + 1) = 5$\n  - $-x^2 + 4 + x + 1 = 5$\n  - $x - x^2 = 0 \\Rightarrow x(1-x) = 0$\n  - Hence $x=0$ and $x=1$ since both are within $(-1, 2)$ <marks>A1</marks> <marks>A1</marks>\n\n- Region 4: $x \\geq 2$\n  - $(x^2 - 4) + (x + 1) = 5$\n  - $x^2 + x - 3 = 5 \\Rightarrow x^2 + x - 8 = 0$\n  - $x=\\frac{-1\\pm\\sqrt{33}}{2}$\n  - $x = \\frac{-1+\\sqrt{33}}{2}$ since that is the only case where it is above 2 <marks>A1</marks>\n\nSo the 4 solutions are:\n1. $x=0$\n2. $x=1$\n3. $x=\\frac{1-\\sqrt{41}}{2}$\n4. $x=\\frac{-1+\\sqrt{33}}{2}$\n\n8 marks total\n\n<note>Must verify solutions lie in their respective regions</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457054,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "adf36791-1c04-4161-992e-3f0706bd280e",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088644,
+        "content": "Sketch the graphs $y = \\sin^3 x + \\ln x$ and $y = 1 + \\cos x$ for $0 < x \\le 9$.",
+        "markscheme": "- Correct graphs of $y = \\sin^3 x + \\ln x$ and $y = 1 + \\cos x$\n\n![Graph of y = sin^3(x) + ln(x) and y = 1 + cos(x)](https://pub-images.revisiondojo.com/plots/04a3b431-dd3e-4e77-bb59-c935a0df347e.png)\n<marks>A1A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks> for each correct curve, showing all local max & mins.\nAward <marks>A0A0</marks> for the curves drawn in degrees.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088645,
+        "content": "Hence solve\n$$\n\\sin^3 x + \\ln x - \\cos x - 1 < 0\n$$\nin the range $0 < x \\le 9$.",
+        "markscheme": "- Find the points of intersection: $x = 1.35, 4.35, 6.64$ <marks>M1</marks>\n\n- State the first interval: $0 < x < 1.35$ <marks>A1</marks>\n\n- State the second interval: $4.35 < x < 6.64$ <marks>A1A1</marks>\n\n4 marks total\n\n<note>Award <marks>M1</marks> for attempt to find points of intersections between two curves.\nAccept $x < 1.35$ for the first interval.\nAward <marks>A1</marks> for correct endpoints, <marks>A1</marks> for correct inequalities.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470304,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b5136990-e737-48d8-b57a-4dfc20b5019c",
+    "specification": "The function $r(x) = |x|$ represents the absolute value function.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087994,
+        "content": "Write an equation for $s(x)$ that represents $r(x)$ dilated by a factor of 3 vertically and shifted 1 unit right.",
+        "markscheme": "- Attempt to apply vertical dilation: multiply by 3 to get $3|x|$ <marks>M1</marks>\n\n- Apply horizontal shift: replace $x$ with $(x-1)$ to obtain $s(x) = 3|x-1|$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct final answer with clear working shown</note>\n\n<examTip>Remember to apply transformations in the correct order - vertical dilation first, then horizontal shift</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087995,
+        "content": "Find the coordinates of the vertex of $s(x)$ and determine the equations of the two branches of the function.",
+        "markscheme": "- State vertex coordinates: $(1,0)$ <marks>A1</marks>\n\n- State equation for $x \\geq 1$: $s(x) = 3(x-1)$ <marks>A1</marks>\n\n- State equation for $x < 1$: $s(x) = -3(x-1)$ <marks>A1</marks>\n\n3 marks total\n\n<note>The function is a piecewise linear function with a vertex at (1,0), consisting of two linear branches with slopes of +3 and -3</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469840,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b8ce5e13-fde1-452e-b299-9d20590a3cb9",
+    "specification": "The diagram below shows the graph of $y=g(x)$, where $g(x)=2-x$. The graph crosses the $x$-axis at $x=2$ and the $y$-axis at $y=2$.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-02.jpg?height=463&width=666&top_left_y=237&top_left_x=701)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088753,
+        "content": "On the same set of axes, sketch the graph of $y=|g(x)|+1$, clearly showing the coordinates of any intercepts and vertices.",
+        "markscheme": "- **Sketch** V-shaped graph, reflecting $y=2-x$ below $y=0$ and shifting up by 1 <marks>A1</marks>\n- **Identify** vertex at $(2,1)$ <marks>A1</marks>\n- **Identify** $y$-intercept at $(0,3)$ <marks>A1</marks>\n\n3 marks total\n\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-02.jpg?height=461&width=655&top_left_y=1260&top_left_x=755)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088754,
+        "content": "Find the range of $y=|g(x)|+1$.",
+        "markscheme": "- **State** minimum value of $|2-x|=0$ at $x=2$, so minimum $y=0+1=1$ <marks>A1</marks>\n- **State** range: $[1, \\infty)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470379,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c366a062-755b-44e9-9e81-ec015d20553f",
+    "specification": "A company's profit $P(x)$ in thousands of dollars, where $x$ represents the number of units produced (in hundreds), can be modelled by $P(x) = |x^2 - 4x| - 2$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088700,
+        "content": "Find the production levels that result in a profit of \\$3000.",
+        "markscheme": "- Set $P(x) = 3$ (profit in thousands) <marks>M1</marks>\n\n- Substitute into the model: $|x^2 - 4x| - 2 = 3 \\implies |x^2 - 4x| = 5$ <marks>M1</marks>\n\n- State two possible cases: $x^2 - 4x = 5$ or $x^2 - 4x = -5$ <marks>M1</marks>\n\n- For Case 1: $x^2 - 4x - 5 = 0 \\implies (x - 5)(x + 1) = 0$\n\n- Find solutions for Case 1: $x = 5$ or $x = -1$ <marks>A1</marks>\n\n- For Case 2: $x^2 - 4x + 5 = 0$\n\n- Attempt to solve Case 2: Discriminant is $16 - 20 = -4 < 0$, so no real solutions <marks>A1</marks>\n\n- Conclude $x = 5$ is the only valid solution\n\n- State final answer in context: 500 units <marks>A1</marks>\n\n6 marks total\n\n<note>Final answer must be given in context</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088701,
+        "content": "Determine the minimum profit and the corresponding production levels.",
+        "markscheme": "- Recognize that the minimum occurs when $|x^2 - 4x| = 0$ <marks>M1</marks>\n\n- State the minimum profit: $-2$ (a loss of \\$2000) <marks>A1</marks>\n\n- Find corresponding production levels: $x^2-4x=0 \\implies x=0$ or $x=4$ (0 units or 400 units) <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470344,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d49c18e3-4bb1-4a32-94dc-74f901056a28",
+    "specification": "Consider the function $h(x) = |x^2 - 6x + 8|$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088685,
+        "content": "Find the x-intercepts of the graph of $h(x)$.",
+        "markscheme": "- Set $h(x) = 0 \\implies |x^2 - 6x + 8| = 0$ <marks>M1</marks>\n\n- Attempt to solve $x^2 - 6x + 8 = 0$ by factorizing or using quadratic formula <marks>M1</marks>\n\n- Correct factorization $(x-2)(x-4) = 0$ <marks>A1</marks>\n\n- Solutions: $x = 2$ and $x = 4$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088686,
+        "content": "Determine the intervals where $h(x)$ is increasing and decreasing.",
+        "markscheme": "- Identify critical values at $x=2, x=3, x=4$ (roots and vertex) <marks>A1</marks>\n\n- Method to determine sign of derivative or slope in each interval (e.g., testing values or sketching graph) <marks>M1</marks>\n\n- Increasing on $(2, 3)$ and $(4, \\infty)$ <marks>A1</marks>\n\n- Decreasing on $(-\\infty, 2)$ and $(3, 4)$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct intervals with valid justification.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088687,
+        "content": "Sketch the graph of $h(x)$.",
+        "markscheme": "- Graph shows correct W-shape with all values $y \\ge 0$ <marks>A1</marks>\n\n- x-intercepts (cusps) clearly indicated at $x = 2$ and $x = 4$ <marks>A1</marks>\n\n- Local maximum (vertex of reflected part) clearly indicated at $(3, 1)$ <marks>A1</marks>\n\n- y-intercept at $(0, 8)$ or correct curvature shown <marks>A1</marks>\n\n![Graph of h(x)](https://pub-images.revisiondojo.com/plots/67a1c8c4-1dea-4138-ab6a-eae1dd714064.png)\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470335,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "da4319e6-86ac-445b-8205-03ffa9a690b0",
+    "specification": "A function $h$ is defined by $h(x)=\\frac{x-3}{x+2}$, where $x \\in \\mathbb{R}, x \\neq-2$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007455,
+        "content": "Find the equations of the vertical and horizontal asymptotes of the graph of $y=$ $h(x)$.",
+        "markscheme": "- Vertical asymptote: $x=-2$<marks>A1</marks>\n\n- Horizontal asymptote: $y=1$<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007456,
+        "content": "On the set of axes below, sketch the graph of $y=2|h(x)|$. Clearly indicate the asymptotes, any points of intersection with the axes, and any local minima or maxima.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-07.jpg?height=521&width=729&top_left_y=1681&top_left_x=721)",
+        "markscheme": "- Modulus graph with two branches, reflecting negative parts of $y=\\frac{x-3}{x+2}$ and scaling by 2 , with correct asymptotic behavior at $x=-2$ and $y=2 \\quad$ <marks>A1</marks>\n- $y$-intercept at $(0,3), x$-intercept at $(3,0)$<marks>A1</marks>\n- Local minimum at $(0,3)$<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-08.jpg?height=449&width=650&top_left_y=598&top_left_x=760)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007457,
+        "content": "Find the range of $y=2|h(x)|$.",
+        "markscheme": "- Minimum value of $\\left|\\frac{x-3}{x+2}\\right|=0$ at $x=3$, so minimum $y=2 \\cdot 0=0$<marks>M1</marks>\n- Range: $[0, \\infty)$<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332090,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "dadc1754-0c3f-4582-b0cb-6f5c1487b035",
+    "specification": "Consider the functions $f(x)=\\ln |2 x-1|, x \\in \\mathbb{R} \\backslash\\left\\{\\frac{1}{2}\\right\\}$, and $g(x)=\\ln |2 x-k|, x \\in \\mathbb{R} \\backslash\\left\\{\\frac{k}{2}\\right\\}$, where $k \\in \\mathbb{R}, k>3$. Let $h(x)=\\arctan \\left(\\frac{1}{|x|-1}\\right), x \\in \\mathbb{R} \\backslash\\{-1,1\\}$.\nThe graphs of $y=f(x)$ and $y=g(x)$ intersect at a point $P$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007535,
+        "content": "Describe the transformation that maps the graph of $y=f(x)$ to $y=g(x)$.",
+        "markscheme": "- Translation $\\frac{k-1}{2}$ units to the right<marks>A1</marks>\n\n- Horizontal stretch by a factor of $\\frac{k}{2}$ relative to $x=\\frac{1}{2}$<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007536,
+        "content": "State the range of $g$.",
+        "markscheme": "Range is $\\mathbb{R}$<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007537,
+        "content": "On the set of axes below, sketch the graphs of $y=f(x)$ and $y=g(x)$. Clearly indicate the asymptotes, points of intersection with the axes, and the coordinates of point $P$.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-13.jpg?height=621&width=929&top_left_y=986&top_left_x=618)",
+        "markscheme": "- Correct V-shaped graph of $y=\\ln |2 x-1|$, with vertical asymptote at $x=\\frac{1}{2}$ <marks>A1</marks>\n- Graph of $y=\\ln |2 x-k|$, with vertical asymptote at $x=\\frac{k}{2}$<marks>A1</marks>\n- $y=f(x)$ intersects $x$-axis at $(0,0)$ and $(1,0)$<marks>A1</marks>\n- $y=g(x)$ intersects $x$-axis at $\\left(\\frac{k-1}{2}, 0\\right)$ and $\\left(\\frac{k+1}{2}, 0\\right)$<marks>A1</marks>\n- Point $P$ at $\\left(\\frac{k+1}{4}, \\ln \\left|\\frac{k-1}{2}\\right|\\right)$<marks>A1</marks>\n- Correct asymptotic behavior for both graphs<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-14.jpg?height=555&width=858&top_left_y=468&top_left_x=653)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007538,
+        "content": "Find the coordinates of $P$.",
+        "markscheme": "- Attempt to solve $\\ln |2 x-1|=\\ln |2 x-k| \\Longrightarrow|2 x-1|=|2 x-k|$<marks>M1</marks>\n- Coordinates of $P:\\left(\\frac{k+1}{4}, \\ln \\left|\\frac{k-1}{2}\\right|\\right)$<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007539,
+        "content": "Solve the equation $h(f(x))=\\frac{\\pi}{4}$, giving your answer in exact form.",
+        "markscheme": "- Attempt to solve $\\arctan \\left(\\frac{1}{|\\ln | 2 x-1| |-1}\\right)=\\frac{\\pi}{4} \\Longrightarrow \\frac{1}{|\\ln | 2 x-1| |-1}=1$<marks>M1</marks>\n- Solve $|\\ln | 2 x-1| |=2 \\Longrightarrow \\ln |2 x-1|= \\pm 2 \\Longrightarrow|2 x-1|=e^{2}$ or $e^{-2}$<marks>A1</marks>\n- Solutions: $x=\\frac{1 \\pm e^{2}}{2}, \\frac{1 \\pm e^{-2}}{2}$<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332110,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f05369f6-1ea5-4058-bbb6-e959b3e57df8",
+    "specification": "A function $f$ is defined by $f(x)=\\frac{x+1}{x-2}$, where $x \\in \\mathbb{R}, x \\neq 2$.\nThe graph of $y=f(x)$ has a vertical asymptote and a horizontal asymptote.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007434,
+        "content": "Write down the equation of the vertical asymptote.",
+        "markscheme": "$$x=2$<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007435,
+        "content": "Write down the equation of the horizontal asymptote.",
+        "markscheme": "$$y=1$<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007436,
+        "content": "On the set of axes below, sketch the graph of $y=|f(x)|$. Clearly indicate the asymptotes, any points of intersection with the axes, and any local minima.\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-05.jpg?height=521&width=735&top_left_y=862&top_left_x=712)",
+        "markscheme": "- Modulus graph with two branches, reflecting negative parts of $y=\\frac{x+1}{x-2}$ about the $x$-axis, showing correct asymptotic behavior at $x=2$ and $y=1 <marks>A1</marks>\n\n- Local minimum at $\\left(0, \\frac{1}{2}\\right)$<marks>A1</marks>\n- $y$-intercept at $\\left(0, \\frac{1}{2}\\right)$, no $x$-intercepts<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_07_c9d8928a70ac3851a17ag-06.jpg?height=455&width=652&top_left_y=241&top_left_x=759)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007437,
+        "content": "Solve the inequality $|f(x)|<1$. Give your answer in interval notation.",
+        "markscheme": "- Solve $\\left|\\frac{x+1}{x-2}\\right|<1$ : attempt to solve $-1<\\frac{x+1}{x-2}<1$ <marks>M1</marks>\n- Solution: $(-\\infty, 1) \\cup(2,3) $<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332084,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e56d43c4-495c-4278-8bb2-90b4456c0f41",
+    "specification": "Consider the function $g(x) = |x^2 - 4|$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1089043,
+        "content": "Find the points where the graph of $g(x)$ intersects the x-axis.",
+        "markscheme": "- Set $g(x) = 0$ OR $|x^2 - 4| = 0$ <marks>M1</marks>\n\n- $x^2 - 4 = 0 \\Rightarrow (x-2)(x+2) = 0$\n\n- State the points: $x = -2$ and $x = 2$ <marks>A1</marks>\n\n<note>Both points must be stated for the A1 mark</note>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1089044,
+        "content": "Determine the intervals where $g(x)$ is increasing and decreasing.",
+        "markscheme": "- Identify critical points where derivative may be zero or undefined: $x = -2, 0, 2$ <marks>A1</marks>\n\n- For $x < -2$: $g'(x) < 0$, therefore decreasing on $(-\\infty, -2)$ <marks>A1</marks>\n\n- For $-2 < x < 0$: $g'(x) > 0$, therefore increasing on $(-2, 0)$ <marks>A1</marks>\n\n- For $0 < x < 2$: $g'(x) < 0$, therefore decreasing on $(0, 2)$ <marks>A1</marks>\n\n- For $x > 2$: $g'(x) > 0$, therefore increasing on $(2, \\infty)$ <marks>A1</marks>\n\n<note>Award full marks for correct intervals with proper justification using derivatives</note>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1089045,
+        "content": "Sketch the graph of $g(x)$.",
+        "markscheme": "- Identify roots at $x = -2$ and $x = 2$ <marks>A1</marks>\n\n- Identify local maximum (vertex) at $(0, 4)$ <marks>A1</marks>\n\n- Attempt to reflect the negative part of $x^2-4$ above the x-axis <marks>M1</marks>\n\n- Accurate sketch showing W-shaped curve with correct curvature <marks>A1</marks>\n\n![Graph of g(x)](https://pub-images.revisiondojo.com/plots/c36a3712-d8c0-4434-a643-2fe6bbb32e98.png)\n\n<note>Graph must show all key features clearly for full marks</note>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470614,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

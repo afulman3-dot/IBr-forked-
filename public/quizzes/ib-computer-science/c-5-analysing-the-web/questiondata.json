@@ -1,0 +1,740 @@
+[
+  {
+    "id": "07e3fd56-59db-422b-9396-9943557a0366",
+    "specification": "When a user requests a file from a particular website, the website uses lossy compression to send the file to the user over the internet.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852449,
+        "content": "Outline the functions of each of these three processes: crawling, indexing, searching.",
+        "markscheme": "### Crawling\n- Exploration of every link/page in the web <marks>1 mark</marks>\n- Returning a copy of that page <marks>1 mark</marks>\n\n### Indexing\n- Each web page is analysed for key words <marks>1 mark</marks>\n- After which the page is added to an index <marks>1 mark</marks>\n\n### Searching\n- Queries are entered <marks>1 mark</marks>\n- And the index is searched for matches <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852450,
+        "content": "Explain why the PageRank algorithm might discriminate against new websites.",
+        "markscheme": "### Explain why the PageRank algorithm might discriminate against new websites.\n\nThe ranking produced by the PageRank algorithm is based on examining (the number and importance of) back-links; <marks>1 mark</marks>\nA new site will initially have few/none of these; <marks>1 mark</marks>\nSo will receive a low ranking; <marks>1 mark</marks>\n\n<totalMarks>3</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852451,
+        "content": "Explain how a search engine is able to maintain an up-to-date index when the web is continually expanding.",
+        "markscheme": "### Maintaining an Up-to-Date Index\n\nA (search engine's) web-crawler works continuously; <marks>1 mark</marks>  \nSo new pages will eventually be found; <marks>1 mark</marks>  \nAs long as they have links from other pages; <marks>1 mark</marks>  \nWeb-site administrators can notify search engines of any new pages; <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852452,
+        "content": "Discuss how this use of lossy compression might affect the user's experience.",
+        "markscheme": "<marks>Award up to 5 max</marks>.\n\nLossy compression results in data being lost from a file;\nPositive effect on the user's experience as the time of transmission is reduced/delivery is possible; \nBecause of smaller file size;\nAnd the data removed may be irrelevant/not discernible;\neg Excess detail in a photo (which would not be discernible to the human eye);\nNegative effect on the user's experience if the data removed is significant;\nThis outweighs the reduced time of delivery;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1138530,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-science-15N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3af00fe1-f4a8-4f16-97a4-3cb81101a2e0",
+    "specification": "A company uses graph theory to improve its web portal structure, ensuring better connectivity between sections.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459461,
+        "content": "Explain the term connectivity as it applies to web design.",
+        "markscheme": "- Connectivity refers to how well different pages on a website are linked, allowing seamless user navigation <marks>1 mark</marks>\n\n- Affects ease of access to information, enhancing usability and user satisfaction <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459462,
+        "content": "Outline two ways graph theory insights can improve user experience on a website.",
+        "markscheme": "- Enhances user navigation by identifying well-connected pages, improving access to key information <marks>1 mark</marks>\n\n- Reveals isolated pages that may require additional links for better accessibility <marks>1 mark</marks>\n\n- Helps optimize page layout by clustering similar content, creating a logical flow <marks>1 mark</marks>\n\n- Supports quick page load times by minimizing unnecessary links or redirects <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459463,
+        "content": "Describe one challenge of maintaining connectivity on a website that frequently updates.",
+        "markscheme": "- Content additions or removals can disrupt the network of links, breaking connectivity <marks>1 mark</marks>\n\n- Requires continuous monitoring and updates to ensure new pages are well-integrated <marks>1 mark</marks>\n\n- Maintaining internal links for a dynamic site adds to maintenance complexity <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 839124,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5a9732f5-d14a-4064-be91-e82846fa6189",
+    "specification": "Search engines rely on web crawlers to systematically browse and index the web for relevant content.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459449,
+        "content": "Define a web crawler.",
+        "markscheme": "- A web crawler is a program that systematically browses the web to gather and index page data <marks>1 mark</marks>\n\n- Used by search engines to create an index of the internet's content <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459450,
+        "content": "Explain how a web crawler uses the web graph to identify and index new pages.",
+        "markscheme": "- Crawler starts with known \"seed\" pages and follows hyperlinks to discover new pages <marks>1 mark</marks>\n\n- Uses web graph structure where:\n  - Pages are represented as nodes\n  - Hyperlinks are represented as directed edges between nodes\n  - This structure enables navigation between related content <marks>1 mark</marks>\n\n- Builds and maintains a web index by:\n  - Mapping discovered pages\n  - Recording interconnections between pages\n  - Adding newly found pages to the index <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459451,
+        "content": "Outline two limitations that web crawlers might face in attempting to index the entire web.",
+        "markscheme": "- Cannot access restricted content such as password-protected or dynamically generated pages <marks>1 mark</marks>\n\n- Requires significant bandwidth and storage due to the volume of web data <marks>1 mark</marks>\n\n- Struggles to keep up with frequently changing content, affecting data currency <marks>1 mark</marks>\n\n- May miss or duplicate pages if the graph is too large or poorly interconnected <marks>1 mark</marks>\n\n<note>Any two of the above points are sufficient for full marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 781172,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "635cb43c-ad87-4258-b02a-fd39043f140d",
+    "specification": "SocialMediaMap is a platform that clusters web pages and content based on user interests and frequently updated social tags.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459443,
+        "content": "Define a sub-graph in the context of web analysis.",
+        "markscheme": "- A sub-graph is a smaller, self-contained part of a larger graph <marks>1 mark</marks>\n\n- Represents a set of nodes and edges that connect related web pages or topics within the larger web graph <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459444,
+        "content": "Explain two reasons why SocialMediaMap might use sub-graphs to organize content for users.",
+        "markscheme": "- Provides targeted information by grouping related content, improving relevance for users <marks>1 mark</marks>\n\n- Helps to visualize specific topics and trends, making it easier to identify key clusters or connections <marks>1 mark</marks>\n\n- Improves efficiency in content delivery by allowing faster data access in clusters <marks>1 mark</marks>\n\n- Offers a focused view of related pages, making navigation simpler for users <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459445,
+        "content": "Describe one limitation of using sub-graphs to group related web pages.",
+        "markscheme": "- Sub-graphs may limit diversity of content exposure, as users only see content within the selected topic cluster <marks>1 mark</marks>\n\n- May not capture all relevant pages if those pages are only loosely connected to the sub-graph <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 883342,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "7334c1e8-4d12-4b42-ba8f-0d15883ada72",
+    "specification": "The structure of the web often follows a power law distribution, where a few popular sites receive the majority of links.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459455,
+        "content": "Define a power law distribution in the context of web structure.",
+        "markscheme": "- A power law distribution indicates that a small number of pages have a disproportionately large number of links <marks>1 mark</marks>\n\n- As a result, these high-link pages are highly visible, while most pages receive few or no links <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459456,
+        "content": "Explain two reasons why a power law distribution might occur in web link structures.",
+        "markscheme": "- Popular sites attract more links due to their visibility and prominence, reinforcing their dominance <marks>1 mark</marks>\n\n- Users tend to link to well-known sites, creating a feedback loop where popular sites grow increasingly prominent <marks>1 mark</marks>\n\n- Content aggregators and hubs preferentially link to high-traffic sites, increasing link concentration <marks>1 mark</marks>\n\n- Search engine algorithms prioritize frequently linked pages, further skewing results towards popular sites <marks>1 mark</marks>\n\n<note>Any two of these points are sufficient for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459457,
+        "content": "Describe one potential drawback of a power law distribution on search engine ranking diversity.",
+        "markscheme": "- Power law distribution means fewer sites appear frequently in search results, limiting overall content diversity <marks>1 mark</marks>\n\n- Creates inherent bias toward already well-established sites, reducing visibility for new or niche content <marks>1 mark</marks>\n\n- Users receive a narrower view of available information, negatively impacting the quality and breadth of search results <marks>1 mark</marks>\n\n<note>Award marks for any one valid drawback with clear explanation of its impact</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 849938,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "93684776-f0db-4c50-b2ef-d10ec42b871e",
+    "specification": "The World Wide Web can be represented as a web graph.\n\nThe World Wide Web has expanded significantly over the last 10 years. In June 2018, there were an estimated 1600 million websites and 4100 million users. This is approximately twice the figures of January 2014.\n\nThe World Wide Web can be divided into the text web and the semantic web.\n\nThe development of technologies that underpin the World Wide Web has led to the growth of ambient intelligence and collective intelligence.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852461,
+        "content": "Identify **two** features of ambient intelligence.",
+        "markscheme": "### Identify two features of ambient intelligence\n\n- Embedded, devices are integrated into their environment <marks>1 mark</marks>\n- Context aware, these technologies can adapt to the needs of the user <marks>1 mark</marks>\n- Machine learning, these technologies can learn from previous behaviors <marks>1 mark</marks>\n\n<marks>Award [2 max]</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852462,
+        "content": "Outline **two** reasons why there needs to be a balance between expressivity and usability on the semantic web.",
+        "markscheme": "### Outline two reasons why there needs to be a balance between expressivity and usability on the semantic web.\n\n- The semantic web is based on data and enables computer systems to understand the meaning of information and its relation to other pieces of information. <marks>1 mark</marks>\n- This increased usability is dependent on the ability of the different computers to process the intended meaning of content better. <marks>1 mark</marks>\n\nHowever:\n\n- Giving information more expressive power may come at an expense of usability. <marks>1 mark</marks>\n- For example, a language such as RDF can be highly expressive, but requires the user to specify relations of information to other information, which may decrease usability. <marks>1 mark</marks>\n\n<note>In some cases, it may be beneficial to create shared databases (i.e. increase the usability); but, there may be other cases where the increased expressivity leads to a decrease in usability.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852463,
+        "content": "Explain why a user can still navigate from one web page to another web page in the same amount of time as previously, even though the number of web pages is significantly larger.",
+        "markscheme": "### Identify two features of ambient intelligence\n\n- Embedded, devices are integrated into their environment <marks>1 mark</marks>\n- Context aware, these technologies can adapt to the needs of the user <marks>1 mark</marks>\n- Machine learning, these technologies can learn from previous behaviors <marks>1 mark</marks>\n\n<marks>Award [2 max]</marks>\n\n### Outline two reasons why there needs to be a balance between expressivity and usability on the semantic web\n\n_Award **\\[4 max\\]**_.  \nThe semantic web is based on data and enables computer systems to understand the meaning of information and its relation to other pieces of information;  \nthis increased usability is dependent on the ability of the different computers to process the intended meaning of content better;  \nhowever, giving information more expressive power may come at an expense of usability;  \nfor example, a language such as RDF can be highly expressive power, but requires the user to specify relations of information to other information;  \nin some cases, it may be beneficial to create shared databases (i.e. increase the usability);  \nbut, there may be other cases where the increased expressivity leads to a decrease in usability;\n\n### Explain why a user can still navigate from one web page to another web page in the same amount of time as previously, even though the number of web pages is significantly larger\n\n_Award **\\[4 max\\]**_.  \nAlthough the growth in the number of web-pages on the World Wide Web has increased exponentially, the diameter of the World Wide Web increases linearly;  \nThe increase in routing hubs may lead to a more efficient routing algorithm being used;  \nAnd in combination with the increasing speed of web-pages loading;  \nMeans that despite the significant increase in the number of web-pages, despite there being an increase in the number of hops required to navigate from one web-page, there may be no discernable increase in time for this process to occur;\n\n<totalMarks>\n4\n</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852464,
+        "content": "Describe how a web graph can be used to represent the connectivity of the World Wide Web.",
+        "markscheme": "### Describe how a web graph can be used to represent the connectivity of the World Wide Web.\n\n_Award **\\[4 max\\]**_.  \n\n- In graph theory, a graph is a set of nodes (also called vertices) that can be connected through edges; <marks>1 mark</marks>\n- In a web graph each web page is represented by a vertex; <marks>1 mark</marks>  \n- In a web graph each hyperlink is represented by a directed edge; <marks>1 mark</marks>\n- Therefore, the web graph provides a representation / model of the connectivity of the World Wide Web; <marks>1 mark</marks>\n- The direction of the edge is from the page with the hyperlink to the page that is the target of the hyperlink;\n\n<totalMarks>4</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852465,
+        "content": "Evaluate the role of collective intelligence in the advancement of human knowledge.",
+        "markscheme": "### Evaluate the role of collective intelligence in the advancement of human knowledge\n\n- Collective intelligence is the intellectual byproduct of a group of people working together <marks>1 mark</marks>\n- This ability to harness the benefits of collective intelligence has been made possible by the development of the internet <marks>1 mark</marks>\n- Collective intelligence can be used for a variety of purposes, for example linked to social media (Facebook and Twitter), gaming sites (Online Multi-player games), Scientific research (Large Hadron Collider and Wikipedia) <marks>1 mark</marks>\n- Collective intelligence benefits from the open sharing of resources and may allow for a more rapid evolution of ideas than 'traditional' methods <marks>1 mark</marks>\n\nHowever:\n\n- Collective intelligence may not have a central authority, so the user-created information may be considered factual when it is not <marks>1 mark</marks>\n- Collective intelligence may lead to a disruption in the way that knowledge is stored or classified, i.e., the development of folksonomies in place of ontologies <marks>1 mark</marks>\n- The lack of a formal organizational structure may lead to the acquisition of the collective intelligence being potentially piecemeal or haphazard <marks>1 mark</marks>\n- There may be no owner of this additional knowledge, so it may not be stored or maintained in the most efficient manner <marks>1 mark</marks>\n\n<totalMarks>8</totalMarks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179217,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.HL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9d862c98-b650-4429-a304-eb98a734e617",
+    "specification": "A news aggregator uses the concept of web diameter to understand how far apart news sources are in terms of interlinking.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459458,
+        "content": "Define web diameter and explain its relevance in a web graph.",
+        "markscheme": "- Web diameter is the longest path required to connect any two nodes within a graph <marks>1 mark</marks>\n\n- In the web graph, it represents the maximum \"distance\" between any two web pages <marks>1 mark</marks>\n\n- Helps in understanding how connected or fragmented sections of the web are <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459459,
+        "content": "Describe one way the concept of web diameter could help the news aggregator refine its results.",
+        "markscheme": "- Web diameter helps identify isolated content clusters that could improve user experience by being better integrated <marks>1 mark</marks>\n\n- Could guide the addition of links between less connected news sources, creating a more cohesive content network <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459460,
+        "content": "Explain one limitation of using web diameter to analyze content on the web.",
+        "markscheme": "- Web diameter only measures distance between pages, not providing detailed insights into individual page relevance <marks>1 mark</marks>\n\n- Ignores content quality of individual pages, which may not improve search relevance <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 794154,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "acb63b6a-67d2-4930-9dc4-5e00f1852218",
+    "specification": "In a research study, a team of data scientists is using graph theory to analyze connectivity on the web.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459452,
+        "content": "Explain what is meant by connectivity in the context of the web graph.",
+        "markscheme": "- Connectivity refers to how well pages are linked to each other within the web graph <marks>1 mark</marks>\n\n- Determines how easily users can navigate from one page to another through links <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459453,
+        "content": "Describe one example of how analyzing connectivity could improve website navigation.",
+        "markscheme": "- Helps website developers identify poorly linked pages, enabling them to improve internal links for easier user access <marks>1 mark</marks>\n\n- Reveals high-traffic pages where additional links could be beneficial to guide users efficiently <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459454,
+        "content": "Outline two ways in which connectivity insights from graph theory could benefit search engine algorithms.",
+        "markscheme": "- Allows search engines to prioritize pages with strong link networks, as these are likely more relevant to users <marks>1 mark</marks>\n\n- Identifies isolated pages that may need higher priority in search indexing <marks>1 mark</marks>\n\n- Improves search algorithms by highlighting pages that serve as hubs, enhancing result relevance <marks>1 mark</marks>\n\n- Assists in determining which paths lead to the most informative or authoritative content <marks>1 mark</marks>\n\n<note>Any two of the above points are sufficient for full marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 797055,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "cea4f60d-d5d5-49d5-a74f-e202427af185",
+    "specification": "A web search engine uses graph theory to analyze its network of interconnected web pages.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459446,
+        "content": "Describe the term strongly connected core (SCC) in the context of a web graph.",
+        "markscheme": "- A strongly connected core (SCC) is where each node can be reached from any other node within the SCC <marks>1 mark</marks>\n\n- Represents a tightly connected cluster of pages with significant interlinking, often high-traffic areas on the web <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459447,
+        "content": "Outline two benefits of identifying the SCC within a web graph for search engines.",
+        "markscheme": "- Allows search engines to prioritize interconnected pages, improving result quality <marks>1 mark</marks>\n\n- Identifies influential or popular websites, which may be more relevant to user queries <marks>1 mark</marks>\n\n- Optimizes crawling by focusing on core areas with high page significance <marks>1 mark</marks>\n\n- Supports efficient indexing, as SCC pages are likely interconnected with other important areas <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459448,
+        "content": "Explain one way in which the concept of web diameter helps search engines refine search results.",
+        "markscheme": "- Web diameter helps search engines gauge the maximum \"distance\" between pages on the web <marks>1 mark</marks>\n\n- Improves indexing by identifying paths between pages, prioritizing pages with shorter paths for relevance <marks>1 mark</marks>\n\n- Helps search engines measure link density and understand user navigation patterns, refining search relevance <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 803749,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d4d344e3-d352-4878-b75a-4845af7a303d",
+    "specification": "The structure of the web can be represented using graph theory, where nodes represent web pages and edges represent hyperlinks between them.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459440,
+        "content": "Define a directed graph and describe its relevance to representing the structure of the web.",
+        "markscheme": "- A directed graph consists of nodes connected by directed edges, where each edge has a specific direction <marks>1 mark</marks>\n\n- In the web graph, nodes represent web pages, and directed edges represent hyperlinks pointing from one page to another <marks>1 mark</marks>\n\n- Directed graphs show how users can navigate from one page to another, illustrating connectivity and structure <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459441,
+        "content": "Explain one benefit of representing the web as a directed graph.",
+        "markscheme": "- Allows analysis of website interconnectivity, identifying important or central nodes <marks>1 mark</marks>\n\n- Helps in optimizing website structure, improving searchability and link distribution <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459442,
+        "content": "Outline one limitation of using a directed graph to analyze the web.",
+        "markscheme": "- Web is dynamic with pages/links constantly changing, reducing accuracy of static graph representation <marks>1 mark</marks>\n\n- Not all relationships between pages are linear, leading to oversimplification of structural complexity <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 868762,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "dfddc4dd-2747-41c7-a6f3-963a1cae80e2",
+    "specification": "Search engines employ web crawlers to gather data for indexing and search result optimization.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459464,
+        "content": "Define web crawling.",
+        "markscheme": "- Web crawling is the process of systematically browsing the web to collect and index page data <marks>1 mark</marks>\n\n- Enables search engines to organize and retrieve relevant content for users <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459465,
+        "content": "Explain two benefits of using web crawlers for search engines.",
+        "markscheme": "- Ensures updated search indexes by regularly scanning web pages, keeping search results relevant <marks>1 mark</marks>\n\n- Provides broad coverage of internet content, allowing for diverse results <marks>1 mark</marks>\n\n- Collects data on page structure and content, improving result accuracy <marks>1 mark</marks>\n\n- Supports link-based algorithms, like PageRank, for better relevance assessment <marks>1 mark</marks>\n\n<note>Any two of the above points needed for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459466,
+        "content": "Describe one technical limitation of web crawling on the dynamic web.",
+        "markscheme": "- Dynamic content generated through JavaScript/AJAX may not be visible to crawlers as they only see static HTML <marks>1 mark</marks>\n\n- Web crawlers require extensive computing resources and bandwidth, limiting complete coverage of online content <marks>1 mark</marks>\n\n- Time delays between crawls mean indexed pages may be outdated compared to current website content <marks>1 mark</marks>\n\n<note>Award marks for any ONE valid technical limitation with explanation</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 807073,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ffe5be4d-7ac4-464a-aae4-4ee15390a821",
+    "specification": "_Tapetum lucidum_ refers to the layer of tissue in the eyes of many animals, such as cats and owls, which helps to improve their night vision by reflecting light. The eyes of these animals glow in the dark.\n\nA student wishes to identify a particular animal which belongs to the above group.\n\nThe web and social media are increasingly populated by pictures of pets and other animals. Most of these pictures are annotated with tags, such as those used on social networks.\n\nSearch engines use indexing for the storing of keywords that might be used in a search engine query.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852470,
+        "content": "Identify **three** differences between an ontology and a folksonomy.",
+        "markscheme": "### Differences between an ontology and a folksonomy\n\n- An ontology is designed or extracted by knowledge engineers, while a folksonomy is created collaboratively by users. <marks>1 mark</marks>\n\n- An ontology has a controlled vocabulary or dictionary, whereas a folksonomy has no control of vocabulary and is informal. <marks>1 mark</marks>\n\n- An ontology provides a formal specification of a knowledge domain (taxonomies), while a folksonomy is used for informal metadata on documents. <marks>1 mark</marks>\n\n<note>Award up to [3 max].</note>\n<note>Award [1] for each difference up to [3 max].</note>\n\n<totalMarks>3</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852471,
+        "content": "Explain the role that web crawlers perform in developing this index.",
+        "markscheme": "### Role of Web Crawlers\n\n- A web crawler is given a \"seed\" page which is where it starts <marks>1 mark</marks>\n- It searches for hyperlinks <marks>1 mark</marks>\n- Which it recursively follows <marks>1 mark</marks>\n- Making a copy of each web page visited <marks>1 mark</marks>\n- Which can be indexed by the search engine\n\n<note>Award up to [4 max]</note>\n<note>Award [1] for each comment that indicates the role that web crawlers perform in developing an index that is used by a search engine up to [4 max]</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852472,
+        "content": "Open source software, such as Linux, is often developed by using the collective intelligence of the developer community.\n\nExplain how collective intelligence can lead to the successful development of open source software.",
+        "markscheme": "### Differences between an ontology and a folksonomy\n\n- An ontology is designed or extracted by knowledge engineers, while a folksonomy is created collaboratively by users. <marks>1 mark</marks>\n\n- An ontology has a controlled vocabulary or dictionary, whereas a folksonomy has no control of vocabulary and is informal. <marks>1 mark</marks>  \n\n- An ontology provides a formal specification of a knowledge domain (taxonomies), while a folksonomy is used for informal metadata on documents. <marks>1 mark</marks>\n\n<note>Award up to [3 max].</note>\n<note>Award [1] for each difference up to [3 max].</note>\n\n### Role of web crawlers\n\n_Award up to **[4 max]**_.  \n_Award **[1]** for each comment that indicates the role that web crawlers perform in developing an index that is used by a search engine up to **[4 max]**_.  \n\nA web crawler is given a \"seed\" page which is where it starts; <marks>1 mark</marks>\nIt searches for hyperlinks; <marks>1 mark</marks>\nWhich it recursively follows; <marks>1 mark</marks>  \nMaking a copy of each web page visited; <marks>1 mark</marks>\nWhich can be indexed by the search engine;\n\n### Collective intelligence in open source software development\n\n_Award up to **[3 max]**_.  \n_Award **[1]** some example to fix the scenario of open source;_  \n_Award **[1]** what is meant by collective intelligence;_  \n_Award **[1]** some explanation/expansion to link the concepts;_\n\n**The focus**:\n\"Software for Public Interest\";\n\nOpen source and free software development is the result of initiatives taken by sparse communities of programmers that collaborate effectively to maintain complex programs/packages of code; <marks>1 mark</marks>\n\n(For example, Debian Foundation, Linux Foundation, Mozilla Foundation, Apache Foundation, Free Software Foundation, Wikipedia…;)\n\n**The structure**:\nA distributed system of development AND tightly governed /\nEach developer codes individually, but the whole project relies on the fact that portions of code may be integrated as components of other parts; <marks>1 mark</marks>\n\nOrganisations may have different modes of governance, and have precise ways (processes) to contribute to a project, both technical and social;\n\nThe objective is to guarantee coordination, quality and relevance for the project development (technical) based on contributions of the individuals;\nWhile modulating possible clashes/conflicts between different personalities;\n\n**Examples**:\nOS kernels, Wikipedia, mail programs, GNU, …;\nBuild a deposit of old software (free/open source), for preservation and sharing (with everybody);\nOld open source SW may in fact be at risk of not being publicly available for a variety of reasons, such as sites become proprietary and limit public access, crash of the systems, business decisions;\n\n**Role of collective intelligence**\nIndividuals are expert developers, but act collectively, for public interest, and this becomes a movement that may make a cultural/political difference/impact (the key is high quality, not populism!); <marks>1 mark</marks>\ne.g. the French Public Administration adopts Open Source software and has rejected proprietary products (Microsoft, specifically)\n\n<totalMarks>3</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852473,
+        "content": "Discuss whether it is possible to integrate the expressivity of folksonomies with the authoritativeness of ontologies.",
+        "markscheme": "### Integrating Expressivity of Folksonomies with Authoritativeness of Ontologies\n\nThe integration of folksonomies and ontologies is possible, but it presents several challenges that need to be addressed:\n\n- Folksonomies are created collaboratively by users, leading to an uncontrolled vocabulary and informal metadata, while ontologies have a controlled vocabulary and formal specification of a knowledge domain. <marks>1 mark</marks>\n\n- Folksonomies can introduce ambiguity and noise due to the informal nature of tagging, which can hinder the extraction of accurate ontologies. <marks>1 mark</marks>\n\nPossible approaches to integrate folksonomies and ontologies:\n\n### Expand Queries within Social Tagging Platforms\n\n$$\n\\\text{Expand queries within social tagging platforms}\n$$\n\nTo extract weights for ambiguous tag usage and filter out irrelevant information. <marks>1 mark</marks>\n\n### Update Ontology Vocabulary with Folksonomy Tags\n\n$$\n\\\text{Update ontology vocabulary with folksonomy tags (as metadata)}\n$$\n\nHowever, this may not be feasible or applicable in all domains, especially where content quality must be preserved. <marks>1 mark</marks>\n\n### Re-engineer Ontology Construction with Collaborative Tagging\n\n$$\n\\\text{Re-engineer ontology construction to include collaborative tagging}\n$$\n\nThis approach may not be suitable for expert fields where content quality is crucial. <marks>1 mark</marks>\n\n### Separate but Complementary Integration\n\n$$\n\\begin{aligned}\n\\u0026\\\text{Keep ontologies and folksonomies separate,} \\\\\n\\u0026\\\text{but allow them to work in tandem,} \\\\\n\\u0026\\\text{with controlled feedback from folksonomies.}\n\\end{aligned}\n$$\n\nThis approach allows folksonomies to complement ontologies while maintaining the authoritativeness of ontologies. <marks>1 mark</marks>\n\nIn summary, while integrating folksonomies and ontologies is possible, it requires careful consideration of the trade-offs between expressivity and authoritativeness, and the implementation of appropriate techniques to address ambiguity and noise introduced by folksonomies.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852474,
+        "content": "With the use of an example, explain how a multimedia search in the semantic web would be preferable to a text based search for this student.",
+        "markscheme": "### Multimedia Search in the Semantic Web\n\nThe semantic web enables multimedia searches that go beyond traditional text-based searches, making it preferable for certain scenarios. Here's an example:\n\nSuppose a student is studying nocturnal animals and wants to identify a species based on a sound recording or an image they captured during fieldwork. A multimedia search in the semantic web would be advantageous in this case.\n\n$$\n\\begin{aligned}\n\\u0026\\\text{The student can provide the sound recording or image as input,} \\\\\n\\u0026\\\text{instead of relying solely on text-based descriptions.}\n\\end{aligned}\n$$\n\n<marks>1 mark</marks>\n\n$$\n\\begin{aligned}\n\\u0026\\\text{The semantic web can process and understand the multimedia content,} \\\\\n\\u0026\\\text{leveraging semantic links between different data formats} \\\\\n\\u0026\\\text{(text, audio, images, videos, etc.).}\n\\end{aligned}\n$$\n\n<marks>1 mark</marks>\n\n$$\n\\begin{aligned}\n\\u0026\\\text{The search engine can match the multimedia input} \\\\\n\\u0026\\\text{with relevant information from various sources,} \\\\\n\\u0026\\\text{such as scientific databases, field reports, and expert annotations.}\n\\end{aligned}\n$$\n\n<marks>1 mark</marks>\n\n$$\n\\begin{aligned}\n\\u0026\\\text{The search results can provide comprehensive information,} \\\\\n\\u0026\\\text{including species identification, characteristics, habitats,} \\\\\n\\u0026\\\text{and potentially even conservation status or management recommendations.}\n\\end{aligned}\n$$\n\n<marks>1 mark</marks>\n\nThis multimedia search capability in the semantic web is particularly useful for fields like biology, ecology, and environmental sciences, where multimedia data (sounds, images, videos) play a crucial role in research and documentation.\n\n<totalMarks>4</totalMarks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149049,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.HL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

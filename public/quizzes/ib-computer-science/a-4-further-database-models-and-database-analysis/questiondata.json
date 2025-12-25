@@ -1,0 +1,1473 @@
+[
+  {
+    "id": "014327fd-f886-49e4-99c3-6de2f09e6e1b",
+    "specification": "SolarVision is a renewable energy company that maintains a data warehouse with data on solar panel installations, climate data, and energy output across different regions. They are using this data to optimize energy production and distribution. SolarVision is interested in using data mining to understand regional energy demands and improve distribution.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458319,
+        "content": "(a) (i) Outline one benefit of using a data warehouse for SolarVision’s data.",
+        "markscheme": "- Provides access to historical and current data for analyzing long-term energy production trends <marks>1 mark</marks>\n\n- Consolidates energy production and climate data, aiding in decision-making for distribution strategies <marks>1 mark</marks>\n\n- Enhances reporting capabilities by centralizing data from multiple installations <marks>1 mark</marks>\n\n<note>Award up to [2] marks maximum from these points</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458320,
+        "content": "(a) (ii) Explain why real-time data updates in a data warehouse could be beneficial for SolarVision.",
+        "markscheme": "- Real-time updates allow SolarVision to respond promptly to changes in production or demand <marks>1 mark</marks>\n\n- Supports dynamic adjustments to energy distribution based on current environmental conditions <marks>1 mark</marks>\n\n- Enables real-time monitoring of regional energy output, ensuring efficient distribution of resources <marks>1 mark</marks>\n\n<note>Maximum 2 marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458321,
+        "content": "(b) Describe two challenges SolarVision may face when integrating regional data sources into a centralized data warehouse.",
+        "markscheme": "- Different data formats and standards between regions require complex data transformation processes <marks>1 mark</marks>\n\n- Need for extensive validation procedures to ensure data consistency across regions <marks>1 mark</marks>\n\n- Regional data privacy regulations may restrict sharing of certain data types <marks>1 mark</marks>\n\n- Legacy system compatibility issues when integrating with modern data warehouses <marks>1 mark</marks>\n\n<note>Award up to 4 marks maximum</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458322,
+        "content": "(c) Compare data matching and data mining as techniques that SolarVision could use to understand and improve regional energy distribution.",
+        "markscheme": "- Data Matching compares records from different data sources to identify duplicates or related entries <marks>1 mark</marks>\n\n- Data Matching is useful for consolidating data across regions and ensuring accurate records <marks>1 mark</marks>\n\n- Data Mining analyzes large datasets to identify patterns, such as regional variations in energy usage <marks>1 mark</marks>\n\n- Data Mining provides insights into energy needs and helps in developing data-driven distribution strategies <marks>1 mark</marks>\n\n### Comparison Points:\n\n- Data matching focuses on data accuracy and unique/complete records, while data mining seeks to uncover patterns and trends within the data <marks>1 mark</marks>\n\n- Data mining aids in finding complex patterns for strategic decisions, while data matching focuses on data integration and accuracy <marks>1 mark</marks>\n\n<note>Award up to max 6 marks. Accept other valid comparison points that demonstrate clear understanding of the differences between data matching and data mining in this context.</note>61:T7cf,_Award **\\[6 max\\]**_.\n\nMark as follows:  \nAward **\\[1\\]** for a generic advantage of data mining;  \nAward **\\[1\\]** for expanding on this advantage;  \nAward **\\[1\\]** for linking this to the scenario;  \nSimilarly for a disadvantage;  \nAward **\\[1\\]** for a valid conclusion;\n\n_Advantages of data mining **\\[3 max\\]**_.  \nClustering / cluster analysis allows objects to be treated as one group enabling the uncovering of previously hidden patterns;  \nFor example, cluster analysis may search groups by race or gender to discover if a candidate is unpopular with a demographic;  \nClassification methods (e.g. genetic, rough set, fuzzy set) can be used to recognize patterns that describe the groups to which an item belongs;  \nFor example, classifying voters by income may provide useful information that can affect future publicity strategies;  \nAssociation analysis allows a series of statistical relationships to be further explored or tested;  \nAssociations look for If-then rules that predict a particular stance on a controversial topic (e.g. abortion) may influence the religious voters;\n\n_Disadvantages of data mining **\\[3 max\\]**_.  \nData mining is based on the data collected from individuals;  \nThis data may be sensitive personal information that the individual concerned may not want to be shared;  \nThis personal data may be reaggregated to compromise the privacy and/or anonymity of the data subjects;\n\n_Conclusions **\\[1 max\\]**_.  \nThe development of more sophisticated processing algorithms is inevitable, so although there are potential concerns about the invasive nature of data mining, providing sufficient safeguards are put in place, there is nothing inherently wrong with this;  \nData mining is the start of the slippery slope of the state or multinational companies holding inappropriate quantities of personal data about citizens that is of limited value. Therefore, unless the privacy and/or anonymity of the data subjects can be guaranteed, this is an unethical practice;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 814630,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "075f3bdd-3c8f-472d-8013-e17e954658f3",
+    "specification": "FinBank is considering using a data warehouse to consolidate its historical financial data.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458264,
+        "content": "Define the term data warehouse.",
+        "markscheme": "- A data warehouse is a centralized repository that stores aggregated, historical data from multiple sources <marks>1 mark</marks>\n\n- Primarily designed for analysis and reporting (not transactional processing) and contains both historical and current data to support decision-making <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458265,
+        "content": "Explain two reasons why FinBank might use a data warehouse for financial analysis.",
+        "markscheme": "- Data warehouse enables comprehensive data analysis across multiple time periods, supporting trend analysis <marks>2 marks</marks>\n\n- Consolidates data from different departments, providing a unified view of financial records <marks>2 marks</marks>\n\n<note>Award 2 marks for each well-explained reason. Maximum 4 marks total.</note>\n\n<note>Other valid reasons include:\n- Enhanced query performance for complex analytical queries\n- Secure storage of historical data for year-over-year comparisons</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458266,
+        "content": "Outline one challenge that may arise from using a data warehouse in a financial context.",
+        "markscheme": "- Maintaining data consistency across departments may require complex ETL (Extract, Transform, Load) processes <marks>1 mark</marks>\n\n- Any one of:\n  - High storage and maintenance costs due to the volume of historical data\n  - Ensuring data privacy and security within a data warehouse can be challenging, especially with financial data <marks>1 mark</marks>\n\n<note>Award full marks for any one valid challenge with appropriate explanation</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 765478,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "150c94f7-40ea-4ef5-a8b3-0d6da3bcef33",
+    "specification": "EduBooks Ltd. is a global distributor of educational materials and uses a data warehouse to store data on customer preferences, sales trends, and market research. They aim to use this data to improve targeted marketing strategies.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458314,
+        "content": "(a) (i) Outline why data warehousing is beneficial for long-term business intelligence.",
+        "markscheme": "- Data warehousing allows historical data to be stored and used for long-term trends and predictions <marks>1 mark</marks>\n\n- Supports in-depth business intelligence over time, aiding in strategic planning and consolidates data from various sources for holistic trend analysis and forecasting <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458315,
+        "content": "(a) (ii) Outline one reason why EduBooks would choose to use a data warehouse instead of operational databases for analytics.",
+        "markscheme": "- Data warehouses are optimized for complex queries and reporting, unlike operational databases that handle transactions <marks>1 mark</marks>\n\n- Reduces workload on operational systems allowing uninterrupted analytics processing OR enables efficient querying and faster access to aggregated data <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458316,
+        "content": "(b) Explain the importance of data cleaning in EduBooks' ETL process before loading data into the warehouse.",
+        "markscheme": "- Removes inconsistencies (e.g., duplicate records, incorrect entries) improving analysis accuracy <marks>1 mark</marks>\n\n- Ensures high data quality and standardized formats (e.g., currency, dates) leading to more reliable insights and uniformity in the data warehouse <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458317,
+        "content": "(c) Compare the techniques of cluster analysis and classification as methods for identifying patterns in EduBooks’ data.",
+        "markscheme": "- Cluster Analysis groups data based on similarities (e.g. customer demographics, purchase behavior) <marks>1 mark</marks>\n\n- Cluster analysis helps identify customer segments with shared characteristics like preferred book genres <marks>1 mark</marks>\n\n- Classification categorizes data based on predefined labels (e.g. new vs returning customers) and uses demographics/behavior for targeted marketing <marks>1 mark</marks>\n\n- Cluster analysis is unsupervised (finds natural groups) while classification is supervised (uses existing categories) <marks>1 mark</marks>\n\n- Classification requires labeled training data, while cluster analysis works with unlabeled data <marks>1 mark</marks>\n\n- Cluster analysis is better for exploratory analysis, while classification is more suited for structured, targeted queries <marks>1 mark</marks>\n\n<note>Award marks for valid comparisons between the two techniques in the context of EduBooks' data</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458318,
+        "content": "(d) Describe how predictive modeling could be used by EduBooks to forecast popular book genres for next season.",
+        "markscheme": "- Uses historical sales data to identify patterns and trends in popular book genres <marks>1 mark</marks>\n\n- Analyzes key factors including seasonality, customer purchase history, and market trends to predict future demand <marks>1 mark</marks>\n\n- Enables EduBooks to optimize inventory management and marketing strategies by focusing on predicted high-demand genres <marks>1 mark</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 767768,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "178dda96-bf06-445b-be97-29ee9feecb64",
+    "specification": "BrightEnergy uses predictive modeling to optimize inventory management for its solar equipment.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458303,
+        "content": "Define predictive modeling.",
+        "markscheme": "- Predictive modeling uses historical data to make forecasts about future events or trends <marks>1 mark</marks>\n\n- Involves statistical or machine learning techniques to predict outcomes, such as demand for inventory <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458304,
+        "content": "Explain two benefits of predictive modeling for BrightEnergy’s inventory management.",
+        "markscheme": "- Helps avoid overstock and understock situations by optimizing inventory levels <marks>1 mark</marks>\n\n- Improves demand forecasting accuracy, enabling more efficient production planning <marks>1 mark</marks>\n\n- Supports budgeting process by projecting future inventory costs based on expected sales patterns <marks>1 mark</marks>\n\n- Enables proactive restocking of high-demand items, leading to improved customer satisfaction <marks>1 mark</marks>\n\n<note>Award marks for any two valid benefits, maximum 2 marks per benefit</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458305,
+        "content": "Outline one limitation of predictive modeling for inventory forecasting.",
+        "markscheme": "- Relies heavily on historical data, which may not account for rapid shifts in market demand <marks>1 mark</marks>\n\n- May need frequent model updates to remain accurate as customer preferences change <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 832153,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3cb2f4b3-aa74-4820-acf5-6e0029c7653e",
+    "specification": "HealthPlus Clinic, an international healthcare network, is considering an object-oriented database (OODBMS) to handle complex multimedia patient records, such as X-rays and MRI scans, as well as standard medical data.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458254,
+        "content": "Define object-oriented database.",
+        "markscheme": "- An object-oriented database stores data in objects that encapsulate both data and operations <marks>1 mark</marks>\n\n- Supports complex data types, such as multimedia files, directly within each object <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458255,
+        "content": "Describe one advantage and one limitation of using object-oriented databases for HealthPlus Clinic.",
+        "markscheme": "- Advantage (any one): <marks>2 marks</marks>\n  - Efficiently handles complex/multimedia data like patient images/records\n  - Integrates well with object-oriented programming languages for better software compatibility \n  - Supports inheritance which reduces data duplication across similar patient record types\n\n- Limitation (any one): <marks>2 marks</marks>\n  - Often lacks standard query language support making complex queries more difficult\n  - Requires specialized programming knowledge leading to increased training costs\n\n<note>Award full marks for any reasonable advantage and limitation relevant to a healthcare context</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458256,
+        "content": "Outline one reason why a relational database might be preferable for other applications at HealthPlus.",
+        "markscheme": "- Relational databases are optimized for structured data, making them more efficient for simpler tasks like managing patient appointments <marks>1 mark</marks>\n\n- Relational databases use SQL, making them easier to manage and query for standardized reports <marks>1 mark</marks>\n\n- Relational models offer better support for transactional data, essential for routine healthcare operations <marks>1 mark</marks>\n\n<note>Award any ONE valid reason [2 marks]</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 839456,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "4601b1d8-cb2c-478f-8a35-57f5581c2667",
+    "specification": "A telecommunications company wants to use association analysis to analyze call and internet usage patterns.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458300,
+        "content": "Define association analysis.",
+        "markscheme": "- Association analysis identifies relationships between variables, often used to find items frequently bought together <marks>1 mark</marks>\n\n- Used in market basket analysis to uncover associations within customer behavior <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458301,
+        "content": "Explain how association analysis could help the company in marketing its services.",
+        "markscheme": "- Helps identify bundles of services that customers frequently use together <marks>1 mark</marks>\n\n- Allows targeting customers with similar profiles for cross-promotional offers <marks>1 mark</marks>\n\n- Can inform product bundling strategies, increasing revenue from existing customers <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458302,
+        "content": "Describe one limitation of association analysis in this context.",
+        "markscheme": "- Identifies false correlations where associations are coincidental and not meaningful <marks>1 mark</marks>\n\n- Requires large datasets to be reliable, which may not be available for smaller customer segments <marks>1 mark</marks>\n\n<note>Award marks for either point</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 881857,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "527a7aae-ae33-4e9c-91a7-e62fb29ac370",
+    "specification": "CityGov is using link analysis to understand relationships between public services and community needs.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458306,
+        "content": "Define link analysis.",
+        "markscheme": "- Link analysis identifies relationships between data items, useful in identifying associations <marks>1 mark</marks>\n\n- Often used to find connections within networks, such as social connections or transactional links <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458307,
+        "content": "Explain one way CityGov could use link analysis to improve service delivery.",
+        "markscheme": "- Identify links between service usage and community demographics <marks>1 mark</marks>\n\n- Use these links to optimize resource allocation and service delivery <marks>1 mark</marks>\n\n- Analyze correlations in service needs based on geographic location/patterns to aid strategic planning OR identify service gaps based on usage patterns/public feedback <marks>1 mark</marks>\n\n<note>Award marks for any reasonable explanation that demonstrates understanding of how link analysis can improve service delivery</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458308,
+        "content": "Outline one challenge of implementing link analysis in public service data.",
+        "markscheme": "- Inconsistent data formats across public service datasets making link analysis difficult <marks>1 mark</marks>\n\n- Need for robust data privacy/security measures due to sensitive community information <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828628,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "597b4412-786a-4831-8189-49de76b48392",
+    "specification": "The collection, storage and sharing of data is becoming increasingly important for organizations who have a choice about which type of database to use to store their data. Two examples of database types are relational and object-oriented.\n\nThe 2016 US presidential election was seen to be a victory for data analytics. Companies that specialize in analytics use data warehouses.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 23336,
+        "content": "Explain **two** advantages of using a relational database rather than an object-oriented database.",
+        "markscheme": "_Award **\\[4 max\\]**_.  \nStandards and support are available for RDB…  \n…make it more stable / easier to resolve issues / easier to recruit staff;\n\nMore user tools exist for RDBs…  \n…such as report generators / mail merge / security level permissions / concurrent access.\n\nEasier to visualise data and relationships…  \n…so more likely to have a correctly modelled database i.e. has no redundancy / improved integrity\n\nRDB tables and relationships are simple to implement…  \n…an OODB requires an understanding of concepts of OOP;\n\n_Mark as **\\[2\\]** and **\\[2\\]**_.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 23337,
+        "content": "State **two** characteristics of a data warehouse.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \nRepository data stored are historical/time variant;  \nData is collected from different sources;  \nOLAP systems for reporting and data analysis (e.g. data mining) / provides businesses with information for informed decisions;  \nProvides tools so that data can be validated, reformatted, reorganized, summarized, and restructured;  \nOptimised for data retrieval;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 23338,
+        "content": "Outline why data needs to be transformed before it can be loaded into the data warehouse.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \n_Data is from my different external sources and (therefore) in many different formats;_  \n_For example, dates may be dd/mm/yy or mm/dd/yy or yy/mm/dd (allow any valid example);_  \n_To allow meaningful analysis, it must be in the same format/standardised;_",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 23339,
+        "content": "Outline why opinion poll data and other election data are timestamped when added to the data warehouse.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \n_Notes: maximum marks only if reference is made to the scenario_  \n_Do not award marks just for a description of time-stamping_\n\nThe usefulness of information is often time dependent;  \n_Example relating to the US presidential election, such as_  \nElectoral opinions before a public debate may have less value than those after the debate;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 23340,
+        "content": "Outline why analytics companies use link analysis.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \n_Notes: don’t accept the word “link” on its own as a descriptor_.  \n_maximum marks only if reference is made to the scenario_.\n\nThey use link analysis in order to establish relationships / associations between different data sets / different entities in the same data set;\n\n_Examples relating to the US presidential election, such as_:  \nHow people voted in relation to some other factor, e.g. the level of use of social media / where they took their vacations / size of family …;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 23341,
+        "content": "Outline why analytics companies use deviation detection.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \n_Note: maximum marks only if reference is made to the scenario_\n\nThey look for any unusual activity (anomaly pattern) in transactions;\n\n_Examples relating to the US presidential election, such as_  \nUnusual switch in pre-electoral voting opinions;  \nSudden pro-candidate or anti-candidate sentiment in a particular state;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 23342,
+        "content": "Once data has been loaded into a data warehouse it can be mined. The use of data analytics is believed to have been important to the outcome of the US election campaign.\n\nDiscuss whether the advantages of data mining techniques in this scenario outweigh the disadvantages.",
+        "markscheme": "$61",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162042,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.HL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5b49782e-4846-4920-ad32-eb1ce70b72a7",
+    "specification": "GlobalInvest is an international investment firm that uses a data warehouse to store and analyze market data from different regions to help make informed investment decisions. They plan to use this data to develop new financial products based on client needs.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458309,
+        "content": "(a) (i) Define the term data warehouse.",
+        "markscheme": "- A data warehouse is a centralized storage system that aggregates historical data from multiple sources <marks>1 mark</marks>\n\n- Designed for complex queries, reporting, and analysis rather than transactional processing AND contains both historical and current data to support long-term decision-making <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458310,
+        "content": "(a) (ii) Outline one reason why GlobalInvest might use a data warehouse for their market data.",
+        "markscheme": "- Any one of:\n\n- Enables analysis of global trends across regional markets for informed investment decisions <marks>2 marks</marks>\n\n- Stores historical data, allowing analysts to identify patterns and trends over time <marks>2 marks</marks>\n\n- Reduces the load on operational databases, improving the efficiency of transaction processing systems <marks>2 marks</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458311,
+        "content": "(b) Outline why the transformation step in ETL is necessary before loading data into GlobalInvest’s data warehouse.",
+        "markscheme": "- Data formats are standardized and made compatible with warehouse schema <marks>1 mark</marks>\n\n- Data quality is improved through cleansing and transformation, ensuring only relevant/structured data enters warehouse for reliable analysis <marks>1 mark</marks>\n\n<note>Award marks for any reasonable explanation of why transformation is necessary</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458312,
+        "content": "(c) Compare association analysis and sequential pattern analysis as data mining techniques that GlobalInvest could use to analyze investment behavior.",
+        "markscheme": "- Association Analysis: <marks>1 mark</marks>\n  - Identifies relationships between variables like correlations between stock types in client portfolios\n  - Useful for finding combinations of investments commonly held together\n\n- Sequential Pattern Analysis: <marks>2 marks</marks>\n  - Identifies sequences of events like typical investment patterns based on market conditions\n  - Helps forecast which assets clients might purchase after specific triggers\n\n- Comparison: <marks>3 marks</marks>\n  - Association focuses on static relationships, while sequential analysis considers event order over time\n  - Sequential analysis supports trend forecasting, while association is better suited for static co-occurrence relationships\n  - Sequential analysis requires larger dataset and higher processing power due to complexity\n  - Association analysis is simpler to implement, making it useful for identifying foundational relationships before complex pattern analysis\n\n<note>Award marks for valid comparison points that demonstrate clear understanding of the differences between the two techniques</note>63:T462,_Award **\\[6 max\\]**_.  \n_Award **\\[1\\]** for a description of cluster analysis_  \n_Award **\\[1\\]** for description of cluster analysis being used to find patterns_  \n_Award **\\[1\\]** for a description of link analysis_  \n_Award **\\[1\\]** for a description of link analysis being used to find patterns_  \n_Award up to **\\[2\\]** for comparison between the two techniques_\n\n**Cluster Analysis**  \nCluster analysis groups customers by age / according to different factors, such as region/location;  \nTherefore, it enables comparison between groups;\n\n**Classification**  \nA classifier or model is developed using training sets of data;  \nNew data is then added to the model and compared against the predicted outcomes / new classifiers may be developed;\n\n**Discussion**  \nClassification requires prior knowledge of the customer base, cluster analysis does not;  \nData can be classed in new samples using classification whereas for cluster analysis only suggests groups based upon patterns in data;  \nLabelled samples from a set of classes is required for classification whereas for cluster analysis unlabelled samples will do;64:T549,_Award **\\[5 max\\]**_.  \n_Award **\\[1\\]** for an outline of customer segmentation_  \n_Award **\\[1\\]** for an outline of link analysis_  \n_Award up to **\\[3 max\\]** for use by ZCC to improve marketing strategies_\n\n**Customer segmentation**  \nDivides a customer base into groups of individuals that are similar in specific ways relevant to marketing, such as age, gender, order of the type of paper, frequency of orders placed and the size of the orders normally placed;  \nassign each customer to one of the segments;  \nA typical segmentation makes each segment distinct from other segments (different segments have different needs), it is homogeneous within the segment (exhibits common needs);  \nsegmenting is using borders to form groups;  \nSegmentation groups objects into similar groups;  \nThe resulting groups contain members that are more similar to each other than they are to other groups;\n\n**Link Analysis**  \nLoad a claim and runs a query back to the database to find all other claims sharing any similar attributes;  \nshow matches on the address of a claimant in the original case being investigated;  \nNow combine matches-merge identical nodes. So, we can more easily see unusual connections;  \nOnce seen a suspicious link, accept or escalate;  \nRepresenting data as a network offers an engaging way for analysts to rapidly understand events;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458313,
+        "content": "(d) Describe how deviation detection can be applied to identify irregular investment patterns among clients.",
+        "markscheme": "- Identifies outliers or unusual investment patterns in client portfolios <marks>1 mark</marks>\n\n- Flags accounts with transactions significantly outside typical ranges or frequency <marks>1 mark</marks>\n\n- Enables targeted reviews of flagged accounts to investigate potential risks or compliance issues <marks>1 mark</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 781323,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5d09c17c-c649-40b0-913a-88f4adfea13c",
+    "specification": "_ZCC_ has a chain of offices that sell different types of paper to customers all over the world. They have data stored in their data warehouses that will help them make important marketing decisions for the future, as they have plans to diversify into other products like gift-wrappers, scribble-pads, stationery, books and calculators.\n\n_ZCC_ is going to use data mining techniques to discover patterns in their data.\n\nThe company has customers who have missed the payment deadline for their purchases from _ZCC_.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 18466,
+        "content": "Outline why data warehousing is time dependent.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \nData warehouses contain both historical and current data;  \nTimestamps are required to compare data from different times;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 18467,
+        "content": "Outline **one** reason why _ZCC_ uses a data warehouse.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \nIncreased Query and System Performance;  \ndata warehouse is built for analysis and retrieval of data rather than efficient upkeep of individual records (i.e. transactions);\n\nTimely Access to Data;  \nETL, are used within a data warehouse environment. These routines consolidate data from multiple source systems and transform the data into a useful format that enable quick querying;\n\nEnhanced Data Quality and Consistency;  \nData from the various business units and departments is standardized and the inconsistent nature of data from the different sources is removed;  \nIndividual business units will start to utilize the same data repository as the source system for their individual queries and reports;\n\nHistorical Intelligence;  \nData warehouse stores large amounts of historical data and time-period analysis, trend analysis, and trend prediction thus allowing for advanced reporting and analysis of multiple time-periods;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 18468,
+        "content": "Outline why transformation of the data is necessary prior to it being loaded into the data warehouse.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \nWhen the data is collected from different sources each source will have their own standards if we have two different data sources A and B;  \nSelection of the data that is going to be useful in analysis – the different offices will have data relevant only to them, such as staff names, etc.;  \nStandardization of the data – the company may have imposed a standard on all its offices, but this is not always the case, and the data will certainly have to be Checked, e.g. date formats are different in different countries;  \nOther transformation techniques that students may give as examples are more like:\n\n*   Cleaning (e.g. “Male” to “M” and “Female” to “F” etc.)\n*   Filtering (e.g. selecting only certain columns to load)\n*   Enriching (e.g. Full name to First Name , Middle Name , Last Name)\n*   Splitting a column into multiple columns and vice versa.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 18469,
+        "content": "Compare cluster analysis and classification as techniques for discovering patterns in_ZCC_'s data.",
+        "markscheme": "$63",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 18470,
+        "content": "Describe how the process of deviation detection can be applied to identify customers who are likely to miss the payment deadline for their purchases from _ZCC_.",
+        "markscheme": "_Award **\\[3 max\\]**_.  \nAccess the customer payment details for purchases of fairly large orders from the data warehouse;  \nFor a given group (and for a particular period/given a range for timestamp) of customers;  \nIdentify the outliers/customers who have defaulted more than a fixed number of times in payment after running the deviation detection (multiple if-then-else statements) algorithm;  \nList the names of those customers;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 18471,
+        "content": "_ZCC_ is aware that other data mining and detection techniques will allow more informed marketing decisions to be made.\n\nExplain how database segmentation and link analysis can be used by _ZCC_ to improve their marketing strategies.",
+        "markscheme": "_Award **\\[5 max\\]**_.  \n_Award **\\[1\\]** for an outline of customer segmentation_  \n_Award **\\[1\\]** for an outline of link analysis_  \n_Award up to **\\[3 max\\]** for use by ZCC to improve marketing strategies_\n\n**Customer segmentation**  \nDivides a customer base into groups of individuals that are similar in specific ways relevant to marketing, such as age, gender, order of the type of paper, frequency of orders placed and the size of the orders normally placed;  \nassign each customer to one of the segments;  \nA typical segmentation makes each segment distinct from other segments (different segments have different needs), it is homogeneous within the segment (exhibits common needs);  \nsegmenting is using borders to form groups;  \nSegmentation groups objects into similar groups;  \nThe resulting groups contain members that are more similar to each other than they are to other groups;\n\n**Link Analysis**  \nLoad a claim and runs a query back to the database to find all other claims sharing any similar attributes;  \nshow matches on the address of a claimant in the original case being investigated;  \nNow combine matches-merge identical nodes. So, we can more easily see unusual connections;  \nOnce seen a suspicious link, accept or escalate;  \nRepresenting data as a network offers an engaging way for analysts to rapidly understand events;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179215,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.HL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "68bd6a6d-c59b-4e57-9f88-67b3aec0e824",
+    "specification": "WorldAnalytics uses data segmentation to categorize its clients for marketing purposes.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458290,
+        "content": "Define data segmentation.",
+        "markscheme": "- Data segmentation divides a dataset into distinct groups based on similar characteristics <marks>1 mark</marks>\n\n- Used to tailor marketing strategies to each group's unique needs <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458291,
+        "content": "Explain two benefits of data segmentation for WorldAnalytics.",
+        "markscheme": "- Allows for targeted marketing by addressing specific group needs and preferences <marks>2 marks</marks>\n\n- Optimizes resource allocation by enabling focus on high-value customer segments <marks>2 marks</marks>\n\n<note>Award 2 marks for each well-explained benefit. Accept other valid benefits such as improved customer satisfaction or product development insights.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458292,
+        "content": "Describe one challenge of implementing segmentation in a large dataset.",
+        "markscheme": "- Complexity increases with dataset size, making management and analysis more difficult <marks>1 mark</marks>\n\n- Risk of oversimplification where diverse individuals in a segment might not respond similarly OR requires ongoing adjustments as customer behaviors change over time <marks>1 mark</marks>\n\n<note>Award marks for any ONE valid challenge clearly explained</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 883573,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6994488c-f23a-4593-9668-1ae68e2a328d",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331352,
+        "content": "Outline what is meant by a database management system.",
+        "markscheme": "Award [1] for identifying a feature of a database management system and [1] for an expansion up to [2 max].\n\nDatabase management system is an application software that allows users to define/create/maintain a database / provides (controlled) access to the data.\n\nExamples of database applications are computerized library, inventory, flight reservation, etc.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331353,
+        "content": "Outline one advantage of using beta testing prior to the release of a new product.",
+        "markscheme": "Award [1] for using beta testing and [1] for an expansion up to [2 max].\n\nBeta testing is done from the user/client perspective;\n\nSo, requirement mismatches can be easily identified;\n\nThe real users have an opportunity to test a new product before it is (publicly) released;\n\nSo, user acceptance is assured;\n\nAny bugs identified could be (easily) fixed before the public release of the product;\n\nSo, quality of the product is enhanced;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1132170,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18N.1.SL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "706be20c-6ce4-4b27-beb2-5b18543719ab",
+    "specification": "An image processing system analyses colour images of architectural landscapes. The system compares any new images with existing ones stored in a knowledge base. The purpose of the system is to extend the knowledge base with images of the same scenes taken either from different perspectives or at different times of the year or with different weather conditions.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 19156,
+        "content": "Explain how cluster analysis can be used to achieve the aims of the system that is described above.",
+        "markscheme": "_Award **\\[4 max\\]**._  \nCluster analysis will attempt to group together images;  \nInto groups that have certain similarities;  \nThis will be achieved by looking at characteristics;  \nSuch as the presence of horizontal/vertical lines/windows/spires etc.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 19157,
+        "content": "Discuss the appropriateness of using genetic algorithms to compare the processed images with those stored in the knowledge base.",
+        "markscheme": "_Award **\\[6 max\\]**:_  \n_Award **\\[2\\]** + **\\[2\\]** + **\\[2\\]**_.\n\n_Award **\\[2\\]** for a description of GA, such as:_  \nGA uses a fitness function (based on stored data);  \nTo validate/discard the “adequacy” of some detected features;\n\n_Award **\\[2\\]** for one reason for appropriateness with amplification._  \nThe features in images have been extracted in previous processing;  \nAnd can be represented in a suitable way to be used with genetic algorithms;\n\n_Award **\\[2\\]** for one reason against appropriateness with amplification._  \nOne has to decide which features shall drive the recognition process;  \nChoosing the wrong feature may lead to incorrect results;\n\nIf the GA merges similar features to build broad classes;  \nThen the recognition may not be precise enough;\n\nIf the GA focuses on several small details taken in isolation;  \nA limited number of features may be recognised;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179237,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.HL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "82922f54-a2c8-4ba2-b363-e3225edb6f03",
+    "specification": "ShopSmart is implementing ETL processes to standardize sales data across its stores.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458293,
+        "content": "Define ETL.",
+        "markscheme": "- ETL stands for Extract, Transform, Load <marks>1 mark</marks>\n\n- Process to prepare and transfer data into a data warehouse; ensures data is correctly formatted and consistent across different sources <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458294,
+        "content": "Describe two benefits of using ETL for ShopSmart’s data warehouse.",
+        "markscheme": "- Data standardization/consistency across stores <marks>1 mark</marks>\n\n- Data cleansing (removing duplicates, error correction) <marks>1 mark</marks>\n\n- Faster data retrieval through pre-processing <marks>1 mark</marks>\n\n- Transforms raw data into usable format for reporting/business intelligence <marks>1 mark</marks>\n\n<note>Award 2 marks maximum for any two valid benefits</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458295,
+        "content": "Outline one challenge associated with ETL processes.",
+        "markscheme": "- Data extraction from legacy systems may be difficult and time-consuming <marks>1 mark</marks>\n\n- Complexity increases with multiple data sources, making ETL management challenging <marks>1 mark</marks>\n\n<note>Award marks for any ONE valid challenge. Other valid responses include:\n- Significant computational resources needed for large datasets\n- Data quality and consistency issues across sources\n- Integration of different data formats and structures</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 820884,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a59a6160-c160-454b-99da-414a1504f67b",
+    "specification": "The Ministry of Tourism intends to include data from a number of sources in a data warehouse in an attempt to improve the services the tourism companies offer to their customers.\n\nThe Ministry of Tourism will use data mining to provide the Government with information that it can use to promote and support tourism in the country.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854390,
+        "content": "Explain the importance of link analysis in exploring patterns in data mining.",
+        "markscheme": "### Explain the importance of link analysis in exploring patterns in data mining.\n\nLink analysis technique is used to analyse connections/links between small instances of relational databases / only on required datasets of database/; <marks>1</marks>\n\n(But) it can also be applied on large number of databases to show the relationships between these databases; <marks>1</marks>\n\nLink analysis is important because it discovers new relations in relational databases / new patterns of interest / checks the similarity between the datasets / finds anomalies where old/known patterns are violated; <marks>1</marks>\n\n<totalMarks>3</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854391,
+        "content": "Outline **one** ethical problem that may result from data mining.",
+        "markscheme": "### Outline one ethical problem that may result from data mining\n\n<marks>2 marks</marks>\n- Data mining raises privacy concerns when people are traced and their actions are analyzed without their knowledge\n- Data mining creates people/tourist/customer files with a tendency of judging and treating people on the basis of group characteristics instead of on their own individual characteristics\n- Data mining can provide information that could be used unethically, for example, increasing profits by selling this information to others or by targeting return tourists with information obtained on their previous visits",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854392,
+        "content": "Identify **four** sources of information that could be incorporated in the data warehouse.",
+        "markscheme": "### Sources of information for data warehouse\n\n- <marks>1 mark</marks> Sources of travel information such as airports, ports, bus/train\n- <marks>1 mark</marks> Sources of personal data about tourists (such as age, gender, etc.)\n- <marks>1 mark</marks> Sources of social data about tourists (such as family status, occupation, economic circumstances, etc.)\n- <marks>1 mark</marks> Sources of information about the tourism products and services these tourists booked such as:\n  - accommodation (hotels, camps, apartments)\n  - attractions (natural parks, palaces, museums)\n  - activities (yachting, biking, diving, fishing, surfing)\n\n<totalMarks>4</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854393,
+        "content": "Outline **two** differences between a data warehouse and database.",
+        "markscheme": "### Method #1\n\nDatabase is based on operational processing; <marks>1 mark</marks>\nWhilst data warehouse is based on informational processing; <marks>1 mark</marks>\n\nThe operations on databases consist of transactions; <marks>1 mark</marks>\nWhilst operations on data warehouse consist of queries; <marks>1 mark</marks>\n\n### Method #2\n\nDatabase is used for everyday transactions; <marks>1 mark</marks>\nWhilst data warehouse is used for decision support; <marks>1 mark</marks>\n\nDatabase mainly stores current data; <marks>1 mark</marks>\nWhilst data warehouse stores historical data; <marks>1 mark</marks>\n\n### Method #3\n\nData in the database is always up to date/accurate; <marks>1 mark</marks>\nWhilst the data in data warehouse is maintained over time; <marks>1 mark</marks>\n\nData in the database is simple/primitive/detailed; <marks>1 mark</marks>\nWhilst data warehouse holds summarized/consolidated data; <marks>1 mark</marks>\n\n### Method #4\n\nThe type of access to data in database is read/write; <marks>1 mark</marks>\nWhilst mostly read only access for the data stored in data warehouse; <marks>1 mark</marks>\n\nDatabase size is smaller (for example in up to 10GB); <marks>1 mark</marks>\nThan the size of data warehouse (for example 100GB to TB); <marks>1 mark</marks>\n\n### Method #5\n\nView of data in database is flat/relational; <marks>1 mark</marks>\nWhilst the view of data in data warehouse is multidimensional; <marks>1 mark</marks>\n\nUsers (end-users) of the database are common users (for example customers, tourists, clerks, etc.); <marks>1 mark</marks>\nWhilst end-users of data warehouse are knowledge users (for example, analysts, managers, executives); <marks>1 mark</marks>\n\n### Method #6\n\nThe number of database users is greater; <marks>1 mark</marks>\nWhilst the data in data warehouse is used by smaller number of people; <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854394,
+        "content": "Explain how the Extract, Transform, Load (ETL) processes can be used to address the problems related to data migration.",
+        "markscheme": "### Extract data\n- <marks>1 mark</marks> Pulling data from different source databases/ from various source systems (e.g. MS Access, SQL Server, Oracle, etc.).\n\n### Transform data\n- <marks>1 mark</marks> Trimming for white space/ proper data type/do some validation, etc.\n\n### Load data\n- <marks>1 mark</marks> Transfer data into data warehouse/ data mart/operational data store so it can be used for the mining processes within the data warehouse.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854395,
+        "content": "Explain how cluster analysis can be used to improve the advertising strategy of the tourism companies.",
+        "markscheme": "### Cluster Analysis\n\nCluster analysis can be used to subdivide tourists into distinct subsets or groups based on their characteristics and preferences. Each subset or cluster can then be targeted as a specific market segment for advertising and promotion of relevant tourism products and services. <marks>2 marks</marks>\n\n$$\n\\\text{Explanation related to tourism products/services:}\n$$\n\n- For a cluster of \"young tourists with limited budget\", music festivals, sports events, and budget accommodation options could be advertised to maximize revenue from this segment. <marks>1 mark</marks>\n\n- For a cluster of \"tourists traveling with young children\", activities, sports, games, and family-friendly hotels or resorts could be promoted to cater to their specific needs. <marks>1 mark</marks>\n\n- For a cluster of \"older tourists influenced by cost-value considerations and/or seeking secure or quiet environments\", promotions like \"stay 7 days and pay for 6\" or advertising hotels located in peaceful, secure areas away from city centers could be targeted towards this segment. <marks>1 mark</marks>\n\n<note>Maximum 4 marks</note>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 764927,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.HL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "aec0221f-9e89-4d6b-85db-eae61ee66a63",
+    "specification": "_Basking Coats_ is a business that sells textile products such as shirts, coats and trousers. The company was formed in 1970 and has numerous shops in Europe and South-East Asia. To ensure their marketing is targeted at appropriate customers, _Basking Coats_ has asked _Singalytics_, a data analytics company, to assist them in improving their marketing strategy.\n\nExtract, Transform, Loading (ETL) processes can be used to clean up data for use in a database warehouse. When ETL is carried out, certain precautions should be taken.\n\nData in the _Singalytics_ data warehouse is stored with a timestamp.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 19692,
+        "content": "Describe how deviation detection can be used to analyse this data.",
+        "markscheme": "_Award up to **\\[2 max\\]**_.  \nDeviation detection is a statistical technique;  \nAppropriate marketing of product;  \nWhich is used to detect outlying data that does not fit the assumed model;  \nTherefore it can be used to predict the trends and patterns of demand for certain consumer goods in the future;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 19693,
+        "content": "Outline why data warehouses tend to use unnormalized data sets.",
+        "markscheme": "_Award up to **\\[3 max\\]**_.  \nTo speed query execution, which can be especially important in data warehouses used by _Singalytics_;  \nMay effectively be used in data warehouses as they contain pre-joined tables that package data for common uses;  \nIf the data is all present in a single table, there will be no need for joins, hence the selects can be done very quickly;  \nA single table with all the required data allows much more efficient index usage;  \nIf there is heavy read load and when the application is read intensive;  \nIf the columns are indexed properly, then results can be filtered and sorted by utilizing the same index;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 19694,
+        "content": "Identify **three** precautions to be taken before extraction is carried out on the database.",
+        "markscheme": "_Award up to **\\[3 max\\]**_.  \nTo retrieve all the required data from the source system with as little resources as possible;  \nDesigned in a way that it does not affect the source system;  \nIn terms or performance/ response time/ locking;  \nMakes it accessible for processing on the data;  \nEnsuring that historical data being extracted can be read by the current systems;  \nEnsuring the different data formats being extracted can all be converted or scrubbed to become readable by the system and able to be formatted;  \nEnsuring that the data is relevant to what the user wishes to extract and utilise;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 19695,
+        "content": "Outline why data warehousing is time dependent.",
+        "markscheme": "_Award up to **\\[2 max\\]**_.  \nThe content in the data warehouse is only valid for a time period;  \nBecause the data undergoes changes dynamically;  \nA data warehouse's focus on change over time is time variant;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 19696,
+        "content": "Explain why _Basking Coats_ could use association analysis to improve the marketing of its products.",
+        "markscheme": "_Award up to **\\[4 max\\]**_.\n\n_Award **\\[2 max\\]** for the explanation and **\\[2 max\\]** for the example(s)_.\n\n**Associations**:  \nCorrelate the presence;  \nof a set of items with another range of values for another set of variables;  \nBreaks up data sets by variables such as gender, location, age;  \nIt may be used to detect patterns independently from the geographic region,  \nfemales buy more dark colour trousers than males;\n\n_**Examples**_:  \nwhen a female retail shopper buys a cotton shirt, she is likely to buy a stole.  \nAssociations of the type Full arm formal shirts => Dark colour trousers; Full arm formal shirts => cufflinks may produce enough confidence and support to be valid association rules of interest;  \nIf the application area has a natural classification of the item sets into hierarchies,  \ndiscovering associations within the hierarchies is of no particular interest;  \nSpecifically its associations across hierarchies;\n\n_**Note:** For generic responses award **\\[2 max\\]**_.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 19697,
+        "content": "_Basking Coats_ has decided to use an object-oriented database rather than a relational database to store its data.\n\nExplain why _Basking Coats_ would use an object-oriented database rather than a relational database to store its data.",
+        "markscheme": "_Award up to **\\[6 max\\]**_.\n\n_Award **\\[3 max\\]** for the feature(s) and **\\[3 max\\]** for supporting__explanation/examples_.\n\n**Features**:  \nEnhanced modelling capabilities;  \nExtensibility/support new data types;  \nObject DBMS stores more complex data and relationships;  \nImproved performance;  \nReusability;  \nEliminates need for user defined keys;  \nEliminates need for Joins;\n\n_**Examples**_:  \nInheritance property, we can re-use the attributes (size, fabric) and functionalities;  \nIt reduces the cost of maintaining the same data multiple times;  \nAll this information is encapsulated and, there is no fear being misused by other objects. If we need any new feature we can easily add new class inherited from parent class and that adds new features;  \nReduces the overhead and maintenance costs;  \nSo it becomes more flexible if any changes and apparel business changes with fashion needs;  \nCodes are re-used because of the inheritance feature;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179205,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.HL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "bb324963-fee0-4aa3-ba30-36ebfec208cb",
+    "specification": "A medical research organization is using cluster analysis to study disease patterns among patients.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458267,
+        "content": "Define cluster analysis.",
+        "markscheme": "- Cluster analysis is a data mining technique that groups data into clusters based on similarities <marks>1 mark</marks>\n\n- Used to identify patterns and trends within datasets <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458268,
+        "content": "Explain how cluster analysis could be used in this scenario.",
+        "markscheme": "- Groups patients based on disease symptoms to reveal potential new disease categories <marks>1 mark</marks>\n\n- Identifies common risk factors shared by patients within specific clusters <marks>1 mark</marks>\n\n- Highlights areas needing further research, particularly for patients with similar symptoms but different diagnoses <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458269,
+        "content": "Outline two advantages of using cluster analysis for medical research.",
+        "markscheme": "- Allows for the discovery of patterns that may be missed through traditional analysis <marks>2 marks</marks>\n\n- Facilitates grouping patients by common traits, enabling targeted treatment plans <marks>2 marks</marks>\n\n<note>Award up to 2 marks for each well-explained advantage. Accept other valid advantages related to medical research applications.</note>\n\n<note>Alternative valid points include:\n- Reduces research time through automated data grouping\n- Helps identify patient subgroups for personalized treatment trials</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 799966,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "bf661d31-285c-463d-b578-a6f95b2ac3a7",
+    "specification": "MedLink Health Organization uses a centralized data warehouse to consolidate patient records across multiple hospitals for data analysis and research. MedLink is also considering link analysis to study relationships between diseases and treatments.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458260,
+        "content": "Outline one reason why MedLink might use a data warehouse for health research.",
+        "markscheme": "- Consolidates data across multiple hospitals into a single repository <marks>1 mark</marks>\n\n- Enables comprehensive analysis of long-term patient outcomes and treatment effectiveness trends <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458261,
+        "content": "Describe one challenge MedLink may face in ensuring data accuracy when integrating data from different hospitals.",
+        "markscheme": "- Different hospitals may have varying data entry standards/formats leading to inconsistencies in the integrated data <marks>1 mark</marks>\n\n- Missing or incomplete data from some hospital records can reduce the overall accuracy and reliability of analysis <marks>1 mark</marks>\n\n- Technical compatibility issues when integrating systems from different vendors/hospitals <marks>1 mark</marks>\n\n<note>Award maximum 2 marks from the points above</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458262,
+        "content": "Explain how link analysis could support MedLink’s research on treatment outcomes.",
+        "markscheme": "- Identifies correlations between specific treatments and patient outcomes, aiding in refining treatment protocols <marks>1 mark</marks>\n\n- Allows for analysis of treatment success rates across different demographics, guiding personalized healthcare <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458263,
+        "content": "Describe two potential benefits of data warehousing for MedLink’s long-term data analysis.",
+        "markscheme": "- Provides historical data for longitudinal studies on treatment effectiveness <marks>1 mark</marks>\n\n- Facilitates predictive modeling of patient outcomes based on historical patterns <marks>1 mark</marks>\n\n- Supports comparative analysis between facilities to identify best practices <marks>1 mark</marks>\n\n- Enhances resource planning by identifying common health trends, such as seasonal illnesses <marks>1 mark</marks>\n\n<note>Award marks for any two valid benefits, 2 marks each</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 864598,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d20647da-7b1c-4e24-8e4a-b0e0c8bd112e",
+    "specification": "SummitAnalytics, a market research firm, has implemented a data warehouse to centralize client data, demographic information, and purchase trends across regions. The firm is aiming to improve decision-making and support data-driven marketing. SummitAnalytics is exploring data mining techniques to predict customer behaviors and improve marketing strategies.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458236,
+        "content": "(a) (i) Define data warehouse.",
+        "markscheme": "- A data warehouse is a centralized repository for storing historical data from multiple sources <marks>1 mark</marks>\n\n- It is designed for analysis and reporting, not for transactional processing <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458237,
+        "content": "(a) (ii) Explain why a data warehouse is useful for strategic decision-making at SummitAnalytics.",
+        "markscheme": "- Data warehouse enables historical trend analysis, improving strategic planning <marks>1 mark</marks>\n\n- Aggregates data from multiple sources into a single location, providing comprehensive view for decision-making and reducing data retrieval time <marks>1 mark</marks>\n\n<note>Award up to [2] marks maximum</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458238,
+        "content": "(b) Outline two reasons why data cleaning is necessary before loading data into the warehouse.",
+        "markscheme": "- Removes duplicate entries to streamline storage and reduce redundancy <marks>1 mark</marks>\n\n- Standardizes formats to ensure consistency in reporting (e.g., currency, date formats) OR validates data to correct errors, making analysis more reliable <marks>1 mark</marks>\n\n<note>Accept any two valid reasons for data cleaning</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458239,
+        "content": "(c) Describe how cluster analysis could be used in this context, providing an example.",
+        "markscheme": "- Cluster analysis groups similar data points (e.g., customer profiles) into clusters based on shared attributes like age or purchasing behavior <marks>1 mark</marks>\n\n- Enables targeted marketing by identifying specific customer segments <marks>1 mark</marks>\n\n- Example: Segmenting customers by region to tailor promotions to local preferences OR identifying emerging customer groups (e.g., younger demographics interested in new products) <marks>1 mark</marks>\n\n<note>Award full marks for any other relevant example that demonstrates understanding of cluster analysis in a business context</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 804408,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f19df05e-1a92-496d-824b-c0aa3cdffa34",
+    "specification": "MedLab International wants to use a data warehouse to centralize patient and lab data from multiple clinics.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458298,
+        "content": "Explain one reason why MedLab might use a data warehouse.",
+        "markscheme": "- Provides a consolidated view of patient and lab data, facilitating analysis and decision-making <marks>1 mark</marks>\n\n- Enables historical data analysis, which supports long-term healthcare research <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458299,
+        "content": "Describe one potential benefit and one challenge of using a data warehouse in healthcare.",
+        "markscheme": "- Benefit (any one): <marks>2 marks</marks>\n  - Improves data accessibility by providing a central data source for research\n  - Enhances ability to track patient outcomes over time, supporting quality improvement\n\n- Challenge (any one): <marks>2 marks</marks>\n  - Data security and privacy concerns are heightened due to sensitive health data\n  - Integrating data from different clinics with varying data standards can be complex\n\n<note>Award full marks for any valid benefit and challenge. Answers must be clearly explained, not just stated.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 874406,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f4b92b1e-f914-45ec-bbf8-68a6ad27c5d6",
+    "specification": "After attending a database course, Paul, the owner of a small shop, decided to create and implement a customer database. Consider this section of his customer database file. CustomerTable | Name | Date | ItemOrdered | QuantityOrdered | InvoiceAmount |\n| :--- | :--- | :--- | :---: | :---: |\n| Ann Low | 18/04/2015 | 1713 | 4 | 200.00 |\n| Boris Nicke | 18/04/2015 | 1324 | 3 | 180.00 |\n| Greta Pink | 18/04/2015 | 1713 | 3 | 150.00 |\n| Rob Nool | 19/04/2015 | 1648 | 7 | 360.00 |\n| Ann Low | 19/04/2015 | 1713 | 5 | 250.00 |\n| Ivor Turk | 20/04/2015 | 1423 | 6 | 105.00 |",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331173,
+        "content": "Identify one benefit of creating a database.",
+        "markscheme": "Award up to [1 max].\n\nGreater financial control;\nSales analysis;\nBetter customer services/information;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331174,
+        "content": "Identify one cost of the implementation.",
+        "markscheme": "Award up to [1 max].\n\nCost of hardware / hardware maintenance;\nCost of software / software maintenance;\nTraining cost;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331175,
+        "content": "State the number of fields that are in each record of the CustomerTable.",
+        "markscheme": "5;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331176,
+        "content": "Describe, using an example from the table above, why the customer's name is not an appropriate primary key.",
+        "markscheme": "Award up to [2 max].\n\nPrimary key should be unique for each record;\nMany people can have the same name;\nSo the customer name does not uniquely identify the record (for example Ann Low);",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331177,
+        "content": "Define the term secondary key.",
+        "markscheme": "A candidate key that has not been chosen/field used for indexing;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331178,
+        "content": "Describe the steps in a query that will list all items for which more than five were ordered on 19/04/2015",
+        "markscheme": "SELECT Item_Ordered FROM Customer_Table\n\nWHERE Date $==19 / 04 / 15$ AND Quantity_Ordered $>5$\nAward marks as follows, up to [4 max].\nAward [1] for selecting correct field from the table.\nAward [1] for correct logical operation.\nAward [1] for correct date comparison.\nAward [1] for correct quantity comparison.\nAccept logically equivalent answers.",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331179,
+        "content": "Explain what Paul could do to improve the response time without making changes to his hardware.",
+        "markscheme": "Reorganize database to be relational;\n\nSo that records are accessed/retrieved faster;\nBecause relational reduces repeated data;\nDefragment the disk;\nIn order to reduce search time;\nNormalise the database;\nTo reduce redundancy;",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 811138,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-15N.2.SL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "fecb3744-0431-46f3-9acb-bbbe2c452376",
+    "specification": "ShopDirect, an e-commerce platform, wants to use predictive modeling to optimize inventory and support sales forecasting, especially during peak seasons. ShopDirect also plans to use ETL (Extract, Transform, Load) to standardize supplier data before integration.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458257,
+        "content": "Define predictive modeling.",
+        "markscheme": "- Process of using historical/past data to forecast future behaviors or trends <marks>1 mark</marks>\n\n- Application of statistical/machine learning methods to make predictions (e.g., sales volumes, customer behavior) <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458258,
+        "content": "Explain two benefits of predictive modeling for inventory management at ShopDirect.",
+        "markscheme": "- Helps maintain optimal stock levels by reducing both overstock and understock risks <marks>1 mark</marks>\n\n- Supports proactive logistics and shipping by anticipating demand fluctuations <marks>1 mark</marks>\n\n- Aligns purchasing strategies with expected demand, maximizing sales opportunities <marks>1 mark</marks>\n\n- Increases customer satisfaction by keeping popular items in stock, improving repeat business <marks>1 mark</marks>\n\n<note>Award up to 2 marks for any two valid benefits explained</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458259,
+        "content": "Describe how ETL could help ensure data consistency for ShopDirect.",
+        "markscheme": "- ETL standardizes data structures from different suppliers, aligning formats (e.g., currency, units of measure) for uniform reporting <marks>1 mark</marks>\n\n- ETL detects and removes inconsistencies or errors, preventing inaccurate data from entering the warehouse <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 763018,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

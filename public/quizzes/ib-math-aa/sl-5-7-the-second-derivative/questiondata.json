@@ -1,0 +1,1868 @@
+[
+  {
+    "id": "2a083514-085c-4e06-8665-787f189c70ca",
+    "specification": "Consider the function $f(x) = 3x^4 - 8x^3 + 6x^2 - 4x + 1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066225,
+        "content": "Find the first derivative $f'(x)$.",
+        "markscheme": "- $f(x) = 3x^4 - 8x^3 + 6x^2 - 4x + 1$ Identify original function\n\n- Attempt to apply power rule to differentiate terms <marks>M1</marks>\n\n- $f'(x) = 12x^3 - 24x^2 + 12x - 4$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct final answer without working</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "power_rule",
+              "label": "Power Rule Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the differentiation rule",
+                  "content": "To find the derivative $f'(x)$, we need to differentiate each term of the polynomial separately. We use the power rule from the **Calculus** section of the data booklet:\n\n$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$\n\nThis means we multiply the term by the exponent $n$ and then decrease the exponent by 1.",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate the first term",
+                  "content": "For the first term $3x^4$, the exponent is $n=4$. We multiply the coefficient 3 by 4 and reduce the power to 3.\n\n$$\\frac{d}{dx}(3x^4) = 3 \\cdot 4x^{4-1} = 12x^3$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "3 * 4",
+                        "instructions": "Calculate 3 * 4"
+                      },
+                      "ti84": {
+                        "expression": "3 * 4",
+                        "instructions": "Calculate 3 * 4"
+                      },
+                      "desmos": {
+                        "expression": "3 * 4",
+                        "instructions": "Calculate 3 * 4"
+                      },
+                      "description": "Calculate coefficient for x^3 term"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "3x^4",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Differentiate the second term",
+                  "content": "For the second term $-8x^3$, the exponent is $n=3$. We multiply the coefficient -8 by 3 and reduce the power to 2.\n\n$$\\frac{d}{dx}(-8x^3) = -8 \\cdot 3x^{3-1} = -24x^2$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-8 * 3",
+                        "instructions": "Calculate -8 * 3"
+                      },
+                      "ti84": {
+                        "expression": "-8 * 3",
+                        "instructions": "Calculate -8 * 3"
+                      },
+                      "desmos": {
+                        "expression": "-8 * 3",
+                        "instructions": "Calculate -8 * 3"
+                      },
+                      "description": "Calculate coefficient for x^2 term"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "- 8x^3",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Differentiate the third term",
+                  "content": "For the third term $6x^2$, the exponent is $n=2$.\n\n$$\\frac{d}{dx}(6x^2) = 6 \\cdot 2x^{2-1} = 12x^1 = 12x$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6 * 2",
+                        "instructions": "Calculate 6 * 2"
+                      },
+                      "ti84": {
+                        "expression": "6 * 2",
+                        "instructions": "Calculate 6 * 2"
+                      },
+                      "desmos": {
+                        "expression": "6 * 2",
+                        "instructions": "Calculate 6 * 2"
+                      },
+                      "description": "Calculate coefficient for x term"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "+ 6x^2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Differentiate linear and constant terms",
+                  "content": "For the linear term $-4x$, the exponent is effectively 1 ($x^1$). The derivative becomes the coefficient itself.\n$$\\frac{d}{dx}(-4x^1) = -4 \\cdot 1x^0 = -4$$\n\nFor the constant term $+1$, the derivative of any constant is always 0.\n$$\\frac{d}{dx}(1) = 0$$",
+                  "highlights": [
+                    {
+                      "text": "- 4x + 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Combine results",
+                  "content": "We now combine all the differentiated terms to write the final function $f'(x)$.\n\n$$f'(x) = 12x^3 - 24x^2 + 12x - 4$$\n\nThis matches the markscheme which awards marks for attempting the power rule and obtaining the correct final expression."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:57:33.308Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1066226,
+        "content": "Find the second derivative $f''(x)$.",
+        "markscheme": "- Attempt to differentiate $f'(x)$ <marks>M1</marks>\n\n- $f''(x) = 36x^2 - 48x + 12$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "power_rule",
+              "label": "Successive Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Method Strategy",
+                  "content": "To find the second derivative $f''(x)$, we use the method of **Successive Differentiation**. This involves:\n\n1. Finding the first derivative $f'(x)$ by differentiating $f(x)$.\n2. Differentiating $f'(x)$ to obtain $f''(x)$.\n\nThis relies on the **Power Rule** for differentiation found in the data booklet."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the first derivative",
+                  "content": "First, we differentiate the given function $f(x) = 3x^4 - 8x^3 + 6x^2 - 4x + 1$ with respect to $x$.\n\nUsing the power rule formula:\n$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$\n\nApplying this to each term:\n- $3x^4 \\rightarrow 3(4x^3) = 12x^3$\n- $-8x^3 \\rightarrow -8(3x^2) = -24x^2$\n- $6x^2 \\rightarrow 6(2x) = 12x$\n- $-4x \\rightarrow -4(1) = -4$\n- $1 \\rightarrow 0$ (constant term)\n\nSo, the first derivative is:\n$$f'(x) = 12x^3 - 24x^2 + 12x - 4$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find the second derivative",
+                  "content": "Now, we differentiate $f'(x)$ to find $f''(x)$. This is the step for **Successive Differentiation**.\n\n$$f'(x) = 12x^3 - 24x^2 + 12x - 4$$\n\nApplying the power rule again:\n- $12x^3 \\rightarrow 12(3x^2) = 36x^2$\n- $-24x^2 \\rightarrow -24(2x) = -48x$\n- $12x \\rightarrow 12(1) = 12$\n- $-4 \\rightarrow 0$\n\n$$f''(x) = 36x^2 - 48x + 12$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Final Answer",
+                  "content": "The second derivative is:\n\n$$f''(x) = 36x^2 - 48x + 12$$\n\nThis matches the markscheme requirement for finding $f''(x)$.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:54:16.090Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1066227,
+        "content": "Find the x-coordinates of the points of inflection of the function.",
+        "markscheme": "- Set $f''(x) = 0$ <marks>M1</marks>\n\n- Attempt to solve quadratic equation $36x^2 - 48x + 12 = 0$ (or equivalent $3x^2 - 4x + 1 = 0$) <marks>M1</marks>\n\n- $x = 1$ and $x = \\frac{1}{3}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award A1 for both correct values.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456096,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "35d63ac8-70a2-4c7f-b688-ef5e1052c62d",
+    "specification": "Consider the function $g(x)=\\frac{\\sin(2x)}{2}\\left(\\frac{1}{\\tan(x)}+2\\right)-\\sin^2(x)$",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074042,
+        "content": "Show that $g(x)=\\sin(2x)+\\cos(2x)$",
+        "markscheme": "- Substitute double angle identity $\\sin(2x)=2\\sin(x)\\cos(x)$ and definition $\\tan(x)=\\frac{\\sin(x)}{\\cos(x)}$ <marks>M1</marks>\n- Obtain expression:\n$$g(x)=\\sin(x)\\cos(x)\\left(\\frac{\\cos(x)}{\\sin(x)}+2\\right)-\\sin^2(x)$$ <marks>A1</marks>\n- Expand and rearrange terms: $g(x)=\\cos^2(x)+2\\sin(x)\\cos(x)-\\sin^2(x)$ <marks>A1</marks>\n- Apply double angle identities: $\\cos^2(x)-\\sin^2(x)=\\cos(2x)$ and $2\\sin(x)\\cos(x)=\\sin(2x)$ <marks>M1</marks>\n- State final result: $g(x)=\\cos(2x)+\\sin(2x)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074043,
+        "content": "Show that $g''(x)=-4g(x)$",
+        "markscheme": "- Find first derivative: $g'(x)=2\\cos(2x)-2\\sin(2x)$ <marks>A1</marks>\n- Find second derivative: $g''(x)=-4\\sin(2x)-4\\cos(2x)$ <marks>A1</marks>\n- Factorize to show result: $g''(x)=-4(\\sin(2x)+\\cos(2x))=-4g(x)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074044,
+        "content": "Hence, using your answer from Part 2, find $\\int\\!g(x)\\,dx$ in terms of $g'(x)$",
+        "markscheme": "- Substitute relationship from Part 2: $\\int\\!g(x)\\,dx=\\int\\frac{-4g(x)}{-4}\\,dx=\\int\\frac{g''(x)}{-4}\\,dx$ <marks>M1</marks>\n- Extract constant: $\\int\\!g(x)\\,dx=-\\frac{1}{4}\\int g''(x)\\,dx$ <marks>A1</marks>\n- Integrate $g''(x)$ to find: $-\\frac{1}{4}g'(x)+C$ <marks>A1</marks>\n- State final answer: $\\int\\!g(x)\\,dx=-\\frac{1}{4}g'(x)+C$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459419,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "51709455-eb66-49b4-acc0-f36703d2de64",
+    "specification": "**In this question, all lengths are in metres and time is in seconds.**\nConsider two particles, $A_1$ and $A_2$, which start to move at the same time.\nParticle $A_1$ moves in a straight line such that its displacement from a fixed point is given by $s(t) = 10 - \\frac{7}{4}t^2$, for $t \\geq 0$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067427,
+        "content": "Find an expression for the velocity of $A_1$ at time $t$.",
+        "markscheme": "- Recognizing velocity is the derivative of displacement <marks>M1</marks>\n  $v = \\frac{d}{dt}s$ or $\\frac{d}{dt}\\left(10-\\frac{7}{4}t^2\\right)$\n\n- Velocity $= -\\frac{14}{4}t$ or $-\\frac{7}{2}t$ <marks>A1</marks>\n\n2 marks total\n\n<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067428,
+        "content": "Particle $A_2$ also moves in a straight line. The position of $A_2$ is given by $\\mathbf{r} = t\\begin{pmatrix} 4 \\\\ -3 \\end{pmatrix}$.\nThe speed of $A_1$ is greater than the speed of $A_2$ when $t > q$.\nFind the value of $q$.",
+        "markscheme": "- Valid approach to find speed of $A_2$ <marks>M1</marks>\n  e.g., $|\\mathbf{v}|$, $\\sqrt{4^2 + (-3)^2}$\n\n- Correct speed of $A_2$: $5 \\, \\mathrm{m \\, s^{-1}}$ <marks>A1</marks>\n\n- Recognizing relationship between speed and velocity (may be seen in inequality/equation) <marks>R1</marks>\n  e.g., $|-\\frac{7}{2}t|$, speed $= |\\text{velocity}|$, graph of $A_1$ speed, $A_1$ speed $= \\frac{7}{2}t$\n\n- Correct inequality or equation that compares speed or velocity (accept any variable for $q$) <marks>A1</marks>\n  e.g., $|-\\frac{7}{2}t| > 5$, $-\\frac{7}{2}q < -5$, $\\frac{7}{2}q > 5$, $\\frac{7}{2}q = 5$\n\n- $q = \\frac{10}{7}$ (seconds) (accept $t > \\frac{10}{7}$, do not accept $t = \\frac{10}{7}$) <marks>A1</marks>\n\n5 marks total\n\n<note>Do not award the last two A1 marks without the R1.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456537,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "15665f64-fcd6-4ec8-aef7-5aa65422480e",
+    "specification": "A function $g$ is defined by $g(x)=x^{3}-6 x^{2}+12 x-4$. The second derivative of $g$ is given by $g^{\\prime \\prime}(x)=6 x-6$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038586,
+        "content": "Find the intervals where the graph of $g$ is concave up and concave down.",
+        "markscheme": "Given $g^{\\prime \\prime}(x)=6 x-6$, find where $g^{\\prime \\prime}(x)=0: 6 x-6=0 \\Longrightarrow x=1$.\n<marks>A1</marks>\n\nTest concavity: For $x<1$, e.g., $x=0, g^{\\prime \\prime}(0)=-6<0$ (concave down). For $x>1$, e.g., $x=2, g^{\\prime \\prime}(2)=6>0$ (concave up). \n<marks>M1</marks>\n\nIntervals: concave down for $x<1$, concave up for $x>1$.\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038587,
+        "content": "Sketch the graph of $g^{\\prime \\prime}(x)$, clearly indicating the x-intercept and y-intercept. marks]",
+        "markscheme": "Sketch $g^{\\prime \\prime}(x)=6 x-6$. X-intercept: $6 x-6=0 \\Longrightarrow x=1$. Y-intercept: $g^{\\prime \\prime}(0)=-6$. \n<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_14_6672c7b8013c54adae82g-06.jpg?height=1785&width=481&top_left_y=244&top_left_x=793)\n\nAward A1 for correct linear graph with positive slope, A1 for correct intercepts. <marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038588,
+        "content": "Determine the nature of the stationary points of $g(x)$ using the second derivative test.",
+        "markscheme": "Stationary points: $g^{\\prime}(x)=3 x^{2}-12 x+12=3(x-2)^{2}=0 \\Longrightarrow x=2$. \n<marks>M1</marks>\n\nEvaluate $g^{\\prime \\prime}(2)=6(2)-6=6>0$, indicating a local minimum. \n<marks>A1</marks>\n\nSince $g^{\\prime}(x)=3(x-2)^{2} \\geq 0$, confirm a minimum at $x=2$.\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420403,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "2bc3eadd-8b9e-4e1f-b6fd-4c085adb670b",
+    "specification": "A function $f$ is defined by $f(x)=\\frac{1}{4} x^{4}-2 x^{3}+q x^{2}+5$, where $q \\in \\mathbb{R}$. The graph of $f$ has a point of inflection at $x=2$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038584,
+        "content": "Find the value of $q$.",
+        "markscheme": "Compute the second derivative of $f(x)=\\frac{1}{4} x^{4}-2 x^{3}+q x^{2}+5$. First derivative: $f^{\\prime}(x)=x^{3}-6 x^{2}+2 q x$.\n<marks>A1</marks>\n\nSecond derivative: $f^{\\prime \\prime}(x)=3 x^{2}-12 x+2 q$. $\\quad$ \n<marks>A1</marks>\n\nAt a point of inflection, $f^{\\prime \\prime}(x)=0$. Set $f^{\\prime \\prime}(2)=0$ : $3(2)^{2}-12(2)+2 q=12-24+2 q=0 \\Longrightarrow-12+2 q=0 \\Longrightarrow 2 q=12 \\Longrightarrow q=6$. \n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038585,
+        "content": "Find the coordinates of the point of inflection and verify that it is indeed a point of inflection by examining the change in concavity.",
+        "markscheme": "Using $q=6$, the second derivative is $f^{\\prime \\prime}(x)=3 x^{2}-12 x+12$. The point of inflection is at $x=2$. Compute $f(2)=\\frac{1}{4}(2)^{4}-2(2)^{3}+6(2)^{2}+5=4-16+24+5=17$. Coordinates: $(2,17)$. \n<marks>A1</marks>\n\nCheck concavity: $f^{\\prime \\prime}(x)=3 x^{2}-12 x+12=3(x-2)^{2}$. For $x<2$, e.g., $x=1, f^{\\prime \\prime}(1)=3(1-2)^{2}=3>0$ (concave up). For $x>2$, e.g., $x=3$, $f^{\\prime \\prime}(3)=3(3-2)^{2}=3>0$ (concave up). $\\quad$ \n<marks>M1</marks>\n\n\nSince $f^{\\prime \\prime}(x) \\geq 0$ and equals 0 at $x=2$, check higher derivative: $f^{\\prime \\prime \\prime}(x)=6 x-12, f^{\\prime \\prime \\prime}(2)=12-12=0, f^{(4)}(x)=6 \\neq 0$, confirming a point of inflection.\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420402,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "3a3e4a90-69d0-4003-b935-7cbba225e9d1",
+    "specification": "A function $g$ is defined by $g(x)=x^{4}-8 x^{2}+p x+5$, where $p \\in \\mathbb{R}$. The graph of $g$ has a point of inflection at $x=0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038597,
+        "content": "Find the value of $p$.",
+        "markscheme": "Compute the second derivative of $g(x)=x^{4}-8 x^{2}+p x+5$. First derivative: $g^{\\prime}(x)=$ $4 x^{3}-16 x+p . \\quad$\n<marks>A1</marks>\n\nSecond derivative: $g^{\\prime \\prime}(x)=12 x^{2}-16$.\n<marks>A1</marks>\n\nPoint of inflection at $x=0: g^{\\prime \\prime}(0)=-16 \\neq 0$, but check higher derivative since $g^{\\prime \\prime}(x)$ is quadratic. \n\nCompute $g^{\\prime \\prime \\prime}(x)=24 x, g^{\\prime \\prime \\prime}(0)=0, g^{(4)}(x)=24 \\neq 0$. This confirms a point of inflection at $x=0$, and $p$ does not affect $g^{\\prime \\prime}(x)$. Thus, $p$ remains arbitrary, or assume $p$ is determined by other conditions (e.g., $p=0$ for simplicity if no other constraints). \n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038598,
+        "content": "Sketch the graph of $g^{\\prime \\prime}(x)$, clearly indicating the x-intercepts and y-intercept. marks]",
+        "markscheme": "Second derivative: $g^{\\prime \\prime}(x)=12 x^{2}-16$. X-intercepts: $12 x^{2}-16=0 \\Longrightarrow x^{2}=\\frac{4}{3} \\Longrightarrow$ $x= \\pm \\frac{2}{\\sqrt{3}} \\approx \\pm 1.154$. Y-intercept: $g^{\\prime \\prime}(0)=-16$.\n![](https://cdn.mathpix.com/cropped/2025_07_14_6672c7b8013c54adae82g-11.jpg?height=2676&width=446&top_left_y=244&top_left_x=802)\n\nAward A1 for correct parabolic shape, A1 for correct intercepts.\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038599,
+        "content": "Determine the nature of the stationary points of $g$ using the second derivative test.",
+        "markscheme": "With $p=0$ (if no other constraints), $g^{\\prime}(x)=4 x^{3}-16 x=4 x\\left(x^{2}-4\\right)=4 x(x-2)(x+2)$. Stationary points at $x=0, \\pm 2$.\n<marks>M1</marks>\n\nEvaluate $g^{\\prime \\prime}(x)=12 x^{2}-16: g^{\\prime \\prime}(0)=-16<0$ (local maximum), $g^{\\prime \\prime}(2)=12(4)-16=32>0$ (local minimum), $g^{\\prime \\prime}(-2)=32>0$ (local minimum).\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420407,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "2281e435-bf9b-41f0-9e74-e04b090fbe0a",
+    "specification": "Consider the function $f(x)=2 x^{3}-9 x^{2}+12 x-3$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076085,
+        "content": "Find the coordinates of the point of inflection of $f(x)$.",
+        "markscheme": "<ul>\n<li>Find the first derivative:\n$$f'(x)=6 x^{2}-18 x+12$$</li>\n<li>Find the second derivative:\n$$f''(x)=12 x-18$$ <marks>A1</marks></li>\n<li>Set $f''(x)=0$ to find the point of inflection:\n$$12 x-18=0 \\Longrightarrow x=1.5$$ <marks>M1</marks></li>\n<li>Substitute $x=1.5$ into $f(x)$ to find the coordinate:\n$$f(1.5)=2(1.5)^{3}-9(1.5)^{2}+12(1.5)-3=1.5$$ <marks>A1</marks></li>\n<li>State the coordinates: $(1.5, 1.5)$</li>\n</ul>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076086,
+        "content": "Sketch the graph of $f(x)$, showing the point of inflection and the stationary points.",
+        "markscheme": "<ul>\n<li>Find stationary points by setting $f'(x)=0$:\n$$6 x^{2}-18 x+12=6\\left(x^{2}-3 x+2\\right)=6(x-1)(x-2)=0$$</li>\n<li>Stationary points at $x=1$ and $x=2$</li>\n<li>Coordinates: $(1,2)$ and $(2,1)$</li>\n<li>Sketch the graph:\n<img src=\"https://pub-images.revisiondojo.com/plots/84bcc1cc-5372-4eb3-af85-cb27d47e3e3f.png\" alt=\"Graph of f(x)\" style=\"max-width: 100%; height: auto;\"></li>\n<li>Correct shape (positive cubic) <marks>A1</marks></li>\n<li>Point of inflection $(1.5, 1.5)$ clearly indicated <marks>A1</marks></li>\n<li>Stationary points $(1, 2)$ and $(2, 1)$ clearly indicated <marks>A1</marks></li>\n</ul>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461020,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "32e88baa-5958-4dd8-8c65-6bce56b19f91",
+    "specification": "Consider the function $h(x) = x^3 - 6x^2 + 9x + 1$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066524,
+        "content": "Find the coordinates of the stationary points and classify them as local maxima or minima.",
+        "markscheme": "- Find the derivative: $h'(x) = 3x^2 - 12x + 9$ <marks>A1</marks>\n\n- Solve $h'(x) = 0$ to find $x = 1$ and $x = 3$ <marks>A1</marks>\n\n- Calculate coordinates: $(1, 5)$ and $(3, 1)$ <marks>A1</marks>\n\n- Find $h''(x) = 6x - 12$ and substitute critical points <marks>M1</marks>\n\n- Classify: $(1, 5)$ is a local maximum ($h''(1) < 0$) and $(3, 1)$ is a local minimum ($h''(3) > 0$) <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066525,
+        "content": "Find the coordinates of the point of inflexion and justify your answer.",
+        "markscheme": "- Set $h''(x) = 0$ to find point of inflexion: $x = 2$ <marks>M1</marks>\n\n- Calculate coordinate: $(2, 3)$ <marks>A1</marks>\n\n- Justify inflexion: Sign change of $h''(x)$ around $x=2$ (e.g., $h''(1)=-6, h''(3)=6$) OR $h'''(2) = 6 \\neq 0$ <marks>R1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "sign_change_test",
+              "label": "Sign Change of Second Derivative",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the first derivative",
+                  "content": "To find the point of inflexion, we first need to determine the derivatives of the function $h(x) = x^3 - 6x^2 + 9x + 1$.\n\nUsing the power rule $\\frac{d}{dx}(x^n) = nx^{n-1}$, we find $h'(x)$:\n\n$$h'(x) = 3x^2 - 12x + 9$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the second derivative",
+                  "content": "Next, we differentiate $h'(x)$ again to find the second derivative, $h''(x)$. This derivative describes the concavity of the function.\n\n$$h''(x) = \\frac{d}{dx}(3x^2 - 12x + 9) = 6x - 12$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for the candidate x-coordinate",
+                  "content": "A point of inflexion occurs where the concavity changes. A necessary condition for this is $h''(x) = 0$.\n\nSetting the second derivative to zero:\n\n$$\\begin{aligned} 6x - 12 &= 0 \\\\ 6x &= 12 \\\\ x &= 2 \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the y-coordinate",
+                  "content": "Now we find the corresponding y-coordinate by substituting $x = 2$ back into the original function $h(x)$.\n\n$$\\begin{aligned} h(2) &= (2)^3 - 6(2)^2 + 9(2) + 1 \\\\ &= 8 - 24 + 18 + 1 \\\\ &= 3 \\end{aligned}$$\n\nSo, the potential point of inflexion is at $(2, 3)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2^3 - 6(2)^2 + 9(2) + 1",
+                        "instructions": "In Calculation mode, type:"
+                      },
+                      "ti84": {
+                        "expression": "2^3 - 6*2^2 + 9*2 + 1",
+                        "instructions": "Enter the expression directly in the home screen:"
+                      },
+                      "desmos": {
+                        "expression": "2^3 - 6(2)^2 + 9(2) + 1",
+                        "instructions": "Type the function definition or calculation:"
+                      },
+                      "description": "Calculate h(2)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "h(x) = x^3 - 6x^2 + 9x + 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Verify using sign change",
+                  "content": "To justify that this is indeed a point of inflexion, we must show that the sign of $h''(x)$ changes around $x = 2$. We test values slightly less than 2 and slightly greater than 2.\n\n**Test $x = 1$:**\n$$h''(1) = 6(1) - 12 = -6$$ \nSince $h''(1) < 0$, the graph is concave down.\n\n**Test $x = 3$:**\n$$h''(3) = 6(3) - 12 = 6$$\nSince $h''(3) > 0$, the graph is concave up.\n\nSince $h''(x)$ changes sign from negative to positive, $(2, 3)$ is a point of inflexion.",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Final Answer",
+                  "content": "The coordinates of the point of inflexion are $(2, 3)$.",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "higher_derivative_test",
+              "label": "Third Derivative Test",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the first and second derivatives",
+                  "content": "To find the point of inflexion, we first need to determine the second derivative of the function $h(x)$. We apply the power rule of differentiation $\\frac{d}{dx}(x^n) = nx^{n-1}$ twice.\n\nFirst derivative:\n$$h'(x) = 3x^2 - 12x + 9$$\n\nSecond derivative:\n$$h''(x) = 6x - 12$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the candidate x-value",
+                  "content": "A point of inflexion can occur where the second derivative is equal to zero. We set $h''(x) = 0$ and solve for $x$:\n\n$$\\begin{aligned} 6x - 12 &= 0 \\\\ 6x &= 12 \\\\ x &= 2 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6x - 12 = 0",
+                        "instructions": "1. Go to Graph menu\n2. Enter y = 6x - 12\n3. Draw the graph\n4. Select G-Solv > Root"
+                      },
+                      "ti84": {
+                        "expression": "6x - 12 = 0",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = 6X - 12\n3. Press [GRAPH]\n4. Press [2nd] [TRACE] (CALC)\n5. Select 2:zero\n6. Set Left Bound < 2, Right Bound > 2, and Guess close to 2"
+                      },
+                      "desmos": {
+                        "expression": "y = 6x - 12",
+                        "instructions": "1. Type y = 6x - 12\n2. Click on the x-intercept to see the value (2, 0)"
+                      },
+                      "description": "Find the root of the second derivative graphically"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply Third Derivative Test",
+                  "content": "To confirm that $x=2$ is a point of inflexion, we use the Third Derivative Test. If $h''(c) = 0$ and $h'''(c) \\neq 0$, then there is a point of inflexion at $x=c$.\n\nDifferentiating $h''(x) = 6x - 12$ gives:\n$$h'''(x) = 6$$\n\nEvaluating at $x=2$:\n$$h'''(2) = 6 \\neq 0$$\n\nSince the third derivative is non-zero, $x=2$ is confirmed as a point of inflexion."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the y-coordinate",
+                  "content": "Now we find the corresponding $y$-coordinate by substituting $x=2$ back into the original function $h(x) = x^3 - 6x^2 + 9x + 1$.\n\n$$\\begin{aligned} h(2) &= (2)^3 - 6(2)^2 + 9(2) + 1 \\\\ &= 8 - 6(4) + 18 + 1 \\\\ &= 8 - 24 + 18 + 1 \\\\ &= 3 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2^3 - 6*2^2 + 9*2 + 1",
+                        "instructions": "In Run-Matrix mode, type:\n2^3 - 6(2)^2 + 9(2) + 1"
+                      },
+                      "ti84": {
+                        "expression": "2^3 - 6*2^2 + 9*2 + 1",
+                        "instructions": "Enter the expression directly on the home screen:\n2^3 - 6(2)^2 + 9(2) + 1"
+                      },
+                      "desmos": {
+                        "expression": "2^3 - 6*2^2 + 9*2 + 1",
+                        "instructions": "Type h(x) = x^3 - 6x^2 + 9x + 1\nThen type h(2)"
+                      },
+                      "description": "Calculate h(2)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "The coordinates of the point of inflexion are:\n\n$$(2, 3)$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:01:02.195Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456212,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4e575cbb-12a1-4eb8-b1e5-012f34458c4f",
+    "specification": "A particle moves along a straight line with velocity $v(t)=t^{2} e^{-t}$, where $t \\geq 0$ is time in seconds and $v$ is in $\\mathrm{m\\,s^{-1}}$. Assume the particle is at the origin when $t=0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076176,
+        "content": "Show that the acceleration of the particle is given by $a(t)=t e^{-t}(2-t)$, and find the times when the acceleration is zero.",
+        "markscheme": "- State the velocity function: $v(t)=t^{2} e^{-t}$ <marks>M1</marks>\n\n- Find the acceleration by differentiating $v(t)$ using the product rule: $a(t)=v'(t)=2 t e^{-t}-t^{2} e^{-t}=t e^{-t}(2-t)$ <marks>A1</marks>\n\n- Set the acceleration to zero to find the times: $t e^{-t}(2-t)=0 \\implies t=0$ or $t=2$ <marks>A1</marks> <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076177,
+        "content": "Prove that the position-time graph has exactly one point of inflection, and find its coordinates.",
+        "markscheme": "- State the condition for a point of inflection: $a(t)=0$ and changes sign. From Part 1, $a(t)=0$ at $t=0$ and $t=2$\n\n- Check for change in concavity around $t=2$: $a(1)=e^{-1}(2-1) > 0$ and $a(3)=3e^{-3}(2-3) < 0$ <marks>M1</marks> <marks>A1</marks>\n\n- Conclude that the sign change confirms exactly one point of inflection at $t=2$ <marks>R1</marks>\n\n- Integrate velocity to find position: $s(t)=\\int t^{2} e^{-t} \\, d t$. Using integration by parts with $u=t^{2}, \\, d v=e^{-t} \\, d t$: $s(t)=-t^{2} e^{-t}+\\int 2 t e^{-t} \\, d t$\n\n- Perform second integration: $\\int 2 t e^{-t} \\, d t=-2 t e^{-t}-2 e^{-t}$. Combine terms: $s(t)=-t^{2} e^{-t}-2 t e^{-t}-2 e^{-t}+C$\n\n- Use initial condition $s(0)=0$ to find $C$: $0 = -2 + C \\implies C=2$ <marks>A1</marks>\n\n- Calculate coordinates at $t=2$: $s(2)=-4 e^{-2}-4 e^{-2}-2 e^{-2}+2 = 2 - 10 e^{-2}$. Coordinates: $\\left(2, 2-10 e^{-2}\\right)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076178,
+        "content": "Find the maximum velocity of the particle.",
+        "markscheme": "- Identify that maximum velocity occurs when $v'(t)=a(t)=0$. From Part 1, $t=0$ or $t=2$ <marks>M1</marks>\n\n- Test values or use second derivative to confirm maximum: $v(0) = 0$, $v(2) = 4 e^{-2} \\approx 0.541$. Since $v(t) \\geq 0$, the maximum is at $t=2$ <marks>M1</marks> <marks>A1</marks>\n\n- State the maximum velocity: $4 e^{-2} \\, \\mathrm{m\\,s^{-1}}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461079,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "515d1d0d-3043-4d5b-99e5-92ad8f074752",
+    "specification": "Consider the function $f(x) = \\frac{1}{1+x}$. We are interested in finding the first four non-zero terms of its Maclaurin series expansion.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076150,
+        "content": "Find the first derivative of $f(x) = \\frac{1}{1+x}$ and evaluate it at $x = 0$.",
+        "markscheme": "- Find derivative using the quotient rule or chain rule: $f'(x) = -\\frac{1}{(1+x)^2}$\n\n- Substitute $x = 0$: $f'(0) = -\\frac{1}{(1+0)^2} = -1$ <marks>A1</marks>\n\n1 mark total\n\n<note>Award 1 mark for correct derivative without evaluation.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076151,
+        "content": "Find the second derivative of $f(x) = \\frac{1}{1+x}$ and evaluate it at $x = 0$.",
+        "markscheme": "- Find second derivative: $f''(x) = \\frac{2}{(1+x)^3}$ <marks>A1</marks>\n\n- Substitute $x = 0$: $f''(0) = \\frac{2}{(1+0)^3} = 2$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct final answer with clear working shown</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076152,
+        "content": "Find the third derivative of $f(x) = \\frac{1}{1+x}$ and evaluate it at $x = 0$.",
+        "markscheme": "- Find third derivative: $f'''(x) = -\\frac{6}{(1+x)^4}$ <marks>A1</marks>\n\n- Substitute $x = 0$: $f'''(0) = -\\frac{6}{(1+0)^4} = -6$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks if correct final answer is shown with clear working</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076153,
+        "content": "Using the derivatives found, write the first four non-zero terms of the Maclaurin series for $f(x) = \\frac{1}{1+x}$.",
+        "markscheme": "- Calculate $f(0)$: $f(0) = \\frac{1}{1+0} = 1$\n\n- Substitute values into Maclaurin series formula: $f(x) = f(0) + f'(0)x + \\frac{f''(0)}{2!}x^2 + \\frac{f'''(0)}{3!}x^3 + \\dots$\n\n- Substitute calculated values: $f(x) \\approx 1 + (-1)x + \\frac{2}{2}x^2 + \\frac{-6}{6}x^3$ <marks>M1</marks>\n\n- State the first four non-zero terms: $f(x) \\approx 1 - x + x^2 - x^3$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct final answer with or without working shown</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461062,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "5a5bd710-21ee-4340-95c8-4d60159d1d74",
+    "specification": "A function $f$ is defined by $f(x)=\\frac{x^{3}}{3}-k x^{2}+\\frac{1}{x}$, where $k \\in \\mathbb{R}$ and $x \\neq 0$. The graph of $f$ has exactly one point of inflection.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038601,
+        "content": "Find the value of $k$ such that the graph of $f$ has exactly one point of inflection, and determine the x -coordinate of this point.",
+        "markscheme": "Compute the second derivative of $f(x)=\\frac{x^{3}}{3}-k x^{2}+\\frac{1}{x}$. First derivative: $f^{\\prime}(x)=$ $x^{2}-2 k x-\\frac{1}{x^{2}}$.\n<marks>A1</marks>\n\nSecond derivative: $f^{\\prime \\prime}(x)=2 x-2 k+\\frac{2}{x^{3}}$. $\\quad$ \n<marks>A1</marks>\n\nFor exactly one point of inflection, set $f^{\\prime \\prime}(x)=0$ : $2 x-2 k+\\frac{2}{x^{3}}=0 \\Longrightarrow x^{4}-k x^{3}+1=0 . \\quad$\n<marks>M1</marks>\n\nThis is a quartic equation. For exactly one real root, consider the derivative: $g(x)=x^{4}-k x^{3}+1, g^{\\prime}(x)=4 x^{3}-3 k x^{2}$. \n\nThe number of roots depends on $k$. Test for one root by ensuring $g(x)=0$ has a repeated root: $g^{\\prime}(x)=x^{2}(4 x-3 k)=0 \\Longrightarrow x=0$ (not valid since $x \\\neq 0$ ) or $x=\\frac{3 k}{4}$. \n\nSubstitute into $g(x): g\\left(\\frac{3 k}{4}\\\right)=\\left(\\frac{3 k}{4}\\\right)^{4}-k\\left(\\frac{3 k}{4}\\\right)^{3}+1=\\frac{81 k^{4}}{256}-\\frac{27 k^{4}}{64}+1=\\frac{81 k^{4}-108 k^{4}+256}{256}=\\frac{-27 k^{4}+256}{256}=$ $0 \\Longrightarrow k^{4}=\\frac{256}{27} \\Longrightarrow k= \\pm\\left(\\frac{256}{27}\\\right)^{1 / 4}= \\pm \\frac{4}{3^{3 / 4}} . \\quad$ \n<marks>A1</marks>\n\nAt $k=\\frac{4}{3^{3 / 4}}, x=\\frac{3}{4} \\cdot \\frac{4}{3^{3 / 4}}=\\frac{3^{1 / 4}}{2} . \\quad$ \n<marks>A1</marks>58:T533,Compute the second derivative of $f(x)=\\frac{x^{4}}{4}-\\frac{k x^{3}}{3}+\\frac{1}{x^{2}}$. First derivative: $f^{\\prime}(x)=$ $x^{3}-k x^{2}-\\frac{2}{x^{3}}$.\n<marks>A1</marks>\n\nSecond derivative:\n$f^{\\prime \\prime}(x)=3 x^{2^{x}}-2 k x+\\frac{6}{x^{4}}$.\n<marks>A1</marks>\n\nFor points of inflection, set $f^{\\prime \\prime}(x)=0$ : $3 x^{6}-2 k x^{5}+6=0$\n<marks>M1</marks>\n\nFor exactly two real roots, consider $h(x)=3 x^{6}-2 k x^{5}+6$.\n\nIts derivative: $h^{\\prime}(x)=18 x^{5}-10 k x^{4}$. Set $h^{\\prime}(x)=0: x^{4}(18 x-10 k)=0 \\Longrightarrow x=0$ (invalid) or $x=\\frac{5 k}{9}$. \n\nFor two roots, $h(x)$ must have a double root at $x=\\frac{5 k}{9}$. \n\nSubstitute into $h(x)$ : $3\\left(\\frac{5 k}{9}\\\right)^{6}-2 k\\left(\\frac{5 k}{9}\\\right)^{5}+6=0$. Simplify: $3 \\cdot \\frac{15625 k^{6}}{531441}-2 k \\cdot \\frac{3125 k^{5}}{59049}+6=\\frac{46875 k^{6}-6250 k^{6}}{531441}+6=$ $\\frac{40625 k^{6}}{531441}+6=0 \\Longrightarrow k^{6}=-\\frac{6 \\cdot 531441}{40625}=-\\frac{3188646}{40625}$. \n<marks>A1</marks>\n\nSince $k^{6}>0$, test positive and negative $k$. \n\nAssume $k^{6}=\\frac{3188646}{40625} \\Longrightarrow k= \\pm\\left(\\frac{3188646}{40625}\\\right)^{1 / 6} \\approx \\pm 2.35$. A1 Roots of $3 x^{6}-2 k x^{5}+6=0$ at $x=\\frac{5 k}{9} \\approx \\pm 1.31$ (double root, counted as two). $\\quad$ \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038602,
+        "content": "For the value of $k$ found in part (a), find the intervals where the graph of $f$ is concave up, and justify your answer using a sign diagram for $f^{\\prime \\prime}(x)$.",
+        "markscheme": "With $k=\\frac{4}{3^{3 / 4}}, f^{\\prime \\prime}(x)=2 x-2 \\cdot \\frac{4}{3^{3 / 4}}+\\frac{2}{x^{3}}$. Point of inflection at $x=\\frac{3^{1 / 4}}{2}$.\n<marks>M1</marks>\n\nTest concavity: For $x>\\frac{3^{1 / 4}}{2}$, e.g., $x=3^{1 / 4}$, compute numerically or approximate $f^{\\prime \\prime}\\left(3^{1 / 4}\\right)$. \n\nSince $f^{\\prime \\prime}(x)=\\frac{2 x^{4}-2 k x^{3}+2}{x^{3}}$, at $x=\\frac{3^{1 / 4}}{2}, f^{\\prime \\prime}=0$. For $x>\\frac{3^{1 / 4}}{2}, f^{\\prime \\prime}(x)>0$ (concave up) as the numerator grows positive. \n<marks>A1</marks>\n\nFor $x<\\frac{3^{1 / 4}}{2}, f^{\\prime \\prime}(x)<0$. Sign diagram:\n![](https://cdn.mathpix.com/cropped/2025_07_14_6672c7b8013c54adae82g-13.jpg?height=158&width=444&top_left_y=1834&top_left_x=806)\n\nConcave up for $x>\\frac{3^{1 / 4}}{2}$.\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038603,
+        "content": "Determine the nature of the stationary points of $f$ using the second derivative test.",
+        "markscheme": "Stationary points: $f^{\\prime}(x)=x^{2}-2 k x-\\frac{1}{x^{2}}=0$. \n<marks>M1</marks>\n\nWith $k=\\frac{4}{3^{3 / 4}}$, solve numerically or approximate. Assume two roots (cubic in $x^{3}$ ). \n<marks>A1</marks>\n\nUse $f^{\\prime \\prime}(x)$ : at stationary points, evaluate $f^{\\prime \\prime}(x)$. If $f^{\\prime \\prime}(x)>0$, local minimum; if $f^{\\prime \\prime}(x)<0$, local maximum.\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420409,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "81612fa6-372c-462c-8a56-4e09704c09e0",
+    "specification": "A function $f$ is defined by $f(x)=\\frac{x^{4}}{4}-\\frac{k x^{3}}{3}+\\frac{1}{x^{2}}$, where $k \\in \\mathbb{R}$ and $x \\neq 0$. The graph of $f$ has exactly two points of inflection.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038610,
+        "content": "Find the value of $k$ such that the graph of $f$ has exactly two points of inflection, and determine their x-coordinates.",
+        "markscheme": "$58",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038611,
+        "content": "For the value of $k$ found in part (a), find the intervals where the graph of $f$ is concave down, and justify your answer using a sign diagram for $f^{\\prime \\prime}(x)$.",
+        "markscheme": "With $k=\\left(\\frac{3188646}{40625}\\right)^{1 / 6}, f^{\\prime \\prime}(x)=3 x^{2}-2 k x+\\frac{6}{x^{4}}$. \n\n\nPoints of inflection at $x \\approx 1.31$. Sign diagram: test points around $x=1.31$. \n<marks>A1</marks>\n\nFor $x<1.31$, e.g., $x=1, f^{\\prime \\prime}(1) \\approx 3-2 \\cdot 2.35+6=$ $4.3>0$.\n<marks>A1</marks>\n\nFor $x>1.31$, e.g., $x=2, f^{\\prime \\prime}(2)<0$ (numerical check). Concave down for $x>1.31$.\n<marks>M1</marks>\n<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_14_6672c7b8013c54adae82g-16.jpg?height=130&width=549&top_left_y=252&top_left_x=748)\n\nAward A1 for correct sign change, A1 for concave down interval $x>1.31$, R1 for sign diagram.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038612,
+        "content": "Determine the x-coordinate of the local maximum of $f$, and verify it using the second derivative test.",
+        "markscheme": "Stationary points: $f^{\\prime}(x)=x^{3}-k x^{2}-\\frac{2}{x^{3}}=0 \\Longrightarrow x^{6}-k x^{5}-2=0$. \n<marks>M1</marks>\n<marks>A1</marks>\n\nNumerical solution yields $x \\approx-1.5$ (local maximum, as $f^{\\prime \\prime}(-1.5)<0$ ).\n\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420412,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a8bfbac8-95be-4177-9e80-c55dfa817f3e",
+    "specification": "A function $f$ is defined by $f(x)=\\frac{1}{3} x^{3}-k x^{2}+4 x+2$, where $k \\in \\mathbb{R}$. The graph of $f$ has a point of inflection at $x=2$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038592,
+        "content": "Find the value of $k$.",
+        "markscheme": "Compute the second derivative of $f(x)=\\frac{1}{3} x^{3}-k x^{2}+4 x+2$.\n\nFirst derivative: $f^{\\prime}(x)=x^{2}-2 k x+4$. \n<marks>A1</marks>\n\nSecond derivative: $f^{\\prime \\prime}(x)=2 x-2 k$. \n<marks>A1</marks>\n\nAt a point of inflection, $f^{\\prime \\prime}(x)=0$ at $x=2: 2(2)-2 k=4-2 k=0 \\Longrightarrow k=2 . \\quad$ \n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038593,
+        "content": "Find the intervals where the graph of $f$ is concave down, and justify your answer.",
+        "markscheme": "With $k=2, f^{\\prime \\prime}(x)=2 x-4$. Set $f^{\\prime \\prime}(x)=0: 2 x-4=0 \\Longrightarrow x=2 . \\quad$ \n<marks>M1</marks>\n\nTest concavity: For $x<2$, e.g., $x=1, f^{\\prime \\prime}(1)=2-4=-2<0$ (concave down). For $x>2$, e.g., $x=3, f^{\\prime \\prime}(3)=6-4=2>0$ (concave up). $\\quad$ \n<marks>A1</marks>\n\nThe graph is concave down for $x<2 . \\quad$ \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420405,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "68a62396-24ae-4a87-bcae-c4a183082879",
+    "specification": "The velocity $v$ (in $\\text{m}\\,\\text{s}^{-1}$) of a particle moving along a straight line is given by $v(t) = t^{3}-6 t^{2}+9 t+2$, where $t$ is time in seconds, $t \\geq 0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074722,
+        "content": "Find the acceleration of the particle as a function of $t$ and determine when the acceleration is zero.",
+        "markscheme": "- **Find** the derivative of velocity: $a(t) = v'(t) = \\frac{d}{dt}(t^{3}-6 t^{2}+9 t+2) = 3 t^{2}-12 t+9$ <marks>A1</marks>\n\n- **Set** $a(t)=0$: $3 t^{2}-12 t+9 = 3(t-3)(t-1) = 0$ <marks>A1</marks>\n\n- **Solve** for $t$: $t=1, 3$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074723,
+        "content": "Show that the particle has a point of inflection on its velocity-time graph at $t=2$ and find the velocity at this point.",
+        "markscheme": "- **Identify** that a point of inflection on the velocity-time graph occurs where $v''(t) = 0$\n\n- **Calculate** $v''(t)$: $v'(t) = a(t) = 3t^2 - 12t + 9 \\Rightarrow v''(t) = a'(t) = 6t - 12$\n\n- **Set** $v''(t)=0$ and solve: $6t - 12 = 0 \\Rightarrow t = 2$ <marks>M1</marks>\n\n- **Verify** the change in concavity: $v''(1) = -6 < 0$ and $v''(3) = 6 > 0$, confirming a point of inflection <marks>A1</marks>\n\n- **Calculate** velocity at $t=2$: $v(2) = 2^3 - 6(2)^2 + 9(2) + 2 = 4 \\, \\text{m}\\,\\text{s}^{-1}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074724,
+        "content": "Determine whether the velocity is increasing or decreasing at $t=2$. Justify your answer.",
+        "markscheme": "- **State** condition: Velocity is increasing if $a(t)>0$ and decreasing if $a(t)<0$\n\n- **Calculate** $a(2)$: $a(2) = 3(2)^2 - 12(2) + 9 = -3$ <marks>M1</marks>\n\n- **Conclude** that since $a(2) = -3 < 0$, the velocity is decreasing <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459888,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8f5f648d-9731-4e78-9c56-21c4c4a24429",
+    "specification": "Consider the function $f(x) = x^3 - 3x^2 + 4x - 2$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068883,
+        "content": "Find the second derivative of the function $f(x)$.",
+        "markscheme": "- Find the first derivative: $f'(x) = 3x^2 - 6x + 4$ <marks>A1</marks>\n\n- Differentiate $f'(x)$ term by term: $\\frac{d}{dx}(3x^2) = 6x$, $\\frac{d}{dx}(-6x) = -6$, $\\frac{d}{dx}(4) = 0$ <marks>M1</marks>\n\n- State the second derivative: $f''(x) = 6x - 6$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068884,
+        "content": "Find the interval where the graph of $f$ is concave down.",
+        "markscheme": "- Recognize that concave down requires $f''(x) < 0$ <marks>M1</marks>\n\n- Solve the inequality: $6x - 6 < 0 \\Rightarrow 6x < 6 \\Rightarrow x < 1$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068885,
+        "content": "Hence, determine the coordinates of the point of inflection.",
+        "markscheme": "- Identify the $x$-coordinate of the point of inflection at $x = 1$ (where concavity changes) <marks>A1</marks>\n\n- Substitute $x = 1$ into $f(x)$: $f(1) = 1^3 - 3(1)^2 + 4(1) - 2$ <marks>M1</marks>\n\n- Calculate the $y$-coordinate: $f(1) = 0$ <marks>A1</marks>\n\n- State the coordinates: $(1, 0)$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457093,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "92ce3a29-6b25-45d1-87ca-c6b375e461f6",
+    "specification": "A particle moves along a straight line with velocity $v(t)=2 t^{3}-9 t^{2}+12 t$, where $t \\\\\\geq 0$ is time in seconds and $v$ is in $\\text{m s}^{-1}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074998,
+        "content": "Find the acceleration of the particle as a function of $t$ and the times when the acceleration is zero.",
+        "markscheme": "- Acceleration is the derivative of velocity: $a(t)=v'(t)=\\frac{d}{dt}(2 t^{3}-9 t^{2}+12 t) = 6 t^{2}-18 t+12$ <marks>A1</marks>\n- Set acceleration to zero: $6 t^{2}-18 t+12=6(t-1)(t-2)=0 \\Rightarrow t=1, 2$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074999,
+        "content": "Sketch the graph of the acceleration function, clearly indicating the x-intercepts and y-intercept.",
+        "markscheme": "- Y-intercept: $a(0)=12$. X-intercepts: $t=1, 2$ <marks>A1</marks>\n\n![](https://pub-images.revisiondojo.com/plots/ff8069fc-5d73-47d1-bbf8-f97264f3cb47.png)\n\n- Correct parabolic shape with positive leading coefficient <marks>A1</marks>\n- Correct intercepts clearly indicated <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075000,
+        "content": "Given that the particle is at the origin when $t=0$, find the position of the particle at the time when its velocity-time graph has a point of inflection.",
+        "markscheme": "- Point of inflection of the velocity-time graph occurs when $a'(t)=0$: $12 t-18=0 \\Rightarrow t=1.5$ <marks>M1</marks>\n- Integrate $v(t)$ to find position: $s(t)=\\int(2 t^{3}-9 t^{2}+12 t) dt = \\frac{1}{2} t^{4}-3 t^{3}+6 t^{2}+C$\n- Using initial condition $s(0)=0 \\Rightarrow C=0$, so $s(t)=\\frac{1}{2} t^{4}-3 t^{3}+6 t^{2}$ <marks>A1</marks>\n- Substitute $t=1.5$:\n  $s(1.5)=\\frac{1}{2}(1.5)^{4}-3(1.5)^{3}+6(1.5)^{2} \\approx 5.91$ (or $\\frac{189}{32}$) <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460086,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a8ea713e-05a5-461c-ac67-bbdefee2a0ea",
+    "specification": "A function $g(x)$ has derivative $g^{\\prime}(x)=2 e^{2 x}-4 x$. Given that $g(0)=1$:",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076097,
+        "content": "Find $g(x)$.",
+        "markscheme": "- Attempt integration: $\\int\\left(2 e^{2 x}-4 x\\right) d x$ <marks>M1</marks>\n- Correct integration of first term: $e^{2 x}$ <marks>A1</marks>\n- Correct integration of second term: $-2 x^{2}$ <marks>A1</marks>\n<note>Accept missing $+c$ for the integration marks.</note>\n- Substitute $x=0, g(0)=1$ into the integrated expression (must include $+c$): $e^{2(0)}-2(0)^{2}+c=1 \\Rightarrow 1+c=1$ <marks>M1</marks>\n- Correct working to find $c$: $c=0$ <marks>A1</marks>\n- State the final function: $g(x)=e^{2 x}-2 x^{2}$ <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076098,
+        "content": "Find the values of $x$ for which the graph of $g$ is concave up.",
+        "markscheme": "- Find the second derivative: $g^{\\prime \\prime}(x)=4 e^{2 x}-4$ <marks>M1</marks>\n- Set $g^{\\prime \\prime}(x)>0$ for concave up: $4 e^{2 x}-4>0 \\Rightarrow e^{2 x}>1$ <marks>M1</marks>\n- State the solution: $x>0$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461028,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "aa36d5f0-0a52-4cc7-a855-a0ce6413524d",
+    "specification": "A function $g$ is defined by $g(x)=x^{2} \\ln |x|$, where $x \\neq 0$. The graph of $g$ has a point of inflection at $x=e^{a}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076212,
+        "content": "Find the value of $a$, and show that the second derivative changes sign at this point.",
+        "markscheme": "Compute the second derivative of $g(x)=x^{2} \\ln |x|$.\n\nFirst derivative:\n$g^{\\prime}(x)=2 x \\ln |x|+x^{2} \\cdot \\frac{1}{x}=2 x \\ln |x|+x$\n<marks>A1</marks>\n\nSecond derivative:\n$g^{\\prime \\prime}(x)=2 \\ln |x|+2 x \\cdot \\frac{1}{x}+1=2 \\ln |x|+3$\n<marks>A1</marks>\n\nPoint of inflection at $x=e^{a}$:\n$g^{\\prime \n\\prime}\\left(e^{a}\\right)=2 \\ln \\left|e^{a}\\right|+3=2 a+3=0 \\Longrightarrow a=-\\frac{3}{2}$\n<marks>M1</marks> <marks>A1</marks>\n\nCheck sign change:\nFor $x=e^{-2}$, $g^{\\prime \\prime}\\left(e^{-2}\\right)=2(-2)+3=-1<0$;\nfor $x=e^{-1}$, $g^{\\prime \\prime}\\left(e^{-1}\\right)=2(-1)+3=1>0$.\nSign change confirms inflection point.\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "analytical_derivative_test",
+              "label": "Analytical Derivative Test",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Recall the product rule",
+                  "content": "To find the derivatives of $g(x) = x^2 \\ln|x|$, we need to use the product rule. The product rule states that for a function $y = uv$, the derivative is:\n\n$$y' = u v' + v u'$$\n\nHere, we set $u = x^2$ and $v = \\ln|x|$."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the first derivative",
+                  "content": "We differentiate the components using the standard derivatives from the data booklet:\n- For $u = x^2$, the derivative is $u' = 2x$ using $$f(x)=x^n \\Rightarrow f'(x)=nx^{n-1}$$\n- For $v = \\ln|x|$, the derivative is $v' = \\frac{1}{x}$ using $$f(x)=\\ln x \\Rightarrow f'(x)=\\frac{1}{x}$$\n\nApplying the product rule:\n\n$$\\begin{aligned} g'(x) &= x^2 \\left(\\frac{1}{x}\\right) + \\ln|x|(2x) \\\\ &= x + 2x \\ln|x| \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    },
+                    {
+                      "text": "$$$f(x)=\\ln x \\Rightarrow f'(x)=\\frac{1}{x}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find the second derivative",
+                  "content": "To find the inflection point, we need the second derivative $g''(x)$. We differentiate $g'(x) = x + 2x \\ln|x|$ again.\n\nThe derivative of the first term $x$ is $1$. For the second term $2x \\ln|x|$, we use the product rule again with $u=2x$ and $v=\\ln|x|$:\n\n$$\\begin{aligned} \\frac{d}{dx}(2x \\ln|x|) &= 2x\\left(\\frac{1}{x}\\right) + \\ln|x|(2) \\\\ &= 2 + 2\\ln|x| \\end{aligned}$$\n\nCombining these:\n\n$$\\begin{aligned} g''(x) &= 1 + (2 + 2\\ln|x|) \\\\ &= 3 + 2\\ln|x| \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve for a",
+                  "content": "An inflection point occurs where the concavity changes, which corresponds to $g''(x) = 0$. We are given that the inflection point is at $x = e^a$.\n\nSubstitute $x = e^a$ into the second derivative equation. Note that $e^a$ is always positive, so $\\ln|e^a| = \\ln(e^a) = a$.\n\n$$\\begin{aligned} 3 + 2\\ln(e^a) &= 0 \\\\ 3 + 2a &= 0 \\\\ 2a &= -3 \\\\ a &= -\\frac{3}{2} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-3/2",
+                        "instructions": "Calculate the value:"
+                      },
+                      "ti84": {
+                        "expression": "-3/2",
+                        "instructions": "Calculate the value:"
+                      },
+                      "desmos": {
+                        "expression": "-3/2",
+                        "instructions": "Calculate the value:"
+                      },
+                      "description": "Verify the solution for a"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "point of inflection at $x=e^{a}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Test for sign change",
+                  "content": "To prove this is an inflection point, we must show $g''(x)$ changes sign at $x = e^{-1.5}$. We verify this analytically by testing values on either side.\n\nChoose $x_1 = e^{-2}$ (since $-2 < -1.5$) and $x_2 = e^{-1}$ (since $-1 > -1.5$).\n\nTest $x_1 = e^{-2}$:\n$$g''(e^{-2}) = 3 + 2\\ln(e^{-2}) = 3 + 2(-2) = 3 - 4 = -1$$\nSince $-1 < 0$, the graph is concave down.\n\nTest $x_2 = e^{-1}$:\n$$g''(e^{-1}) = 3 + 2\\ln(e^{-1}) = 3 + 2(-1) = 3 - 2 = 1$$\nSince $1 > 0$, the graph is concave up.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "{3 + 2*(-2), 3 + 2*(-1)}",
+                        "instructions": "Calculate 3 + 2*(-2) and 3 + 2*(-1)"
+                      },
+                      "ti84": {
+                        "expression": "{3 + 2*(-2), 3 + 2*(-1)}",
+                        "instructions": "Calculate 3 + 2*(-2) and 3 + 2*(-1)"
+                      },
+                      "desmos": {
+                        "expression": "3 + 2(-2), 3 + 2(-1)",
+                        "instructions": "Calculate 3 + 2*(-2) and 3 + 2*(-1)"
+                      },
+                      "description": "Calculate test values"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Conclusion",
+                  "content": "The second derivative changes sign from negative to positive at $x = e^{-1.5}$. Therefore, there is a point of inflection at this value.\n\nAnswer: $$a = -\\frac{3}{2}$$"
+                }
+              ]
+            },
+            {
+              "id": "graphical_analysis",
+              "label": "Graphical Analysis of Second Derivative",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the first derivative",
+                  "content": "To find the points of inflection, we first need to find the derivatives of the function $g(x) = x^2 \\ln|x|$. We apply the product rule with $u = x^2$ and $v = \\ln|x|$.\n\nUsing the derivatives from the data booklet:\n- $\\frac{d}{dx}(x^n) = nx^{n-1}$ gives $u' = 2x$\n- $\\frac{d}{dx}(\\ln x) = \\frac{1}{x}$ gives $v' = \\frac{1}{x}$\n\n$$g'(x) = (2x)(\\ln|x|) + (x^2)\\left(\\frac{1}{x}\\right)$$\n$$g'(x) = 2x \\ln|x| + x$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    },
+                    {
+                      "text": "$$$f(x)=\\ln x \\Rightarrow f'(x)=\\frac{1}{x}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the second derivative",
+                  "content": "Now we differentiate $g'(x) = 2x \\ln|x| + x$ to find the second derivative. We use the product rule again for the first term.\n\nFor $2x \\ln|x|$:\n- Derivative of $2x$ is $2$\n- Derivative of $\\ln|x|$ is $\\frac{1}{x}$\n\nSo, $\\frac{d}{dx}(2x \\ln|x|) = 2\\ln|x| + 2x(\\frac{1}{x}) = 2\\ln|x| + 2$.\n\nThe derivative of the last term $x$ is $1$.\n\nAdding these together:\n$$g''(x) = (2\\ln|x| + 2) + 1$$\n$$g''(x) = 2\\ln|x| + 3$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for a",
+                  "content": "An inflection point occurs where the second derivative is zero. We are given that the inflection point is at $x = e^a$. Substitute this into our expression for $g''(x)$ and set it to zero.\n\n$$2\\ln|e^a| + 3 = 0$$\n\nSince $e^a$ is always positive, $|e^a| = e^a$. Using the log law $\\ln(e^k) = k$:\n\n$$2(a) + 3 = 0$$\n$$2a = -3$$\n$$a = -\\frac{3}{2}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-3/2",
+                        "instructions": "Calculate -3 / 2"
+                      },
+                      "ti84": {
+                        "expression": "-3/2",
+                        "instructions": "Calculate -3 / 2"
+                      },
+                      "desmos": {
+                        "expression": "-3/2",
+                        "instructions": "Calculate -3 / 2"
+                      },
+                      "description": "Verify the solution for the equation 2a + 3 = 0"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "point of inflection at $x=e^{a}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Graphical analysis of sign change",
+                  "content": "To confirm this is a point of inflection, we must show $g''(x)$ changes sign. We sketch the graph of the second derivative function $y = 2\\ln|x| + 3$.\n\n**Graph Features:**\n- This is a logarithmic curve shifted up by 3.\n- It has a vertical asymptote at $x=0$.\n- For $x > 0$, the function is strictly increasing.\n\nBy graphing $y = 2\\ln x + 3$ on your GDC, you can clearly see the curve starts below the x-axis (negative) and crosses to above the x-axis (positive) at the root $x = e^{-1.5}$.\n\nThis \"crossing\" of the x-axis visually demonstrates that $g''(x)$ changes sign at $x = e^a$, confirming it is an inflection point.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2*ln(abs(x)) + 3",
+                        "instructions": "1. Go to Graph menu\n2. Enter y = 2ln|x| + 3\n3. Draw the graph\n4. Observe the intersection with the x-axis"
+                      },
+                      "ti84": {
+                        "expression": "2*ln(abs(x)) + 3",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = 2*ln(abs(X)) + 3\n3. Press [GRAPH]\n4. Adjust window if needed (e.g., Xmin=-1, Xmax=2)"
+                      },
+                      "desmos": {
+                        "expression": "y = 2\\ln|x| + 3",
+                        "instructions": "Type y = 2ln|x| + 3"
+                      },
+                      "description": "Graph the second derivative to visualize the sign change"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Final Answer",
+                  "content": "The value is $a = -\\frac{3}{2}$. The graph of the second derivative $y = 2\\ln|x| + 3$ crosses the x-axis at this point, confirming the change in sign required for a point of inflection."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:03:02.923Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1076213,
+        "content": "Sketch the graph of $g^{\\prime \\prime}(x)$ for $x>0$, indicating the $x$-intercept and the behavior as $x \\rightarrow 0^{+}$ and $x \\rightarrow \\infty$.",
+        "markscheme": "For $x>0$, $g^{\\prime \n\\prime}(x)=2 \\ln x+3$.\n$x$-intercept: $2 \\ln x+3=0 \\Longrightarrow \\ln x=-\\frac{3}{2} \\Longrightarrow x=e^{-3 / 2}$.\nAs $x \\rightarrow 0^{+}$, $\\ln x \\rightarrow-\\infty$, so $g^{\\prime \\prime}(x) \\rightarrow-\\infty$. As $x \\rightarrow \\infty$, $g^{\\prime \\prime}(x) \\rightarrow \\infty$.\n\n![](https://pub-images.revisiondojo.com/plots/e67f06d3-ae94-40cf-8ea5-747795089d49.png)\n\nAward **A1** for correct shape (concave down, increasing).\nAward **A1** for $x$-intercept at $e^{-3/2}$.\nAward **A1** for asymptotic behavior as $x \\to 0$.\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076214,
+        "content": "Find the area enclosed by the graph of $g^{\\prime \\prime}(x)$ and the $x$-axis from $x=e^{a}$ to $x=e^{a+1}$, assuming $g^{\\prime \\prime}(x)$ is positive in this interval.",
+        "markscheme": "Area: $\\int_{e^{-3 / 2}}^{e^{-1 / 2}}(2 \\ln x+3) d x$\n<marks>M1</marks>\n\nAntiderivative:\n$\\int(2 \\ln x+3) d x=2(x \\ln x -x)+3 x = 2x \\ln x + x$\n<marks>M1</marks>\n\nEvaluate:\n$[2 x \\ln x + x]_{e^{-3 / 2}}^{e^{-1 / 2}}$\nUpper limit ($x=e^{-1/2}$):\n$2 e^{-1 / 2} \\cdot\\left(-\\frac{1}{2}\\right)+e^{-1 / 2} = -e^{-1/2} + e^{-1/2} = 0$\n<marks>A1</marks>\n\nLower limit ($x=e^{-3/2}$):\n$2 e^{-3 / 2} \\cdot\\left(-\\frac{3}{2}\\right)+e^{-3 / 2} = -3 e^{-3 / 2}+e^{-3 / 2} = -2 e^{-3 / 2}$\n<marks>A1</marks>\n\nArea $= 0 - (-2e^{-3/2}) = 2 e^{-3 / 2}$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461105,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ab43cbbf-bc46-4c1f-9aee-26e2c6d6c95f",
+    "specification": "Consider the function $g(x) = \\sin(x) + \\cos(x)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073819,
+        "content": "Find the first derivative $g'(x)$.",
+        "markscheme": "- Attempt to differentiate the function <marks>M1</marks>\n\n- State the derivative: $g'(x) = \\cos(x) - \\sin(x)$ <marks>A1</marks>\n\n2 marks total\n\n<note>Accept equivalent forms</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073820,
+        "content": "Find the second derivative $g''(x)$.",
+        "markscheme": "- Attempt to differentiate $g'(x)$ <marks>M1</marks>\n\n- State the second derivative: $g''(x) = -\\sin(x) - \\cos(x)$ <marks>A1</marks>\n\n2 marks total\n\n<note>Accept equivalent forms like $-(\\sin(x) + \\cos(x))$</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073821,
+        "content": "Determine the concavity of the function at $x = \\frac{\\pi}{4}$.",
+        "markscheme": "- State the second derivative: $g''(x) = -\\sin(x) - \\cos(x)$\n\n- Substitute $x = \\frac{\\pi}{4}$ into $g''(x)$: $g''(\\frac{\\pi}{4}) = -\\sin(\\frac{\\pi}{4}) - \\cos(\\frac{\\pi}{4})$ <marks>M1</marks>\n\n- Calculate the value: $g''(\\frac{\\pi}{4}) = -\\frac{\\sqrt{2}}{2} - \\frac{\\sqrt{2}}{2} = -\\sqrt{2}$ <marks>A1</marks>\n\n- Conclude the concavity: Since $g''(\\frac{\\pi}{4}) < 0$, the function is concave down at $x = \\frac{\\pi}{4}$ <marks>R1</marks>\n\n3 marks total\n\n<note>Award full marks for correct reasoning and conclusion with clear working</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073822,
+        "content": "Find the $x$-coordinates of the points where the concavity changes for the function.",
+        "markscheme": "- State the condition for points where concavity changes: $g''(x) = 0$ <marks>M1</marks>\n\n- Substitute $g''(x)$ and simplify: $-\\sin(x) - \\cos(x) = 0 \\implies \\sin(x) = -\\cos(x)$ <marks>M1</marks>\n\n- Solve for $x$: $x = \\frac{3\\pi}{4} + k\\pi$, where $k \\in \\mathbb{Z}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct answer with valid working</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459299,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "bafbbd94-1944-4e76-bac9-977d6b70f063",
+    "specification": "Consider the function $g(x) = e^{2x} \\sin(x)$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074526,
+        "content": "Find the second derivative of the function $g(x)$.",
+        "markscheme": "Attempt to use the product rule for the first derivative: $g'(x) = 2e^{2x}\\sin(x) + e^{2x}\\cos(x)$ <marks>M1 A1</marks>\n\nAttempt to use the product rule again for the second derivative: $g''(x) = \\frac{d}{dx}(2e^{2x}\\sin(x)) + \\frac{d}{dx}(e^{2x}\\cos(x))$ <marks>M1</marks>\n\nCorrect differentiation of terms: $g''(x) = (4e^{2x}\\sin(x) + 2e^{2x}\\cos(x)) + (2e^{2x}\\cos(x) - e^{2x}\\sin(x))$ <marks>A1</marks>\n\nCollecting terms and simplifying: $g''(x) = 3e^{2x}\\sin(x) + 4e^{2x}\\cos(x)$\n\n$g''(x) = e^{2x}(3\\sin(x) + 4\\cos(x))$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459747,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e5caca66-ca3d-4165-93d6-46bf80ac9d22",
+    "specification": "Two particles, A and B, move in a straight line. Particle A has displacement $s_{A}(t)=$ $4 t-\\frac{1}{2} t^{2}$, and particle B moves with constant velocity $v_{B}=2 \\mathrm{~m} \\mathrm{~s}^{-1}$, for $t \\geq 0$. All lengths are in metres and time is in seconds.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038529,
+        "content": "Find the velocity of particle A at time $t$.",
+        "markscheme": "Recognizing velocity is the derivative of displacement\n<marks>M1</marks>\n\ne.g. $v_{A}=\\frac{d}{d t}\\left(4 t-\\frac{1}{2} t^{2}\\right)$\nvelocity $=4-t$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038530,
+        "content": "Determine the time $t$ when the speeds of particles A and B are equal.\n![](https://cdn.mathpix.com/cropped/2025_07_14_cbb802c102f5fd4f9bfbg-02.jpg?height=472&width=698&top_left_y=1957&top_left_x=251)",
+        "markscheme": "Recognizing speed of A is $|4-t|$ and speed of B is 2\n<marks>M1</marks>\n\nSetting up equation $|4-t|=2$\n<marks>A1</marks>\n\nSolving: $4-t=2$ or $4-t=-2$\n$t=2$ or $t=6$ seconds\n\nNote: Award A1 for either correct time, but both must be given for full marks. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420382,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e5ce21c1-cb37-49ab-9f73-6935e3e3c286",
+    "specification": "A function $g$ is defined by $g(x)=\\frac{\\sin x}{x^{2}+1}$, where $0 \\leq x \\leq 2 \\pi$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038604,
+        "content": "Show that the x-coordinate of any point of inflection on the graph of $g$ satisfies the equation $x^{3} \\cos x+3 x^{2} \\sin x-2 x \\cos x-\\sin x=0$.",
+        "markscheme": "Compute the second derivative of $g(x)=\\frac{\\sin x}{x^{2}+1}$. \n\n\nFirst derivative (quotient rule): $g^{\\prime}(x)=\\frac{\\cos x\\left(x^{2}+1\\\right)-\\sin x \\cdot 2 x}{\\left(x^{2}+1\\\right)^{2}}=\\frac{x^{2} \\cos x+\\cos x-2 x \\sin x}{\\left(x^{2}+1\\\right)^{2}}$. \n<marks>A1</marks>\n\nSecond derivative (quotient rule): $g^{\\prime \\prime}(x)=\\frac{\\left(-x^{2} \\sin x+2 x \\cos x-\\sin x-2 \\sin x\\\right)\\left(x^{2}+1\\\right)^{2}-\\left(x^{2} \\cos x+\\cos x-2 x \\sin x\\\right) \\cdot 2\\left(x^{2}+1\\\right) \\cdot 2 x}{\\left(x^{2}+1\\\right)^{4}}$. \n\n\nSimplify numerator: $\\left(-x^{2} \\sin x+2 x \\cos x-3 \\sin x\\\right)\\left(x^{2}+1\\\right)^{2}-4 x\\left(x^{2} \\cos x+\\cos x-2 x \\sin x\\\right)\\left(x^{2}+\\\right.$ 1). $\\quad$ \n<marks>M1</marks>\n<marks>A1</marks>\n\n\nSet $g^{\\prime \\prime}(x)=0$ : Numerator $=\\left(x^{2}+1\\\right)\\left(-x^{2} \\sin x+2 x \\cos x-3 \\sin x\\\right)-4 x\\left(x^{2} \\cos x+\\cos x-2 x \\sin x\\\right)=0$. \n<marks>A1</marks>\n\nSimplify: $-x^{4} \\sin x - x^{2} \\sin x + 2 x^{3} \\cos x - 3 x^{2} \\sin x + 2 x \\cos x - 3 \\sin x - 4 x^{3} \\cos x - 4 x \\cos x + 8 x^{2} \\sin x=$ 0. Combine: $x^{3} \\cos x+3 x^{2} \\sin x-2 x \\cos x-\\sin x=0$.\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038605,
+        "content": "Sketch the graph of $g^{\\prime \\prime}(x)$ over $[0,2 \\pi]$, indicating the x-intercepts.",
+        "markscheme": "$$g^{\\prime \\prime}(x)=\\frac{x^{3} \\cos x+3 x^{2} \\sin x-2 x \\cos x-\\sin x}{\\left(x^{2}+1\\right)^{3}}$.\n\nX-intercepts when numerator $=0$. \n\nApproximate numerically: roots at $x \\approx 1.165,4.913$.\n![](https://cdn.mathpix.com/cropped/2025_07_14_6672c7b8013c54adae82g-14.jpg?height=173&width=764&top_left_y=1167&top_left_x=646)\n\nAward A1 for correct shape, A1 for x-intercepts, A1 for bounded graph.\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038606,
+        "content": "Find the area enclosed by the graph of $g^{\\prime \\prime}(x)$ and the x -axis between the first two positive x-intercepts of $g^{\\prime \\prime}(x)$.",
+        "markscheme": "Area: $\\int_{1.165}^{4.913}\\left|g^{\\prime \\prime}(x)\\right| d x$. \n<marks>M1</marks>\n\n\nSince $g^{\\prime \\prime}(x)$ changes sign, compute $\\int_{1.165}^{a} g^{\\prime \\prime}(x) d x - \\int_{a}^{4.913} g^{\\prime \\prime}(x) d x$, where $a$ is the intermediate root (numerically approximate). \n<marks>A1</marks>\n<marks>A1</marks>\n\n\nAntiderivative: $\\int g^{\\prime \\prime}(x) d x=$ $g^{\\prime}(x)$. Evaluate: $g^{\\prime}(4.913)-g^{\\prime}(1.165)$. Numerical approximation yields area $\\approx 0.842$.\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420410,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "f08dd3a8-8336-4834-8c6e-70f50c10b7e9",
+    "specification": "Let $f(x)=x^{3}-3 x^{2}+k x+2$, where $k$ is a constant. The function has a point of inflection at $x=1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038573,
+        "content": "Find the value of $k$.",
+        "markscheme": "To find the point of inflection, compute the second derivative of $f(x)=x^{3}-3 x^{2}+$ $k x+2$. \n\nFirst derivative: $f^{\\prime}(x)=3 x^{2}-6 x+k$.\n<marks>A1</marks>\n\nSecond derivative: $f^{\\prime \\prime}(x)=6 x-6 . \\quad$ \n<marks>A1</marks>\n\nAt a point of inflection, $f^{\\prime \\prime}(x)=0$. Set $f^{\\prime \\prime}(x)=0$ at $x=1$ : $6(1)-6=0$, which is satisfied.\n<marks>M1</marks>\n\nThus, $x=1$ is a point of inflection, and no further condition on $k$ is needed from $f^{\\prime \\prime}(x)$. Since the second derivative is linear, it changes sign at $x=1$, confirming the point of inflection.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038574,
+        "content": "Determine the nature of the stationary points of $f(x)$ for the value of $k$ found in part (a).",
+        "markscheme": "Use the value of $k$ from part (a). \n\nSince $k$ does not affect $f^{\\prime \\prime}(x)$, assume $k$ is determined by other conditions or remains a variable. Find stationary points by setting $f^{\\prime}(x)=$ $3 x^{2}-6 x+k=0$. \n<marks>M1</marks>\n\n\nSolve the quadratic equation $3 x^{2}-6 x+k=0$. The nature of stationary points is determined by $f^{\\prime \\prime}(x)$ at these points.\n<marks>M1</marks>\n\nFor each root $x$ of $f^{\\prime}(x)=0$, evaluate $f^{\\prime \\prime}(x)=6 x-6$. If $f^{\\prime \\prime}(x)>0$, the point is a local minimum; if $f^{\\prime \\prime}(x)<0$, a local maximum.\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420396,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "bdb99f8f-65fc-4f31-9b85-b882960f3140",
+    "specification": "Let $f(x)=\\frac{1}{3} x^{3}-2 x^{2}+4 x-1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074394,
+        "content": "Find the second derivative of $f(x)$ and determine the $x$-coordinate of the point of inflection.",
+        "markscheme": "For $f(x)=\\frac{1}{3} x^{3}-2 x^{2}+4 x-1$, compute derivatives:\n\n- First derivative: $f'(x) = x^{2}-4 x+4$ <marks>A1</marks>\n- Second derivative: $f''(x) = 2 x-4$ <marks>A1</marks>\n- Set $f''(x)=0$: $2 x-4=0 \\implies x=2$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074395,
+        "content": "Verify that the point of inflection occurs at $x=2$ by checking the change in concavity.",
+        "markscheme": "Check concavity change at $x=2$:\n\n- Evaluate $f''(x) = 2x-4$ <marks>M1</marks>\n- For $x<2$, e.g., $x=1$, $f''(1) = 2(1)-4 = -2 < 0$ (concave down) <marks>A1</marks>\n- For $x>2$, e.g., $x=3$, $f''(3) = 2(3)-4 = 2 > 0$ (concave up) <marks>A1</marks>\n- Since $f''(x)$ changes sign at $x=2$, it is a point of inflection <marks>R1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459623,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f8ff61a0-4e48-4188-a488-11b83730129b",
+    "specification": "\nA particle $Q$ moves in a straight path such that after time $t$ seconds, its velocity, $v$ in $m s^{-1}$, is given by $v = e^{-3t}\\,\\sin(6t)$, where $0 < t < \\frac{\\pi}{2}$.\n\nAt time $t$, $Q$ has displacement $s(t)$; at time $t=0$, $s(0) = 0$.\n\nAt successive times when the acceleration of $Q$ is $0\\,m s^{-2}$, the velocities of $Q$ form a geometric sequence. The acceleration of $Q$ is zero at times $t_1,$ $t_2,$ $t_3,$ where $t_1 < t_2 < t_3$ and the respective velocities are $v_1,$ $v_2,$ $v_3$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 37578,
+        "content": "\nFind the times when ${Q}$ comes to instantaneous rest.\n",
+        "markscheme": "- $Q$ comes to instantaneous rest when $v = 0$\n\n- $e^{-3t}\\,\\sin(6t) = 0$\n\n- This occurs when $\\sin(6t) = 0$ (since $e^{-3t} \\neq 0$ for finite $t$)\n\n- $6t = n\\pi$, where $n$ is an integer\n\n- $t = \\frac{n\\pi}{6}$\n\n- Given $0 < t < \\frac{\\pi}{2}$, the possible values for $n$ are 1 and 2\n\n- For $n = 1$: $t = \\frac{\\pi}{6} = 0.524$ <marks>A1</marks>\n\n- For $n = 2$: $t = \\frac{\\pi}{3} = 1.05$ <marks>A1</marks>\n\n<marks>2 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37579,
+        "content": "Find the total distance travelled by $Q$ in the first $1.5$ seconds of its motion.\n",
+        "markscheme": "### Method #1\n\n- Distance required = $\\int_0^{1.5} \\left| e^{-3t} \\sin 6t \\right| dt$ <marks>M1</marks>\n\nOR\n\n- Distance required = $\\int_0^{\\frac{\\pi}{6}} e^{-3t} \\sin 6t \\ dt + \\left| \\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}} e^{-3t} \\sin 6t \\ dt \\right| +  \\int_{\\frac{\\pi}{3}}^{1.5} e^{-3t} \\sin 6t \\ dt$ <marks>M1</marks>\n\n- $= 0.16105... + 0.033479... + 0.006806...$\n\n- $= 0.201 \\ \\text{m}$ <marks>A1</marks>\n\n### Method #2\n\n- Using successive minimum and maximum values on the displacement graph <marks>M1</marks>\n\n- $0.16105... + (0.16105... - 0.12757...) + (0.13453... - 0.12757...)$\n\n- $= 0.201 \\ \\text{m}$ <marks>A1</marks>\n\n<marks>2 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37580,
+        "content": "\n\nFind an expression for $s$ in terms of $t$.\n\n",
+        "markscheme": "- $s = \\int v \\, dt = \\int e^{-3t} \\sin(6t) \\, dt$ <marks>M1</marks>\n\n- Using integration by parts:\n  $u = \\sin(6t)$, $du = 6\\cos(6t)dt$\n  $dv = e^{-3t}dt$, $v = -\\frac{1}{3}e^{-3t}$\n\n- $s = -\\frac{1}{3}e^{-3t}\\sin(6t) - \\int (-\\frac{1}{3}e^{-3t}) \\cdot 6\\cos(6t)dt$ <marks>M1</marks>\n\n- $s = -\\frac{1}{3}e^{-3t}\\sin(6t) + 2\\int e^{-3t}\\cos(6t)dt$ <marks>A1</marks>\n\n- Integrating the second part again by parts:\n  $u = \\cos(6t)$, $du = -6\\sin(6t)dt$\n  $dv = e^{-3t}dt$, $v = -\\frac{1}{3}e^{-3t}$\n\n- $s = -\\frac{1}{3}e^{-3t}\\sin(6t) + 2[-\\frac{1}{3}e^{-3t}\\cos(6t) - 2\\int e^{-3t}\\sin(6t)dt]$ <marks>M1</marks>\n\n- $s = -\\frac{1}{3}e^{-3t}\\sin(6t) - \\frac{2}{3}e^{-3t}\\cos(6t) - 4s$ <marks>A1</marks>\n\n- $5s = -\\frac{1}{3}e^{-3t}\\sin(6t) - \\frac{2}{3}e^{-3t}\\cos(6t)$\n\n- $s = -\\frac{1}{15}e^{-3t}\\sin(6t) - \\frac{2}{15}e^{-3t}\\cos(6t)$ <marks>A1</marks>\n\n- $s = \\frac{1}{15}e^{-3t}[-\\sin(6t) - 2\\cos(6t)] + C$ <marks>A1</marks>\n\n<note>C = 0 since s(0) = 0</note>\n\n<marks>7 marks total</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 37581,
+        "content": "\n\nShow that, at these times, ${\\tan 6t = 2}$.\n\n",
+        "markscheme": "- Attempt to evaluate $t_1, t_2, t_3$ in exact form <marks>M1</marks>\n\n- $6t_1 = \\arctan 2 \\Rightarrow t_1 = \\frac{1}{6} \\arctan 2$\n\n- $6t_2 = \\pi + \\arctan 2 \\Rightarrow t_2 = \\frac{\\pi}{6} + \\frac{1}{6} \\arctan 2$\n\n- $6t_3 = 2\\pi + \\arctan 2 \\Rightarrow t_3 = \\frac{\\pi}{3} + \\frac{1}{6} \\arctan 2$\n\n<note>The A1 is for any two consecutive correct, or showing that $6t_2 = \\pi + 6t_1$ or $6t_3 = 2\\pi + 6t_2$.</note>\n\n- Showing that $\\sin 6t_{n+1} = -\\sin 6t_n$ <marks>M1</marks>\n\n- e.g., $\\tan 6t = 2 \\Rightarrow \\sin 6t = \\pm \\frac{2}{\\sqrt{5}}$ <marks>A1</marks>\n\n- Showing that $\\frac{e^{-3(t_{n+1})}}{e^{-3t_n}} = e^{-\\frac{\\pi}{2}}$ <marks>M1</marks>\n\n- e.g., $e^{-3(\\frac{\\pi}{6}+k)} \\div e^{-3k} = e^{-\\frac{\\pi}{2}}$\n\n<note>Award the A1 for any two consecutive terms.</note>\n\n- $\\frac{v_3}{v_2} = \\frac{v_2}{v_1} = -e^{-\\frac{\\pi}{2}}$ <marks>AG</marks>\n\n<marks>5 marks total</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1316440,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "ff0b5ff2-e9eb-4a33-95d2-5176a5ab29e8",
+    "specification": "Consider the function $f(x)=x^{4}-4 x^{2}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074514,
+        "content": "Find the points where the second derivative of $f(x)$ is zero and determine if they are points of inflection.",
+        "markscheme": "For $f(x)=x^{4}-4 x^{2}$, compute derivatives.\nFirst derivative: $f^{\\prime}(x)=4 x^{3}-8 x$. <marks>A1</marks>\n\nSecond derivative: $f^{\\prime \\prime}(x)=12 x^{2}-8$. <marks>A1</marks>\n\nSet $f^{\\prime \\prime}(x)=0$:\n$$12 x^{2}-8=0 \\Longrightarrow x^{2}=\\frac{2}{3} \\Longrightarrow x= \\pm \\sqrt{\\frac{2}{3}}$$ <marks>A1</marks>\n\nCheck concavity: $f^{\\prime \\prime}(x)=12 x^{2}-8$. For $x=0, f^{\\prime \\prime}(0)=-8<0$ (concave down). For $x=1, f^{\\prime \\prime}(1)=12-8=4>0$ (concave up). <marks>M1</marks>\n\nSince $f^{\\prime \\prime}(x)$ changes sign at $x= \\pm \\sqrt{\\frac{2}{3}}$, these are points of inflection. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074515,
+        "content": "Sketch the graph of $f(x)$, indicating any points of inflection and intercepts.",
+        "markscheme": "Intercepts: $f(0)=0$, so $(0,0)$ is the $y$-intercept. For $x$-intercepts, $x^{4}-4 x^{2}=0 \\Longrightarrow x^{2}\\left(x^{2}-4\\right)=0 \\Longrightarrow x=0, \\pm 2$. <marks>A1</marks>\n\nPoints of inflection at $x= \\pm \\sqrt{\\frac{2}{3}}$, $f\\left(\\sqrt{\\frac{2}{3}}\\right)=\\left(\\frac{2}{3}\\right)^{2}-4 \\cdot \\frac{2}{3}=\\frac{4}{9}-\\frac{8}{3}=-\\frac{20}{9}$.\n\n![](https://pub-images.revisiondojo.com/plots/7deaa7b1-c3c2-45cf-b5c3-7806890a3599.png)\n\nAward **A1** for correct shape and intercepts, **A1** for points of inflection. <marks>A1</marks> <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459736,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

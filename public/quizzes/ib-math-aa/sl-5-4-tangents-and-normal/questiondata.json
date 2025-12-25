@@ -1,0 +1,2525 @@
+[
+  {
+    "id": "0095a286-98f3-444b-b58a-c7ed9e66d0c2",
+    "specification": "Consider the function $g(x) = e^x \\cos(x)$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073703,
+        "content": "Find the derivative of the function $g(x) = e^x \\cos(x)$.",
+        "markscheme": "- Let $u = e^x$ and $v = \\cos(x)$\n\n- State product rule formula: $\\frac{d}{dx}[u \\cdot v] = u\\frac{dv}{dx} + v\\frac{du}{dx}$\n\n- Calculate derivatives: $\\frac{du}{dx} = e^x$ and $\\frac{dv}{dx} = -\\sin(x)$\n\n- Substitute into product rule: $g'(x) = e^x(-\\sin(x)) + \\cos(x)e^x$ <marks>M1</marks>\n\n- State simplified derivative: $g'(x) = e^x(\\cos(x) - \\sin(x))$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct answer even if steps not shown</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073704,
+        "content": "Determine the equation of the tangent line to the curve $g(x) = e^x \\cos(x)$ at the point where $x = 0$.",
+        "markscheme": "- State derivative: $g'(x) = e^x \\cos(x) - e^x \\sin(x)$\n\n- Calculate gradient at $x=0$: $g'(0) = 1 \\cdot 1 - 1 \\cdot 0 = 1$\n\n- Calculate y-coordinate at $x=0$: $g(0) = 1 \\cdot 1 = 1$ <marks>A1</marks>\n\n- State point-slope form: $y - y_1 = m(x - x_1)$\n\n- Substitute values: $y - 1 = 1(x - 0)$\n\n- State equation of tangent: $y = x + 1$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct final answer with clear working shown</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073705,
+        "content": "Find the equation of the normal line to the curve $g(x) = e^x \\cos(x)$ at the point where $x = 0$.",
+        "markscheme": "- State relationship between gradients: $m_{normal} = -\\frac{1}{m_{tangent}}$\n\n- Calculate normal gradient using $m_{tangent} = 1$: $m_{normal} = -1$ <marks>A1</marks>\n\n- Substitute point $(0, 1)$ and gradient into line equation: $y - 1 = -1(x - 0)$\n\n- State equation of normal: $y = -x + 1$ <marks>A1</marks>\n\n2 marks total\n\n<note>Full marks require both correct method and final answer in appropriate form</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459244,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "02b18d54-4b40-4f68-9edd-a1bea12525c5",
+    "specification": "The function $j$ is defined for all $x \\in \\mathbb{R}$. The line with equation $y = 6x - 1$ is the tangent to the graph of $j$ at $x = 4$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1065856,
+        "content": "Write down the value of $j'(4)$.",
+        "markscheme": "- State the value: $j'(4) = 6$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "geometric_interpretation",
+              "label": "Geometric Interpretation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Geometric meaning of derivative",
+                  "content": "In calculus, the geometric interpretation of the derivative $j'(a)$ is the **gradient** (slope) of the tangent line to the curve at $x=a$.\n\nTherefore, to find $j'(4)$, we simply need to find the gradient of the tangent line at $x = 4$."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify gradient from equation",
+                  "content": "The question gives us the equation of the tangent line:\n\n$$y = 6x - 1$$\n\nThis is written in the slope-intercept form $$y = mx + c$$, where $m$ represents the gradient. By comparing the two equations, we can identify the value of the gradient directly from the coefficient of $x$:\n\n$$m = 6$$",
+                  "highlights": [
+                    {
+                      "text": "y = 6x - 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the value",
+                  "content": "Since $j'(4)$ is defined as the gradient of the tangent line at $x=4$, we have:\n\n$$j'(4) = 6$$\n\nThe command term \"Write down\" implies that no calculation is needed and the answer can be obtained by inspection."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:54:58.149Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1065857,
+        "content": "Find $j(4)$.",
+        "markscheme": "- Substitute $x=4$ into the tangent equation: $j(4) = 6(4) - 1 = 23$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "tangent-substitution",
+              "label": "Substitution into Tangent Equation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Understand the tangency property",
+                  "content": "A key property of a tangent line is that it touches the curve at the point of tangency. This means that at the specific $x$-value where they touch, the function $j(x)$ and the line share the exact same $(x, y)$ coordinates.\n\nThe question states that the line is tangent to the graph at $x = 4$. Therefore, $j(4)$ is equal to the $y$-value of the line at that point.",
+                  "highlights": [
+                    {
+                      "text": "The line with equation $y = 6x - 1$ is the tangent",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "at $x = 4$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Substitute into the equation",
+                  "content": "Since the point lies on the line, we can find the value of $j(4)$ by directly substituting $x = 4$ into the tangent equation $y = 6x - 1$.\n\n$$j(4) = 6(4) - 1$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6 * 4 - 1",
+                        "instructions": "In the calculation scratchpad, type:"
+                      },
+                      "ti84": {
+                        "expression": "6 * 4 - 1",
+                        "instructions": "Enter the expression directly on the home screen:"
+                      },
+                      "desmos": {
+                        "expression": "6 * 4 - 1",
+                        "instructions": "Type the expression into a new line:"
+                      },
+                      "description": "Calculate the value of the expression"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the final answer",
+                  "content": "Perform the calculation to find the final value:\n\n$$j(4) = 24 - 1 = 23$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:54:31.852Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1065858,
+        "content": "The function $k$ is defined for all $x \\in \\mathbb{R}$ where $k(x) = x^2 - 3x$ and $m(x) = j(k(x))$. Find $m(4)$.",
+        "markscheme": "- Attempt to use composite function rule: $m(4) = j(k(4))$ <marks>M1</marks>\n- Calculate intermediate value: $k(4) = 4^2 - 3(4) = 4$ <marks>A1</marks>\n- Final answer: $m(4) = j(4) = 23$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "direct_composition",
+              "label": "Direct Composition and Evaluation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the composite function",
+                  "content": "The function $m(x)$ is defined as the composite function $m(x) = j(k(x))$. To find $m(4)$, we first substitute $x=4$ into the expression:\n\n$$m(4) = j(k(4))$$",
+                  "highlights": [
+                    {
+                      "text": "m(x) = j(k(x))",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Evaluate the inner function",
+                  "content": "First, we evaluate the inner function $k(x)$ at $x = 4$. Using the definition $k(x) = x^2 - 3x$:\n\n$$k(4) = 4^2 - 3(4)$$\n\n$$k(4) = 16 - 12 = 4$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4^2 - 3*4",
+                        "instructions": "Calculate 4^2 - 3(4)"
+                      },
+                      "ti84": {
+                        "expression": "4^2 - 3*4",
+                        "instructions": "Calculate 4^2 - 3(4)"
+                      },
+                      "desmos": {
+                        "expression": "4^2 - 3(4)",
+                        "instructions": "Type 4^2 - 3(4)"
+                      },
+                      "description": "Calculate the value of the inner function k(4)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "k(x) = x^2 - 3x",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Substitute back into composition",
+                  "content": "Now we substitute the value $k(4) = 4$ back into our composite function equation:\n\n$$m(4) = j(4)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Use tangent line property",
+                  "content": "To find $j(4)$, we use the information about the tangent line. The tangent touches the graph of $j$ at $x = 4$, which means the value of the function $j(4)$ is equal to the value of the tangent line equation at $x = 4$.\n\nSubstituting $x = 4$ into the tangent equation $y = 6x - 1$:\n\n$$j(4) = 6(4) - 1$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6*4 - 1",
+                        "instructions": "Calculate 6(4) - 1"
+                      },
+                      "ti84": {
+                        "expression": "6*4 - 1",
+                        "instructions": "Calculate 6(4) - 1"
+                      },
+                      "desmos": {
+                        "expression": "6(4) - 1",
+                        "instructions": "Type 6(4) - 1"
+                      },
+                      "description": "Calculate the value of j(4) using the tangent equation"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "tangent to the graph of j at x = 4",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "y = 6x - 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "Calculating the final value:\n\n$$j(4) = 24 - 1 = 23$$\n\nTherefore, $m(4) = 23$."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:57:15.555Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1065859,
+        "content": "Hence find the equation of the tangent to the graph of $m$ at $x = 4$.",
+        "markscheme": "- Attempt to use chain rule to find $m'$ <marks>M1</marks>\n- Correct derivative expression: $m'(x) = j'(k(x)) \\times k'(x)$ OR $m'(x) = (2x-3)j'(x^2-3x)$ <marks>A1</marks>\n- Substitute $x=4$ into derivative: $m'(4) = (2(4)-3)j'(4^2-3(4))$ <marks>M1</marks>\n- Calculate gradient: $m'(4) = 5 \\times j'(4) = 5 \\times 6 = 30$ <marks>A1</marks>\n- State equation of tangent: $y - 23 = 30(x - 4)$ OR $y = 30x - 97$ <marks>A1</marks>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455954,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3619a25e-ed02-4b30-b7ae-30d25ab43527",
+    "specification": "Let $g(x) = \\sin(x) + \\cos(x)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066459,
+        "content": "Find the derivative of the function $g(x)$.",
+        "markscheme": "- Differentiate terms: derivative of $\\sin(x)$ is $\\cos(x)$ and derivative of $\\cos(x)$ is $-\\sin(x)$\n- State derivative: $g'(x) = \\cos(x) - \\sin(x)$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066460,
+        "content": "Find the equation of the tangent line to the graph of $g(x)$ at $x = \\frac{\\pi}{4}$.",
+        "markscheme": "- Calculate point on curve: $g(\\frac{\\pi}{4}) = \\sin(\\frac{\\pi}{4}) + \\cos(\\frac{\\pi}{4}) = \\frac{\\sqrt{2}}{2} + \\frac{\\sqrt{2}}{2} = \\sqrt{2}$ <marks>A1</marks>\n- Evaluate derivative at $x = \\frac{\\pi}{4}$: $g'(\\frac{\\pi}{4}) = \\cos(\\frac{\\pi}{4}) - \\sin(\\frac{\\pi}{4}) = \\frac{\\sqrt{2}}{2} - \\frac{\\sqrt{2}}{2} = 0$ <marks>A1</marks>\n- State equation of tangent: $y = \\sqrt{2}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Full marks require clear working at each step</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066461,
+        "content": "Hence, or otherwise, show that at $x=\\frac{\\pi}{4}$ the function attains its maximum.",
+        "markscheme": "- Attempt to find second derivative <marks>M1</marks>\n- State second derivative: $g''(x) = -\\sin(x) - \\cos(x)$ <marks>A1</marks>\n- Substitute $x=\\frac{\\pi}{4}$: $g''(\\frac{\\pi}{4}) = -\\frac{\\sqrt{2}}{2} - \\frac{\\sqrt{2}}{2} = -\\sqrt{2}$ <marks>A1</marks>\n- Conclude that since $g'(\\frac{\\pi}{4})=0$ and $g''(\\frac{\\pi}{4})<0$, the function attains a maximum <marks>R1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456189,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3e669b1f-760a-4536-8692-17f972936c03",
+    "specification": "Consider the function $f(x) = x^2 \\sin(x) + \\cos(x)$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073685,
+        "content": "Find the derivative of the function $f(x) = x^2 \\sin(x) + \\cos(x)$.",
+        "markscheme": "- State function: $f(x) = x^2\\sin(x) + \\cos(x)$\n\n- Apply product rule to $x^2\\sin(x)$: $\\frac{d}{dx}[u\\cdot v] = u'\\cdot v + u\\cdot v'$\n  - $u = x^2$, $u' = 2x$\n  - $v = \\sin(x)$, $v' = \\cos(x)$ <marks>M1</marks>\n\n- State derivative of first term: $2x\\sin(x) + x^2\\cos(x)$\n\n- Differentiate $\\cos(x)$: $\\frac{d}{dx}[\\cos(x)] = -\\sin(x)$\n\n- State final derivative: $f'(x) = 2x\\sin(x) + x^2\\cos(x) - \\sin(x)$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct final answer with clear working shown</note>\n\n<commonMistake>Forgetting to differentiate the second term $\\cos(x)$</commonMistake>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073686,
+        "content": "Determine the equation of the tangent line to the curve $f(x) = x^2 \\sin(x) + \\cos(x)$ at the point where $x = \\frac{\\pi}{2}$.",
+        "markscheme": "- State derivative: $f'(x) = 2x\\sin(x) + x^2\\cos(x) - \\sin(x)$\n\n- Substitute $x = \\frac{\\pi}{2}$ to calculate gradient:\n  - $\\sin(\\frac{\\pi}{2}) = 1$\n  - $\\cos(\\frac{\\pi}{2}) = 0$\n  - $f'(\\frac{\\pi}{2}) = 2(\\frac{\\pi}{2})(1) + (\\frac{\\pi}{2})^2(0) - 1 = \\pi - 1$ <marks>M1</marks>\n\n- Calculate $y$-coordinate at $x = \\frac{\\pi}{2}$:\n  - $f(\\frac{\\pi}{2}) = (\\frac{\\pi}{2})^2(1) + 0 = \\frac{\\pi^2}{4}$\n\n- Substitute into point-slope form $y - y_1 = m(x - x_1)$:\n  - $y - \\frac{\\pi^2}{4} = (\\pi - 1)(x - \\frac{\\pi}{2})$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073687,
+        "content": "Find the equation of the normal line to the curve $f(x) = x^2 \\sin(x) + \\cos(x)$ at the point where $x = \\frac{\\pi}{2}$.",
+        "markscheme": "- State relationship between gradients of normal and tangent: $m_{\\text{normal}} = -\\frac{1}{m_{\\text{tangent}}}$\n\n- Calculate gradient of normal: $m_{\\text{normal}} = -\\frac{1}{\\pi - 1}$\n\n- Apply point-slope form with point $(\\frac{\\pi}{2},\\frac{\\pi^2}{4})$: <marks>M1</marks>\n\n- State equation of normal: $y - \\frac{\\pi^2}{4} = -\\frac{1}{\\pi - 1}(x - \\frac{\\pi}{2})$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to use point-slope form when finding equations of lines perpendicular to curves</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459234,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5ef3991f-fb1c-4f87-a0e8-5460b55c8d31",
+    "specification": "Consider the curve with equation $y=(2x-1)e^{kx}$, where $x \\in \\mathbb{R}$ and $k \\in \\mathbb{Q}$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087696,
+        "content": "The tangent to the curve at the point where $x=1$ is parallel to the line $y=5e^{k}\\,x$.\n\nFind the value of $k$.",
+        "markscheme": "- **Attempt** to use product rule to differentiate $y=(2x-1)e^{kx}$ <marks>M1</marks>\n\n- **State** the derivative: $\\frac{dy}{dx} = 2e^{kx} + k(2x-1)e^{kx}$ <marks>A1</marks>\n\n- **Substitute** $x=1$ into the derivative: $\\frac{dy}{dx}\\Big|_{x=1} = 2e^k + k(2(1)-1)e^k = 2e^k + ke^k$ <marks>A1</marks>\n\n- **Equate** the derivative at $x=1$ to the gradient of the line ($5e^k$): $(k+2)e^k = 5e^k$ <marks>M1</marks>\n\n- **Solve** for $k$: $k = 3$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469664,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "20b9648f-c352-44e2-991b-9a7acc0d61e7",
+    "specification": "The function $f(x)=20 e^{-0.2 x}$ for $x \\in \\mathbb{R}^{+}$intersects the line $y=2 x+3$ at point $P$. The tangent to $f$ at point $Q$ has a gradient of -2 . The line $L$ is the normal to $f$ at $Q$, intersecting the line $y=2 x+3$ at point $R$. The function $h(x)=f\\left(x^{2}-2 x+1\\right)$ is defined for all $x \\in \\mathbb{R}$.\n\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/06085e9c-9bb7-4175-9727-601c0b67b348)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009443,
+        "content": "Find the exact coordinates of $P$.",
+        "markscheme": "- Solve $20 e^{-0.2 x}=2 x+3$. <marks>M1</marks>\n\n- Numerically: $x=5, y=2 \\cdot 5+3=13$. \n- Coordinates: $(5,13)$. <marks>A1 A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009444,
+        "content": "Determine the exact coordinates of $Q$.",
+        "markscheme": "- $f^{\\prime}(x)=-4 e^{-0.2 x}$. Set $f^{\\prime}(x)=-2:-4 e^{-0.2 x}=-2$. <marks>M1</marks>\n- $e^{-0.2 x}=\\frac{1}{2}, x=5 \\ln 2$. <marks>A1</marks>\n$y=20 e^{-0.2 \\cdot 5 \\ln 2}=20 \\cdot \\frac{1}{2}=10$.\n- Coordinates: $(5 \\ln 2,10)$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009445,
+        "content": "Show that the equation of $L$ is $y=\\frac{1}{2} x+\\ln 10+\\frac{1}{2}$.",
+        "markscheme": "- At $Q(5 \\ln 2,10)$, gradient $=-2$. Normal gradient: $\\frac{1}{2}$. <marks>M1</marks>\n\n- Normal: $y-10=\\frac{1}{2}(x-5 \\ln 2)$, so $y=\\frac{1}{2} x-\\frac{5 \\ln 2}{2}+10$. \n- Simplify: $y=\\frac{1}{2} x+\\ln 10+\\frac{1}{2}$. <marks> A1 </marks><marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009446,
+        "content": "Find the coordinates of $R$.",
+        "markscheme": "- Solve $\\frac{1}{2} x+\\ln 10+\\frac{1}{2}=2 x+3: \\frac{1}{2} x-2 x=3-\\ln 10-\\frac{1}{2}$. <marks>M1</marks>\n- $x=\\frac{2(5-2 \\ln 10)}{3} \\approx 0.766, y=2 \\cdot 0.766+3 \\approx 4.532$. \n- Coordinates: $(0.766,4.532)$.\n<marks> A1 </marks><marks> A1 </marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009447,
+        "content": "Find the area of the region enclosed by $f, y=2 x+3$, and $L$.",
+        "markscheme": "- Area: $\\int_{0.766}^{5}\\left[(2 x+3)-\\left(\\frac{1}{2} x+\\ln 10+\\frac{1}{2}\\right)\\right] d x+\\int_{5}^{5 \\ln 2}\\left[20 e^{-0.2 x}-\\left(\\frac{1}{2} x+\\ln 10+\\frac{1}{2}\\right)\\right] d x$. <marks> M1 </marks><marks> A1 </marks><marks> A1 </marks>\n- Evaluate: $\\approx 7.12$.\n<marks> A1 </marks><marks> A1 </marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009448,
+        "content": "Find $h^{\\prime}(x)$ and determine the gradient of the tangent to $h$ at $x=1$.",
+        "markscheme": "- $h(x)=20 e^{-0.2\\left(x^{2}-2 x+1\\right)} \\cdot h^{\\prime}(x)=20 e^{-0.2(x-1)^{2}} \\cdot(-0.4)(x-1)$.\n<marks> M1 </marks><marks> A1 </marks><marks> A1 </marks>\n- At $x=1, h^{\\prime}(1)=20 \\cdot 1 \\cdot(-0.4) \\cdot 0=0$. <marks>A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1333689,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "28617498-059c-4658-9784-7234d52e54ed",
+    "specification": "The function $f(x)=\\frac{1}{4} x^{4}-2 x^{2}+3$ has horizontal tangents at points $A$ and $B$, where $x=a$ and $x=b, a<b$. The normal at $x=a$ and the tangent at $x=b$ intersect at point $P(p, q)$.\n\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/cc98adf3-43e4-4487-989e-2ffc35c7feae)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009375,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- $f^{\\prime}(x)=x^{3}-4 x$ <marks>A1 A1</marks>\n\nNote: Award <marks> A1 </marks> for $x^{3}$, <marks> A1 </marks> for $-4 x$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009376,
+        "content": "Determine the values of $a$ and $b$.",
+        "markscheme": "- Horizontal tangents: $f^{\\prime}(x)=x^{3}-4 x=x\\left(x^{2}-4\\right)=0$. <marks>M1</marks>\n- $x=0, \\pm 2$. Since $a<b$, take $a=-\\sqrt{2}, b=\\sqrt{2}$ (non-zero roots). <marks> A1 </marks><marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009377,
+        "content": "Find the equation of the normal to the graph of $f$ at $x=a$.",
+        "markscheme": "- At $x=a=-\\sqrt{2}, f^{\\prime}(-\\sqrt{2})=(-\\sqrt{2})^{3}-4(-\\sqrt{2})=-2 \\sqrt{2}+4 \\sqrt{2}=2 \\sqrt{2}$. <marks>M1</marks>\n\n- Normal gradient: $-\\frac{1}{2 \\sqrt{2}}=-\\frac{\\sqrt{2}}{4}$.\n- $f(-\\sqrt{2})=\\frac{1}{4}(-\\sqrt{2})^{4}-2(-\\sqrt{2})^{2}+3=1-4+3=0$. <marks>A1</marks>\n- Normal: $y-0=-\\frac{\\sqrt{2}}{4}(x+\\sqrt{2})$. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009378,
+        "content": "Find the equation of the tangent to the graph of $f$ at $x=b$.",
+        "markscheme": "- At $x=b=\\sqrt{2}, f^{\\prime}(\\sqrt{2})=0, f(\\sqrt{2})=0$. <marks>M1</marks>\n\nTangent: $y=0$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009379,
+        "content": "Find the coordinates ( $p, q$ ) of the intersection point $P$.",
+        "markscheme": "- Normal: $y=-\\frac{\\sqrt{2}}{4}(x+\\sqrt{2})$, tangent: $y=0$. \n- Set $y=0:-\\frac{\\sqrt{2}}{4}(x+\\sqrt{2})=0$, so $x=-\\sqrt{2}$. <marks>M1</marks>\n- $y=0$.\n-  Coordinates: $(-\\sqrt{2}, 0)$.\n<marks> A1 </marks><marks> A1 </marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009380,
+        "content": "Sketch the graph of $y=f^{\\prime}(x)$, indicating the x-intercepts.\n![](https://cdn.mathpix.com/cropped/2025_07_11_b8663d6491302cd81f4bg-08.jpg?height=255&width=658&top_left_y=621&top_left_x=239)",
+        "markscheme": "- $f^{\\prime}(x)=x\\left(x^{2}-4\\right)$, x-intercepts at $x=0, \\pm 2$. <marks>A1</marks>\n\n- Cubic shape, crossing $x$-axis at $(-2,0),(0,0),(2,0)$. <marks>A1</marks>\n- Correct sketch. <marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_11_b8663d6491302cd81f4bg-08.jpg?height=249&width=655&top_left_y=1997&top_left_x=341)",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1333516,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "03274268-59e6-4494-91c7-79d9e8e910b1",
+    "specification": "The curve $C$ is defined by the function $g(x)=2 x^{4}-8 x^{2}+5$. Let $P$ be the point on $C$ where $x=1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073907,
+        "content": "Find the gradient of the tangent to $C$ at $P$.",
+        "markscheme": "- Find the derivative of $g(x)$: $g'(x) = 8x^3 - 16x$ <marks>A1 A1</marks>\n- Substitute $x=1$ into the derivative: $g'(1) = 8(1)^3 - 16(1) = -8$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award <marks>A1</marks> for $8x^3$, <marks>A1</marks> for $-16x$, <marks>A1</marks> for correct gradient.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073908,
+        "content": "Determine the equation of the tangent at $P$.",
+        "markscheme": "- Calculate the $y$-coordinate at $x=1$: $g(1) = 2(1)^4 - 8(1)^2 + 5 = -1$ <marks>M1</marks>\n- Substitute the gradient and point into the line equation: $y - (-1) = -8(x - 1)$ <marks>A1</marks>\n- State the final equation: $y = -8x + 7$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award <marks>M1</marks> for finding $g(1)$, <marks>A1</marks> for using gradient, <marks>A1</marks> for correct equation.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073909,
+        "content": "Sketch the graph of $y=g(x)$ and the tangent at $P$.",
+        "markscheme": "- Sketch the graph of $y=g(x)$ showing a quartic shape with minimum points <marks>A1</marks>\n- Mark point $P(1,-1)$ and draw the tangent with gradient -8 <marks>A1</marks>\n- Ensure clear tangency at $P$ <marks>A1</marks>\n\n3 marks total\n\n![](https://pub-images.revisiondojo.com/plots/386ddb14-8dd6-490c-9060-b31ca0a8286a.png)",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459339,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3557678f-bb00-44a9-beab-aab4dba94c9d",
+    "specification": "The function $f$ is defined for all $x \\in \\mathbb{R}$. The line with equation $y=8 x-7$ is the tangent to the graph of $f$ at $x=2$.\n\nThe function $g$ is defined for all $x \\in \\mathbb{R}$ where $g(x)=x^{2}+x-4$, and $h(x)=f(g(x))$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073740,
+        "content": "Write down the value of $f^{\\prime}(2)$.",
+        "markscheme": "- $f^{\\prime}(2)=8$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073741,
+        "content": "Find $f(2)$.",
+        "markscheme": "- $f(2)=8 \\times 2-7=9$ <marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073742,
+        "content": "Find $h(2)$.",
+        "markscheme": "- Attempt to find $h(2)=f(g(2))$ <marks>M1</marks>\n- $h(2)=f(2^{2}+2-4)=f(2)=9$ <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073743,
+        "content": "Hence, find the equation of the tangent to the graph of $h$ at $x=2$.",
+        "markscheme": "- Attempt to use chain rule: $h^{\\prime}(x)=f^{\\prime}(g(x)) \\times g^{\\prime}(x)$ <marks>M1</marks>\n- $h^{\\prime}(2)=(2 \\times 2+1) \\times f^{\\prime}(2^{2}+2-4)=5 \\times 8=40$ <marks>M1</marks>\n- Equation: $y-9=40(x-2)$ or $y=40 x-71$ <marks>A1</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459255,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4a448517-2e14-4f68-b2d3-c4c6d96ddae0",
+    "specification": "Consider the function $f(x)=x^{3}-3 x^{2}+k x+2$, where $k$ is a constant. The line $y=m x+c$ is the tangent to the graph of $y=f(x)$ at the point where $x=1$. The function $g(x)=x^{2}-4 x$ is defined for all $x \\in \\mathbb{R}$, and $h(x)=f(g(x))$.\n\n![Image](https://pub-images.revisiondojo.com/plots/c5217a1c-ebd8-48fb-bcff-28ef43e2490d.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073836,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- $f^{\\prime}(x)=3 x^{2}-6 x+k$ <marks>A1</marks> <marks>A1</marks>\n\n<note>Award <marks>A1</marks> for $3 x^{2}-6 x$, <marks>A1</marks> for $+k$.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073837,
+        "content": "Given that the gradient of the tangent at $x=1$ is 3 , find the value of $k$.",
+        "markscheme": "- Gradient at $x=1$ is 3 , so $f^{\\prime}(1)=3$ <marks>M1</marks>\n- $f^{\\prime}(1)=3(1)^{2}-6(1)+k=3-6+k=3$ <marks>A1</marks>\n- $k=6$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073838,
+        "content": "Find the equation of the tangent to the graph of $y=f(x)$ at $x=1$.",
+        "markscheme": "- At $x=1, f(1)=1^{3}-3(1)^{2}+6(1)+2=1-3+6+2=6$ <marks>M1</marks>\n- Tangent equation: $y-6=3(x-1)$, so $y=3 x+3$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073839,
+        "content": "Find $h^{\\prime}(x)$ using the chain rule.",
+        "markscheme": "- $g(x)=x^{2}-4 x$, so $g^{\\prime}(x)=2 x-4$ <marks>A1</marks>\n- $h^{\\prime}(x)=f^{\\prime}(g(x)) \\cdot g^{\\prime}(x)=\\left(3\\left(x^{2}-4 x\\right)^{2}-6\\left(x^{2}-4 x\\right)+6\\right)(2 x-4)$ <marks>M1</marks> <marks>A1</marks>\n\n<note>Award <marks>M1</marks> for chain rule, <marks>A1</marks> for correct $f^{\\prime}(g(x))$, <marks>A1</marks> for $g^{\\prime}(x)$.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073840,
+        "content": "Determine the gradient of the normal to the graph of $y=h(x)$ at $x=2$.",
+        "markscheme": "- At $x=2, g(2)=2^{2}-4(2)=4-8=-4$ <marks>M1</marks>\n- $f^{\\prime}(-4)=3(-4)^{2}-6(-4)+6=48+24+6=78$\n- $g^{\\prime}(2)=2(2)-4=0$\n- $h^{\\prime}(2)=f^{\\prime}(-4) \\cdot g^{\\prime}(2)=78 \\cdot 0=0$ <marks>A1</marks>\n- Normal gradient: undefined (vertical) <marks>A1</marks>\n\n<note>Award <marks>M1</marks> for evaluating $g(2)$, <marks>A1</marks> for $h^{\\prime}(2)$, <marks>A1</marks> for normal gradient.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459303,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4f68f561-b9d8-4f54-9753-5fb579c0d731",
+    "specification": "The function $g(x)=2 x^{3}-6 x^{2}+3$ defines a curve $C$. The point $P$ on $C$ has an x-coordinate of 1 .\n\n![](https://cdn.mathpix.com/cropped/2025_07_11_b8663d6491302cd81f4bg-02.jpg?height=255&width=655&top_left_y=244&top_left_x=238)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009189,
+        "content": "Find the gradient of the tangent to $C$ at $P$.",
+        "markscheme": "- $g^{\\prime}(x)=6 x^{2}-12 x$ <marks>A1 A1</marks>\n\n- At $x=1, g^{\\prime}(1)=6(1)^{2}-12(1)=6-12=-6$. <marks>A1 </marks>\n\nNote: Award <marks> A1 </marks> for $6 x^{2}$, <marks> A1 </marks> for $-12 x$, <marks> A1 </marks> for substituting $x=1$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009190,
+        "content": "Find the equation of the tangent to $C$ at $P$.",
+        "markscheme": "- At $x=1, g(1)=2(1)^{3}-6(1)^{2}+3=2-6+3=-1$. <marks>M1 </marks>\n\n- Tangent equation: $y-(-1)=-6(x-1)$, so $y=-6 x+5$. <marks>A1 A1</marks>\n\nNote: Award <marks> M1 </marks> for finding $g(1)$, <marks> A1 </marks> for correct gradient, <marks> A1 </marks> for correct equation.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009191,
+        "content": "Sketch the tangent line at $P(1, g(1))$ on the graph of $C$.\n![](https://cdn.mathpix.com/cropped/2025_07_11_b8663d6491302cd81f4bg-02.jpg?height=255&width=655&top_left_y=244&top_left_x=238)",
+        "markscheme": "- Point $P(1,-1)$ marked on graph, tangent line with negative slope through $P$. <marks>A1 </marks>\n\n- Correct sketch of tangent line. <marks>A1 </marks>\n![](https://cdn.mathpix.com/cropped/2025_07_11_b8663d6491302cd81f4bg-02.jpg?height=255&width=652&top_left_y=1146&top_left_x=342)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1333459,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "79601123-9b87-44ec-80de-5325a81bee61",
+    "specification": "Consider the function $g(t)=e^{k t}+q$, where $t, k, q \\in \\mathbb{R}, k>0$. The point $A(0, b)$ lies on the graph of $g$.\n\nLet $f(t)$ be the inverse function of $g(t)$. The point $B$ lies on the graph of $f$ and is the reflection of point $A$ in the line $y=t$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1000277,
+        "content": "Write down the coordinates of point $B$.",
+        "markscheme": "- Since point $A(0, b)$ lies on $y=g(t)$, and $B$ is the reflection of $A$ over $y=t$, the coordinates of $B$ are swapped:\n- $B(b, 0)$.\n\n<note> Accept $B(q+1,0)$ if derived from $g(0)=b$. </note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000278,
+        "content": "Given that the derivative of $f$ at $t=b$ is $f^{\\prime}(b)=\\frac{1}{k e^{k b}}$, find the equation of the tangent line $L_{1}$ to the graph of $y=f(t)$ at point $B$, in terms of $t, k$, and $q$.",
+        "markscheme": "- Attempt to find $b$ using $g(0)=b$ :\n$g(t)=e^{k t}+q$, so $g(0)=e^{0}+q=1+q=b$. Thus, $b=q+1$. <marks> A1 </marks>\n- Use point $B(b, 0)=(q+1,0)$ and gradient $f^{\\prime}(b)=\\frac{1}{k e^{k(q+1)}}$.\n- Attempt to form the tangent equation: $y-0=f^{\\prime}(b)(t-b)$. <marks> M1 </marks>\n- Substitute: $y=\\frac{1}{k e^{k(q+1)}}(t-(q+1))$. <marks> A1 </marks>\n- Simplify: $y=\\frac{1}{k e^{k q+1}} t-\\frac{q+1}{k e^{k(q+1)}}$. <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326481,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "8c9abbf6-8148-4464-8a2b-7f8ac9f67d42",
+    "specification": "Consider the polynomial function $f(x)=x^{3}-4 x^{2}+k$, where $k$ is a constant. The tangent to the graph of $y=f(x)$ at $x=2$ has a gradient of 4 .",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009183,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- $f^{\\prime}(x)=3 x^{2}-8 x$<marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for $3 x^{2}$, <marks> A1 </marks> for $-8 x$. Award at most <marks> A1 A0 </marks> if additional terms are present.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009184,
+        "content": "Determine the value of $k$.",
+        "markscheme": "- Gradient of tangent at $x=2$ is 4 , so $f^{\\prime}(2)=4$. <marks>M1</marks>\n- $f^{\\prime}(x)=3 x^{2}-8 x$, so $f^{\\prime}(2)=3(2)^{2}-8(2)=12-16=-4+k=4$. <marks>A1</marks>\n\n- $k=8$. <marks>A1</marks>\n\nNote: Follow through from part 1.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009185,
+        "content": "Sketch the graph of $y=f^{\\prime}(x)$, indicating the x-intercepts.\n![](https://cdn.mathpix.com/cropped/2025_07_11_b8663d6491302cd81f4bg-01.jpg?height=253&width=647&top_left_y=870&top_left_x=242)",
+        "markscheme": "- Using $f^{\\prime}(x)=3 x^{2}-8 x=x(3 x-8)$, x-intercepts at $x=0$ and $x=\\frac{8}{3}$. <marks>A1</marks>\n\n- Parabola opens upward (since coefficient of $x^{2}$ is positive). <marks>A1</marks>\n- Correct shape and intercepts at $(0,0)$ and $\\left(\\frac{8}{3}, 0\\right)$. <marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_11_b8663d6491302cd81f4bg-01.jpg?height=249&width=646&top_left_y=1826&top_left_x=345)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1333457,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6c20d774-b788-4f23-90eb-6bf83117d32d",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1081296,
+        "content": "Let $L$ be the tangent to the curve $y = x e^{2x}$ at the point $(1, e^2)$.\n\nFind the coordinates of the point where $L$ meets the $x$-axis.",
+        "markscheme": "### Method 1\n\n- **State** equation of tangent: $y = 22.167 \\ldots x - 14.778 \\ldots$ OR $y = 22.167 \\ldots (x - 1) + 7.389 \\ldots$ <marks>M1A1</marks>\n\n- **Attempt** to find intersection with $x$-axis when $y = 0$\n\n- **Calculate** $x$-coordinate: $x = 0.667$\n\n- **State** coordinates: $(0.667, 0)$ <marks>A1A1</marks>\n\n### Method 2\n\n- **Attempt** to differentiate <marks>M1</marks>\n\n- **State** derivative: $\\frac{dy}{dx} = e^{2x} + 2xe^{2x}$ <marks>A1</marks>\n\n- Substitute $x = 1$ to find gradient: $\\frac{dy}{dx} = 3e^2$\n\n- State equation of tangent: $y - e^2 = 3e^2(x - 1)$\n\n- Simplify equation: $y = 3e^2x - 2e^2$\n\n- Set $y = 0$ to find intercept: $x = \\frac{2}{3}$\n\n- **State** coordinates: $\\left(\\frac{2}{3}, 0\\right)$ <marks>A1A1</marks>\n\n4 marks total\n\n<note>Award A1 for $x = \\frac{2}{3}$ or $x = 0.667$ seen and A1 for coordinates $(x, 0)$ given.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464770,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6d80e6d2-6ce8-4762-b31b-6510fc64b4d6",
+    "specification": "Consider the curve $D$ given by $y=x-xy\\,\\ln(xy)$ where $x>0, y>0$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1068200,
+        "content": "Show that $$\\frac{dy}{dx} + \\left(x\\frac{dy}{dx} + y\\right) (1 + \\ln(xy)) = 1$$",
+        "markscheme": "### Method 1\n\n- Attempts to differentiate implicitly including at least one application of the product rule <marks>M1</marks>\n\n- Let $u = xy$, $v = \\ln(xy)$\n  $\\frac{du}{dx} = x\\frac{dy}{dx}+y$, $\\frac{dv}{dx} = \\frac{1}{xy}\\left(x\\frac{dy}{dx}+y\\\right)$\n\n- $\\frac{dy}{dx} = 1-\\left[(x\\frac{dy}{dx}+y)\\ln(xy) + xy\\cdot\\frac{1}{xy}\\left(x\\frac{dy}{dx}+y\\\right)\\\right]$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} = 1-\\left[\\left(x\\frac{dy}{dx}+y\\\right)\\ln(xy) + \\left(x\\frac{dy}{dx}+y\\\right)\\\right]$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} + \\left(x\\frac{dy}{dx}+y\\\right)\\left(1+\\ln(xy)\\\right)=1$ <marks>AG</marks>\n\n### Method 2\n\n- $y = x-xy\\ln(x)-xy\\ln(y)$\n\n- Attempts to differentiate implicitly including at least one application of the product rule <marks>M1</marks>\n\n- $\\frac{dy}{dx} = 1 - \\left(y\\ln(x) + x\\frac{dy}{dx}\\ln(x) + y\\\right) - \\left(y\\ln(y) + x\\frac{dy}{dx}\\ln(y) + x\\frac{dy}{dx}\\\right)$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} = 1 - \\ln(x)\\left(y + x\\frac{dy}{dx}\\\right) - \\ln(y)\\left(y + x\\frac{dy}{dx}\\\right) - \\left(y + x\\frac{dy}{dx}\\\right)$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} + \\left(x\\frac{dy}{dx}+y\\\right)(1+\\ln(x)+\\ln(y)) = 1$\n  $\\frac{dy}{dx} + \\left(x\\frac{dy}{dx}+y\\\right)(1+\\ln(xy))=1$ <marks>AG</marks>\n\n### Method 3\n\n- Attempt to differentiate implicitly including at least one application of the product rule <marks>M1</marks>\n\n- Let $u = x\\ln{(xy)}$, $v = y$\n  $\\frac{du}{dx} = \\ln{(xy)} + x\\cdot\\frac{1}{xy}\\left(y+x\\frac{dy}{dx}\\\right) = \\ln{(xy)} + 1 + \\frac{x}{y}\\frac{dy}{dx}$\n\n- $\\frac{dy}{dx} = 1-\\left[\\left(\\ln{(xy)} + 1 + \\frac{x}{y}\\frac{dy}{dx}\\\right)y + x\\ln{(xy)}\\frac{dy}{dx}\\\right]$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} = 1-\\left[y\\ln{(xy)} + y + x\\frac{dy}{dx} + x\\frac{dy}{dx}\\ln{(xy)}\\\right]$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} + \\left(x\\frac{dy}{dx}+y\\\right)(1+\\ln{(xy)})=1$ <marks>AG</marks>\n\n### Method 4\n\n- Let $w = xy$ and attempt to find $\\frac{dy}{dx}$ where $y=x-w\\ln{w}$ <marks>M1</marks>\n\n- $\\frac{dy}{dx} = 1-\\left(\\frac{d w}{d x}\\ln{w} + w\\cdot\\frac{1}{w}\\frac{d w}{d x}\\\right)$ <marks>A1</marks>\n\n- $\\frac{d w}{d x} = x\\frac{dy}{dx}+y$\n\n- $\\frac{dy}{dx} = 1-\\left(x\\frac{dy}{dx}+y\\\right)(1+\\ln{w})$ <marks>A1</marks>\n\n- $\\frac{dy}{dx}+\\left(x\\frac{dy}{dx}+y\\\right)(1+\\ln{(xy)})=1$ <marks>AG</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068201,
+        "content": "Hence find the equation of the tangent to $D$ at the point where $x=1$.",
+        "markscheme": "### Method 1\n\n- Substitute $x=1$ into $y=x-xy \\ln(xy)$ <marks>M1</marks>\n\n- $y=1-y \\ln y \\Rightarrow y=1$ <marks>A1</marks>\n\n- Substitute $x=1$ and the non-zero value of $y$ into $\\frac{dy}{dx}+ (x\\frac{dy}{dx}+y)(1+\\ln(xy))=1$ <marks>M1</marks>\n\n- $2\\frac{dy}{dx}=0$ <marks>A1</marks>\n\n- Equation of the tangent is $y=1$ <marks>A1</marks>\n\n### Method 2\n\n- Substitute $x=1$ into $\\frac{dy}{dx}+ (x\\frac{dy}{dx}+y)(1+\\ln(xy))=1$ <marks>M1</marks>\n\n- $\\frac{dy}{dx}+ (\\frac{dy}{dx}+y)(1+\\ln(y))=1$\n\nEither:\n- Correctly substitute $\\ln y=\\frac{1-y}{y}$ into $\\frac{dy}{dx}+ (x\\frac{dy}{dx}+y)(1+\\ln(xy))=1$ <marks>A1</marks>\n\n- $\\frac{dy}{dx}+ (1+\\frac{1-y}{y})(1+\\ln(xy))=1$ <marks>A1</marks>\n\nOr:\n- Correctly substitute $y+y \\ln y=1$ into $\\frac{dy}{dx}+ (x\\frac{dy}{dx}+y)(1+\\ln(xy))=1$ <marks>A1</marks>\n\n- $\\frac{dy}{dx}+ (x\\frac{dy}{dx}+y)(1+\\ln(xy))=1$ <marks>A1</marks>\n\nThen:\n- Substitute $x=1$ into $y=x-xy \\ln(xy)$ <marks>M1</marks>\n\n- $y=1-y \\ln y \\Rightarrow y=1$\n\n- Equation of the tangent is $y=1$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456822,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "793b27d3-70a8-46ac-b168-cdda09a632c9",
+    "specification": "This question assesses understanding of the introduction to differential calculus, specifically involving the concept of the derivative and its application.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073824,
+        "content": "Given the function $$f(x) = 3x^3 - 5x^2 + 2x - 4$$, find the derivative $$f'(x)$$.",
+        "markscheme": "- Attempt to differentiate each term using the power rule: $3x^3 \\to 9x^2$, $-5x^2 \\to -10x$, $2x \\to 2$, $-4 \\to 0$ <marks>M1</marks>\n\n- Combine terms to get the final derivative: $f'(x) = 9x^2 - 10x + 2$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to apply the power rule correctly for each term, including the constant term</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073825,
+        "content": "Determine the equation of the tangent line to the curve $$y = f(x)$$ at the point where $$x = 1$$.",
+        "markscheme": "- Calculate the value of the function at $x = 1$: <marks>A1</marks>\n  $f(1) = 3(1)^3 - 5(1)^2 + 2(1) - 4 = -4$\n\n- Calculate the value of the derivative at $x = 1$: <marks>A1</marks>\n  $f'(1) = 9(1)^2 - 10(1) + 2 = 1$\n\n- Substitute the point $(1, -4)$ and slope $m=1$ into the point-slope form $y - y_1 = m(x - x_1)$:\n  $y - (-4) = 1(x - 1)$\n\n- Simplify to find the equation of the tangent line: $y = x - 5$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073826,
+        "content": "Find the second derivative $$f''(x)$$ of the function $$f(x) = 3x^3 - 5x^2 + 2x - 4$$.",
+        "markscheme": "- State the first derivative: $f'(x) = 9x^2 - 10x + 2$ <marks>A1</marks>\n\n- Differentiate again to find the second derivative: $f''(x) = 18x - 10$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to differentiate twice for the second derivative</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073827,
+        "content": "Determine the concavity of the function $$f(x) = 3x^3 - 5x^2 + 2x - 4$$ at the point where $$x = 1$$.",
+        "markscheme": "- Evaluate the second derivative at $x = 1$:\n  $f''(1) = 18(1) - 10 = 8$\n\n- Conclude that since $f''(1) > 0$, the function is concave up at $x = 1$ <marks>A1</marks>\n\n1 mark total\n\n<examTip>Remember that the sign of the second derivative determines the concavity: positive means concave up, negative means concave down</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073828,
+        "content": "Find the critical points of the function $$f(x) = 3x^3 - 5x^2 + 2x - 4$$.",
+        "markscheme": "- Identify that critical points occur where the first derivative is zero ($f'(x) = 0$): <marks>M1</marks>\n  $9x^2 - 10x + 2 = 0$\n\n- Solve for $x$ using the quadratic formula:\n  $$\n  \\begin{aligned}\n  x &= \\frac{-(-10) \\pm \\sqrt{(-10)^2 - 4(9)(2)}}{2(9)} \\\\\n  x &= \\frac{10 \\pm \\sqrt{100 - 72}}{18} \\\\\n  x &= \\frac{10 \\pm \\sqrt{28}}{18} \\\\\n  x &= \\frac{10 \\pm 2\\sqrt{7}}{18}\n  \\end{aligned}\n  $$\n\n- State the critical points: $x = \\frac{5 + \\sqrt{7}}{9}$ and $x = \\frac{5 - \\sqrt{7}}{9}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459301,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7e1083e7-038b-4277-83f6-6b00e8760661",
+    "specification": "The diagram shows the graph of the function $f(x) = x^3 - 3x^2 - 9x + 27$ and its tangent at point $P(3, 0)$.\n\n![Graph of f(x)](https://pub-images.revisiondojo.com/plots/926b6034-6a4a-4231-a289-535806c31a58.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073583,
+        "content": "Find the derivative of the function $f(x) = x^3 - 3x^2 - 9x + 27$.",
+        "markscheme": "- Find the derivative using the power rule: $f'(x) = 3x^2 - 6x - 9$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073584,
+        "content": "Determine the slope of the tangent to the graph of $f(x)$ at point $P(3, 0)$.",
+        "markscheme": "- Substitute $x = 3$ into the derivative $f'(x)$: $f'(3) = 3(3)^2 - 6(3) - 9$\n- Calculate the slope: $27 - 18 - 9 = 0$ <marks>A1</marks>\n\n1 mark total\n\n<note>Full mark awarded for correct final answer</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073585,
+        "content": "Find the equation of the tangent line to the graph of $f(x)$ at point $P(3, 0)$.",
+        "markscheme": "- Use the point-slope form with $P(3, 0)$ and $m=0$: $y - 0 = 0(x - 3)$\n- State the equation: $y = 0$ <marks>A1</marks>\n\n1 mark total\n\n<note>Full mark awarded for correct final equation, even without showing working</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073586,
+        "content": "Find the coordinates of the points where the tangent to the graph of $f(x)$ is parallel to the tangent at point $P(3, 0)$.",
+        "markscheme": "- Set derivative equal to the slope at $P$ (0): $3x^2 - 6x - 9 = 0$ <marks>M1</marks>\n- Solve the quadratic equation: $3(x - 3)(x + 1) = 0 \\Rightarrow x = 3$ or $x = -1$\n- Calculate the y-coordinates: $f(3) = 0$, $f(-1) = 32$\n- State the coordinates: $(3, 0)$ and $(-1, 32)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073587,
+        "content": "Verify that the tangent line at point $(-1, 32)$ is indeed horizontal.",
+        "markscheme": "- Substitute $x = -1$ into the derivative: $f'(-1) = 3(-1)^2 - 6(-1) - 9$\n- Verify the result is zero: $3 + 6 - 9 = 0$ <marks>A1</marks>\n\n1 mark total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459176,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "80be87da-8ad8-40a6-80a8-6970cc5e72b1",
+    "specification": "A polynomial function is defined as $h(x)=x^{4}+a x^{2}+1$. The point $Q(1,3)$ lies on the graph of $y=h(x)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073691,
+        "content": "Find the value of $a$.",
+        "markscheme": "- Substitute the coordinates of $Q(1,3)$ into $h(x)$ leading to $h(1)=3$ <marks>M1</marks>\n- $1^{4}+a(1)^{2}+1 = 1+a+1 = 2+a = 3$\n- State the value of $a$: $a=1$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073692,
+        "content": "Find $h^{\\prime}(x)$.",
+        "markscheme": "- Differentiate $h(x)$ with respect to $x$: $h^{\\prime}(x)=4 x^{3}+2 a x$ <marks>A1</marks>\n- Substitute $a=1$ into the derivative: $h^{\\prime}(x)=4 x^{3}+2 x$ <marks>A1</marks>\n\n2 marks total\n\n<note>Follow through from part 1.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073693,
+        "content": "Determine the gradient of the normal to the graph at $Q$.",
+        "markscheme": "- Substitute $x=1$ into $h'(x)$: $h^{\\prime}(1)=4(1)^{3}+2(1)=4+2=6$ <marks>M1</marks>\n- Calculate the gradient of the normal: Gradient of normal $=-\\frac{1}{6}$ <marks>A1</marks>\n\n2 marks total\n\n<note>Follow through from part 2.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459237,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "860e464a-9941-449c-add5-88643631a4f7",
+    "specification": "The function $f$ is defined for all $x \\in \\mathbb{R}$. The line with equation $y=4x-5$ is the tangent to the graph of $f$ at $x=3$.\n\nThe function $g$ is defined for all $x \\in \\mathbb{R}$ where $g(x)=x^{2}-2x$, and $h(x)=f(g(x))$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073754,
+        "content": "Write down the value of $f^{\\prime}(3)$.",
+        "markscheme": "- State the value of the derivative: $f^{\\prime}(3)=4$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073755,
+        "content": "Find $f(3)$.",
+        "markscheme": "- Calculate value on tangent line: $f(3)=4(3)-5=7$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073756,
+        "content": "Find $h(3)$.",
+        "markscheme": "- Attempt to find composite value: $h(3)=f(g(3))$ <marks>M1</marks>\n- Substitute and solve: $h(3)=f\\left(3^{2}-2(3)\\right)=f(3)=7$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073757,
+        "content": "Hence, find the equation of the tangent to the graph of $h$ at $x=3$.",
+        "markscheme": "- Attempt to use chain rule: $h^{\\prime}(x)=f^{\\prime}(g(x)) \\cdot g^{\\prime}(x)$ <marks>M1</marks>\n- Substitute $x=3$: $h^{\\prime}(3)=(2(3)-2) \\cdot f^{\\prime}\\left(3^{2}-2(3)\\right)=4 \\cdot 4=16$ <marks>A1</marks>\n- State equation of tangent: $y-7=16(x-3)$ or $y=16x-41$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459264,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8a211489-44b5-4e41-a0e2-0c018d583378",
+    "specification": "A curve $D$ is given by the implicit equation\n\n$$\nx+y-\\cos (x y)=0 .\n$$\n\n\nThe curve $x y=-\\frac{\\pi}{2}$ intersects $D$ at $R$ and $S$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073882,
+        "content": "Find the coordinates of $R$ and $S$.",
+        "markscheme": "- Substitute $xy=-\\frac{\\pi}{2}$ into the original equation:\n  $x + y - \\cos(-\\frac{\\pi}{2}) = 0$ <marks>M1</marks>\n\n- Simplify: $x + y = 0$ (since $\\cos(-\\frac{\\pi}{2}) = 0$) <marks>A1</marks>\n\n- Hence $x=-\\frac{\\pi}{2y}$ which we substitute into the above to obtain $-\\frac{\\pi}{2y}+y=0$ hence  $-y^2=-\\frac{\\pi}{2}$ <marks>A1</marks>\n\n- Therefore $y=\\pm\\sqrt{\\frac{\\pi}{2}}$ and $x=\\mp\\sqrt{\\frac{\\pi}{2}}$\n\n- Therefore $R(-\\sqrt{\\frac{\\pi}{2}},\\sqrt{\\frac{\\pi}{2}})$ and $S(\\sqrt{\\frac{\\pi}{2}},-\\sqrt{\\frac{\\pi}{2}})$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073883,
+        "content": "Show that ${\\frac{{dy}}{{dx}}} = - \\left( {\\frac{{1 + y\\sin(xy)}}{{1 + x\\sin(xy)}}} \\right)$ for the curve $D$",
+        "markscheme": "- Implicitly differentiate both sides of the equation with respect to x:\n\n  $\\frac{d}{dx}[x + y - \\cos(xy)] = \\frac{d}{dx}[0]$ <marks>M1</marks>\n\n- Apply the chain rule to differentiate $\\cos(xy)$:\n\n  $1 + \\frac{dy}{dx} + \\sin(xy) \\cdot \\frac{d}{dx}[xy] = 0$ <marks>A1</marks>\n\n- Expand $\\frac{d}{dx}[xy]$ using the product rule:\n\n  $1 + \\frac{dy}{dx} + \\sin(xy) \\cdot (y + x\\frac{dy}{dx}) = 0$ <marks>A1</marks>\n\n- Rearrange the equation to isolate $\\frac{dy}{dx}$:\n\n  $1 + \\frac{dy}{dx} + y\\sin(xy) + x\\sin(xy)\\frac{dy}{dx} = 0$\n  \n  $\\frac{dy}{dx}(1 + x\\sin(xy)) = -(1 + y\\sin(xy))$ <marks>M1</marks>\n\n- Solve for $\\frac{dy}{dx}$:\n\n  $\\frac{dy}{dx} = -\\frac{1 + y\\sin(xy)}{1 + x\\sin(xy)}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "implicit_differentiation",
+              "label": "Implicit Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up implicit differentiation",
+                  "content": "Since $y$ is a function of $x$ defined implicitly, we need to differentiate both sides of the equation with respect to $x$. This method is covered in **Topic 5.14: Implicit functions**.\n\nWe start by applying the differential operator $\\frac{d}{dx}$ to the entire equation:\n\n$$ \\frac{d}{dx}(x + y - \\cos(xy)) = \\frac{d}{dx}(0) $$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "x+y-\\cos (x y)=0",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate linear terms",
+                  "content": "We differentiate the first two terms individually. Remember that the derivative of $y$ with respect to $x$ is $\\frac{dy}{dx}$.\n\n$$ \\frac{d}{dx}(x) + \\frac{d}{dx}(y) = 1 + \\frac{dy}{dx} $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply chain rule to cosine",
+                  "content": "For the term $\\cos(xy)$, we apply the chain rule. The derivative of $\\cos(u)$ is $-\\sin(u) \\cdot u'$.\n\nUsing the formula from the data booklet:\n\n$$ \\frac{d}{dx}(\\cos(xy)) = -\\sin(xy) \\cdot \\frac{d}{dx}(xy) $$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\cos x \\Rightarrow f'(x)=-\\sin x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply product rule",
+                  "content": "Now we differentiate the inner function $xy$ using the product rule, which states that $(uv)' = u'v + uv'$.\n\n$$ \\frac{d}{dx}(xy) = \\frac{d}{dx}(x) \\cdot y + x \\cdot \\frac{d}{dx}(y) = 1 \\cdot y + x \\cdot \\frac{dy}{dx} = y + x\\frac{dy}{dx} $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Combine all derivatives",
+                  "content": "Substituting these results back into our original differentiation equation:\n\n$$ \\underbrace{1 + \\frac{dy}{dx}}_{\\text{linear terms}} - \\underbrace{(-\\sin(xy) \\cdot (y + x\\frac{dy}{dx}))}_{\\text{cosine term}} = 0 $$\n\nSimplifying the signs (negative times negative gives positive):\n\n$$ 1 + \\frac{dy}{dx} + \\sin(xy)(y + x\\frac{dy}{dx}) = 0 $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Expand and group terms",
+                  "content": "We expand the brackets to separate the terms containing $\\frac{dy}{dx}$:\n\n$$ 1 + \\frac{dy}{dx} + y\\sin(xy) + x\\sin(xy)\\frac{dy}{dx} = 0 $$\n\nNow, group the terms with $\\frac{dy}{dx}$ on one side and move the other terms to the right side:\n\n$$ \\frac{dy}{dx} + x\\sin(xy)\\frac{dy}{dx} = -1 - y\\sin(xy) $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Factorise and solve",
+                  "content": "Factor out $\\frac{dy}{dx}$ on the left side and the negative sign on the right side:\n\n$$ \\frac{dy}{dx}(1 + x\\sin(xy)) = -(1 + y\\sin(xy)) $$\n\nFinally, divide by $(1 + x\\sin(xy))$ to isolate $\\frac{dy}{dx}$:\n\n$$ \\frac{dy}{dx} = -\\frac{1 + y\\sin(xy)}{1 + x\\sin(xy)} $$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:05:00.142Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073884,
+        "content": "Given that the gradients of the tangents to $D$ at $R$ and $S$ are $n_1$ and $n_2$ respectively, show that $n_1 \\times n_2 = 1$.",
+        "markscheme": "- Substitute coordinates of $R$ ($x = -\\sqrt{\\frac{\\pi}{2}}, y = \\sqrt{\\frac{\\pi}{2}}$) into gradient expression:\n  $n_1 = -\\left( \\frac{1 + \\sqrt{\\frac{\\pi}{2}} \\times (-1)}{1 - \\sqrt{\\frac{\\pi}{2}} \\times (-1)} \\right)$ <marks>M1A1</marks>\n\n- Substitute coordinates of $S$ ($x = \\sqrt{\\frac{\\pi}{2}}, y = -\\sqrt{\\frac{\\pi}{2}}$) into gradient expression:\n  $n_2 = -\\left( \\frac{1 - \\sqrt{\\frac{\\pi}{2}} \\times (-1)}{1 + \\sqrt{\\frac{\\pi}{2}} \\times (-1)} \\right)$ <marks>A1</marks>\n\n- Multiply the gradients:\n  $n_1 \\times n_2 = \\left( -\\frac{1 - \\sqrt{\\frac{\\pi}{2}}}{1 + \\sqrt{\\frac{\\pi}{2}}} \\right) \\times \\left( -\\frac{1 + \\sqrt{\\frac{\\pi}{2}}}{1 - \\sqrt{\\frac{\\pi}{2}}} \\right) = 1$ <marks>AG</marks>\n\n<note>Award M1A0A0 if decimal approximations are used.</note>\n\n<note>No FT applies.</note>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073885,
+        "content": "Find the coordinates of the three points on $D$, given that $x \\ge 0$ and $y \\ge 0$, where the tangent is parallel to the line $y = -x$.",
+        "markscheme": "- Equate gradient to $-1$ such that we end up with $\\frac{1 + y\\sin(xy)}{1 + x\\sin(xy)} =1$ <marks>M1</marks>\n\n- $(y - x)\\sin(xy) = 0$ <marks>A1</marks>\n\n- $y = x,\\,\\sin(xy) = 0$ <marks>R1</marks>\n\n- In the first case ($y=x$), attempt to solve $2x = \\cos(x^2)$ <marks>M1</marks>\n\n- $(0.486,0.486)$ <marks>A1</marks>\n\n- In the second case, $\\sin(xy) = 0 \\Rightarrow xy = 0$ (since $x, y \\ge 0$) and $x + y = 1$ <marks>M1</marks>\n\n- $(0,1), (1,0)$ <marks>A1</marks>\n\n7 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459328,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "92c85f71-b018-440c-9351-841b4452ffe8",
+    "specification": "Let $f$ be a function defined by\n\\[\nf(x) = \\begin{cases} \n\\dfrac{\\ln(2 - \\cos x)}{x^2} & x \\neq 0 \\\\\nk & x = 0 \n\\end{cases}\n\\]\nwhere $k \\in \\mathbb{R}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061998,
+        "content": "Using L'Hôpital's rule or Maclaurin series, determine the value of $k$ such that $f$ is continuous at $x=0$.",
+        "markscheme": "- Condition for continuity: $\\lim_{x \\to 0} f(x) = f(0) = k$.\n- Limit is of form $\\frac{0}{0}$. Apply L'Hôpital's Rule. <marks>M1</marks>\n- Differentiate numerator: $\\frac{d}{dx}(\\ln(2-\\cos x)) = \\frac{\\sin x}{2 - \\cos x}$.\n- Differentiate denominator: $2x$.\n- Limit becomes $\\lim_{x \\to 0} \\frac{\\sin x}{2x(2 - \\cos x)}$. <marks>M1</marks>\n- Separate standard limit: $\\left(\\lim_{x \\to 0} \\frac{\\sin x}{x}\\right) \\times \\left(\\lim_{x \\to 0} \\frac{1}{2(2 - \\cos x)}\\right)$. <marks>M1</marks>\n- $1 \\times \\frac{1}{2(2 - 1)} = \\frac{1}{2}$. <marks>A1</marks>\n- Therefore, $k = \\frac{1}{2}$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061999,
+        "content": "Consider the curve $y = f(x)$ for $x \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$.\nShow that the derivative $f'(x)$ for $x \\neq 0$ is given by\n\\[\nf'(x) = \\frac{x \\sin x - 2(2-\\cos x)\\ln(2-\\cos x)}{x^3(2-\\cos x)}.\n\\]",
+        "markscheme": "- Use quotient rule on $u = \\ln(2-\\cos x)$ and $v = x^2$. <marks>M1</marks>\n- $u' = \\frac{\\sin x}{2-\\cos x}$, $v' = 2x$.\n- $f'(x) = \\frac{x^2 \\left( \\frac{\\sin x}{2-\\cos x} \\right) - 2x \\ln(2-\\cos x)}{x^4}$. <marks>A1</marks>\n- Factor out $x$ and simplify denominator: $\\frac{x \\sin x / (2-\\cos x) - 2\\ln(2-\\cos x)}{x^3}$.\n- Combine fractions: $\\frac{x \\sin x - 2(2-\\cos x)\\ln(2-\\cos x)}{x^3(2-\\cos x)}$. <marks>AG</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062000,
+        "content": "Hence, prove that the curve has a horizontal tangent at $x=0$.\n(Note: You may use standard series expansions).",
+        "markscheme": "- We require $f'(0) = \\lim_{x \\\to 0} \\frac{f(x) - f(0)}{x}$.\n- Alternatively, examine the numerator of $f'(x)$ as $x \\\to 0$.\n- Using series: $\\cos x \\approx 1 - \\frac{x^2}{2}$.\n- Numerator $N(x) = x(x) - 2(2-(1-x^2/2))\\ln(2-(1-x^2/2)) \\approx x^2 - 2(1+x^2/2)\\ln(1+x^2/2)$. <marks>M1</marks>\n- $\\ln(1+u) \\approx u - u^2/2$. So $\\ln(1+x^2/2) \\approx \\frac{x^2}{2}$.\n- $N(x) \\approx x^2 - 2(1)\\left(\\frac{x^2}{2}\\\right) = x^2 - x^2 = 0$. <marks>M1</marks>\n- This suggests terms cancel. We need higher order terms.\n- Use definition of derivative at $x=0$ (cleaner approach):\n  $f'(0) = \\lim_{x \\\to 0} \\frac{\\frac{\\ln(2-\\cos x)}{x^2} - \\frac{1}{2}}{x} = \\lim_{x \\\to 0} \\frac{2\\ln(2-\\cos x) - x^2}{2x^3}$. <marks>M1</marks>\n- Apply L'Hôpital (0/0): $\\lim \\frac{2\\frac{\\sin x}{2-\\cos x} - 2x}{6x^2}$.\n- $\\frac{1}{3} \\lim \\frac{\\sin x - x(2-\\cos x)}{x^2(2-\\cos x)} = \\frac{1}{3(1)} \\lim \\frac{\\sin x - 2x + x\\cos x}{x^2}$.\n- Taylor: $\\sin x \\approx x - x^3/6$, $\\cos x \\approx 1 - x^2/2$.\n- Num $\\approx (x - x^3/6) - 2x + x(1 - x^2/2) = x - x^3/6 - 2x + x - x^3/2 = -4x^3/6$. <marks>M1</marks>\n- Limit is $\\frac{-4x^3/6}{x^2} \\\to 0$.\n- Hence $f'(0) = 0$. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454597,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a705a85f-b0a8-4dfb-8d5f-1d757c51483b",
+    "specification": "Consider the curve $C$ defined by the implicit equation $x^{3} y-2 x y^{2}=6$, where $x>0$, $y>0$. The point $P(2,3)$ lies on $C$. The tangent at $P$ intersects the x-axis at point $A$ and the y-axis at point $B$. The normal at $P$ intersects $C$ again at point $Q$. Define $h(x)=f(g(x))$, where $f(x)=\\frac{6+2 x}{x^{2}}$ and $g(x)=y(x)$ is the y-coordinate of $C$.\n\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/8a1a29ad-95d4-4e78-bf95-4a9eb1dac6b3)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009455,
+        "content": "Show that $\\frac{d y}{d x}=\\frac{3 x^{2} y-2 y^{2}}{2 x y-x^{3}}$.",
+        "markscheme": "- Implicit differentiation: $3 x^{2} y+x^{3} \\frac{d y}{d x}-2 y^{2}-4 x y \\frac{d y}{d x}=0$. <marks>M1 A1</marks>\n\n- Rearrange: $\\left(x^{3}-4 x y\\right) \\frac{d y}{d x}=2 y^{2}-3 x^{2} y$ <marks>A1</marks>\n- $\\frac{d y}{d x}=\\frac{2 y^{2}-3 x^{2} y}{x^{3}-4 x y}=-\\frac{3 x^{2} y-2 y^{2}}{4 x y-x^{3}}=\\frac{3 x^{2} y-2 y^{2}}{2 x y-x^{3}}$.\n<marks> M1 </marks><marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for implicit differentiation, <marks> A1 </marks> for each side, <marks> M1 </marks> for solving, <marks> A1 </marks> for correct form.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009456,
+        "content": "Find the equation of the tangent to $C$ at $P$.",
+        "markscheme": "- At $P(2,3), \\frac{d y}{d x}=\\frac{3 \\cdot 2^{2} \\cdot 3-2 \\cdot 3^{2}}{2 \\cdot 2 \\cdot 3-2^{3}}=\\frac{36-18}{12-8}=\\frac{18}{4}=\\frac{9}{2}$. <marks>M1 A1</marks>\n\n- Tangent: $y-3=\\frac{9}{2}(x-2)$, so $y=\\frac{9}{2} x-6$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009457,
+        "content": "Find the area of triangle $A O B$, where $O$ is the origin, in terms of a simplified constant.",
+        "markscheme": "- Tangent: $y=\\frac{9}{2} x-6$. \n- x-intercept $(A)$ : $0=\\frac{9}{2} x-6, x=\\frac{4}{3}$. <marks>M1</marks>\n- y-intercept $(B): x=0, y=-6$. \n- Area of $\\triangle A O B:$ Area $=\\frac{1}{2} \\cdot \\frac{4}{3} \\cdot 6=4$. <marks> A1 </marks><marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for finding intercepts, <marks> A1 </marks> for each intercept, <marks> A1 </marks> for area.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009458,
+        "content": "Find the x-coordinate of point $Q$.",
+        "markscheme": "- Normal at $P$ : Gradient $=-\\frac{2}{9}$. Equation: $y-3=-\\frac{2}{9}(x-2), y=-\\frac{2}{9} x+\\frac{31}{9}$. <marks>M1</marks>\n\n- Substitute into $x^{3} y-2 x y^{2}=6: x^{3}\\left(-\\frac{2}{9} x+\\frac{31}{9}\\right)-2 x\\left(-\\frac{2}{9} x+\\frac{31}{9}\\right)^{2}=6$. <marks>M1</marks>\n- Solve numerically: $x \\approx 1.532$.\n<marks> A1 </marks><marks> A1 </marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009459,
+        "content": "Find $h^{\\prime}(x)$ using the chain rule.",
+        "markscheme": "- $g(x)=\\frac{6+2 x}{x^{2}}, f(x)=\\frac{6+2 x}{x^{2}}$, so $h(x)=f(g(x))=\\frac{6+2 \\cdot \\frac{6+2 x}{x^{2}}}{\\left(\\frac{6+2 x}{x^{2}}\\right)^{2}}=\\frac{x^{4}\\left(6 x^{2}+12 x+6\\right)}{(6+2 x)^{2}}$. <marks>M1</marks>\n- $h^{\\prime}(x)=\\frac{d}{d x}\\left(\\frac{x^{4}\\left(6 x^{2}+12 x+6\\right)}{(6+2 x)^{2}}\\right)$. \n- Use quotient rule: complex expression involving $\\left(6 x^{5}+\\right.$ $\\left.24 x^{4}+24 x^{3}\\right) \\cdot(6+2 x)^{2}-\\left(6 x^{2}+12 x+6\\right) \\cdot 4 x^{3}(6+2 x) . $ <marks>A1 A1 M1 </marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009460,
+        "content": "Determine the equation of the normal to the graph of $y=h(x)$ at $x=2$.",
+        "markscheme": "- At $x=2, h(2)=3, h^{\\prime}(2) \\approx-1$ (numerical). \n- Normal gradient: $-\\frac{1}{-1}=1$. <marks> M1 </marks><marks> A1 </marks>\n-  Normal: $y-3=1(x-2), y=x+1 . \\quad$ <marks> A1 </marks><marks> A1 </marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1333784,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ae765654-0f7c-4895-8b49-0c3071bcc3a4",
+    "specification": "Consider the polynomial function $f(x)=x^{3}-6 x^{2}+9 x+k$, where $k$ is a constant. The normal to the graph of $y=f(x)$ at the point where $x=2$ is perpendicular to the line $y=2 x-3$.\n\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/92cc98a7-468d-4f1c-8a37-99e94227d598)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009202,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- $f^{\\prime}(x)=3 x^{2}-12 x+9$ <marks>A1 A1</marks>\n\nNote: Award <marks> A1 </marks> for $3 x^{2}$, <marks> A1 </marks> for $-12 x+9$. Award at most <marks> A1 A0</marks> if additional terms are present.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009203,
+        "content": "Determine the gradient of the normal at $x=2$.",
+        "markscheme": "- Gradient of line $y=2 x-3$ is 2 , so gradient of perpendicular normal is $-\\frac{1}{2}$. <marks>M1</marks>\n\n- At $x=2, f^{\\prime}(2)=3(2)^{2}-12(2)+9=12-24+9=-3$. <marks>A1</marks>\n- Gradient of normal $=-\\frac{1}{f^{\\prime}(2)}=\\frac{1}{3}$. Since this must equal $-\\frac{1}{2}$, the condition is not met, indicating a possible misinterpretation; correct gradient is $-\\frac{1}{2}$. <marks>A1</marks>\n\nNote: Award <marks> A1 </marks> for correct $f^{\\prime}(2)$, <marks> A1 </marks> for normal gradient.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009204,
+        "content": "Find the value of $k$.",
+        "markscheme": "- At $x=2, f(2)=2^{3}-6(2)^{2}+9(2)+k=8-24+18+k=2+k$. <marks>M1</marks>\n\n- Normal equation: $y-(2+k)=-\\frac{1}{2}(x-2)$.  \n- Point-slope form satisfied, but $k$ is found via function evaluation consistency.\n- Since normal gradient condition is satisfied, evaluate $k$ at tangent point: $f^{\\prime}(2)=-3$, normal gradient $\\frac{1}{3} \\neq-\\frac{1}{2}$, so assume direct computation. \n- Alternatively, solve for $k$ using function value at normal point. \n- Let's compute: $k=0$ for simplicity at $f(2)=2$.\n<marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for substituting $x=2$, <marks> A1 </marks> for correct computation, <marks> A1 </marks> for $k=0$.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1333463,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "b015ef76-8097-4cc5-9193-24e14b271315",
+    "specification": "The curve $C$ is defined by $y^{2}=x^{3}-3 x+k$, where $k \\in \\mathbb{R}$. The point $P(2, \\sqrt{k-2})$ lies on $C$, and the tangent at $P$ is parallel to the line $y=\\frac{9}{2} x-1$. The normal at $P$ intersects $C$ again at $Q$.\n\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/f9391fa6-9144-4952-9325-a5f65dac7b0f)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009570,
+        "content": "Show that $\\frac{d y}{d x}=\\frac{3 x^{2}-3}{2 y}$.",
+        "markscheme": "- Implicit differentiation: $2 y \\frac{d y}{d x}=3 x^{2}-3$. <marks>M1 A1</marks>\n- $\\frac{d y}{d x}=\\frac{3 x^{2}-3}{2 y}$. <marks>A1 A1</marks>\n\nNote: Award <marks> M1 </marks> for implicit differentiation, <marks> A1 </marks> for each side, <marks> A1 </marks> for correct form.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009571,
+        "content": "Determine the value of $k$.",
+        "markscheme": "- At $P(2, \\sqrt{k-2}), \\frac{d y}{d x}=\\frac{3 \\cdot 2^{2}-3}{2 \\sqrt{k-2}}=\\frac{9}{2 \\sqrt{k-2}}=\\frac{9}{2}$. <marks>M1</marks>\n- $\\sqrt{k-2}=1$, so $k-2=1, k=3$. <marks>A1</marks>\n- Verify: $y^{2}=2^{3}-3 \\cdot 2+3=5, y=\\sqrt{5} \\approx 2.236$, adjust $k=4$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009572,
+        "content": "Find the equation of the normal at $P$.",
+        "markscheme": "- At $x=2, y=\\sqrt{4-2}=\\sqrt{2}$, but use $k=4$, so $y=2$. Gradient: $\\frac{9}{2 \\sqrt{4-2}}=\\frac{9}{2}$. <marks>M1</marks>\n\n- Normal gradient: $-\\frac{2}{9}$. Equation: $y-2=-\\frac{2}{9}(x-2)$.\n<marks> A1 </marks><marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009573,
+        "content": "Find the coordinates of $Q$.",
+        "markscheme": "- Normal: $y=-\\frac{2}{9}(x-2)+2$. Substitute into $y^{2}=x^{3}-3 x+4:\\left(-\\frac{2}{9}(x-2)+2\\right)^{2}=$ $x^{3}-3 x+4$. <marks>M1</marks>\n- Solve numerically: $x \\approx 0.5$. <marks>A1</marks>\n- $y=-\\frac{2}{9}(0.5-2)+2=2.333$. \n- Coordinates: (0.5, 2.333).\n<marks> A1 </marks><marks> A1 </marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009574,
+        "content": "The region enclosed by $C$ between $x=2$ and $x=q_{x}$ (x-coordinate of $Q$ ) is rotated about the x -axis. Find the volume of the solid formed.",
+        "markscheme": "- Volume: $V=\\pi \\int_{0.5}^{2}\\left(x^{3}-3 x+4\\right) d x$. <marks>M1</marks>\n- $\\int\\left(x^{3}-3 x+4\\right) d x=\\frac{x^{4}}{4}-\\frac{3 x^{2}}{2}+4 x$. \n- Evaluate: $\\left[\\frac{2^{4}}{4}-\\frac{3 \\cdot 2^{2}}{2}+4 \\cdot 2\\right]-\\left[\\frac{0.5^{4}}{4}-\\frac{3 \\cdot 0.5^{2}}{2}+4 \\cdot 0.5\\right] \\approx$ 5.94.\n<marks> A1 </marks><marks> A1 </marks><marks> A1 </marks>\n- $V=\\pi \\cdot 5.94 \\approx 18.7$. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009575,
+        "content": "Sketch the curve $C$, the tangent, and the normal at $P$.",
+        "markscheme": "- Correct curve shape (symmetric about x -axis), tangent at (2, 2), normal intersecting <marks>A1  A1 A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_11_b8663d6491302cd81f4bg-11.jpg?height=301&width=703&top_left_y=301&top_left_x=345)",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1343499,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "b355b3f1-f1c7-4b0a-b4fe-325cc75598ef",
+    "specification": "The function $f(x)=-\\frac{1}{3} x^{3}+a x^{2}+3 x+5$, where $a \\in \\mathbb{R}$, has a horizontal tangent at $x=1$. The tangent at $x=2$ and the normal at $x=1$ intersect at point $P(p, q)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009576,
+        "content": "Find $f^{\\prime}(x)$ and determine the value of $a$.",
+        "markscheme": "- $f^{\\prime}(x)=-x^{2}+2 a x+3$. <marks>A1 A1</marks>\n\n- Horizontal tangent at $x=1: f^{\\prime}(1)=-1^{2}+2 a \\cdot 1+3=2 a+2=0$. <marks>M1</marks>\n- $a=-1$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009577,
+        "content": "Show that the graph of $y=f(x)$ has exactly one other point where the tangent is horizontal.",
+        "markscheme": "- $f^{\\prime}(x)=-x^{2}-2 x+3$. Set $f^{\\prime}(x)=0: x^{2}+2 x-3=0$. <marks>M1</marks>\n- $(x+3)(x-1)=0$, so $x=1,-3$. \n- Discriminant of quadratic: positive, exactly two roots. <marks>A1 A1</marks>\n- One other point at $x=-3$. <marks>R1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009578,
+        "content": "Find the equations of the tangent at $x=2$ and the normal at $x=1$.",
+        "markscheme": "- Tangent at $x=2$ : $f^{\\prime}(2)=-2^{2}-2 \\cdot 2+3=-4-4+3=-5$. <marks>M1</marks>\n- $f(2)=-\\frac{1}{3}\\left(2^{3}\\right)-2^{2}+3 \\cdot 2+5=-\\frac{8}{3}-4+6+5=\\frac{31}{3}$.\n- Tangent: $y-\\frac{31}{3}=-5(x-2)$. <marks>A1</marks>\n- Normal at $x=1: f^{\\prime}(1)=0$, normal gradient undefined (vertical). \n- $f(1)=-\\frac{1}{3}+1+$ $3+5=9$. Normal: $x=1$. <marks>A1 A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009579,
+        "content": "Determine the coordinates $(p, q)$ of the intersection point $P$.",
+        "markscheme": "- Tangent: $y=-5 x+\\frac{61}{3}$. Normal: $x=1$. \n Intersection: $y=-5 \\cdot 1+\\frac{61}{3}=\\frac{46}{3}$. <marks>M1</marks>\n\n- Coordinates: $\\left(1, \\frac{46}{3}\\right)$.\n<marks> A1 </marks><marks> A1 </marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009580,
+        "content": "Define $h(x)=f\\left(x^{2}-2 x\\right)$. Find $h^{\\prime}(x)$.",
+        "markscheme": "- $h(x)=f\\left(x^{2}-2 x\\right)=-\\frac{1}{3}\\left(x^{2}-2 x\\right)^{3}+\\left(x^{2}-2 x\\right)^{2}+3\\left(x^{2}-2 x\\right)+5$. <marks>M1</marks>\n- $h^{\\prime}(x)=\\left[-\\left(x^{2}-2 x\\right)^{2}+2\\left(x^{2}-2 x\\right)+3\\right] \\cdot(2 x-2)$. <marks>A1 A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009581,
+        "content": "Sketch the graph of $y=f^{\\prime}(x)$, indicating the x-intercepts and the nature of the stationary point.\n![](https://cdn.mathpix.com/cropped/2025_07_11_b8663d6491302cd81f4bg-11.jpg?height=261&width=660&top_left_y=1423&top_left_x=241)",
+        "markscheme": "- $f^{\\prime}(x)=-(x+3)(x-1)$, x-intercepts at $x=-3,1$. <marks>A1</marks>\n\n- Parabola opening downward, vertex at maximum. <marks>A1</marks>\n- Correct sketch with intercepts and shape.\n<marks> A1 </marks><marks> R1 </marks>\n![](https://cdn.mathpix.com/cropped/2025_07_11_b8663d6491302cd81f4bg-12.jpg?height=252&width=646&top_left_y=528&top_left_x=345)",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1343505,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9274fe64-a933-4517-8f20-7d1c12d3d1fe",
+    "specification": "The curve $C$ is defined by $y=(3x-2)e^{kx}$, where $k \\in \\mathbb{Q}$. The tangent to $C$ at $x=1$ is parallel to the tangent to the curve $y=2e^{4x+1}$ at $x=1$. The normal at $x=1$ intersects the $x$-axis at point $Q$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073901,
+        "content": "Find the derivative $\\frac{dy}{dx}$.",
+        "markscheme": "- Using product rule: $\\frac{dy}{dx}=(3x-2) \\cdot ke^{kx} + 3 \\cdot e^{kx} = e^{kx}(3kx-2k+3)$. <marks>M1 A1 A1</marks>\n\n<note>Award <marks>M1</marks> for product rule, <marks>A1</marks> for $(3x-2)ke^{kx}$, <marks>A1</marks> for $3e^{kx}$.</note>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073902,
+        "content": "Determine the value of $k$.",
+        "markscheme": "- Gradient of tangent to $y=2e^{4x+1}$ is $\\frac{d}{dx}(2e^{4x+1}) = 8e^{4x+1}$. At $x=1$, gradient is $8e^5$. <marks>M1</marks>\n- At $x=1$ for curve $C$: $\\frac{dy}{dx} = e^{k}(3k(1)-2k+3) = e^{k}(k+3)$. <marks>M1</marks>\n- Equating gradients: $e^k(k+3) = 8e^5$. Solve to find $k=5$. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073903,
+        "content": "Find the equation of the normal to $C$ at $x=1$.",
+        "markscheme": "- At $x=1, y=(3(1)-2)e^{5(1)}=e^5$. Gradient of tangent is $8e^5$. <marks>M1</marks>\n- Normal gradient is $-\\frac{1}{8e^5}$. Equation: $y-e^5 = -\\frac{1}{8e^5}(x-1)$. <marks>A1 A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073904,
+        "content": "Find the coordinates of point $Q$.",
+        "markscheme": "- Set $y=0$: $0-e^5 = -\\frac{1}{8e^5}(x-1) \\implies -e^5 = -\\frac{1}{8e^5}(x-1)$. <marks>M1</marks>\n- $x-1 = 8e^{10} \\implies x = 1+8e^{10}$.\n- Coordinates of $Q$: $(1+8e^{10}, 0)$. <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073905,
+        "content": "Sketch the curve $C$, the tangent, and the normal at $x=1$.",
+        "markscheme": "- Correct exponential curve shape, increasing. <marks>A1</marks>\n- Tangent at $(1, e^5)$ with positive slope, normal with negative slope. <marks>A1</marks>\n- Clear sketch showing tangency and normality. <marks>A1</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459337,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9be2a3b4-2fe4-4491-9f73-2395b15c6cac",
+    "specification": "Consider the function $f(x) = x^3 - 3x^2 + 2$. The graph of $f$ intersects the y-axis at point A and has a local minimum at point B. The line L is the tangent to the graph of $f$ at point A.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1069174,
+        "content": "Find the coordinates of point A.",
+        "markscheme": "- Substitute $x = 0$ into $f(x)$:\n  $$f(0) = 0^3 - 3(0)^2 + 2 = 2$$\n\n- State the coordinates of point A: $(0, 2)$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069175,
+        "content": "Determine the derivative of the function $f(x)$.",
+        "markscheme": "- The derivative of the function $f(x) = x^3 - 3x^2 + 2$ is found using the power rule:\n  $$f'(x) = 3x^2 - 6x$$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069176,
+        "content": "Find the equation of the tangent line L at point A.",
+        "markscheme": "- Evaluate the derivative at $x = 0$ to find the gradient of the tangent:\n  $f'(0) = 3(0)^2 - 6(0) = 0$ <marks>M1</marks>\n\n- State the equation of the tangent line (horizontal line through $y=2$):\n  $y = 2$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069177,
+        "content": "Find the coordinates of point B, where the function has a local minimum.",
+        "markscheme": "- Find the derivative: $f'(x) = 3x^2 - 6x$ <marks>A1</marks>\n\n- Set $f'(x) = 0$ and solve for $x$:\n  $$3x^2 - 6x = 0$$\n  $$3x(x - 2) = 0$$\n  $$x = 0 \\text{ or } x = 2$$ <marks>A1</marks>\n\n- Determine which point is a minimum:\n  $f''(x) = 6x - 6$\n  $f''(0) = -6$ (local maximum)\n  $f''(2) = 6$ (local minimum)\n\n- Calculate the y-coordinate at $x=2$:\n  $f(2) = 2^3 - 3(2)^2 + 2 = 8 - 12 + 2 = -2$\n\n- State the coordinates of point B: $(2, -2)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069178,
+        "content": "Find the equation of the normal line to the graph of $f$ at point B.",
+        "markscheme": "- Recognize that the tangent at the local minimum B is horizontal ($f'(2)=0$):\n  Slope of tangent = 0\n  Slope of normal is undefined (vertical line) <marks>M1</marks>\n\n- State the equation of the normal line:\n  $x = 2$ <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457197,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a04a9a52-339c-4beb-a235-20713ea454cd",
+    "specification": "Let $f(x) = x^3 + 2x + 1$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073744,
+        "content": "Show that $f$ is a one-to-one function.",
+        "markscheme": "- Find derivative of $f(x)$: $f'(x) = 3x^2 + 2$ <marks>A1</marks>\n- State that $x^2 \\ge 0$, so $3x^2 + 2 \\ge 2 > 0$ for all $x \\in \\mathbb{R}$ <marks>R1</marks>\n- Conclude that since $f'(x) > 0$ for all $x$, the function is strictly increasing and therefore one-to-one <marks>AG</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073745,
+        "content": "Let $g(x)$ be the inverse function of $f(x)$, such that $g(x) = f^{-1}(x)$.\nFind the equation of the tangent to the graph of $g$ at the point where $x = 4$.",
+        "markscheme": "- Recognize that the point on $g$ where $x=4$ corresponds to $f(a) = 4$\n- Attempt to solve $a^3 + 2a + 1 = 4 \\Rightarrow a^3 + 2a - 3 = 0$ <marks>M1</marks>\n- Find solution $a = 1$ (since $1 + 2 - 3 = 0$), so $g(4) = 1$ and the point is $(4, 1)$ <marks>A1</marks>\n- Use the derivative of the inverse function formula: $g'(4) = \\frac{1}{f'(1)}$ <marks>M1</marks>\n- Calculate $f'(1)$: $f'(1) = 3(1)^2 + 2 = 5$ <marks>A1</marks>\n- Substitute to find gradient: $g'(4) = \\frac{1}{5}$ <marks>A1</marks>\n- State equation of tangent: $y - 1 = \\frac{1}{5}(x - 4)$ (or $y = \\frac{1}{5}x + \\frac{1}{5}$) <marks>A1</marks>\n\n6 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459256,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a9c17d80-cebf-4907-9424-22f792d267fb",
+    "specification": "Consider the function $h(x) = e^x \\ln(x)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073746,
+        "content": "Determine the equation of the tangent to the graph of $h(x)$ at the point where $x = 1$ in the form $y=mx+c$.",
+        "markscheme": "- Differentiate $h(x)$ to find $h'(x)$ <marks>M1</marks>\n$$\nh'(x) = e^x \\ln(x) + \\frac{e^x}{x}\n$$\n\n- Substitute $x = 1$ into $h'(x)$ to find the gradient of the tangent <marks>M1</marks>\n$$\nh'(1) = e^1 \\ln(1) + \\frac{e^1}{1} = e\n$$\n\n- Substitute $x = 1$ into $h(x)$ to find the $y$-coordinate of the point of tangency <marks>M1</marks>\n$$\nh(1) = e^1 \\ln(1) = 0\n$$\n\n- Obtain the intermediate equation of the tangent <marks>A1</marks>\n$$\ny - 0 = e(x - 1)\n$$\n\n- State the equation of the tangent <marks>A1</marks>\n$$\ny = ex - e\n$$\n\n<commonMistake>Forgetting to substitute $x = 1$ into $h(x)$ to find the $y$-coordinate of the point of tangency.</commonMistake>\n\n<examTip>Remember to use the point-gradient form of a line to find the equation of the tangent.</examTip>\n\n<totalMarks>5</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "analytical-calculus",
+              "label": "Analytical Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the strategy",
+                  "content": "To find the equation of the tangent line in the form $y = mx + c$, we need two pieces of information:\n1. The **gradient** (slope) of the tangent, which is the value of the derivative $h'(x)$ at $x=1$.\n2. The **point of tangency** $(x_1, y_1)$, which we find by evaluating $h(x)$ at $x=1$.\n\nThis uses concepts from **Topic 5: Calculus**, specifically finding derivatives and equations of tangents.",
+                  "highlights": [
+                    {
+                      "text": "equation of the tangent",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "x = 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply the product rule",
+                  "content": "The function $h(x) = e^x \n\\ln(x)$ is the product of two functions, $u = e^x$ and $v = \\ln(x)$. We must use the **product rule**: $$(uv)' = u'v + uv'$$\n\nUsing the derivatives from the **Calculus** section of the data booklet:\n- For $f(x)=e^{x}$, the derivative is $f'(x)=e^{x}$.\n- For $f(x)=\\ln x$, the derivative is $f'(x)=\\frac{1}{x}$.\n\nApplying these:\n$$h'(x) = e^x \\ln(x) + e^x \\left(\\frac{1}{x}\\right)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$h(x) = e^x \\ln(x)$$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "$$$f(x)=e^{x} \\Rightarrow f'(x)=e^{x}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    },
+                    {
+                      "text": "$$$f(x)=\\ln x \\Rightarrow f'(x)=\\frac{1}{x}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the gradient",
+                  "content": "Substitute $x=1$ into the derivative $h'(x)$ to find the gradient $m$. Recall that $\\ln(1) = 0$.\n\n$$\\begin{aligned} h'(1) &= e^1 \\ln(1) + \\frac{e^1}{1} \\\\ &= e(0) + e \\\\ &= e \\end{aligned}$$\n\nSo, the gradient of the tangent is **$m = e$**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "d/dx(e^x * ln(x)) | x=1",
+                        "instructions": "In Run-Matrix, Optn > Calc > d/dx. Enter function and x-value."
+                      },
+                      "ti84": {
+                        "expression": "nDeriv(e^(X)*ln(X), X, 1)",
+                        "instructions": "Press MATH > 8 (nDeriv). Enter the function, variable, and value."
+                      },
+                      "desmos": {
+                        "expression": "f(x)=e^x * ln(x) -> f'(1)",
+                        "instructions": "Define f(x) and type f'(1)"
+                      },
+                      "description": "Calculate the value of the derivative at x=1"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Find the point of tangency",
+                  "content": "Now, substitute $x=1$ into the original function $h(x)$ to find the corresponding $y$-coordinate.\n\n$$\\begin{aligned} h(1) &= e^1 \\ln(1) \\\\ &= e(0) \\\\ &= 0 \\end{aligned}$$\n\nThe point of tangency is **$(1, 0)$**."
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Determine the line equation",
+                  "content": "Use the point-gradient form of a linear equation, $y - y_1 = m(x - x_1)$, with $m = e$ and point $(1, 0)$.\n\n$$\\begin{aligned} y - 0 &= e(x - 1) \\\\ y &= ex - e \\end{aligned}$$\n\nThis is in the required form $y = mx + c$."
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final answer",
+                  "content": "The equation of the tangent is:\n\n$$y = ex - e$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:54:49.549Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459257,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c9e06eea-27ab-4811-aa6f-f238290c88e0",
+    "specification": "Consider the function $f(x) = x^3 - 3x^2 + 4$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070545,
+        "content": "Find the equation of the tangent to the curve at the point where $x = 2$.",
+        "markscheme": "- Find derivative: $f'(x) = 3x^2 - 6x$ <marks>M1</marks>\n\n- Evaluate $f'(2)$:\n  $f'(2) = 3(2)^2 - 6(2) = 12 - 12 = 0$ <marks>A1</marks>\n\n- Find $f(2)$:\n  $f(2) = 2^3 - 3(2)^2 + 4 = 8 - 12 + 4 = 0$ <marks>A1</marks>\n\n- Form equation of tangent line using point-slope form:\n  $y - y_1 = m(x - x_1) \\Rightarrow y - 0 = 0(x - 2) \\Rightarrow y = 0$ <marks>A1</marks>\n\n<note>All working must be shown clearly to obtain full marks</note>\n\n<marks>4 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070546,
+        "content": "Find the equation of the normal to the curve at the point where $x = 2$.",
+        "markscheme": "- Find derivative: $f'(x) = 3x^2 - 6x$\n- Evaluate at $x = 2$: $f'(2) = 3(2)^2 - 6(2) = 0$ <marks>A1</marks>\n\n- Identify normal property: Since tangent gradient is 0, the normal is vertical <marks>M1</marks>\n\n- State equation of normal: $x = 2$ <marks>A1</marks>\n\n<note>Since the tangent is horizontal (slope = 0), the normal must be vertical</note>\n\n<marks>3 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457700,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f380f616-5480-4d48-8740-7fb10c4d2871",
+    "specification": "Consider the functions $h(x)=x^{3}-3 x+2$ and $j(x)=2 x-k$, where $k$ is a constant. The line $y=j(x)$ is a normal to the graph of $y=h(x)$ at the point where $x=a$.\n\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/c211bfb7-f969-46f7-be46-b428e4c4f5d7)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009268,
+        "content": "Find $h^{\\prime}(x)$.",
+        "markscheme": "- $h^{\\prime}(x)=3 x^{2}-3$\n<marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for $3 x^{2}$, <marks> A1 </marks> for -3 .",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009269,
+        "content": "Show that $a=1$ or $a=-1$.",
+        "markscheme": "- Gradient of normal at $x=a$ is $-\\frac{1}{h^{\\prime}(a)}=-\\frac{1}{3 a^{2}-3}$. <marks>M1</marks>\n\n- Since $y=j(x)=2 x-k$ is the normal, its gradient is 2 , so $-\\frac{1}{3 a^{2}-3}=2$. <marks>M1</marks>\n- Solve: $3 a^{2}-3=-\\frac{1}{2}$, so $3 a^{2}=\\frac{5}{2}, a^{2}=\\frac{5}{6}$, but check $h^{\\prime}(a): 3 a^{2}-3=0$, so $a^{2}=1$,\n$a= \\pm 1$. <marks>A1</marks>\n\nNote: Award <marks> M1 </marks> for normal gradient, <marks> M1 </marks> for equating gradients, <marks> A1 </marks> for solutions.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009270,
+        "content": "If $a=1$, find the value of $k$.",
+        "markscheme": "- At $a=1, h^{\\prime}(1)=3(1)^{2}-3=0$, so normal gradient is undefined (vertical line), but assume gradient 2 for $j(x)$. Instead, use point of contact: $h(1)=1^{3}-3(1)+2=0$. <marks> M1 </marks>\n- Normal passes through $(1,0): j(1)=2(1)-k=0$, so $k=2$. <marks>A1</marks>\n- Verify: gradient condition may imply error; correct $k=2$. <marks>A1</marks>\n\nNote: Award <marks> M1 </marks> for substituting $x=1$, <marks> A1 </marks> for point evaluation, <marks> A1 </marks> for $k$.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1333485,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "d44a4caf-0b85-4aa4-91e6-cd9d6980a605",
+    "specification": "The curve $D$ is defined by the equation $xy - \\ln y = 1$, where $y > 0$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070699,
+        "content": "Find $\\frac{dy}{dx}$ in terms of $x$ and $y$.",
+        "markscheme": "- Implicit differentiation: $y + x\\frac{dy}{dx} - \\frac{1}{y}\\frac{dy}{dx} = 0$ <marks>M1A1A1</marks>\n\n<note>Award A1 for the first two terms, A1 for the third term and the 0.</note>\n\n- Rearranging to isolate $\\frac{dy}{dx}$: $\\frac{dy}{dx} = \\frac{y^2}{1 - xy}$ <marks>A1</marks>\n\n<note>Accept $\\frac{-y^2}{\\ln y}$.</note>\n\n<note>Accept $\\frac{-y}{x - \\frac{1}{y}}$.</note>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070700,
+        "content": "Determine the equation of the tangent to $D$ at the point $\\left( \\frac{2}{\\text{e}}, \\text{e} \\right)$",
+        "markscheme": "- Substitute coordinates to find gradient: $m_T = \\frac{\\text{e}^2}{1 - \\text{e} \\times \\frac{2}{\\text{e}}}$ <marks>M1</marks>\n\n- Obtain gradient value: $m_T = - \\text{e}^2$ <marks>A1</marks>\n\n- Use point-slope form: $y - \\text{e} = - \\text{e}^2x + 2\\text{e}$\n\n- State equation: $- \\text{e}^2x - y + 3\\text{e} = 0$ or equivalent <marks>A1</marks>\n\n<note>Accept $y = - 7.39x + 8.15$.</note>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457763,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f70325d4-bc59-4a7b-ae43-16eb7610a82e",
+    "specification": "The function $p(x)=3x^3 - 9x^2 + kx - 2$ has a stationary point at $x=2$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073776,
+        "content": "Find $p'(x)$.",
+        "markscheme": "- Find the derivative of $p(x)$: $p'(x) = 9x^2 - 18x + k$ <marks>A1 A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks> for $9x^2 - 18x$, <marks>A1</marks> for $+k$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073777,
+        "content": "Determine the value of $k$.",
+        "markscheme": "- Recognize that the stationary point at $x=2$ implies the derivative is zero: $p'(2)=0$ <marks>M1</marks>\n- Substitute $x=2$ into the derivative: $9(2)^2 - 18(2) + k = 0$\n- Solve for $k$: $36 - 36 + k = 0 \\implies k=0$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073778,
+        "content": "Find the coordinates of the stationary point.",
+        "markscheme": "- Substitute $k=0$ into $p(x)$: $p(x) = 3x^3 - 9x^2 - 2$\n- Attempt to find the y-coordinate at $x=2$: $p(2) = 3(2)^3 - 9(2)^2 - 2$ <marks>M1</marks>\n- Calculate the value: $24 - 36 - 2 = -14$\n- State the coordinates: $(2, -14)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073779,
+        "content": "Sketch the graph of $y=p'(x)$, showing the x-intercepts.",
+        "markscheme": "- Factorize the derivative: $p'(x) = 9x^2 - 18x = 9x(x-2)$ <marks>A1</marks>\n- Identify x-intercepts at $x=0$ and $x=2$ <marks>A1</marks>\n- Sketch upward-opening parabola with intercepts at $(0,0)$ and $(2,0)$ <marks>A1</marks>\n![](https://pub-images.revisiondojo.com/plots/19603d8f-db93-4cf3-bb27-47a843698bab.png)\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459279,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f8c8a007-b979-45e3-a691-2b27d7da78f0",
+    "specification": "Consider the graph of the function $f(x)=3x^3-\\frac{k}{x^2}$. The equation of the tangent to the graph of $y=f(x)$ at $x=1$ is $y=7x-3$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073898,
+        "content": "Find $f'(x)$.",
+        "markscheme": "- Differentiate the first term:\n$$\n\\frac{d}{d x}\\left(3 x^3\\right)=9 x^2\n$$\n<marks>A1</marks>\n\n- Differentiate the second term:\n$$\n\\frac{d}{d x}\\left(-\\frac{k}{x^2}\\right)=\\frac{2 k}{x^3}\n$$\n<marks>A1</marks>\n\n- Combine the results:\n$$\nf^{\\prime}(x)=9 x^2+\\frac{2 k}{x^3}\n$$\n<marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073899,
+        "content": "Write down the gradient of this tangent.",
+        "markscheme": "- Identify the gradient from the tangent equation $y=7x-3$.\n- The gradient is $7$.\n<marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "slope-intercept-form",
+              "label": "Slope-Intercept Form Inspection",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the tangent equation",
+                  "content": "The question provides the equation of the tangent line directly. We do not need to differentiate the function $f(x)$ or solve for $k$ to answer this specific part. \n\nWe are given the equation:",
+                  "highlights": [
+                    {
+                      "text": "y=7x-3",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Use slope-intercept form",
+                  "content": "To find the gradient, we compare the given equation to the standard slope-intercept form of a linear equation:\n\n$$y = mx + c$$\n\nWhere:\n*   $m$ represents the **gradient** (slope)\n*   $c$ represents the $y$-intercept\n\nThis concept is covered in **SL 2.1 — Equations of straight lines**."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Inspect the coefficient",
+                  "content": "By inspecting the equation $y = 7x - 3$, we can read the value of $m$ directly from the coefficient of $x$.\n\n$$m = 7$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the gradient",
+                  "content": "The gradient of the tangent is **7**."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:59:21.044Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073900,
+        "content": "Find the value of $k$.",
+        "markscheme": "- Set $f^{\\prime}(1)$ equal to the gradient of the tangent ($7$) at $x=1$:\n$$\n\\begin{aligned}\nf^{\\prime}(1)=9(1)^2+\\frac{2 k}{(1)^3} &= 7 \\\\\n9+2 k &= 7\n\\end{aligned}\n$$\n<marks>M1</marks>\n\n- Solve for $k$:\n$$\n\\begin{aligned}\n2 k &= 7-9 \\\\\n2 k &= -2 \\\\\nk &= -1\n\\end{aligned}\n$$\n<marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459336,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ff9be3c2-36f5-499b-b692-7f53d219a7cc",
+    "specification": "The curve $D$ has equation $e^{2z} = u^3 + z$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076048,
+        "content": "The tangent to $D$ at the point $P$ is parallel to the $z$-axis.\n\nFind the $u$-coordinate of $P$.",
+        "markscheme": "- Attempt to solve $2e^{2z}-1=0$ for $z$ <marks>M1</marks>\n\n- State value: $z = \\frac{1}{2}\\ln(0.5) \\approx -0.347$ <marks>A1</marks>\n\n- Attempt to solve $e^{2z}=u^3+z$ for $u$ using found $z$ <marks>M1</marks>\n\n- Calculate coordinate: $u = \\left(\\frac{1}{2}(1-\\ln(0.5))\\right)^{\\frac{1}{3}} \\approx 0.946$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076049,
+        "content": "Show that $$\\frac{dz}{du} = \\frac{3u^2}{2e^{2z} - 1}$$",
+        "markscheme": "- Attempt implicit differentiation on both sides <marks>M1</marks>\n\n- State derivative step: $$2e^{2z}\\frac{dz}{du}=3u^2+\\frac{dz}{du}$$ <marks>A1</marks>\n\n- Rearrange terms: $$(2e^{2z}-1)\\frac{dz}{du}=3u^2$$ <marks>A1</marks>\n\n- $$\\frac{dz}{du}=\\frac{3u^2}{2e^{2z}-1}$$ <marks>AG</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460987,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

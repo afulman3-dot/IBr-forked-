@@ -1,0 +1,1024 @@
+[
+  {
+    "id": "3c797f9f-0822-40fe-8623-6389b6b02647",
+    "specification": "This question involves the introduction of differential calculus and focuses on finding the derivative of a function using first principles and applying basic differentiation rules.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073579,
+        "content": "Consider the function $$f(x) = 3x^2 - 2x + 4$$. Using the definition of the derivative, find $$f'(x)$$.",
+        "markscheme": "- Use the limit definition of the derivative:\n  $$f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}$$ <marks>M1</marks>\n\n- Calculate $f(x+h)$:\n  $$ \\begin{aligned} f(x+h) &= 3(x+h)^2 - 2(x+h) + 4 \\\\ &= 3(x^2 + 2xh + h^2) - 2x - 2h + 4 \\\\ &= 3x^2 + 6xh + 3h^2 - 2x - 2h + 4 \\end{aligned} $$ <marks>A1</marks>\n\n- Substitute into the limit definition:\n  $$f'(x) = \\lim_{h \\to 0} \\frac{(3x^2 + 6xh + 3h^2 - 2x - 2h + 4) - (3x^2 - 2x + 4)}{h}$$ <marks>M1</marks>\n\n- Simplify and factor out $h$:\n  $$f'(x) = \\lim_{h \\to 0} \\frac{6xh + 3h^2 - 2h}{h} = \\lim_{h \\to 0} (6x + 3h - 2)$$ <marks>A1</marks>\n\n- Take the limit as $h$ approaches 0:\n  $$f'(x) = 6x - 2$$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073580,
+        "content": "Using the result from part 1, find the slope of the tangent to the curve $$y = f(x)$$ at the point where $$x = 1$$.",
+        "markscheme": "- Substitute $x = 1$ into $f'(x)$:\n  $$f'(1) = 6(1) - 2$$ <marks>M1</marks>\n\n- Evaluate:\n  $$f'(1) = 4$$ <marks>A1</marks>\n\n- Conclusion: The slope of the tangent to the curve at $x = 1$ is 4.\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073581,
+        "content": "Find the equation of the tangent line to the curve $$y = f(x)$$ at the point where $$x = 1$$.",
+        "markscheme": "- Use point-slope form of line equation: $y - y_1 = m(x - x_1)$ <marks>M1</marks>\n\n- Find $y$ when $x = 1$:\n  $y = f(1) = 3(1)^2 - 2(1) + 4 = 5$. Point is $(1, 5)$.\n\n- Substitute $m = 4$, $x_1 = 1$, and $y_1 = 5$ into point-slope form:\n  $$y - 5 = 4(x - 1)$$ <marks>M1</marks>\n\n- Simplify to get equation of tangent line:\n  $$ \\begin{aligned} y - 5 &= 4x - 4 \\\\ y &= 4x + 1 \\end{aligned} $$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073582,
+        "content": "Determine the x-coordinate where the tangent to the curve $$y = f(x)$$ is horizontal.",
+        "markscheme": "- A horizontal tangent line occurs where the derivative $f'(x) = 0$. <marks>M1</marks>\n\n- From part 1, we have $f'(x) = 6x - 2$. Set the derivative equal to zero and solve for $x$:\n  $$ \\begin{aligned} 6x - 2 &= 0 \\\\ 6x &= 2 \\\\ x &= \\frac{1}{3} \\end{aligned} $$ <marks>A1</marks>\n\n- Therefore, the x-coordinate where the tangent to the curve is horizontal is $x = \\frac{1}{3}$.\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459175,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3dcf8c20-3faa-45f1-ba80-2aa2b2ba3d8d",
+    "specification": "Given the function $g(x)=e^{2x}$:",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066650,
+        "content": "Find the derivative of $g(x)$ from first principles.",
+        "markscheme": "- State the definition of the derivative from first principles:\n\n$$\ng^{\\prime}(x)=\\lim _{h \\rightarrow 0} \\frac{g(x+h)-g(x)}{h}\n$$\n<marks>M1</marks>\n\n- Substitute $g(x)=e^{2 x}$ into the expression:\n\n$$\ng(x+h)=e^{2(x+h)}=e^{2 x+2 h}=e^{2 x} \\cdot e^{2 h}\n$$\n<marks>M1</marks>\n\n- Calculate the difference and factor out $e^{2 x}$:\n\n$$\ng(x+h)-g(x)=e^{2 x} \\cdot e^{2 h}-e^{2 x} = e^{2 x}\\left(e^{2 h}-1\\right)\n$$\n<marks>A1</marks>\n\n- Set up the difference quotient:\n\n$$\n\\frac{g(x+h)-g(x)}{h}=\\frac{e^{2 x}\\left(e^{2 h}-1\\right)}{h}\n$$\n<marks>M1</marks>\n\n- Take the limit as $h \\rightarrow 0$, using the standard limit $\\lim _{h \\rightarrow 0} \\frac{e^{2 h}-1}{h}=2$:\n\n$$\ng^{\\prime}(x)=e^{2 x} \\cdot 2=2 e^{2 x}\n$$\n<marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066651,
+        "content": "Determine the intervals where $g(x)$ is increasing or decreasing.",
+        "markscheme": "- State the behavior of the exponential function:\n\n$$\ne^{2 x} > 0 \\text{ for all } x \\in \\mathbb{R}\n$$\n<marks>R1</marks>\n\n- Analyze the sign of $g^{\\prime}(x)=2 e^{2 x}$:\nSince $e^{2 x}$ is always positive and $2$ is positive, $g^{\\prime}(x)>0$ for all $x$.\n<marks>A1</marks>\n\n- Conclude the intervals of increase/decrease:\nThe function is increasing for all $x \\in(-\\infty, \\infty)$ because $g^{\\prime}(x)>0$ for all $x$.\n<marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456264,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "60418e0d-98e8-47db-be12-e105397290ac",
+    "specification": "This question involves understanding the basics of differential calculus and applying the concept of derivatives to solve problems.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073798,
+        "content": "Consider the function $f(x) = x^3 - 3x^2 + 2x + 5$.\n\nFind the derivative of the function $f(x)$ with respect to $x$.",
+        "markscheme": "- Apply the power rule to each term: $\\frac{d}{dx}(x^3) = 3x^2$, $\\frac{d}{dx}(-3x^2) = -6x$, $\\frac{d}{dx}(2x) = 2$, $\\frac{d}{dx}(5) = 0$ <marks>M1</marks>\n\n- Combine terms to get the final derivative: $f'(x) = 3x^2 - 6x + 2$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to apply the power rule correctly for each term, including the constant term</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073799,
+        "content": "Determine the critical points of the function $f(x)$.",
+        "markscheme": "- Set the derivative equal to zero: $3x^2 - 6x + 2 = 0$ <marks>M1</marks>\n\n- Use the quadratic formula to solve:\n$$\n\\begin{aligned}\nx &= \\frac{-(-6) \\pm \\sqrt{(-6)^2 - 4(3)(2)}}{2(3)} \\\\\nx &= \\frac{6 \\pm \\sqrt{36 - 24}}{6} \\\\\nx &= \\frac{6 \\pm \\sqrt{12}}{6} \\\\\nx &= 1 \\pm \\frac{\\sqrt{3}}{3}\n\\end{aligned}\n$$\n<marks>M1</marks>\n\n- Correctly identify the two critical points: $x = 1 + \\frac{\\sqrt{3}}{3}$ and $x = 1 - \\frac{\\sqrt{3}}{3}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073800,
+        "content": "Determine whether each critical point is a local maximum, local minimum, or neither.",
+        "markscheme": "- Calculate the second derivative: $f''(x) = \\frac{d}{dx}(3x^2 - 6x + 2) = 6x - 6$ <marks>M1</marks>\n\n- For $x = 1 + \\frac{\\sqrt{3}}{3}$:\n  $f''(1 + \\frac{\\sqrt{3}}{3}) = 6(1 + \\frac{\\sqrt{3}}{3}) - 6 = 2\\sqrt{3}$\n  Since $f''(1 + \\frac{\\sqrt{3}}{3}) > 0$, this critical point is a local minimum. <marks>A1</marks>\n\n- For $x = 1 - \\frac{\\sqrt{3}}{3}$:\n  $f''(1 - \\frac{\\sqrt{3}}{3}) = 6(1 - \\frac{\\sqrt{3}}{3}) - 6 = -2\\sqrt{3}$\n  Since $f''(1 - \\frac{\\sqrt{3}}{3}) < 0$, this critical point is a local maximum. <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073801,
+        "content": "Sketch the graph of the function $f(x) = x^3 - 3x^2 + 2x + 5$, indicating the critical points and their nature.",
+        "markscheme": "- Sketch showing correct cubic shape (positive coefficient) <marks>A1</marks>\n\n- Critical points clearly labeled at $x = 1 \\pm \\frac{\\sqrt{3}}{3}$ with correct nature (max/min) <marks>A1</marks>\n\n- y-intercept at $(0, 5)$ indicated <marks>A1</marks>\n\n![Graph of f(x)](https://pub-images.revisiondojo.com/plots/4c54606f-b43c-4e8d-bf5d-7fb3bad1f457.png)\n\n3 marks total\n\n<examTip>Remember to clearly label the critical points on your sketch</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "first-derivative-test",
+              "label": "First Derivative Test",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the y-intercept",
+                  "content": "To sketch the graph, we first identify where it crosses the y-axis. This occurs when $x = 0$.\n\nSubstitute $x = 0$ into $f(x)$:\n$$f(0) = 0^3 - 3(0)^2 + 2(0) + 5 = 5$$\n\nSo, the **y-intercept is at $(0, 5)$**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0^3 - 3*0^2 + 2*0 + 5",
+                        "instructions": "Calculate the value of f(x) at x=0"
+                      },
+                      "ti84": {
+                        "expression": "0^3 - 3*0^2 + 2*0 + 5",
+                        "instructions": "Calculate the value of f(x) at x=0"
+                      },
+                      "desmos": {
+                        "expression": "0^3 - 3*0^2 + 2*0 + 5",
+                        "instructions": "Calculate the value of f(x) at x=0"
+                      },
+                      "description": "Calculate f(0)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the derivative",
+                  "content": "To find the critical points, we need the first derivative $f'(x)$. We use the power rule for each term.\n\n$$f(x) = x^3 - 3x^2 + 2x + 5$$\n$$f'(x) = 3x^2 - 6x + 2$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find critical values",
+                  "content": "Set the derivative to zero to find stationary points:\n$$3x^2 - 6x + 2 = 0$$\n\nSince this does not factor easily, use the **quadratic formula** with $a=3$, $b=-6$, and $c=2$:\n\n$$x = \\frac{-(-6) \\pm \\sqrt{(-6)^2 - 4(3)(2)}}{2(3)}$$\n\nSimplify the expression:\n$$\\begin{aligned} x &= \\frac{6 \\pm \\sqrt{36 - 24}}{6} \\\\ &= \\frac{6 \\pm \\sqrt{12}}{6} \\\\ &= \\frac{6 \\pm 2\\sqrt{3}}{6} \\\\ &= 1 \\pm \\frac{\\sqrt{3}}{3} \\end{aligned}$$\n\nThe critical x-values are approximately $x_1 \\approx 0.42$ and $x_2 \\approx 1.58$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1 - sqrt(3)/3",
+                        "instructions": "Compute the two roots"
+                      },
+                      "ti84": {
+                        "expression": "1 - sqrt(3)/3",
+                        "instructions": "Compute the two roots"
+                      },
+                      "desmos": {
+                        "expression": "1 - sqrt(3)/3",
+                        "instructions": "Compute the two roots"
+                      },
+                      "description": "Calculate exact roots"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine nature of points",
+                  "content": "We use the **First Derivative Test** (sign diagram) to classify these points. The derivative is a quadratic $3x^2 - 6x + 2$ which opens upwards (positive $x^2$ coefficient).\n\nThis means the derivative is **negative** between the roots and **positive** outside them.\n\n**Sign Diagram for $f'(x)$:**\n- For $x < 1 - \\frac{\\sqrt{3}}{3}$: $f'(x) > 0$ (Slope is positive $\\nearrow$)\n- At $x = 1 - \\frac{\\sqrt{3}}{3}$: $f'(x) = 0$ (Local **Maximum**)\n- For $1 - \\frac{\\sqrt{3}}{3} < x < 1 + \\frac{\\sqrt{3}}{3}$: $f'(x) < 0$ (Slope is negative $\\searrow$)\n- At $x = 1 + \\frac{\\sqrt{3}}{3}$: $f'(x) = 0$ (Local **Minimum**)\n- For $x > 1 + \\frac{\\sqrt{3}}{3}$: $f'(x) > 0$ (Slope is positive $\\nearrow$)",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate coordinates and sketch",
+                  "content": "Calculate the approximate y-values to place the points on the sketch:\n- **Maximum** at $x \\approx 0.42$: $y \\approx 5.38$\n- **Minimum** at $x \\approx 1.58$: $y \\approx 4.62$\n\n**Sketch features:**\n1.  **Shape:** Cubic curve starting from bottom-left, going to top-right (positive $x^3$ coefficient).\n2.  **Y-intercept:** Passes through $(0, 5)$.\n3.  **Maximum:** A peak at $x = 1 - \\frac{\\sqrt{3}}{3}$ (slightly right of y-axis, above $y=5$).\n4.  **Minimum:** A valley at $x = 1 + \\frac{\\sqrt{3}}{3}$ (further right, below the maximum but above the x-axis).\n\nLabel the critical points clearly as $x = 1 \\pm \\frac{\\sqrt{3}}{3}$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(0.42)^3 - 3*(0.42)^2 + 2*(0.42) + 5",
+                        "instructions": "Substitute x values into f(x)"
+                      },
+                      "ti84": {
+                        "expression": "(0.42)^3 - 3*(0.42)^2 + 2*(0.42) + 5",
+                        "instructions": "Substitute x values into f(x)"
+                      },
+                      "desmos": {
+                        "expression": "(0.42)^3 - 3*(0.42)^2 + 2*(0.42) + 5",
+                        "instructions": "Substitute x values into f(x)"
+                      },
+                      "description": "Calculate y-values for critical points"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "Sketch showing correct cubic shape",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "second-derivative-test",
+              "label": "Second Derivative Test",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find first and second derivatives",
+                  "content": "To find the critical points and determine their nature, we first need to find the first derivative $f'(x)$ and the second derivative $f''(x)$. \n\nWe use the power rule for differentiation:\n$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$\n\nApplying this to $f(x) = x^3 - 3x^2 + 2x + 5$:\n\n$$\\begin{aligned} f'(x) &= 3x^2 - 6x + 2 \\\\ f''(x) &= 6x - 6 \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find critical values",
+                  "content": "Set the first derivative to zero to find the critical values:\n\n$$3x^2 - 6x + 2 = 0$$\n\nSince this does not factor easily, we use the quadratic formula:\n$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$\n\nSubstituting $a=3$, $b=-6$, and $c=2$:\n\n$$\\begin{aligned} x &= \\frac{-(-6) \\pm \\sqrt{(-6)^2 - 4(3)(2)}}{2(3)} \\\\ &= \\frac{6 \\pm \\sqrt{36 - 24}}{6} \\\\ &= \\frac{6 \\pm \\sqrt{12}}{6} \\\\ &= \\frac{6 \\pm 2\\sqrt{3}}{6} \\\\ &= 1 \\pm \\frac{\\sqrt{3}}{3} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(6+sqrt(12))/6",
+                        "instructions": "Enter the expression for the positive root"
+                      },
+                      "ti84": {
+                        "expression": "(6+sqrt(12))/6",
+                        "instructions": "Enter the expression for the positive root"
+                      },
+                      "desmos": {
+                        "expression": "(6+\\sqrt{12})/6",
+                        "instructions": "Type the expression"
+                      },
+                      "description": "Calculate decimal approximations for the critical values to help with plotting"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply Second Derivative Test",
+                  "content": "Now we substitute these critical values into $f''(x) = 6x - 6$ to determine concavity.\n\n**Case 1:** $x = 1 - \\frac{\\sqrt{3}}{3}$\n$$f''\\left(1 - \\frac{\\sqrt{3}}{3}\\right) = 6\\left(1 - \\frac{\\sqrt{3}}{3}\\right) - 6 = 6 - 2\\sqrt{3} - 6 = -2\\sqrt{3}$$\nSince $f''(x) < 0$, the graph is concave down, indicating a **local maximum**.\n\n**Case 2:** $x = 1 + \\frac{\\sqrt{3}}{3}$\n$$f''\\left(1 + \\frac{\\sqrt{3}}{3}\\right) = 6\\left(1 + \\frac{\\sqrt{3}}{3}\\right) - 6 = 6 + 2\\sqrt{3} - 6 = 2\\sqrt{3}$$\nSince $f''(x) > 0$, the graph is concave up, indicating a **local minimum**."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine key coordinates",
+                  "content": "To sketch accurate positions, we need the $y$-intercept and approximate $y$-values for our critical points.\n\n**y-intercept:**  \nSet $x=0$: $f(0) = 0^3 - 3(0)^2 + 2(0) + 5 = 5$.  \nPoint: $(0, 5)$\n\n**Critical Points Coordinates:**  \nUsing approximations $\\frac{\\sqrt{3}}{3} \\approx 0.58$:\n- Maximum at $x \\approx 1 - 0.58 = 0.42$. The value $f(0.42) \\approx 5.38$.\n- Minimum at $x \\approx 1 + 0.58 = 1.58$. The value $f(1.58) \\approx 4.62$.\n\nNote that the maximum is slightly higher than the y-intercept, and the minimum is slightly lower than 5 but still positive.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.423^3 - 3*0.423^2 + 2*0.423 + 5",
+                        "instructions": "Calculate f(0.423)"
+                      },
+                      "ti84": {
+                        "expression": "0.423^3 - 3*0.423^2 + 2*0.423 + 5",
+                        "instructions": "Calculate f(0.423)"
+                      },
+                      "desmos": {
+                        "expression": "f(x) = x^3 - 3x^2 + 2x + 5; f(0.423)",
+                        "instructions": "Define f(x) and evaluate"
+                      },
+                      "description": "Calculate function values at critical points"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Sketch the graph",
+                  "content": "Combine all the information to draw the sketch:\n\n1.  **Shape:** It is a positive cubic function (starts bottom-left, goes to top-right).\n2.  **Intercept:** Mark the y-intercept at $(0, 5)$.\n3.  **Maximum:** Draw a peak at $x \\approx 0.42$ slightly above $y=5$. Label this $x = 1 - \\frac{\\sqrt{3}}{3}$.\n4.  **Minimum:** Draw a trough at $x \\approx 1.58$ slightly below $y=5$. Label this $x = 1 + \\frac{\\sqrt{3}}{3}$.\n\nThe curve should rise through $(0,5)$ to the maximum, go down to the minimum, and then rise indefinitely."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:57:00.218Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459290,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "671eeae7-7159-4a2b-886a-c2fba823b443",
+    "specification": "An engineer is examining the shape of a parabolic reflector modeled by the function $g(x)=4x^2-2x$, where $x$ represents the distance from the reflector's center, and $g(x)$ gives the height of the reflector at each point. The engineer needs to understand the slope of the reflector surface at specific points to optimize the angle at which it reflects light.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067838,
+        "content": "Find the expression for $g'(x)$ to determine the slope of the reflector surface at any point $x$.",
+        "markscheme": "- Attempt to differentiate $g(x)$ with respect to $x$ <marks>M1</marks>\n- State the correct derivative: $g'(x) = 8x - 2$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "power-rule",
+              "label": "Power Rule Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the function terms",
+                  "content": "We need to find the derivative of the function $g(x)$. \n\n$$g(x) = 4x^2 - 2x$$\n\nTo find $g'(x)$, we will differentiate each term individually using the power rule. This topic is covered in **Topic 5.3: Differentiating polynomials**."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Use the power rule",
+                  "content": "The power rule for differentiation is given in the data booklet. For any term $x^n$, the derivative is $nx^{n-1}$.\n\nWe multiply the coefficient by the current power, and then decrease the power by 1.",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \text{ } \\Rightarrow \\text{ } f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Differentiate the first term",
+                  "content": "For the first term $4x^2$:\n- The power $n = 2$\n- Multiply the coefficient 4 by the power 2: $4 \\times 2 = 8$\n- Reduce the power by 1: $x^{2-1} = x^1 = x$\n\nSo, the derivative of $4x^2$ is:\n$$4(2x^{2-1}) = 8x$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Differentiate the second term",
+                  "content": "For the second term $-2x$ (which is $-2x^1$):\n- The power $n = 1$\n- Multiply the coefficient -2 by the power 1: $-2 \\times 1 = -2$\n- Reduce the power by 1: $x^{1-1} = x^0 = 1$\n\nSo, the derivative of $-2x$ is:\n$$-2(1x^{1-1}) = -2(1) = -2$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State final expression",
+                  "content": "Combining the derivatives of both terms gives the final expression for $g'(x)$:\n\n$$g'(x) = 8x - 2$$\n\nThis matches the markscheme requirement to state the correct derivative."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:53:05.257Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1067839,
+        "content": "Calculate the slope of the reflector at $x=1$ to understand its angle at that position.",
+        "markscheme": "- Substitute $x=1$ into the derivative $g'(x)$: $g'(1) = 8(1) - 2$ <marks>M1</marks>\n- Calculate the slope: $6$ <marks>A1</marks>\n\n2 marks total\n\n<note>The slope of 6 indicates the steepness of the reflector surface at x=1</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067840,
+        "content": "Write the equation of the tangent line to the reflector’s curve at $x=1$, which represents the line tangent to the reflector at this point.",
+        "markscheme": "- Calculate the $y$-coordinate at $x=1$: $g(1) = 4(1)^2 - 2(1) = 2$ <marks>A1</marks>\n- Substitute the point $(1, 2)$ and slope $m=6$ into the point-slope form equation: $y - 2 = 6(x - 1)$ <marks>M1</marks>\n- Simplify to the equation of the tangent line: $y = 6x - 4$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456682,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "16fa04a4-49b1-43b7-9f2f-b53d4103dcb4",
+    "specification": "A right circular cylinder of radius $r$ and height $h$ is inscribed in a hemisphere of fixed radius $R$, such that the base of the cylinder lies on the base of the hemisphere.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062023,
+        "content": "Show that the volume $V$ of the cylinder can be expressed as $V = \\pi h (R^2 - h^2)$.",
+        "markscheme": "- Use the Pythagorean theorem on the cross-section.\n  $r^2 + h^2 = R^2 \\Rightarrow r^2 = R^2 - h^2$. <marks>M1</marks>\n- Volume of cylinder $V = \\pi r^2 h$.\n  Substitute $r^2$: $V = \\pi (R^2 - h^2) h = \\pi h (R^2 - h^2)$. <marks>AG</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062024,
+        "content": "Find the ratio of the height $h$ to the radius $R$ that maximizes the volume of the cylinder.",
+        "markscheme": "- Expand $V = \\pi R^2 h - \\pi h^3$.\n- Differentiate with respect to $h$: $\\frac{dV}{dh} = \\pi R^2 - 3\\pi h^2$. <marks>M1</marks>\n- Set derivative to zero for maximum: $\\pi R^2 - 3\\pi h^2 = 0$. <marks>A1</marks>\n- $3h^2 = R^2 \\Rightarrow h^2 = \\frac{R^2}{3}$.\n- $h = \\frac{R}{\\sqrt{3}}$. <marks>A1</marks>\n- The ratio $h : R$ is $1 : \\sqrt{3}$ (or $\\frac{1}{\\sqrt{3}}$). <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062025,
+        "content": "Hence, find the exact maximum volume in terms of $R$.",
+        "markscheme": "- Substitute $h = \\frac{R}{\\sqrt{3}}$ into $V$.\n  $V = \\pi \\left( \\frac{R}{\\sqrt{3}} \\right) \\left( R^2 - \\frac{R^2}{3} \\right)$. <marks>M1</marks>\n- $V = \\frac{\\pi R}{\\sqrt{3}} \\left( \\frac{2R^2}{3} \\right) = \\frac{2\\pi R^3}{3\\sqrt{3}}$.\n  (Rationalized: $\\frac{2\\pi R^3 \\sqrt{3}}{9}$). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454605,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4d9691c8-c47f-499e-8e9d-eda01f75b012",
+    "specification": "The function $g(t)=80e^{-0.05t}$ models the temperature difference (in degrees Celsius, $^\\circ$C) between a hot drink and the room as it cools over time $t$, measured in minutes. The function describes the cooling process, with $g(t)$ representing the temperature difference at any given time $t$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067125,
+        "content": "Determine how quickly the temperature difference is decreasing at any time $t$ by finding the expression for the rate of change $g'(t)$.",
+        "markscheme": "- Recognize that $g(t) = 80e^{-0.05t}$ <marks>A1</marks>\n\n- Apply the chain rule to differentiate $g(t)$ <marks>M1</marks>\n\n- Obtain $g'(t) = -4e^{-0.05t}$ <marks>A1</marks>\n\n3 marks total\n\n<note>This represents the instantaneous rate of change of temperature with respect to time</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067126,
+        "content": "Explain what the rate of change tells us about the cooling process of the drink over time.",
+        "markscheme": "- Rate of change $g'(t)=-4e^{-0.05t}$ represents the speed of temperature loss <marks>R1</marks>\n\n- Negative sign shows temperature is decreasing; magnitude decreases as $t$ increases indicating cooling slows over time <marks>R1</marks>\n\n2 marks total\n\n<note>Both points needed for full marks - one about the rate being negative and one about the decreasing magnitude</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067127,
+        "content": "Calculate the rate of temperature change specifically at $t=2$ minutes, and interpret what this value implies about how quickly the drink is cooling at that time.",
+        "markscheme": "- Substitute $t=2$ into derivative: $g'(2) = -4e^{-0.05(2)} = -4e^{-0.1}$ <marks>M1</marks>\n\n- Calculate value: $g'(2) \\approx -3.62$ <marks>A1</marks>\n\n- Interpretation: At $t=2$ minutes, the drink's temperature is decreasing at a rate of approximately 3.62$^\\circ$C per minute <marks>A1</marks>\n\n3 marks total\n\n<examTip>Remember to include units ($^\\circ$C per minute) and interpret the negative sign as a decrease in temperature</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456430,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "520f67c8-9657-4a99-91d7-da4215308503",
+    "specification": "The function $f(x)=\\frac{3x+1}{x^2-4}$ models the stress on a structural beam as a function of position $x$ along the beam. However, the stress becomes infinitely large near certain points, creating critical regions for analysis.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073551,
+        "content": "Identify any vertical and horizontal asymptotes of $f(x)=\\frac{3x+1}{x^2-4}$, which represent points where stress approaches infinity and the overall behavior of stress along the beam.",
+        "markscheme": "- Set denominator equal to zero: $x^2 - 4 = 0$ <marks>M1</marks>\n\n- State vertical asymptotes: $x = \\pm 2$ <marks>A1</marks>\n\n- State horizontal asymptote: $y = 0$ (since degree of denominator $>$ degree of numerator) <marks>A1</marks>\n\n3 marks total\n\n<note>Both vertical asymptotes and horizontal asymptote must be clearly stated for full marks.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073552,
+        "content": "Describe the behavior of the stress $f(x)$ as $x \\to \\infty$ and $x \\to -\\infty$, and interpret its significance.",
+        "markscheme": "- State limit behavior: As $x \\to \\pm\\infty$, $f(x) \\to 0$ <marks>A1</marks>\n\n- Interpret significance: Stress decreases and stabilizes far from critical points (regions far from $x = \\pm 2$) <marks>R1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073553,
+        "content": "Sketch the graph of $f(x)$, marking key points and asymptotes, to illustrate the beam's stress distribution.",
+        "markscheme": "- Sketch vertical asymptotes at $x = \\pm 2$ <marks>A1</marks>\n\n- Sketch horizontal asymptote at $y = 0$ <marks>A1</marks>\n\n- Show correct curve behavior passing through intercepts $(-1/3, 0)$ and $(0, -0.25)$ <marks>A1</marks>\n\n3 marks total\n\n<note>Graph should clearly show the curve approaching but never touching the vertical asymptotes, the curve approaching $y = 0$ as $x \\to \\pm\\infty$, and a smooth continuous curve between asymptotes.</note>\n\n<examTip>Use dashed or dotted lines to indicate asymptotes and solid lines for the actual curve.</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459157,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "704654d0-ea13-4680-a2d7-a169816e3d76",
+    "specification": "Given the function $f(x)=x^2+3x$:",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073649,
+        "content": "Find the derivative of $f(x)$ from first principles.",
+        "markscheme": "- **State** the definition of the derivative from first principles:\n$$\nf^{\\prime}(x)=\\lim _{h \\rightarrow 0} \\frac{f(x+h)-f(x)}{h}\n$$\n<marks>M1</marks>\n\n- **Substitute** $f(x)=x^2+3x$ into the expression:\n$$\nf(x+h)=(x+h)^2+3(x+h)=x^2+2xh+h^2+3x+3h\n$$\n<marks>A1</marks>\n\n- **Simplify** the numerator $f(x+h)-f(x)$:\n$$\n\\begin{aligned}\nf(x+h)-f(x) &= \\left(x^2+2xh+h^2+3x+3h\\right)-\\left(x^2+3x\\right) \\\\\n&= 2xh+h^2+3h\n\\end{aligned}\n$$\n<marks>A1</marks>\n\n- **Divide** by $h$:\n$$\n\\frac{f(x+h)-f(x)}{h}=\\frac{h(2x+h+3)}{h}=2x+h+3\n$$\n<marks>A1</marks>\n\n- **Calculate** the limit as $h \\rightarrow 0$:\n$$\nf^{\\prime}(x)=\\lim _{h \\rightarrow 0}(2x+h+3)=2x+3\n$$\n<marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073650,
+        "content": "Determine the intervals where $f(x)$ is increasing or decreasing.",
+        "markscheme": "- **Find** the critical points by setting $f^{\\prime}(x)=0$:\n$$\n2x+3=0 \\implies x=-\\frac{3}{2}\n$$\n<marks>A1</marks>\n\n- **Determine** the sign of $f^{\\prime}(x)$ in each interval by testing values:\n  Test values in the intervals $\\left(-\\infty,-\\frac{3}{2}\\right)$ and $\\left(-\\frac{3}{2}, \\infty\\right)$.\n\n  For $x=-2$: $f^{\\prime}(-2)=2(-2)+3=-1$ (negative)\n\n  For $x=0$: $f^{\\prime}(0)=2(0)+3=3$ (positive)\n<marks>M1</marks>\n\n- **Conclude** the intervals where the function is increasing or decreasing:\n  The function is decreasing on $\\left(-\\infty,-\\frac{3}{2}\\right)$ because $f^{\\prime}(x)<0$.\n  The function is increasing on $\\left(-\\frac{3}{2}, \\infty\\right)$ because $f^{\\prime}(x)>0$.\n<marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459219,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "793b27d3-70a8-46ac-b168-cdda09a632c9",
+    "specification": "This question assesses understanding of the introduction to differential calculus, specifically involving the concept of the derivative and its application.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073824,
+        "content": "Given the function $$f(x) = 3x^3 - 5x^2 + 2x - 4$$, find the derivative $$f'(x)$$.",
+        "markscheme": "- Attempt to differentiate each term using the power rule: $3x^3 \\to 9x^2$, $-5x^2 \\to -10x$, $2x \\to 2$, $-4 \\to 0$ <marks>M1</marks>\n\n- Combine terms to get the final derivative: $f'(x) = 9x^2 - 10x + 2$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to apply the power rule correctly for each term, including the constant term</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073825,
+        "content": "Determine the equation of the tangent line to the curve $$y = f(x)$$ at the point where $$x = 1$$.",
+        "markscheme": "- Calculate the value of the function at $x = 1$: <marks>A1</marks>\n  $f(1) = 3(1)^3 - 5(1)^2 + 2(1) - 4 = -4$\n\n- Calculate the value of the derivative at $x = 1$: <marks>A1</marks>\n  $f'(1) = 9(1)^2 - 10(1) + 2 = 1$\n\n- Substitute the point $(1, -4)$ and slope $m=1$ into the point-slope form $y - y_1 = m(x - x_1)$:\n  $y - (-4) = 1(x - 1)$\n\n- Simplify to find the equation of the tangent line: $y = x - 5$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073826,
+        "content": "Find the second derivative $$f''(x)$$ of the function $$f(x) = 3x^3 - 5x^2 + 2x - 4$$.",
+        "markscheme": "- State the first derivative: $f'(x) = 9x^2 - 10x + 2$ <marks>A1</marks>\n\n- Differentiate again to find the second derivative: $f''(x) = 18x - 10$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to differentiate twice for the second derivative</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073827,
+        "content": "Determine the concavity of the function $$f(x) = 3x^3 - 5x^2 + 2x - 4$$ at the point where $$x = 1$$.",
+        "markscheme": "- Evaluate the second derivative at $x = 1$:\n  $f''(1) = 18(1) - 10 = 8$\n\n- Conclude that since $f''(1) > 0$, the function is concave up at $x = 1$ <marks>A1</marks>\n\n1 mark total\n\n<examTip>Remember that the sign of the second derivative determines the concavity: positive means concave up, negative means concave down</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073828,
+        "content": "Find the critical points of the function $$f(x) = 3x^3 - 5x^2 + 2x - 4$$.",
+        "markscheme": "- Identify that critical points occur where the first derivative is zero ($f'(x) = 0$): <marks>M1</marks>\n  $9x^2 - 10x + 2 = 0$\n\n- Solve for $x$ using the quadratic formula:\n  $$\n  \\begin{aligned}\n  x &= \\frac{-(-10) \\pm \\sqrt{(-10)^2 - 4(9)(2)}}{2(9)} \\\\\n  x &= \\frac{10 \\pm \\sqrt{100 - 72}}{18} \\\\\n  x &= \\frac{10 \\pm \\sqrt{28}}{18} \\\\\n  x &= \\frac{10 \\pm 2\\sqrt{7}}{18}\n  \\end{aligned}\n  $$\n\n- State the critical points: $x = \\frac{5 + \\sqrt{7}}{9}$ and $x = \\frac{5 - \\sqrt{7}}{9}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459301,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7e1083e7-038b-4277-83f6-6b00e8760661",
+    "specification": "The diagram shows the graph of the function $f(x) = x^3 - 3x^2 - 9x + 27$ and its tangent at point $P(3, 0)$.\n\n![Graph of f(x)](https://pub-images.revisiondojo.com/plots/926b6034-6a4a-4231-a289-535806c31a58.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073583,
+        "content": "Find the derivative of the function $f(x) = x^3 - 3x^2 - 9x + 27$.",
+        "markscheme": "- Find the derivative using the power rule: $f'(x) = 3x^2 - 6x - 9$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073584,
+        "content": "Determine the slope of the tangent to the graph of $f(x)$ at point $P(3, 0)$.",
+        "markscheme": "- Substitute $x = 3$ into the derivative $f'(x)$: $f'(3) = 3(3)^2 - 6(3) - 9$\n- Calculate the slope: $27 - 18 - 9 = 0$ <marks>A1</marks>\n\n1 mark total\n\n<note>Full mark awarded for correct final answer</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073585,
+        "content": "Find the equation of the tangent line to the graph of $f(x)$ at point $P(3, 0)$.",
+        "markscheme": "- Use the point-slope form with $P(3, 0)$ and $m=0$: $y - 0 = 0(x - 3)$\n- State the equation: $y = 0$ <marks>A1</marks>\n\n1 mark total\n\n<note>Full mark awarded for correct final equation, even without showing working</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073586,
+        "content": "Find the coordinates of the points where the tangent to the graph of $f(x)$ is parallel to the tangent at point $P(3, 0)$.",
+        "markscheme": "- Set derivative equal to the slope at $P$ (0): $3x^2 - 6x - 9 = 0$ <marks>M1</marks>\n- Solve the quadratic equation: $3(x - 3)(x + 1) = 0 \\Rightarrow x = 3$ or $x = -1$\n- Calculate the y-coordinates: $f(3) = 0$, $f(-1) = 32$\n- State the coordinates: $(3, 0)$ and $(-1, 32)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073587,
+        "content": "Verify that the tangent line at point $(-1, 32)$ is indeed horizontal.",
+        "markscheme": "- Substitute $x = -1$ into the derivative: $f'(-1) = 3(-1)^2 - 6(-1) - 9$\n- Verify the result is zero: $3 + 6 - 9 = 0$ <marks>A1</marks>\n\n1 mark total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459176,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "bdc35480-89f9-4c12-97ec-e9f0779bbb59",
+    "specification": "The function $f(x) = x^3 - 2x + 1$ is given.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070323,
+        "content": "Calculate $f'(2)$.",
+        "markscheme": "- Find derivative: $f'(x) = 3x^2 - 2$ <marks>A1</marks>\n\n- Substitute and calculate: $f'(2) = 3(2)^2 - 2 = 10$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070324,
+        "content": "Interpret the meaning of the derivative value found in the previous part.",
+        "markscheme": "- Interpret rate of change: The derivative $f'(2) = 10$ represents the gradient/rate of change of the function at $x = 2$ <marks>A1</marks>\n\n- Interpret tangent slope: The slope of the tangent to the curve at $x = 2$ is 10 <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070325,
+        "content": "Describe what this derivative value tells us about the behavior of the function at $x=2$.",
+        "markscheme": "- State behavior: Function is increasing at $x = 2$ since derivative is positive <marks>A1</marks>\n\n- Describe trend: Steep upward trend indicated by positive gradient of 10 <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457612,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "c0f16312-883a-49af-b08a-b82e1531e11d",
+    "specification": "The function $f(x)=\\frac{\\ln(x + 2) - \\ln(2)}{x}$ models a certain rate of growth.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073589,
+        "content": "Estimate the value of $\\lim_{x \\to 0} f(x)$ using a table of values.",
+        "markscheme": "- Create a table of values for $\\frac{\\ln(x + 2) - \\ln(2)}{x}$ with $x$ values approaching 0 <marks>M1</marks>\n\n- Values should include both positive and negative numbers close to 0, e.g.:\n  $x = -0.1, -0.01, -0.001, 0.001, 0.01, 0.1$ <marks>A1</marks>\n\n- Correct calculation of function values showing convergence to 0.5 <marks>A1</marks>\n\n- State that $\\lim_{x \\to 0} \\frac{\\ln(x + 2) - \\ln(2)}{x} \\approx 0.5$ <marks>A1</marks>\n\n4 marks total\n\n<examTip>When creating a table of values, use small numbers on both sides of zero to confirm the limit from both directions</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073590,
+        "content": "Explain how this limit relates to the concept of derivative at a point.",
+        "markscheme": "- State that the limit represents the derivative of $g(x) = \\ln(x+2)$ at $x=0$ <marks>A1</marks>\n\n- State the definition of the derivative: $\\lim_{h \\to 0} \\frac{g(x+h) - g(x)}{h}$ <marks>M1</marks>\n\n- Substitute $x=0$ to show equivalence: $\\lim_{h \\to 0} \\frac{\\ln(h+2) - \\ln(2)}{h}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459178,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c7d100d3-93fa-4168-829c-b36ee7243e0e",
+    "specification": "Given the function $g(x) = 3x^2 + 5x - 7$, estimate the gradient of the curve at $x = 1$ using the difference quotient:\n\n$$\\frac{g(1.01) - g(1)}{0.01}$$",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 479137,
+        "content": "Calculate the difference quotient.",
+        "markscheme": "- Let $g(x) = 3x^2 + 5x - 7$ <marks>A1</marks>\n\n- Substitute values into difference quotient formula:\n$\\frac{g(1.01) - g(1)}{0.01} = \\frac{(3(1.01)^2 + 5(1.01) - 7) - (3(1)^2 + 5(1) - 7)}{0.01}$ <marks>A1</marks>\n\n- Simplify:\n$\\frac{(3.0603 + 5.05 - 7) - (3 + 5 - 7)}{0.01} = \\frac{1.1103 - 1}{0.01} = 11.03$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 479138,
+        "content": "Compare your estimate with the exact derivative value $g'(x)$ at $x = 1$.",
+        "markscheme": "- Using the derivative formula $g'(x) = 6x + 5$ <marks>M1</marks>\n\n- Substituting $x = 1$ into $g'(x)$ <marks>M1</marks>\n\n- $g'(1) = 6(1) + 5$ <marks>M1</marks>\n\n- $g'(1) = 11$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 802503,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "d038386f-47ab-4a28-a753-934599e102fa",
+    "specification": "Differentiate from first principles the function $g(y) = 3y^3 - y$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076021,
+        "content": "Differentiate from first principles the function $g(y) = 3y^3 - y$.",
+        "markscheme": "**METHOD 1**\n\n- **Substitute** into the difference quotient formula:\n  \\[ \\dfrac{g(y + h) - g(y)}{h} = \\dfrac{(3(y + h)^3 - (y + h)) - (3y^3 - y)}{h} \\] <marks>M1</marks>\n\n- **Expand** the numerator:\n  \\[ = \\dfrac{3(y^3 + 3y^2h + 3yh^2 + h^3) - y - h - 3y^3 + y}{h} \\] <marks>A1</marks>\n\n- **Simplify** the numerator:\n  \\[ = \\dfrac{9y^2h + 9yh^2 + 3h^3 - h}{h} \\] <marks>A1</marks>\n\n- **Cancel** the factor $h$:\n  \\[ = 9y^2 + 9yh + 3h^2 - 1 \\] <marks>M1</marks>\n\n- **Evaluate** the limit as $h \\\to 0$:\n  \\[ \\lim_{h \\\to 0} (9y^2 + 9yh + 3h^2 - 1) = 9y^2 - 1 \\] <marks>A1</marks>\n\n<note>Final <marks>A1</marks> dependent on all previous marks.</note>\n\n**METHOD 2**\n\n- **Substitute** into the difference quotient formula:\n  \\[ \\dfrac{g(y + h) - g(y)}{h} = \\dfrac{(3(y + h)^3 - (y + h)) - (3y^3 - y)}{h} \\] <marks>M1</marks>\n\n- **Factorize** the numerator using difference of cubes:\n  \\[ = \\dfrac{3h((y + h)^2 + y(y + h) + y^2) - h}{h} \\] <marks>A1</marks>\n\n- **Cancel** the factor $h$:\n  \\[ = 3((y + h)^2 + y(y + h) + y^2) - 1 \\] <marks>M1</marks>\n\n- **Evaluate** the limit as $h \\\to 0$:\n  \\[ \\lim_{h \\\to 0} (3((y + h)^2 + y(y + h) + y^2) - 1) \\] <marks>A1</marks>\n  \\[ = 9y^2 - 1 \\] <marks>A1</marks>\n\n5 marks total\n\n<note>Final <marks>A1</marks> dependent on all previous marks.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460961,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

@@ -1,0 +1,399 @@
+[
+  {
+    "id": "027f3c68-65dc-4992-89a6-e70584a2dba3",
+    "specification": "A number of devices in and around the home can be operated by control systems.\n\nA home owner wishes to install automatic lights to illuminate a water fountain in her garden. These lights will automatically turn on at sunset and turn off at sunrise.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998957,
+        "content": "Explain the concept of feedback, with respect to computer control systems in general.",
+        "markscheme": "### Explain the concept of feedback, with respect to computer control systems in general.\n\n- The output value is (continuously) compared to the desired value <marks>1 mark</marks>\n- To produce an error value/difference between observed and measured <marks>1 mark</marks>\n- The controller uses the error value/difference between observed and measured <marks>1 mark</marks>\n- To determine the new input to the system",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998958,
+        "content": "The home owner has also installed a control system that waters the flowerbeds in the garden. This system aims to maintain the water content of the flowerbeds between a minimum and a maximum value. However, the system is only activated when the light intensity is below a certain level.\n\nOutline the algorithm involved in controlling the watering system described above.",
+        "markscheme": "### Algorithm\n\n1. Check the light intensity <marks>1 mark</marks>\n2. If the light intensity is below a certain level: <marks>1 mark</marks>\n   - Check the water content of the flowerbeds\n   - If the water content is below the minimum value: <marks>1 mark</marks>\n     - Turn on the water supply\n     - While the water content is below the maximum value: <marks>1 mark</marks>\n       - Continue watering the flowerbeds\n     - Turn off the water supply when the water content reaches the maximum value <marks>1 mark</marks>\n3. If the light intensity is above the certain level, turn off the system <marks>1 mark</marks>\n\n<note>Candidates are not requested to construct an algorithm in pseudocode.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998959,
+        "content": "Describe **two** hardware components that would be an essential part of this control system.",
+        "markscheme": "### Hardware Component 1\nSensor <marks>1 mark</marks>\nTo detect the presence/absence of light <marks>1 mark</marks>\n\n### Hardware Component 2\nMicroprocessor <marks>1 mark</marks>\nTo carry out any processing <marks>1 mark</marks>\n\nAlternative:\nOutput transducer / Actuator / Activator <marks>1 mark</marks>\nTo turn the water on or off <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323837,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "14b3caee-845c-4c5c-8fa7-7859d18338df",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 28392,
+        "content": "Outline **one** feature of autonomous agents.",
+        "markscheme": "Award <marks> 2 marks max </marks> :\n\nReactive behavior;  \nautonomous agent senses the environment and reacts;\n\nAutonomy;  \nautonomous agent activates alone for a task / is not invoked for a task / selects the task itself / operates without human supervision;\n\nPersistence;  \nautonomous agent is a programmed device and the software describing an agent runs continuously;\n\nSociality;  \nautonomous agent can interact with other agents through communication / it can work in coordination and cooperation with other agents;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107767,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.1.HL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5b3ecde3-ef56-43c2-943b-a4cb67bce13a",
+    "specification": "A mobile phone has been developed with its own dedicated operating system and is to be used as part of a smart home system in Singapore. The smart home system includes:\n\n- a centralized air conditioning system\n- a burglar alarm \n- a surveillance system",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856222,
+        "content": "Identify **two** functions of an operating system.",
+        "markscheme": "### Method #1\n\n- Managing memory <marks>1 mark</marks>\n- Managing peripherals <marks>1 mark</marks>\n\n### Method #2\n\n- Processor management <marks>1 mark</marks>\n- Scheduling <marks>1 mark</marks>\n\n<note>Note to examiners: allow any valid feature of an operating system</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856223,
+        "content": "Explain how sensors and microprocessors are used to ensure that the air conditioning system is able to maintain a constant temperature in the smart house.",
+        "markscheme": "### Explain how sensors and microprocessors are used to ensure that the air conditioning system is able to maintain a constant temperature in the smart house.\n\nA desired temperature is input/pre-set by the user; <marks>1 mark</marks>  \nSensors detect temperature; <marks>1 mark</marks>  \nAnd regularly/continuously send (temperature) readings to the microprocessor; <marks>1 mark</marks>  \nThe microprocessor compares the actual readings with the pre-set (by the user) / input temperature; <marks>1 mark</marks>  \nIf the temperature is too hot/too cold the microprocessor sends signal to actuator; <marks>1 mark</marks>  \nTo adjust temperature (no need for complex details regarding actions of a heating/cooling system);\n\n<note>Award \\[1\\] for evidence of the use of analogue-to-digital converter (sensors) and/or digital-to-analogue convertor(actuators).</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856224,
+        "content": "Explain **one** benefit of using a dedicated operating system on the mobile phone instead of a generic operating system.",
+        "markscheme": "### Benefit of using a dedicated operating system\n\n$${latex}\n\\begin{align*}\n&\\text{A dedicated operating system for a mobile phone will take up less storage space than a full-sized operating system;} \\\\\n&\\text{This will allow the device to function more quickly;} \\\\\n&\\text{Because it doesn't contain features that aren't needed;} \\\\\n\\\\\n\\text{OR}\\\\\n\\\\\n&\\text{A dedicated operating system for a mobile phone can be customized;} \\\\\n&\\text{Benefits the end users;} \\\\\n&\\text{As they deal with a familiar interface;} \\\\\n\\\\\n\\text{OR}\\\\\n\\\\\n&\\text{The dedicated OS is designed specifically for the mobile phone (hardware equipment);} \\\\\n&\\text{This avoids compatibility issues;} \\\\\n&\\text{While a generic operating system is designed for multiple types of hardware (which can lead to compatibility / various issues);}\n\\end{align*}\n$$\n<marks>3 marks</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856225,
+        "content": "The developers of the smart home system are considering developing a smart home system that uses a distributed control system to manage the temperature.\n\nContrast the use of a distributed air conditioning system with a centralized air conditioning system for maintaining a constant temperature in the smart home.",
+        "markscheme": "### Contrast between Distributed and Centralized Air Conditioning Systems\n\n- Centralized system allows control at a central point, which is then transmitted to the various rooms, while a distributed system allows individual control of settings at each unit/room, so it is more flexible. <marks>1 mark</marks>\n\n- Easier to control settings centrally, while a distributed system is more complicated to control remotely due to limited/no connectivity of the control system. <marks>1 mark</marks>\n\n- A centralized system is more difficult to install due to the connectivity required between the various components, while a distributed system is easier to install due to fewer connection issues. <marks>1 mark</marks>\n\n- If a computer system/connection fails in the centralized system, the whole system is not able to function correctly, while the distributed system as a whole would still function correctly. <marks>1 mark</marks>\n\n- Centralized system is cheaper/has lower operational cost, while a distributed system is expensive as it requires additional hardware/software. <marks>1 mark</marks>\n\n- Centralized systems are difficult to expand, while distributed systems are easily expandable because self-sufficient systems can be added or removed at any point without affecting the overall system. <marks>1 mark</marks>57:T560,_Award **\\[1\\]** for the meaning of centrally controlled system;_  \n_**\\[1\\]** for the meaning of a distributed system, and;_  \n_**\\[up to 2 max\\]** for an expansion/comparison addressing both kind of systems**\\[up to 4 max\\]**;_\n\n_**Example answer**_  \nA centrally controlled system involves a central computer which controls all labs/doors;  \nA distributed system can have only a dedicated microprocessor with memory to control one of the labs/doors;\n\nA centrally controlled system is more versatile;  \nCould be used in solving other business tasks (accept specific examples);  \nCan unlock all doors easily during an emergency;  \nAccess rights can be updated easily;  \nData is stored centrally and therefore easier to update;  \nA failure in a central system would affect all doors;\n\nA distributed system can be programmed with ad hoc OS depending on the technologies used;  \nIt may be practical choice when dealing with legacy systems/ specific devices/ old infrastructure/while updating the facilities;  \nIt contributes a higher sense of partition of the physical space (territory) to groups / individuals;  \nData are stored locally, so there is local consistency (and smaller size mean easier to manage);  \nChanges to data may be done locally, and if some data are common in two or more different systems, global inconsistencies across different systems may be introduced;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107270,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.1.HL.TZ0.16"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "70f80546-731b-4b95-bce8-2523b17e5dd3",
+    "specification": "A rail transport company uses a global positioning system (GPS) to determine a train's position.\n\nThe GPS data is used to provide real-time arrival data on video displays in train stations.\n\nThe GPS data is made publicly available so that software developers can use it to build apps.\n\nThe mobile application *ATrainAway* uses the real-time train GPS data as well as the GPS data from the user's smartphone.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856197,
+        "content": "State **one** data item concerning the arrival of a train that may be provided on the video display.",
+        "markscheme": "Award <marks> 1 mark max </marks> :\n- Train number/route/direction\n- Status (on time/delayed/cancelled)\n- Time train/next> train are due\n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856198,
+        "content": "Explain how GPS works.",
+        "markscheme": "\n\n- The GPS receiver in a train takes the information from the satellite/ picks up the signals from (at least) 3 satellites <marks>1 mark</marks>\n- The signals transmitted are: time of transmission, coordinates of the satellite <marks>1 mark</marks>\n- The difference between the (atomic) time of transmission and (atomic) time of receiving the signal is used to calculate the distance <marks>1 mark</marks>\n- The method of trilateration is used to determine position from the distance to satellites/ is used to determine the train's exact position/ is used to calculate position of the train through equation resolution on a sphere <marks>1 mark</marks>\n\n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856199,
+        "content": "Outline **two** pieces of information that the _ATrainAway_ application could provide to the user.",
+        "markscheme": "Award <marks> 2 mark </marks> for each of the following, <marks> 4 marks max </marks> :\n\n- Real-time information (train number/ route / direction and status (on time / delayed / cancelled)) relating to the arrival / departure of a particular train\n\n- The time next train is due (the next 2/3 times a train will arrive at the station)\nhelps passenger to spend less time waiting on trains\n\n- Should save user's (passenger) most frequented stops and routes\nfor quick access to get the next rail trip\n\n- Alerts (set)\nto let you know when a train is nearing the station\n\n- Trip planning (conducted)\nthrough Google trip planner within the app\n\n- Information on the nearest station, distance to station/ next train arrival/ next train departure\nto help passenger to spend less time travelling/ save time\n\n<note>Mark as 2 marks + 2 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856200,
+        "content": "Outline how sensors can be used in combination with GPS to provide more accurate arrival data.",
+        "markscheme": "\nMotion sensors/vibration sensors (can be placed on track rail); <marks>1 mark</marks>\n<note>Accept any sensors which detect trains that pass them!</note>\n\n(Sensing devices are placed) at a distance from each side of a train station/junction OR at some fixed points where obstacles (like tunnels) prevent GPS from working properly; <marks>1 mark</marks>\n\nData from each sensor can be logged continuously and used in calculations/determinations (of expected arrival times/ delays / rerouting during disruption, etc.); <marks>1 mark</marks>\n\n",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856201,
+        "content": "Discuss the advantages **and** disadvantages of using GPS in transportation systems.",
+        "markscheme": "### Advantages\n\n- Safer transit <marks>1 mark</marks>\n  - Trains are tracked and in case of emergency the location can be reached at the earliest and emergency services provided\n- More favorable view of transit/helps passenger to get punctuality status of the train/ <marks>1 mark</marks>\n  - GPS can provide worldwide three-dimensional positions (24 hours a day) (in any type of weather)\n\n### Disadvantages  \n\n- Sometimes it is too difficult to ensure reliable positioning <marks>1 mark</marks>\n  - Objects, such as buildings, overpasses, and other obstructions (that shield the antenna from a satellite) can potentially weaken a satellite's signal\n- Privacy issues <marks>1 mark</marks>\n  - Knowing the absolute position of anything, anytime, anywhere",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179841,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21N.1.HL.TZ0.11"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "90aa82b1-4eb2-4b9f-8798-696f7c68dd31",
+    "specification": "A biotechnology company owns a resource centre which collects and classifies organisms for use in research.\n\nOnly authorized employees are allowed access to some laboratories in the resource centre.\n\nThese laboratories are protected by locked doors. Each door is controlled by a separate microprocessor. A digital camera is used to scan the iris of an employee who wishes to enter the lab. If the employee is authorized the doors are unlocked.\n\nThe company is planning to use a centralized computer system to secure the resource centre's building.\n\nThe operating system has an important role in this system.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856238,
+        "content": "Identify **two** functions of the operating system.",
+        "markscheme": "### Function 1\nMemory management <marks>1 mark</marks>\n\n### Function 2\nResource allocation / Resource and Hardware management (printer, disk drives, etc.) <marks>1 mark</marks>\n\nAlternative functions:\n- Booting / bootstrapping\n- Loading and executing / providing service for applications software\n- Disk/File system management\n- Data security\n- Provides a user interface to other levels of the machine",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856239,
+        "content": "Compare a centrally controlled system with the system described above.",
+        "markscheme": "$57",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856240,
+        "content": "Outline the function of an output transducer.",
+        "markscheme": "### Outline the function of an output transducer\n\n- Output transducer is a device (an actuator) which converts:\n  - An electrical signal into physical quantity (a physical action)\n- Output transducer is a device which converts energy from one physical form to another\n  - e.g. electrical energy (signal) into electro-mechanical or kinetic energy / to produce action (lock/unlock door)\n\n<marks>2</marks>\n\n<note>Award one mark only for an answer that just says that the output transducer can be used to lock/unlock doors</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856241,
+        "content": "Identify **two** benefits of using a digital camera as an input device in this control system.",
+        "markscheme": "### Identify two benefits of using a digital camera as an input device in this control system\n\n- Digital cameras are relatively cheap <marks>1 mark</marks>\n- Robust <marks>1 mark</marks>\n- No need for AD conversion <marks>1 mark</marks>\n- Generally very high quality pictures (useful to prevent malpractice) <marks>1 mark</marks>\n- Generally quick <marks>1 mark</marks>\n\n<examTip>Maximum 2 marks</examTip>\n\n<note>Example answer 1:\nNo need for conversion because image is in digital format;\nThousands/millions of photos of eyes could be taken before needing replacement;\n\nExample answer 2:\nIt is directly connected to a microprocessor for image comparison;\nIt could be fitted (purchased), with a macro lens so that a close up scan of the Iris is possible;</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856242,
+        "content": "Outline the use of a microprocessor in this control system.",
+        "markscheme": "### Method #1\n\nThe microprocessor is used to:\n\n- Compare the inputted image/pattern with the images stored in memory <marks>1 mark</marks>\n- If a match is found, it sends a signal to unlock doors <marks>1 mark</marks>\n- <commonMistake>If match is not found, it sends error message/the doors remain locked</commonMistake>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856243,
+        "content": "Polling and interrupt are two operating system management techniques.\n\nSuggest with reasons which of these two techniques is the most appropriate for this centrally controlled system.",
+        "markscheme": "### Method #1\n\nInterrupt is the most appropriate technique for this centrally controlled system. <marks>1 mark</marks>\n\nA signal sent from an input device to a computer causes the processor, and the main program that operates the computer (the operating system), to stop and figure out what to do next. <marks>1 mark</marks>\n\nInterrupt is better in this situation because it does not waste the central computer's time (other tasks could be performed). It must give a quick response, especially in emergency situations. <marks>1 mark</marks>\n\n<note>Award [1 max] for an answer of \"polling\", but only if reasonably justified.</note>\n\n<commonMistake>Polling – the continuous checking of all input devices by the processor to see what state they are in/to see whether they are still connected/want to communicate. So a faulty device that is polled will not reply.</commonMistake>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1117209,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.1.HL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "bd7026c3-2cec-463b-ab93-11851478f5ab",
+    "specification": "A washing machine manufacturer has created its website to be viewed on standard desktop computers as well as mobile devices. The mobile browsing experience differs from desktop browsing.\n\nDifferent devices such as desktop computers and mobile devices have different operating systems.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856226,
+        "content": "Define the term _screen resolution_.",
+        "markscheme": "### Definition\n\nScreen resolution is the number of pixels a screen can display (horizontally and vertically). For example, the screen can show 1024 pixels horizontally and 768 vertically. <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856227,
+        "content": "Explain the role of the operating system (OS) in terms of managing the hardware resources.",
+        "markscheme": "### Role of Operating System in Managing Hardware Resources\n\n- The operating system (OS) controls all the activities of the computer system and acts as an interface between the user and hardware. <marks>1 mark</marks>\n\nThe role of the OS in managing hardware resources includes:\n\n- Keeping track of which resources are being used by different programs or users. <marks>1 mark</marks>\n- Granting resource requests from programs or users. <marks>1 mark</marks>\n- Mediating conflicting requests for resources from different programs or users. <marks>1 mark</marks>\n\n<note>Maximum 4 marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856228,
+        "content": "Describe **two** issues resulting from the website being viewed on various devices, such as desktops and smartphones.",
+        "markscheme": "### Issues resulting from viewing websites on various devices\n\n- Screen sizes vary greatly (e.g., 3–6 inches diagonal for phones, 9–12 inches for tablets, 13–17 inches for notebooks, and 20–30 inches for desktops) <marks>1 mark</marks>\n\n- Physically smaller screens with higher resolution will display more content and sharper images, but elements like icons and text will appear smaller <marks>1 mark</marks>\n\n- Typing on small on-screen keyboards can be difficult <marks>1 mark</marks>\n\n- Less precision when tapping small elements with fingers compared to using a mouse pointer <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856229,
+        "content": "A washing machine uses a control system.\n\nThe microprocessor controls the washing machine and its actions. To complete the wash and rinse process the user selects the program, loads the washing machine and pushes the start button.\n\nDescribe the interaction between the sensors, microprocessors and output transducers in this situation.",
+        "markscheme": "### Interaction between sensors, microprocessors and output transducers\n\n_Award **\\[2 max\\]** for evidence that_:\n\n- Sensors (input devices) detect/measure the water level\n- Sensors detect/measure the temperature (of the water)\n- Sensors detect/measure the dampness/moisture level of the clothes\n- Sensors also detect movement of the machine's drum and other associated actions\n\nSensors continuously take readings/measurements (in the context of above) and send these readings to the processor.\n\n_Award **\\[2 max\\]** for evidence that_:\n\n- Processor controls sensors, valves and actuators responsible for controlling the parts that clean clothes\n- Processor determines what actions the machine should take next\n- The washing machine has been programmed/ it goes through a process of running its internal programs\n\n$$\n\\begin{aligned}\n\\u0026\\\text{Processor compares readings with pre-set values (in the context of the various sensors)}\\\\\n\\u0026\\\text{If the readings fall outside of the specified range, the processor sends a message}\\\\\n\\u0026\\\text{to the output transducer to switch on/off ... (in the context of part of the washing machine)}\n\\end{aligned}\n$$\n\n_Award **\\[2 max\\]** for evidence that_:\n\n- Output transducers are used for turning on and off devices that control the rest of the machine\n- Such as the motors that spin the tub\n- Or the water pump\n\n### Example\n\n- Once the start button is pushed the washing machine begins to dump water into the drum, a sensor will detect that the water level has been reached\n- Based on the setting, the processor will allow the water to flow only to a predetermined level\n- It will send the signal to output transducers to shut off the water\n- And begin the agitation process\n- Once the timer tells that it is time, processor sends signal to output transducer to stop agitating\n- It then begins the spin process/ removing the dirty water from the machine at the end of the spin cycle, the washing machine's processor sends signal to turn on the water pump and sucking it out of the machine\n\n<marks>6 marks</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1108992,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.1.HL.TZ0.11"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

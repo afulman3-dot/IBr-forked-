@@ -1,0 +1,3127 @@
+[
+  {
+    "id": "06cec6d7-f49a-4cc4-9cc5-15af5ae9b242",
+    "specification": "Consider the function $f(x) = 3 \\sin(kx + \\frac{\\pi}{4}) - 1$",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1065868,
+        "content": "For the function $f(x)$ find the amplitude of the function.",
+        "markscheme": "- Amplitude is $|3|=3$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1065869,
+        "content": "Determine the value of $k$ such that $f(x)$ has a period of $12\\pi$",
+        "markscheme": "- Period of $f(x)$ is $\\frac{2\\pi}{|k|}=12\\pi$ <marks>M1</marks>\n\n- Hence $|k|=\\frac{1}{6}$ such that $k=\\frac{1}{6}$ or $k=-\\frac{1}{6}$ <marks>A1</marks> <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1065870,
+        "content": "Find the $x$-coordinates of the minima and maxima of the function $f(x)$ within a period of $12\\pi$ and $k>0$ under the domain $x\\in[0,2\\pi]$",
+        "markscheme": "- For maximum where $k=\\frac{1}{6}$ we have that $\\sin(\\frac{x}{6} + \\frac{\\pi}{4}) = 1$ <marks>M1</marks>\n\n- Hence $\\frac{x}{6} + \\frac{\\pi}{4} = \\frac{\\pi}{2} + 2n\\pi \\implies \\frac{x}{6} = \\frac{\\pi}{2}-\\frac{\\pi}{4} + 2n\\pi = \\frac{\\pi}{4}+2n\\pi$ <marks>A1</marks>\n\n- Hence $x=\\frac{3\\pi}{2}+12n\\pi \\implies \\frac{3\\pi}{2}$ under our domain restriction leads to a maximum <marks>A1</marks>\n\n- For minimum: $\\sin(\\frac{x}{6} + \\frac{\\pi}{4}) = -1 \\implies \\frac{x}{6} + \\frac{\\pi}{4} = \\frac{3\\pi}{2} + 2n\\pi$ <marks>M1</marks>\n\n- Hence $\\frac{x}{6}=\\frac{5\\pi}{4}+2n\\pi \\implies x=\\frac{30\\pi}{4}+12n\\pi$ <marks>A1</marks>\n\n- Hence no minimum value of $x$ under our domain restriction <marks>A1</marks>\n\n6 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455958,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "0e7b47b5-6a03-422e-ac39-d207337b3e03",
+    "specification": "The function  \n\\[\nf(x)=2\\sin(2x-\\tfrac{\\pi}{3})\n\\]\nis defined for \\(0\\le x\\le2\\pi\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1057405,
+        "content": "State the amplitude and period of \\(f\\).",
+        "markscheme": "- Amplitude = 2. <marks>A1</marks>  \n- Period =\\(\\dfrac{2\\pi}{2}=\\pi\\). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057406,
+        "content": "Determine the \\(x\\)-intercepts of \\(f\\) in the given interval, in exact form.",
+        "markscheme": "- \\(f(x)=0\\Rightarrow\\sin(2x-\\tfrac{\\pi}{3})=0.\\)<marks>M1</marks>  \n- \\(2x-\\tfrac{\\pi}{3}=n\\pi\\Rightarrow x=\\dfrac{n\\pi}{2}+\\dfrac{\\pi}{6},\\;n\\in\\mathbb{Z}.\\)<marks>M1</marks>  \n- For \\(0\\le x\\le2\\pi\\): \\(x=\\tfrac{\\pi}{6},\\tfrac{2\\pi}{3},\\tfrac{7\\pi}{6},\\tfrac{5\\pi}{3}.\\)<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057407,
+        "content": "Find the coordinates of the first maximum point of \\(f\\).",
+        "markscheme": "- Maximum when \\(\\sin(2x-\\tfrac{\\pi}{3})=1.\\)<marks>M1</marks>  \n- \\(2x-\\tfrac{\\pi}{3}=\\tfrac{\\pi}{2}\\Rightarrow x=\\tfrac{5\\pi}{12}.\\)  \n\\(f_{\\max}=2.\\) Hence \\((\\tfrac{5\\pi}{12},\\,2)\\). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057408,
+        "content": "Solve, for \\(0\\le x\\le2\\pi\\), the equation  \n\\[\n2\\sin(2x-\\tfrac{\\pi}{3})=1.\n\\]  \nGive exact solutions.",
+        "markscheme": "- \\(\\sin(2x-\\tfrac{\\pi}{3})=\\tfrac{1}{2}.\\)<marks>M1</marks>  \n- \\(2x-\\tfrac{\\pi}{3}=\\tfrac{\\pi}{6}\\) or \\(\\tfrac{5\\pi}{6}\\). <marks>M1</marks>  \n- \\(x=\\tfrac{\\pi}{4},\\,\\tfrac{7\\pi}{12}\\).  \nNext cycle (+ π) ⇒ \\(x=\\tfrac{5\\pi}{4},\\,\\tfrac{19\\pi}{12}.\\)<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057409,
+        "content": "Sketch one full period of \\(y=f(x)\\), clearly indicating amplitude, period, and intercepts.",
+        "markscheme": "- Correct sinusoidal shape, amplitude 2, period π. <marks>M1</marks>  \n- Starts at phase shift \\(\\tfrac{\\pi}{6}\\) with intercept 0, passes through maxima/minima at correct positions. <marks>A1</marks>  \n- All key points (intercepts, peaks, troughs) correctly labelled and scaled. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1447962,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "1d95d3e0-ba3f-40c8-83ca-1b0673d7dd92",
+    "specification": "Consider the equation\n\\[\n2\\cos(2x)=3\\sin x-1,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062502,
+        "content": "Show that the equation may be written as\n\\[\n4\\cos^2x+1-3\\sin x=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(2(2\\cos^2x-1)=3\\sin x-1\\Rightarrow4\\cos^2x-2=3\\sin x-1.\\) <marks>M1</marks>  \n- Rearrange: \\(4\\cos^2x+1-3\\sin x=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062503,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(4(1-\\sin^2x)+1-3\\sin x=0\\Rightarrow4-4\\sin^2x+1-3\\sin x=0.\\)  \n  So \\(4\\sin^2x+3\\sin x-5=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062504,
+        "content": "Solve \\(4\\sin^2x+3\\sin x-5=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Quadratic formula:  \n  \\(\\displaystyle \\sin x=\\frac{-3\\pm\\sqrt{9-4(4)(-5)}}{8}\n  =\\frac{-3\\pm\\sqrt{9+80}}{8}\n  =\\frac{-3\\pm\\sqrt{89}}{8}.\\) <marks>M1</marks>  \n- Both values lie in \\((-1,1)\\), so both are admissible. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062505,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- For \\(\\displaystyle\\sin x=\\frac{-3+\\sqrt{89}}{8}\\), solutions in \\([0,2\\pi)\\):  \n  \\(x=\\arcsin\\!\\Bigl(\\frac{-3+\\sqrt{89}}{8}\\Bigr),\\quad\n   x=\\pi-\\arcsin\\!\\Bigl(\\frac{-3+\\sqrt{89}}{8}\\Bigr).\\) <marks>M1</marks>  \n- For \\(\\displaystyle\\sin x=\\frac{-3-\\sqrt{89}}{8}\\), solutions:  \n  \\(x=\\arcsin\\!\\Bigl(\\frac{-3-\\sqrt{89}}{8}\\Bigr)\\) (a negative value, so its principal value lies in the 4th quadrant) and  \n  \\(x=\\pi-\\arcsin\\!\\Bigl(\\frac{-3-\\sqrt{89}}{8}\\Bigr)\\) (in the 3rd quadrant).  \n  Any correct quadrant-based expressions equivalent to these earn the marks. <marks>M1</marks>  \n- State all four solutions symbolically (no decimal rounding required). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062506,
+        "content": "Sketch the graphs of \\(y=2\\cos(2x)\\) and \\(y=3\\sin x-1\\) for \\(0\\le x\\le2\\pi\\), indicating approximate intersection points corresponding to your solutions from part 4.",
+        "markscheme": "- Sketch \\(y=2\\cos(2x)\\) with amplitude 2 and period \\(\\pi.\\) <marks>M1</marks>  \n- Sketch \\(y=3\\sin x-1\\) with amplitude 3 and vertical shift \\(-1\\). <marks>A1</marks>  \n- Place four intersection points in positions qualitatively consistent with the four analytical solutions. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454708,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "229c182d-3666-44be-92f1-3a6462e2a95f",
+    "specification": "Consider the equation  \n\\[\n2\\cos(2x)=\\sin(x)+1,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1057410,
+        "content": "Show that the equation may be written as  \n\\[\n4\\cos^2x-\\sin x-3=0.\n\\]",
+        "markscheme": "- Use double–angle identity:  \\(\\cos(2x)=2\\cos^2x-1.\\)  <marks>M1</marks>  \n- Substitute into \\(2\\cos(2x)=\\sin x+1\\Rightarrow4\\cos^2x-2=\\sin x+1.\\)  <marks>M1</marks>  \n- Rearrange to \\(4\\cos^2x-\\sin x-3=0.\\)  <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057411,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\)  <marks>M1</marks>  \n- Substitution gives \\(4(1-\\sin^2x)-\\sin x-3=0\\Rightarrow4\\sin^2x+\\sin x-1=0.\\)  <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057412,
+        "content": "Solve \\(4\\sin^2x+\\sin x-1=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- \\(\\sin x=\\dfrac{-1\\pm\\sqrt{1-4(4)(-1)}}{8}\n=\\dfrac{-1\\pm\\sqrt{17}}{8}.\\)  <marks>M1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057413,
+        "content": "Determine all exact values of \\(x\\) in the given interval that satisfy the original equation.",
+        "markscheme": "- Numerical check: \\(\\sin x=\\dfrac{-1+\\sqrt{17}}{8}\\approx0.390\\) valid;  \n\\(\\sin x=\\dfrac{-1-\\sqrt{17}}{8}\\approx-0.640\\) also valid. <marks>M1</marks>  \n- Case 1: \\(\\sin x=\\dfrac{-1+\\sqrt{17}}{8}\\Rightarrow \nx=\\arcsin\\!\\Bigl(\\tfrac{-1+\\sqrt{17}}{8}\\Bigr),\\ \\pi-\\arcsin\\!\\Bigl(\\tfrac{-1+\\sqrt{17}}{8}\\Bigr).\\) <marks>M1A1</marks>  \n- Case 2: \\(\\sin x=\\dfrac{-1-\\sqrt{17}}{8}\\Rightarrow \nx=\\pi+\\arcsin\\!\\Bigl(\\tfrac{-1-\\sqrt{17}}{8}\\Bigr),\\ 2\\pi-\\arcsin\\!\\Bigl(\\tfrac{-1-\\sqrt{17}}{8}\\Bigr).\\) <marks>M1A1</marks>  \n- Four exact solutions in symbolic form (no decimal approximations accepted).",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057414,
+        "content": "Sketch the graphs of \\(y=2\\cos(2x)\\) and \\(y=\\sin x+1\\) for \\(0\\le x\\le2\\pi\\) on the same axes,  \nindicating approximate points of intersection corresponding to your algebraic solutions.",
+        "markscheme": "- Correct shape and period for \\(y=2\\cos(2x)\\) (period = π, amplitude = 2). <marks>M1</marks>  \n- Correct shape and midline for \\(y=\\sin x+1\\). <marks>A1</marks>  \n- Intersections marked in appropriate quadrants consistent with part (d). <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1447963,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "29d4aaa5-d9d5-4366-a3a6-4b617fbdf7e3",
+    "specification": "Consider the equation\n\\[\n3\\sin(2x)=\\cos x+2,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062482,
+        "content": "Show that the equation may be written as\n\\[\n3\\sin x\\cos x-\\cos x-2=0.\n\\]",
+        "markscheme": "- Use \\(\\sin(2x)=2\\sin x\\cos x.\\) <marks>M1</marks>  \n- Substitute: \\(3(2\\sin x\\cos x)=\\cos x+2\\Rightarrow6\\sin x\\cos x=\\cos x+2.\\) <marks>M1</marks>  \n- Rearrange: \\(6\\sin x\\cos x-\\cos x-2=0\\), then divide through by 2 to obtain any equivalent simplified form such as \\(3\\sin x\\cos x-\\tfrac12\\cos x-1=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062483,
+        "content": "Factor the left-hand side to show that\n\\[\n\\cos x(6\\sin x-1)=2.\n\\]",
+        "markscheme": "- From \\(6\\sin x\\cos x=\\cos x+2\\), bring terms together: \\(6\\sin x\\cos x-\\cos x=2.\\) <marks>M1</marks>  \n- Factor: \\(\\cos x(6\\sin x-1)=2.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062484,
+        "content": "Explain why \\(|\\cos x|\\le1\\) implies \\(|6\\sin x-1|\\ge 2\\), and hence deduce a quadratic inequality for \\(\\sin x\\).",
+        "markscheme": "- From \\(\\cos x(6\\sin x-1)=2\\), divide by \\(\\cos x\\) (excluding \\(\\cos x=0\\), treated separately): \\(6\\sin x-1=\\dfrac{2}{\\cos x}.\\) <marks>M1</marks>  \n- Since \\(|\\cos x|\\le1\\), then \\(\\left|\\dfrac{2}{\\cos x}\\right|\\ge2\\) so \\(|6\\sin x-1|\\ge2.\\) <marks>M1</marks>  \n- Hence \\((6\\sin x-1)^2\\ge4\\Rightarrow36\\sin^2x-12\\sin x+1-4\\ge0\n\\Rightarrow36\\sin^2x-12\\sin x-3\\ge0.\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062485,
+        "content": "Find all exact values of \\(\\sin x\\) consistent with \\(\\cos x(6\\sin x-1)=2\\), and hence determine all exact values of \\(x\\) in \\([0,2\\pi)\\) that satisfy the original equation.",
+        "markscheme": "- Solve the simultaneous conditions \\(\\cos x\\ne0\\) and \\(\\cos x(6\\sin x-1)=2\\) together with \\(|\\sin x|\\le1\\). <marks>M1</marks>  \n- Use either the inequality from part 3 or direct algebra (e.g. square, substitute \\(\\cos^2x=1-\\sin^2x\\)) to obtain a quadratic equation in \\(\\sin x\\). <marks>M1</marks>  \n- Solve this quadratic and discard extraneous values; find the corresponding angles for \\(x\\) in \\([0,2\\pi)\\). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062486,
+        "content": "Sketch the graphs of \\(y=3\\sin(2x)\\) and \\(y=\\cos x+2\\) for \\(0\\le x\\le2\\pi\\), indicating points of intersection that correspond to your solutions from part 4.",
+        "markscheme": "- Sketch \\(y=3\\sin(2x)\\) correctly (period \\(\\pi\\), amplitude 3). <marks>M1</marks>  \n- Sketch \\(y=\\cos x+2\\) correctly (vertical shift of +2). <marks>A1</marks>  \n- Mark intersection points in the correct quadrants, consistent with the values of \\(x\\) found in part 4. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454704,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "037dcb9f-7905-4044-8292-9f51ff4cfd9a",
+    "specification": "Let $f(x) = 6 \\sin(\\pi x)$ and $g(x) = 6 e^{-x} - 3$, for $0 \\le x \\le 2$. The graph of $f$ is shown on the diagram below. There is a maximum value at $B(0.5, b)$.\n\n![](https://cdn.mathpix.com/cropped/2025_08_30_8bc3fed860c3a6b5e680g-11.jpg?height=1383&width=746&top_left_y=779&top_left_x=245)",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078947,
+        "content": "Find the value of $b$.",
+        "markscheme": "- **State** the maximum value of the function: $b = 6$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078948,
+        "content": "On the same diagram, sketch the graph of $g$.",
+        "markscheme": "- **Sketch** the graph of $g$ on the same axes <marks>A1</marks>\n- **Show** key features: $y$-intercept at $3$ and correct decreasing shape <marks>A1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_08_30_8bc3fed860c3a6b5e680g-12.jpg?height=1452&width=778&top_left_y=896&top_left_x=242)\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078949,
+        "content": "Solve $f(x) = g(x)$ for $0.5 \\le x \\le 1.5$.",
+        "markscheme": "- **Attempt** to find the intersection of $f(x)$ and $g(x)$ <marks>M1</marks>\n- **State** the correct value: $x = 1.05$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463125,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "28132d77-a6c8-4184-89fe-5608b7a621f5",
+    "specification": "Analyze the transformations applied to the basic cosine function.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066303,
+        "content": "Describe the transformations applied to the function $g(x) = -3 \\cos(2x + \\pi) - 4$.",
+        "markscheme": "Reflection across x-axis: $y = -\\cos(x)$ <marks>A1</marks>\n\nVertical stretch by factor of 3: $y = -3\\cos(x)$ <marks>A1</marks>\n\nHorizontal compression by factor of 2: $y = -3\\cos(2x)$ <marks>A1</marks>\n\nHorizontal shift $\\frac{\\pi}{2}$ units left: $y = -3\\cos(2x + \\pi)$ <marks>A1</marks>\n\nVertical shift 4 units down: $y = -3\\cos(2x + \\pi) - 4$ <marks>A1</marks>\n\n<note>Award marks for each correct transformation identified and written in the correct order</note>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066304,
+        "content": "Sketch the graph of $g(x) = -3 \\cos(2x + \\pi) - 4$ over the interval $0 \\leq x \\leq 2\\pi$.",
+        "markscheme": "![Image](https://pub-images.revisiondojo.com/plots/468e7bba-1bfe-47e7-affe-e9705e5b4a31.png)\n\nCorrect identification of amplitude $3$ and negative sign (reflection) <marks>A1</marks>\n\nPeriod $\\pi$ (frequency $2$) correctly shown <marks>A1</marks>\n\nPhase shift of $\\frac{\\pi}{2}$ left correctly applied <marks>A1</marks>\n\nVertical shift of $4$ units down correctly shown <marks>A1</marks>\n\nKey points labeled:\nMaximum points at $(0, -1)$, $(\\pi, -1)$ and $(2\\pi, -1)$\nMinimum points at $(\\frac{\\pi}{2}, -7)$ and $(\\frac{3\\pi}{2}, -7)$ <marks>A1</marks>\n\nSmooth continuous curve over $[0, 2\\pi]$ <marks>A1</marks>\n\n<note>Graph must show at least 2 complete cycles</note>\n\n<examTip>Remember to clearly mark the intercepts and turning points on your graph</examTip>\n\n6 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456127,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "28bde1be-731d-4d8a-b172-bba05bd4e245",
+    "specification": "Consider the function $f(x) = 5 \\cos\\left(\\frac{x}{k} - \\frac{\\pi}{3}\\right) + 2$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087175,
+        "content": "Given the function $f(x)$, for what values of $k$ is the period $8\\pi$?",
+        "markscheme": "- Identify $b = \\frac{1}{k}$ in $f(x)$ such that $\\frac{2\\pi}{|b|}=\\frac{2\\pi}{\\left|\\frac{1}{k}\\right|}=8\\pi$ <marks>M1</marks>\n- State that $\\left|\\frac{1}{k}\\right|=\\frac{1}{4} \\implies \\frac{1}{k}=\\pm\\frac{1}{4}$ <marks>A1</marks>\n- Determine $k=\\pm4$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087176,
+        "content": "Now consider $f(x)$ with a period of $8\\pi$. Graph the function for $k>0$ and $k<0$ under the domain $x\\in[0,4\\pi]$.",
+        "markscheme": "- Sketch both $5 \\cos\\left(\\frac{x}{4} - \\frac{\\pi}{3}\\right) + 2$ and $5 \\cos\\left(-\\frac{x}{4} - \\frac{\\pi}{3}\\right) + 2$\n- Correct shape of both graphs <marks>A1</marks>\n- Correct $x$-intercepts at $x\\approx3.74$ and $x\\approx12.12$ <marks>A1</marks>\n- Correct max ($k=4$) and min ($k=-4$) at $\\left(\\frac{4}{3}\\pi,7\\right)$ and $\\left(\\frac{8}{3}\\pi,-3\\right)$ respectively <marks>A1</marks>\n- Correct intersection points between the graphs at $(0,4.5)$ and $(4\\pi,-0.5)$ <marks>A1</marks>\n![Image](https://pub-images.revisiondojo.com/plots/caf40e08-6eea-489f-b548-13c9519b907d.png)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087177,
+        "content": "Hence, find the area of the region enclosed by the graphs.",
+        "markscheme": "- Set up the integral $\\int_0^{4\\pi}\\left(5 \\cos\\left(\\frac{x}{4} - \\frac{\\pi}{3}\\right) + 2 -\\left(5 \\cos\\left(-\\frac{x}{4} - \\frac{\\pi}{3}\\right) + 2\\right)\\right)\\,dx$ <marks>M1</marks>\n- Note: The subtraction order is because $5 \\cos\\left(\\frac{x}{4} - \\frac{\\pi}{3}\\right) + 2 > 5 \\cos\\left(-\\frac{x}{4} - \\frac{\\pi}{3}\\right) + 2$ between the intersection points.\n- Calculate the result using GDC: $40\\sqrt{3}$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469403,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2e825b6a-ebf7-4492-8994-55756dd60ce0",
+    "specification": "The graph of $y=\\cos x$ is transformed into the graph of $y=5-2 \\cos \\frac{\\pi x}{6}$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079031,
+        "content": "Find a sequence of simple geometric transformations that does this.",
+        "markscheme": "- Horizontal stretch parallel to the $x$-axis with scale factor $\\frac{6}{\\pi}$ <marks>A1</marks>\n\n- Reflection in the $x$-axis <marks>A1</marks>\n\n- Vertical stretch parallel to the $y$-axis with scale factor 2 <marks>A1</marks>\n\n- Translation by vector $\\begin{pmatrix} 0 \\\\ 5 \\end{pmatrix}$ <marks>A1</marks>\n\n4 marks total\n\n<note>Note: The translation must be stated after the vertical stretch and reflection.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463175,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3007d006-ad3d-427c-b067-17d7db664580",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079173,
+        "content": "Sketch the function $g(x) = \\sin(2x) - 3$ showing at least one complete period.",
+        "markscheme": "![Graph of g(x)](https://pub-images.revisiondojo.com/plots/251c8627-61e9-47f1-a372-fbb8a1a1c073.png)\n\n- Identify correct amplitude = 1 <marks>A1</marks>\n\n- Identify period = $\\pi$ (from coefficient of $x$) <marks>A1</marks>\n\n- Identify vertical shift down by 3 units <marks>A1</marks>\n\n- Sketch correct graph showing smooth continuous sine curve oscillating between $y = -4$ and $y = -2$ with at least one complete period <marks>A1</marks>\n\n4 marks total\n\n<note>Graph must show at least one complete period to earn full marks</note>\n\n<examTip>Start by plotting key points where $\\sin(2x) = 1$ and $\\sin(2x) = -1$ to determine max/min points</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "transformations",
+              "label": "Transformation Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the equation form",
+                  "content": "To sketch $g(x) = \\sin(2x) - 3$, we compare it to the standard transformation form:\n\n$$y = A\\sin(Bx) + D$$\n\nWhere:\n*   $D$ represents the **principal axis** (vertical shift)\n*   $A$ represents the **amplitude**\n*   $B$ determines the **period** ($T = \\frac{360^\\circ}{|B|}$ or $\\frac{2\\pi}{|B|}$)"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify the principal axis",
+                  "content": "The constant term at the end of the equation determines the vertical shift. Since we have $-3$, the graph is shifted **down by 3 units**.\n\nThe principal axis (the middle line of the wave) is:\n$$y = -3$$",
+                  "highlights": [
+                    {
+                      "text": "- 3",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Determine amplitude and range",
+                  "content": "The coefficient of the sine function is implicitly $1$ (since it is just $\\sin(2x)$). This means the **amplitude** is $1$.\n\nThe graph oscillates $1$ unit above and below the principal axis ($y = -3$).\n\n*   **Maximum value:** $-3 + 1 = -2$\n*   **Minimum value:** $-3 - 1 = -4$\n\nThe range is $[-4, -2]$.",
+                  "highlights": [
+                    {
+                      "text": "Identify correct amplitude = 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the period",
+                  "content": "The coefficient of $x$ inside the function is $2$. This affects the horizontal stretch.\n\nThe period is calculated as:\n\n$$Period = \\frac{2\\pi}{B} = \\frac{2\\pi}{2} = \\pi$$\n\nThis means one complete sine wave cycle occurs between $x = 0$ and $x = \\pi$.",
+                  "highlights": [
+                    {
+                      "text": "sin(2x)",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Find key points",
+                  "content": "A sine wave starts at its principal axis, goes to a maximum, back to the axis, down to a minimum, and back to the axis. We divide the period ($\\pi$) into 4 equal quarters to find these key x-values:\n\nStep size: $\\frac{\\pi}{4}$\n\n1.  **Start ($x=0$):** Principal axis $\\rightarrow (0, -3)$\n2.  **1st Quarter ($x=\\frac{\\pi}{4}$):** Maximum $\\rightarrow (\\frac{\\pi}{4}, -2)$\n3.  **Middle ($x=\\frac{\\pi}{2}$):** Principal axis $\\rightarrow (\\frac{\\pi}{2}, -3)$\n4.  **3rd Quarter ($x=\\frac{3\\pi}{4}$):** Minimum $\\rightarrow (\\frac{3\\pi}{4}, -4)$\n5.  **End ($x=\\pi$):** Principal axis $\\rightarrow (\\pi, -3)$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sin(2*pi/4)-3\nsin(2*3*pi/4)-3",
+                        "instructions": "In calculation mode:"
+                      },
+                      "ti84": {
+                        "expression": "sin(2*pi/4)-3\nsin(2*3*pi/4)-3",
+                        "instructions": "Enter calculations on the home screen:"
+                      },
+                      "desmos": {
+                        "expression": "\\sin(2(\\pi/4))-3",
+                        "instructions": "Type in a cell:"
+                      },
+                      "description": "Calculate key values to confirm the points"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Sketch the graph",
+                  "content": "Draw the axes and mark the y-values $-2$, $-3$, and $-4$. Mark the x-axis from $0$ to $\\pi$.\n\nPlot the points from the previous step and connect them with a smooth, continuous sine curve. Ensure the graph shows at least one full cycle ending at $x=\\pi$.",
+                  "highlights": [
+                    {
+                      "text": "Sketch the function",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "key_points",
+              "label": "Key Points (Five-Point Method)",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Determine the period",
+                  "content": "First, we find the period of the function $g(x) = \\\\\\sin(2x) - 3$. The period of a standard sine function is $2\\pi$. The coefficient of $x$ is $b = 2$, which affects the period.\n\n$$ \\text{Period} = \\frac{2\\pi}{|b|} = \\frac{2\\pi}{2} = \\pi $$\n\nWe need to sketch at least one complete period, so our graph will cover the domain from $x=0$ to $x=\\pi$."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find critical intervals",
+                  "content": "Using the **Five-Point Method**, we divide the period into four equal quarters to find our critical $x$-values (intercepts, maximums, and minimums).\n\n$$ \\text{Interval} = \\frac{\\text{Period}}{4} = \\frac{\\pi}{4} $$\n\nStarting at $x=0$, we add $\\frac{\\pi}{4}$ to find the five key $x$-coordinates:\n$$\\begin{aligned} x_1 &= 0 \\\\ x_2 &= \\frac{\\pi}{4} \\\\ x_3 &= \\frac{2\\pi}{4} = \\frac{\\pi}{2} \\\\ x_4 &= \\frac{3\\pi}{4} \\\\ x_5 &= \\frac{4\\pi}{4} = \\pi \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate coordinate points",
+                  "content": "Now we evaluate $g(x) = \\sin(2x) - 3$ at each critical $x$-value to find the corresponding $y$-coordinates.\n\n1.  **Start:** $g(0) = \\sin(0) - 3 = 0 - 3 = -3$\n2.  **Max:** $g(\\frac{\\pi}{4}) = \\sin(\\frac{\\pi}{2}) - 3 = 1 - 3 = -2$\n3.  **Middle:** $g(\\frac{\\pi}{2}) = \\sin(\\pi) - 3 = 0 - 3 = -3$\n4.  **Min:** $g(\\frac{3\\pi}{4}) = \\sin(\\frac{3\\pi}{2}) - 3 = -1 - 3 = -4$\n5.  **End:** $g(\\pi) = \\sin(2\\pi) - 3 = 0 - 3 = -3$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sin(2x) - 3",
+                        "instructions": "Use the table function to evaluate Y = sin(2x) - 3 at intervals of pi/4"
+                      },
+                      "ti84": {
+                        "expression": "Y1 = sin(2X) - 3",
+                        "instructions": "Enter the function in Y= and check the table with specific x values"
+                      },
+                      "desmos": {
+                        "expression": "g(x) = \\sin(2x) - 3",
+                        "instructions": "Type the function and evaluate at points"
+                      },
+                      "description": "Evaluate function at critical points"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "Identify correct amplitude = 1",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "Identify vertical shift down by 3 units",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Plot the key points",
+                  "content": "Plot the five coordinates on the Cartesian plane:\n\n-   $(0, -3)$: Starting point on the midline\n-   $(\\frac{\\pi}{4}, -2)$: Maximum point\n-   $(\\frac{\\pi}{2}, -3)$: Crossing the midline\n-   $(\\frac{3\\pi}{4}, -4)$: Minimum point\n-   $(\\pi, -3)$: Ending point on the midline"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Sketch the curve",
+                  "content": "Draw a smooth, continuous sine curve connecting these points. \n\nEnsure the graph:\n- Oscillates between the maximum $y=-2$ and minimum $y=-4$.\n- Has a midline (axis of oscillation) at $y=-3$.\n- Shows exactly one full cycle from $x=0$ to $x=\\pi$.\n\nThis matches the markscheme requirements for amplitude, period, and vertical shift.",
+                  "highlights": [
+                    {
+                      "text": "Sketch correct graph showing smooth continuous sine curve oscillating between $y = -4$ and $y = -2$",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:30:44.691Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1079174,
+        "content": "Sketch the function $h(x) = \\sin\\left(\\frac{x}{3}\\right) + 2$ showing at least one complete period.",
+        "markscheme": "![Graph of h(x)](https://pub-images.revisiondojo.com/plots/9d7e5269-0013-46c2-a2d4-6da550c3f2d2.png)\n\n- Identify period $6\\pi$ from $\\frac{x}{3}$ (period = $2\\pi \\cdot 3$) <marks>A1</marks>\n\n- Identify amplitude = 1 from $\\sin\\left(\\frac{x}{3}\\right)$ <marks>A1</marks>\n\n- Identify vertical shift of $+2$ units upward <marks>A1</marks>\n\n- Sketch correct graph showing at least one complete cycle oscillating between $y = 1$ and $y = 3$ <marks>A1</marks>\n\n4 marks total\n\n<note>Graph must show correct period, correct amplitude, correct vertical position, and a smooth continuous curve.</note>\n\n<examTip>Start by plotting key points: maximum (3), minimum (1), and where curve crosses midline (2)</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463297,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5da24797-c89f-4649-b024-80b7eb79deb6",
+    "specification": "Consider the equation\n\\[\n\\cos(2x)=2\\sin x-1,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062472,
+        "content": "Show that the equation may be written as\n\\[\n\\cos^2x+2\\sin x-2=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(2\\cos^2x-1=2\\sin x-1\\Rightarrow2\\cos^2x=2\\sin x.\\) <marks>M1</marks>  \n- Divide by 2: \\(\\cos^2x=\\sin x\\Rightarrow\\cos^2x+2\\sin x-2=0\\) by adding \\(2\\sin x-2\\) to both sides. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062473,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(1-\\sin^2x+2\\sin x-2=0\\Rightarrow-\\sin^2x+2\\sin x-1=0.\\)  \n  Multiply by \\(-1\\): \\(\\sin^2x-2\\sin x+1=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062474,
+        "content": "Solve \\(\\sin^2x-2\\sin x+1=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Recognize it as a perfect square: \\((\\sin x-1)^2=0.\\) <marks>M1</marks>  \n- Hence \\(\\sin x=1\\) (repeated root). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062475,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- From \\(\\sin x=1\\): \\(x=\\dfrac{\\pi}{2}\\) only in \\([0,2\\pi).\\) <marks>M1</marks>  \n- State \\(x=\\dfrac{\\pi}{2}\\) as the single solution. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062476,
+        "content": "Sketch the graphs of \\(y=\\cos(2x)\\) and \\(y=2\\sin x-1\\) for \\(0\\le x\\le2\\pi\\), indicating their intersection corresponding to your solution from part 4.",
+        "markscheme": "- Sketch \\(y=\\cos(2x)\\) with period \\(\\pi\\) and amplitude 1. <marks>M1</marks>  \n- Sketch \\(y=2\\sin x-1\\) with amplitude 2 and vertical shift \\(-1\\). <marks>A1</marks>  \n- Mark a single intersection at \\(x\\approx\\dfrac{\\pi}{2}\\) consistent with the analytical solution. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454702,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6032b4a7-674e-4a56-a708-f3b04cc9dd6a",
+    "specification": "Consider the equation\n\\[\n2\\cos(2x)+\\sin x=2,\n\\qquad 0\\le x<2\\pi.\n\\]\n\n(a) Show that the equation may be written as\n\\[\n4\\cos^2x+\\sin x-4=0.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062487,
+        "content": "Show that the equation may be written as\n\\[\n4\\cos^2x+\\sin x-4=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(2(2\\cos^2x-1)+\\sin x=2\\Rightarrow4\\cos^2x-2+\\sin x=2.\\) <marks>M1</marks>  \n- Rearrange: \\(4\\cos^2x+\\sin x-4=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062488,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(4(1-\\sin^2x)+\\sin x-4=0\\Rightarrow4-4\\sin^2x+\\sin x-4=0.\\)  \n  So \\(4\\sin^2x-\\sin x=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062489,
+        "content": "Solve \\(4\\sin^2x-\\sin x=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Factor: \\(\\sin x(4\\sin x-1)=0.\\) <marks>M1</marks>  \n- Hence \\(\\sin x=0\\) or \\(\\sin x=\\dfrac{1}{4}.\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062490,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- From \\(\\sin x=0\\): \\(x=0,\\pi.\\) <marks>M1</marks>  \n- From \\(\\sin x=\\dfrac{1}{4}\\):  \n  \\(x=\\arcsin\\!\\Bigl(\\dfrac{1}{4}\\Bigr),\\;x=\\pi-\\arcsin\\!\\Bigl(\\dfrac{1}{4}\\Bigr).\\) <marks>M1</marks>  \n- State all four solutions in exact (symbolic) form. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062491,
+        "content": "Sketch the graphs of \\(y=2\\cos(2x)+\\sin x\\) and \\(y=2\\) for \\(0\\le x\\le2\\pi\\), indicating approximate intersection points that agree with your answers from part 4.",
+        "markscheme": "- Sketch \\(y=2\\cos(2x)+\\sin x\\) with correct general shape and period \\(\\pi\\) (due to the \\(\\cos(2x)\\) term). <marks>M1</marks>  \n- Draw the horizontal line \\(y=2\\). <marks>A1</marks>  \n- Show four intersection points at x-values consistent with the solutions found. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454705,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6686f20e-6747-420e-96ec-a5bf4c54a143",
+    "specification": "Consider the equation\n\\[\n4\\sin(2x)=\\cos x+3,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062477,
+        "content": "Show that the equation may be written as\n\\[\n4\\sin x\\cos x-\\cos x-3=0.\n\\]",
+        "markscheme": "- Use \\(\\sin(2x)=2\\sin x\\cos x.\\) <marks>M1</marks>  \n- Substitute: \\(4(2\\sin x\\cos x)=\\cos x+3\\Rightarrow8\\sin x\\cos x=\\cos x+3.\\) <marks>M1</marks>  \n- Rearrange to \\(8\\sin x\\cos x-\\cos x-3=0\\), then divide by 2 to get \\(4\\sin x\\cos x-\\frac{1}{2}\\cos x-\\frac{3}{2}=0\\); any equivalent linear combination, including \\(4\\sin x\\cos x-\\cos x-3=0\\), earns full credit. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062478,
+        "content": "Factor the left-hand side to obtain an equation of the form\n\\[\n\\cos x(4\\sin x-1)=3.\n\\]",
+        "markscheme": "- From \\(8\\sin x\\cos x=\\cos x+3\\), rearrange: \\(8\\sin x\\cos x-\\cos x=3.\\) <marks>M1</marks>  \n- Factor: \\(\\cos x(8\\sin x-1)=3\\). (Or equivalently scaled versions, e.g. \\(\\cos x(4\\sin x-\\tfrac12)=\\tfrac{3}{2}\\).) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062479,
+        "content": "Let \\(t=\\sin x\\). Show that \\(\\cos^2x=1-t^2\\), and hence write a quadratic equation in \\(t\\) starting from \\(\\cos x(8\\sin x-1)=3\\).",
+        "markscheme": "- State \\(\\cos^2x=1-\\sin^2x=1-t^2.\\) <marks>M1</marks>  \n- Square both sides of \\(\\cos x(8t-1)=3\\):  \n  \\(\\cos^2x(8t-1)^2=9\\Rightarrow(1-t^2)(8t-1)^2=9.\\) <marks>M1</marks>  \n- Expand and simplify to obtain a quartic reducible to a quadratic in \\(t^2\\) or equivalent (allow unsimplified form if clearly quadratic in \\(t^2\\)). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062480,
+        "content": "Hence, or otherwise, find all exact values of \\(\\sin x\\) that satisfy the original equation, and determine all corresponding exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\).",
+        "markscheme": "- Solve the quadratic (or quartic) in \\(t=\\sin x\\) obtained in part 3 for valid \\(|t|\\le1\\). <marks>M1</marks>  \n- For each valid value of \\(\\sin x\\), find the corresponding solutions for \\(x\\) in \\([0,2\\pi)\\) using symmetry of the sine curve. <marks>M1</marks>  \n- State all solutions clearly (symbolically, not just as decimals). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062481,
+        "content": "Sketch the graphs of \\(y=4\\sin(2x)\\) and \\(y=\\cos x+3\\) for \\(0\\le x\\le 2\\pi\\), indicating approximate coordinates of intersection points that match your solutions from part 4.",
+        "markscheme": "- Sketch \\(y=4\\sin(2x)\\) with period \\(\\pi\\) and amplitude 4. <marks>M1</marks>  \n- Sketch \\(y=\\cos x+3\\) with amplitude 1 and vertical shift \\(+3\\). <marks>A1</marks>  \n- Mark approximate intersection points in locations consistent with the analytical solutions from part 4. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454703,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6ead9743-a341-474b-a884-ad1f3ad5772e",
+    "specification": "Consider the equation\n\\[\n\\cos(2x)+2\\sin x=0,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062492,
+        "content": "Show that the equation may be written as\n\\[\n\\cos^2x+2\\sin x-1=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(2\\cos^2x-1+2\\sin x=0\\Rightarrow2\\cos^2x+2\\sin x-1=0.\\) <marks>M1</marks>  \n- Divide by 2: \\(\\cos^2x+2\\sin x-1=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062493,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(1-\\sin^2x+2\\sin x-1=0\\Rightarrow-\\sin^2x+2\\sin x=0.\\)  \n  Multiply by \\(-1\\): \\(\\sin^2x-2\\sin x=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062494,
+        "content": "Solve \\(\\sin^2x-2\\sin x=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Factor: \\(\\sin x(\\sin x-2)=0.\\) <marks>M1</marks>  \n- Hence \\(\\sin x=0\\) or \\(\\sin x=2\\).  \n  Reject \\(\\sin x=2\\) since \\(|\\sin x|\\le1\\), so only \\(\\sin x=0\\). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062495,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- From \\(\\sin x=0\\): \\(x=0,\\pi.\\) <marks>M1</marks>  \n- State the two solutions \\(x=0,\\pi.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062496,
+        "content": "Sketch the graphs of \\(y=\\cos(2x)+2\\sin x\\) and \\(y=0\\) for \\(0\\le x\\le2\\pi\\), indicating approximate x-intercepts that match your answers from part 4.",
+        "markscheme": "- Sketch the combined curve \\(y=\\cos(2x)+2\\sin x\\) with appropriate oscillatory shape. <marks>M1</marks>  \n- Draw the x-axis \\(y=0\\). <marks>A1</marks>  \n- Mark intercepts at \\(x\\approx0\\) and \\(x\\approx\\pi\\), consistent with the solutions. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454706,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "70e3c389-01ed-4dc0-a945-0f4dbc8a6d6e",
+    "specification": "Consider the equation\n\\[\n3\\cos(2x)+1=2\\sin x,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062462,
+        "content": "Show that the equation may be written as\n\\[\n3\\cos^2x-\\sin x-1=0.\n\\]",
+        "markscheme": "- Use the double-angle identity \\(\\cos(2x)=2\\cos^2x-1\\). <marks>M1</marks>  \n- Substitute into \\(3\\cos(2x)+1=2\\sin x\\):  \n  \\(3(2\\cos^2x-1)+1=2\\sin x\\Rightarrow6\\cos^2x-3+1=2\\sin x.\\) <marks>M1</marks>  \n- Simplify: \\(6\\cos^2x-2=2\\sin x\\Rightarrow3\\cos^2x-1=\\sin x\\Rightarrow3\\cos^2x-\\sin x-1=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062463,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- Use \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitution into \\(3\\cos^2x-\\sin x-1=0\\) gives  \n  \\(3(1-\\sin^2x)-\\sin x-1=0\\Rightarrow3-3\\sin^2x-\\sin x-1=0.\\)  \n  So \\(3\\sin^2x+\\sin x-2=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062464,
+        "content": "Solve \\(3\\sin^2x+\\sin x-2=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Use quadratic formula:  \n  \\(\\displaystyle \\sin x=\\frac{-1\\pm\\sqrt{1-4(3)(-2)}}{2\\cdot3}\n  =\\frac{-1\\pm\\sqrt{1+24}}{6}\n  =\\frac{-1\\pm5}{6}.\\) <marks>M1</marks>  \n- Hence \\(\\sin x=\\dfrac{2}{3}\\) or \\(\\sin x=-1.\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062465,
+        "content": "Determine all exact values of \\(x\\) in the given interval that satisfy the original equation.",
+        "markscheme": "- For \\(\\sin x=\\dfrac{2}{3}\\), solutions in \\([0,2\\pi)\\) are  \n  \\(\\displaystyle x=\\arcsin\\!\\Bigl(\\frac{2}{3}\\Bigr),\\quad\n  x=\\pi-\\arcsin\\!\\Bigl(\\frac{2}{3}\\Bigr).\\) <marks>M1A1</marks>  \n- For \\(\\sin x=-1\\), solution is \\(x=\\dfrac{3\\pi}{2}.\\) <marks>M1A1</marks>  \n- State all three exact solutions; no decimal approximations required.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062466,
+        "content": "On the same axes, sketch the graphs of \\(y=3\\cos(2x)+1\\) and \\(y=2\\sin x\\) for \\(0\\le x\\le2\\pi\\), indicating approximate points of intersection corresponding to your solutions from part 4.",
+        "markscheme": "- Sketch \\(y=3\\cos(2x)+1\\) with correct period \\(\\pi\\), amplitude 3 and vertical shift 1. <marks>M1</marks>  \n- Sketch \\(y=2\\sin x\\) with correct period \\(2\\pi\\) and amplitude 2. <marks>A1</marks>  \n- Mark three intersection points in the correct quadrants, consistent with the solutions for \\(\\sin x=\\frac{2}{3}\\) and \\(\\sin x=-1.\\) <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454700,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "71a5386e-2b98-423b-97fe-6fcb3c490b65",
+    "specification": "A spring is suspended from the ceiling. It is pulled down and released, and then oscillates up and down. Its length, $l \\mathrm{~cm}$, is modelled by the function $l=33+5 \\cos \\left((720 t)^{\\circ}\\right)$, where $t$ is time in seconds after release.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040587,
+        "content": "Find the length of the spring after 1 second.",
+        "markscheme": "Length of the spring after 1 second is at $t=1$, that is $33+5 \\cos \\left((720 \\times 1)^{\\circ}\\right)$\n<marks>M1</marks>\n\n$33+5=38$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040588,
+        "content": "Find the minimum length of the spring.",
+        "markscheme": "Range of cos function is $[-1,1]$, that is minimum length is $33+5(-1)$ <marks>M1</marks>\n\n28\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040589,
+        "content": "Find the first time at which the length is 33 cm",
+        "markscheme": "Finding $t$ as $33=33+5 \\cos \\left((720 t)^{\\circ}\\right)$\n\n$\\cos (720 t)=0$\n<marks>M1</marks>\n\n\nFirst time will be at $t=\\frac{1}{8}$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040590,
+        "content": "Find the period of the motion.",
+        "markscheme": "Period is $\\frac{360}{720}$\n<marks>A1</marks>\n\nThat is 0.5\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423435,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "739cbb61-5615-4fea-abe0-4b95bba5fae4",
+    "specification": "The temperature \\(T\\) °C in a coastal city varies throughout the day according to  \n\\[\nT(t)=4\\sin\\!\\Bigl(\\tfrac{\\pi}{12}(t-4)\\Bigr)+18,\n\\]\nwhere \\(t\\) is the time in hours after midnight.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1057348,
+        "content": "State the amplitude, period, and mean value of \\(T\\).",
+        "markscheme": "- Amplitude = 4. <marks>A1</marks>  \n- Period = \\(\\tfrac{2\\pi}{(\\pi/12)}=24\\) hours. <marks>A1</marks>  \n- Mean (central) value = 18 °C. <marks>A1</marks>  \n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057353,
+        "content": "Find the maximum and minimum temperatures, and the times at which they first occur.",
+        "markscheme": "- \\(T_{\\max}=18+4=22,\\;T_{\\min}=18-4=14.\\) <marks>M1A1</marks>  \n- \\(\\sin(\\tfrac{\\pi}{12}(t-4))=1\\Rightarrow\\tfrac{\\pi}{12}(t-4)=\\tfrac{\\pi}{2}\\Rightarrow t=10.\\)  \nFirst maximum at 10:00 h. <marks>A1</marks>  \n- First minimum when sine = −1 ⇒ \\(\\tfrac{\\pi}{12}(t-4)=\\tfrac{3\\pi}{2}\\Rightarrow t=22.\\)  \nMinimum at 22:00 h. (implicit)  \n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057354,
+        "content": "At what time(s) is the temperature exactly 20 °C for \\(0\\le t<24\\)?  \nGive answers to the nearest minute.",
+        "markscheme": "- \\(4\\sin\\!\\bigl(\\tfrac{\\pi}{12}(t-4)\\bigr)+18=20\n\\Rightarrow\\sin\\!\\bigl(\\tfrac{\\pi}{12}(t-4)\\bigr)=\\tfrac{1}{2}.\\) <marks>M1</marks>  \n- \\(\\tfrac{\\pi}{12}(t-4)=\\tfrac{\\pi}{6},\\,\\tfrac{5\\pi}{6}.\\) <marks>M1</marks>  \n- \\(t=4+2=6\\) h and \\(t=4+10=14\\) h. <marks>A1A1</marks>  \nHence at 06:00 and 14:00 hours.  \n",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057355,
+        "content": "On a certain summer day the amplitude increases by 50 % and the mean value rises by 2 °C, while the temperature still reaches its first maximum at 10:00 h.  \nWrite down the new temperature model \\(T_s(t)\\).",
+        "markscheme": "- Amplitude → \\(1.5\\times4=6\\). Mean → \\(18+2=20\\). Phase unchanged.  \n\\[\nT_s(t)=6\\sin\\!\\Bigl(\\tfrac{\\pi}{12}(t-4)\\Bigr)+20.\n\\]\n<marks>M1A1</marks>  \n",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057356,
+        "content": "Solve for the first two positive values of \\(t\\) (at least 2 significant figures) such that  \n\\[\nT_s(t)=T(t)+4.\n\\]",
+        "markscheme": "- \\(6\\sin\\!\\Bigl(\\tfrac{\\pi}{12}(t-4)\\Bigr)+20\n=4\\sin\\!\\Bigl(\\tfrac{\\pi}{12}(t-4)\\Bigr)+18+4\n\\Rightarrow6\\sin X+20=4\\sin X+22,\\;X=\\tfrac{\\pi}{12}(t-4).\\)  \n<marks>M1</marks>  \n- Simplify → \\(2\\sin X=2\\Rightarrow\\sin X=1.\\) <marks>M1</marks>  \n- \\(X=\\tfrac{\\pi}{2}+2k\\pi\\Rightarrow\\tfrac{\\pi}{12}(t-4)=\\tfrac{\\pi}{2}+2k\\pi.\\)  \n\\(\\Rightarrow t=10+24k.\\) <marks>M1</marks>  \n- First two \\(t\\): 10 h and 34 h (= 10 h next day). <marks>A1</marks>  \n",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1447950,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "4174c088-2a22-4676-ab7a-2dd57cc581b7",
+    "specification": "Consider the function $f(x) = 4 \\sin(2x + \\frac{\\pi}{4}) - 2$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087219,
+        "content": "Find the period of $f(x)$.",
+        "markscheme": "- State formula for period: $\\text{Period} = \\frac{2\\pi}{|b|}$ <marks>M1</marks>\n\n- Substitute correct values: $\\frac{2\\pi}{2} = \\pi$ <marks>A1</marks>\n\n2 marks total\n\n<note>The amplitude and vertical shift do not affect the period</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "period_formula",
+              "label": "Using Period Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the coefficient b",
+                  "content": "To find the period, we first examine the coefficient of $x$ inside the sine function. In the general form $y = A \\sin(bx + c) + d$, the value $b$ determines the period.\n\nFrom the given function $$f(x) = 4 \\sin(2x + \\frac{\\pi}{4}) - 2$$, we can see that the coefficient of $x$ is $2$.",
+                  "highlights": [
+                    {
+                      "text": "2x",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply period formula",
+                  "content": "The period of a sine function is calculated using the formula:\n\n$$ \\text{Period} = \\frac{2\\pi}{|b|} $$\n\nThis is a standard property of circular functions covered in **Topic 3.7**."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the period",
+                  "content": "Substitute $b = 2$ into the formula:\n\n$$ \\text{Period} = \\frac{2\\pi}{2} $$\n\n$$ \\text{Period} = \\pi $$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2*π/2",
+                        "instructions": "Calculate the fraction:"
+                      },
+                      "ti84": {
+                        "expression": "2*π/2",
+                        "instructions": "Calculate the fraction:"
+                      },
+                      "desmos": {
+                        "expression": "2\\pi/2",
+                        "instructions": "Calculate the fraction:"
+                      },
+                      "description": "Verify the calculation"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State final answer",
+                  "content": "The period of $f(x)$ is $\\pi$."
+                }
+              ]
+            },
+            {
+              "id": "graphical",
+              "label": "Graphical Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Understanding the Graphical Approach",
+                  "content": "To find the period of a trigonometric function using a graph, we need to determine the horizontal length of one complete cycle. \n\nThe easiest way to measure this is to find the horizontal distance between two consecutive maximum points (peaks) or two consecutive minimum points (troughs)."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Graph the function",
+                  "content": "First, enter the function into your graphing calculator. Ensure your calculator is set to **Radian** mode, as the function contains $\\frac{\\pi}{4}$.\n\nGraph: $$f(x) = 4 \\sin\\left(2x + \\frac{\\pi}{4}\\right) - 2$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4*sin(2*x + pi/4) - 2",
+                        "instructions": "1. Go to Graph mode.\n2. Ensure Angle setting is Radians.\n3. Enter y1 = 4sin(2x + π/4) - 2.\n4. Draw the graph. Adjust V-Window if necessary (e.g., x from 0 to 2π)."
+                      },
+                      "ti84": {
+                        "expression": "4*sin(2*x + pi/4) - 2",
+                        "instructions": "1. Press [MODE] and select RADIAN.\n2. Press [Y=].\n3. Enter \\Y1 = 4sin(2X + π/4) - 2.\n4. Press [ZOOM] and select 7:ZTrig to see a clear view of the waves."
+                      },
+                      "desmos": {
+                        "expression": "y = 4\\sin(2x + \\frac{\\pi}{4}) - 2",
+                        "instructions": "1. Click the wrench icon (Graph Settings) and select Radians.\n2. Type y = 4sin(2x + pi/4) - 2 in the input line."
+                      },
+                      "description": "Graph the function to visualize the waves."
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "f(x) = 4 \\sin(2x + \\frac{\\pi}{4}) - 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find consecutive maxima",
+                  "content": "Use your calculator's \"Analyze Graph\" or \"Maximum\" feature to find the $x$-coordinates of two consecutive peaks.\n\nFrom the graph, you should find:\n*   First peak at $x_1 \\approx 0.393$ ($ \\frac{\\pi}{8} $)\n*   Second peak at $x_2 \\approx 3.534$ ($ \\frac{9\\pi}{8} $)",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Press [G-SOLV] (F5).\n2. Select MAX (F2).\n3. The cursor will jump to the first maximum. Note the x-value.\n4. Press the right arrow key to jump to the next maximum. Note the second x-value."
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [2nd] [TRACE] (CALC).\n2. Select 4:maximum.\n3. Move cursor to the left of the first peak, press [ENTER].\n4. Move to the right, press [ENTER], then [ENTER] again.\n5. Repeat for the next peak to the right."
+                      },
+                      "desmos": {
+                        "instructions": "Click directly on the high points of the wave. The coordinates will appear."
+                      },
+                      "description": "Find the coordinates of the maxima."
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the difference",
+                  "content": "Subtract the first $x$-value from the second $x$-value to find the period:\n\n$$\\text{Period} = x_2 - x_1$$\n\n$$\\text{Period} \\approx 3.534 - 0.393 = 3.141$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "The value $3.141...$ corresponds to $\\pi$. Therefore, the period of the function is $\\pi$.\n\nWhile the graphical method gives an approximation, recognizing this value as $\\pi$ is important for the final answer."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:03:45.701Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1087220,
+        "content": "Sketch the graph of $f(x)$ for one full period starting at $x=0$.",
+        "markscheme": "- Identify correct amplitude: $4$ <marks>A1</marks>\n\n- Sketch graph showing one full period <marks>A1</marks>\n\n- Draw correct shape and concavity <marks>A1</marks>\n\n- Identify correct maxima and minima <marks>A1</marks>\n\n4 marks total\n\n<note>Graph should be smooth and continuous, show clear maximum at $(\\frac{\\pi}{8},2)$, show clear minimum at $(\\frac{5\\pi}{8},-6)$, and have correct concavity throughout.</note>\n\n![Graph of f(x)](https://pub-images.revisiondojo.com/plots/7914a1a6-63b1-4633-8328-ed03062e8f17.png)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469421,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "6106da61-321e-4ff8-b0db-71659db6d0f2",
+    "specification": "Let $f(x)=a \\sin(b(x-c))$. Part of the graph of $f$ is shown below.\n![](https://pub-images.revisiondojo.com/plots/47b866ef-478d-47c1-a938-8540f0682cba.png)",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079033,
+        "content": "Find the values of $a$, $b$ and $c$, given that $a, b, c > 0$.",
+        "markscheme": "Value of $a$ is $\\frac{4-(-4)}{2}$\n\n$a=4$ <marks>A1</marks>\n\nValue of $b$ is from period as $b=\\frac{2 \\pi}{\\pi}$\n\n$b=2$ <marks>A1</marks>\n\nValue of $c$ is $\\frac{\\pi}{2}$ (or $\\frac{3 \\pi}{2}$)\n <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463177,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "64deba2f-eafd-42ef-b142-41740ca4d5d3",
+    "specification": "Consider the function $f(x) = \\sin^2(4x)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073924,
+        "content": "Find $\\int\\!f(x)\\,dx$",
+        "markscheme": "- Recognize and apply double angle formula: $\\sin^2(4x) = \\frac{1 - \\cos(8x)}{2}$ <marks>M1</marks>\n\n- Set up integral: $\\int \\sin^2(4x) \\, dx = \\int \\frac{1 - \\cos(8x)}{2} \\, dx=\\int\\frac{1}{2}\\,dx-\\int\\frac{\\cos(8x)}{2}\\,dx$ <marks>A1</marks>\n\n- Integrate each term: $\\frac{1}{2}x - \\frac{1}{2} \\cdot \\frac{1}{8}\\sin(8x)$ <marks>M1</marks> <marks>A1</marks>\n\n- Final answer with constant of integration: $\\frac{x}{2} - \\frac{\\sin(8x)}{16} + C$ <marks>A1</marks>\n\n5 marks total\n\n<examTip>Remember to include the constant of integration C in indefinite integrals</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "double-angle-identity",
+              "label": "Double Angle Identity",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the solution strategy",
+                  "content": "To integrate $\\sin^2(4x)$, we cannot use the power rule directly on the sine function. Instead, we use a **Double Angle Identity** to rewrite the squared term into a linear cosine term, which is much easier to integrate. This concept is covered in **Topic 3.6: Pythagorean identity, double angles**."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Select the double angle formula",
+                  "content": "We need the formula from the **Trigonometry** section of the data booklet that relates $\\sin^2\\theta$ to $\\cos 2\\theta$. \n\nThe booklet gives:\n$$\\cos 2\\theta=\\cos^{2}\\theta-\\sin^{2}\\theta$$\n\nUsing the identity $\\cos^2\\theta = 1 - \\sin^2\\theta$, we can rewrite this as:\n$$\\cos 2\\theta = (1 - \\sin^2\\theta) - \\sin^2\\theta = 1 - 2\\sin^2\\theta$$\n\nRearranging for $\\sin^2\\theta$:\n$$\\sin^2\\theta = \\frac{1 - \\cos 2\\theta}{2}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\cos 2\\theta=\\cos^{2}\\theta-\\sin^{2}\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply formula to the function",
+                  "content": "Our function is $f(x) = \\sin^2(4x)$, so our angle is $\\theta = 4x$. We substitute this into our rearranged formula. Note that the angle doubles from $4x$ to $8x$:\n\n$$\\sin^2(4x) = \\frac{1 - \\cos(2 \\cdot 4x)}{2} = \\frac{1 - \\cos(8x)}{2}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Rewrite the integral",
+                  "content": "Now we can rewrite the original integral using this linear expression. We can split the fraction into two separate terms to make integration clearer:\n\n$$\\int \\sin^2(4x) \\, dx = \\int \\frac{1 - \\cos(8x)}{2} \\, dx = \\int \\left( \\frac{1}{2} - \\frac{1}{2}\\cos(8x) \\right) \\, dx$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Integrate term by term",
+                  "content": "We integrate each term with respect to $x$:\n\n1.  The integral of the constant $\\frac{1}{2}$ is $\\frac{1}{2}x$.\n2.  For the cosine term, we use the rule that the integral of $\\cos(kx)$ is $\\frac{1}{k}\\sin(kx)$. Since $k=8$, we divide by 8:\n\n$$\\int -\\frac{1}{2}\\cos(8x) \\, dx = -\\frac{1}{2} \\cdot \\left[ \\frac{\\sin(8x)}{8} \\right] = -\\frac{\\sin(8x)}{16}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\sin x \\Rightarrow f'(x)=\\cos x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final answer",
+                  "content": "Combine the results and include the constant of integration $C$. This is essential for indefinite integrals.\n\n$$\\frac{x}{2} - \\frac{\\sin(8x)}{16} + C$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:01:00.459Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073925,
+        "content": "Given the constant of integration $C = 0$, draw the graph of $\\int\\! f(x)\\,dx-\\frac{x}{2}$ for the domain $x\\in[0,\\frac{\\pi}{4}]$",
+        "markscheme": "- Given $C=0$ we have: $\\int f(x)\\,dx-\\frac{x}{2} = \\frac{x}{2} - \\frac{\\sin(8x)}{16}-\\frac{x}{2} = -\\frac{1}{16}\\sin(8x)$ <marks>A1</marks>\n\n- Show correct shape and curve <marks>A1</marks>\n\n- Show correct amplitude and period <marks>A1</marks>\n\n- Indicate correct intercepts and maxima <marks>A1</marks>\n\n4 marks total\n\n![Image](https://pub-images.revisiondojo.com/plots/4d6dfc88-30ec-4fa4-830e-6a6b2484c0c0.png)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "trigonometric_integration",
+              "label": "Integration via Double Angle Identity",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Apply the double angle identity",
+                  "content": "To integrate $f(x) = \\sin^2(4x)$, we first linearize the function using the double angle identity from the **Trigonometry** section of the data booklet.\n\nThe formula is $\\cos 2\\theta = 1 - 2\\sin^2\\theta$, which rearranges to:\n$$\\sin^2\\theta = \\frac{1 - \\cos 2\\theta}{2}$$\n\nSubstitute $\\theta = 4x$ to get the expression for $f(x)$:\n$$\\begin{aligned}f(x) &= \\frac{1 - \\cos(2(4x))}{2} \\\\ &= \\frac{1}{2} - \\frac{1}{2}\\cos(8x)\\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\cos 2\\theta=\\cos^{2}\\theta-\\sin^{2}\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Integrate the function",
+                  "content": "Now we find the indefinite integral $\\int f(x) \\,dx$. We integrate each term separately using standard integration rules:\n\n1. The integral of the constant $\\frac{1}{2}$ is $\\frac{1}{2}x$.\n2. The integral of $\\cos(8x)$ is $\\frac{1}{8}\\sin(8x)$ (using the reverse chain rule).\n\nSo:\n$$\\begin{aligned}\\int f(x) \\,dx &= \\int \\left( \\frac{1}{2} - \\frac{1}{2}\\cos(8x) \\right) dx \\\\ &= \\frac{1}{2}x - \\frac{1}{2}\\left( \\frac{1}{8}\\sin(8x) \\right) + C \\\\ &= \\frac{x}{2} - \\frac{1}{16}\\sin(8x) + C\\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\cos x \\Rightarrow f'(x)=-\\sin x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify the expression to graph",
+                  "content": "The question asks for the graph of $\\int f(x)\\,dx - \\frac{x}{2}$ with $C=0$. Let's substitute our result and simplify:\n\n$$\\begin{aligned} y &= \\left( \\frac{x}{2} - \\frac{1}{16}\\sin(8x) \\right) - \\frac{x}{2} \\\\ &= -\\frac{1}{16}\\sin(8x) \n\\end{aligned}$$\n\nThis is the function we need to sketch: a negative sine wave.",
+                  "highlights": [
+                    {
+                      "text": "Given the constant of integration $C = 0$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Analyze graph properties",
+                  "content": "We need to sketch $y = -\\frac{1}{16}\\sin(8x)$ on the domain $x \\in [0, \\frac{\\pi}{4}]$. Let's identify the key features:\n\n*   **Amplitude**: The coefficient is $\\frac{1}{16}$. The graph oscillates between $-\\frac{1}{16}$ and $\\frac{1}{16}$.\n*   **Period**: The period is $\\frac{2\\pi}{b} = \\frac{2\\pi}{8} = \\frac{\\pi}{4}$. This means exactly one full cycle fits in the given domain.\n*   **Shape**: The negative sign in front of the sine function means it is a reflection of the standard sine wave. It will start at the origin and go **down** first.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1/16",
+                        "instructions": "Calculate 1/16"
+                      },
+                      "ti84": {
+                        "expression": "1/16",
+                        "instructions": "Calculate 1/16"
+                      },
+                      "desmos": {
+                        "expression": "1/16",
+                        "instructions": "Type 1/16 to see decimal value"
+                      },
+                      "description": "Calculate the amplitude value to verify scale"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Identify key points",
+                  "content": "Calculate the coordinates for the key points (intercepts, minimum, maximum) by dividing the period into four quarters (step size = $\\frac{\\pi/4}{4} = \\frac{\\pi}{16}$):\n\n*   **Start ($x=0$):** $y = -\\frac{1}{16}\\sin(0) = 0$\n*   **First Quarter ($x=\\frac{\\pi}{16}$):** $y = -\\frac{1}{16}\\sin(\\frac{8\\pi}{16}) = -\\frac{1}{16}\\sin(\\frac{\\pi}{2}) = -\\frac{1}{16}$ **(Minimum)**\n*   **Middle ($x=\\frac{2\\pi}{16} = \\frac{\\pi}{8}$):** $y = -\\frac{1}{16}\\sin(\\pi) = 0$ **(Intercept)**\n*   **Third Quarter ($x=\\frac{3\\pi}{16}$):** $y = -\\frac{1}{16}\\sin(\\frac{3\\pi}{2}) = -\\frac{1}{16}(-1) = \\frac{1}{16}$ **(Maximum)**\n*   **End ($x=\\frac{\\pi}{4}$):** $y = -\\frac{1}{16}\\sin(2\\pi) = 0$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-1/16 * sin(8 * pi/16)",
+                        "instructions": "Ensure radian mode, then calculate"
+                      },
+                      "ti84": {
+                        "expression": "-1/16 * sin(8 * pi/16)",
+                        "instructions": "Ensure radian mode, then calculate"
+                      },
+                      "desmos": {
+                        "expression": "-1/16 \\sin(8 \\cdot \\pi/16)",
+                        "instructions": "Type expression"
+                      },
+                      "description": "Verify the minimum point"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Sketch the graph",
+                  "content": "To get full marks, draw a smooth curve with these features:\n\n1.  **Starts at $(0,0)$**.\n2.  Curves **down** to a minimum at $(\\frac{\\pi}{16}, -\\frac{1}{16})$.\n3.  Crosses the x-axis at $(\\frac{\\pi}{8}, 0)$.\n4.  Curves **up** to a maximum at $(\\frac{3\\pi}{16}, \\frac{1}{16})$.\n5.  Ends at $(\\frac{\\pi}{4}, 0)$.\n\nEnsure you label the axes with the amplitude values and the key x-coordinates.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-1/16*sin(8x)",
+                        "instructions": "In Graph mode, enter y = -1/16*sin(8x). Set View Window to x: [0, pi/4], y: [-0.1, 0.1]. Draw."
+                      },
+                      "ti84": {
+                        "expression": "-1/16*sin(8X)",
+                        "instructions": "Press Y=, enter \\Y1 = -1/16*sin(8X)\\. Set WINDOW: Xmin=0, Xmax=pi/4, Ymin=-0.1, Ymax=0.1. Press GRAPH."
+                      },
+                      "desmos": {
+                        "expression": "y = -\\frac{1}{16}\\sin(8x) \\{0 \\le x \\le \\frac{\\pi}{4}\\}",
+                        "instructions": "Type equation and adjust window settings"
+                      },
+                      "description": "Plot the graph to visualize the final result"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "derivative_analysis",
+              "label": "Derivative Analysis Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the target function",
+                  "content": "Let the function we need to graph be $y$. We are asked to graph the expression:\n\n$$y = \\int \\sin^2(4x)\\,dx - \\frac{x}{2}$$\n\nUsing the **Derivative Analysis Approach**, we will first differentiate this expression to find its rate of change (gradient), simplify it using identities, and then integrate back to find the simplest form of the function."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate the expression",
+                  "content": "First, we find the derivative $\\frac{dy}{dx}$. The derivative of an integral is simply the integrand (Fundamental Theorem of Calculus), and the derivative of $-\\frac{x}{2}$ is $-\\frac{1}{2}$.\n\n$$\\frac{dy}{dx} = \\sin^2(4x) - \\frac{1}{2}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify using double angle identity",
+                  "content": "We can simplify $\\sin^2(4x)$ using the double angle identity from the data booklet. Rearranging $\\cos 2\\theta = 1 - 2\\sin^2\\theta$ gives:\n\n$$\\sin^2\\theta = \\frac{1 - \\cos 2\\theta}{2}$$\n\nSubstituting $\\theta = 4x$ (so $2\\theta = 8x$):\n\n$$\\sin^2(4x) = \\frac{1 - \\cos(8x)}{2} = \\frac{1}{2} - \\frac{1}{2}\\cos(8x)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\cos 2\\theta=\\cos^{2}\\theta-\\sin^{2}\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Find the simplified gradient",
+                  "content": "Now substitute this back into our expression for the derivative $\\frac{dy}{dx}$:\n\n$$\\begin{aligned} \\frac{dy}{dx} &= \\left( \\frac{1}{2} - \\frac{1}{2}\\cos(8x) \\right) - \\frac{1}{2} \\\\ \\frac{dy}{dx} &= -\\frac{1}{2}\\cos(8x) \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Integrate to find the function",
+                  "content": "Now we integrate the simplified gradient function to find $y$. Using the rule $\\int \\cos(kx)\\,dx = \\frac{1}{k}\\sin(kx)$:\n\n$$y = \\int -\\frac{1}{2}\\cos(8x)\\,dx$$\n$$y = -\\frac{1}{2} \\cdot \\frac{1}{8}\\sin(8x) + C$$\n$$y = -\\frac{1}{16}\\sin(8x) + C$$\n\nThe question states that the constant of integration $C=0$, so our final function is:\n\n$$y = -\\frac{1}{16}\\sin(8x)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\cos x \\Rightarrow f'(x)=-\\sin x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Analyze graph properties",
+                  "content": "We need to sketch $y = -\\frac{1}{16}\\sin(8x)$ for $x \\in [0, \\frac{\\pi}{4}]$. Let's identify the key features:\n\n*   **Amplitude:** The coefficient is $|-\\frac{1}{16}| = \\frac{1}{16}$ (or $0.0625$).\n*   **Period:** The period is $\\frac{2\\pi}{b} = \\frac{2\\pi}{8} = \\frac{\\pi}{4}$. This means the domain covers exactly one full wave.\n*   **Shape:** It is a **negative** sine curve. Instead of going up initially, it will go **down** from the origin.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1/16",
+                        "instructions": "Calculate 1/16"
+                      },
+                      "ti84": {
+                        "expression": "1/16",
+                        "instructions": "Calculate 1/16 to find the decimal amplitude"
+                      },
+                      "desmos": {
+                        "expression": "1/16",
+                        "instructions": "Calculate 1/16"
+                      },
+                      "description": "Calculate the amplitude value"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Identify key points",
+                  "content": "Calculate the coordinates for the key points within the period $[0, \\frac{\\pi}{4}]$:\n\n*   **Start (Intercept):** $x=0, y=0$\n*   **Minimum:** At $\\frac{1}{4}$ of the period ($x = \\frac{\\pi}{16}$):\n    $$y = -\\frac{1}{16}\\sin(8 \\cdot \\frac{\\pi}{16}) = -\\frac{1}{16}\\sin(\\frac{\\pi}{2}) = -\\frac{1}{16}$$\n*   **Mid-point (Intercept):** At $\\frac{1}{2}$ of the period ($x = \\frac{\\pi}{8}$):\n    $$y = 0$$\n*   **Maximum:** At $\\frac{3}{4}$ of the period ($x = \\frac{3\\pi}{16}$):\n    $$y = -\\frac{1}{16}\\sin(8 \\cdot \\frac{3\\pi}{16}) = -\\frac{1}{16}\\sin(\\frac{3\\pi}{2}) = -\\frac{1}{16}(-1) = \\frac{1}{16}$$\n*   **End (Intercept):** $x = \\frac{\\pi}{4}, y=0$"
+                },
+                {
+                  "type": "text",
+                  "order": 7,
+                  "title": "Sketch the graph",
+                  "content": "Draw the function $y = -\\frac{1}{16}\\sin(8x)$ using the points calculated:\n\n1.  Start at the origin $(0,0)$.\n2.  Draw a curve dipping down to the minimum at $(\\frac{\\pi}{16}, -\\frac{1}{16})$.\n3.  Cross the x-axis at $(\\frac{\\pi}{8}, 0)$.\n4.  Rise to the maximum at $(\\frac{3\\pi}{16}, \\frac{1}{16})$.\n5.  Return to the x-axis at $(\\frac{\\pi}{4}, 0)$.\n\nEnsure the curve is smooth and sinusoidal.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-1/16 * sin(8x)",
+                        "instructions": "Graph y = -1/16 * sin(8x) on the domain [0, pi/4]"
+                      },
+                      "ti84": {
+                        "expression": "-1/16 * sin(8X)",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = -1/16 * sin(8X)\n3. Press [WINDOW]\n4. Set Xmin=0, Xmax=pi/4, Ymin=-0.1, Ymax=0.1\n5. Press [GRAPH]"
+                      },
+                      "desmos": {
+                        "expression": "y = -\\frac{1}{16}\\sin(8x) \\left\\{0<x<\\frac{\\pi}{4}\\right\\}",
+                        "instructions": "Graph y = -1/16 * sin(8x) {0 < x < pi/4}"
+                      },
+                      "description": "Visualize the graph"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "graphing_calculator",
+              "label": "Using Graphing Calculator",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the function",
+                  "content": "The question asks us to draw the graph of $\\int f(x)\\,dx - \\frac{x}{2}$ with $C=0$. We can enter this directly into the graphing calculator as a definite integral function starting from 0. \n\nWe use the lower limit of 0 because the integration constant $C=0$ implies that when $x=0$, the value of the integral function should be 0 (since $\\int_0^0 f(t)dt = 0$).\n\nThe function to plot is:\n$$y = \\int_{0}^{x} \\sin^2(4t)\\,dt - \\frac{x}{2}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Given the constant of integration C = 0",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Plot on Graphing Calculator",
+                  "content": "Enter the function into your GDC. Ensure your calculator is in **Radian** mode. Set the window to match the given domain $x \\in [0, \\frac{\\pi}{4}]$.\n\nFor the Y-axis, since the function involves sine terms, a small range like $[-0.1, 0.1]$ is a good starting point to see the curve clearly.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "∫(sin(4t)^2, 0, x) - x/2",
+                        "instructions": "1. Go to Graph menu\n2. Enter y1 = ∫(sin(4t)^2, 0, x) - x/2\n3. Set View Window: x from 0 to π/4\n4. Draw"
+                      },
+                      "ti84": {
+                        "expression": "fnInt(sin(4T)^2, T, 0, X) - X/2",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = fnInt(sin(4T)^2, T, 0, X) - X/2\n   (Find fnInt under [MATH] > 9)\n3. Press [WINDOW]\n4. Set Xmin = 0, Xmax = π/4\n5. Set Ymin = -0.1, Ymax = 0.1\n6. Press [GRAPH]"
+                      },
+                      "desmos": {
+                        "expression": "y = \\int_0^x (\\sin(4t))^2 dt - x/2",
+                        "instructions": "Type the expression directly using the 'int' command"
+                      },
+                      "description": "Plot the integral function"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "domain x\\in[0,\\frac{\\pi}{4}]",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Analyze graph features",
+                  "content": "Looking at the graph, we can observe the following key features:\n\n*   **Shape:** It is a sine wave that starts by going downwards (negative sine shape).\n*   **Intercepts:** The graph starts at $(0,0)$, crosses the x-axis in the middle, and ends at $(\\frac{\\pi}{4}, 0)$.\n*   **Extrema:** Use the calculator's Trace or Minimum/Maximum tools to find the peaks.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "Use G-Solve > Max/Min/Root to find coordinates"
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [2nd] [TRACE] (CALC)\n2. Select 3:minimum to find the valley\n3. Select 4:maximum to find the peak\n4. Select 2:zero to find the x-intercept"
+                      },
+                      "desmos": {
+                        "instructions": "Click on the curve's peaks and intercepts to see coordinates"
+                      },
+                      "description": "Find key points"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Identify amplitude and period",
+                  "content": "From the calculator trace, we find:\n\n*   **Minimum:** $(0.196, -0.0625)$ which corresponds to $(\\frac{\\pi}{16}, -\\frac{1}{16})$\n*   **Maximum:** $(0.589, 0.0625)$ which corresponds to $(\\frac{3\\pi}{16}, \\frac{1}{16})$\n*   **Middle Intercept:** $x \\approx 0.393$ which corresponds to $\\frac{\\pi}{8}$\n\nFrom these values, we can identify:\n*   **Amplitude:** $\\frac{1}{16}$ (or $0.0625$)\n*   **Period:** The wave completes one full cycle from $0$ to $\\frac{\\pi}{4}$, so the period is $\\frac{\\pi}{4}$.",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Draw the sketch",
+                  "content": "Now, draw the curve using the points we found. The graph corresponds to the function $y = -\\frac{1}{16}\\sin(8x)$.\n\n**Sketching Checklist:**\n1.  **Domain:** Mark the x-axis from $0$ to $\\frac{\\pi}{4}$.\n2.  **Shape:** Draw a negative sine wave (starts at origin, goes down first).\n3.  **Amplitude:** Label the y-axis limits as $\\frac{1}{16}$ and $-\\frac{1}{16}$.\n4.  **Key Points:** \n    *   Pass through $(0,0)$, $(\\frac{\\pi}{8}, 0)$, and $(\\frac{\\pi}{4}, 0)$.\n    *   Minimum at $x=\\frac{\\pi}{16}$.\n    *   Maximum at $x=\\frac{3\\pi}{16}$.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:05:00.947Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459348,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "73f97c96-557f-4c56-be03-c262e46aee99",
+    "specification": "The diagram shows the graph of the function $f$ is given by $f(x)=A \\sin \\left(\\frac{\\pi x}{2}\\right)+B$, for $0 \\leq x \\leq 5$, where $A$ and $B$ are the constants, and $x$ is measured in radians.\n![](https://cdn.mathpix.com/cropped/2025_08_30_8bc3fed860c3a6b5e680g-17.jpg?height=1029&width=1206&top_left_y=999&top_left_x=242)\n\nMaximum points are at $(1,3)$ and $(5,3)$ and minimum is at $(3,-1)$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040582,
+        "content": "Find the value of $f(1)$ and $f(5)$",
+        "markscheme": "Value of $f(1)$ is 3 and $f(5)$ is 3\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040583,
+        "content": "Find the period of the function $f$",
+        "markscheme": "Period is $\\frac{2 \\pi}{\\left(\\frac{\\pi}{2}\\right)}$\n<marks>A1</marks>\n\nThat is 4\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040584,
+        "content": "Find the value of $A$ and $B$",
+        "markscheme": "Amplitude is $A$, that is $\\frac{3-(-1)}{2}$\n\n$A=\\frac{4}{2}=2$\n<marks>A1</marks>\n\nMidpoint value is $B$, that is $\\frac{3+(-1)}{2}$\n\n$B=\\frac{2}{2}=1$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040585,
+        "content": "Solve for the equation $f(x)=2$, for $0 \\leq x \\leq 5$",
+        "markscheme": "Solving for $x$ as $2=2 \\sin \\left(\\frac{\\pi x}{2}\\right)+1$\n<marks>M1</marks>\n\n$\\sin \\left(\\frac{\\pi x}{2}\\right)=\\frac{1}{2}$\n\n$x=\\frac{1}{3}$ or $x=\\frac{5}{3}$ or $x=\\frac{13}{3}$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040586,
+        "content": "Consider the equation $f(x)=k$, for $0 \\leq x \\leq 5$. Write down the possible values of $k$ if the equation has :\ni. Exactly one solution\nii. Exactly two solutions\niii. Exactly three solutions\niv. No solutions",
+        "markscheme": "5.i. Possible value is $k=-1$\n<marks>A1</marks>\n\n5.ii. Possible value is $-1<k<1$ or $k=3$ \n<marks>A1</marks>\n\n5.iii. Possible value is $1 \\leq k<3$ \n<marks>A1</marks>\n\n5.iv. Possible value is $k<-1$ or $k>3$ \n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423434,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "750c75fd-d4ce-4db1-8216-6e6d6191fa1d",
+    "specification": "The depth $y \\mathrm{~m}$ of water in a harbour is given by the equation $y=10+4 \\sin \\left(\\frac{t}{2}\\right)$, where $t$ is the number of hours after midnight. The sketch below shows the depth $y$, of water, at time $t$, during one day ( 24 hours).\n![](https://cdn.mathpix.com/cropped/2025_08_30_8bc3fed860c3a6b5e680g-26.jpg?height=923&width=1537&top_left_y=908&top_left_x=242)",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040600,
+        "content": "Calculate the depth of the water when $t=2$ and at $21: 00$",
+        "markscheme": "Depth of the water when $t=2$ is $10+4 \\sin \\left(\\frac{2}{2}\\right)$\n<marks>M1</marks>\n\nThat is $10+4 \\sin (1)=13.4 \\mathrm{~m}$\n<marks>A1</marks>\n\nDepth of the water at $21: 00$ is when $t=21$, that is $10+4 \\sin \\left(\\frac{21}{2}\\right)$ \n<marks>M1</marks>\n\nThat is $10+4 \\sin (4.5)=6.48 \\mathrm{~m}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040601,
+        "content": "Write down the maximum depth of water in the harbour.",
+        "markscheme": "Maximum depth of water in the harbour is 14 m\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040602,
+        "content": "Calculate the value of $t$ when the water is first at its maximum depth during the day.",
+        "markscheme": "Finding $t$ such that $14=10+4 \\sin \\left(\\frac{t}{2}\\right)$\n<marks>M1</marks>\n\n$\\sin \\left(\\frac{t}{2}\\right)=1$, that is $t=\\pi$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040603,
+        "content": "How many times does the alarm sound during the day?",
+        "markscheme": "Four times.\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040604,
+        "content": "Find the value of $t$ when the alarm sounds first.",
+        "markscheme": "Finding $t$ such that $7=10+4 \\sin \\left(\\frac{t}{2}\\right)$\n<marks>M1</marks>\n\n$\\sin \\left(\\frac{t}{2}\\right)=\\frac{-3}{4}$, that is $t=7.98$\n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040605,
+        "content": "Use the graph to find the length of time during the day when the harbour gates are closed. Give your answer in hours, to the nearest hour.",
+        "markscheme": "Since depth $<7$ from $8-11=3$ hours, from $2030-2330=3$ hours So the total is $3+3=6$ hours.\n<marks>A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423438,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "857f5ec8-afda-4345-b0b6-5ee8ef682c56",
+    "specification": "A tide gauge is modelled by  \n\\[\nf(t)=1.7+2.3\\sin\\!\\Big(\\tfrac{\\pi}{6}(t-1.2)\\Big),\n\\]\nwhere \\(t\\) is hours after midnight and \\(f(t)\\) is the water height (metres).  \nA second nearby gauge is modelled by  \n\\[\ng(t)=1.2+1.8\\cos\\!\\Big(\\tfrac{\\pi}{6}(t-3.1)\\Big).\n\\]\nAssume both models are valid for \\(0\\le t<24\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1057415,
+        "content": "State the amplitude, midline and period of \\(f\\).",
+        "markscheme": "- Amplitude \\(=2.3\\). <marks>A1</marks>  \n- Midline/mean \\(=1.7\\). <marks>A1</marks>  \n- Period \\(=\\dfrac{2\\pi}{\\pi/6}=12\\) h. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057416,
+        "content": "Find the first local maximum of \\(f\\): give the time \\(t_m\\) (in hours) and the corresponding height.",
+        "markscheme": "- \\(\\sin\\) attains \\(1\\) when \\(\\tfrac{\\pi}{6}(t-1.2)=\\tfrac{\\pi}{2}\\Rightarrow t=1.2+3=4.2\\) h. <marks>M1</marks>  \n- \\(f(4.2)=1.7+2.3(1)=4.0\\) m. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057417,
+        "content": "Solve \\(f(t)=2.0\\) for \\(0\\le t<24\\). Give answers to 3 s.f. (hours).",
+        "markscheme": "- \\(1.7+2.3\\sin\\Big(\\tfrac{\\pi}{6}(t-1.2)\\Big)=2.0\\Rightarrow \\sin\\Theta=\\dfrac{0.3}{2.3}=0.130435,\\ \\Theta=\\tfrac{\\pi}{6}(t-1.2).\\) <marks>M1</marks>  \n- \\(\\Theta=\\arcsin(0.130435)\\) or \\(\\pi-\\arcsin(0.130435)\\). <marks>M1</marks>  \n- \\(t\\approx 1.450,\\ 6.950,\\ 13.450,\\ 18.950\\) h (3 s.f.). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057418,
+        "content": "Find the first time \\(t>0\\) when the gauges read the same height, i.e. \\(f(t)=g(t)\\). Give \\(t\\) to 3 s.f. (hours).",
+        "markscheme": "- Solve \\(1.7+2.3\\sin\\!\\big(\\tfrac{\\pi}{6}(t-1.2)\\big)=1.2+1.8\\cos\\!\\big(\\tfrac{\\pi}{6}(t-3.1)\\big)\\) numerically (calculator). <marks>M1</marks>  \n- First solution \\(t\\approx2.1243\\) h. <marks>A1</marks>  \n- Accept any correct numerical method (intersection/solver) with 3 s.f. rounding. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057419,
+        "content": "Over \\(0\\le t<24\\), determine the intervals where \\(f(t)\\ge g(t)\\). Give endpoints to 3 s.f.",
+        "markscheme": "- Additional intersection points (calculator) in \\([0,24)\\): \\(t\\approx 2.1243,\\ 9.6839,\\ 14.1243,\\ 21.6839\\). <marks>M1</marks>  \n- Sign test of \\(f-g\\) on subintervals (midpoint check or table). <marks>M1</marks>  \n- \\(f\\ge g\\) on \\([2.124,\\,9.684]\\cup[14.124,\\,21.684]\\) (3 s.f.), including endpoints. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057420,
+        "content": "Let \\(h(t)=f(t)-g(t)\\). Show that \\(h\\) can be written in the form  \n\\[\nh(t)=R\\sin\\!\\Big(\\tfrac{\\pi}{6}t-\\varphi\\Big)+C,\n\\]\nand determine \\(R\\), \\(\\varphi\\) (in radians) and \\(C\\) correct to 3 s.f.",
+        "markscheme": "- Expand to \\(A\\sin(\\tfrac{\\pi}{6}t)+B\\cos(\\tfrac{\\pi}{6}t)+C\\):  \n  \\(A=2.3\\cos(1.2\\cdot\\tfrac{\\pi}{6})-1.8\\sin(3.1\\cdot\\tfrac{\\pi}{6})\\approx0.0632\\);  \n  \\(B=-2.3\\sin(1.2\\cdot\\tfrac{\\pi}{6})-1.8\\cos(3.1\\cdot\\tfrac{\\pi}{6})\\approx-1.2577\\);  \n  \\(C=1.7-1.2=0.5\\). <marks>M1</marks>  \n- Convert \\(A\\sin x+B\\cos x=R\\sin(x-\\varphi)\\) with \\(R=\\sqrt{A^2+B^2}\\approx1.259\\) and \\(\\cos\\varphi=\\dfrac{A}{R},\\ \\sin\\varphi=-\\dfrac{B}{R}\\Rightarrow \\varphi\\approx1.521\\) rad. <marks>M1</marks>  \n- Hence \\(h(t)\\approx 1.259\\,\\sin\\!\\big(\\tfrac{\\pi}{6}t-1.521\\big)+0.500\\). <marks>A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1447964,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "96b0cd25-e431-4472-8c46-f752003ed3d7",
+    "specification": "Consider the function $f(x)=\\cos x$, for $-\\pi \\leq x \\leq \\pi$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1021958,
+        "content": "Find the values of $x$ for which $f(x)=0$.",
+        "markscheme": "$$x=-\\frac{\\pi}{2}, x=\\frac{\\pi}{2}$\n<marks> A1 </marks> <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1021959,
+        "content": "Sketch the graph of $f$ on the grid provided below.\n![](https://cdn.mathpix.com/cropped/2025_07_03_a480ca6422133c8afaf9g-24.jpg?height=558&width=755&top_left_y=252&top_left_x=699)",
+        "markscheme": "- Correct cosine curve shape <marks> A1 </marks>\n- Approximately correct roots at $x=-\\frac{\\pi}{2}, \\frac{\\pi}{2}$ and maximum/minimum at $(0,1),( \\pm \\pi,-1)$ <marks> A1 </marks>\n- Approximately correct endpoints at $(-\\pi,-1),(\\pi,-1)$ <marks> A1 </marks>\n\n<note> Award <marks> A1 </marks> for approximately correct shape (standard cosine wave). Only if this mark is awarded, award <marks> A1 </marks> for roots at $x= \\pm \\frac{\\pi}{2}$ (allow $-1.7 \\leq x \\leq-1.4,1.4 \\leq x \\leq 1.7$ ) and maximum at $x=0,0.9 \\leq y \\leq 1.1$, minima at $x= \\pm \\pi,-1.1 \\leq y \\leq-0.9$. Award <marks> A1 </marks> for endpoints at $x= \\pm \\pi,-1.1 \\leq y \\leq-0.9$. </note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1408292,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "974349a1-c8e6-4c04-96b3-aeaee4de684d",
+    "specification": "Consider the equation\n\\[\n2\\cos(2x)-\\sin x=1,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062467,
+        "content": "Show that the equation may be written as\n\\[\n2\\cos^2x-\\sin x-2=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(2(2\\cos^2x-1)-\\sin x=1\\Rightarrow4\\cos^2x-2-\\sin x=1.\\) <marks>M1</marks>  \n- Simplify: \\(4\\cos^2x-\\sin x-3=0\\Rightarrow2\\cos^2x-\\sin x-2=0\\) (divide by 2). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062468,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(2(1-\\sin^2x)-\\sin x-2=0\\Rightarrow2-2\\sin^2x-\\sin x-2=0.\\)  \n  So \\(2\\sin^2x+\\sin x=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062469,
+        "content": "Solve \\(2\\sin^2x+\\sin x=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Factor: \\(\\sin x(2\\sin x+1)=0.\\) <marks>M1</marks>  \n- Hence \\(\\sin x=0\\) or \\(\\sin x=-\\dfrac{1}{2}.\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062470,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- From \\(\\sin x=0\\): \\(x=0,\\pi.\\) <marks>M1</marks>  \n- From \\(\\sin x=-\\dfrac{1}{2}\\): \\(x=\\dfrac{7\\pi}{6},\\dfrac{11\\pi}{6}.\\) <marks>M1</marks>  \n- State all four solutions: \\(x=0,\\pi,\\dfrac{7\\pi}{6},\\dfrac{11\\pi}{6}.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062471,
+        "content": "Sketch the graphs of \\(y=2\\cos(2x)-\\sin x\\) and \\(y=1\\) for \\(0\\le x\\le2\\pi\\), indicating the approximate intersection points corresponding to your solutions from part 4.",
+        "markscheme": "- Reasonable sketch of \\(y=2\\cos(2x)-\\sin x\\) showing oscillation of combined sine/cosine with correct general shape and period \\(\\pi\\). <marks>M1</marks>  \n- Draw horizontal line \\(y=1.\\) <marks>A1</marks>  \n- Show four intersection points in positions consistent with the four solutions found. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454701,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a11dd658-75bd-465a-a949-8685e8932db1",
+    "specification": "Let function be $f(x)=3 \\sin x+4 \\cos x$, for $-2 \\pi \\leq x \\leq 2 \\pi$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040595,
+        "content": "Sketch the graph of $f$.",
+        "markscheme": "Graph of $f(x)$ is :\n<marks>A1</marks>\n<marks>A1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_08_30_8bc3fed860c3a6b5e680g-24.jpg?height=714&width=1657&top_left_y=1836&top_left_x=245)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040596,
+        "content": "Find the amplitude, period and $x$ - intercept between $\\frac{-\\pi}{2}$ and 0",
+        "markscheme": "Amplitude is $\\frac{5-(-5)}{2}$\n\n\nThat is 10 <marks>A1</marks>\n\n\nPeriod is $2 \\pi \\quad$\n<marks>A1</marks>\n\n$x$ - intercept is -0.927 \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040597,
+        "content": "Hence write $f(x)$ in the form $p \\sin (q x+r)$",
+        "markscheme": "So $p=5, q=1$ and $r=0.927 \\quad$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n\n\nThe function is $f(x)=5 \\sin (x+0.927) \\quad$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040598,
+        "content": "Find the $x$-coordinates of the points where $f$ has a maximum.",
+        "markscheme": "From the graph, $x$-coordinates of the points where $f$ has a maximum is -5.60 and $0.64 \\quad$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040599,
+        "content": "Write down the two values of $k$ for which the equation $f(x)=k$ has exactly two solutions.",
+        "markscheme": "Value of $k$ is -5 and $5 \\quad$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423437,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "b124ed0b-1c4a-4231-9d67-7663ea3c7c91",
+    "specification": "The graph of $y=p \\cos (q x)+r$, for $-5 \\leq x \\leq 14$ is shown below. Minimum point is at $(0,-3)$ and maximum point is at $(4,7)$.\n![](https://cdn.mathpix.com/cropped/2025_08_30_8bc3fed860c3a6b5e680g-05.jpg?height=698&width=1046&top_left_y=713&top_left_x=245)",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040569,
+        "content": "Find the value of $p, q$ and $r$.",
+        "markscheme": "Amplitude is $p$, that is $\\frac{-3(-7)}{2}$\n\n$p=\\frac{-3-7}{2}=-5$\n<marks>A1</marks>\n\nPeriod is $\\frac{2 \\pi}{q}$\n\nThat is $8=\\frac{2 \\pi}{q}$\n<marks>M1</marks>\n\n$q=\\frac{2 \\pi}{8}=\\frac{\\pi}{4}$\n<marks>A1</marks>\n\nValue of $r$ is $\\frac{7-3}{2}$\n\n$r=2$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040570,
+        "content": "The equation $y=k$ has exactly two solutions. Find the value of such $k$.",
+        "markscheme": "For exactly two solutions of $p \\cos (q x)+r=k$ from the graph, we can see it happens when $k$ is -3\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423427,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8d55ee5b-0836-42c9-9bc9-4217a705d138",
+    "specification": "Consider the function $g(x)=3 \\sin(2x)$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078849,
+        "content": "Write down the period of $g$.",
+        "markscheme": "- Period is $\\frac{2\\pi}{2}$ <marks>M1</marks>\n- $\\pi$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078850,
+        "content": "Sketch the curve of $g$, for $0 \\leq x \\leq 2\\pi$.",
+        "markscheme": "- Graph of $g$:\n![](https://pub-images.revisiondojo.com/plots/b0096c34-07ca-4ba8-9433-581f432d28f0.png) <marks>A1</marks> <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078851,
+        "content": "Write down the number of solutions for $g(x)=2$, for $0 \\leq x \\leq 2\\pi$.",
+        "markscheme": "- When $y=2$ intersects the above graph, there are 4 intersection points.\n- 4 solutions <marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463058,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9edcd881-8da0-4a28-b6da-7d63d5248dc4",
+    "specification": "Consider the function $f(x) = \\sin(x)$ and its transformations.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1069348,
+        "content": "Find the expression for the function $g(x)$ obtained by reflecting $f(x)$ in the x-axis and then translating it 3 units up.",
+        "markscheme": "- Reflect in x-axis: $f(x) = \\sin(x)$ becomes $-\\sin(x)$ <marks>A1</marks>\n\n- Translate 3 units up: $g(x) = -\\sin(x) + 3$ <marks>A1</marks>\n\n2 marks total\n\n<note>Both steps must be applied in the correct order</note>\n<note>When translating vertically, add or subtract the units from the function</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069349,
+        "content": "Determine the expression for the function $h(x)$ obtained by stretching $f(x)$ horizontally by a factor of 2 and then translating it 5 units to the right.",
+        "markscheme": "- Apply horizontal stretch by factor of 2: $\\sin(\\frac{x}{2})$ <marks>A1</marks>\n\n- Apply translation 5 units right: $h(x) = \\sin(\\frac{x-5}{2})$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks only if final answer is completely correct</note>\n<note>Remember that for horizontal transformations, the changes happen inside the parentheses</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457261,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "affb227a-5e82-4c37-b698-bd76b121e8ba",
+    "specification": "Consider a function $f$, such that $f(x) = 5.8\\sin\\left(\\frac{\\pi}{6}(x + 1)\\right) + b$, $0 \\leq x \\leq 10$, $b \\in \\mathbb{R}$.\n\nThe function $f$ has a local maximum at the point $(2, 21.8)$, and a local minimum at $(8, 10.2)$.\n\nA second function $g$ is given by $g(x) = p\\sin\\left(\\frac{2\\pi}{9}(x - 3.75)\\right) + q$, $0 \\leq x \\leq 10$; $p$, $q \\in \\mathbb{R}$.\n\nThe function $g$ passes through the points $(3, 2.5)$ and $(6, 15.1)$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1078930,
+        "content": "Find the period of $f$.",
+        "markscheme": "- Correct approach <marks>M1</marks>\n  e.g. $\\frac{\\pi}{6} = \\frac{2\\pi}{\\text{period}}$ (or equivalent)\n\n- period = 12 <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078931,
+        "content": "Find the value of $b$.",
+        "markscheme": "- Valid approach <marks>M1</marks>\n  e.g. $\\frac{\\text{max} + \\text{min}}{2}$, $b = \\text{max} - \\text{amplitude}$\n  $\\frac{21.8 + 10.2}{2}$, or equivalent\n\n- $b = 16$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078932,
+        "content": "Hence, find the value of $f(6)$.",
+        "markscheme": "- Attempt to substitute into **their** function <marks>M1</marks>\n  $5.8\\sin\\left(\\frac{\\pi}{6}(6 + 1)\\right) + 16$\n\n- $f(6) = 13.1$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078933,
+        "content": "Find the value of $p$ and the value of $q$.",
+        "markscheme": "- Valid attempt to set up a system of equations <marks>M1</marks>\n\n- Two correct equations <marks>A1</marks>\n  $$ \\begin{aligned} p\\sin\\left(\\frac{2\\pi}{9}(3 - 3.75)\\right) + q &= 2.5 \\\\ p\\sin\\left(\\frac{2\\pi}{9}(6 - 3.75)\\right) + q &= 15.1 \\end{aligned} $$\n\n- Valid attempt to solve system <marks>M1</marks>\n\n- $p = 8.4$, $q = 6.7$ <marks>A1</marks> <marks>A1</marks>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078934,
+        "content": "Find the value of $x$ for which the functions have the greatest difference.",
+        "markscheme": "- Attempt to use $|f(x) - g(x)|$ to find maximum difference <marks>M1</marks>\n\n- $x = 1.64$ <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463118,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c6af9f4d-1821-4fb0-9a4d-de9aa10c56f6",
+    "specification": "Consider the equation\n\\[\n3\\cos(2x)=1-\\sin x,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062497,
+        "content": "Show that the equation may be written as\n\\[\n6\\cos^2x+\\sin x-4=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(3(2\\cos^2x-1)=1-\\sin x\\Rightarrow6\\cos^2x-3=1-\\sin x.\\) <marks>M1</marks>  \n- Rearrange: \\(6\\cos^2x-4+\\sin x=0\\Rightarrow6\\cos^2x+\\sin x-4=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062498,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(6(1-\\sin^2x)+\\sin x-4=0\\Rightarrow6-6\\sin^2x+\\sin x-4=0.\\)  \n  So \\(6\\sin^2x-\\sin x-2=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062499,
+        "content": "Solve \\(6\\sin^2x-\\sin x-2=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Quadratic formula:  \n  \\(\\displaystyle\\sin x=\\frac{1\\pm\\sqrt{1-4(6)(-2)}}{12}\n  =\\frac{1\\pm\\sqrt{1+48}}{12}\n  =\\frac{1\\pm7}{12}.\\) <marks>M1</marks>  \n- Thus \\(\\sin x=\\dfrac{2}{3}\\) or \\(\\sin x=-\\dfrac{1}{2}.\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062500,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- From \\(\\sin x=\\dfrac{2}{3}\\):  \n  \\(x=\\arcsin\\!\\Bigl(\\dfrac{2}{3}\\Bigr),\\;x=\\pi-\\arcsin\\!\\Bigl(\\dfrac{2}{3}\\Bigr).\\) <marks>M1</marks>  \n- From \\(\\sin x=-\\dfrac{1}{2}\\):  \n  \\(x=\\dfrac{7\\pi}{6},\\dfrac{11\\pi}{6}.\\) <marks>M1</marks>  \n- List all four solutions in exact form. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062501,
+        "content": "Sketch the graphs of \\(y=3\\cos(2x)\\) and \\(y=1-\\sin x\\) for \\(0\\le x\\le2\\pi\\), indicating approximate intersections matching the solutions from part 4.",
+        "markscheme": "- Sketch \\(y=3\\cos(2x)\\) with amplitude 3 and period \\(\\pi.\\) <marks>M1</marks>  \n- Sketch \\(y=1-\\sin x\\) (sine wave reflected in the x-axis and shifted up by 1). <marks>A1</marks>  \n- Show four intersection points at positions consistent with the four solutions found. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454707,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "cf73df74-e1a6-452d-a23a-ade3bc2a2c15",
+    "specification": "The depth, $h(t)$ metres, of water at the entrance to a harbour at $t$ hours after midnight on a particular day is given by $h(t)=8+4 \\sin \\left(\\frac{\\pi t}{6}\\right)$, $0 \\leq t \\leq 24$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040573,
+        "content": "Find the maximum depth and the minimum depth of the water.",
+        "markscheme": "Either finding depths graphically, using $\\sin \\left(\\frac{\\pi t}{6}\\right)= \\pm 1$ or solving $h^{\\prime}(t)=0$ for $t$ \n<marks>M1</marks>\n\n$h(t)_{\\text {max }}=12 \\mathrm{~m}$ and $h(t)_{\\text {min }}=4 \\mathrm{~m}$ \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040574,
+        "content": "Find the values of $t$ for which $h(t) \\geq 8$",
+        "markscheme": "Attempting to solve $8+4 \\sin \\left(\\frac{\\pi t}{6}\\right)=8$ algebraically or graphically. \n<marks>M1</marks>\n\n$t \\in[0,6] \\cup[12,18] \\cup\\{24\\}$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423430,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e43d52a0-e87e-4ae9-b608-d0d7e5a1c7b3",
+    "specification": "The function $f$ is defined by $f(x)=30 \\sin 3 x \\cos 3 x, 0 \\leq x \\leq \\frac{\\pi}{3}$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040562,
+        "content": "Write down an expression for $f(x)$ in the form $a \\sin 6 x$, where $a$ is an integer.",
+        "markscheme": "Using sine double angle formula,\n<marks>M1</marks>\n\n$30 \\sin 3 x \\cos 3 x=\\frac{30}{2} \\sin 6 x$ \n\nThat is $15 \\sin 6 x$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040563,
+        "content": "Find the period of $f$.",
+        "markscheme": "Period is $\\frac{2 \\pi}{6}$ \n<marks>M1</marks>\n\nThat is $\\frac{\\pi}{3}$ \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040564,
+        "content": "Solve $f(x)=0$, and give your answers in terms of $\\pi$.",
+        "markscheme": "Now for $15 \\sin 6 x=0$, that is $6 x=0, \\pi, 2 \\pi x=0, \\frac{\\pi}{6}, \\frac{\\pi}{3}$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423424,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b3db527c-2517-4cc1-88a4-c1852dd21f5c",
+    "specification": "Let $f(x)=4 \\sin \\left(3x+\\frac{\\pi}{2}\\right)$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078941,
+        "content": "For what values of $k$ will $f(x)=k$ have no solutions?",
+        "markscheme": "- State the range of the sine function is $[-1, 1]$\n- Determine the range of the function $f(x)$ is $[-4, 4]$ <marks>M1</marks>\n- State the condition for solutions to exist is $-4 \\leq k \\leq 4$\n- State the values for no solutions: $k > 4$ or $k < -4$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463120,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b3e8b197-a564-4fc7-a0bc-fb638844f86f",
+    "specification": "Consider the function $f(x) = a \\sin(bx + c) + d$, where $a$, $b$, $c$, and $d$ are constants.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 786096,
+        "content": "Sketch the graph of $f(x) = 2 \\sin(3x - \\frac{\\pi}{4}) + 1$ over the interval $0 \\leq x \\leq 2\\pi$.\n",
+        "markscheme": "![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/b8ef73e0-3a02-47ba-b1b6-898f9763ee4a)\n\n- Correct amplitude $a = 2$ <marks>1 mark</marks>\n\n- Correct angular frequency $b = 3$ (period = $\\frac{2\\pi}{3}$) <marks>1 mark</marks>\n\n- Correct phase shift $\\frac{\\pi}{12}$ right (from $c = -\\frac{\\pi}{4}$) <marks>1 mark</marks>\n\n- Correct vertical shift $d = 1$ upward <marks>1 mark</marks>\n\n- Graph shows at least one complete cycle with correct shape <marks>1 mark</marks>\n\n- Key points correctly labeled (maxima at $1 \\pm 2$, minima at $1 \\mp 2$) <marks>1 mark</marks>\n\n<note>Graph must show correct:\n- Shape\n- Amplitude\n- Period\n- Phase shift\n- Vertical shift</note>\n\n<examTip>Remember to show at least one complete cycle to demonstrate understanding of period</examTip>\n\n<marks>6 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 786097,
+        "content": "Determine the amplitude, period, phase shift, and vertical shift of the function $f(x) = 2 \\sin(3x - \\frac{\\pi}{4}) + 1$.",
+        "markscheme": "- Amplitude = $|a| = |2|$ = 2 <marks>1 mark</marks>\n\n- Period = $\\frac{2\\pi}{|b|} = \\frac{2\\pi}{|3|} = \\frac{2\\pi}{3}$ <marks>1 mark</marks>\n\n- Phase shift = $-\\frac{c}{b} = -\\frac{-\\pi/4}{3} = \\frac{\\pi}{12}$ units right <marks>1 mark</marks>\n\n- Vertical shift = $d = 1$ unit up <marks>1 mark</marks>\n\n<note>All components must be correctly identified for full marks</note>\n\n<examTip>Remember that phase shift is negative of $\\frac{c}{b}$ when given in standard form $f(x) = a\\sin(bx + c) + d$</examTip>\n\n<marks>4 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 786098,
+        "content": "Find the composite function $g(f(x))$ if $g(x) = \\cos(x)$.",
+        "markscheme": "- Identify $f(x) = 2\\sin(3x - \\frac{\\pi}{4}) + 1$ <marks>1 mark</marks>\n\n- Recognize that $g(x) = \\cos(x)$ <marks>1 mark</marks>\n\n- Correctly substitute $f(x)$ into $g(x)$ to get $g(f(x)) = \\cos(2\\sin(3x - \\frac{\\pi}{4}) + 1)$ <marks>1 mark</marks>\n\n<note>Award full marks if student shows clear understanding of function composition, even if intermediate steps are not explicitly written</note>\n\n<examTip>When composing functions, work from inside out - first identify the inner function $f(x)$, then apply the outer function $g(x)$</examTip>\n\n<marks>3 marks total</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 823093,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "c77082e6-e7a0-450e-b956-5699cf7945d2",
+    "specification": "Consider the function $f(x) = \\sin(x)$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078892,
+        "content": "Find the equation of the function $g(x)$ obtained by translating $f(x)$ 2 units up.",
+        "markscheme": "- Recognize vertical translation: $g(x) = f(x) + 2$ <marks>M1</marks>\n\n- State final equation: $g(x) = \\sin(x) + 2$ <marks>A1</marks>\n\n<marks>2 marks total</marks>\n\n<note>Accept equivalent forms like $g(x) = 2 + \\sin(x)$</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078893,
+        "content": "Find the equation of the function $h(x)$ obtained by reflecting $f(x)$ in the y-axis.",
+        "markscheme": "- Attempt to replace $x$ with $-x$ in $f(x)$: $h(x) = f(-x)$ <marks>M1</marks>\n\n- Substitute function: $h(x) = \\sin(-x)$\n\n- State final answer: $h(x) = -\\sin(x)$ <marks>A1</marks>\n\n<marks>2 marks total</marks>\n\n<note>Award full marks for correct final answer with clear working</note>\n\n<examTip>Remember that reflecting in the y-axis means replacing $x$ with $-x$ in the original function</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078894,
+        "content": "Find the equation of the function $k(x)$ obtained by compressing $f(x)$ horizontally by a factor of 3.",
+        "markscheme": "- Attempt to apply horizontal compression by multiplying $x$ by 3 inside the function <marks>M1</marks>\n\n- State final equation: $k(x) = \\sin(3x)$ <marks>A1</marks>\n\n<marks>2 marks total</marks>\n\n<note>Accept equivalent forms like $k(x) = f(3x)$</note>\n\n<examTip>For horizontal transformations, the change is made to $x$ inside the function</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463087,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "cae9edfc-3be7-45b5-83c9-6b9754a01481",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079386,
+        "content": "Graph the function $p(x) = 2\\cos(x + \\frac{\\pi}{4})$ for $-2\\pi \\le x \\le 2\\pi$.",
+        "markscheme": "- Correctly identify amplitude = 2 <marks>A1</marks>\n\n- Period = $2\\pi$ <marks>A1</marks>\n\n- Phase shift = $\\frac{\\pi}{4}$ units left <marks>A1</marks>\n\n- Graph oscillates between $y = -2$ and $y = 2$ <marks>A1</marks>\n\n- Correct shape of cosine curve with smooth, continuous oscillations <marks>A1</marks>\n\n![Image](https://pub-images.revisiondojo.com/plots/941f4d4f-b238-46c3-810c-2e829986e0e9.png)\n\n5 marks total\n\n<note>Graph must show at least one complete period</note>\n\n<examTip>When graphing transformed cosine functions, always plot key points at multiples of $\\frac{\\pi}{2}$ from the shifted origin</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079387,
+        "content": "Graph the function $q(x) = \\cos(3x) - 1$ for $-\\pi \\le x \\le \\pi$.",
+        "markscheme": "- Identify period: $\\frac{2\\pi}{3}$ <marks>A1</marks>\n\n- Identify amplitude: 1 <marks>A1</marks>\n\n- Identify vertical shift: -1 <marks>A1</marks>\n\n- Correctly plot maximum value at 0 and minimum value at -2 <marks>A1</marks>\n\n- Draw smooth cosine curve with correct shape <marks>A1</marks>\n\n![Image](https://pub-images.revisiondojo.com/plots/c33993bb-f3b4-4320-91d7-6f21b3b4bce9.png)\n\n5 marks total\n\n<examTip>Start by plotting key points where x = 0, $\\frac{\\pi}{3}$, $\\frac{2\\pi}{3}$ to ensure correct period</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463450,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "dd114709-7a81-4b71-a326-e6e67fb8d44a",
+    "specification": "The depth of liquid in a harbour is modelled by the function $$d(t) = p\\cos(qt) + 7.5$$, for $$0 \\leqslant t \\leqslant 12$$, where $$t$$ is the number of hours after peak tide.\n\nAt peak tide, the depth is 9.7 metres.\n\nAt low tide, which is 7 hours later, the depth is 5.3 metres.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078465,
+        "content": "Find the value of $p$.",
+        "markscheme": "- Attempt to substitute $t=0$ into the equation: $9.7 = p\\cos(0) + 7.5$ <marks>M1</marks>\n\n- Calculate the value of $p$: $p = 2.2$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078466,
+        "content": "Find the value of $q$.",
+        "markscheme": "- Valid approach to find $q$ <marks>M1</marks>\n  *eg* $q = \\frac{2\\pi}{\\text{period}}$, period is 14, or substituting a point: $5.3 = 2.2\\cos(7q) + 7.5$\n\n- Calculate the value of $q$: $q = \\frac{2\\pi}{14} = \\frac{\\pi}{7}$ <marks>A1</marks>\n\n2 marks total\n\n<note>Do not accept degrees.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078467,
+        "content": "Use the model to find the depth of the liquid 10 hours after peak tide.",
+        "markscheme": "- Valid approach involving substitution of $t=10$ <marks>M1</marks>\n  *eg* $d(10)$, $2.2\\cos\\left(\\frac{10\\pi}{7}\\right) + 7.5$\n\n- Calculate the depth: $7.01$ (m) <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462804,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e5dc41db-c7d6-43fb-b956-30fcc39e53c2",
+    "specification": "Let $f(x)=2 \\sin (3 x-1)$ and $g(x)=x^{2}$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079099,
+        "content": "Describe the sequence of transformations from $y=\\sin x$ to $f(x)$.",
+        "markscheme": "Vertical stretch scale factor $2$ <marks>A1</marks>\n\n**EITHER**\nHorizontal translation $1$ unit to the right <marks>A1</marks>\nHorizontal stretch scale factor $\\frac{1}{3}$ <marks>A1</marks>\n\n**OR**\nHorizontal stretch scale factor $\\frac{1}{3}$ <marks>A1</marks>\nHorizontal translation $\\frac{1}{3}$ unit to the right <marks>A1</marks>\n\n**Note:** Award marks for identifying the correct transformations. The magnitude of the horizontal translation depends on the order of transformations.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079100,
+        "content": "Solve the inequality $f(x) \\geq g(x)$.",
+        "markscheme": "Evidence of finding intersection points using a graphing calculator <marks>M1</marks>\n$-1.36 \\leq x \\leq -0.832$ or $0.354 \\leq x \\leq 1.14$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463235,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f41875c1-1d35-4d9a-b621-e2f3f42d866c",
+    "specification": "Consider the function $f(x)=e^{2 x}$ and $g(x)=\\sin \\left(\\frac{\\pi x}{2}\\right)$, where $x$ is in radians.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078911,
+        "content": "Find the period of the function $f \\circ g$",
+        "markscheme": "Function $(f \\circ g)(x)=e^{2 \\sin \\left(\\frac{\\pi x}{2}\\right)}$ <marks>M1</marks>\n\nPeriod of $e^{2 \\sin \\left(\\frac{\\pi x}{2}\\right)}$ is period of $\\sin \\left(\\frac{\\pi x}{2}\\right)$, that is $\\frac{2 \\pi}{\\pi/2}=4$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078912,
+        "content": "Find the intervals for which $(f \\circ g)(x)>4$",
+        "markscheme": "Graphing $(f \\circ g)$ and line $y=4$ <marks>M1</marks>\n\n![](https://pub-images.revisiondojo.com/plots/70236876-7b0c-4290-a2ca-2ed6c21c6155.png)\n\nThe first positive interval is $(0.488, 1.51)$ <marks>A1</marks>\n\nThen we add 4 (period) to obtain the next interval.\n\nIntervals are: $x \\in(0.488+4 k, 1.51+4 k), k \\in \\mathbb{Z}$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463103,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f5696bfd-1926-4113-a76e-2235e4cdd049",
+    "specification": "A formula for the depth $d$ meters of water in a harbour at a time $t$ hours after midnight is $d=P+Q \\cos \\left(\\frac{\\pi t}{6}\\right), 0 \\leq t \\leq 24$ where $P$ and $Q$ are positive constants. Here $(6,8.2)$ is a minimum point and $(12,14.6)$ is a maximum point.\n![](https://cdn.mathpix.com/cropped/2025_08_30_8bc3fed860c3a6b5e680g-22.jpg?height=655&width=1586&top_left_y=850&top_left_x=245)",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040591,
+        "content": "Find the value of $Q$ and $P$",
+        "markscheme": "$$Q=\\frac{14.6-8.2}{2}$\n\nValue of $Q$ is 3.2\n<marks>A1</marks>\n\n$P=\\frac{14.6+8.2}{2}$\n\nValue of $P$ is 11.4\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040592,
+        "content": "Find the first time in the 24 -hour period when the depth of the water is 10 meters.",
+        "markscheme": "To find $t$ as $10=11.4+3.2 \\cos \\left(\\frac{\\pi t}{6}\\right)$\n<marks>M1</marks>\n\nUsing the calculator, first time $t$ is 3.86\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040593,
+        "content": "Use the symmetry of the graph to find the next time when the depth $d$ is 10 m .",
+        "markscheme": "By symmetry, next time is $12-3.86=8.14$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040594,
+        "content": "Hence find the time intervals in the 24 -hour period during which the water is less than 10 m deep.",
+        "markscheme": "First interval is from 3.86 to 8.14\n\nThis will happen again, after 12 hours later, so $3.86+12$ to $8.14+12$ \n<marks>M1</marks>\n\nThat is 15.86 to 20.14\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423436,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

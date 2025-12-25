@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "070a7449-b835-4acc-8256-8d2292b516c2",
+    "specification": "A hospital system is visualizing patient data to track the spread of infectious diseases.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458507,
+        "content": "Define the term \"visualization\" in a medical data context.",
+        "markscheme": "- Graphical representation of data to allow quick analysis <marks>1 mark</marks>\n\n- Applied to health data to display infection spread patterns over time <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458508,
+        "content": "Identify two reasons why visualization is useful for tracking disease spread.",
+        "markscheme": "- Quickly highlights trends and hotspots <marks>1 mark</marks>\n\n- Allows predictive analysis for potential outbreaks <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458509,
+        "content": "Explain two challenges that could arise when visualizing large sets of patient data.",
+        "markscheme": "### Challenge 1\n\n- Handling large datasets requires significant processing power <marks>1 mark</marks>\n\n- High volume of data can slow down real-time analysis <marks>1 mark</marks>\n\n- Data storage and retrieval complexity <marks>1 mark</marks>\n\n### Challenge 2\n\n- Patient data privacy concerns <marks>1 mark</marks>\n\n- Strict data security measures are needed to protect sensitive information <marks>1 mark</marks>\n\n- Balancing data utility with confidentiality <marks>1 mark</marks>\n\n<note>Award up to 3 marks for each challenge discussed</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 829392,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "0fb6b68c-af3f-4d1f-96e0-8cad664fac20",
+    "specification": "Ralph owns a furniture store that trades in second-hand furniture, lamps and musical instruments. He buys these items, repairs them where necessary and then resells them. He calculates the value of each item using the information below: - type: furniture, lamp, musical instrument\n- brand recognition: 1 (low), 2 (medium), 3 (high)\n- condition: \"very good\", \"good\", \"needs repair\"\n- estimated volume of item: maximum volume accepted is 2000 dm³ (note that 1 dm³ = 1 litre). Ralph is going to use a spreadsheet to model this information.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331310,
+        "content": "Copy and complete the following table showing the variables, each variable's data type and range of values that would represent the information shown above.",
+        "markscheme": "Award up to [3 max].\n\nNormalization leads to a reduction in the chance of data redundancy occurring;\nBecause each item of data only occurs on one location in the database;\nTherefore this can reduce the possibility of update anomalies occurring; More efficient use of memory;\n\nNormalization reduces the likelihood of update anomalies occurring;\nBecause each item of data only occurs on one location in the database;\nTherefore if the data is edited there is no chance that the data may exist in its original form anywhere else in the database;\n\nNormalization leads to smaller tables with less information in each row;\nThis leads to a reduction of input/output transfers;\nWhich means that the likelihood of CPU activities being suspended are reduced/the CPU is able to work at full capacity;\n\nNote: Do not award marks between clusters.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331311,
+        "content": "Using the above rules, construct the pseudocode that will help Ralph in deciding whether to buy an item.",
+        "markscheme": "Use a text field for the School_phone_no with a length of 9 characters (Accept limit check);\nUse an input mask such as 000000000 to ensure only numbers can be entered;\nUse a validation rule to ensure the first three entries can only be \"065\"\nAccept format check;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331312,
+        "content": "Describe two items that would have a calculated value of more than $90.",
+        "markscheme": null,
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331313,
+        "content": "Calculate the selling price of a top brand guitar with a volume of 96 dm³ that was damaged. You should show your working.",
+        "markscheme": "Award up to [2 max].\n\nSome values are not atomic in the Student_Choice and School_phone_no fields/attributes;\nrepeat rows for students with multiple choices / phone numbers with one choice per row;\nEach record must have a unique key;\nFor Student_Choice have three columns, Stud_Choice1, Stud_Choice2 and Stud_Choice3, with null values (or default values set to \"none\") as appropriate or two columns for School_phone_no;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331314,
+        "content": "With the help of a diagram, suggest an appropriate design for a spreadsheet used to calculate the final selling price, following this model.",
+        "markscheme": "Award up to [8 max].\n\nAlternative 1\n\nFor a three table solution:\n\nStudent table\nAward [1] for primary key: student_ID // Do not accept other suggestions for the primary key.\nAward [1] for attributes relating to student eg First_Name\nFamily_Name\nDate_of_birth\nNote: do not penalize additional attributes such as Student_choice.\n\nSchool table\nAward [1] for primary key. Either school_Name or user defined key such as\nSchoollD // Do not accept a composite key.\nAward [1] for attributes relating to school such as: School(School_Name)\nSchool_Post_code,\nSchool_phone_no.\nNote: do not penalize additional attributes such as Student_choice.\n\nStudent choice Table/Instrument table\nAward [1] for primary key. Either user-defined or a composite key.\nAward [1] for attributes relating to choice such as Student_choice/Instrument choice\n\nAward [1] for each foreign key up to a maximum of [2 max].\n\nExample of three table solution\n\nSTUDENT (Student ID, First_Name, Family_Name, Date_of_Birth)\nSCHOOL (School Name, School_PostCode, School_Phone_no)\nSTUDENT CHOICE (Choice ID, Student_ID*, School_Name*, Choice)\nNote: should candidates provide other reasonable solutions, please contact your Team Leader.\n\nAlternative 2\n\nFor a four table solution\n\nStudent table\nAward [1] for primary key: student_ID // Do not accept other primary keys\nAward [1] for attributes relating to student eg First_Name\nFamily_Name\nDate_of_birth\nNote: do not penalize additional attributes such as Student_choice.\n\nSchool table\nAward [1] for primary key. Either school_Name or user defined key such as\nSchoollD // Do not accept a composite key\nAward [1] for attributes relating to school such as: School(School_Name)\nSchool_Post_code\nSchool_phone_no\nNote: do not penalize for additional second School_Phone_no field.\n\nStudent choice Table/Instrument table\nAward [1] for primary key. Either Lesson_ID or Instrument_ID // Do not accept a composite key.\nAward [1] for attributes relating to choice such as Student_choice/Instrument choice.\n\nDetails Table/Lessons Table\nAward [1] for primary key. Any ID or composite.\nAward [1] for the correct foreign key in this table.\nNote: This is the only table in which marks can be awarded for the use of a composite [primary] key.\n\nExample of four table solution\nSTUDENT (Student ID, First_Name, Family_Name, Date_of_Birth)\nSCHOOL (School Name, School_PostCode, School_Phone_no)\nSTUDENTCHOICE(Lesson ID, Instrument)\nDETAILS (Lesson ID*, Student ID*, School Name*)\nNote: should candidates provide other reasonable solutions, please contact your Team Leader.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331315,
+        "content": "Identify two tests that should be included in the test plan for this model.",
+        "markscheme": "2NF allows non-prime attributes to be functionally dependent on non-prime attributes which means there are transitive dependencies at 2 NF ;\nWhile 3NF allows non-prime attributes to be functionally dependent only on the primary / super key and is already in 2 NF ;\nTherefore it is not possible for update anomalies to occur when a database is in 3NF;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1167241,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18M.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "130123d4-58ac-4daf-9f58-aa1bde42936e",
+    "specification": "An old set of 2D animated cartoons from the 1940s has been discovered and it is decided to modify them to turn them into 3D animation.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854007,
+        "content": "Define the term _visualization_.",
+        "markscheme": "<marks>1 mark</marks>\n\nThe creation of a human interpretable image from data;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854008,
+        "content": "Explain **two** technical implications of implementing a 3D animation in this way.",
+        "markscheme": "### Method #1\n\n- Rendering for non-interactive media such as animations is a much slower process than for interactive media/games <marks>1 mark</marks>\n- Rendering times for individual frames may vary from a few seconds to days depending on the complexity of the scene <marks>1 mark</marks>\n- Rendered frames are stored to a hard disk and then transferred to other media for playback <marks>1 mark</marks>\n\n### Method #2\n\n- 3D rendering is computationally resource hungry <marks>1 mark</marks>\n- Computer processing power has increased rapidly and greatly over the years <marks>1 mark</marks>\n- Allowing a much higher degree of photorealism / realistic rendering <marks>1 mark</marks>\n\n<note>Award \\[6 max\\]</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854009,
+        "content": "Outline the need for rendering in the creation of the animated 3D characters.",
+        "markscheme": "<markscheme>\n### Method #1\n\nRendering is needed in the creation of animated 3D characters because:\n\n- The characters are defined as mathematical models <marks>1 mark</marks>\n- They will need rendering to give a 3D effect <marks>1 mark</marks>\n\n<note>Allow mark for explanation of rendering</note>\n\n### Method #2 \n\n- Each movement will need to be fluid <marks>1 mark</marks>\n- The animation is less interesting with flat figures <marks>1 mark</marks>\n\n<note>Allow mark for explanation of rendering</note>\n\n<totalMarks>4</totalMarks>\n</markscheme>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149240,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "175f56b0-b079-4803-b908-2d9b3a450a73",
+    "specification": "With the aid of a diagram, explain how fractal algorithms are able to generate terrain that looks realistic, starting from a simple rectangle.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854017,
+        "content": "Explain how fractal algorithms are able to generate terrain that looks realistic, starting from a simple rectangle.",
+        "markscheme": "Here is the markscheme formatted with LaTeX math and other changes related to fractal algorithms generating realistic terrain:\n\nExplain how fractal algorithms are able to generate terrain that looks realistic, starting from a simple rectangle.\n\nAward marks as shown below up to <marks>4 marks max</marks>.\n\n- Fractal algorithms use recursion/iteration to generate self-similar patterns $\\quad$ <marks>1 mark</marks>\n- Starting with a simple shape (e.g. rectangle), the algorithm subdivides the shape into smaller parts $\\quad$ <marks>1 mark</marks>\n- Each smaller part is then modified/transformed based on a set of rules $\\quad$ <marks>1 mark</marks>\n  - E.g. scaling, rotating, displacing the parts randomly within constraints\n- The process is repeated recursively on the smaller parts to add detail $\\quad$ <marks>1 mark</marks>\n\n<examTip>Mention that the recursive nature and self-similarity of fractals allow for realistic terrain generation by adding detail at finer scales.</examTip>\n\n<note>Do not accept verbatim answers from the Case Study.</note>\n\n<totalMarks>4</totalMarks>5d:T407,### Method #1\n\nThere are many variables that affect weather patterns $\\$$\nSome of these variables are unknown or difficult to model accurately\n$\\$$\nOver a short time period, the effects of these unknown variables are small <marks>1 mark</marks>\nHowever, over longer time periods, the effects of these unknown variables accumulate <marks>1 mark</marks>\n\nThis leads to increasing inaccuracies in long-range forecasts <marks>1 mark</marks>\n<commonMistake>\nFailing to recognize the compounding effect of small errors over time\n</commonMistake>\n\n### Method #2\n\nWeather forecasting models rely on approximations and simplifications $\\$$\nThese approximations work well for short-term forecasts <marks>1 mark</marks>\nBut over longer time periods, the errors from these approximations accumulate <marks>1 mark</marks>\n\nSmall errors in initial conditions can also lead to large deviations over time (butterfly effect) <marks>1 mark</marks>\nMaking long-range forecasts increasingly inaccurate <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>5e:T4c7,### Method #1\n\nThe quantity and/or direction of diffusion of CO2 and fine particulates could be represented in 3D by the software using:\n\n- Color plots to map the emissions <marks>A1</marks>\n- Over the whole duration of the test in a 3D space <marks>A1</marks>\n- Choosing an intuitive color scheme to show how the density evolves over time <marks>A1</marks>\n\nFor example, plotting 3D points for CO2 with vectors $x$, $y$, $z$, where:\n- $x$ = time\n- $y$ = density of CO2 \n- $z$ = temperature <marks>A1</marks>\n\n<note>Do not accept generic answers that describe the process of 'rendering'</note>\n\n### Method #2\n\nWith relation to the activities that the software of an ECU has to perform, one reason why the auto-diagnostic program in the ECU depends upon the make and model of the vehicle is:\n\n- Different vehicles have different uses, so it doesn't make sense to have the same firmware for different requirements <marks>2 marks</marks>\n\n### Method #3\n\n- Different models operate at different parameters, requiring different algorithms <marks>2 marks</marks>\n\n### Method #4 \n\n- Different countries may have different regulations, therefore requiring country-specific ECUs for the same model/type of car <marks>2 marks</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1128935,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-16M.3.HL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1929d0c7-b27c-4114-902b-70c7b5676a5b",
+    "specification": "A food retailer visualizes customer data to analyze purchasing trends.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458555,
+        "content": "Outline the purpose of using dashboards for data visualization.",
+        "markscheme": "- Present multiple metrics/KPIs in a single consolidated view <marks>1 mark</marks>\n\n- Enable quick, real-time analysis to support data-driven decision-making <marks>1 mark</marks>\n\n- Improve data accessibility and understanding for non-technical users through visual representations <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458556,
+        "content": "Explain two types of visualizations suitable for tracking purchasing trends.",
+        "markscheme": "- Line graphs for trend analysis over time <marks>1 mark</marks>\n\n- Shows seasonal or monthly trends <marks>1 mark</marks>\n\n- Heatmaps to highlight high-demand products or locations <marks>1 mark</marks>\n\n- Allows easy identification of sales patterns <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 832494,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1a638f9c-cbbc-4d74-bb73-a69cba17c78e",
+    "specification": "Weather forecasters use computer models which are able to simulate future weather patterns. These forecasts were originally limited to the near future. However, modern systems can now produce long range forecasts.\n\nThe simulation of the weather forecasting models produces specific data which can be output in a variety of ways.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854049,
+        "content": "Suggest **two** reasons why these simulations have improved both in their accuracy and their range.",
+        "markscheme": "### Reason 1\nModern computer systems have become increasingly more powerful <marks>1 mark</marks>  \nWhich allows more complicated systems to be simulated <marks>1 mark</marks>  \nIn a short/acceptable period <marks>1 mark</marks>  \n\n### Reason 2\nThe understanding of (the science of) weather has steadily improved/more historic weather patterns can be accessed <marks>1 mark</marks>  \nAllowing more accurate modelling to take place <marks>1 mark</marks>  \n\n<note>Award up to <marks>4 max</marks></note>\n\nAdditional points:\n- More data can now be retrieved <marks>1 mark</marks>  \nThrough satellites, ground stations etc. <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854050,
+        "content": "Define the term _visualization_.",
+        "markscheme": "### Definition\n\nThe representation of (abstract) data; <marks>1 mark</marks>  \nIn a way that is understandable by humans; <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854051,
+        "content": "Suggest why forecasts become less accurate the more long range they become.",
+        "markscheme": "$5d",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854052,
+        "content": "With the help of examples, discuss how the development in the way such data is visualized has made the results of these simulations more accessible to the general public.",
+        "markscheme": "### Method #1\n\nGraphics that are related to the data output are included; $$\\blacksquare$$\ne.g. rain drops/a smiling sun; <marks>1 mark</marks>\n\nCGI/animation can produce motion; $$\\blacksquare$$\ne.g. showing a belt of rain crossing the country; <marks>1 mark</marks>\n\nWhich are more easily understood by the general public; <marks>1 mark</marks>\n\nStandard simulations produce numerical values (which are not easily understood by the general public); <marks>1 mark</marks>\n\nModern simulations include interactive visualizations and user-friendly interfaces; $$\\blacksquare$$\n<marks>2 marks</marks>\n\n<examTip>Provide specific examples of how data visualization techniques, such as graphics, animations, and interactive interfaces, make simulation results more accessible and understandable to the general public.</examTip>\n\n<totalMarks>6</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854053,
+        "content": "Discuss whether historical data can be accurately used to forecast future weather.",
+        "markscheme": "### Method #1\n\n- Investigate past weather patterns in order to see if past forecasts were correct or not and make adjustments to your model appropriately <marks>1 mark</marks>\n  - Award an additional <marks>1 mark</marks> for a good expansion of this point\n\n- Look at specific events in the past (e.g. appearance of El Nino) to see how they affected future weather patterns in different areas, and then apply this to new occurrences of these events <marks>1 mark</marks>\n  - Award an additional <marks>1 mark</marks> for a good expansion of this point\n\n### Method #2\n\n- However, historical data does not take into account new factors, such as how carbon emissions are contributing to global warming <marks>1 mark</marks>\n  - Award an additional <marks>1 mark</marks> for a good expansion of this point\n\n<note>Award \\[1\\] for each valid point discussed, and a further \\[1\\] up to \\[5 max\\] for a good expansion of this point</note>\n\n<totalMarks>5</totalMarks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166903,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3ef3e77d-75c2-4620-962c-8a697b6050e1",
+    "specification": "A specific type of fish lives and breeds in a lake. It is important that the fish population in the lake has stability and does not decrease too much. Each year people who want to fish from the lake are issued licences under the following conditions. - The estimated number of fish in the lake has not fallen by more than 5% over the last five years.\n- The estimated average length of fish is greater than 20 cm. These estimates are based on samples taken throughout the year from random sections of the lake.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331132,
+        "content": "Outline the steps involved in combining and recording the results from five separate samples taken from the lake in one year.",
+        "markscheme": "Award up to [4 max].\n\nGroup the five samples into \"number in sample\" and \"lengths in sample\";\nRecord the total number divided by the number of samples as the representative total for that year;\nLengths added and divided by total number as the average length;\nStore as data for that year;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331133,
+        "content": "Identify the variables needed to create a model that can be used to decide whether or not licences should be issued.",
+        "markscheme": "Award up to [2 max].\n\nDate;\nThe number of fish in the lake (accept \"Amount of Fish\");\n(Average) length of fish in the lake;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331134,
+        "content": "Explain how the model from part could be constructed and used. You should make reference to specific software with which you are familiar.",
+        "markscheme": "Award [1] for using sample data, [1] for correct calculation and [1] for correct decision up to [3 max].\nFor example:\nIn a spreadsheet, date, estimated number of fish, estimated average length\nwould be in columns A - C, one row per year;\nColumn D could hold % decrease since 5 years ($D6=100*(B6-B1)/B1)$;\nNo license if D6<-5;\nNo license if $C6<=20$;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331135,
+        "content": "Discuss how the model may be tested and corrected if necessary.",
+        "markscheme": "Award up to [6 max].\n\nAward [2] for testing the effectiveness of the rules, [2] for how changes could be made if needed.\n\nBy looking at the trend in number of fish;\nChange % up or down if needed;\nAnd size should increase or decrease;\nMaking tolerance bigger or smaller if need be;\nAward [2] for testing the effectiveness of data collection.\nBy sampling more often and comparing for similar yearly results;\nBy sampling in different places and comparing;\nIf results are not very different, improve sampling method;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 776065,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-15M.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "4443fd68-53d1-4c94-9e06-b251104ef1a2",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 330994,
+        "content": "Define the term rendering equation.",
+        "markscheme": "Award [1 mark] for the action/processing taking place and [1 mark] for where it is happening; For example: It evaluates / calculates (by integration) / finds etc. the total amount of light / radians / the intensity of the light (the radiance) / it is the integral equation that gives the light; Being emitted from a point/surface (allow \"bounces off\"); In order to determine the intensity/colour of each point; It finds the sum of; The light emitted and the light reflected from a point; It is used to calculate how light interacts at each point; In order to calculate the amount of light leaving the point; It describes the conservation of energy / light (or equivalent); For light entering and leaving a point/pixel;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 330995,
+        "content": "Outline the use of cels in the construction of a 2D scene.",
+        "markscheme": "Award [1 mark] the idea that a cel contains part of a scene; Award [1 mark] for the idea that cels can be combined or placed on a background to form a frame; For example: Each cel is a transparent sheet which contains one element of a scene / that is drawn on (not rendered) /any example (Note: do not accept verbatim answers from Case Study); Different cels can be overlaid / placed against a background to produce the complete scene; This allows cels to be reused in other scenes; Award both marks for any well-explained example;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1137425,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-16M.3.HL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "469a1464-a98c-4cd1-8065-d546eb2a5f4d",
+    "specification": "The electronic control unit (ECU) of a vehicle is an on-board computer that is constantly monitoring the performance of several components of a vehicle. For example, the ECU:\n\n* controls the functioning of the lights, the brakes, the airbag, and the fuel-level signal\n* permits the scale being changed in some digital displays, such as switching the speedometer from miles/hour to km/hour.\n\nThe software embedded in an ECU receives input data from a variety of sources when it runs auto-diagnostic tests.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854087,
+        "content": "Vehicles are tested for their exhaust gas emissions using simulation software at specialist garages. During a period of 5 minutes, a vehicle with the engine switched on is monitored for emissions of carbon dioxide (CO2) and fine particulates. The software uses 3D visualization techniques to display these parameters on a screen for the whole duration of the test.\n\nExplain how emissions of CO2 and fine particulates could be represented in 3D by the software.",
+        "markscheme": "### Method #1\n\nThe emissions of CO2 and fine particulates could be represented in 3D by the software using the following approach:\n\n- The x-axis could represent time (over the 5-minute test duration) <marks>1 mark</marks>\n- The y-axis could represent the density or concentration of CO2 emissions <marks>1 mark</marks>\n- The z-axis could represent the density or concentration of fine particulate emissions <marks>1 mark</marks>\n\n$$\n\\begin{array}{ccc}\n\\text{Density of} & \\text{Density of} & \\\\\n\\text{fine particulates} & \\text{CO2 emissions} & \\text{Time}\n\\end{array}\n$$\n\nThis 3D representation would allow the visualization of how the emissions of both CO2 and fine particulates evolve over the course of the 5-minute test. <marks>1 mark</marks>\n\n<note>Do not accept generic answers that describe the process of 'rendering'.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854088,
+        "content": "With relation to the activities that the software of an ECU has to perform, suggest **one** reason why the auto-diagnostic program in the ECU depends upon the make and model of the vehicle.",
+        "markscheme": "$5e",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854089,
+        "content": "With relation to the activities that the software of an ECU has to perform, identify **two** of the sources that provide input data to the ECU.",
+        "markscheme": "### Sources that provide input data to the ECU\n\n- Crankshaft position sensor <marks>1</marks>\n- Throttle position sensor <marks>1</marks>\n- Mass air flow sensor <marks>1</marks>  \n- Oxygen sensors <marks>1</marks>\n- Knock sensor <marks>1</marks>\n- Coolant temperature sensor <marks>1</marks>\n\n<note>Award <marks>1</marks> for each valid input source identified, up to a maximum of <marks>2</marks>.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 765036,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "46f271b0-5419-40a9-8d92-897796a2ec89",
+    "specification": "A tech company is developing virtual reality (VR) software that relies on 3D visualization to simulate virtual training environments.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458584,
+        "content": "Explain why high frame rates are important in VR applications.",
+        "markscheme": "- High frame rates reduce motion blur and lag, essential for smooth user experience <marks>1 mark</marks>\n\n- Lower frame rates can cause nausea and disorientation in VR <marks>1 mark</marks>\n\n- Smooth frames ensure immersion and user comfort <marks>1 mark</marks>\n\n<examTip>Make sure to link each point to VR specifically rather than gaming in general</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458585,
+        "content": "Describe two technical limitations that the development team might encounter in achieving realistic 3D visualization for VR.",
+        "markscheme": "- Technical Limitation 1: High processing demands for real-time rendering <marks>1 mark</marks>\n\n- Requires powerful hardware to maintain responsiveness <marks>1 mark</marks>\n\n- Technical Limitation 2: Limited field of view in VR headsets <marks>1 mark</marks>\n\n- May reduce realism by restricting peripheral vision <marks>1 mark</marks>\n\n<note>Award marks for other valid technical limitations such as display resolution, motion tracking accuracy, or latency issues</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458586,
+        "content": "Evaluate the potential risks if VR training simulations do not accurately replicate real-world environments.",
+        "markscheme": "- Inaccurate simulations may lead to unrealistic expectations <marks>1 mark</marks>\n\n- Potential safety risks if users assume VR-trained skills are fully transferrable to real-life settings <marks>1 mark</marks>\n\n- Reduced training efficacy if critical details are omitted <marks>1 mark</marks>\n\n- Could erode trust in VR as a reliable training tool <marks>1 mark</marks>\n\n- May require additional checks to ensure VR accuracy, increasing development costs <marks>1 mark</marks>\n\n<note>Award marks for any reasonable risks related to inaccurate VR simulation</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 777732,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5b1bc5cb-8f4d-4245-8c82-43b15eb784e9",
+    "specification": "A museum digitizes its 2D art collection and uses 3D visualization to create virtual exhibits.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853992,
+        "content": "Describe one advantage and one limitation of using texture mapping in this context.",
+        "markscheme": "### Advantage\n\n- Adds realism to the 3D model without high computational cost <marks>1 mark</marks>\n\n- Enhances viewer engagement <marks>1 mark</marks>\n\n### Limitation\n\n- Limits model to static textures, reducing flexibility <marks>1 mark</marks>\n\n- High-resolution textures can still increase memory requirements <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853993,
+        "content": "Define texture mapping and explain its role in creating realistic 3D models.",
+        "markscheme": "- Texture mapping is the process of applying 2D images onto 3D surfaces <marks>1 mark</marks>\n\n- Allows simulation of detailed surface textures without increasing polygon count <marks>1 mark</marks>\n\n- Enhances visual realism while maintaining efficient memory usage <marks>1 mark</marks>\n\n<examTip>Focus on both the technical process and practical benefits when explaining texture mapping</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 819071,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "60603674-f84d-44e5-ae1c-191700215005",
+    "specification": "A wildlife conservation group uses heatmaps to show animal migration patterns.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458510,
+        "content": "Describe the purpose of using a heatmap for migration tracking.",
+        "markscheme": "- Shows density of animal locations visually <marks>1 mark</marks>\n\n- Highlights regions with high animal movement <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458511,
+        "content": "Outline one technical limitation of using a heatmap in this context.",
+        "markscheme": "- Low resolution may obscure details in vast areas <marks>1 mark</marks>\n\n- Heatmap colors may oversimplify complex migration data <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458512,
+        "content": "Explain two advantages of using a heatmap over other visualization methods for tracking migration.",
+        "markscheme": "- Shows high-activity regions and hotspots at a glance <marks>1 mark</marks>\n\n- Provides immediate visual insights that are intuitive to understand <marks>1 mark</marks>\n\n- Enables easy tracking of population density changes over time <marks>1 mark</marks>\n\n- More accessible and simpler to interpret compared to complex data tables <marks>1 mark</marks>\n\n<note>Award up to a maximum of 4 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 846133,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "634c7599-4dcf-4eb4-9634-483a1c385174",
+    "specification": "An animation studio uses ray tracing to enhance the realism of its 3D characters.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458532,
+        "content": "Define ray tracing.",
+        "markscheme": "- Ray tracing simulates the behavior of light by tracing light paths <marks>1 mark</marks>\n\n- Calculates reflections and refractions to create realistic visuals <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458533,
+        "content": "Explain why ray tracing requires significant computational resources.",
+        "markscheme": "- Ray tracing requires processing power for each individual light path calculation <marks>1 mark</marks>\n\n- Complexity increases due to modeling interactions with multiple surfaces (reflections, refractions, shadows) <marks>1 mark</marks>\n\n- High detail and quality rendering demands substantial computer memory <marks>1 mark</marks>\n\n- Complex scenes with multiple objects and light sources result in longer render times <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 846705,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "7bde16b1-8011-4cb6-86b3-519a29020f17",
+    "specification": "A car manufacturer uses real-time 3D visualization to monitor assembly line performance.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458528,
+        "content": "Identify two benefits of using 3D visualization on an assembly line.",
+        "markscheme": "- Immediate feedback on production performance <marks>1 mark</marks>\n\n- Enhances process efficiency and problem-solving <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458529,
+        "content": "Explain two potential drawbacks of implementing real-time 3D visualization in this scenario.",
+        "markscheme": "- High cost of implementation <marks>1 mark</marks>\n\n- Requires sophisticated sensors and hardware <marks>1 mark</marks>\n\n- Increases the need for constant maintenance <marks>1 mark</marks>\n\n- Data processing delays can affect real-time accuracy <marks>1 mark</marks>\n\n- Risk of performance lags during data transfer <marks>1 mark</marks>\n\n- May impact decision-making accuracy <marks>1 mark</marks>\n\n<note>Award up to 3 marks for each drawback discussed</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 851655,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "80787c41-1b9a-45dc-9794-e7418cbadc9e",
+    "specification": "A university uses visualization to monitor the demographics of its student body over time.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458557,
+        "content": "Suggest one 2D and one 3D visualization for this purpose.",
+        "markscheme": "- 2D: Bar chart for clear, simple breakdowns <marks>1</marks>\n\n- 3D: Stacked histogram for layered visual <marks>1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458558,
+        "content": "Evaluate the use of 3D visualization in representing demographic trends.",
+        "markscheme": "- 3D visualization effectively illustrates multi-dimensional relationships between demographic variables <marks>1 mark</marks>\n\n- Enables clear representation of temporal changes through layered visualization techniques <marks>1 mark</marks>\n\n- Can be unnecessarily complex for interpreting basic demographic data <marks>1 mark</marks>\n\n- Risk of visual clutter and reduced clarity when displaying excessive data points <marks>1 mark</marks>\n\n<note>Award marks for other valid points related to 3D visualization in demographic context</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 852248,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "818ee314-4e26-48e3-9f90-3a7244fae5c1",
+    "specification": "Emergency helicopter pilots are likely to encounter a variety of unpredictable and dangerous situations and need extensive training. One training method is for pilots to be trained by flying with an experienced pilot for a period of time. An alternative method is to use simulation software.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 612457,
+        "content": "Outline the hardware and software required for the simulation in this scenario.",
+        "markscheme": "### Hardware\n\n- Computer/laptop/device with sufficient processing power and memory <marks>1 mark</marks>\n- High-resolution display or virtual reality headset for immersive visuals <marks>1 mark</marks>\n- Input devices such as joysticks, throttles, and pedals to simulate aircraft controls <marks>1 mark</marks>\n- Sound system or headphones for realistic audio <marks>1 mark</marks>\n\n### Software\n\n- Flight simulation software with realistic physics models and aerodynamics <marks>1 mark</marks>\n- Detailed 3D models of aircraft and environments <marks>1 mark</marks>\n- Scenario editor to create custom training scenarios <marks>1 mark</marks>\n- Instructor station for monitoring and evaluating trainees <marks>1 mark</marks>\n\n<note>Award up to 4 marks for hardware and up to 4 marks for software, with a maximum of 6 marks overall.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 612458,
+        "content": "Outline the need for 3D visualization in this scenario.",
+        "markscheme": "- <marks>1 mark</marks> for stating that 3D visualization allows for a realistic simulation of the cockpit environment\n- <marks>1 mark</marks> for explaining that 3D visualization enables the pilot to practice maneuvers and scenarios in a realistic virtual environment\n- <marks>1 mark</marks> for mentioning that 3D visualization provides a more immersive and engaging training experience compared to 2D simulations\n\n### Common Mistakes\n\n<commonMistake>Confusing 3D visualization with virtual reality (VR) or augmented reality (AR)</commonMistake>\n\n<commonMistake>Failing to recognize the importance of realistic simulations for pilot training</commonMistake>\n\n<examTip>Emphasize the benefits of 3D visualization in creating a realistic and immersive training environment for pilots.</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 612459,
+        "content": "Outline one advantage and one disadvantage of training pilots with simulation software as opposed to working with an experienced pilot.",
+        "markscheme": "### Advantage\n- Simulation software is cheaper/more cost-effective than working with an experienced pilot <marks>1 mark</marks>\n- Simulation software allows for practicing dangerous/risky scenarios safely <marks>1 mark</marks>\n- Simulation software can be paused/repeated as needed for learning <marks>1 mark</marks>\n\n### Disadvantage\n- Simulation software cannot fully replicate real-world conditions/situations <marks>1 mark</marks>\n- Lack of feedback/guidance from an experienced pilot <marks>1 mark</marks>\n- Simulation software may not account for unexpected events/issues <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1155678,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-16M.2.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9242fe04-ced0-4edf-8aba-70cee17be481",
+    "specification": "A disaster management agency uses 3D simulations to visualize potential flood areas in a city.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458581,
+        "content": "Outline two reasons why 3D visualization is beneficial for disaster management planning.",
+        "markscheme": "- Provides a realistic view of affected areas, aiding situational awareness <marks>1 mark</marks>\n\n- Allows easy identification of high-risk zones <marks>1 mark</marks>\n\n- Can incorporate elevation and topography for accurate flood predictions <marks>1 mark</marks>\n\n- Visualizes real-time data to adjust responses based on evolving situations <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458582,
+        "content": "Suggest one data visualization type that could complement the 3D simulation and justify its use.",
+        "markscheme": "- Heatmap <marks>1 mark</marks>\n\n- Highlights areas with highest flood risk, enabling efficient resource allocation <marks>1 mark</marks>\n\n- Complements 3D models by adding quick insights into density of risk zones <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458583,
+        "content": "Analyze how the use of these tools might change the response times and planning processes of emergency services.",
+        "markscheme": "- Provides clear, actionable insights for emergency services <marks>1 mark</marks>\n\n- Enables proactive planning through strategic positioning of resources before disasters occur <marks>1 mark</marks>\n\n- Reduces reliance on traditional communication channels, improving information flow <marks>1 mark</marks>\n\n- Facilitates rapid scenario simulations for better preparedness <marks>1 mark</marks>\n\n- Results in faster and more informed emergency response processes <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 791966,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9cab4598-1d20-4198-9335-f44903318cab",
+    "specification": "A city plans to use 3D visualization to simulate building shadows at different times of day.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458534,
+        "content": "Describe one benefit of using 3D visualization for urban planning.",
+        "markscheme": "- Allows planners to predict shadow impact on surrounding areas <marks>1 mark</marks>\n\n- Facilitates better urban design for light exposure <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458535,
+        "content": "Explain two factors that could impact the accuracy of these shadow simulations.",
+        "markscheme": "- Accurate location data (latitude/longitude) needed to correctly simulate sun angles and shadow positions <marks>1 mark</marks>\n\n- Seasonal variations and time-of-day changes affect shadow length and direction <marks>1 mark</marks>\n\n- Shadow intensity varies based on building materials and height differences <marks>1 mark</marks>\n\n- Real-time shadow adjustments require significant computational resources which may impact accuracy <marks>1 mark</marks>\n\n<note>Any two factors required for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 793986,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9d3fb2ee-8db8-4604-ab02-7511139d7632",
+    "specification": "A media company is digitizing old 2D images and transforming them into 3D models for a virtual reality experience.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458526,
+        "content": "Explain why rendering is essential in creating realistic 3D models.",
+        "markscheme": "- Rendering adds depth, lighting and shading effects to create realistic looking 3D models <marks>1 mark</marks>\n\n- Rendering is essential for enhancing user immersion in virtual reality environments <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458527,
+        "content": "Describe two technical challenges that may arise when rendering 2D images as 3D models.",
+        "markscheme": "### Challenge 1: Computational Requirements\n\n- High computational power needed <marks>1 mark</marks>\n\n- Processing time increases significantly with model complexity <marks>1 mark</marks>\n\n- Can result in long rendering times for each frame <marks>1 mark</marks>\n\n### Challenge 2: Depth Mapping Issues\n\n- Accurate depth mapping is complex <marks>1 mark</marks>\n\n- 2D data often lacks complete information needed for 3D conversion <marks>1 mark</marks>\n\n- Additional processing required to add depth and texture details <marks>1 mark</marks>\n\n<note>Award up to 3 marks for each challenge discussed</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 794110,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "abae8ce9-8448-4fac-9826-72436c19948d",
+    "specification": "A financial firm uses visualizations to monitor market trends in real-time for investment decisions.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854010,
+        "content": "Identify two visualization types that could be used for real-time financial data analysis.",
+        "markscheme": "- Line graph for continuous tracking of stock prices <marks>1 mark</marks>\n\n- Heatmap for monitoring changes across different market sectors <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854011,
+        "content": "Outline one advantage and one disadvantage of using real-time visualizations for investment decisions.",
+        "markscheme": "- Advantage: Real-time data provides timely information, enabling quick decision-making <marks>1 mark</marks>\n\n- Advantage: Can increase responsiveness to market changes <marks>1 mark</marks>\n\n- Disadvantage: High reliance on real-time updates may lead to reactionary, short-term decisions <marks>1 mark</marks>\n\n- Disadvantage: Increased risk of errors if data is misinterpreted under time pressure <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854012,
+        "content": "Discuss how biases in data visualization might impact decision-making in financial investments.",
+        "markscheme": "- Data visualization design choices (colors, scales, chart types) can significantly influence how financial data is interpreted <marks>1 mark</marks>\n\n- Specific design decisions may exaggerate or minimize market movements (e.g., manipulating y-axis scales, truncating axes) <marks>1 mark</marks>\n\n- Anchoring bias can occur when certain data points or trends are visually emphasized over others <marks>1 mark</marks>\n\n- Visual biases can trigger emotional responses leading to overconfidence in positive trends or fear-based decisions in downturns <marks>1 mark</marks>\n\n- Accurate interpretation of visualizations is particularly crucial in volatile markets where precise data understanding affects investment decisions <marks>1 mark</marks>\n\n<examTip>Support your discussion with specific examples of visualization techniques and their potential impacts</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828739,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "abbf4da6-d783-474c-974d-ef1db2a2ddf1",
+    "specification": "The amount of an antibiotic medicine given to a patient in each dose depends on the weight, in kg, and the age of the patient at the start of the treatment. The amount to be given to different patients is calculated as follows: | Age | Amount of medicine per kg |\n| :--- | :--- |\n| 18-40 | 1.50 mg |\n| 41-60 | 1.75 mg |\n| over 60 | 2 mg |",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331077,
+        "content": "Calculate the amount in each dose to be given to a patient who is 20 years old and weighs 50 kg.",
+        "markscheme": "$$50 \\times 1.5=75 \\mathrm{mg}$;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331078,
+        "content": "State the variables and calculation needed to model the amount required for a patient.",
+        "markscheme": "Award [1 mark] for the variables and [1 mark] for the calculation.\n\nVariables: age, weight, amount;\nCalculation: $(\\text{total amount})=(\\text{weight}) \\times (\\text{amount per kg for their age group})$;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331079,
+        "content": "Construct an algorithm that uses this model to create a list of days, times and amount in each dose to be taken by a patient, assuming that the first dose is given at 8:00 on the morning of day1. The list should refer to the dates as day1, day 2 etc and the times should be in 24-hour format.",
+        "markscheme": "Award marks as follows, up to [4 marks max].\n\nAward [1 mark] for correct inputs.\nAward [1 mark] for calculating amount.\nAward [1 mark] for correct day loop.\nAward [1 mark] for correct time loop.\n\nExample:\ninput weight, age\ncalculate amount\noutput amount, \"to be taken at these times\"\nloop day from 1 to 10\n    output day\n    loop time from 0 to 2\n        output 8 + time*8\n    end loop\nend loop",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331080,
+        "content": "With reference to any software with which you are familiar, explain how a model could be constructed to calculate the amount of medicine in the blood of a particular patient immediately after each amount is given.",
+        "markscheme": "Award [2 marks] for describing how the software is used and [2 marks] for correct calculations. Spreadsheet is most likely to be used (the only one compulsory in the guide) but accept any suitable software reference.\n\nExample: (using a spreadsheet, description or illustration)\nConstruct column headings to show dose number (day and time) and amount of dose given (calculated from age and weight);\nAmount in blood at the moment in one (last) column;\nFirst dose entered is the first amount;\nFrom second dose onwards;\n$(\\\text{amount})=(\\\text{first dose})+(0.2 \\\times(\\\text{previous amount}))$;\nCopy down to last dose;\n\n| Dose # | Dose Given | Amount in Blood |\n| :--- | :--- | :--- |\n| 1 | D | = B2 |\n| 2 | D | $= B2+0.2*C2$ |\n| 3 | D | (copy down) |\n| 4 | D | etc. |\n\nExample: (using Insightmaker.com - a free simulation download)\nSet [initial] to dose calculated from weight and age;\nSet variable [amount] to initial dose;\nSet equation to [initial] $+0.2^{*}$ [amount];\nNumber of simulations $=29$ (accept 30);\nRun simulation to see graph or table of amounts;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331081,
+        "content": "Identify the effect of input errors that could occur in this model.",
+        "markscheme": "Award [1 mark max].\n\nInput errors that could occur are age category and weight.\n\nExample:\nIf input age was not within the categories due to mistyping then no dose would be given;\nIf weight was wrongly measured or rounded then the wrong dose could be given;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331082,
+        "content": "Suggest a suitable way of checking the accuracy of the model.",
+        "markscheme": "By measuring medicine levels in the blood at each dosage;\n\nAnd calculating/checking with the results expected from software;\nErrors in the input or in the model can be identified;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1158011,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-14N.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ad7b678f-f262-4bc5-b845-f5c0a87eb0af",
+    "specification": "A transportation company uses simulation and visualization to predict future traffic patterns and manage congestion.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458562,
+        "content": "Describe how a \"what-if\" model might be used to simulate traffic flow changes.",
+        "markscheme": "- A \"what-if\" model allows for adjustment of variables (e.g., road closures, increased vehicle numbers) <marks>1 mark</marks>\n\n- Explores effects of these changes on overall traffic flow <marks>1 mark</marks>\n\n- Helps anticipate traffic bottlenecks or congestion points <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458563,
+        "content": "Identify three variables that could be important in a traffic simulation model.",
+        "markscheme": "- Weather conditions <marks>1 mark</marks>\n\n- Peak hour traffic volumes <marks>1 mark</marks>\n\n- Location of traffic signals or road closures <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458564,
+        "content": "Explain the ethical considerations related to collecting real-time location data from drivers for use in these simulations.",
+        "markscheme": "- Privacy concerns if driver locations are tracked without explicit consent <marks>1 mark</marks>\n\n- Continuous tracking and monitoring can create feelings of surveillance and discomfort among drivers <marks>1 mark</marks>\n\n- Potential misuse of collected data for purposes beyond traffic simulation, violating user trust <marks>1 mark</marks>\n\n- Risk of location data being shared with unauthorized third parties, compromising driver autonomy <marks>1 mark</marks>\n\n- Need to balance the societal benefits of traffic data collection with individual privacy rights <marks>1 mark</marks>\n\n<note>Award marks for other relevant ethical considerations with clear reasoning</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 861024,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e21a4328-6a6c-4ead-9b28-ef0bb4a13d81",
+    "specification": "Medical students require extensive training in preparation before they qualify as a surgeon. Part of this training involves the use of simulation software.\n\nThe simulation software projects the surgery scenario onto a touchscreen display. Students wear \"smart\" gloves to hold tools for performing the virtual operation on the touchscreen monitor. The touchscreen display shows realistic surgical tools.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853988,
+        "content": "Identify **three** technical aspects that the gloves have to address so that they can be used in this way for the simulation of operations.",
+        "markscheme": "- It needs sensors to assess the ${latex}$\\textbf{pressure}$$ of the hand on the instrument <marks>1 mark</marks>\n- Its ${latex}$\\textbf{positioning}$$ with respect to the touchscreen needs to be tracked (for example by an external camera) <marks>1 mark</marks>\n- Its ${latex}$\\textbf{inclination}$$ with respect to the touchscreen needs to be tracked <marks>1 mark</marks>\n- The ${latex}$\\textbf{change of tools}$$ held should be quickly reflected in the image that is displayed (affects communication) <marks>1 mark</marks>\n- The ${latex}$\\textbf{specific tool}$$ needs to be recognized <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853989,
+        "content": "Define the term _visualization_.",
+        "markscheme": "### Definition\n\nThe representation of (abstract) data; <marks>1 mark</marks>  \nIn a way that is understandable by humans; <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853990,
+        "content": "Outline **one** advantage and **one** disadvantage of training medical students with simulation software.",
+        "markscheme": "### Advantage\n- They may see a complex situation numerous times / gain confidence in using the surgical tools <marks>1 mark</marks>\n- Without putting patients at risk / or keep practicing until they feel confident that they will be able to get it right in reality <marks>1 mark</marks>\n\n### Disadvantage\n- They don't have real-life experience <marks>1 mark</marks>\n- Therefore, we don't know whether they will faint at the sight of blood <marks>1 mark</marks>\n\n<note>Maximum 4 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853991,
+        "content": "The medical school is considering updating its simulation software, which currently displays the simulation in 2D, to one that displays it in 3D.\n\nDiscuss whether this change to a 3D display would improve the quality of the training.",
+        "markscheme": "### Part 1\n\nIdentify **three** technical aspects that the gloves have to address so that they can be used in this way for the simulation of operations.\n\n<marks>Award up to [3 max]:</marks>\n\n- It needs sensors to assess the **pressure** of the hand on the instrument\n- Its **positioning with respect to the touchscreen** needs to be tracked (for example by an external camera)\n- Its **inclination** with respect to the touchscreen needs to be tracked\n- The **change of tools** held should be quickly reflected in the image that is displayed (affects communication)\n- The **specific tool** needs to be recognized\n\n### Part 2\n\nDefine the term _visualization_.\n\nThe representation of (abstract) data  \nIn a way that is understandable by humans\n\n### Part 3\n\nOutline **one** advantage and **one** disadvantage of training medical students with simulation software.\n\n<marks>Award up to [4 max] as follows:</marks>\n<marks>Award [1 max] for identifying an advantage and [1 max] for an expansion.</marks>\n<marks>Award [1 max] for identifying a disadvantage and [1 max] for an expansion.</marks>\n\n<u>Advantages (requires an expansion)</u>:\n\n- They may see a complex situation numerous times / gain confidence in using the surgical tools\n- Without putting patients at risk / or keep practicing until they feel confident that they will be able to get it right in reality\n\n<u>Disadvantages (requires an expansion)</u>:\n\n- They don't have real-life experience  \nTherefore, we don't know whether they will faint at the sight of blood\n\n- They may be trained just on the software (a unique body shape)  \nBut body shapes are different and students might find themselves at odds\n\n- They do not get an idea of how hectic the theatre can be/space available/interferences among people  \nAnd this training alone will be useless\n\n### Part 4\n\nThe medical school is considering updating its simulation software, which currently displays the simulation in 2D, to one that displays it in 3D.\n\nDiscuss whether this change to a 3D display would improve the quality of the training.\n\n<marks>Award up to [6 max].</marks>\n<marks>Award [1 max] for identifying an advantage of the use of 3D and [1 max] for an expansion up to [3 max] for discussing the advantages of the use of 3D</marks>\n<marks>Award [1 max] for identifying a disadvantage of the use of 3D and [1 max] for an expansion up to [3 max] for discussing the advantages of the use of 3D</marks>\n<marks>Award [1 max] for a considered conclusion</marks>\n\n<note>To examiners: To achieve [6] a conclusion must be provided.  \nIf there is no conclusion the maximum mark is 5.</note>\n\nA 3D simulation will be more realistic  \nAs depth can be shown  \nPatient's body can be rotated // allow up to [2] for example\n\nBut, a 3D simulation takes more time to render / more calculations have to be made  \nSo, may not be displayed in real time  \nIt is more demanding on memory / may exceed available memory\n\nFor an application, as serious as medical training, adequate hardware and software should be made available so that 3D simulations can be carried out\n\n<totalMarks>\n6\n</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166894,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e3d6a1db-e9c6-4b8a-bedc-f3a3c52ca6c1",
+    "specification": "Pacific FX is planning a computer game for the home computer market. This game will involve realistic, animated humans. Xiao-Ling and her team must decide which techniques are most appropriate for this project.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 330999,
+        "content": "Discuss the techniques, for both the creation of the 3D wire-frame computer models and the rendering of each scene, which the team would consider before making their decision. Your answer should include detailed references to the relevant technologies.",
+        "markscheme": "Discussion should focus on: A comparison between the use of standard 3D modelling techniques using software / 3D scanning to produce the wire-frame models. A comparison with regard to animation techniques such as tweening and Mo-Cap. A comparison between the use of scanline rendering and ray-tracing for the rendering of these models. The computer science details of how the above work. The processing power and overhead required for the above techniques. The limitations that arise from the market at which the project is aimed. A reasoned argument for deciding which is most appropriate for the company taking into the account: The size of the company, The nature of the project. A suitable conclusion. Marks Level descriptor: No marks - No knowledge or understanding of the relevant issues. - No use of appropriate terminology. Basic 1 - 3 marks - Minimal knowledge and understanding of the relevant issues. - Minimal use of appropriate terminology. - No reference is made to the information in the case study or independent research. - The answer may be little more than a list. Adequate 4 - 6 marks - A descriptive response with limited knowledge and/or understanding of the relevant issues. - A limited use of appropriate terminology. - There is limited evidence of analysis. - There is evidence that limited research has been undertaken. - The answer shows some understanding but is lacking in one or more of the issues. Competent 7 - 9 marks - A response with knowledge and understanding of the related issues. - A response that uses terminology appropriately in places. - There is some evidence of analysis. - There is evidence that research has been undertaken. - The answer shows a reasonable level of understanding of all related issues. Proficient 10 - 12 marks - A response with a detailed knowledge and clear understanding of: - the processes and technology involved in the modelling and rendering stages - the demands on resources - suitability of these processes for the specified project. - A response that uses terminology appropriately throughout. - There is competent and balanced analysis. - There is clear evidence that extensive research has been undertaken.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 12,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1067417,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-16M.3.HL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e651ba51-bc35-465d-918e-67f4e7973019",
+    "specification": "A city plans to use 3D visualization to simulate building shadows at different times of day.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458551,
+        "content": "Describe one benefit of using 3D visualization for urban planning.",
+        "markscheme": "- Allows planners to predict shadow impact on surrounding areas <marks>1 mark</marks>\n\n- Facilitates better urban design for light exposure <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458552,
+        "content": "Explain two factors that could impact the accuracy of these shadow simulations.",
+        "markscheme": "- Accurate location data (latitude/longitude) needed to correctly simulate sun angles and shadow positions <marks>1 mark</marks>\n\n- Seasonal variations and time-of-day changes affect shadow length and direction <marks>1 mark</marks>\n\n- Shadow intensity varies based on building materials and height differences <marks>1 mark</marks>\n\n- Real-time shadow adjustments require significant computational resources which may impact accuracy <marks>1 mark</marks>\n\n<note>Any two factors required for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 872214,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ecb062b3-d3de-491f-8bfc-09a57a32dc8c",
+    "specification": "A gaming company uses key frame animation to design character movements in a 3D game.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458553,
+        "content": "Define key frame animation.",
+        "markscheme": "- Animation method where key positions of characters are defined <marks>1 mark</marks>\n\n- Smooth transitions created by generating frames between these key positions <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458554,
+        "content": "Explain two advantages of using key frame animation in 3D game development.",
+        "markscheme": "- Reduces memory requirements compared to continuous animation <marks>1 mark</marks>\n\n- Simplifies control over complex movements <marks>1 mark</marks>\n\n- Enables high level of detail in key positions <marks>1 mark</marks>\n\n- Improves efficiency by focusing on important frames only <marks>1 mark</marks>\n\n<note>Award up to a maximum of 4 marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 809431,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f9e16ff8-1448-4f9d-a30e-b42100bf5a80",
+    "specification": "An estate agent calculates the estimated selling price of properties within a town, according to the following criteria:\n\n- the size (in square metres) of the property\n- whether the property is a house or an apartment\n- the district in which the property is located (the town is divided into districts 1, 2, 3 and 4)\n- the condition of the property, rated \"very good\", \"good\", \"medium\", \"poor\" or \"very poor\"\n\nA mathematical model is set up to store the above variables for each property that is for sale, and to calculate the estimated selling price.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854069,
+        "content": "Using a spreadsheet, construct a model which uses the values of the variables from part to find the appropriate multipliers and calculate the estimated price for a property.",
+        "markscheme": "### Method #1\n\n- Award <marks>2 marks</marks> for constructing a spreadsheet model that correctly calculates the estimated price for a property using the given variables and appropriate multipliers $$ \\text{Estimated Price} = \\sum_{i=1}^n \\text{Multiplier}_i \\times \\text{Variable}_i $$\n\n### Method #2\n\n- Award <marks>1 mark</marks> for correctly identifying the relevant variables from the given data\n- Award <marks>1 mark</marks> for determining appropriate multipliers for each variable (e.g., through regression analysis or other statistical techniques)\n- Award <marks>1 mark</marks> for correctly implementing the formula to calculate the estimated price in the spreadsheet model\n- Award <marks>1 mark</marks> for properly formatting and presenting the spreadsheet model\n\n<note>Deduct 1 mark if the spreadsheet model contains significant errors or omissions that affect the accuracy of the estimated price calculation.</note>\n\n<totalMarks>6</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854070,
+        "content": "Suggest how the data from sold properties could be used to test and change the rules of the model.",
+        "markscheme": "### Method #1\n\n- Use data from sold properties to test the accuracy of the model's estimated prices <marks>1 mark</marks>\n- Compare the model's estimated prices with the actual sale prices of properties <marks>1 mark</marks>\n- Identify any patterns or discrepancies between estimated and actual prices <marks>1 mark</marks>\n- Adjust the multipliers or rules in the model to improve its accuracy based on the analysis <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854071,
+        "content": "Suggest ways in which the estate agent could use the model to identify the characteristics that make a property difficult to sell.",
+        "markscheme": "### Method #1\n\n- The model could identify properties with characteristics that have historically been associated with longer times on the market or lower sale prices <marks>1 mark</marks>\n- These characteristics could include factors like location, size, age of the property, condition, etc. <marks>1 mark</marks>\n- The model could flag properties with combinations of these less desirable characteristics as potentially difficult to sell <marks>1 mark</marks>\n\n### Method #2\n\n- The model could analyze past sales data to determine which property characteristics tend to result in fewer offers or offers below the asking price <marks>1 mark</marks>\n- It could then identify current listings that share those characteristics and mark them as potentially difficult to sell <marks>1 mark</marks>\n- The estate agent could then adjust their marketing strategy or pricing for those properties accordingly <marks>1 mark</marks>\n\n<note>Maximum 3 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854072,
+        "content": "Outline, with an example, a suitable way of representing each of the variables that is needed to store the information in a spreadsheet.",
+        "markscheme": "### Method #1\n\n- Use a cell reference for each variable, e.g. A1 for number of bedrooms, B1 for number of bathrooms, etc. <marks>1 mark</marks>\n- Store text variables like location in a text format. <marks>1 mark</marks>\n\n### Method #2 \n\n- Create a separate sheet for each property with columns for each variable. <marks>1 mark</marks>\n$$\n\\begin{array}{c|c|c|c}\n\\text{Bedrooms} & \\text{Bathrooms} & \\text{Area} & \\text{Price}\\\\\n\\hline\n3 & 2 & 120 & 250000\\\\\n\\end{array}\n$$\n<marks>1 mark</marks>\n\n<note>Accept any sensible representation of variables in a spreadsheet format.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166899,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-16M.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

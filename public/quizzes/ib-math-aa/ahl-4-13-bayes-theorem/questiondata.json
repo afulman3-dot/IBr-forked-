@@ -1,0 +1,1843 @@
+[
+  {
+    "id": "0df0285c-ff9c-495f-8bd7-3b8e64d71fff",
+    "specification": "A university offers three language courses: French (45\\% of students), Spanish (35\\%), and German (20\\%). The probability of passing is $80 \\%$ for French, $75 \\%$ for Spanish, and $70 \\%$ for German. A student is known to have passed their course.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038672,
+        "content": "Construct a probability tree diagram to represent the course selection and pass/fail outcomes.",
+        "markscheme": "Tree diagram with branches for courses ( $\\mathrm{F}, \\mathrm{S}, \\mathrm{G}$ ), pass ( P ), and fail ( $\\mathrm{F}^{\\prime}$ ).\n\nProbabilities: $P(F)=0.45, P(S)=0.35, P(G)=0.2, P(P \\mid F)=0.8$, $P(P \\mid S)=0.75, P(P \\mid G)=0.7$.\n![](https://cdn.mathpix.com/cropped/2025_07_14_2910a54db1b0dade3ac0g-03.jpg?height=555&width=572&top_left_y=536&top_left_x=439)\n<marks>M1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038673,
+        "content": "Calculate the probability that a randomly selected student passes their course.",
+        "markscheme": "$$(P)=P(P \\mid F) P(F)+P(P \\mid S) P(S)+P(P \\mid G) P(G)$.\n<marks>M1</marks>\n\n\n$P(P)=0.8 \\cdot 0.45+0.75 \\cdot 0.35+0.7 \\cdot 0.2=0.7625$. \n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038674,
+        "content": "Find the probability that a student who passed was enrolled in German.",
+        "markscheme": "$$P(G \\mid P)=\\frac{P(P \\mid G) P(G)}{P(P)}$.\n<marks>M1</marks>\n\n$P(G \\mid P)=\\frac{0.7 \\cdot 0.2}{0.7625} \\approx 0.1836$. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038675,
+        "content": "If a student passes, find the probability that they were not enrolled in French.",
+        "markscheme": "$$P\\left(F^{\\prime} \\mid P\\right)=1-P(F \\mid P)$.\n<marks>M1</marks>\n\n$P(F \\mid P)=\\frac{0.8 \\cdot 0.45}{0.7625} \\approx 0.4721$.\n<marks>A1</marks>\n\n$P\\left(F^{\\prime} \\mid P\\right)=1-0.4721 \\approx 0.5279$. \n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420440,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "1623a920-9f2b-4d83-bfe1-df81c03949bf",
+    "specification": "A school has three bus routes: Route 1 ( $40 \\%$ of students), Route 2 ( $35 \\%$ ), and Route 3 ( $25 \\%$ ). The probabilities of arriving late are $12 \\%$ for Route 1, $10 \\%$ for Route 2, and $15 \\%$ for Route 3. A student arrives late.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038692,
+        "content": "Draw a tree diagram showing the routes and arrival outcomes.",
+        "markscheme": "Tree diagram with branches for routes (R1, R2, R3), late (L), not late (L').\n<marks>M1</marks>\n\nProbabilities: $P(R 1)=0.4, P(R 2)=0.35, P(R 3)=0.25, P(L \\mid R 1)=0.12$, $P(L \\mid R 2)=0.1, P(L \\mid R 3)=0.15$.\n![](https://cdn.mathpix.com/cropped/2025_07_14_2910a54db1b0dade3ac0g-07.jpg?height=447&width=589&top_left_y=256&top_left_x=445)\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038693,
+        "content": "Calculate the probability that a student arrives late.",
+        "markscheme": "$$P(L)=P(L \\mid R 1) P(R 1)+P(L \\mid R 2) P(R 2)+P(L \\mid R 3) P(R 3)$.\n<marks>M1</marks>\n\n$P(L)=0.12 \\cdot 0.4+0.1 \\cdot 0.35+0.15 \\cdot 0.25=0.1205$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038694,
+        "content": "Find the probability that a late student used Route 2.",
+        "markscheme": "$$\\quad P(R 2 \\mid L)=\\frac{P(L \\mid R 2) P(R 2)}{P(L)}$.\n<marks>M1</marks>\n\n$P(R 2 \\mid L)=\\frac{0.1 \\cdot 0.35}{0.1205} \\approx 0.2905$. <marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038695,
+        "content": "If a student is not late, find the probability they used Route 3.",
+        "markscheme": "$$P\\left(L^{\\prime}\\right)=1-P(L)=1-0.1205=0.8795$.\n<marks>M1</marks>\n\n$P\\left(R 3 \\mid L^{\\prime}\\right)=\\frac{P\\left(L^{\\prime} \\mid R 3\\right) P(R 3)}{P\\left(L^{\\prime}\\right)}$.\n<marks>A1</marks>\n\n$P\\left(R 3 \\mid L^{\\prime}\\right)=\\frac{0.85 \\cdot 0.25}{0.8795} \\approx 0.2416$. \n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420446,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "31bcd49c-e737-4603-8432-92eb4a27cf2c",
+    "specification": "A hospital uses three diagnostic tests ( $\\mathrm{A}, \\mathrm{B}$, and C ) to detect a rare disease. Test A is used $40 \\%$ of the time, Test B $35 \\%$ of the time, and Test C $25 \\%$ of the time. The probabilities of a false positive result are $5 \\%$ for Test A, $8 \\%$ for Test B, and $10 \\%$ for Test C. The disease is present in $2 \\%$ of the population. If a patient receives a positive test result, calculate the probability that they were tested with Test C.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038665,
+        "content": "Define the events and write down the given probabilities using appropriate notation.",
+        "markscheme": "- Define events: $D=$ patient has the disease, $D^{\\prime}=$ patient does not have the disease, $C=$ Test C is used, $B=$ Test B is used, $A=$ Test A is used, $T^{+}=$ positive test result.\n\n- Probabilities: $P(A)=0.4, P(B)=0.35, P(C)=0.25, P(D)=0.02, P\\left(D^{\\prime}\\right)=$ 0.98, $P\\left(T^{+} \\mid A \\cap D^{\\prime}\\right)=0.05, P\\left(T^{+} \\mid B \\cap D^{\\prime}\\right)=0.08, P\\left(T^{+} \\mid C \\cap D^{\\prime}\\right)=0.10$, $P\\left(T^{+} \\mid A \\cap D\\right)=P\\left(T^{+} \\mid B \\cap D\\right)=P\\left(T^{+} \\mid C \\cap D\\right)=1 .$\n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038666,
+        "content": "Draw a tree diagram to represent the possible outcomes of the diagnostic tests and their results.",
+        "markscheme": "Tree diagram with branches for tests ( $\\mathrm{A}, \\mathrm{B}, \\mathrm{C}$ ), disease status( $\\mathrm{D}, \\mathrm{D}^{\\prime}$ ), and test results ( $T^{+}, T^{-}$).$\n\nCorrect probabilities on branches: e.g., $P(A)=0.4, P(D \\mid A)=0.02, P\\left(T^{+} \\mid A \\cap\\right.$ $D)=1, P\\left(T^{+} \\mid A \\cap D^{\\prime}\\right)=0.05$.\n<marks>M1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_14_2910a54db1b0dade3ac0g-01.jpg?height=158&width=580&top_left_y=1891&top_left_x=578)\n\nTest A (0.4)\n![](https://cdn.mathpix.com/cropped/2025_07_14_2910a54db1b0dade3ac0g-01.jpg?height=461&width=744&top_left_y=2088&top_left_x=439)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038667,
+        "content": "Calculate the probability that a patient has the disease given that they received a positive test result.",
+        "markscheme": "Use Bayes' theorem: $P\\left(D \\mid T^{+}\\right)=\\frac{P\\left(T^{+} \\mid D\\right) P(D)}{P\\left(T^{+}\\right)}$\n.<marks>M1</marks>\n\n$P\\left(T^{+}\\right)=P\\left(T^{+} \\mid A\\right) P(A)+P\\left(T^{+} \\mid B\\right) P(B)+P\\left(T^{+} \\mid C\\right) P(C)$.\n<marks>A1</marks>\n\n$P\\left(T^{+} \\mid A\\right)=P\\left(T^{+} \\mid A \\cap D\\right) P(D)+P\\left(T^{+} \\mid A \\cap D^{\\prime}\\right) P\\left(D^{\\prime}\\right)=1 \\cdot 0.02+0.05 \\cdot 0.98=$ 0.069.\n<marks>A1</marks>\n\nSimilarly, $P\\left(T^{+} \\mid B\\right)=0.086, P\\left(T^{+} \\mid C\\right)=0.098$.\n<marks>A1</marks>\n\n$P\\left(T^{+}\\right)=0.069 \\cdot 0.4+0.086 \\cdot 0.35+0.098 \\cdot 0.25=0.0821$.\n<marks>A1</marks>\n\n$P\\left(D \\mid T^{+}\\right)=\\frac{1 \\cdot 0.02}{0.0821} \\approx 0.2436$.\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038668,
+        "content": "Given that a patient tests positive, find the probability that Test C was used.",
+        "markscheme": "Use Bayes' theorem: $P\\left(C \\mid T^{+}\\right)=\\frac{P\\left(T^{+} \\mid C\\right) P(C)}{P\\left(T^{+}\\right)}$\n.\n<marks>M1</marks>\n\n- $P\\left(T^{+} \\mid C\\right)=0.098, P(C)=0.25, P\\left(T^{+}\\right)=0.0821$.\n<marks>A1</marks>\n<marks>A1</marks>\n\n- $P\\left(C \\mid T^{+}\\right)=\\frac{0.098 .0 .25}{0.0821} \\approx 0.2984$. \n- <marks>A1</marks>\n- <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420438,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "538fcc0c-0f95-4a15-8063-dbc4991a13ce",
+    "specification": "A telecommunications company uses three types of internet routers: Type A (45\\% of installations), Type B (30\\%), and Type C (25\\%). The failure rates due to connectivity issues are $6 \\%$ for Type A, $9 \\%$ for Type B, and $12 \\%$ for Type C. If a router fails due to connectivity issues, calculate the probability that it is Type B.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038701,
+        "content": "Define the events and write down the given probabilities using appropriate notation.",
+        "markscheme": "$$Events: $A=$ Type A, $B=$ Type B, $C=$ Type C, $F=$ router fails.\n<marks>M1</marks>\n\n$P(A)=0.45, P(B)=0.3, P(C)=0.25, P(F \\mid A)=0.06, P(F \\mid B)=0.09$, $P(F \\mid C)=0.12$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038702,
+        "content": "Construct a tree diagram to represent the router types and their failure outcomes.",
+        "markscheme": "Tree diagram with branches for router types (A, B, C), fail $(F)$, and not fail $\\left(F^{\\prime}\\right)$.\n![](https://cdn.mathpix.com/cropped/2025_07_14_2910a54db1b0dade3ac0g-09.jpg?height=503&width=595&top_left_y=511&top_left_x=439)\n- Not Fail (0.88)\n<marks>M1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038703,
+        "content": "Calculate the probability that a randomly selected router fails due to connectivity issues.",
+        "markscheme": "$$P(F)=P(F \\mid A) P(A)+P(F \\mid B) P(B)+P(F \\mid C) P(C)$.\n<marks>M1</marks>\n\n$P(F)=0.06 \\cdot 0.45+0.09 \\cdot 0.3+0.12 \\cdot 0.25=0.084$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038704,
+        "content": "Find the probability that a failed router is Type B.",
+        "markscheme": "$$P(B \\mid F)=\\frac{P(F \\mid B) P(B)}{P(F)}$.\n<marks>M1</marks>\n\n$P(B \\mid F)=\\frac{0.09 \\cdot 0.3}{0.084} \\approx 0.3214$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038705,
+        "content": "Given that a router does not fail, find the probability that it is Type A.",
+        "markscheme": "$$P\\left(F^{\\prime}\\right)=1-P(F)=1-0.084=0.916$.\n<marks>M1</marks>\n\n$P\\left(A \\mid F^{\\prime}\\right)=\\frac{P\\left(F^{\\prime} \\mid A\\right) P(A)}{P\\left(F^{\\prime}\\right)}=\\frac{0.94 \\cdot 0.45}{0.916} \\approx 0.4618$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420448,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "5e76b808-3598-4726-ad59-c1c978c39c47",
+    "specification": "A clinic tests for a condition using three methods: Method X (50\\% of tests), Method Y (30\\%), and Method Z (20\\%). The true positive rates are $98 \\%$ for Method X, $95 \\%$ for Method Y , and $90 \\%$ for Method Z. The false positive rates are $6 \\%$ for Method X, $8 \\%$ for Method Y, and $10 \\%$ for Method Z. The condition affects $3 \\%$ of the population.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038696,
+        "content": "Define the events and probabilities using appropriate notation.",
+        "markscheme": "$$Events: $X=$ Method $\\mathrm{X}, Y=$ Method $\\mathrm{Y}, Z=$ Method Z, $C=$ condition, $T^{+}$ $=$ positive result.\n<marks>M1</marks>\n\n$P(X)=0.5, P(Y)=0.3, P(Z)=0.2, P(C)=0.03, P\\left(C^{\\prime}\\right)=0.97, P\\left(T^{+} \\mid X \\cap\\right.$ $C)=0.98, P\\left(T^{+} \\mid X \\cap C^{\\prime}\\right)=0.06, P\\left(T^{+} \\mid Y \\cap C\\right)=0.95, P\\left(T^{+} \\mid Y \\cap C^{\\prime}\\right)=0.08$, $P\\left(T^{+} \\mid Z \\cap C\\right)=0.9, P\\left(T^{+} \\mid Z \\cap C^{\\prime}\\right)=0.1$. \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038697,
+        "content": "Draw a tree diagram to represent the testing process.",
+        "markscheme": "Tree diagram with branches for methods ( $\\mathrm{X}, \\mathrm{Y}, \\mathrm{Z}$ ), condition ( $\\mathrm{C}, \\mathrm{C}^{\\prime}$ ), and results ( $T^{+}, T^{-}$).\n![](https://cdn.mathpix.com/cropped/2025_07_14_2910a54db1b0dade3ac0g-08.jpg?height=653&width=734&top_left_y=256&top_left_x=444)\n\n<marks>M1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038698,
+        "content": "Calculate the probability of a positive test result.",
+        "markscheme": "$$P\\left(T^{+}\\right)=P\\left(T^{+} \\mid X\\right) P(X)+P\\left(T^{+} \\mid Y\\right) P(Y)+P\\left(T^{+} \\mid Z\\right) P(Z)$\n.\n<marks>M1</marks>\n\n$P\\left(T^{+} \\mid X\\right)=0.98 \\cdot 0.03+0.06 \\cdot 0.97=0.0876, P\\left(T^{+} \\mid Y\\right)=0.95 \\cdot 0.03+0.08 \\cdot 0.97=$ $0.1061, P\\left(T^{+} \\mid Z\\right)=0.9 \\cdot 0.03+0.1 \\cdot 0.97=0.124$.\n<marks>A1</marks>\n\n$P\\left(T^{+}\\right)=0.0876 \\cdot 0.5+0.1061 \\cdot 0.3+0.124 \\cdot 0.2=0.10053$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038699,
+        "content": "Find the probability that a patient who tests positive has the condition.",
+        "markscheme": "$$P\\left(C \\mid T^{+}\\right)=\\frac{P\\left(T^{+} \\mid C\\right) P(C)}{P\\left(T^{+}\\right)}$\n.\n<marks>M1</marks>\n\n$P\\left(T^{+} \\mid C\\right)=1, P(C)=0.03$.\n<marks>A1</marks>\n\n$P\\left(C \\mid T^{+}\\right)=\\frac{1 \\cdot 0.03}{0.10053} \\approx 0.2984$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038700,
+        "content": "Find the probability that Method Y was used given a positive test result.",
+        "markscheme": "$$ P\\left(Y \\mid T^{+}\\right)=\\frac{P\\left(T^{+} \\mid Y\\right) P(Y)}{P\\left(T^{+}\\right)}$\n.\n<marks>M1</marks>\n\n$P\\left(Y \\mid T^{+}\\right)=\\frac{0.1061 \\cdot 0.3}{0.10053} \\approx 0.3169$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420447,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "92b7a997-1ac8-4aa4-af7f-ce23ec2d9b86",
+    "specification": "A factory produces components using three machines: Machine P (50\\% of production), Machine Q (35\\%), and Machine R (15\\%). The defect rates are $5 \\%$ for Machine P, $8 \\%$ for Machine Q, and $10 \\%$ for Machine R. If a component is defective, it undergoes a repair process with a $20 \\%$ success rate, independent of the machine.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038709,
+        "content": "Draw a tree diagram to represent the machine selection and defect outcomes.",
+        "markscheme": "Tree diagram with branches for machines ( $\\mathrm{P}, \\mathrm{Q}, \\mathrm{R}$ ), defective ( $D$ ), and nondefective ( $D^{\\prime}$ ).\n![](https://cdn.mathpix.com/cropped/2025_07_14_2910a54db1b0dade3ac0g-10.jpg?height=555&width=641&top_left_y=1356&top_left_x=439)\n<marks>M1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038710,
+        "content": "Calculate the probability that a component is defective.",
+        "markscheme": "$$P(D)=P(D \\mid P) P(P)+P(D \\mid Q) P(Q)+P(D \\mid R) P(R)$.\n<marks>M1</marks>\n\n$P(D)=0.05 \\cdot 0.5+0.08 \\cdot 0.35+0.1 \\cdot 0.15=0.068$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038711,
+        "content": "Find the probability that a defective component came from Machine Q.",
+        "markscheme": "$$P(Q \\mid D)=\\frac{P(D \\mid Q) P(Q)}{P(D)}$.\n<marks>M1</marks>\n\n$P(Q \\mid D)=\\frac{0.08 \\cdot 0.35}{0.068} \\approx 0.4118$. <marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038712,
+        "content": "Given that a defective component is successfully repaired, find the probability that it came from Machine R.",
+        "markscheme": "$$ $P(R \\mid D \\cap S)=\\frac{P(S \\mid D \\cap R) P(R \\mid D)}{P(S \\mid D)}$.\n<marks>M1</marks>\n\n$P(R \\mid D)=\\frac{0.1 \\cdot 0.15}{0.068} \\approx 0.2206, P(S \\mid D)=0.2$.\n<marks>A1</marks>\n\n$P(R \\mid D \\cap S)=\\frac{0.2 \\cdot 0.2206}{0.2} \\approx 0.2206$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420451,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "18d9869b-c23f-4901-84cf-8d7dd7f64ff0",
+    "specification": "Events $X$ and $Y$ are such that $P(X \\cup Y) = 0.95$, $P(X \\cap Y) = 0.6$ and $P(X|Y) = 0.75$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066199,
+        "content": "Find $P(Y)$.",
+        "markscheme": "- Use the definition of conditional probability: $P(X|Y) = \\frac{P(X \\cap Y)}{P(Y)}$\n- Substitute values: $0.75 = \\frac{0.6}{P(Y)}$ <marks>M1</marks>\n- Solve for $P(Y)$: $P(Y) = \\frac{0.6}{0.75} = 0.8$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "conditional_formula",
+              "label": "Conditional Probability Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Select conditional probability formula",
+                  "content": "To find $P(Y)$, we use the formula for conditional probability found in the **Statistics** section of the data booklet. This relates the conditional probability $P(X|Y)$ to the intersection $P(X \na Y)$ and the condition $P(Y)$.\n\n$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$\n\nApplying this to our specific events $X$ and $Y$:\n\n$$P(X|Y) = \\frac{P(X \\cap Y)}{P(Y)}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Substitute given values",
+                  "content": "Substitute the given values from the question into the formula. We are given $P(X \\cap Y) = 0.6$ and $P(X|Y) = 0.75$.\n\n$$0.75 = \\frac{0.6}{P(Y)}$$",
+                  "highlights": [
+                    {
+                      "text": "P(X \\cap Y) = 0.6",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "P(X|Y) = 0.75",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for P(Y)",
+                  "content": "Rearrange the equation to solve for $P(Y)$ by multiplying both sides by $P(Y)$ and dividing by $0.75$.\n\n$$\\begin{aligned} 0.75 \\times P(Y) &= 0.6 \\\\ P(Y) &= \\frac{0.6}{0.75} \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate final answer",
+                  "content": "Perform the division to find the final probability.\n\n$$P(Y) = 0.8$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Type 0.6 / 0.75 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Type 0.6 / 0.75 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Type 0.6 / 0.75"
+                      },
+                      "description": "Calculate the division"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:48:43.635Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1066200,
+        "content": "Find $P(X)$.",
+        "markscheme": "- Use the addition rule: $P(X \\cup Y) = P(X) + P(Y) - P(X \\cap Y)$\n- Substitute values: $0.95 = P(X) + 0.8 - 0.6$ <marks>M1</marks>\n- Solve for $P(X)$: $P(X) = 0.75$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "formulaic",
+              "label": "Using Probability Formulas",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify relevant formulas",
+                  "content": "To find $P(X)$, we need to use the addition rule. However, we first need to find $P(Y)$. We can do this using the conditional probability formula provided in the data booklet under **Statistics**.\n\n$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$\n\nAnd the addition rule:\n\n$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    },
+                    {
+                      "text": "$$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate P(Y)",
+                  "content": "Using the conditional probability definition with events $X$ and $Y$:\n\n$$P(X|Y) = \\frac{P(X \\cap Y)}{P(Y)}$$\n\nSubstitute the given values $P(X|Y) = 0.75$ and $P(X \\cap Y) = 0.6$:\n\n$$0.75 = \\frac{0.6}{P(Y)}$$\n\nRearranging to solve for $P(Y)$:\n\n$$P(Y) = \\frac{0.6}{0.75} = 0.8$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the division"
+                      },
+                      "ti84": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the division"
+                      },
+                      "desmos": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the division"
+                      },
+                      "description": "Calculate P(Y)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$P(X \\cap Y) = 0.6$$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "$$P(X|Y) = 0.75$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply the addition rule",
+                  "content": "Now we substitute our known values into the addition rule formula:\n\n$$P(X \\cup Y) = P(X) + P(Y) - P(X \\cap Y)$$\n\nSubstituting $P(X \\cup Y) = 0.95$, $P(Y) = 0.8$, and $P(X \\cap Y) = 0.6$:\n\n$$0.95 = P(X) + 0.8 - 0.6$$",
+                  "highlights": [
+                    {
+                      "text": "$$P(X \\cup Y) = 0.95$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve for P(X)",
+                  "content": "Simplify the right side and solve for $P(X)$:\n\n$$\\begin{aligned} 0.95 &= P(X) + 0.2 \\\\ P(X) &= 0.95 - 0.2 \\\\ P(X) &= 0.75 \\end{aligned}$$\n\nTherefore, the probability of event $X$ is **0.75**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.95 - 0.2",
+                        "instructions": "Subtract 0.2 from 0.95"
+                      },
+                      "ti84": {
+                        "expression": "0.95 - 0.2",
+                        "instructions": "Subtract 0.2 from 0.95"
+                      },
+                      "desmos": {
+                        "expression": "0.95 - 0.2",
+                        "instructions": "Subtract 0.2 from 0.95"
+                      },
+                      "description": "Solve for P(X)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "venn-diagram",
+              "label": "Venn Diagram Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Visualize the Venn diagram",
+                  "content": "Using the Venn Diagram Approach, we can visualize the probabilities as three disjoint regions that make up the union $X \text{ } ∪ \text{ } Y$:\n1.  **X only** ($X \\cap Y'$)\n2.  **Intersection** ($X \\cap Y$)\n3.  **Y only** ($Y \\cap X'$)\n\nWe know the intersection $P(X \\cap Y) = 0.6$. Our goal is to find the other regions to calculate $P(X)$.",
+                  "highlights": [
+                    {
+                      "text": "$$P(X \\cap Y) = 0.6$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate P(Y)",
+                  "content": "First, we find $P(Y)$ using the conditional probability formula from the data booklet. \n\n$$P(X|Y) = \\frac{P(X \\cap Y)}{P(Y)}$$\n\nSubstituting the known values:\n\n$$0.75 = \\frac{0.6}{P(Y)}$$\n\n$$P(Y) = \\frac{0.6}{0.75} = 0.8$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the value:"
+                      },
+                      "ti84": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the value:"
+                      },
+                      "desmos": {
+                        "expression": "0.6/0.75",
+                        "instructions": "Calculate the value:"
+                      },
+                      "description": "Calculate P(Y)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find the 'Y only' region",
+                  "content": "Now we calculate the probability of the region containing outcomes that are **only in Y** (and not in X). We subtract the intersection from the total $P(Y)$:\n\n$$P(Y \\cap X') = P(Y) - P(X \\cap Y)$$\n\n$$P(Y \\cap X') = 0.8 - 0.6 = 0.2$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Find the 'X only' region",
+                  "content": "We know the total probability of the union $P(X \\cup Y) = 0.95$. The union is the sum of the three disjoint regions: 'X only', 'Intersection', and 'Y only'.\n\n$$P(X \\cup Y) = P(X \\cap Y') + P(X \\cap Y) + P(Y \\cap X')$$\n$$0.95 = P(X \\cap Y') + 0.6 + 0.2$$\n\nSolving for the 'X only' region:\n$$0.95 = P(X \\cap Y') + 0.8$$\n$$P(X \\cap Y') = 0.15$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.95 - 0.6 - 0.2",
+                        "instructions": "Subtract the known regions from the union:"
+                      },
+                      "ti84": {
+                        "expression": "0.95 - 0.6 - 0.2",
+                        "instructions": "Subtract the known regions from the union:"
+                      },
+                      "desmos": {
+                        "expression": "0.95 - 0.6 - 0.2",
+                        "instructions": "Subtract the known regions from the union:"
+                      },
+                      "description": "Find 'X only' region"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$P(X \\cup Y) = 0.95$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate P(X)",
+                  "content": "Finally, $P(X)$ is the sum of the 'X only' region and the intersection:\n\n$$P(X) = P(X \\cap Y') + P(X \\cap Y)$$\n\n$$P(X) = 0.15 + 0.6 = 0.75$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.15 + 0.6",
+                        "instructions": "Add 'X only' and intersection:"
+                      },
+                      "ti84": {
+                        "expression": "0.15 + 0.6",
+                        "instructions": "Add 'X only' and intersection:"
+                      },
+                      "desmos": {
+                        "expression": "0.15 + 0.6",
+                        "instructions": "Add 'X only' and intersection:"
+                      },
+                      "description": "Sum the regions to find P(X)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:53:12.248Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1066201,
+        "content": "Hence show that events $X'$ and $Y$ are independent.",
+        "markscheme": "**METHOD 1**\n- Calculate conditional probability: $P(X'|Y) = \\frac{P(X' \\cap Y)}{P(Y)} = \\frac{0.2}{0.8} = 0.25$ <marks>A1</marks>\n- Compare with marginal probability: $P(X'|Y) = P(X')$ <marks>R1</marks>\n- Conclude independence: hence $X'$ and $Y$ are independent <marks>AG</marks>\n\n**METHOD 2**\n- Compare $P(X)$ and $P(X|Y)$: $P(X) = 0.75$ and $P(X|Y) = 0.75$ <marks>A1</marks>\n- State that $X$ and $Y$ are independent: Since $P(X) = P(X|Y)$, $X$ and $Y$ are independent <marks>R1</marks>\n- Conclude that $X'$ and $Y$ are independent <marks>AG</marks>\n\n**METHOD 3**\n- Calculate product of probabilities: $P(X') \\times P(Y) = 0.25 \\times 0.80 = 0.2$ <marks>A1</marks>\n- Compare with intersection: $P(X') \\times P(Y) = P(X' \\cap Y)$ <marks>R1</marks>\n- Conclude independence: hence $X'$ and $Y$ are independent <marks>AG</marks>\n\n2 marks total\n\n<note>If there is evidence that the student has calculated $P(X' \\cap Y) = 0.2$ by assuming independence in the first place, award A0R0.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456085,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "1a7e2d01-beeb-4c2b-a751-780706246346",
+    "specification": "Males and Females were evaluated on a cognitive test for their hand-eye coordination when it comes to gaming. The results can be seen in the box and whisker plot below.\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/5b3d40a5-a71a-4a87-9028-23adb444735e)\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/ca9ff72e-0411-496f-a750-03cd0b9b2927)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077745,
+        "content": "What percentage of males have a lower score than any female?",
+        "markscheme": "- State the percentage: 25% <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "visual-interpretation",
+              "label": "Visual Interpretation of Quartiles",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Understand the condition",
+                  "content": "The question asks for the percentage of males with a score \"lower than any female\". This means we are looking for the percentage of male scores that are strictly less than the **minimum** score in the female distribution.",
+                  "highlights": [
+                    {
+                      "text": "lower than any female",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify the female minimum",
+                  "content": "On the bottom box plot (Females), look at the far left end of the whisker. This point represents the minimum value for the female data set."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Align with the male plot",
+                  "content": "Look vertically upwards from the female minimum to the male box plot. Observe that this value aligns perfectly with the **left edge of the box** for the males.\n\nIn a box and whisker plot, the left edge of the box represents the **Lower Quartile** ($Q_1$)."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply definition of quartiles",
+                  "content": "By definition, the Lower Quartile ($Q_1$) separates the lowest 25% of the data from the rest. Since the female minimum corresponds to the male $Q_1$, exactly 25% of the male scores lie below this value."
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "Therefore, 25% of males have a score lower than any female.\n\nAnswer: 25%"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:51:45.675Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077746,
+        "content": "Give one similarity and one difference between the data of Males and Females.",
+        "markscheme": "- State one similarity: Same median score <marks>A1</marks>\n- State one difference: Different interquartile ranges (or spread/dispersion) <marks>A1</marks>\n\n2 marks total\n\n<note>Allow other valid points such as range.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "visual-comparison",
+              "label": "Visual Interpretation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the box plot structure",
+                  "content": "To answer this question using the **Visual Interpretation** approach, we need to understand what the specific visual features of a box and whisker plot represent.\n\n*   The **vertical line** inside the box represents the **median**.\n*   The **width of the box** (from the left edge to the right edge) represents the **Interquartile Range (IQR)**.\n\nWe will compare these features visually between the Males and Females."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify the similarity",
+                  "content": "First, look at the position of the vertical line inside the box for both the Male and Female plots.\n\nVisually, you can see that these **vertical median lines align perfectly** with each other. This indicates that the center of the data for both groups is at the same value.\n\nTherefore, the similarity is that they have the **same median**."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify the difference",
+                  "content": "Next, compare the physical width of the rectangular boxes for both plots.\n\nThe box for the Males has a different width compared to the box for the Females. Since the width of the box represents the spread of the middle 50% of the data, a difference in width means the spread is different.\n\nTherefore, the difference is that they have **different Interquartile Ranges (IQR)**."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final answer",
+                  "content": "Based on our visual interpretation, we can state the required points to earn the 2 marks:\n\n*   **Similarity:** Same median\n*   **Difference:** Different Interquartile Range (IQR)"
+                }
+              ]
+            },
+            {
+              "id": "quantitative-analysis",
+              "label": "Calculation from Axis",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the median (Similarity)",
+                  "content": "To find a similarity, we look at the **median**, which is represented by the vertical line inside the rectangular box of the plot.\n\nBy reading from the $x$-axis:\n- For Males, the median line is at approximately $46$.\n- For Females, the median line is also at approximately $46$.\n\nSince these values align vertically, the median score is the same for both groups.",
+                  "highlights": [
+                    {
+                      "text": "Same median score",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate Male IQR (Difference)",
+                  "content": "To find a difference, we calculate the Interquartile Range (IQR), which represents the spread of the middle 50% of the data. The formula is:\n\n$$IQR = Q_3 - Q_1$$\n\nReading the box edges for **Males** from the axis:\n- Third Quartile ($Q_3$): $\\approx 52$\n- First Quartile ($Q_1$): $\\approx 32$\n\n$$IQR_{Males} = 52 - 32 = 20$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "52 - 32",
+                        "instructions": "Calculate 52 - 32"
+                      },
+                      "ti84": {
+                        "expression": "52 - 32",
+                        "instructions": "Calculate 52 - 32"
+                      },
+                      "desmos": {
+                        "expression": "52 - 32",
+                        "instructions": "Calculate 52 - 32"
+                      },
+                      "description": "Calculate difference between Q3 and Q1 for Males"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate Female IQR (Difference)",
+                  "content": "Now we calculate the IQR for the **Females** by reading the edges of their box:\n- Third Quartile ($Q_3$): $\\approx 56$\n- First Quartile ($Q_1$): $\\approx 24$\n\n$$IQR_{Females} = 56 - 24 = 32$$\n\nComparing the two values, the Female data has a larger Interquartile Range ($32 > 20$), meaning their scores are more spread out.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "56 - 24",
+                        "instructions": "Calculate 56 - 24"
+                      },
+                      "ti84": {
+                        "expression": "56 - 24",
+                        "instructions": "Calculate 56 - 24"
+                      },
+                      "desmos": {
+                        "expression": "56 - 24",
+                        "instructions": "Calculate 56 - 24"
+                      },
+                      "description": "Calculate difference between Q3 and Q1 for Females"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "Different interquartile ranges",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final answer",
+                  "content": "Based on our reading of the axis:\n\n**Similarity:** Both distributions have the **same median** score.\n**Difference:** The **Interquartile Range (IQR)** is different (the Female data has a larger spread)."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:53:12.724Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077747,
+        "content": "Assume that 100 males were tested and 200 females. A person is selected at random and is known to have a score of 10 - 13. Using the box and whisker plots, show that the probability this person is a female is less than $\\frac{2}{3}$.",
+        "markscheme": "- Recognize conditional probability: Let $A$ be the event of score between 10-13 and $F$ be the event of being female. We need to find $P(F \\mid A)$ <marks>M1</marks>\n- Use Bayes' theorem: $P(F \\mid A) = \\frac{P(A \\mid F)P(F)}{P(A)}$ where $P(F) = \\frac{200}{300} = \\frac{2}{3}$ <marks>M1</marks>\n- Identify from the plot that $P(A \\mid F) = 0.25$ <marks>A1</marks>\n- State that $P(A) > 0.25$ because $P(A \\mid M) > 0.25$ (interval 10-13 covers more than 25% of male data) and $P(A \\mid F) = 0.25$ <marks>A1</marks>\n- Conclude the inequality: $P(F \\mid A) = \\frac{0.25 \\times \\frac{2}{3}}{P(A)} < \\frac{0.25 \\times \\frac{2}{3}}{0.25} = \\frac{2}{3}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462278,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "365bc26b-d0a1-42d0-87ba-e2b85eb0a291",
+    "specification": "A laboratory tests for a genetic condition using two methods: Method X ($70 \\%$ of tests) and Method Y ($30 \\%$ of tests). Method X has a true positive rate of $92 \\%$ and a false positive rate of $7 \\%$. Method Y has a true positive rate of $88 \\%$ and a false positive rate of $10 \\%$. The condition is present in $4 \\%$ of the tested population. If a test is positive, find the probability that Method X was used.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1098194,
+        "content": "Write down the formula for the required probability using Bayes' theorem.",
+        "markscheme": "- Define events: Let $X$ be the event Method X is used, $Y$ be the event Method Y is used, $T^{+}$ be the event of a positive test result, and $C$ be the event the condition is present.\n\n- State Bayes' theorem formula: $P(X \\mid T^{+}) = \\frac{P(T^{+} \\mid X) P(X)}{P(T^{+})}$ <marks>M1</marks> <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098195,
+        "content": "Calculate the probability of a positive test result.",
+        "markscheme": "- State the formula for total probability: $P(T^{+}) = P(T^{+} \\mid X) P(X) + P(T^{+} \\mid Y) P(Y)$ <marks>M1</marks>\n\n- Calculate $P(T^{+} \\mid X)$: $P(T^{+} \\mid X) = 0.92 \\times 0.04 + 0.07 \\times 0.96 = 0.104$\n\n- Calculate $P(T^{+} \\mid Y)$: $P(T^{+} \\mid Y) = 0.88 \\times 0.04 + 0.10 \\times 0.96 = 0.1312$ <marks>A1</marks>\n\n- Substitute and calculate $P(T^{+})$: $P(T^{+}) = 0.104 \\times 0.7 + 0.1312 \\times 0.3 = 0.11216$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098196,
+        "content": "Find the probability that Method X was used given a positive test result.",
+        "markscheme": "- Substitute values into the formula: $P(X \\mid T^{+}) = \\frac{0.104 \\times 0.7}{0.11216}$ <marks>M1</marks>\n\n- Calculate the intermediate value: $P(X \\mid T^{+}) = \\frac{0.0728}{0.11216}$ <marks>A1</marks>\n\n- Calculate the final answer: $P(X \\mid T^{+}) \\approx 0.649$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1479239,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9ad6d8aa-1076-4c87-b434-947edf827fb1",
+    "specification": "A factory produces three types of batteries: Type X (50\\% of production), Type Y (30\\%), and Type Z (20\\%). The defect rates are $4 \\%$ for Type X, $6 \\%$ for Type Y, and $10 \\%$ for Type Z. A battery is selected at random and found to be defective. Find the probability that it is Type Y.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077716,
+        "content": "Write down the formula for the required probability using Bayes' theorem.",
+        "markscheme": "Events: $Y=$ Type $Y, D=$ defective.\n<marks>M1</marks>\n\n$P(Y \\mid D)=\\frac{P(D \\mid Y) P(Y)}{P(D)}$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077717,
+        "content": "Calculate the probability that a randomly selected battery is defective.",
+        "markscheme": "$$P(D)=P(D \\mid X) P(X)+P(D \\mid Y) P(Y)+P(D \\mid Z) P(Z)$\n<marks>M1</marks>\n\n$P(D)=0.04 \\times 0.5+0.06 \\times 0.3+0.1 \\times 0.2$\n<marks>A1</marks>\n\n$=0.058$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "tree_diagram",
+              "label": "Tree Diagram Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Construct the tree diagram structure",
+                  "content": "To find the probability of a defective battery, we construct a tree diagram. The first set of branches represents the battery type (X, Y, Z), and the second set represents the condition (Defective or Not Defective).\n\n**First branches (Production):**\n- Type X: $0.5$\n- Type Y: $0.3$\n- Type Z: $0.2$\n\n**Second branches (Defect Rates):**\n- Given X $\\to$ Defective: $0.04$\n- Given Y $\\to$ Defective: $0.06$\n- Given Z $\\to$ Defective: $0.10$",
+                  "highlights": [
+                    {
+                      "text": "Type X (50\\% of production), Type Y (30\\%), and Type Z (20\\%)",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "4 \\% for Type X, 6 \\% for Type Y, and 10 \\% for Type Z",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate probability for each branch",
+                  "content": "We multiply along the branches to find the probability of a battery being both of a specific type and defective.\n\n- **Branch 1 (Type X and Defective):**\n  $$P(X \\cap D) = P(X) \\times P(D|X) = 0.5 \\times 0.04$$\n\n- **Branch 2 (Type Y and Defective):**\n  $$P(Y \\cap D) = P(Y) \\times P(D|Y) = 0.3 \\times 0.06$$\n\n- **Branch 3 (Type Z and Defective):**\n  $$P(Z \\cap D) = P(Z) \\times P(D|Z) = 0.2 \\times 0.10$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.5 * 0.04\n0.3 * 0.06\n0.2 * 0.10",
+                        "instructions": "Calculate the products for each path."
+                      },
+                      "ti84": {
+                        "expression": "0.5 * 0.04\n0.3 * 0.06\n0.2 * 0.10",
+                        "instructions": "Enter the multiplication for each branch separately."
+                      },
+                      "desmos": {
+                        "expression": "0.5 * 0.04\n0.3 * 0.06\n0.2 * 0.10",
+                        "instructions": "Type each expression on a new line."
+                      },
+                      "description": "Calculate individual branch probabilities"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Sum the probabilities",
+                  "content": "Since the three battery types are mutually exclusive outcomes, we add the probabilities from the branches that end in 'Defective' to find the total probability $P(D)$.\n\n$$P(D) = (0.5 \\times 0.04) + (0.3 \\times 0.06) + (0.2 \\times 0.10)$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.5*0.04 + 0.3*0.06 + 0.2*0.1",
+                        "instructions": "Calculate the sum of products."
+                      },
+                      "ti84": {
+                        "expression": "0.5*0.04 + 0.3*0.06 + 0.2*0.1",
+                        "instructions": "Enter the full expression to calculate the sum."
+                      },
+                      "desmos": {
+                        "expression": "0.5*0.04 + 0.3*0.06 + 0.2*0.1",
+                        "instructions": "Type the expression to find the total sum."
+                      },
+                      "description": "Calculate the total probability"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final answer",
+                  "content": "Performing the calculation:\n\n$$\\begin{aligned} P(D) &= 0.02 + 0.018 + 0.02 \\\\ &= 0.058 \\end{aligned}$$\n\nThe probability that a randomly selected battery is defective is **0.058**."
+                }
+              ]
+            },
+            {
+              "id": "total_probability",
+              "label": "Law of Total Probability",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define events and probabilities",
+                  "content": "First, let's define the events and extract the given probabilities from the question:\n\n*   Let $D$ be the event that a battery is defective.\n*   Let $X$, $Y$, and $Z$ be the events that a battery is of Type X, Type Y, and Type Z respectively.\n\nThe production percentages give us the probability of selecting each type:\n$$P(X) = 0.50, \\quad P(Y) = 0.30, \\quad P(Z) = 0.20$$\n\nThe defect rates give us the conditional probabilities of a defect given the type:\n$$P(D \\mid X) = 0.04, \\quad P(D \\mid Y) = 0.06, \\quad P(D \\mid Z) = 0.10$$",
+                  "highlights": [
+                    {
+                      "text": "Type X (50% of production), Type Y (30%), and Type Z (20%)",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "defect rates are $4 %$ for Type X, $6 %$ for Type Y, and $10 %$ for Type Z",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "State Law of Total Probability",
+                  "content": "To find the total probability of a randomly selected battery being defective, $P(D)$, we sum the probabilities of a defect occurring from each of the three mutually exclusive sources (Type X, Type Y, and Type Z).\n\nUsing the **Law of Total Probability** formula:\n\n$$P(D) = P(D \\mid X)P(X) + P(D \\mid Y)P(Y) + P(D \\mid Z)P(Z)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Substitute values",
+                  "content": "Now we substitute the numerical values we identified into the formula:\n\n$$P(D) = (0.04 \\times 0.50) + (0.06 \\times 0.30) + (0.10 \\times 0.20)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the final probability",
+                  "content": "Perform the multiplication and addition to find the total probability:\n\n$$\\begin{aligned} P(D) &= 0.02 + 0.018 + 0.02 \\\\ &= 0.058 \\end{aligned}$$\n\nThe probability that a randomly selected battery is defective is **0.058**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.04 * 0.5 + 0.06 * 0.3 + 0.1 * 0.2",
+                        "instructions": "Type the calculation:"
+                      },
+                      "ti84": {
+                        "expression": "0.04 * 0.5 + 0.06 * 0.3 + 0.1 * 0.2",
+                        "instructions": "Enter the expression directly:"
+                      },
+                      "desmos": {
+                        "expression": "0.04 * 0.5 + 0.06 * 0.3 + 0.1 * 0.2",
+                        "instructions": "Type the expression into a new line:"
+                      },
+                      "description": "Calculate the sum of products"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:52:42.860Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077718,
+        "content": "Find the probability that a defective battery is Type Y.",
+        "markscheme": "$$P(Y \\mid D)=\\frac{0.06 \\times 0.3}{0.058}$\n<marks>M1</marks>\n\n$= \\frac{0.018}{0.058}$\n<marks>A1</marks>\n\n$\\approx 0.310$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462257,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a9016d19-816e-4e07-8c4c-1ced2a7eda7d",
+    "specification": "A museum uses three types of tickets: Adult (55\\% of sales), Student (30\\%), and Senior ( $15 \\%$ ). The probabilities of a ticket being used for a special exhibit are $20 \\%$ for Adult, $25 \\%$ for Student, and $30 \\%$ for Senior. If a ticket is used for the special exhibit, calculate the probability that it is a Student ticket.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038716,
+        "content": "Define the events and probabilities using appropriate notation.",
+        "markscheme": "Events: $A=$ Adult, $S=$ Student, $R=$ Senior, $E=$ used for special exhibit.\n<marks>M1</marks>\n\n\n$P(A)=0.55, P(S)=0.3, P(R)=0.15, P(E \\mid A)=0.2, P(E \\mid S)=0.25$, $P(E \\mid R)=0.3$. \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038717,
+        "content": "Draw a tree diagram to represent the ticket types and exhibit usage.",
+        "markscheme": "Tree diagram with branches for ticket types (A, S, R), exhibit ( $E$ ), and not exhibit $\\left(E^{\\prime}\\right)$.\n<marks>M1</marks>\n\n\nExhibit (0.2)\nAdult (0.55)\nNot Exhibit (0.8)\nExhibit (0.25)\nStart > Student (0.3)\nNot Exhibit (0.75)\nExhibit (0.3)\nSenior (0.15)\nNot Exhibit (0.7)\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038718,
+        "content": "Calculate the probability that a ticket is used for the special exhibit.",
+        "markscheme": "$$\\quad{ }^{-} P(E)=P(E \\mid A) P(A)+P(E \\mid S) P(S)+P(E \\mid R) P(R)$.\n<marks>M1</marks>\n\n$P(E)=0.2 \\cdot 0.55+0.25 \\cdot 0.3+0.3 \\cdot 0.15=0.23$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038719,
+        "content": "Find the probability that a ticket used for the special exhibit is a Student ticket.",
+        "markscheme": "$$P(S \\mid E)=\\frac{P(E \\mid S) P(S)}{P(E)}$.\n<marks>M1</marks>\n\n$P(S \\mid E)=\\frac{0.25 \\cdot 0.3}{0.23} \\approx 0.3261$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038720,
+        "content": "If a ticket is not used for the special exhibit, find the probability that it is an Adult ticket.",
+        "markscheme": "$$P\\left(E^{\\prime}\\right)=1-P(E)=1-0.23=0.77$.\n<marks>M1</marks>\n\n$P\\left(A \\mid E^{\\prime}\\right)=\\frac{P\\left(E^{\\prime} \\mid A\\right) P(A)}{P\\left(E^{\\prime}\\right)}=\\frac{0.8 \\cdot 0.55}{0.77} \\approx 0.5714$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420454,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ac53ecff-8a2b-4b32-bcce-b871fb5b22a7",
+    "specification": "A medical screening uses two tests: Test 1 (60\\% of patients) and Test 2 (40\\% of patients). Test 1 has a $95 \\%$ true positive rate and a $10 \\%$ false positive rate. Test 2 has a $90 \\%$ true positive rate and a $15 \\%$ false positive rate. The disease prevalence is $5 \\%$. If a patient tests positive, find the probability that Test 1 was used.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038682,
+        "content": "Write down the probabilities using appropriate notation.",
+        "markscheme": "Events: $T 1=$ Test $1, D=$ disease, $T^{+}=$positive result.\n\n\n$P(T 1)=0.6, P(T 2)=0.4, P(D)=0.05, P\\left(D^{\\prime}\\right)=0.95, P\\left(T^{+} \\mid T 1 \\cap D\\right)=0.95$, $P\\left(T^{+} \\mid T 1 \\cap D^{\\prime}\\right)=0.1, P\\left(T^{+} \\mid T 2 \\cap D\\right)=0.9, P\\left(T^{+} \\mid T 2 \\cap D^{\\prime}\\right)=0.15$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038683,
+        "content": "Calculate the probability of a positive test result.",
+        "markscheme": "$$P\\left(T^{+}\\right)=P\\left(T^{+} \\mid T 1\\right) P(T 1)+P\\left(T^{+} \\mid T 2\\right) P(T 2)$.\n<marks>M1</marks>\n\n\n$P\\left(T^{+} \\mid T 1\\right)=0.95 \\cdot 0.05+0.1 \\cdot 0.95=0.1425, P\\left(T^{+} \\mid T 2\\right)=0.9 \\cdot 0.05+0.15 \\cdot 0.95=$ 0.1875 .\n<marks>A1</marks>\n\n$P\\left(T^{+}\\right)=0.1425 \\cdot 0.6+0.1875 \\cdot 0.4=0.1605$. \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038684,
+        "content": "Find the probability that Test 1 was used given a positive test result.",
+        "markscheme": "$$\\quad P\\left(T 1 \\mid T^{+}\\right)=\\frac{P\\left(T^{+} \\mid T 1\\right) P(T 1)}{P\\left(T^{+}\\right)}$\n<marks>M1</marks>\n\n $P\\left(T 1 \\mid T^{+}\\right)=\\frac{0.1425 \\cdot 0.6}{0.1605} \\approx 0.5327$. \n<marks>A1</marks><marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420443,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "c0436512-d99d-4c07-963a-ff52ea878399",
+    "specification": "A store sells three brands of laptops: Brand A (50\\% of sales), Brand B (30\\%), and Brand C (20\\%). The return rates due to defects are $8 \\%$ for Brand A, $12 \\%$ for Brand B, and $15 \\%$ for Brand C. If a laptop is returned, find the probability that it is Brand C.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038689,
+        "content": "Write down the formula for the required probability using Bayes' theorem.",
+        "markscheme": "Events: $C=$ Brand $\\mathrm{C}, R=$ returned.\n<marks>M1</marks>\n\n$P(C \\mid R)=\\frac{P(R \\mid C) P(C)}{P(R)}$. \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038690,
+        "content": "Calculate the probability that a laptop is returned.",
+        "markscheme": "$$(R)=P(R \\mid A) P(A)+P(R \\mid B) P(B)+P(R \\mid C) P(C)$.\n<marks>M1</marks>\n\n$P(R)=0.08 \\cdot 0.5+0.12 \\cdot 0.3+0.15 \\cdot 0.2=0.106$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038691,
+        "content": "Find the probability that a returned laptop is Brand C.",
+        "markscheme": "$$P(C \\mid R)=\\frac{0.15 \\cdot 0.2}{0.106} \\approx 0.2830$. \n<marks>M1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420445,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "ce6981ba-dd3a-4a93-b9a5-e78bebe04fe6",
+    "specification": "A weather station uses three forecasting models: M1 (60\\% of forecasts), M2 (25\\%), and M3 (15\\%). The probability of correctly predicting rain is $90 \\%$ for M1, $85 \\%$ for M2, and $80 \\%$ for M3. Given that rain is correctly predicted, find the probability that model M2 was used.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038676,
+        "content": "Express the required probability using Bayes' theorem.",
+        "markscheme": "Events: $M 2=$ model M2, $R=$ correct rain prediction.\n<marks>M1</marks>\n\n$P(M 2 \\mid R)=\\frac{P(R \\mid M 2) P(M 2)}{P(R)}$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038677,
+        "content": "Calculate the probability of a correct rain prediction.",
+        "markscheme": "$$\\quad \\bullet(R)=P(R \\mid M 1) P(M 1)+P(R \\mid M 2) P(M 2)+P(R \\mid M 3) P(M 3)$.\n<marks>M1</marks>\n\n$P(R)=0.9 \\cdot 0.6+0.85 \\cdot 0.25+0.8 \\cdot 0.15=0.8725$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038678,
+        "content": "Find the probability that M2 was used given a correct rain prediction.",
+        "markscheme": "$$ P(M 2 \\mid R)=\\frac{0.85 \\cdot 0.25}{0.8725} \\approx 0.2436$. \n<marks>M1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420441,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e5ab6e5f-7677-4b2f-abd3-0a95773104fd",
+    "specification": "A screening programme serves two sub-populations: high-risk \\(H\\) and low-risk \\(L\\). A randomly chosen person comes from \\(H\\) with probability \\(0.25\\) and from \\(L\\) with probability \\(0.75\\). Disease prevalence differs by group: $\nP(D\\mid H)=0.08, P(D\\mid L)=0.01.$\nEveryone takes a diagnostic test \\(T\\) with sensitivity \\(P(T^+\\mid D)=0.92\\) and specificity \\(P(T^-\\mid D')=0.96\\) (assume test accuracy is the same in both groups and tests are independent of \\(H/L\\) given \\(D\\)).  \nIn addition, a short survey flag \\(S\\) is recorded with \\(P(S^+\\mid H)=0.70\\) and \\(P(S^+\\mid L)=0.20\\) (assume \\(S\\) depends only on \\(H/L\\), not directly on \\(D\\) once group is known).",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061251,
+        "content": "Draw a clearly labelled tree for \\(H/L\\to D/D'\\to T^+/T^-\\). Hence find the overall disease prevalence \\(P(D)\\).",
+        "markscheme": "- By total probability, \\(P(D)=0.25(0.08)+0.75(0.01)=0.0275\\). Tree shows \\(H/L\\), then \\(D/D'\\), then \\(T^\\pm\\) with given conditionals. <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061252,
+        "content": "Find the overall positive rate \\(P(T^+)\\).",
+        "markscheme": "- \\(P(T^+)=P(D)0.92+P(D')0.04=0.0275(0.92)+0.9725(0.04)\\approx 0.0642.\\) <marks>M1A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061253,
+        "content": "Compute the positive predictive value \\(P(D\\mid T^+)\\).",
+        "markscheme": "\\(\\displaystyle P(D\\mid T^+)=\\frac{0.0275\\cdot0.92}{0.0642}\\approx 0.394.\\) <marks>M1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061254,
+        "content": "A person is observed with \\(S^+\\) and \\(T^+\\). Compute \\(P(D\\mid T^+,S^+)\\).",
+        "markscheme": "- \\(P(S^+)=0.25(0.70)+0.75(0.20)=0.325\\Rightarrow P(H\\mid S^+)=0.175/0.325\\approx 0.5385,\\ P(L\\mid S^+)\\approx 0.4615.\\) <marks>M1A1</marks>  \n- \\(P(D\\mid S^+)=0.5385(0.08)+0.4615(0.01)\\approx 0.04769.\\) <marks>M1A1</marks>  \n- \\(P(T^+\\mid S^+)=0.92(0.04769)+0.04(1-0.04769)\\approx 0.08196.\\) <marks>M1</marks>  \n- \\(\\displaystyle P(D\\mid T^+,S^+)=\\frac{0.04769\\cdot0.92}{0.08196}\\approx 0.536.\\) <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061255,
+        "content": "Suppose the test is repeated independently and “screen-positive” means **both** tests are positive. Compute \\(P(D\\mid T_1^+,T_2^+)\\) (no \\(S\\) used).",
+        "markscheme": "- \\(P(T_1^+,T_2^+\\mid D)=0.92^2,\\ P(T_1^+,T_2^+\\mid D')=0.04^2.\\) <marks>M1</marks>  \n- \\(\\displaystyle P(D\\mid T_1^+,T_2^+)=\\frac{0.0275\\cdot0.92^2}{0.0275\\cdot0.92^2+0.9725\\cdot0.04^2}\\approx 0.938.\\) <marks>A1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061256,
+        "content": "With \\(n=2000\\) people and the rule “positive if at least one test is positive”, find the expected number of screen-positives.",
+        "markscheme": "- \\(P(\\text{flag}\\mid D)=1-0.08^2=0.9936,\\ P(\\text{flag}\\mid D')=1-0.96^2=0.0784.\\) <marks>M1</marks>  \n- Overall flag rate \\(=0.0275(0.9936)+0.9725(0.0784)\\approx 0.1036\\). \n- Expected count \\(=2000\\times 0.1036\\approx 207.\\) <marks>A1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061257,
+        "content": "Comment on the trade-off between part 5 and 6.",
+        "markscheme": "Both-positive rule yields higher PPV but fewer flags; at-least-one rule yields many more flags (lower PPV, more false positives). This is the sensitivity–specificity trade-off. <marks>M1A1</marks>",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451379,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e86fa034-5b7c-4951-94e9-81256f14e1e1",
+    "specification": "A game show uses four doors: exactly one hides a car and the others hide goats. The contestant chooses one door uniformly at random. The host then opens one of the remaining doors showing a goat, according to the following rule:\n\n- If the contestant’s initial choice is correct (picked the car), the host chooses uniformly at random among the three goat doors.  \n- If the contestant’s initial choice is incorrect (picked a goat), the host chooses uniformly at random among the two remaining goat doors (never opening the car).\n\nLet \\(C\\) be the event “the initial choice is correct”, and \\(H_j\\) the event “the host opens door \\(j\\)”, where \\(j\\) is one of the three doors not initially chosen. The contestant observes which door is opened and then may either stick with the initial choice or switch to one of the remaining two unopened doors (chosen uniformly if switching).",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061245,
+        "content": "Draw a clearly labelled tree diagram capturing the host’s conditional behaviour in both cases \\(C\\) and \\(C'\\). Hence find \\(P(H_j\\mid C)\\) and \\(P(H_j\\mid C')\\).",
+        "markscheme": "If \\(C\\): \\(P(H_j\\mid C)=\\tfrac{1}{3}\\). If \\(C'\\): \\(P(H_j\\mid C')=\\tfrac{1}{2}\\). The tree shows the initial split \\(C\\) (prob \\(\\tfrac{1}{4}\\)) / \\(C'\\) (prob \\(\\tfrac{3}{4}\\)) then host choice as above. <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061246,
+        "content": "Show that \\(P(C)=\\tfrac{1}{4}\\) and \\(P(C')=\\tfrac{3}{4}\\). Then compute the unconditional probability \\(P(H_j)\\).",
+        "markscheme": "\\(P(C)=\\tfrac{1}{4},\\ P(C')=\\tfrac{3}{4}\\).  \n\\(P(H_j)=\\tfrac{1}{3}\\cdot\\tfrac{1}{4}+\\tfrac{1}{2}\\cdot\\tfrac{3}{4}=\\tfrac{11}{24}.\\) <marks>M1A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061247,
+        "content": "Suppose the host opens door \\(j\\). Use Bayes’ theorem to compute \\(P(C\\mid H_j)\\). Interpret this value.",
+        "markscheme": "\\(\\displaystyle P(C\\mid H_j)=\\frac{(\\tfrac{1}{3})(\\tfrac{1}{4})}{11/24}=\\frac{2}{11}\\approx 0.182\\). Interpretation: after observing \\(H_j\\), the initial pick is correct with probability \\(2/11\\), so switching is favoured. <marks>M1A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061248,
+        "content": "The contestant adopts strategy **S**: “If the host opens door \\(j\\), switch to one of the two unopened doors chosen uniformly at random.” Find the probability of **winning the car** under strategy S.",
+        "markscheme": "Switch loses if \\(C\\) (prob \\(\\tfrac{1}{4}\\)), wins with prob \\(\\tfrac{1}{2}\\) if \\(C'\\) (prob \\(\\tfrac{3}{4}\\)). Hence \\(P(\\text{win})=\\tfrac{3}{4}\\cdot \\tfrac{1}{2}=\\tfrac{3}{8}.\\) <marks>M1A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061249,
+        "content": "Now the host is **biased**: if the initial choice is correct, the host picks among the three goat doors with probabilities \\(p_1,p_2,p_3\\) (sum \\(1\\)); if incorrect, the host still chooses uniformly among the two goat doors. Given that the host opened door \\(j\\), compute \\(P(C\\mid H_j)\\) in terms of \\(p_j\\). Hence determine for which values of \\(p_j\\) the observation \\(H_j\\) increases the posterior chance that the initial choice was correct relative to part (c).",
+        "markscheme": "\\(\\displaystyle P(C\\mid H_j)=\\frac{p_j\\cdot \\tfrac{1}{4}}{p_j\\cdot \\tfrac{1}{4}+\\tfrac{1}{2}\\cdot \\tfrac{3}{4}}=\\frac{p_j}{p_j+\\tfrac{3}{2}}.\\)  \nIt exceeds \\(\\tfrac{2}{11}\\) iff \\(p_j>\\tfrac{1}{3}\\); it is smaller if \\(p_j<\\tfrac{1}{3}\\). <marks>M1A1A1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061250,
+        "content": "Under this biased host, strategy **S\\(_w\\)** sticks with probability \\(w\\), otherwise switches uniformly. Find \\(w\\) (as a function of \\(p_j\\)) that maximizes the win probability after observing \\(H_j\\), and give the maximum value.",
+        "markscheme": "\\(P(\\text{win}\\mid H_j,w)=\\dfrac{1}{p_j+3/2}\\big(w p_j + (1-w)\\cdot \\tfrac{3}{4}\\big).\\)  \nDerivative wrt \\(w\\) has sign \\(\\operatorname{sgn}(p_j-\\tfrac{3}{4})\\).  \n- If \\(p_j>\\tfrac{3}{4}\\): optimal \\(w=1\\) (stick), win \\(=\\dfrac{p_j}{p_j+3/2}\\).  \n- If \\(p_j<\\tfrac{3}{4}\\): optimal \\(w=0\\) (switch), win \\(=\\dfrac{3}{4(p_j+3/2)}\\).  \n- If \\(p_j=\\tfrac{3}{4}\\): any \\(w\\) optimal; both give \\(\\dfrac{1}{3}\\).  \nFor the unbiased host \\(p_j=\\tfrac{1}{3}\\), optimal switching yields \\(\\dfrac{9}{22}\\approx 0.409\\) when conditioned on the observed \\(H_j\\). <marks>M1A1A1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451378,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "f32cffd6-fe4a-4be3-bbb9-bacc8e99cdf0",
+    "specification": "A security system uses three types of sensors: Sensor X (60\\% of installations), Sensor Y ( $25 \\%$ ), and Sensor Z (15\\%). The false alarm rates are $4 \\%$ for Sensor X, $6 \\%$ for Sensor Y, and $8 \\%$ for Sensor Z. An alarm is triggered, and it is known that $10 \\%$ of alarms are due to actual intrusions, independent of the sensor type. Find the probability that an alarm triggered by Sensor Y is due to an actual intrusion.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038713,
+        "content": "Express the required probability using Bayes' theorem.",
+        "markscheme": "Events: $Y=$ Sensor $\\mathrm{Y}, A=$ alarm triggered, $I=$ actual intrusion.\n<marks>M1</marks>\n\n$P(I \\mid A \\cap Y)=\\frac{P(A \\cap Y \\mid I) P(I)}{P(A \\cap Y)}$. \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038714,
+        "content": "Calculate the probability that an alarm is triggered.",
+        "markscheme": "$$P(A)=P(A \\mid X) P(X)+P(A \\mid Y) P(Y)+P(A \\mid Z) P(Z)$.\n<marks>M1</marks>\n\n$P(A \\mid X)=0.04, P(A \\mid Y)=0.06, P(A \\mid Z)=0.08$.\n<marks>A1</marks>\n\n$P(A)=0.04 \\cdot 0.6+0.06 \\cdot 0.25+0.08 \\cdot 0.15=0.051$. \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038715,
+        "content": "Find the probability that an alarm triggered by Sensor Y is due to an actual intrusion.",
+        "markscheme": "$$\\quad{ }^{-} P(A \\cap Y)=P(A \\mid Y) P(Y)=0.06 \\cdot 0.25=0.015$.\n<marks>A1</marks>\n\n$P(A \\cap Y \\mid I)=P(A \\mid I \\cap Y) P(Y \\mid I)=1 \\cdot \\frac{P(I \\cap Y)}{P(I)}=\\frac{P(Y) P(I)}{P(I)}=P(Y)=0.25$.\n<marks>A1</marks>\n\n$P(I \\mid A \\cap Y)=\\frac{0.25 \\cdot 0.1}{0.015} \\approx 0.1667$. \n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420453,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "ff5827a9-80af-42a3-92f0-068d3f151577",
+    "specification": "A company uses three suppliers: S1 (40\\% of shipments), S2 (35\\%), and S3 (25\\%). The probabilities of a shipment being delayed are $10 \\%$ for $\\mathrm{S} 1,15 \\%$ for S 2 , and $20 \\%$ for S 3 . If a shipment is delayed, calculate the probability that it came from S 2 .",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038685,
+        "content": "Draw a tree diagram to represent the supplier and delay outcomes.",
+        "markscheme": "Tree diagram with branches for suppliers (S1, S2, S3), delayed (D), not delayed (D').\n\nProbabilities: $P(S 1)=0.4, P(S 2)=0.35, P(S 3)=0.25, P(D \\mid S 1)=0.1$, $P(D \\mid S 2)=0.15, P(D \\mid S 3)=0.2$.\n\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n![](https://cdn.mathpix.com/cropped/2025_07_14_2910a54db1b0dade3ac0g-05.jpg?height=581&width=809&top_left_y=1600&top_left_x=429)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038686,
+        "content": "Calculate the probability of a delayed shipment.",
+        "markscheme": "$$P(D)=P(D \\mid S 1) P(S 1)+P(D \\mid S 2) P(S 2)+P(D \\mid S 3) P(S 3)$.\n<marks>M1</marks>\n\n$P(D)=0.1 \\cdot 0.4+0.15 \\cdot 0.35+0.2 \\cdot 0.25=0.1425$. \n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038687,
+        "content": "Find the probability that a delayed shipment came from S2.",
+        "markscheme": "$$\\quad\\left(P(S 2 \\mid D)=\\frac{P(D \\mid S 2) P(S 2)}{P(D)}\\right.$.\n<marks>M1</marks>\n\n$P(S 2 \\mid D)=\\frac{0.15 \\cdot 0.35}{0.1425} \\approx 0.3684$. <marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038688,
+        "content": "If a shipment is not delayed, find the probability it came from S1.",
+        "markscheme": "$$P\\left(D^{\\prime}\\right)=1-P(D)=1-0.1425=0.8575$.\n<marks>A1</marks>\n\n$P\\left(S 1 \\mid D^{\\prime}\\right)=\\frac{P\\left(D^{\\prime} \\mid S 1\\right) P(S 1)}{P\\left(D^{\\prime}\\right)}$.\n<marks>A1</marks>\n\n$P\\left(S 1 \\mid D^{\\prime}\\right)=\\frac{0.9 \\cdot 0.4}{0.8575} \\approx 0.4198$. \n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420444,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a7db63b3-d325-4e7a-9241-8c5af26b12e5",
+    "specification": "A quality control system inspects products from three machines: Machine P (50% of products), Machine Q (30%), and Machine R (20%). The defect rates are 3% for Machine P, 5% for Machine Q, and 7% for Machine R. A defective product is found, and it is known that 10% of defective products are repaired successfully.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1097750,
+        "content": "Calculate the probability that a randomly selected product is defective.",
+        "markscheme": "- Use total probability formula: $P(D)=P(D \\mid P) P(P)+P(D \\mid Q) P(Q)+P(D \\mid R) P(R)$ <marks>M1</marks>\n\n- Substitute values: $P(D)=0.03 \\times 0.5+0.05 \\times 0.3+0.07 \\times 0.2$ <marks>A1</marks>\n\n- Calculate final probability: $0.044$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1097751,
+        "content": "Find the probability that a defective product came from Machine Q.",
+        "markscheme": "- Use Bayes' theorem: $P(Q \\mid D)=\\frac{P(D \\mid Q) P(Q)}{P(D)}$ <marks>M1</marks>\n\n- Substitute values: $P(Q \\mid D)=\\frac{0.05 \\times 0.3}{0.044}$ <marks>A1</marks>\n\n- Calculate final probability: $0.341$ ($0.3409...$, $\\frac{15}{44}$) <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1097752,
+        "content": "Given that a defective product is repaired successfully, find the probability that it came from Machine R. Assume the repair success rate is independent of the machine.",
+        "markscheme": "- Recognition of conditional probability expression: $P(R \\mid D \\cap S)=\\frac{P(S \\mid D \\cap R) P(R \\mid D)}{P(S \\mid D)}$ <marks>M1</marks>\n\n- Value of components: $P(S \\mid D)=0.1$ and $P(R \\mid D)=\\frac{0.07 \\times 0.2}{0.044}$ <marks>A1</marks>\n\n- Substitution: $\\frac{0.1 \\times 0.3181...}{0.1}$ <marks>A1</marks>\n\n- Final answer: $0.318$ ($0.3181...$, $\\frac{7}{22}$) <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1478960,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a8bf8d6a-2e09-46be-b1b8-1407e24cd40f",
+    "specification": "A factory produces widgets using two machines, A and B. Machine A produces 60% of the widgets, and Machine B produces 40%. 2% of the widgets produced by Machine A are defective, while 5% of the widgets produced by Machine B are defective.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077733,
+        "content": "Calculate the probability that a randomly selected widget is defective.",
+        "markscheme": "- Attempt to use total probability formula: $P(D) = P(D|A)P(A) + P(D|B)P(B)$ <marks>M1</marks>\n\n- Substitute correct values: $P(D) = 0.02 \\times 0.6 + 0.05 \\times 0.4$ <marks>A1</marks>\n\n- Calculate final answer: $P(D) = 0.032$ (or 3.2%) <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct final answer with clear working shown.</note>\n<note>Common Mistake: Using addition of probabilities without multiplication by respective $P(A)$ and $P(B)$.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077734,
+        "content": "Given that a randomly selected widget is defective, calculate the probability that it was produced by Machine A.",
+        "markscheme": "- Attempt to use Bayes' theorem: $P(A|D) = \\frac{P(D|A)P(A)}{P(D)}$ <marks>M1</marks>\n\n- Substitute correct values: $P(A|D) = \\frac{0.02 \\times 0.6}{0.032}$ <marks>A1</marks>\n\n- Calculate final answer: $P(A|D) = 0.375$ (or 37.5%) <marks>A1</marks>\n\n3 marks total\n\n<note>Full marks require showing all working steps.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462267,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

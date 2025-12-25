@@ -1,0 +1,2114 @@
+[
+  {
+    "id": "0fe9f3df-7c17-4f92-84b7-190f02567029",
+    "specification": "A simple racetrack can be modelled by the equation $y^4+xy^3+x^2y^2+x^3y+x^4=yx$. This can be seen on the graph below.\n\n![Image](https://pub-images.revisiondojo.com/plots/9e339fb1-193f-44bb-acd4-8690696b5c13.png)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066014,
+        "content": "Find an expression for $\\frac{dy}{dx}$.",
+        "markscheme": "- Attempt to differentiate implicitly with respect to $x$: $\\frac{d}{dx}(y^4+xy^3+x^2y^2+x^3y+x^4) = \\frac{d}{dx}(yx)$ <marks>M1</marks>\n- Correct differentiation of all terms: $4y^3\\frac{dy}{dx} + (y^3 + 3xy^2\\frac{dy}{dx}) + (2xy^2 + 2x^2y\\frac{dy}{dx}) + (3x^2y + x^3\\frac{dy}{dx}) + 4x^3 = x\\frac{dy}{dx} + y$ <marks>A1</marks>\n- Group terms involving $\\frac{dy}{dx}$: $\\frac{dy}{dx}(4y^3 + 3xy^2 + 2x^2y + x^3 - x) = y - y^3 - 2xy^2 - 3x^2y - 4x^3$ <marks>A1</marks>\n- Solve for $\\frac{dy}{dx}$: $\\frac{dy}{dx} = \\frac{y - y^3 - 2xy^2 - 3x^2y - 4x^3}{4y^3 + 3xy^2 + 2x^2y + x^3 - x}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "implicit-differentiation",
+              "label": "Implicit Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the Method",
+                  "content": "Since $y$ is defined implicitly in terms of $x$ (we cannot easily isolate $y$), we use **Implicit Differentiation**. This topic is covered in **AHL 5.14**.\n\nWe will differentiate every term with respect to $x$. Remember these key rules:\n1.  **Chain Rule:** When differentiating a term with $y$, multiply by $\\frac{dy}{dx}$. For example, $\\frac{d}{dx}(y^n) = ny^{n-1} \\frac{dy}{dx}$.\n2.  **Product Rule:** For mixed terms like $xy$, use $\\frac{d}{dx}(uv) = u\\frac{dv}{dx} + v\\frac{du}{dx}$.\n\nThe equation is:\n$$y^4+xy^3+x^2y^2+x^3y+x^4=yx$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "y^4+xy^3+x^2y^2+x^3y+x^4=yx",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate simple terms",
+                  "content": "Let's start by differentiating the single-variable terms ($y^4$ and $x^4$) with respect to $x$ using the power rule formula $f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$.\n\n- For $y^4$: Apply the chain rule.\n  $$\\frac{d}{dx}(y^4) = 4y^3 \\frac{dy}{dx}$$\n\n- For $x^4$: Apply the standard power rule.\n  $$\\frac{d}{dx}(x^4) = 4x^3$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply Product Rule to mixed terms",
+                  "content": "Now we apply the product rule to the mixed terms $xy^3$, $x^2y^2$, and $x^3y$. Recall that for two functions $u$ and $v$, the derivative is $u'v + uv'$.\n\n**For $xy^3$:** ($u=x, v=y^3$)\n$$\\frac{d}{dx}(xy^3) = (1) \\cdot y^3 + x \\cdot (3y^2 \\frac{dy}{dx}) = y^3 + 3xy^2 \\frac{dy}{dx}$$\n\n**For $x^2y^2$:** ($u=x^2, v=y^2$)\n$$\\frac{d}{dx}(x^2y^2) = (2x) \\cdot y^2 + x^2 \\cdot (2y \\frac{dy}{dx}) = 2xy^2 + 2x^2y \\frac{dy}{dx}$$\n\n**For $x^3y$:** ($u=x^3, v=y$)\n$$\\frac{d}{dx}(x^3y) = (3x^2) \\cdot y + x^3 \\cdot (1 \\frac{dy}{dx}) = 3x^2y + x^3 \\frac{dy}{dx}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Differentiate the RHS",
+                  "content": "Finally, we differentiate the term on the right-hand side, $yx$, using the product rule again.\n\n**For $yx$:** ($u=y, v=x$)\n$$\\frac{d}{dx}(yx) = \\frac{dy}{dx} \\cdot x + y \\cdot (1) = x\\frac{dy}{dx} + y$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Assemble the full equation",
+                  "content": "Combine all the differentiated parts back into one equation:\n\n$$4y^3\\frac{dy}{dx} + (y^3 + 3xy^2\\frac{dy}{dx}) + (2xy^2 + 2x^2y\\frac{dy}{dx}) + (3x^2y + x^3\\frac{dy}{dx}) + 4x^3 = x\\frac{dy}{dx} + y$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Group dy/dx terms",
+                  "content": "To solve for $\\frac{dy}{dx}$, we move all terms containing $\\frac{dy}{dx}$ to the left side and all terms without it to the right side.\n\n**Keep/Move $\\frac{dy}{dx}$ terms to left:**\n$$4y^3\\frac{dy}{dx} + 3xy^2\\frac{dy}{dx} + 2x^2y\\frac{dy}{dx} + x^3\\frac{dy}{dx} - x\\frac{dy}{dx}$$ \n\n**Move non-$\\frac{dy}{dx}$ terms to right:**\n$$y - y^3 - 2xy^2 - 3x^2y - 4x^3$$\n\nNow, factor out $\\frac{dy}{dx}$ on the left:\n$$\\frac{dy}{dx}(4y^3 + 3xy^2 + 2x^2y + x^3 - x) = y - y^3 - 2xy^2 - 3x^2y - 4x^3$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Isolate dy/dx",
+                  "content": "Finally, divide both sides by the term in the brackets to obtain the expression for $\\frac{dy}{dx}$.\n\n$$\\frac{dy}{dx} = \\frac{y - y^3 - 2xy^2 - 3x^2y - 4x^3}{4y^3 + 3xy^2 + 2x^2y + x^3 - x}$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:04:42.151Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1066015,
+        "content": "Find the limit of $\\frac{dy}{dx}$ as $x \\to 0$, given that $y=x$.",
+        "markscheme": "- Substitute $y=x$ into the expression for $\\frac{dy}{dx}$: $\\frac{dy}{dx} = \\frac{x - x^3 - 2x^3 - 3x^3 - 4x^3}{4x^3 + 3x^3 + 2x^3 + x^3 - x}$ <marks>M1</marks>\n- Simplify the expression: $\\frac{dy}{dx} = \\frac{x - 10x^3}{10x^3 - x} = \\frac{x(1 - 10x^2)}{-x(1 - 10x^2)}$\n- State the final value: $\\frac{dy}{dx} = -1$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456018,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2d4fa4ad-44a3-4cf3-8f3a-ea154482940d",
+    "specification": "Consider a water tank in the shape of an inverted cone with a height of 10 metres and a base radius of 5 metres. Water is being pumped into the tank at a rate of 3 cubic metres per minute.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076071,
+        "content": "Find the rate at which the water level is rising when the water is 4 metres deep.",
+        "markscheme": "- **State** the formula for the volume of a cone:\n  $V = \\frac{1}{3} \\pi r^2 h$ <marks>M1</marks>\n\n- **Establish** the relationship between radius and height:\n  $r = \\frac{h}{2}$ <marks>A1</marks>\n\n- **Substitute** to express volume in terms of $h$:\n  $V = \\frac{\\pi h^3}{12}$ <marks>A1</marks>\n\n- **Differentiate** with respect to time:\n  $\\frac{dV}{dt} = \\frac{\\pi}{12} \\cdot 3h^2 \\cdot \\frac{dh}{dt}$ <marks>M1</marks>\n\n- **Substitute** given values and solve for $\\frac{dh}{dt}$:\n  $3 = \\frac{\\pi}{12} \\cdot 3(4)^2 \\cdot \\frac{dh}{dt} \\implies 3 = 4\\pi \\frac{dh}{dt}$\n\n  $\\frac{dh}{dt} = \\frac{3}{4\\pi} \\text{ m min}^{-1}$ <marks>A1</marks>\n\n5 marks total\n\n<examTip>Remember to clearly show each step of your calculation, especially the differentiation and final solving for $\\frac{dh}{dt}$</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461006,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "06fa8bcd-d325-4015-a286-f079fcb1b720",
+    "specification": "A water tank is shaped like an inverted right circular cone with a semi-vertical angle of $30^\\circ$. The height of the cone is $10$ m.\nWater is being pumped into the tank at a constant rate of $0.5$ m$^3$ min$^{-1}$.\nLet $h$ be the depth of the water in the tank and $r$ be the radius of the water surface at time $t$ minutes.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061992,
+        "content": "Show that the volume of water $V$ in the tank is given by $V = \\dfrac{\\pi h^3}{9}$.",
+        "markscheme": "- Recall volume of a cone $V = \\frac{1}{3}\\pi r^2 h$. <marks>M1</marks>\n- Use trigonometry: $\\tan 30^\\circ = \\frac{r}{h} \\Rightarrow \\frac{1}{\\sqrt{3}} = \\frac{r}{h} \\Rightarrow r = \\frac{h}{\\sqrt{3}}$. <marks>A1</marks>\n- Substitute $r$: $V = \\frac{1}{3}\\pi \\left(\\frac{h}{\\sqrt{3}}\\right)^2 h = \\frac{1}{3}\\pi \\frac{h^2}{3} h = \\frac{\\pi h^3}{9}$. <marks>AG</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061993,
+        "content": "Find the rate at which the water level is rising when the depth of the water is $4$ m.",
+        "markscheme": "- Differentiate $V$ with respect to $t$ using the chain rule: $\\frac{dV}{dt} = \\frac{dV}{dh} \\times \\frac{dh}{dt}$. <marks>M1</marks>\n- $\\frac{dV}{dh} = 3 \\times \\frac{\\pi h^2}{9} = \\frac{\\pi h^2}{3}$. <marks>A1</marks>\n- Substitute known values: $\\frac{dV}{dt} = 0.5$ and $h=4$.\n- $0.5 = \\frac{\\pi (4)^2}{3} \\times \\frac{dh}{dt} \\Rightarrow 0.5 = \\frac{16\\pi}{3} \\frac{dh}{dt}$. <marks>M1</marks>\n- Solve for $\\frac{dh}{dt}$: $\\frac{dh}{dt} = \\frac{1.5}{16\\pi} = \\frac{3}{32\\pi}$ m min$^{-1}$ (approx $0.0298$). <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061994,
+        "content": "At the instant when the water level is $4$ m, the water supply is turned off and water begins to leak out of the bottom at a rate proportional to the square root of the depth of the water.\nGiven that the water level is initially decreasing at a rate of $0.01$ m min$^{-1}$ at this instant, find the differential equation satisfied by $h$.",
+        "markscheme": "- State rate of change of volume: $\\frac{dV}{dt} = -k\\sqrt{h}$ for some constant $k>0$. <marks>M1</marks>\n- Relate to $\\frac{dh}{dt}$: $\\frac{\\pi h^2}{3} \\frac{dh}{dt} = -k\\sqrt{h}$.\n- Substitute initial conditions to find $k$: at $h=4, \\frac{dh}{dt} = -0.01$.\n- $\\frac{16\\pi}{3}(-0.01) = -k(2) \\Rightarrow k = \\frac{0.08\\pi}{3}$. <marks>A1</marks>\n- Substitute $k$ back: $\\frac{\\pi h^2}{3} \\frac{dh}{dt} = -\\frac{0.08\\pi}{3}\\sqrt{h}$.\n- $\\frac{dh}{dt} = -\\frac{0.08}{h^{1.5}}$. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454595,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "12638cd0-1123-47a5-a785-c129619b35ca",
+    "specification": "Consider the curve defined by the equation\n\\[\nx^2 - xy + y^2 = 12.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062017,
+        "content": "Find an expression for $\\frac{dy}{dx}$ in terms of $x$ and $y$.",
+        "markscheme": "- Differentiate term by term with respect to $x$.\n  $\\frac{d}{dx}(x^2) = 2x$. <marks>A1</marks>\n- Product rule for $-xy$: $-(1 \\cdot y + x \\cdot \\frac{dy}{dx}) = -y - x\\frac{dy}{dx}$. <marks>M1A1</marks>\n- $\\frac{d}{dx}(y^2) = 2y\\frac{dy}{dx}$.\n- Equation: $2x - y - x\\frac{dy}{dx} + 2y\\frac{dy}{dx} = 0$.\n- Factorize $\\frac{dy}{dx}$: $\\frac{dy}{dx}(2y - x) = y - 2x$.\n- $\\frac{dy}{dx} = \\frac{y - 2x}{2y - x}$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062018,
+        "content": "Find the coordinates of the two points on the curve where the tangent is horizontal.",
+        "markscheme": "- Horizontal tangent implies $\\frac{dy}{dx} = 0$.\n  $y - 2x = 0 \\Rightarrow y = 2x$. <marks>M1</marks>\n- Substitute $y = 2x$ into the original equation:\n  $x^2 - x(2x) + (2x)^2 = 12$. <marks>M1</marks>\n- $x^2 - 2x^2 + 4x^2 = 12$.\n  $3x^2 = 12 \\Rightarrow x^2 = 4$. <marks>A1</marks>\n- $x = \\pm 2$.\n  If $x = 2, y = 4$. Point $(2, 4)$.\n  If $x = -2, y = -4$. Point $(-2, -4)$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062019,
+        "content": "Determine the nature of the stationary points found in part (b).",
+        "markscheme": "- Can use the second derivative test or sign change.\n  Find $\\frac{d^2y}{dx^2}$ implicitly:\n  From $(2y-x)y' = y-2x$.\n  Differentiate: $(2y' - 1)y' + (2y-x)y'' = y' - 2$.\n  At stationary points, $y'=0$, so:\n  $(0 - 1)(0) + (2y-x)y'' = 0 - 2 \\Rightarrow (2y-x)y'' = -2$. <marks>M1</marks>\n- For point $(2, 4)$: $2(4) - 2 = 6$.\n  $6y'' = -2 \\Rightarrow y'' = -1/3$.\n  Negative concave down $\\Rightarrow$ Maximum. <marks>A1</marks>\n- For point $(-2, -4)$: $2(-4) - (-2) = -6$.\n  $-6y'' = -2 \\Rightarrow y'' = 1/3$.\n  Positive concave up $\\Rightarrow$ Minimum. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454603,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "02aa5789-031e-4ba7-9715-87746e8f05d2",
+    "specification": "A rectangular piece of cardboard with dimensions $24$ cm by $36$ cm is to be made into an open box by cutting squares of side length $x$ cm from each corner and folding up the sides.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074200,
+        "content": "Find the volume $V$ of the box in terms of $x$.",
+        "markscheme": "- Identify dimensions after cutting and folding:\n  Length: $(36 - 2x)$\n  Width: $(24 - 2x)$\n  Height: $x$ <marks>A1</marks>\n\n- State expression for volume:\n  $V = x(36 - 2x)(24 - 2x)$ <marks>A1</marks>\n\n- Expansion of expression (optional):\n  $V = 4x^3 - 120x^2 + 864x$\n\n<marks>2 marks total</marks>\n\n<note>No marks are awarded for the expansion as it was not explicitly required in the question.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074201,
+        "content": "Determine the value of $x$ that maximizes the volume of the box.",
+        "markscheme": "- Express volume of box in terms of $x$:\n  $V = 4x^3 - 120x^2 + 864x$ <marks>M1</marks>\n\n- Find derivative of $V$ with respect to $x$:\n  $\\frac{dV}{dx} = 12x^2 - 240x + 864$ <marks>A1</marks>\n\n- Set derivative equal to zero and solve:\n  $12(x^2 - 20x + 72) = 0$\n  Using quadratic formula:\n  $x = \\frac{20 \\pm \\sqrt{400 - 288}}{2} = 10 \\pm 2\\sqrt{7}$\n  \n  Since $2x < 24$ (width), we must have $x < 12$, so reject $10 + 2\\sqrt{7}$.\n  \n  $x = 10 - 2\\sqrt{7} \\approx 4.71$ cm <marks>A1</marks>\n\n<marks>3 marks total</marks>\n\n<note>Award full marks for correct answer $10 - 2\\sqrt{7}$ or $4.71$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074202,
+        "content": "Verify that the value of $x$ found in part 2 is a maximum by using the second derivative test.",
+        "markscheme": "- Find second derivative of $V$: <marks>A1</marks>\n  $\\frac{d^2V}{dx^2} = 24x - 240$\n\n- Substitute $x = 10 - 2\\sqrt{7}$ into second derivative:\n  $\\frac{d^2V}{dx^2} = 24(10 - 2\\sqrt{7}) - 240$\n\n- Simplify expression:\n  $\\frac{d^2V}{dx^2} = 240 - 48\\sqrt{7} - 240 = -48\\sqrt{7}$\n\n- Conclude that since $-48\\sqrt{7} < 0$, the second derivative is negative, indicating that the critical point is a maximum. <marks>R1</marks>\n\n<marks>2 marks total</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "second-derivative-test",
+              "label": "Second Derivative Test",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Recall the first derivative",
+                  "content": "To perform the second derivative test, we first need the first derivative found in Part 2. The volume function was $V(x) = 4x^3 - 120x^2 + 864x$, giving the first derivative:\n\n$$\\frac{dV}{dx} = 12x^2 - 240x + 864$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the second derivative",
+                  "content": "Differentiate $\\frac{dV}{dx}$ with respect to $x$ to find the second derivative $\\frac{d^2V}{dx^2}$. We use the power rule $f'(x)=nx^{n-1}$.\n\n$$\\begin{aligned} \\frac{d^2V}{dx^2} &= \\frac{d}{dx}(12x^2 - 240x + 864) \\\\ &= 24x - 240 \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Substitute the critical value",
+                  "content": "Substitute the critical value $x = 10 - 2\\sqrt{7}$ (found in Part 2) into the second derivative expression:\n\n$$\\frac{d^2V}{dx^2} = 24(10 - 2\\sqrt{7}) - 240$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify and check sign",
+                  "content": "Expand and simplify the expression to determine if the value is positive or negative.\n\n$$\\begin{aligned} \\frac{d^2V}{dx^2} &= 240 - 48\\sqrt{7} - 240 \\\\ &= -48\\sqrt{7} \\end{aligned}$$\n\nSince $\\sqrt{7}$ is positive, $-48\\sqrt{7}$ must be negative ($< 0$).",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "24(10-2sqrt(7))-240",
+                        "instructions": "Enter the expression:"
+                      },
+                      "ti84": {
+                        "expression": "24*(10-2*√(7))-240",
+                        "instructions": "Enter the expression into the home screen:"
+                      },
+                      "desmos": {
+                        "expression": "24(10-2\\sqrt{7})-240",
+                        "instructions": "Type the expression:"
+                      },
+                      "description": "Calculate the numerical value of the second derivative to verify the sign."
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the conclusion",
+                  "content": "According to the second derivative test, if $\\frac{d^2V}{dx^2} < 0$ at a critical point, the function is concave down at that point, indicating a local maximum.\n\nSince $-48\\sqrt{7} < 0$, the value $x = 10 - 2\\sqrt{7}$ corresponds to a **maximum** volume."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:58:54.017Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1074203,
+        "content": "Calculate the maximum volume of the box. Give your answer correct to two decimal places.",
+        "markscheme": "- Substitute $x = 10 - 2\\sqrt{7}$ into volume formula: <marks>M1</marks>\n  $V = 4(10 - 2\\sqrt{7})^3 - 120(10 - 2\\sqrt{7})^2 + 864(10 - 2\\sqrt{7})$\n\n- Calculate maximum volume:\n  $V = 640 + 448\\sqrt{7} \\approx 1825.30$ cm³ <marks>A1</marks>\n\n<marks>2 marks total</marks>\n\n<note>Award A1 for 1825.30. Accept 1825.30 cm³.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459529,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "21d462d5-8bc7-4403-86c5-4cb75659b113",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076023,
+        "content": "Determine the coordinates of the locations on the curve $y^3 + 3xy^2 - x^3 = 27$ where $\\frac{dy}{dx} = 0$.",
+        "markscheme": "- **Attempt** implicit differentiation <marks>M1</marks>\n\n- $3y^2 \\frac{dy}{dx} + 3y^2 + 6xy \\frac{dy}{dx} - 3x^2 = 0$ <marks>A1A1</marks>\n\n<note>Award A1 for the second & third terms, A1 for the first term, fourth term & RHS equal to zero.</note>\n\n- **Substitute** $\\frac{dy}{dx} = 0$ <marks>M1</marks>\n\n- $3y^2 - 3x^2 = 0$\n\n- $\\Rightarrow y = \\pm x$ <marks>A1</marks>\n\n- **Substitute** either variable into original equation <marks>M1</marks>\n\n- $y = x \\Rightarrow x^3 = 9 \\Rightarrow x = \\sqrt[3]{9}$ (or $y^3 = 9 \\Rightarrow y = \\sqrt[3]{9}$) <marks>A1</marks>\n\n- $y = -x \\Rightarrow x^3 = 27 \\Rightarrow x = 3$ (or $y^3 = -27 \\Rightarrow y = -3$) <marks>A1</marks>\n\n- $(\\sqrt[3]{9}, \\sqrt[3]{9})$, $(3, -3)$ <marks>A1</marks>\n\n9 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 9,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "implicit-differentiation",
+              "label": "Implicit Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the goal",
+                  "content": "The question asks for the coordinates where the gradient of the tangent is zero. This corresponds to the condition $\\frac{dy}{dx} = 0$.\n\nSince the equation $y^3 + 3xy^2 - x^3 = 27$ mixes $x$ and $y$ terms, we will use **implicit differentiation** to find the derivative term by term with respect to $x$.",
+                  "highlights": [
+                    {
+                      "text": "coordinates of the locations",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate y terms",
+                  "content": "First, differentiate the $y^3$ term. When differentiating a function of $y$ with respect to $x$, we use the chain rule: differentiate with respect to $y$, then multiply by $\\frac{dy}{dx}$.\n\n$$\\frac{d}{dx}(y^3) = 3y^2 \\frac{dy}{dx}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply product rule",
+                  "content": "For the term $3xy^2$, we must use the **product rule** because both $x$ and $y$ are variables.\n\nLet $u = 3x$ and $v = y^2$.\nThen $u' = 3$ and $v' = 2y \\frac{dy}{dx}$.\n\nApplying $(uv)' = u'v + uv'$:\n$$\\begin{aligned} \\frac{d}{dx}(3xy^2) &= (3)(y^2) + (3x)\\left(2y \\frac{dy}{dx}\\right) \\\\ &= 3y^2 + 6xy \\frac{dy}{dx} \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Differentiate remaining terms",
+                  "content": "Now differentiate the remaining terms $-x^3$ and the constant $27$:\n\n$$\\frac{d}{dx}(-x^3) = -3x^2$$\n$$\\frac{d}{dx}(27) = 0$$\n\nCombining all parts, the differentiated equation is:\n$$3y^2 \\frac{dy}{dx} + 3y^2 + 6xy \\frac{dy}{dx} - 3x^2 = 0$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Substitute gradient condition",
+                  "content": "We are looking for points where $\\frac{dy}{dx} = 0$. Substitute $0$ for $\\frac{dy}{dx}$ into our derived equation:\n\n$$3y^2(0) + 3y^2 + 6xy(0) - 3x^2 = 0$$\n\nThis simplifies significantly:\n$$3y^2 - 3x^2 = 0$$",
+                  "highlights": [
+                    {
+                      "text": "$$\\frac{dy}{dx} = 0$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Find relation between x and y",
+                  "content": "Solve the simplified equation to find the relationship between $x$ and $y$:\n\n$$\\begin{aligned} 3y^2 &= 3x^2 \\\\ y^2 &= x^2 \\\\ y &= \\pm x \\end{aligned}$$\n\nThis gives us two cases to substitute back into the original curve equation: $y = x$ and $y = -x$."
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Solve Case 1: y = x",
+                  "content": "Substitute $y = x$ into the original equation $y^3 + 3xy^2 - x^3 = 27$:\n\n$$\\begin{aligned} (x)^3 + 3x(x)^2 - x^3 &= 27 \\\\ x^3 + 3x^3 - x^3 &= 27 \\\\ 3x^3 &= 27 \\\\ x^3 &= 9 \\\\ x &= \\sqrt[3]{9} \\end{aligned}$$\n\nSince $y=x$, the $y$-coordinate is also $\\sqrt[3]{9}$.\n\nFirst point: $(\\sqrt[3]{9}, \\sqrt[3]{9})$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "9^(1/3)",
+                        "instructions": "Calculate cube root of 9"
+                      },
+                      "ti84": {
+                        "expression": "9^(1/3)",
+                        "instructions": "Calculate cube root of 9"
+                      },
+                      "desmos": {
+                        "expression": "9^{1/3}",
+                        "instructions": "Type 9^(1/3) or cbrt(9)"
+                      },
+                      "description": "Verify calculation for x^3 = 9"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 7,
+                  "title": "Solve Case 2: y = -x",
+                  "content": "Substitute $y = -x$ into the original equation:\n\n$$\\begin{aligned} (-x)^3 + 3x(-x)^2 - x^3 &= 27 \\\\ -x^3 + 3x(x^2) - x^3 &= 27 \\\\ -x^3 + 3x^3 - x^3 &= 27 \\\\ x^3 &= 27 \\\\ x &= 3 \\end{aligned}$$\n\nSince $y = -x$, the $y$-coordinate is $-3$.\n\nSecond point: $(3, -3)$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "27^(1/3)",
+                        "instructions": "Calculate cube root of 27"
+                      },
+                      "ti84": {
+                        "expression": "27^(1/3)",
+                        "instructions": "Calculate cube root of 27"
+                      },
+                      "desmos": {
+                        "expression": "27^{1/3}",
+                        "instructions": "Type 27^(1/3) or cbrt(27)"
+                      },
+                      "description": "Verify calculation for x^3 = 27"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 8,
+                  "title": "State final coordinates",
+                  "content": "The coordinates on the curve where $\\frac{dy}{dx} = 0$ are:\n\n$$(\\sqrt[3]{9}, \\sqrt[3]{9}) \\quad \\text{and} \\quad (3, -3)$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:04:47.170Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460963,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "23e0f888-1b2e-4e69-bb9f-4106c39935cb",
+    "specification": "A small marble is free to move along a smooth wire in the shape of the curve $$y=\\frac{10}{3-2e^{-0.5x}}, \\quad x \\geq 0$$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074680,
+        "content": "At the point on the curve where $x=4$, it is given that $\\frac{dy}{dt}=-0.1\\,\\mathrm{m\\,s^{-1}}$.\n\nFind the value of $\\frac{dx}{dt}$ at this instant.",
+        "markscheme": "Valid attempt to use chain rule: $\\frac{dy}{dt} = \\frac{dy}{dx} \\times \\frac{dx}{dt}$ <marks>M1</marks>\n\nCorrect calculation: $\\frac{dx}{dt} = \\frac{-0.1}{\\left(\\frac{-10e^{-2}}{(3-2e^{-2})^2}\\right)}$ OR $\\frac{dx}{dt} = \\frac{-0.1}{-0.181676\\dots}$ <marks>A1</marks>\n\n$\\frac{dx}{dt} = 0.550 \\,\\mathrm{m\\,s^{-1}}$ <marks>A1</marks>\n\n<examTip>Remember to include units in your final answer</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074681,
+        "content": "Find an expression for $\\frac{dy}{dx}$.",
+        "markscheme": "Valid attempt to use chain rule or quotient rule <marks>M1</marks>\n\n$\\frac{dy}{dx} = \\frac{-10e^{-0.5x}}{(3-2e^{-0.5x})^2}$ <marks>A1</marks><marks>A1</marks>\n\nOR\n\n$\\frac{dy}{dx} = -10e^{-0.5x} (3-2e^{-0.5x})^{-2}$ <marks>A1</marks><marks>A1</marks>\n\n<note>Award A1 for numerator and A1 for denominator, or A1 for each part if the second alternative given.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459864,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "394e4da8-f0ea-4799-8547-49255ca6decb",
+    "specification": "Consider the differential equation $z^2 \\frac{\\mathrm{d}w}{\\mathrm{d}z} = w^2 - 2z^2$ for $z > 0$ and $w > 2z$. \n\nIt is given that $w = 3$ when $z = 1$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1066877,
+        "content": "Use Euler's technique, with a step length of 0.1, to find an approximate value of $w$ when $z = 1.5$.",
+        "markscheme": "- Attempt to use Euler's technique <marks>M1</marks>\n\n- Correct formulation of Euler's method:\n  $z_{n+1} = z_{n} + 0.1$\n  $w_{n+1} = w_{n} + 0.1 \\times \\frac{\\mathrm{d}w}{\\mathrm{d}z}$, where $\\frac{\\mathrm{d}w}{\\mathrm{d}z} = \\frac{w^2 - 2z^2}{z^2}$ <marks>A1</marks>\n\n- Correct intermediate $w$-values:\n  $3.7, 4.63140..., 5.92098..., 7.79542...$ <marks>A1</marks>\n\n<note>A1 for any two correct $w$-values seen</note>\n\n- Final answer: $w = 10.7$ <marks>A1</marks>\n\n<note>For the final A1, the value 10.7 must be the last value in a table or a list, or be given as a final answer, not just embedded in a table which has further lines.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066878,
+        "content": "Use the substitution $w = vz$ to show that $z \\frac{\\mathrm{d}v}{\\mathrm{d}z} = v^2 - v - 2$.",
+        "markscheme": "- $w=vz \\Rightarrow \\frac{\\mathrm{d}w}{\\mathrm{d}z}=v+z \\frac{\\mathrm{d}v}{\\mathrm{d}z}$ <marks>A1</marks>\n\n- Substituting into the differential equation:\n\n  $z^2\\left(v+z \\frac{\\mathrm{d}v}{\\mathrm{d}z}\\right)=v^2z^2-2z^2$ <marks>M1</marks>\n\n- $v+z \\frac{\\mathrm{d}v}{\\mathrm{d}z}=v^2-2 \\quad(\\text{since } z>0)$\n\n- $z \\frac{\\mathrm{d}v}{\\mathrm{d}z}=v^2-v-2$ <marks>AG</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066879,
+        "content": "By solving the differential equation, show that $w = \\frac{8z + z^4}{4 - z^3}$.",
+        "markscheme": "- Attempt to separate variables $v$ and $z$: <marks>M1",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066880,
+        "content": "Find the actual value of $w$ when $z = 1.5$.",
+        "markscheme": "- $w(1.5) = 27.3$ <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066881,
+        "content": "Using the graph of $w = \\frac{8z + z^4}{4 - z^3}$, suggest a reason why the approximation given by Euler's technique in part 1 is not a good estimate to the actual value of $w$ at $z = 1.5$.",
+        "markscheme": "- The gradient changes rapidly during the interval considered. <marks>R1</marks>\n\nOR\n\n- The curve has a vertical asymptote at $z=\\sqrt[3]{4}(=1.5874 \\ldots)$. <marks>R1</marks>\n\n<note>Only one of these reasons is required for the full mark.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456349,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "40848ff5-aeb5-4df3-a2e0-ffe97fa478d7",
+    "specification": "A particle $P$ moves along a straight line such that its velocity, $v$ m s$^{-1}$, at time $t$ seconds is given by\n\\[\nv(t) = e^{\\sin t} - 2\\sin(3t), \\quad 0 \\le t \\le 5.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075914,
+        "content": "Find the initial acceleration of the particle.",
+        "markscheme": "- Attempt to differentiate $v(t)$ with respect to $t$ <marks>M1</marks>\n- Correct derivative: $a(t) = v'(t) = e^{\\sin t}(\\cos t) - 6\\cos(3t)$ <marks>A1</marks>\n- Substitute $t=0$ into $a(t)$ <marks>M1</marks>\n- $a(0) = e^0(1) - 6(1) = 1 - 6 = -5$ m s$^{-2}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075915,
+        "content": "Find the times $t \\in [0, 5]$ when the particle is at rest.",
+        "markscheme": "- Set $v(t) = 0$ using a GDC <marks>M1</marks>\n- $t \\approx 0.225, 0.657, 2.48, 2.92, 4.26$ (Accept 3 sf) <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075916,
+        "content": "Find the total distance travelled by the particle in the first 4 seconds.",
+        "markscheme": "- Recognize distance is the integral of absolute velocity (speed): $d = \\int_0^4 |v(t)| \\, dt$ <marks>M1</marks>\n- Evaluate using GDC\n- $d \\approx 7.16$ m <marks>A2</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075917,
+        "content": "Given that the particle starts at the origin at $t=0$, determine the displacement of the particle from the origin at $t=5$.",
+        "markscheme": "- Formulate displacement integral: $s = \\int_0^5 v(t) \\, dt$ <marks>M1</marks>\n- Evaluate using GDC\n- $s \\approx 6.02$ m <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460877,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "6d80e6d2-6ce8-4762-b31b-6510fc64b4d6",
+    "specification": "Consider the curve $D$ given by $y=x-xy\\,\\ln(xy)$ where $x>0, y>0$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1068200,
+        "content": "Show that $$\\frac{dy}{dx} + \\left(x\\frac{dy}{dx} + y\\right) (1 + \\ln(xy)) = 1$$",
+        "markscheme": "### Method 1\n\n- Attempts to differentiate implicitly including at least one application of the product rule <marks>M1</marks>\n\n- Let $u = xy$, $v = \\ln(xy)$\n  $\\frac{du}{dx} = x\\frac{dy}{dx}+y$, $\\frac{dv}{dx} = \\frac{1}{xy}\\left(x\\frac{dy}{dx}+y\\\right)$\n\n- $\\frac{dy}{dx} = 1-\\left[(x\\frac{dy}{dx}+y)\\ln(xy) + xy\\cdot\\frac{1}{xy}\\left(x\\frac{dy}{dx}+y\\\right)\\\right]$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} = 1-\\left[\\left(x\\frac{dy}{dx}+y\\\right)\\ln(xy) + \\left(x\\frac{dy}{dx}+y\\\right)\\\right]$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} + \\left(x\\frac{dy}{dx}+y\\\right)\\left(1+\\ln(xy)\\\right)=1$ <marks>AG</marks>\n\n### Method 2\n\n- $y = x-xy\\ln(x)-xy\\ln(y)$\n\n- Attempts to differentiate implicitly including at least one application of the product rule <marks>M1</marks>\n\n- $\\frac{dy}{dx} = 1 - \\left(y\\ln(x) + x\\frac{dy}{dx}\\ln(x) + y\\\right) - \\left(y\\ln(y) + x\\frac{dy}{dx}\\ln(y) + x\\frac{dy}{dx}\\\right)$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} = 1 - \\ln(x)\\left(y + x\\frac{dy}{dx}\\\right) - \\ln(y)\\left(y + x\\frac{dy}{dx}\\\right) - \\left(y + x\\frac{dy}{dx}\\\right)$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} + \\left(x\\frac{dy}{dx}+y\\\right)(1+\\ln(x)+\\ln(y)) = 1$\n  $\\frac{dy}{dx} + \\left(x\\frac{dy}{dx}+y\\\right)(1+\\ln(xy))=1$ <marks>AG</marks>\n\n### Method 3\n\n- Attempt to differentiate implicitly including at least one application of the product rule <marks>M1</marks>\n\n- Let $u = x\\ln{(xy)}$, $v = y$\n  $\\frac{du}{dx} = \\ln{(xy)} + x\\cdot\\frac{1}{xy}\\left(y+x\\frac{dy}{dx}\\\right) = \\ln{(xy)} + 1 + \\frac{x}{y}\\frac{dy}{dx}$\n\n- $\\frac{dy}{dx} = 1-\\left[\\left(\\ln{(xy)} + 1 + \\frac{x}{y}\\frac{dy}{dx}\\\right)y + x\\ln{(xy)}\\frac{dy}{dx}\\\right]$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} = 1-\\left[y\\ln{(xy)} + y + x\\frac{dy}{dx} + x\\frac{dy}{dx}\\ln{(xy)}\\\right]$ <marks>A1</marks>\n\n- $\\frac{dy}{dx} + \\left(x\\frac{dy}{dx}+y\\\right)(1+\\ln{(xy)})=1$ <marks>AG</marks>\n\n### Method 4\n\n- Let $w = xy$ and attempt to find $\\frac{dy}{dx}$ where $y=x-w\\ln{w}$ <marks>M1</marks>\n\n- $\\frac{dy}{dx} = 1-\\left(\\frac{d w}{d x}\\ln{w} + w\\cdot\\frac{1}{w}\\frac{d w}{d x}\\\right)$ <marks>A1</marks>\n\n- $\\frac{d w}{d x} = x\\frac{dy}{dx}+y$\n\n- $\\frac{dy}{dx} = 1-\\left(x\\frac{dy}{dx}+y\\\right)(1+\\ln{w})$ <marks>A1</marks>\n\n- $\\frac{dy}{dx}+\\left(x\\frac{dy}{dx}+y\\\right)(1+\\ln{(xy)})=1$ <marks>AG</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068201,
+        "content": "Hence find the equation of the tangent to $D$ at the point where $x=1$.",
+        "markscheme": "### Method 1\n\n- Substitute $x=1$ into $y=x-xy \\ln(xy)$ <marks>M1</marks>\n\n- $y=1-y \\ln y \\Rightarrow y=1$ <marks>A1</marks>\n\n- Substitute $x=1$ and the non-zero value of $y$ into $\\frac{dy}{dx}+ (x\\frac{dy}{dx}+y)(1+\\ln(xy))=1$ <marks>M1</marks>\n\n- $2\\frac{dy}{dx}=0$ <marks>A1</marks>\n\n- Equation of the tangent is $y=1$ <marks>A1</marks>\n\n### Method 2\n\n- Substitute $x=1$ into $\\frac{dy}{dx}+ (x\\frac{dy}{dx}+y)(1+\\ln(xy))=1$ <marks>M1</marks>\n\n- $\\frac{dy}{dx}+ (\\frac{dy}{dx}+y)(1+\\ln(y))=1$\n\nEither:\n- Correctly substitute $\\ln y=\\frac{1-y}{y}$ into $\\frac{dy}{dx}+ (x\\frac{dy}{dx}+y)(1+\\ln(xy))=1$ <marks>A1</marks>\n\n- $\\frac{dy}{dx}+ (1+\\frac{1-y}{y})(1+\\ln(xy))=1$ <marks>A1</marks>\n\nOr:\n- Correctly substitute $y+y \\ln y=1$ into $\\frac{dy}{dx}+ (x\\frac{dy}{dx}+y)(1+\\ln(xy))=1$ <marks>A1</marks>\n\n- $\\frac{dy}{dx}+ (x\\frac{dy}{dx}+y)(1+\\ln(xy))=1$ <marks>A1</marks>\n\nThen:\n- Substitute $x=1$ into $y=x-xy \\ln(xy)$ <marks>M1</marks>\n\n- $y=1-y \\ln y \\Rightarrow y=1$\n\n- Equation of the tangent is $y=1$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456822,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d87660c9-0934-498e-97e3-878830bf9f78",
+    "specification": "Consider the curve defined by $y = \\ln(x - 1)$ for $x > 2$.\nLet $R$ be the region enclosed by the curve, the $y$-axis, the line $y = 0$ and the line $y = \\ln 3$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062026,
+        "content": "Express $x$ in terms of $y$.",
+        "markscheme": "- $y = \\ln(x-1) \\Rightarrow e^y = x - 1$.\n- $x = e^y + 1$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062027,
+        "content": "Find the exact volume of the solid formed when the region $R$ is rotated $2\\pi$ radians about the **$y$-axis**.",
+        "markscheme": "- Use the formula for volume about $y$-axis: $V = \\pi \\int_a^b x^2 \\, dy$.\n- Limits are $y=0$ to $y=\\ln 3$. <marks>M1</marks>\n- $V = \\pi \\int_0^{\\ln 3} (e^y + 1)^2 \\, dy$. <marks>A1</marks>\n- Expand the integrand: $(e^y + 1)^2 = e^{2y} + 2e^y + 1$. <marks>A1</marks>\n- Integrate term by term:\n  $\\int (e^{2y} + 2e^y + 1) \\, dy = \\left[ \\frac{1}{2}e^{2y} + 2e^y + y \\right]_0^{\\ln 3}$. <marks>A1</marks>\n- Evaluate at upper limit ($y = \\ln 3$):\n  $e^{2\\ln 3} = (e^{\\ln 3})^2 = 3^2 = 9$.\n  $e^{\\ln 3} = 3$.\n  Val $= \\frac{1}{2}(9) + 2(3) + \\ln 3 = 4.5 + 6 + \\ln 3 = 10.5 + \\ln 3$. <marks>M1</marks>\n- Evaluate at lower limit ($y = 0$):\n  $\\frac{1}{2}e^0 + 2e^0 + 0 = 0.5 + 2 = 2.5$.\n- Subtract: $(10.5 + \\ln 3) - 2.5 = 8 + \\ln 3$.\n- Volume $V = \\pi(8 + \\ln 3)$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454606,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "80b1c6f6-4eb3-4b54-9704-63da398ec5cc",
+    "specification": "Consider the function defined by $xy^{2}+\\frac{5y^{3}}{x}-x^{2}=x$ where $y$ is a function of $x$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075954,
+        "content": "Find an expression for $\\frac{dy}{dx}$ in terms of $x$ and $y$.",
+        "markscheme": "- **Differentiating** term by term where $y=f(x)$ yields $y^2+2xy\\frac{dy}{dx}$ for the first term <marks>M1</marks>\n- **Using** the quotient rule yields $\\frac{15y^2x\\frac{dy}{dx}-5y^3}{x^2}$, hence substituting into the equation:\n$$2xy\\frac{dy}{dx} + \\frac{15y^2x\\frac{dy}{dx}-5y^3}{x^2} = 1 + 2x - y^2$$ <marks>M1</marks> <marks>A1</marks>\n- **Keeping** all terms with $\\frac{dy}{dx}$ on one side and factoring:\n$$\\begin{aligned} 2xy\\frac{dy}{dx} + \\frac{15y^2x\\frac{dy}{dx}}{x^2} &= 1 + 2x - y^2 + \\frac{5y^3}{x^2} \\\\ \\Rightarrow \\frac{dy}{dx}\\left(2xy+\\frac{15y^2x}{x^2}\\right) &= \\frac{x^2+2x^3-y^2x^2+5y^3}{x^2} \\end{aligned}$$ <marks>A1</marks>\n- **State** the final answer:\n$$\\frac{dy}{dx} = \\frac{x^2+2x^3-y^2x^2+5y^3}{2x^3y+15y^2x}$$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460910,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8a08b8e4-37dd-4f70-92fd-fb1c6f94f399",
+    "specification": "This question explores the concepts of implicit functions, related rates, and optimization in the context of a geometric problem.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074264,
+        "content": "Consider a circle with radius $r$ that is increasing at a constant rate. The area $A$ of the circle is given by $A = \\pi r^2$. Determine the rate of change of the circle's area.",
+        "markscheme": "- State the formula for the area of a circle: $A = \\pi r^2$ <marks>A1</marks>\n\n- Differentiate with respect to time: $\\frac{dA}{dt} = 2\\pi r \\frac{dr}{dt}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "implicit_differentiation",
+              "label": "Implicit Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the goal",
+                  "content": "We need to find the rate of change of the area, $\\frac{dA}{dt}$. We are given that the radius $r$ is increasing at a constant rate, which is represented as $\\frac{dr}{dt}$.\n\nThis is a **related rates** problem, which falls under **Topic 5: Calculus** (specifically AHL 5.14)."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "State the area formula",
+                  "content": "Start with the formula for the area of a circle. This describes the relationship between the area $A$ and the radius $r$ at any instant.\n\n$$A = \\pi r^2$$",
+                  "highlights": [
+                    {
+                      "text": "A = \\pi r^2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Differentiate with respect to time",
+                  "content": "To find how the area changes over time, we differentiate both sides of the equation with respect to time $t$. This is an application of **implicit differentiation** because $r$ is a function of $t$.\n\n$$\\frac{d}{dt}(A) = \\frac{d}{dt}(\\pi r^2)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply the chain rule",
+                  "content": "On the right side, $\\pi$ is a constant. We need to differentiate $r^2$ with respect to $t$. Using the power rule from the data booklet ($x^n \\Rightarrow nx^{n-1}$) combined with the chain rule:\n\n$$\\frac{d}{dt}(r^2) = \\underbrace{2r}_{\\text{power rule}} \\times \\underbrace{\\frac{dr}{dt}}_{\\text{chain rule}}$$ \n\nSo, the full derivative is:\n\n$$\\frac{dA}{dt} = \\pi \\left( 2r \\frac{dr}{dt} \\right)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "Simplifying the expression gives the final rate of change for the area.\n\n$$\\frac{dA}{dt} = 2\\pi r \\frac{dr}{dt}$$"
+                }
+              ]
+            },
+            {
+              "id": "chain_rule_formula",
+              "label": "Chain Rule Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the area formula",
+                  "content": "We are given the formula for the area of a circle. Our goal is to find the rate of change of this area with respect to time, denoted as $\\frac{dA}{dt}$.",
+                  "highlights": [
+                    {
+                      "text": "A = \\pi r^2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate A with respect to r",
+                  "content": "First, we find the derivative of the area $A$ with respect to the radius $r$. We treat $r$ as the variable and apply the power rule for differentiation.\n\nUsing the power rule with $n=2$:\n$$\\frac{dA}{dr} = 2\\pi r$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply the Chain Rule formula",
+                  "content": "To find the rate of change with respect to time ($t$), we use the chain rule formula that connects the rates of change:\n\n$$\\frac{dA}{dt} = \\frac{dA}{dr} \\times \\frac{dr}{dt}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Substitute and solve",
+                  "content": "Substitute the value of $\\frac{dA}{dr}$ we calculated in Step 1 into the chain rule formula:\n\n$$\\begin{aligned} \\frac{dA}{dt} &= (2\\pi r) \\times \\frac{dr}{dt} \\\\ \\frac{dA}{dt} &= 2\\pi r \\frac{dr}{dt} \\end{aligned}$$\n\nThis expression represents the rate of change of the area."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:58:25.991Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1074265,
+        "content": "If the radius is increasing at a rate of $3\\, \\text{cm}\\,\\text{s}^{-1}$, find the rate at which the area is increasing when the radius is $10\\, \\text{cm}$.",
+        "markscheme": "- Substitute the given values $\\frac{dr}{dt} = 3$ and $r = 10$: $\\frac{dA}{dt} = 2\\pi (10) (3)$ <marks>M1</marks>\n\n- Calculate the rate of change: $\\frac{dA}{dt} = 60\\pi \\approx 188$ (or $188.5$) $\\text{cm}^2\\,\\text{s}^{-1}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074266,
+        "content": "Now consider a rectangle with length $l$ and width $w$ such that $l = 2w$. Show that the area $A$ of the rectangle can be expressed as $A = 2w^2$.",
+        "markscheme": "- State the area of a rectangle: $A = lw$ <marks>A1</marks>\n\n- Substitute $l = 2w$ into the area formula to obtain $A = (2w)w = 2w^2$ <marks>AG</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074267,
+        "content": "If the width $w$ is increasing at a rate of $2\\, \\text{cm}\\,\\text{s}^{-1}$, find the rate at which the area is increasing when the width is $5\\, \\text{cm}$.",
+        "markscheme": "- Differentiate $A = 2w^2$ with respect to time $t$: $\\frac{dA}{dt} = 4w \\frac{dw}{dt}$ <marks>M1</marks>\n\n- Substitute $w=5$ and $\\frac{dw}{dt}=2$: $\\frac{dA}{dt} = 4(5)(2) = 40\\, \\text{cm}^2\\,\\text{s}^{-1}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074268,
+        "content": "Find the dimensions of the rectangle, given that the length is twice the width and the perimeter is $36\\, \\text{cm}$.",
+        "markscheme": "- State the perimeter formula: $P = 2l + 2w = 36$ <marks>M1</marks>\n\n- Substitute $l = 2w$ into the perimeter equation: $2(2w) + 2w = 36 \\Rightarrow 6w = 36$\n\n- Solve for the dimensions: $w = 6\\, \\text{cm}$ and $l = 12\\, \\text{cm}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459553,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8a211489-44b5-4e41-a0e2-0c018d583378",
+    "specification": "A curve $D$ is given by the implicit equation\n\n$$\nx+y-\\cos (x y)=0 .\n$$\n\n\nThe curve $x y=-\\frac{\\pi}{2}$ intersects $D$ at $R$ and $S$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073882,
+        "content": "Find the coordinates of $R$ and $S$.",
+        "markscheme": "- Substitute $xy=-\\frac{\\pi}{2}$ into the original equation:\n  $x + y - \\cos(-\\frac{\\pi}{2}) = 0$ <marks>M1</marks>\n\n- Simplify: $x + y = 0$ (since $\\cos(-\\frac{\\pi}{2}) = 0$) <marks>A1</marks>\n\n- Hence $x=-\\frac{\\pi}{2y}$ which we substitute into the above to obtain $-\\frac{\\pi}{2y}+y=0$ hence  $-y^2=-\\frac{\\pi}{2}$ <marks>A1</marks>\n\n- Therefore $y=\\pm\\sqrt{\\frac{\\pi}{2}}$ and $x=\\mp\\sqrt{\\frac{\\pi}{2}}$\n\n- Therefore $R(-\\sqrt{\\frac{\\pi}{2}},\\sqrt{\\frac{\\pi}{2}})$ and $S(\\sqrt{\\frac{\\pi}{2}},-\\sqrt{\\frac{\\pi}{2}})$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073883,
+        "content": "Show that ${\\frac{{dy}}{{dx}}} = - \\left( {\\frac{{1 + y\\sin(xy)}}{{1 + x\\sin(xy)}}} \\right)$ for the curve $D$",
+        "markscheme": "- Implicitly differentiate both sides of the equation with respect to x:\n\n  $\\frac{d}{dx}[x + y - \\cos(xy)] = \\frac{d}{dx}[0]$ <marks>M1</marks>\n\n- Apply the chain rule to differentiate $\\cos(xy)$:\n\n  $1 + \\frac{dy}{dx} + \\sin(xy) \\cdot \\frac{d}{dx}[xy] = 0$ <marks>A1</marks>\n\n- Expand $\\frac{d}{dx}[xy]$ using the product rule:\n\n  $1 + \\frac{dy}{dx} + \\sin(xy) \\cdot (y + x\\frac{dy}{dx}) = 0$ <marks>A1</marks>\n\n- Rearrange the equation to isolate $\\frac{dy}{dx}$:\n\n  $1 + \\frac{dy}{dx} + y\\sin(xy) + x\\sin(xy)\\frac{dy}{dx} = 0$\n  \n  $\\frac{dy}{dx}(1 + x\\sin(xy)) = -(1 + y\\sin(xy))$ <marks>M1</marks>\n\n- Solve for $\\frac{dy}{dx}$:\n\n  $\\frac{dy}{dx} = -\\frac{1 + y\\sin(xy)}{1 + x\\sin(xy)}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "implicit_differentiation",
+              "label": "Implicit Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up implicit differentiation",
+                  "content": "Since $y$ is a function of $x$ defined implicitly, we need to differentiate both sides of the equation with respect to $x$. This method is covered in **Topic 5.14: Implicit functions**.\n\nWe start by applying the differential operator $\\frac{d}{dx}$ to the entire equation:\n\n$$ \\frac{d}{dx}(x + y - \\cos(xy)) = \\frac{d}{dx}(0) $$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "x+y-\\cos (x y)=0",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate linear terms",
+                  "content": "We differentiate the first two terms individually. Remember that the derivative of $y$ with respect to $x$ is $\\frac{dy}{dx}$.\n\n$$ \\frac{d}{dx}(x) + \\frac{d}{dx}(y) = 1 + \\frac{dy}{dx} $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply chain rule to cosine",
+                  "content": "For the term $\\cos(xy)$, we apply the chain rule. The derivative of $\\cos(u)$ is $-\\sin(u) \\cdot u'$.\n\nUsing the formula from the data booklet:\n\n$$ \\frac{d}{dx}(\\cos(xy)) = -\\sin(xy) \\cdot \\frac{d}{dx}(xy) $$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\cos x \\Rightarrow f'(x)=-\\sin x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply product rule",
+                  "content": "Now we differentiate the inner function $xy$ using the product rule, which states that $(uv)' = u'v + uv'$.\n\n$$ \\frac{d}{dx}(xy) = \\frac{d}{dx}(x) \\cdot y + x \\cdot \\frac{d}{dx}(y) = 1 \\cdot y + x \\cdot \\frac{dy}{dx} = y + x\\frac{dy}{dx} $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Combine all derivatives",
+                  "content": "Substituting these results back into our original differentiation equation:\n\n$$ \\underbrace{1 + \\frac{dy}{dx}}_{\\text{linear terms}} - \\underbrace{(-\\sin(xy) \\cdot (y + x\\frac{dy}{dx}))}_{\\text{cosine term}} = 0 $$\n\nSimplifying the signs (negative times negative gives positive):\n\n$$ 1 + \\frac{dy}{dx} + \\sin(xy)(y + x\\frac{dy}{dx}) = 0 $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Expand and group terms",
+                  "content": "We expand the brackets to separate the terms containing $\\frac{dy}{dx}$:\n\n$$ 1 + \\frac{dy}{dx} + y\\sin(xy) + x\\sin(xy)\\frac{dy}{dx} = 0 $$\n\nNow, group the terms with $\\frac{dy}{dx}$ on one side and move the other terms to the right side:\n\n$$ \\frac{dy}{dx} + x\\sin(xy)\\frac{dy}{dx} = -1 - y\\sin(xy) $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Factorise and solve",
+                  "content": "Factor out $\\frac{dy}{dx}$ on the left side and the negative sign on the right side:\n\n$$ \\frac{dy}{dx}(1 + x\\sin(xy)) = -(1 + y\\sin(xy)) $$\n\nFinally, divide by $(1 + x\\sin(xy))$ to isolate $\\frac{dy}{dx}$:\n\n$$ \\frac{dy}{dx} = -\\frac{1 + y\\sin(xy)}{1 + x\\sin(xy)} $$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:05:00.142Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073884,
+        "content": "Given that the gradients of the tangents to $D$ at $R$ and $S$ are $n_1$ and $n_2$ respectively, show that $n_1 \\times n_2 = 1$.",
+        "markscheme": "- Substitute coordinates of $R$ ($x = -\\sqrt{\\frac{\\pi}{2}}, y = \\sqrt{\\frac{\\pi}{2}}$) into gradient expression:\n  $n_1 = -\\left( \\frac{1 + \\sqrt{\\frac{\\pi}{2}} \\times (-1)}{1 - \\sqrt{\\frac{\\pi}{2}} \\times (-1)} \\right)$ <marks>M1A1</marks>\n\n- Substitute coordinates of $S$ ($x = \\sqrt{\\frac{\\pi}{2}}, y = -\\sqrt{\\frac{\\pi}{2}}$) into gradient expression:\n  $n_2 = -\\left( \\frac{1 - \\sqrt{\\frac{\\pi}{2}} \\times (-1)}{1 + \\sqrt{\\frac{\\pi}{2}} \\times (-1)} \\right)$ <marks>A1</marks>\n\n- Multiply the gradients:\n  $n_1 \\times n_2 = \\left( -\\frac{1 - \\sqrt{\\frac{\\pi}{2}}}{1 + \\sqrt{\\frac{\\pi}{2}}} \\right) \\times \\left( -\\frac{1 + \\sqrt{\\frac{\\pi}{2}}}{1 - \\sqrt{\\frac{\\pi}{2}}} \\right) = 1$ <marks>AG</marks>\n\n<note>Award M1A0A0 if decimal approximations are used.</note>\n\n<note>No FT applies.</note>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073885,
+        "content": "Find the coordinates of the three points on $D$, given that $x \\ge 0$ and $y \\ge 0$, where the tangent is parallel to the line $y = -x$.",
+        "markscheme": "- Equate gradient to $-1$ such that we end up with $\\frac{1 + y\\sin(xy)}{1 + x\\sin(xy)} =1$ <marks>M1</marks>\n\n- $(y - x)\\sin(xy) = 0$ <marks>A1</marks>\n\n- $y = x,\\,\\sin(xy) = 0$ <marks>R1</marks>\n\n- In the first case ($y=x$), attempt to solve $2x = \\cos(x^2)$ <marks>M1</marks>\n\n- $(0.486,0.486)$ <marks>A1</marks>\n\n- In the second case, $\\sin(xy) = 0 \\Rightarrow xy = 0$ (since $x, y \\ge 0$) and $x + y = 1$ <marks>M1</marks>\n\n- $(0,1), (1,0)$ <marks>A1</marks>\n\n7 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459328,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8de6f904-4dd1-43ea-a037-dd3daa7328c9",
+    "specification": "Consider the path with equation $(x^2+z^2)z^2=4x^2$ where $x \\geq 0$ and $-2 < z < 2$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074263,
+        "content": "Show that the path has no local maximum or local minimum points for $x > 0$.",
+        "markscheme": "### Method 1\n\n- Attempt implicit differentiation using the product rule: <marks>M1",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459552,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9f54c060-3075-4bee-8726-9c7c604f5565",
+    "specification": "Consider the curve $D$ defined by $y^2=\\sin(x\\cdot y)$, $y\\neq 0$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069365,
+        "content": "Prove that, when $\\frac{dy}{dx} = 0$, $y = \\pm 1$.",
+        "markscheme": "- Setting $\\frac{dy}{dx} = 0$ <marks>M1</marks>\n\n- $y \\cos (xy) = 0$\n\n- $y \\neq 0 \\Rightarrow \\cos (xy) = 0$ <marks>A1</marks>\n\n- $\\Rightarrow \\sin (xy) = \\pm \\sqrt{1 - \\cos^2 (xy)} = \\pm \\sqrt{1 - 0} = \\pm 1$\n\n- OR $xy= (2n+1) \\frac{\\pi}{2}$ OR $xy = \\frac{\\pi}{2}, \\frac{3\\pi}{2}, \\ldots$ <marks>A1</marks>\n\n<note>If they offer values for $xy$, award A1 for at least two correct values in two different 'quadrants' and no incorrect values.</note>\n\n- $y^2 = \\sin (xy) > 0$ <marks>R1</marks>\n\n- $\\Rightarrow y^2 = 1$ <marks>A1</marks>\n\n- $\\Rightarrow y = \\pm 1$ (as given)\n\n<marks>5 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069366,
+        "content": "Show that $\\frac{dy}{dx} = \\frac{y \\cos (xy)}{2y - x\\cos(xy)}$.",
+        "markscheme": "- Attempt at implicit differentiation <marks>M1</marks>\n\n- $2y\\frac{dy}{dx}=\\cos(xy) \\left(x\\frac{dy}{dx}+y \\right)$ <marks>A1</marks><marks>M1</marks><marks>A1</marks>\n\n<note>Award A1 for LHS, M1 for attempt at chain rule, A1 for RHS.</note>\n\n- $2y\\frac{dy}{dx}=x\\frac{dy}{dx}\\cos(xy)+y\\cos(xy)$\n\n- $2y\\frac{dy}{dx}-x\\frac{dy}{dx}\\cos(xy)=y\\cos(xy)$\n\n- $\\frac{dy}{dx}\\left(2y-x\\cos(xy)\\right)=y\\cos(xy)$ <marks>M1</marks>\n\n<note>Award M1 for collecting derivatives and factorising.</note>\n\n- $\\frac{dy}{dx}=\\frac{y\\cos(xy)}{2y-x\\cos(xy)}$ <marks>AG</marks>\n\n<marks>5 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069367,
+        "content": "Hence find the coordinates of all points on $D$, for $0 < x < 4\\pi$, where $\\frac{dy}{dx} = 0$.",
+        "markscheme": "- $y = \\pm 1 \\Rightarrow 1 = \\sin (\\pm x) \\Rightarrow \\sin x = \\pm 1$\n\n- OR $y = \\pm 1 \\Rightarrow 0 = \\cos (\\pm x) \\Rightarrow \\cos x = 0$ <marks>M1</marks>\n\n- $\\left(\\frac{\\pi}{2}, 1\\right)$, $\\left(\\frac{5\\pi}{2}, 1\\right)$, $\\left(\\frac{3\\pi}{2}, -1\\right)$, $\\left(\\frac{7\\pi}{2}, -1\\right)$ <marks>A1</marks><marks>A1</marks>\n\n<note>Allow 'coordinates' expressed as $x = \\frac{\\pi}{2}, y = 1$ for example.</note>\n\n<note>Each of the A marks may be awarded independently and are not dependent on (M1) being awarded.</note>\n\n<note>Mark only the candidate's first two attempts for each case of $\\sin x$.</note>\n\n<marks>5 marks total</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457270,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "cf58e44a-1590-4f6f-81c0-b6a2e2834a6f",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075146,
+        "content": "A lunar satellite moves in a path that can be described by the curve $72.5x^2 + 71.5y^2 = 1$ where $x = x(t)$ and $y = y(t)$ are in thousands of kilometres and $t$ is time in seconds.\n\nGiven that $\\frac{dx}{dt} = 7.75 \\times 10^{-5}$ when $x = 3.2 \\times 10^{-3}$, find the possible values of $\\frac{dy}{dt}$.\n\nGive your answers in standard form.",
+        "markscheme": "$5b",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460208,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d44a4caf-0b85-4aa4-91e6-cd9d6980a605",
+    "specification": "The curve $D$ is defined by the equation $xy - \\ln y = 1$, where $y > 0$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070699,
+        "content": "Find $\\frac{dy}{dx}$ in terms of $x$ and $y$.",
+        "markscheme": "- Implicit differentiation: $y + x\\frac{dy}{dx} - \\frac{1}{y}\\frac{dy}{dx} = 0$ <marks>M1A1A1</marks>\n\n<note>Award A1 for the first two terms, A1 for the third term and the 0.</note>\n\n- Rearranging to isolate $\\frac{dy}{dx}$: $\\frac{dy}{dx} = \\frac{y^2}{1 - xy}$ <marks>A1</marks>\n\n<note>Accept $\\frac{-y^2}{\\ln y}$.</note>\n\n<note>Accept $\\frac{-y}{x - \\frac{1}{y}}$.</note>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070700,
+        "content": "Determine the equation of the tangent to $D$ at the point $\\left( \\frac{2}{\\text{e}}, \\text{e} \\right)$",
+        "markscheme": "- Substitute coordinates to find gradient: $m_T = \\frac{\\text{e}^2}{1 - \\text{e} \\times \\frac{2}{\\text{e}}}$ <marks>M1</marks>\n\n- Obtain gradient value: $m_T = - \\text{e}^2$ <marks>A1</marks>\n\n- Use point-slope form: $y - \\text{e} = - \\text{e}^2x + 2\\text{e}$\n\n- State equation: $- \\text{e}^2x - y + 3\\text{e} = 0$ or equivalent <marks>A1</marks>\n\n<note>Accept $y = - 7.39x + 8.15$.</note>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457763,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d828f944-675b-4a4b-94af-c5bafa51ec72",
+    "specification": "A conical tank with height 12 metres and base radius 4 metres is being filled with water at a rate of 2 cubic metres per minute. The water forms a smaller cone within the tank. The height of the water is increasing as the tank is being filled.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078160,
+        "content": "Find the rate at which the height of the water is increasing when the height of the water is 6 metres.",
+        "markscheme": "- **Express** radius in terms of height: $\\frac{r}{h} = \\frac{4}{12} \\Rightarrow r = \\frac{1}{3} h$ <marks>A1</marks>\n\n- **Substitute** into volume formula ($V = \\frac{1}{3} \\pi r^2 h$): $V = \\frac{1}{3} \\pi \\left(\\frac{h}{3}\\right)^2 h = \\frac{\\pi}{27} h^3$ <marks>A1</marks>\n\n- **Differentiate** with respect to $t$: $\\frac{dV}{dt} = \\frac{\\pi}{9} h^2 \\frac{dh}{dt}$ <marks>M1 A1</marks>\n\n- **Substitute** given values ($h=6, \\frac{dV}{dt}=2$): $2 = \\frac{\\pi}{9} (6)^2 \\frac{dh}{dt}$ <marks>M1</marks>\n\n- **Solve** for $\\frac{dh}{dt}$: $\\frac{dh}{dt} = \\frac{1}{2\\pi}$ metres per minute <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "single_variable",
+              "label": "Substitute then Differentiate",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the given information",
+                  "content": "First, let's list the information given in the question and what we need to find.\n\n**Given:**\n*   Tank dimensions: Height $H = 12$ m, Radius $R = 4$ m\n*   Rate of change of volume: $\\frac{dV}{dt} = 2$ m$^3$/min\n*   Current water height: $h = 6$ m\n\n**Goal:**\n*   Find the rate of change of height: $\\frac{dh}{dt}$",
+                  "highlights": [
+                    {
+                      "text": "height 12 metres",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "base radius 4 metres",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "rate of 2 cubic metres per minute",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "height of the water is 6 metres",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Express radius in terms of height",
+                  "content": "Since the water forms a cone similar to the tank, the ratio of the radius to the height is constant. We use similar triangles to express the water's radius $r$ in terms of its height $h$.\n\n$$\\begin{aligned} \\frac{r}{h} &= \\frac{\\text{tank radius}}{\\text{tank height}} \\\\ \\frac{r}{h} &= \\frac{4}{12} \\\\ r &= \\frac{1}{3}h \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Substitute into the volume formula",
+                  "content": "The volume of a cone is given by $V = \\frac{1}{3}\\pi r^2 h$. \n\nWe substitute our expression $r = \\frac{1}{3}h$ into this formula to create an equation for Volume solely in terms of height ($h$).\n\n$$\\begin{aligned} V &= \\frac{1}{3}\\pi \\left(\\frac{h}{3}\\right)^2 h \\\\ V &= \\frac{1}{3}\\pi \\left(\\frac{h^2}{9}\\right) h \\\\ V &= \\frac{\\pi}{27}h^3 \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Differentiate with respect to time",
+                  "content": "Now we differentiate both sides with respect to time $t$. Since $h$ is a function of time, we must use the chain rule (implicit differentiation) for the right-hand side.\n\n$$\\begin{aligned} \\frac{d}{dt}(V) &= \\frac{d}{dt}\\left(\\frac{\\pi}{27}h^3\\right) \\\\ \\frac{dV}{dt} &= \\frac{\\pi}{27} \\cdot 3h^2 \\cdot \\frac{dh}{dt} \\\\ \\frac{dV}{dt} &= \\frac{\\pi}{9}h^2 \\frac{dh}{dt} \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Substitute values and solve",
+                  "content": "We substitute the known values $\\frac{dV}{dt} = 2$ and $h = 6$ into our differentiated equation to solve for $\\frac{dh}{dt}$.\n\n$$\\begin{aligned} 2 &= \\frac{\\pi}{9}(6)^2 \\frac{dh}{dt} \\\\ 2 &= \\frac{\\pi}{9}(36) \\frac{dh}{dt} \\\\ 2 &= 4\\pi \\frac{dh}{dt} \\\\ \\frac{dh}{dt} &= \\frac{2}{4\\pi} \\\\ \\frac{dh}{dt} &= \\frac{1}{2\\pi} \\end{aligned}$$\n\nThe rate at which the height is increasing is $\\frac{1}{2\\pi}$ m/min.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2/(4*pi)",
+                        "instructions": "Calculate 2 divided by (4*pi)"
+                      },
+                      "ti84": {
+                        "expression": "2/(4*pi)",
+                        "instructions": "Calculate 2 divided by (4*pi) to verify the decimal value if needed"
+                      },
+                      "desmos": {
+                        "expression": "2/(4\\pi)",
+                        "instructions": "Type 2/(4pi)"
+                      },
+                      "description": "Verify the algebraic simplification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "multi_variable",
+              "label": "Differentiate then Substitute",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify given information",
+                  "content": "First, let's list the values and rates given in the question. We are dealing with a cone and looking for the rate of change of height.\n\n*   Rate of change of volume: $\\frac{dV}{dt} = 2$ m$^3$/min\n*   Tank dimensions: Height $12$ m, Radius $4$ m\n*   Current water height: $h = 6$ m\n*   Target: Find $\\frac{dh}{dt}$",
+                  "highlights": [
+                    {
+                      "text": "height 12 metres and base radius 4 metres",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "rate of 2 cubic metres per minute",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "height of the water is 6 metres",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "State the volume formula",
+                  "content": "The volume of a cone is given by the formula:\n\n$$V = \\frac{1}{3}\\pi r^2 h$$\n\nSince we are using the **Differentiate then Substitute** method, we will differentiate this formula directly with respect to time $t$, treating both $r$ and $h$ as functions of time."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Differentiate volume with respect to time",
+                  "content": "Using the product rule on the terms $r^2$ and $h$, we differentiate implicitly with respect to time:\n\n$$\\frac{dV}{dt} = \\frac{\\pi}{3} \\left( \\underbrace{2r \\frac{dr}{dt} \\cdot h}_{\\text{derivative of } r^2 \\times h} + \\underbrace{r^2 \\cdot \\frac{dh}{dt}}_{r^2 \\times \\text{derivative of } h} \\right)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Relate radius and height",
+                  "content": "We need to find $r$ and $\\frac{dr}{dt}$ to substitute into our equation. We use similar triangles formed by the water cone and the tank cone.\n\n$$\\frac{r}{h} = \\frac{\\text{radius of tank}}{\\text{height of tank}} = \\frac{4}{12}$$\n\nSimplifying this gives:\n\n$$r = \\frac{1}{3}h$$",
+                  "highlights": [
+                    {
+                      "text": "height 12 metres and base radius 4 metres",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Relate the rates of change",
+                  "content": "Now we differentiate the relationship $r = \\frac{1}{3}h$ with respect to time to find the relationship between the rates:\n\n$$\\frac{dr}{dt} = \\frac{1}{3} \\frac{dh}{dt}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Determine values at h = 6",
+                  "content": "At the specific instant when $h = 6$, we calculate the corresponding radius:\n\n$$r = \\frac{1}{3}(6) = 2$$\n\nNow we have all the components to substitute into our differentiated volume equation:\n*   $\\frac{dV}{dt} = 2$\n*   $h = 6$\n*   $r = 2$\n*   $\\frac{dr}{dt} = \\frac{1}{3}\\frac{dh}{dt}$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6/3",
+                        "instructions": "Calculate 6 divided by 3"
+                      },
+                      "ti84": {
+                        "expression": "6/3",
+                        "instructions": "Calculate 6 divided by 3"
+                      },
+                      "desmos": {
+                        "expression": "6/3",
+                        "instructions": "Calculate 6 divided by 3"
+                      },
+                      "description": "Calculate radius at height 6"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Substitute and solve",
+                  "content": "Substitute these values into the equation from Step 2:\n\n$$2 = \\frac{\\pi}{3} \\left( 2(2)\\left(\\frac{1}{3}\\frac{dh}{dt}\\right)(6) + (2)^2\\frac{dh}{dt} \\right)$$\n\nSimplify the terms inside the brackets:\n\n$$\\begin{aligned} 2 &= \\frac{\\pi}{3} \\left( 4(2)\\frac{dh}{dt} + 4\\frac{dh}{dt} \\right) \\\\ 2 &= \\frac{\\pi}{3} \\left( 8\\frac{dh}{dt} + 4\\frac{dh}{dt} \\right) \\\\ 2 &= \\frac{\\pi}{3} \\left( 12\\frac{dh}{dt} \\right) \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 7,
+                  "title": "Final calculation",
+                  "content": "Finally, solve for $\\frac{dh}{dt}$:\n\n$$2 = 4\\pi \\frac{dh}{dt}$$\n\n$$\\frac{dh}{dt} = \\frac{2}{4\\pi} = \\frac{1}{2\\pi} \\text{ m min}^{-1}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(pi/3) * 12",
+                        "instructions": "Check that (pi/3) * 12 equals 4*pi"
+                      },
+                      "ti84": {
+                        "expression": "(pi/3) * 12",
+                        "instructions": "Check that (pi/3) * 12 equals 4*pi"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{\\pi}{3} \\cdot 12",
+                        "instructions": "Check that (pi/3) * 12 equals 4*pi"
+                      },
+                      "description": "Verify the algebraic simplification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "via_radius",
+              "label": "Solving via Radius Rate",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Strategy: Solving via Radius Rate",
+                  "content": "This is a related rates problem. We are given the rate of change of volume $\\frac{dV}{dt}$ and need to find the rate of change of height $\\frac{dh}{dt}$.\n\nUsing the **Solving via Radius Rate** approach, we will:\n1. Find the relationship between radius $r$ and height $h$.\n2. Express the volume $V$ in terms of the radius $r$ only.\n3. Differentiate to find $\\frac{dr}{dt}$.\n4. Convert $\\frac{dr}{dt}$ to $\\frac{dh}{dt}$ using the geometric relationship."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Establish the geometric relationship",
+                  "content": "The water forms a cone similar to the tank itself. We use similar triangles to relate the radius $r$ and height $h$. \n\nThe tank has a total height of 12 m and a radius of 4 m.\n\n$$ \\frac{r}{h} = \\frac{\\text{radius of tank}}{\\text{height of tank}} = \\frac{4}{12} $$\n\nSimplifying this ratio:\n$$ \\frac{r}{h} = \\frac{1}{3} \\implies h = 3r $$",
+                  "highlights": [
+                    {
+                      "text": "height 12 metres and base radius 4 metres",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Express Volume in terms of radius",
+                  "content": "The formula for the volume of a cone is:\n\n$$ V = \\frac{1}{3} \\pi r^2 h $$\n\nSince we want to find the rate for the radius first, we substitute $h = 3r$ into the volume formula to express $V$ entirely in terms of $r$:\n\n$$ V = \\frac{1}{3} \\pi r^2 (3r) $$\n$$ V = \\pi r^3 $$",
+                  "highlights": [
+                    {
+                      "text": "Volume of a cone formula",
+                      "location": "data_booklet",
+                      "sectionName": "Prior Learning - Area and Volume"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Differentiate with respect to time",
+                  "content": "Now we differentiate the volume equation $V = \\pi r^3$ with respect to time $t$ using the chain rule.\n\n$$ \\frac{dV}{dt} = \\frac{d}{dt}(\\pi r^3) $$\n\n$$ \\frac{dV}{dt} = 3\\pi r^2 \\frac{dr}{dt} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate the radius at the specific instant",
+                  "content": "We need to evaluate this rate when the water height is 6 metres. First, we must find the radius $r$ at this instant using our relationship $r = \\frac{h}{3}$.\n\nWhen $h = 6$:\n$$ r = \\frac{6}{3} = 2 \\text{ metres} $$",
+                  "highlights": [
+                    {
+                      "text": "height of the water is 6 metres",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Solve for the rate of change of radius",
+                  "content": "We are given that water fills the tank at 2 cubic metres per minute, so $\\frac{dV}{dt} = 2$. Substitute $r=2$ and $\\frac{dV}{dt}=2$ into our differentiated equation:\n\n$$ 2 = 3\\pi (2)^2 \\frac{dr}{dt} $$\n\n$$ 2 = 12\\pi \\frac{dr}{dt} $$\n\nSolving for $\\frac{dr}{dt}$:\n$$ \\frac{dr}{dt} = \\frac{2}{12\\pi} = \\frac{1}{6\\pi} \\text{ m/min} $$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1/(6*π)",
+                        "instructions": "Enter 1/(6*pi)"
+                      },
+                      "ti84": {
+                        "expression": "1/(6*π)",
+                        "instructions": "Enter 1 divided by (6*pi)"
+                      },
+                      "desmos": {
+                        "expression": "1/(6\\pi)",
+                        "instructions": "Type 1/(6pi)"
+                      },
+                      "description": "Calculate the numerical value of dr/dt to verify logic (Optional)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "rate of 2 cubic metres per minute",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Convert radius rate to height rate",
+                  "content": "Finally, we convert $\\frac{dr}{dt}$ to the required $\\frac{dh}{dt}$.\n\nRecall the relationship $h = 3r$. Differentiating this with respect to $t$ gives:\n\n$$ \\frac{dh}{dt} = 3 \\frac{dr}{dt} $$\n\nSubstitute our value for $\\frac{dr}{dt}$:\n\n$$ \\frac{dh}{dt} = 3 \\left( \\frac{1}{6\\pi} \\right) $$\n\n$$ \\frac{dh}{dt} = \\frac{3}{6\\pi} = \\frac{1}{2\\pi} \\text{ metres per minute} $$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "3*(1/(6*π))",
+                        "instructions": "Calculate 3 * (1/(6*pi))"
+                      },
+                      "ti84": {
+                        "expression": "3*(1/(6*π))",
+                        "instructions": "Calculate 3 * (1/(6*pi))"
+                      },
+                      "desmos": {
+                        "expression": "3 \\cdot \\frac{1}{6\\pi}",
+                        "instructions": "Type 3 * (1/(6pi))"
+                      },
+                      "description": "Verify the final numerical answer"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 7,
+                  "title": "Final Answer",
+                  "content": "The rate at which the height of the water is increasing is:\n\n$$ \\frac{dh}{dt} = \\frac{1}{2\\pi} \\text{ m/min} $$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:22:47.432Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462579,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "dd63c141-6dbb-44b2-aaba-c97e5321e946",
+    "specification": "Consider the equation $\\frac{x^2}{(x+y)^2} + (x+y^2)^2 = x^2(x+y)^4$ which can be seen on the graph below. Here, $y$ is given as a function of $x$.\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/8343d891-b8f8-42d5-a330-b11303b13f0b)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070973,
+        "content": "Find the implicit derivative $\\frac{dy}{dx}$.",
+        "markscheme": "$5c",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457856,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "de0628a0-5dec-476c-912b-a74d1f286b84",
+    "specification": "Consider the function $f(z) = z e^{pz}$ where $p$ is a rational number.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1086761,
+        "content": "Use mathematical induction to prove that ${\\frac{d^n}{dz^n}\\left(z e^{pz}\\right) = p^{n-1}(pz+n)e^{pz}}$ for $n \\in \\mathbb{Z}^+$, $p \\in \\mathbb{Q}$.",
+        "markscheme": "- **Consider** the case $n=1$:\n  $$ \\\text{LHS} = \\frac{d}{dz}(z e^{pz}) = 1 \\cdot e^{pz} + z \\cdot p e^{pz} = (1+pz)e^{pz} $$\n  $$ \\\text{RHS} = p^{1-1}(pz+1)e^{pz} = 1 \\cdot (pz+1)e^{pz} = (pz+1)e^{pz} $$\n  Since LHS = RHS, the statement is true for $n=1$ <marks>A1</marks>\n\n- **Assume** proposition true for $n=k$, i.e.\n  $$ \\frac{d^k}{dz^k}(z e^{pz}) = p^{k-1}(pz+ k)e^{pz} $$ <marks>M1</marks>\n\n<note>Do not award M1 if using n instead of k. Assumption of truth must be present.</note>\n\n- **Consider** $n=k+1$:\n  $$ \\frac{d^{k+1}}{dz^{k+1}}(z e^{pz}) = \\frac{d}{dz}\\left(\\frac{d^k}{dz^k}(z e^{pz})\\\right) $$ <marks>M1</marks>\n\n- Substitute assumption:\n  $$ = \\frac{d}{dz}\\left(p^{k-1}(pz+ k)e^{pz}\\\right) $$ <marks>M1</marks>\n\n- Apply product rule:\n  $$ = p^{k-1} [p e^{pz} + (pz+k)p e^{pz}] $$\n  $$ = p^{k-1} p e^{pz} [1 + pz + k] $$\n  $$ = p^k(pz+ k + 1)e^{pz} $$ <marks>A1</marks>\n\n- Rewrite in required form:\n  $$ = p^{(k+1)-1}(pz+ (k+1))e^{pz} $$ <marks>A1</marks>\n\n- **Conclude**:\n  True for $n=1$ and $n=k \\Rightarrow n=k+1$ true.\n  Therefore true for all $n \\in \\mathbb{Z}^+$ <marks>R1</marks>\n\n<note>Only award the final R1 if the three method marks have been awarded.</note>\n\n7 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469085,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e19cf71f-cf29-43d0-b6c6-958671fe3663",
+    "specification": "Consider the function $g(x)=\\sqrt{x^2-1}$, where $1 \\leq x \\leq 2$. The coordinate axes are measured in metres.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1076349,
+        "content": "Show that the inverse function of $g$ is given by $g^{-1}(x)=\\sqrt{x^2+1}$.",
+        "markscheme": "- Interchanging $x$ and $y$: $y = \\sqrt{x^2-1}$ becomes $x = \\sqrt{y^2-1}$ <marks>M1</marks>\n\n- $x^2 = y^2 - 1$\n\n- $y^2 = x^2 + 1$\n\n- $y = \\sqrt{x^2 + 1}$\n\n- Therefore, $g^{-1}(x) = \\sqrt{x^2 + 1}$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to clearly show each step of the process when finding the inverse function</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_inversion",
+              "label": "Algebraic Inversion",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "Start by writing the function $g(x)$ as an equation using $y$.\n\n$$y = \\sqrt{x^2 - 1}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Interchange x and y",
+                  "content": "To find the inverse, swap the variables $x$ and $y$. This is the key step in the **Algebraic Inversion** method.\n\n$$x = \\sqrt{y^2 - 1}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Square both sides",
+                  "content": "To eliminate the square root, square both sides of the equation.\n\n$$x^2 = y^2 - 1$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Isolate y",
+                  "content": "Rearrange the equation to make $y^2$ the subject by adding 1 to both sides.\n\n$$y^2 = x^2 + 1$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for y",
+                  "content": "Take the square root of both sides. Since the original domain $1 \\leq x \\leq 2$ consists of positive values, the range of the inverse function (the new $y$) must also be positive. Therefore, we take the positive root.\n\n$$y = \\sqrt{x^2 + 1}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(3)",
+                        "instructions": "1. Calculate g(2): sqrt(2^2 - 1)\n2. Use the result in the inverse: sqrt(Ans^2 + 1)"
+                      },
+                      "ti84": {
+                        "expression": "√(3)",
+                        "instructions": "1. Calculate g(2): √(2^2 - 1)\n2. Use the result in the inverse: √(Ans^2 + 1)"
+                      },
+                      "desmos": {
+                        "expression": "sqrt((sqrt(2^2-1))^2 + 1)",
+                        "instructions": "Define g(x) = sqrt(x^2-1) and f(x) = sqrt(x^2+1). Check f(g(2))."
+                      },
+                      "description": "Verify the inverse relationship with a test value (e.g., x = 2)."
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "1 \\leq x \\leq 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final answer",
+                  "content": "Replace $y$ with the inverse notation $g^{-1}(x)$ to show the final result.\n\n$$g^{-1}(x) = \\sqrt{x^2 + 1}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:58:59.057Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1076350,
+        "content": "State the domain and range of $g^{-1}$.",
+        "markscheme": "- Domain: $0 \\leq x \\leq \\sqrt{3}$ or $[0, \\sqrt{3}]$ or $[0, 1.73]$ <marks>A1</marks>\n\n- Range: $1 \\leq y \\leq 2$ or $1 \\leq g^{-1}(x) \\leq 2$ or $[1, 2]$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076351,
+        "content": "Sketch the curve $y=g(x)$, clearly indicating the coordinates of the endpoints.\n\n![Graph of g(x)](https://pub-images.revisiondojo.com/plots/3665899c-c21a-4057-9ae9-8081114709ba.png)",
+        "markscheme": "- Correct shape (concave down) within the given domain $1 \\leq x \\leq 2$ <marks>A1</marks>\n\n- Correct endpoints: $(1,0)$ and $(2, \\sqrt{3})$ or $(2,1.73)$ <marks>A1</marks>\n\n2 marks total\n\n<note>The coordinates of endpoints may be seen on the graph or marked on the axes.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "point_evaluation",
+              "label": "Point Evaluation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify evaluation points",
+                  "content": "To sketch the curve accurately using the point evaluation method, we need to calculate the coordinates of the endpoints. The domain is given as $1 \\leq x \\leq 2$, so we will evaluate the function $g(x)$ at $x = 1$ and $x = 2$.",
+                  "highlights": [
+                    {
+                      "text": "1 \\leq x \\leq 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Evaluate at lower bound",
+                  "content": "Substitute $x = 1$ into the function $g(x) = \\sqrt{x^2 - 1}$ to find the starting point of the curve:\n\n$$g(1) = \\sqrt{1^2 - 1} = \\sqrt{1 - 1} = \\sqrt{0} = 0$$\n\nSo, the first endpoint is at coordinates $(1, 0)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(1^2 - 1)",
+                        "instructions": "Enter the expression for x=1:"
+                      },
+                      "ti84": {
+                        "expression": "√(1^2 - 1)",
+                        "instructions": "Enter the expression for x=1:"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{1^2 - 1}",
+                        "instructions": "Type the expression:"
+                      },
+                      "description": "Calculate g(1)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "g(x)=\\sqrt{x^2-1}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Evaluate at upper bound",
+                  "content": "Substitute $x = 2$ into the function to find the ending point of the curve:\n\n$$g(2) = \\sqrt{2^2 - 1} = \\sqrt{4 - 1} = \\sqrt{3}$$\n\nUsing a calculator, we find $\\sqrt{3} \\approx 1.73$. The coordinate is $(2, \\sqrt{3})$ or approximately $(2, 1.73)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(2^2 - 1)",
+                        "instructions": "Enter the expression for x=2:"
+                      },
+                      "ti84": {
+                        "expression": "√(2^2 - 1)",
+                        "instructions": "Enter the expression for x=2:"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{2^2 - 1}",
+                        "instructions": "Type the expression:"
+                      },
+                      "description": "Calculate g(2)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Sketch the curve",
+                  "content": "Plot the two endpoints $(1, 0)$ and $(2, \\sqrt{3})$ on a set of axes.\n\nSince $g(x)$ involves a square root, the rate of increase slows down as $x$ increases, giving the curve a **concave down** shape (bulging upwards). Draw a smooth curve connecting the points.\n\n**Marks awarded for:**\n1.  Correct shape (concave down).\n2.  Clearly labeling the endpoints $(1, 0)$ and $(2, \\sqrt{3})$.",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "gdc_graphing",
+              "label": "Graphing Calculator",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Plot function on GDC",
+                  "content": "First, enter the function $g(x)=\\sqrt{x^2-1}$ into your graphing calculator. Since the domain is restricted to $1 \\leq x \\leq 2$, you can adjust your viewing window or ignore the parts of the graph outside this range.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(x^2-1)",
+                        "instructions": "1. Go to Graph menu\n2. Input y1 = \\sqrt{x^2-1}\n3. Set View Window: x from 0 to 3\n4. Draw"
+                      },
+                      "ti84": {
+                        "expression": "\\sqrt{x^2-1}",
+                        "instructions": "1. Press [Y=]\n2. Enter \\Y1 = \\sqrt{X^2-1}\n3. Press [WINDOW]\n4. Set Xmin = 0, Xmax = 3, Ymin = -1, Ymax = 3\n5. Press [GRAPH]"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{x^2-1}",
+                        "instructions": "Type g(x) = \\sqrt{x^2-1} \\{1 <= x <= 2\\}"
+                      },
+                      "description": "Plot the function g(x)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "g(x)=\\sqrt{x^2-1}",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "1 \\leq x \\leq 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find endpoint coordinates",
+                  "content": "Use your calculator's **Trace** or **Table** feature to find the exact coordinates at the limits of the domain: $x=1$ and $x=2$.\n\nFor $x=1$:\n$$g(1) = \\sqrt{1^2 - 1} = \\sqrt{0} = 0$$\nPoint: $(1, 0)$\n\nFor $x=2$:\n$$g(2) = \\sqrt{2^2 - 1} = \\sqrt{3} \\approx 1.73$$\nPoint: $(2, \\sqrt{3})$ or $(2, 1.73)$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Select Trace or G-Solve\n2. Input x-value 1 -> y=0\n3. Input x-value 2 -> y=1.732"
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [2nd] [TRACE] (CALC)\n2. Select 1:value\n3. Enter X = 1, press [ENTER] -> y=0\n4. Repeat for X = 2 -> y=1.732..."
+                      },
+                      "desmos": {
+                        "instructions": "Click on the endpoints of the graph line segment."
+                      },
+                      "description": "Calculate function values at endpoints"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Observe the shape",
+                  "content": "Look at the graph on your screen between $x=1$ and $x=2$. Notice two key features required for the sketch:\n1. The function is **increasing**.\n2. The shape is **concave down** (the gradient is getting less steep as $x$ increases).\n\nThe curve starts steeply at $(1,0)$ and curves gently towards $(2, 1.73)$.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Correct shape (concave down)",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Draw the sketch",
+                  "content": "Draw the axes and plot the points you found. Connect them with a smooth, concave down curve.\n\n**Checklist for full marks:**\n- Mark the endpoint $(1, 0)$ on the x-axis.\n- Mark the endpoint $(2, \\sqrt{3})$ or $(2, 1.73)$.\n- Ensure the curve bows outward (concave down), not inward.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:03:02.089Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1076352,
+        "content": "When $g(x)$ is rotated about the $y$ axis, it forms a vessel.\n\nShow that the volume, $V \\text{ m}^3$, of liquid in the vessel when it is filled to a height of $h$ metres is given by $V=\\pi(\\frac{1}{3}h^3+h)$.",
+        "markscheme": "- Since $y=g(x)=\\sqrt{x^2-1}$ hence $x=\\sqrt{y^2+1}$ <marks>M1</marks>\n\n- $V=\\pi \\int_{0}^{h}\\left(\\sqrt{y^2+1}\\right)^2 \\mathrm{d} y\\left(=\\pi \\int_{0}^{h}\\left(y^2+1\\right) \\mathrm{d} y\\right)$ <marks>A1</marks>\n\n- $=\\pi\\left[\\frac{1}{3} y^3+y\\right]_{0}^{h}$\n\n- $=\\pi\\left(\\frac{1}{3} h^3+h\\right)$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award marks as appropriate for correct work using a different variable e.g. $\\pi \\int_{0}^{h}\\left(\\sqrt{x^2+1}\\right)^2 \\mathrm{d} x$</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076353,
+        "content": "Find the maximum volume of the vessel.",
+        "markscheme": "- $0 \\leq y \\leq \\sqrt{3}$ hence the maximum height is $h=\\sqrt{3}$\n\n- Maximum Volume $= \\pi(\\frac{1}{3}\\sqrt{3}^3 + \\sqrt{3}) = 2\\sqrt{3}\\pi \\approx 10.9$ <marks>A1</marks>\n\n1 mark total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076354,
+        "content": "Find the rate of change of the height of the liquid when the vessel is filled to half its maximum volume, given that liquid is flowing into the vessel at a rate of $0.4 \\text{ m}^3\\text{ s}^{-1}$.",
+        "markscheme": "- Attempt to find the height of the tank when $V=5.4414 \\ldots(=\\sqrt{3} \\pi)$ <marks>M1</marks>\n\n- $\\pi\\left(\\frac{1}{3} h^3+h\\right)=5.4414 \\ldots(=\\sqrt{3} \\pi)$\n\n- $h=1.1818...$ <marks>A1</marks>\n\n- Attempt to use the chain rule or differentiate $V=\\pi\\left(\\frac{1}{3} h^3+h\\right)$ with respect to $t$ <marks>M1</marks>\n\n- $\\frac{\\mathrm{d} h}{\\mathrm{d} t}=\\frac{\\mathrm{d} h}{\\mathrm{d} V} \\times \\frac{\\mathrm{d} V}{\\mathrm{d} t}=\\frac{1}{\\pi\\left(h^2+1\\right)} \\times \\frac{\\mathrm{d} V}{\\mathrm{d} t}$ OR $\\frac{\\mathrm{d} V}{\\mathrm{d} t}=\\pi\\left(h^2+1\\right) \\frac{\\mathrm{d} h}{\\mathrm{d} t}$\n\n- Attempt to substitute their $h$ and $\\frac{\\mathrm{d} V}{\\mathrm{d} t}=0.4$ <marks>M1</marks>\n\n- $\\frac{\\mathrm{d} h}{\\mathrm{d} t}=\\frac{0.4}{\\pi\\left((1.1818 \\ldots)^2+1\\right)}=0.053124 \\ldots$\n\n- $=0.0531\\left(\\mathrm{m} \\mathrm{s}^{-1}\\right)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461224,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ff9be3c2-36f5-499b-b692-7f53d219a7cc",
+    "specification": "The curve $D$ has equation $e^{2z} = u^3 + z$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076048,
+        "content": "The tangent to $D$ at the point $P$ is parallel to the $z$-axis.\n\nFind the $u$-coordinate of $P$.",
+        "markscheme": "- Attempt to solve $2e^{2z}-1=0$ for $z$ <marks>M1</marks>\n\n- State value: $z = \\frac{1}{2}\\ln(0.5) \\approx -0.347$ <marks>A1</marks>\n\n- Attempt to solve $e^{2z}=u^3+z$ for $u$ using found $z$ <marks>M1</marks>\n\n- Calculate coordinate: $u = \\left(\\frac{1}{2}(1-\\ln(0.5))\\right)^{\\frac{1}{3}} \\approx 0.946$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076049,
+        "content": "Show that $$\\frac{dz}{du} = \\frac{3u^2}{2e^{2z} - 1}$$",
+        "markscheme": "- Attempt implicit differentiation on both sides <marks>M1</marks>\n\n- State derivative step: $$2e^{2z}\\frac{dz}{du}=3u^2+\\frac{dz}{du}$$ <marks>A1</marks>\n\n- Rearrange terms: $$(2e^{2z}-1)\\frac{dz}{du}=3u^2$$ <marks>A1</marks>\n\n- $$\\frac{dz}{du}=\\frac{3u^2}{2e^{2z}-1}$$ <marks>AG</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460987,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

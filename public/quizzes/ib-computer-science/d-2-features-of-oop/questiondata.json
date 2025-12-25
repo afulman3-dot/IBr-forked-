@@ -1,0 +1,1211 @@
+[
+  {
+    "id": "0ce89304-2231-44c8-b518-c6f45ca7a394",
+    "specification": "A smartphone app is being developed to manage tasks and reminders. The app uses classes such as Task, Reminder, and Event, which inherit from a base class ScheduleItem.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999267,
+        "content": "Define the term polymorphism.",
+        "markscheme": "- Polymorphism allows objects of different classes to be treated as objects of a common superclass <marks>1 mark</marks>\n- It enables the same operation to behave differently on different classes;<marks>1 mark</marks>\n\n- The ability of different objects to respond uniquely to the same method call <marks>1 mark</marks>\n\n<note>Accept any one of these points for each mark</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999268,
+        "content": "Explain one advantage of polymorphism in this app.",
+        "markscheme": "- Enhances flexibility and code simplicity; <marks> 1 mark </marks>\n- Methods like notify() can be called on any ScheduleItem; <marks> 1 mark </marks>\n- Each subclass (Task, Reminder, Event) can implement notify() differently; <marks> 1 mark </marks>\n- Allows for writing general code without worrying about specific implementations; <marks> 1 mark </marks>\n\nAllow max <marks> 1 mark </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999269,
+        "content": "Describe two advantages of using libraries of objects in the development of this app.",
+        "markscheme": "- Libraries contain tested and robust code which ensures reliability <marks>1 mark</marks>\n\n- Reusable classes and methods reduce development time as code doesn't need to be written from scratch <marks>1 mark</marks>\n\n- Promotes abstraction as developers can use complex functionalities without knowing internal workings <marks>1 mark</marks>\n\n- Using standard libraries ensures uniform behavior across the app, enhancing consistency <marks>1 mark</marks>\n\n<note>Award 2 marks for any two valid advantages with explanations</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1324077,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "0e6c0b2a-74b9-4653-84de-90ce5cb75840",
+    "specification": "A generic `Event` class is defined as follows:\n\n**class** Event  \n{  \n  **private** String eventID;  \n  **private int** numberOfRaces;  \n  **private** Race\\[\\] races;  \n  **private** Race finals;  \n    **public** Event(String ID, int numberOfRaces)  \n  {  \n    eventID = ID;  \n    races = **new** Race\\[numberOfRaces\\];  \n    **for**(**int** i = 0; i < numberOfRaces; i++)  \n    {  \n      races\\[i\\] = **new** Race();  \n    }  \n    finals = **new** Race();  \n  }  \n  **public void** addSwimmers()  \n  {  \n     // fills the qualifying heats with swimmers  \n  }  \n  **public void** fillFinals()  \n  {  \n    // fills the finals race with the best 8 from the qualifying heats  \n  }  \n  // more methods()  \n}\n\nThe Event class above assumes that the event has more than 8 swimmers and requires qualifying heats. However, an event with less than 9 swimmers has no qualifying heats, so the original Event class was inherited by a new class FinalsOnlyEvent.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 15370,
+        "content": "The same method identifier `addSwimmers`is used in both classes `Race`and `Event`.\n\nExplain why this does not cause a conflict.",
+        "markscheme": "_Award **\\[3 max\\]**_.  \n_Each method is defined within its own class._  \n_Each method is called within an object of that class._  \n_Therefore the compiler knows which method to use._",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 15371,
+        "content": "Outline **two** advantages of the OOP feature “inheritance”.",
+        "markscheme": "_Award **\\[4 max\\]**_.  \n_Award **\\[1\\]** for an advantage and **\\[1\\]** for an elaboration up to **\\[2 max\\]**_.  \n_Mark as **\\[2\\]** and **\\[2\\]**_.\n\nIt promotes code reuse;  \nBecause the parent object holds common data and action;\n\nIt reduces maintenance overhead;  \nBecause you only have to update the parent;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 15372,
+        "content": "Outline how method overriding can help to create the new class `FinalsOnlyEvent`.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \n_Award **\\[1\\]** for a clear understanding of method overriding and **\\[1\\]** for relating it to this situation up to **\\[2 max\\]**_.\n\nMethod overriding redefines/replaces a method from the inherited class;  \nThe constructor could only instantiate the `finals`object;  \nThe method `addSwimmers()`could fill `finals`directly;  \nThe method `fillFinals()`could do nothing;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1167155,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.11"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "0f409725-ec0f-4763-bb0e-2af37862ae8f",
+    "specification": "An airline company is updating its reservation system, which includes classes like Seat, EconomySeat, and BusinessSeat. EconomySeat and BusinessSeat inherit from Seat.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852296,
+        "content": "Explain one advantage of polymorphism in this reservation system.",
+        "markscheme": "- Polymorphism allows different seat types (Economy/Business) to be handled through a common interface <marks>1 mark</marks>\n\n- A method like calculatePrice() can be called on any Seat object without needing to know the specific type <marks>1 mark</marks>\n\n- Each seat class (EconomySeat/BusinessSeat) provides its own implementation of calculatePrice(), reducing code complexity <marks>1 mark</marks>\n\n<note>Award marks for any valid explanation that demonstrates understanding of polymorphism's benefits in this context</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852297,
+        "content": "Explain two advantages of modularity in developing this system.",
+        "markscheme": "Award [4 max]. Mark as [2] and [2]:\n\n- Enhances maintainability;\n\t- Modules can be updated independently without affecting others; <marks>1 mark</marks>\n- Facilitates team collaboration;\n\t- Different teams can work on separate modules simultaneously;<marks>1 mark</marks>\n- Simplifies testing;\n\t- Modules can be tested individually, making debugging easier;<marks>1 mark</marks>\n- Promotes reusability;\n\t- Modules can be reused in other systems or future updates;<marks>1 mark</marks>\n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852298,
+        "content": "Define the term polymorphism.",
+        "markscheme": "- Polymorphism allows methods to behave differently based on the object invoking them <marks>1 mark</marks>\n\n- Enables treating objects of different subclasses as objects of their superclass and supports method overriding in subclasses <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 765019,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "178aa3eb-c94c-4e2c-bb3e-23955d80ffee",
+    "specification": "A hotel chain has a loyalty scheme in which customers are awarded 1000 points for each day they stay in one of their hotels. With these points, customers can achieve one of three status levels: Gold, Silver or Bronze. The level will determine the extra services to which they are entitled.\n\nThe total number of points collected during the **current** year will determine which of the three status levels they are assigned for the **following** year: For example **only** the points collected in 2018 will determine the status level for 2019.\n\nOccasionally, new customers receive additional **bonus** points as part of a promotion.\n\nThe `Points`class keeps details of the points and status levels of each customer.\n\n**public class** Points  \n{  \n  **private** String memberId;    // id of the hotel customer  \n  **private int** totalPoints;    // this year's points  \n  **private int** bonusPoints;    // any bonus points given to this year's new member  \n  **private** String statusNow;   // current(this year's)status  \n  **private** String statusNextYear;   // following year's status  \n  **private** Visits\\[\\] allVisits = **new** Visits\\[366\\];//details of each visit  \n                                               // during this year  \n  **int** y;                      // number of visits this year  \n  **public** Points(String id) // constructor for new member  \n  {  \n    memberId = id;  \n    bonusPoints = 0;  \n    y = 0;  \n    statusNow = 'Bronze';  \n  }  \n  \n  //constructor for new member given bonus points (valid for current year only)  \n  **public** Points(String id, **int** bp)  \n  {  \n    memberId = id;  \n    bonusPoints = bp; // multiples of 1000 - maximum number is 5000  \n    y = 0;  \n    statusNow = 'Bronze';  \n  }  \n    \n  // all the accessor and mutator methods are present but not shown  \n  **public** Visits getAllVisits(int v)  \n  {  \n    **return** allVisits\\[v\\];  \n  }  \n  **public void** addVisit(Visits v) // adds a new Visit object to the array  \n  {  \n    allVisits\\[y\\] = v;  \n    y = y + 1;  \n  }  \n  \n  isGold() {code missing}  \n  calculateTotalPoints(){code missing}  \n  daysMissing(){code missing}  \n}\n\nThe instance variables in the `Points`class are preceded by the modifier `private`. The choice of modifier affects the way in which these variables are accessed or used.\n\nThe customers will be assigned one of three levels for the following year (Gold, Silver or Bronze) depending upon the current year’s total points as follows.\n\n*   Bronze = less than 10 000 points\n*   Silver = 10 000 or more but less than 50 000\n*   Gold = 50 000 or more.\n\nIn 2018, Tim became a member for the first time and was awarded a bonus of 1000 points. So far, in 2018, Tim has stayed three times at one of these hotels. The first visit lasted 2 days, the second visit lasted 1 day and the third visit lasted 6 days.\n\nThe different `Points`objects are stored in an array which is declared globally in the main (driver) class as follows:`Points[] allPoints = new Points[10000]`;",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 26779,
+        "content": "With the use of **two** examples other than `private`, outline how the choice of this modifier affects the way in which these variables are accessed or used.",
+        "markscheme": "`public`;  \nAllows access to variables from outside of the class/unlimited access;\n\n`protected`;  \nAllows access to variable from within the package (project) in which they are created/subclasses;\n\n`final`;  \nPrevents variables from being modified;\n\n`static`;  \nRefers to variables that act on the class as a whole (and not on individual objects);\n\n_**Note****:**_\n\n*   _Accept at most one example pertaining to methods._\n*   _Do not accept two examples pertaining to the same modifier_.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26780,
+        "content": "With reference to the **two** methods with the same name in the `Points`class, explain the OOP feature that makes it possible to successfully implement either of these methods.",
+        "markscheme": "The OOP feature shown in the constructors (accept the 2 signatures) is overloading (accept polymorphism);  \nThe constructor methods have a different number / type of parameters / different parameters;  \nThe method calling the constructor / compiler will determine which of these methods is selected;  \nBy matching up with the parameters;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26781,
+        "content": "State the status level that Tim has been assigned, for 2019, following these visits.",
+        "markscheme": "Silver;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26782,
+        "content": "State how an individual object can be identified using this array.",
+        "markscheme": "Through the use of the (appropriate) array index / appropriate code description;\n\n_Example_:\n\n`Individual object = allVisits[individual object’s location]`",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26783,
+        "content": "The attribute `statusNow`is assigned its correct value at the beginning of every year for existing members. It cannot be changed during the year.\n\nConstruct the method `isGold()`in the `Points`class, which will return whether the current status is “Gold”.",
+        "markscheme": "**public** boolean isGold()  \n{  \n  **return** (statusNow.**equals**('Gold'); // allows =  \n}\n\n_Award marks as follows:_  \nSignature;  \nCorrect comparison (allow use of `getStatusNow()`);  \nReturn (that matches the signature – allow FT);\n\n_**Note****:**_\n\n*   _Allow the equivalent use of IF/THEN statements._\n*   _Do not accept parameters to be passed._\n*   _Do not allow the use of__`totalPoints`._",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149971,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.SL.TZ0.10"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "25342935-ca53-47fc-9192-b7995193fed7",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999288,
+        "content": "The `Arrival`object has two methods named `compareWith`.\n\nOutline why calling the `compareWith`method does not cause a conflict.",
+        "markscheme": "### Method #1\n\nThe two methods have different parameters, allowing the compiler to choose the correct one. <marks>2 marks</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999289,
+        "content": "Outline the use of data-hiding as a security feature in OOP.",
+        "markscheme": "### Outline the use of data-hiding as a security feature in OOP.\n\nAward <marks>1</marks> for stating encapsulation as an OOP property.  \nAward <marks>1</marks> for an elaboration.\n\n**Example answer:**  \nEncapsulation allows to make instance variables (and methods) of a class private to that class;  \nSo that the main program / other classes can't accidentally access / change the data in an object;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1324746,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "254b75d9-5738-4103-a35d-c8905cc36008",
+    "specification": "A company is developing an AI chatbot system with classes such as Chatbot, CustomerServiceBot, and SalesBot. Both CustomerServiceBot and SalesBot inherit from Chatbot.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852342,
+        "content": "Define the term inheritance.",
+        "markscheme": "- Inheritance allows a new class to derive from an existing class <marks>1 mark</marks>\n\n- The subclass inherits attributes and methods of the superclass / Establishes an \"is-a\" relationship between classes <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852343,
+        "content": "Explain one advantage of using inheritance in this AI chatbot system.",
+        "markscheme": "- Inheritance allows code reuse by defining common functionality in base Chatbot class <marks>1 mark</marks>\n\n- Specific bot types (CustomerServiceBot, SalesBot) can inherit and extend these base features <marks>1 mark</marks>\n\n- Makes it easier to add new bot types in future since common code doesn't need to be rewritten <marks>1 mark</marks>\n\n<note>Award marks for any reasonable advantage of inheritance that demonstrates understanding of the concept</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852344,
+        "content": "Describe two advantages of using libraries of objects in developing this system.",
+        "markscheme": "### Part 3\n\n- Accelerates development <marks>2 marks</marks>\n  - Reusing existing objects reduces coding time\n\n- Enhances reliability <marks>2 marks</marks>  \n  - Libraries contain tested code, minimizing bugs\n\n<commonMistake>\n- Promotes standardization\n  - Using common libraries ensures consistent behavior\n\n- Facilitates focus on core features\n  - Developers can concentrate on unique aspects rather than reinventing common functionalities\n</commonMistake>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828214,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "54d434a9-43fb-4eb0-bf06-a96074191968",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331020,
+        "content": "Outline the need for higher level languages.",
+        "markscheme": "[2 marks]\n\nAward marks according to the following:\n\n- [1] for identifying improved programmer productivity:\n  - Higher level languages are closer to human language\n  - Programmers find them easier to understand/work with\n  - Process of coding is simpler and more understandable\n  - Saves programmer's time\n  - Ability to create various data structures\n\n- [1] for referencing machine independence:\n  - HLL provides statements (e.g. high level if(...), while(...)) which are not dependent on specific machines\n  - HLL saves programmer from knowing details of computer architecture\n  - No need to use specific machine instructions",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331021,
+        "content": "Explain two benefits of using sub-procedures within a computer program.",
+        "markscheme": "[4 marks]\n\n[2 marks]\n• Explain the usefulness of sub-procedures in any of:\n  - Program organization\n  - Program coding\n  - Program testing\n  - Maintenance\n  - Other valid aspects\n\n[2 marks]\n• Expansion of points such as:\n  - Problems can be divided into smaller, more manageable parts\n  - Enables individual programmers to work on separate components\n  - Allows for modular testing of individual components\n  - Code reusability across different programs\n  - Easier maintenance as changes can be isolated to specific sub-procedures\n  - Facilitates team collaboration with different programmers working on separate modules\n  - Simpler testing process as each sub-procedure can be tested independently\n  - More efficient debugging as issues can be isolated to specific components",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331022,
+        "content": "Identify three characteristics of a collection.",
+        "markscheme": "Award [3 max]\n\nCollections in programming languages:\n\n- Award [1] for data structure implementation/objects/elements of collections\n  - Collections are containers that store discrete values/objects\n  - Usually contain elements of the same type (primitive data or other structures)\n  - Can store objects of different types through references/pointers\n  - Examples include arrays, dictionaries, sets, lists, and trees\n\n- Award [1] for algorithms/methods/callback functions\n  - Collections provide built-in methods for common operations:\n    - Adding/removing elements\n    - Comparing elements\n    - Searching through elements\n    - Organizing/sorting data\n\n- Award [1] for showing that collections reduce programming effort/increase performance\n  - Reduces programming effort by providing pre-implemented data structures\n  - Increases program performance through efficient implementations\n  - Each collection type has specific characteristics and organization methods\n  - Built-in methods optimize common operations",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331023,
+        "content": "Construct in pseudocode an algorithm, using the access methods of a collection, which will iterate through the collection NUMBERS and count how many elements stored in the collection are in the interval [-1,1]. The final answer should be output.",
+        "markscheme": "Award [6 max]\n\nAward [1] for:\n- initialization and for outputting correct result (COUNTER)\n\nAward [1] for:\n- using collection methods\n\nAward [1] for:\n- correct loop\n\nAward [1] for:\n- retrieving a number (ELEMENT) from the collection\n\nAward [1] for:\n- if statement within the loop\n\nAward [1] for:\n- correct condition in if statement and increasing COUNTER if needed\n\nExample answer:\n```\nCOUNTER = 0\nNUMBERS.resetNext()\nloop while NUMBERS.hasNext()\n    ELEMENT = NUMBERS.getNext()\n    if ELEMENT >= -1 and ELEMENT <= 1 then // abs(ELEMENT) <= 1\n        COUNTER = COUNTER + 1\n    end if\nend loop\noutput COUNTER\n```\n\nNote: be flexible over the method names. For example, NUMBERS.getData() is acceptable instead of NUMBERS.getNext().",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 818771,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.HL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "67761899-e1bf-4454-a25d-669993d70fc6",
+    "specification": "A company is developing a suite of financial software tools, utilizing programming teams in different countries.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459674,
+        "content": "Discuss the use of programming teams in software development projects.",
+        "markscheme": "- Teams enhance productivity through parallel development <marks>1 mark</marks>\n\n- Teams bring together specialized expertise and unique skills (e.g., UI design, database, security) <marks>1 mark</marks>\n\n- Teams encourage innovation and creative solutions through collaboration <marks>1 mark</marks>\n\n- Teams enable larger, complex projects by dividing tasks among members <marks>1 mark</marks>\n\n- Teams facilitate knowledge sharing and promote learning in team environment <marks>1 mark</marks>\n\n<note>Award maximum 4 marks from the points above</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459675,
+        "content": "Outline two reasons why using programming teams in different locations may be problematic.",
+        "markscheme": "- Communication challenges due to time zones;\n\t- Delays in responses can hinder progress;\n\n- Cultural and language barriers;\n\t- Misunderstandings may arise affecting collaboration;\n- Integration difficulties;\n\t- Merging code from different teams may lead to conflicts;\n- Inconsistent coding standards;\n\t- Different practices may cause code inconsistency;\n- Management complexity increases;\n\t- Coordinating remote teams requires additional effort;\n\n\n<note>Award maximum 4 marks from the points above</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459676,
+        "content": "Describe one advantage and one disadvantage of object-oriented programming for the development of financial software tools.",
+        "markscheme": "- Advantage: <marks>2 marks</marks>\n  - Promotes modularity and code reuse\n  - Common financial components can be used across tools\n\n- Disadvantage (either): <marks>2 marks</marks>\n  - Performance overhead:\n    - OOP abstractions can slow down processing, critical in financial computations\n  \n  OR\n  \n  - Increased complexity:\n    - OOP may complicate simple financial calculations\n\n<note>Maximum 4 marks total. Award 2 marks each for advantage and disadvantage</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 847623,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "727be6b3-d406-4bce-b778-7444b72c0c9b",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852383,
+        "content": "By making reference to any of the classes from 12(a), describe **two** benefits that a programming team would gain from the use of encapsulation.",
+        "markscheme": "### Benefit 1\n\nEncapsulation places all attributes and methods that relate to a particular object/entity together.\n\nFor example, the `Payment` class includes attributes such as the food and drink arrays and methods such as `calculateBill()`. <marks>2 marks</marks>\n\nThis provides a clearer view/understanding of each section of the problem, which can lead to more efficient programming (faster, less errors etc). <marks>1 mark</marks>\n\n### Benefit 2\n\nEncapsulation protects the values of the data stored within the object from (accidental) changes made by other classes. <marks>1 mark</marks>\n\nFor example, the quantity in the `FoodItem` class cannot be altered through another variable called quantity in another class. <marks>1 mark</marks>\n\nThis allows programmers to select any variable names they wish/no restriction on choice of variable names. <marks>1 mark</marks>\n\n<note>Maximum 6 marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852384,
+        "content": "Construct a diagram showing the relationships between the `Payment`, `FoodItem`, `DrinkItem`, and `Item`classes. You do not need to include the names of attributes or methods.",
+        "markscheme": "### Method #1\n\n<marks>1 mark</marks>\n$$\n\\begin{array}{c}\n\\text{Payment} \\\\\n\\downarrow \\\\\n\\text{FoodItem} \\qquad \\text{DrinkItem} \\\\\n\\downarrow \\qquad \\downarrow \\\\\n\\text{Item}\n\\end{array}\n$$\n\n<marks>1 mark</marks>\n$$\n\\begin{array}{c}\n\\text{Payment} \\\\\n\\underset{\\text{has a}}{\\longrightarrow} \\text{FoodItem} \\qquad \\underset{\\text{has a}}{\\longrightarrow} \\text{DrinkItem}\n\\end{array}\n$$\n\n<marks>1 mark</marks>\n$$\n\\begin{array}{c}\n\\text{Payment} \\\\\n\\underset{\\text{uses}}{\\longrightarrow} \\text{Item}\n\\end{array}\n$$",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852385,
+        "content": "The company that owns this restaurant also owns hotels, shops, and a car hire business. The programs that manage the finances of these different businesses include classes similar to the ones shown in this paper.\n\nExplain how inheritance could be used as a tool to both improve the clarity of the design and to reduce the amount of code that needs to be written.",
+        "markscheme": "### Improving Clarity of Design\n\nA base class called `Item` could be created, containing common attributes and methods shared by all items sold across the different businesses (e.g., name, price, description). <marks>1 mark</marks>\n\nSpecific subclasses could then inherit from `Item`, such as `FoodItem`, `DrinkItem`, `HotelRoom`, `ShopProduct`, `CarRental`, etc. <marks>1 mark</marks>\n\nThis hierarchical structure improves clarity by organizing related classes together and separating concerns based on their functionality. <marks>1 mark</marks>\n\n### Reducing Code Duplication\n\nBy inheriting common attributes and methods from the base `Item` class, code duplication is reduced across the subclasses. <marks>1 mark</marks>\n\nAny shared functionality only needs to be written once in the base class, and the subclasses can inherit and reuse that code.\n\n<note>Maximum 4 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1148953,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "83aa4c4c-cf8f-456e-9927-dd6915fa381f",
+    "specification": "A multimedia software company is creating a graphics editor with classes such as Shape, Circle, and Rectangle. Both Circle and Rectangle inherit from Shape.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459729,
+        "content": "Explain the term encapsulation.",
+        "markscheme": "- Encapsulation is bundling data and methods within a class <marks>1 mark</marks>\n\n- It restricts direct access to object attributes and promotes controlled interaction through methods, ensuring data integrity and security <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459730,
+        "content": "Explain one advantage of encapsulation in the graphics editor.",
+        "markscheme": "- Maintains consistency of shape properties <marks>1 mark</marks>\n\n- Attributes like color and dimensions are kept private <marks>1 mark</marks>\n\n- Changes are made through methods that validate input, preventing invalid shapes that could cause rendering issues <marks>1 mark</marks>\n\n<note>Award marks for any ONE valid advantage explained with sufficient detail</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459731,
+        "content": "Describe two disadvantages of object-oriented programming for this software.",
+        "markscheme": "- Performance limitations - OOP may introduce overhead affecting real-time graphics rendering <marks>1 mark</marks>\n\n- Complexity in simple tasks - OOP design can complicate straightforward graphic manipulations <marks>1 mark</marks>\n\n- Resource-heavy - Increased memory usage due to numerous object instances <marks>1 mark</marks>\n\n- Learning curve - Requires developers to understand advanced OOP concepts <marks>1 mark</marks>\n\n<note>Award 4 marks for any two valid disadvantages with explanations</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 756872,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "85d2ba33-f113-43e0-ada3-c44d32dc965d",
+    "specification": "A simulation game includes classes such as Vehicle, Car, and Bicycle. Both Car and Bicycle inherit from Vehicle.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852328,
+        "content": "Explain the term encapsulation.",
+        "markscheme": "<note>Award maximum 2 total</note>\n\n- Encapsulation is the concept of bundling data and methods that operate on the data within one unit/class: <marks>1 mark</marks>\n- It restricts direct access to some of an object's components, allowing controlled interaction through methods: <marks>1 mark</marks>\n- Promotes data hiding and protects object integrity: <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852329,
+        "content": "Explain one advantage of encapsulation in the context of the simulation game.",
+        "markscheme": "- Protects internal state of objects <marks>1 mark</marks>\n\n- Attributes like speed and position in Vehicle can be kept private <marks>1 mark</marks>\n\n- Prevents external code from setting invalid values and ensures consistent/realistic behavior in the game <marks>1 mark</marks>\n\n<note>Award marks for any reasonable advantage related to data hiding and controlled access in the simulation context</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852330,
+        "content": "Explain two advantages of modularity in program development for this game.",
+        "markscheme": "- Improves maintainability as modules can be developed and tested independently <marks>1 mark</marks>\n\n- Easier to locate and fix bugs within specific modules <marks>1 mark</marks>\n\n- Facilitates teamwork as different developers can work on separate modules simultaneously <marks>1 mark</marks>\n\n- Enhances code reusability as modules can be reused in other projects or parts of the game <marks>1 mark</marks>\n\n<note>Award marks for any two valid advantages with explanations. Maximum 2 marks per advantage (1 for stating advantage, 1 for explanation)</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 756980,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "899a2873-efa5-4be5-bebf-f970b32cc723",
+    "specification": "The supermarket chain wants to use this OOP simulation to experiment with different ways of organizing their check-out system. For example, it is possible to have different check-out counters such as cash-only or card only, or to have check-out counters for ten items or fewer.\n\nIt is also possible to have one line that serves a number of check-out counters.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852324,
+        "content": "Describe **two** advantages of using libraries of classes.",
+        "markscheme": "<note>Award 4 marks maximum<note>\nSaves development time;  \nSince classes and their methods do not need to be rewritten;\n\nPromotes abstraction; <marks>2 marks</marks>  \nBecause reusable code exists that functions without knowledge of internal working;\n\nLibraries contain error-free / robust code;  <marks>2 marks</marks>\nbecause it has been used and tested many times;\n\n\tPromotes efficiency / organization;  <marks> 2 marks </marks>\nAs code will be shorter / easier to read / develop;\n\n\tFamiliarity with libraries;  <marks> 2 marks</marks>\nAllow for easier maintenance / modification;\n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852325,
+        "content": "Define the term _inheritance_.",
+        "markscheme": "<note> Award maximum 2 marks>\n\tA new class is derived from an existing class;  <marks>1 mark</marks>\nThe new class inherits all variables/data/properties and methods/behaviours of the other class; <marks>1 mark</marks>  \nThe derived class is called a subclass/child, and the original is called a superclass/parent; <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852326,
+        "content": "Outline **two** reasons why the use of multiple programming teams in different locations may be problematic when developing an integrated software solution.",
+        "markscheme": "<note>Award 4 marks maximum<note>\n\t\nTeams may be located in different countries;  \ntherefore have communication issues;  \ndue to different languages;  \nor different time zones;  \ninability to discuss face-to-face;  \nProblems with different conventions (e.g. date format);  \nManaging the teams in different locations may be problematic (allow example);  \nTeams may not collaborate well due to personality issues;  \nDevelopment time might increase;  \nDue to time lags between communications;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852327,
+        "content": "Explain **one** advantage of the OOP feature “inheritance” with reference to this scenario.",
+        "markscheme": "<note> Award 3 marks maximum </note>\n\nNote: to a certain extent mixing and matching can take place\n\nIt promotes code reuse;  <marks>1 mark</marks>\nbecause the superclass `POSline`;  \nholds common data and actions that are shared by all newly developed classes;\n\nIt reduces maintenance overhead;  <marks> 1 mark </marks>\nbecause you only have to update the superclass;  \nin this case `POSline`;\n\nallows extensibility / ability to create other classes easily;  <marks> 1 mark </marks>\nspecific types of check-out can be created;  \nreducing development time / costs / testing;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162044,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.SL.TZ0.11"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8adc60c6-2325-4b45-b2fe-3b5724a31531",
+    "specification": "A mobile app development company is working on a fitness tracking app using programming teams located in different time zones.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459702,
+        "content": "Discuss the use of programming teams in software development projects.",
+        "markscheme": "- Enhances productivity through parallel development efforts <marks>1 mark</marks>\n\n- Brings diverse expertise where team members contribute different skills and perspectives <marks>1 mark</marks>\n\n- Facilitates large-scale projects by distributing complex tasks among team members <marks>1 mark</marks>\n\n- Encourages collaboration and knowledge sharing, leading to innovative solutions and skill development <marks>1 mark</marks>\n\n<note>Award marks for any reasonable points related to programming team benefits. Maximum 4 marks total.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459703,
+        "content": "Outline two problems that may arise from teams working in different time zones.",
+        "markscheme": "- Communication delays due to time zone differences can slow down response times <marks>1 mark</marks>\n\n- Scheduling difficulties as it is hard to find overlapping working hours for meetings <marks>1 mark</marks>\n\n- Project coordination challenges as synchronizing tasks becomes more complicated <marks>1 mark</marks>\n\n- Risk of misunderstandings due to less real-time interaction and increased reliance on asynchronous communication <marks>1 mark</marks>\n\n<note>Award 2 marks for each clearly explained problem up to a maximum of 4 marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459704,
+        "content": "Explain two advantages of modularity in the development of this app.",
+        "markscheme": "- Facilitates independent development / Different modules can be assigned to teams in various locations <marks>1 mark</marks>\n\n- Simplifies integration / Well-defined interfaces make combining modules easier <marks>1 mark</marks>\n\n- Enhances scalability / Modules can be updated or replaced without affecting the whole system <marks>1 mark</marks>\n\n- Improves maintainability / Easier to identify and fix issues within specific modules <marks>1 mark</marks>\n\n<note>Award [1] for each valid advantage with explanation, up to [4] max</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 854287,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8ba65b05-805c-4eef-92ba-5d71b682d16e",
+    "specification": "An e-commerce platform is designing a shopping cart system with classes like Product, Electronic, and Clothing. The Electronic and Clothing classes inherit from the Product class.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852335,
+        "content": "Define the term polymorphism.",
+        "markscheme": "- Polymorphism allows objects of different classes to be treated as instances of a common superclass <marks>1 mark</marks>\n\n- The ability for methods to be overridden in subclasses, enabling the same method to behave differently based on the object invoking it <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852336,
+        "content": "Explain one advantage of polymorphism in this shopping cart system.",
+        "markscheme": "- Polymorphism allows a method like `calculateDiscount()` to be called on any Product object <marks>1 mark</marks>\n\n- Each product subclass (Electronic, Clothing) can have its own specific implementation of the method <marks>1 mark</marks>\n\n- This simplifies code maintenance and enhances flexibility by allowing dynamic method binding and easy addition of new product types <marks>1 mark</marks>\n\n<note>Award marks for any reasonable explanation that demonstrates understanding of polymorphism's benefits in this context</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852337,
+        "content": "Explain two advantages of encapsulation in this context.",
+        "markscheme": "\n\n- Protects data integrity\n  - Attributes like price and stock can be made private\n  - Accessed and modified through controlled methods, preventing invalid data entries <marks>2 marks</marks>\n\n- Enhances maintainability\n  - Changes in data handling are confined within the class\n  - External code remains unaffected by internal modifications <marks>2 marks</marks>\n\n- Promotes modularity\n  - Encapsulated classes can be developed and tested independently <marks>2 marks</marks>\n\n<note>Award 2 marks for each clearly explained advantage</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 765020,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9a5514bc-db9c-4d6e-8622-999f685ee6d5",
+    "specification": "The following code implements the Parcel class used in the delivery company's program. \n```\npublic class Parcel\n{ \n\tprivate int trackingID;\n\tprivate double weight; \n\tpublic String destinationAddress; \n\tpublic String originAddress; \n\tpublic Parcel(int ID) { \n\t\ttrackingID = ID; weight = 0; \n\t} \n\tpublic void setWeight(double newWeight) { \n\t\tweight = newWeight; \n\t} \n\tpublic double getWeight() { \n\t\treturn weight; \n\t}\n}\n```\n The origin and destination addresses are stored in a Parcel object as simple strings. However, addresses are complex and there are a lot of different pieces of information that may or may not be present such as a first name or a business name, in addition to house number, street name, city and country. It has been decided to create a new Address class to handle this information.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998949,
+        "content": "Outline one advantage of using standard library collections.",
+        "markscheme": "Award [1 mark] for stating an advantage and [1 mark] for a more complete outline, up to [2 marks max].\n\nExample:\nSupports code reuse;\nProgrammers can select an appropriate object class from the library and not have to design, implement and test it;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998950,
+        "content": "Describe two ways in which programming by a team differs from programming by an individual working alone.",
+        "markscheme": "Award [1 mark] for stating the difference and [1 mark] for describing it, for two differences, up to [4 marks max].\n\nExample:\nProgrammers can be specialized;\nSome programmers can develop special expertise in testing, while others focus on User Interfaces, etc; Information hiding can be used to reduce module dependencies;\nDifferent programmers can work on different classes independently because the internals of those classes are hidden;\nEasier to resolve problems when many heads;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998951,
+        "content": "State the appropriate data type to be used in the Address class to store the street name.",
+        "markscheme": "String;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998952,
+        "content": "State the appropriate data type to be used in the Address class to store the building number.",
+        "markscheme": "int;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998953,
+        "content": "State the appropriate data type to be used in the Address class to store an indication of whether or not this is a business address.",
+        "markscheme": "Boolean;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998954,
+        "content": "Identify the changes to the Parcel class that will be needed to make use of the new Address class.",
+        "markscheme": "It needs to modify the instance variable declarations;\n\nChange the formal parameters of the constructor;\nAdd \"get\" and \"set\" methods;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998955,
+        "content": "Outline how these two new classes can be created with minimal duplication of code.",
+        "markscheme": "Inheritance avoids duplicating code in the two new classes;\n\nThe new DestinationAddress class will have a member variable to store the special delivery instructions;\nThe OriginAddress class will have a member variable indicating where the parcel was collected from;\nThey will inherit common attributes from the parent;\nExamples of these;",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323835,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9deb3117-2148-470e-8489-5d090ad31e1d",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331119,
+        "content": "Consider the following code fragment\n\n```\nTrain A = new Train(123);\nEngine B = new Engine(7);\nA.addEngine(B);\nWagon C = new Wagon(23);\nA.addWagon(C);\nWagon D = new Wagon(66);\nA.addWagon(D);\nWagon E = new Wagon(71);\nA.addWagon(E);\nA.addEngine(new Engine(9));\n```\n\nDraw the mEngines array after the code fragment has been executed.",
+        "markscheme": "Award [1 mark] for showing the correct engines (7 and 9). Award [1 mark] for showing the engines in the correct order.\n\n| [0] | [1] | [2] | ... |\n| :--- | :--- | :--- | :--- |\n| 7 | 9 |  |  |",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331120,
+        "content": "State the value of mEngineCount after the code fragment has been executed.",
+        "markscheme": "2 ;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331121,
+        "content": "Draw the mWagons array after both the code fragment above and the code fragment below have been executed.\n\n```\nWagon F = A.removeWagon();\nF = A.removeWagon();\nA.addWagon(new Wagon(214));\n```",
+        "markscheme": "Award [1 mark] for showing the correct Wagons (23 and 214). Award [1 mark] for showing the wagons in the correct order.\n\n| [0] | [1] | [2] | ... |\n| :--- | :--- | :--- | :--- |\n| 23 | 214 |  |  |",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331122,
+        "content": "Construct the getWeight() method in the Wagon class that returns the total combined weight of the parcels currently in the wagon and the wagon itself.",
+        "markscheme": "Award [1 mark] for calling getweight () on parent class.\n\nAward [1 mark] for adding weight of individual parcels in a loop.\nAward [1 mark] for using correct loop index endpoints.\nAward [1 mark] for returning the correct value.\n\nExample:\n\n```\npublic double getWeight()\n    double totalWeight = super.getWeight(); // or totalWeight=32000\n    for(int i=0; i < mParcelCount; i++)\n    {\n        totalWeight += mParcels[i].getWeight();\n    }\n    return totalWeight;\n}\n```",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331123,
+        "content": "Construct the getWeight() method in the Train class that returns the total combined weight of all the parcels, engines and wagons in a train.",
+        "markscheme": "Award [1 mark] for intitializing total weight to zero. Award [1 mark] for correctly adding the weights of all the engines. Award [1 mark] for correctly adding the weights of all the wagons. Award [1 mark] for returning the correct value.\n\n```\nExample:\npublic double getWeight()\n{\n    double totalWeight = 0;\n    for (int i = 0; i < mEngineCount; i++ )\n    {\n        totalWeight += mEngines[i].getWeight();\n    }\n    for (int i = 0; i < mWagonCount; i++ )\n    {\n        totalWeight += mWagons[i].getWeight();\n    }\n    return totalWeight;\n}\n```",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331124,
+        "content": "Explain why having a getWeight() method in both the Train and Wagon classes does not cause a compiler error, even though the Train class does not inherit from the RollingStock class.",
+        "markscheme": "The compiler can tell which is which;\n\nThe compiler checks to see what class of object the method is being invocated on and therefore choose the correct one; They are in different classes;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157252,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-14N.2.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b9db0276-797d-4a3a-85f5-54e2806f80c5",
+    "specification": "A travel agency is creating a booking system with classes Booking, FlightBooking, and HotelBooking. Both FlightBooking and HotelBooking inherit from Booking.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459699,
+        "content": "Explain the term encapsulation.",
+        "markscheme": "- Encapsulation is bundling data and methods within a class <marks>1 mark</marks>\n\n- It restricts direct access to object components and allows controlled interaction through methods, promoting data hiding and security <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459700,
+        "content": "Describe one advantage of encapsulation in the booking system.",
+        "markscheme": "- Data/attributes can be made private/protected <marks>1 mark</marks>\n\n- Sensitive data like customer details and payment information are only accessible through public methods <marks>1 mark</marks>\n\n- Prevents unauthorized direct access/modifications to data, ensuring data privacy and security <marks>1 mark</marks>\n\n<note>Award marks for any reasonable advantage of encapsulation in context of a booking system</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459701,
+        "content": "Describe two disadvantages of object-oriented programming for this system.",
+        "markscheme": "- Increased complexity <marks>1 mark</marks>\n  - OOP design may be overly complex for a simple booking system\n  - Requires understanding of advanced concepts like inheritance and polymorphism\n\n- Performance issues <marks>1 mark</marks>\n  - OOP can consume more resources, impacting system performance \n  - Not ideal for high-traffic environments where efficiency is crucial\n\n- Longer development time <marks>1 mark</marks>\n  - Designing class hierarchies may prolong the development process\n\n<note>Award maximum 2 marks, 1 mark for identifying disadvantage and 1 mark for explanation</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 863453,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "df4293da-a764-4616-bcf7-4fed03ef86f2",
+    "specification": "A robotics company is programming different types of robots such as CleanerRobot, GuardRobot, and DeliveryRobot, all inheriting from a base class Robot.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852312,
+        "content": "Define the term polymorphism.",
+        "markscheme": "- Polymorphism is the ability for different classes to be treated as instances of the same class through a common interface <marks>1 mark</marks>\n\n- It allows the same operation to behave differently on different classes and enables methods to be used generically across various objects <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852313,
+        "content": "Explain one advantage of polymorphism in programming these robots.",
+        "markscheme": "- Simplifies code management <marks>1 mark</marks>\n\n- A common method like `performTask()` can be called on any Robot object <marks>1 mark</marks>\n\n- Each robot type executes its specific task implementation, facilitating flexible and extensible code <marks>1 mark</marks>\n\n<note>Award marks for any reasonable advantage of polymorphism in this context</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852314,
+        "content": "Describe the advantages of inheritance in this scenario.",
+        "markscheme": "- Code reuse - shared functionalities like movement and sensors are defined in Robot class <marks>1 mark</marks>\n\n- Simplified maintenance - changes in Robot class automatically affect all derived robot types <marks>1 mark</marks>\n\n- Enhanced scalability - new robot types can be added easily by extending the Robot base class <marks>1 mark</marks>\n\n- Reduced redundancy - avoids duplication of common code across different robot types <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852315,
+        "content": "Explain the disadvantages of object-oriented programming for certain types of problems in robotics.",
+        "markscheme": "- Performance overhead;\n\t- OOP abstractions may introduce latency;<marks>1 mark</marks>\n\t- Critical in real-time robotic operations;<marks>1 mark</marks>\n- Resource constraints;\n\t- Robots may have limited memory and processing power;<marks>1 mark</marks>\n\t- OOP may not be efficient due to additional layers;<marks>1 mark</marks>\n- Complexity in hardware interaction;\n\t- Low-level hardware control may be hindered by OOP abstractions;<marks>1 mark</marks>\n- Not suitable for procedural tasks;\n\t- Some robotic functions may be better implemented with procedural programming;<marks>1 mark</marks>\n\n<note>Award 4 marks total</note>\n",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828301,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f91463b7-b79b-4e79-9acd-9358248e3a9c",
+    "specification": "A university is developing a Student Management System with classes such as Person, Student, and Professor. The Student and Professor classes inherit from the Person class.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852308,
+        "content": "Define the term inheritance.",
+        "markscheme": "- Inheritance is when a new class is derived from an existing class <marks>1 mark</marks>\n\n- The new class (subclass/child) inherits attributes/properties and methods/behaviors from the existing class (superclass/parent) <marks>1 mark</marks>\n\n- Allows for code reuse by extending existing classes<marks>1 mark</marks>\n\n<note>Award maximum 2 marks in total</note\n<note>Accept any clear explanation that demonstrates understanding of inheritance and the relationship between parent and child classes</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852309,
+        "content": "Explain one advantage of using inheritance in this Student Management System.",
+        "markscheme": "- Promotes code reuse <marks>1 mark</marks>\n\n- Common attributes (name, address, ID) are inherited from Person class <marks>1 mark</marks>\n\n- Reduces redundancy and simplifies maintenance as changes to Person class automatically propagate to Student and Professor classes <marks>1 mark</marks>\n\n- Simplifies maintenance, as changes to Person propagate to Student and Professor;<marks>1 mark</marks>\n\n<note>Award marks for any ONE valid advantage explained with appropriate detail</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852310,
+        "content": "Explain the term encapsulation, and describe how it can be applied to the Student class.",
+        "markscheme": "- Encapsulation is the bundling of data with methods that operate on that data <marks>1 mark</marks>\n\n- It restricts direct access to some of an object's components, promoting data hiding <marks>1 mark</marks>\n\n- In the Student class, sensitive data like grades can be made private <marks>1 mark</marks>\n\n- Access to grades is controlled through public getter and setter methods, protecting data integrity by preventing unauthorized modifications <marks>1 mark</marks>\n\n- Protects data integrity by preventing unauthorized modifications;<marks>1 mark</marks>\n\n[4 max]\n\n<note>Award maximum 4 marks</note>\n<examTip>Use specific examples from the Student class to demonstrate your understanding of encapsulation</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852311,
+        "content": "Describe two disadvantages of object-oriented programming for this system.",
+        "markscheme": "- Increased complexity <marks>1 mark</marks>\n  - OOP concepts like inheritance and polymorphism can complicate the design\n  - May lead to steeper learning curve for developers unfamiliar with OOP\n\n- Performance overhead <marks>1 mark</marks>\n  - OOP can consume more memory due to object creation\n  - May result in slower execution compared to procedural programming\n\n- Not suitable for all problems <marks>1 mark</marks>\n  - Simple tasks might be over-engineered using OOP\n  - Procedural programming could be more efficient for straightforward operations\n\n<note>Award maximum 4 marks, mark as [2] and [2]. Any two disadvantages with appropriate explanation.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828298,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

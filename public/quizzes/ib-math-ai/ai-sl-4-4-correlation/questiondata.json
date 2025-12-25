@@ -1,0 +1,57 @@
+[
+  {
+    "id": "e978efd6-a0de-48e0-9c69-59a86175a6b7",
+    "specification": "In Lucy's music academy, eight students took their piano diploma examination and achieved scores out of 150. For her records, Lucy decided to record the average number of hours per week each student reported practising in the weeks prior to their examination. These results are summarized in the table below.\n\n| Average weekly practice time (h) | 28 | 13 | 45 | 33 | 17 | 29 | 39 | 36 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Diploma score (D) | 115 | 82 | 120 | 116 | 79 | 101 | 110 | 121 |",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071279,
+        "content": "Find Pearson's product-moment correlation coefficient, $r$, for these data.",
+        "markscheme": "Evidence of using correct data or correct method <marks>M1</marks>\n\nUsing formula:\n$$ r = \\frac{\\sum(x-\\bar{x})(y-\\bar{y})}{\\sqrt{\\sum(x-\\bar{x})^2\\sum(y-\\bar{y})^2}} $$\nwhere $x$ represents practice time and $y$ represents diploma scores.\n\nAlternatively, using calculator statistics:\n- Enter practice times in List 1 and scores in List 2\n- Use LinReg or correlation coefficient function\n\nState correct value of $r$: $r=0.883529 \\ldots$ or $r=0.884$ (3 sf) <marks>A1</marks>\n\n2 marks total\n\n<note>Award the <marks>M1</marks> for any correct value of $r, a, b$ or $r^2=0.780624 \\ldots$ seen in Part 1 or Part 2.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071280,
+        "content": "The relationship between the variables can be modelled by the regression equation $D = ah + b$, where $D$ represents the diploma score and $h$ represents the average weekly practice time in hours. Write down the value of $a$ and the value of $b$.",
+        "markscheme": "Using GDC to find regression coefficients or using formulas for least squares regression:\n$$ a = \\frac{n\\sum(xy) - \\sum x\\sum y}{n\\sum x^2 - (\\sum x)^2} $$\n$$ b = \\bar{y} - a\\bar{x} $$\nwhere $x$ represents practice time and $y$ represents diploma scores.\n\nAlternatively, using calculator:\n- Enter practice times in List 1 and scores in List 2\n- Use LinReg function to find $a$ and $b$\n\nState correct values for $a$ and $b$: <marks>A1</marks>\n$a=1.36609 \\ldots$ ($1.37$)\n$b=64.5171 \\ldots$ ($64.5$)\n\n1 mark total\n\n<note>$a$ represents the slope (gradient) and $b$ represents the y-intercept of the regression line.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071281,
+        "content": "One of these eight students was disappointed with her result and wished she had practised more. Based on the given data, determine how her score could have been expected to alter had she practised an extra five hours per week.",
+        "markscheme": "Attempt to use the regression equation with an increase of 5 hours <marks>M1</marks>\nOriginal equation: $D = ah + b$\nChange in score: $\\Delta D = a \\times \\Delta h$\n$\\Delta D = a \\times 5$ where $a = 1.37$ (or value from Part 2)\n\nCalculate the expected increase: <marks>A1</marks>\n$\\Delta D = 1.37 \\times 5 = 6.85$\nOr using exact value: $1.36609 \\ldots \\times 5 = 6.83045 \\ldots$\n\n2 marks total\n\n<note>Accept acceptable final answers:\n- $6.83$ (using $a=1.36609 \\ldots$)\n- $6.85$ (using $a=1.37$)\n- $7$ marks increase (rounded to nearest mark)</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457977,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

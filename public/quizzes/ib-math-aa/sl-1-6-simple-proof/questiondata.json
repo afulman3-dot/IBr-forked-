@@ -1,0 +1,2236 @@
+[
+  {
+    "id": "6a17d388-27ea-4425-8fc0-439b1ab71e9b",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999916,
+        "content": "Prove that for any real number $x$, $x(x+2) - (x+1)^2 \\equiv -1$.",
+        "markscheme": "<marks> M1 </marks>: Correctly expands both terms on the left-hand side.\n        \n$x(x+2) = x^2 + 2x$\n        \n$(x+1)^2 = x^2 + 2x + 1$\n\n<marks> M1 </marks>: Correctly subtracts the expanded terms.\n        \n$(x^2 + 2x) - (x^2 + 2x + 1)$\n        \n$x^2 + 2x - x^2 - 2x - 1$\n\n<marks> A1 </marks>: Simplifies to the right-hand side and concludes the proof.\n        \n$-1$\n        \nSince the left-hand side simplifies to $-1$, the identity is proven.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326352,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "2c73bfe4-76c3-4bcb-b2b3-abd85ef22778",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083978,
+        "content": "Prove that the product of an even integer and any other integer is an even integer.",
+        "markscheme": "- Represents an even integer and any other integer algebraically: Let the even integer be $2m$ and the other integer be $n$, where $m, n \\in \\mathbb{Z}$ <marks>M1</marks>\n- Forms the product of the two algebraic expressions: Product $= (2m) \\times n = 2mn$ <marks>M1</marks>\n- Factors out 2 and concludes the proof: Since $mn$ is an integer, $2(mn)$ is an even integer <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466821,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "37283daa-41c9-4a4c-a340-0e2332fef4df",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084062,
+        "content": "Prove that the sum of any two odd integers is an even integer.",
+        "markscheme": "- **Represent** an odd integer algebraically: Let the two odd integers be $2m + 1$ and $2n + 1$, where $m, n \\in \\mathbb{Z}$ <marks>M1</marks>\n\n- **Add** the two algebraic expressions: Sum $= (2m + 1) + (2n + 1) = 2m + 2n + 2$ <marks>M1</marks>\n\n- **Factor** out 2 and **conclude**: Sum $= 2(m + n + 1)$. Since $(m + n + 1)$ is an integer, the sum is even <marks>A1</marks>\n\n3 marks total\n\n<note>Accept $2m - 1$ as an alternative representation for an odd integer.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466903,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "43e95299-1530-49a9-9cfc-0f2f95882089",
+    "specification": "Consider the functions defined by $f(x) = 3x - 2$ and $g(x) = \\frac{x+2}{3}$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084276,
+        "content": "Prove that $f$ and $g$ are inverse functions of each other.",
+        "markscheme": "- Attempt to form the composition $f(g(x))$:\n$f(g(x)) = f\\left(\\frac{x+2}{3}\\right)$ <marks>M1</marks>\n\n- Substitute and simplify to obtain $x$:\n$3\\left(\\frac{x+2}{3}\\right) - 2 = (x+2) - 2 = x$ <marks>A1</marks>\n\n- Attempt to form the composition $g(f(x))$:\n$g(f(x)) = g(3x-2)$ <marks>M1</marks>\n\n- Substitute and simplify to obtain $x$:\n$\\frac{(3x-2)+2}{3} = \\frac{3x}{3} = x$ <marks>A1</marks>\n\n- Conclude that $f$ and $g$ are inverse functions since $(f \\circ g)(x) = x$ and $(g \\circ f)(x) = x$. <marks>R1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467080,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "487ce225-d912-4c8d-97e2-8e05589087b3",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084689,
+        "content": "Prove that if the quadratic equation $x^2 + (p-5)x + 7 = 0$ has real and distinct roots, then $p < 5 - 2\\sqrt{7}$ or $p > 5 + 2\\sqrt{7}$.",
+        "markscheme": "- State the condition for a quadratic equation to have real and distinct roots:\n  For real and distinct roots, the discriminant $D$ must be strictly greater than zero ($D > 0$). <marks>M1</marks>\n\n- Identify the coefficients $A, B, C$ and set up the discriminant inequality:\n  In $x^2 + (p-5)x + 7 = 0$, we have $A=1$, $B=(p-5)$, $C=7$.\n  $$(p-5)^2 - 4(1)(7) > 0$$ <marks>M1</marks>\n\n- Expand and simplify the inequality into a quadratic inequality in terms of $p$:\n  $$(p^2 - 10p + 25) - 28 > 0$$\n  $$p^2 - 10p - 3 > 0$$ <marks>A1</marks>\n\n- Find the roots of the corresponding quadratic equation $p^2 - 10p - 3 = 0$:\n  $$p = \\frac{10 \\pm \\sqrt{112}}{2}$$ <marks>M1</marks>\n\n- Simplify the surd and calculate the roots:\n  $$p = 5 \\pm 2\\sqrt{7}$$\n  The roots are $p_1 = 5 - 2\\sqrt{7}$ and $p_2 = 5 + 2\\sqrt{7}$. <marks>A1</marks>\n\n- Determine the correct range for $p$:\n  Since $p^2 - 10p - 3 > 0$ represents an upward-opening parabola, the inequality is satisfied when $p$ is less than the smaller root or greater than the larger root. <marks>R1</marks>\n\n- State the final condition for $p$:\n  $$p < 5 - 2\\sqrt{7} \\\text{ or } p > 5 + 2\\sqrt{7}$$ <marks>A1</marks>\n\n7 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467398,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "55699f35-6513-4df3-a785-1d9d5a027991",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084469,
+        "content": "Prove that for all real numbers $a$ and $b$, $a^2 + b^2 + 1 \\ge ab + a + b$.",
+        "markscheme": "- Rearrange the inequality so that all terms are on one side: $a^2 + b^2 + 1 - ab - a - b \\ge 0$ <marks>M1</marks>\n\n- Multiply the entire inequality by 2 to facilitate completing the square: $2a^2 + 2b^2 + 2 - 2ab - 2a - 2b \\ge 0$ <marks>M1</marks>\n\n- Rearrange and group terms to suggest perfect squares: $(a^2 - 2a + 1) + (b^2 - 2b + 1) + (a^2 - 2ab + b^2) \\ge 0$ <marks>M1</marks>\n\n- Factor each group into perfect squares: $(a-1)^2 + (b-1)^2 + (a-b)^2 \\ge 0$ <marks>A1</marks>\n\n- Conclude with reasoning: Since squares of real numbers are non-negative, $(a-1)^2 \\ge 0$, $(b-1)^2 \\ge 0$, and $(a-b)^2 \\ge 0$. The sum of non-negative numbers is non-negative, so $a^2 + b^2 + 1 \\ge ab + a + b$. <marks>R1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467235,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "806e680f-b50a-4717-9e2a-abf07c9ad30c",
+    "specification": "The first three terms of an arithmetic sequence are $k-1$, $k+2$, and $k^2-1$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084240,
+        "content": "Show that $k$ satisfies the equation $k^2 - k - 6 = 0$.",
+        "markscheme": "- State the property of an arithmetic sequence that the common difference between consecutive terms is constant: $(k+2) - (k-1) = (k^2-1) - (k+2)$ <marks>M1</marks>\n- Simplify both sides of the equation: $3 = k^2 - k - 3$ <marks>M1</marks>\n- Rearrange the equation to show the given quadratic equation: $0 = k^2 - k - 3 - 3 \\implies k^2 - k - 6 = 0$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084241,
+        "content": "Hence, find the possible values of $k$ and, for each value, state the common difference of the arithmetic sequence.",
+        "markscheme": "- Solve the quadratic equation $k^2 - k - 6 = 0$ (e.g., by factoring): $(k-3)(k+2) = 0$ <marks>M1</marks>\n- State the correct possible values of $k$: $k = 3$ or $k = -2$ <marks>A1</marks>\n- Calculate the common difference for each value of $k$ using $d = (k+2) - (k-1) = 3$ <marks>M1</marks>\n- State the common difference for each corresponding $k$ value: When $k=3$, the terms are $2, 5, 8$ ($d=3$); when $k=-2$, the terms are $-3, 0, 3$ ($d=3$) <marks>A1</marks>\n\n4 marks total\n\n<note>Alternatively, award M1 for substituting $k$ into either common difference expression, e.g., $d = k^2 - k - 3$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467049,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "87bfee75-ba9c-4bb9-911b-976f8c4da3f3",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084568,
+        "content": "Prove that if $x, y, z$ are positive real numbers, where $x, y, z \\neq 1$, such that $x^a y^b z^c = 1$, then\n$$ \\frac{a}{\\log_x k} + \\frac{b}{\\log_y k} + \\frac{c}{\\log_z k} = 0 $$\nfor any positive real number $k \\ne 1$.",
+        "markscheme": "- Take the logarithm with base $k$ (or any other valid base) on both sides of the given equation $x^a y^b z^c = 1$:\n  $\\log_k (x^a y^b z^c) = \\log_k 1$ <marks>M1</marks>\n\n- Apply the product rule of logarithms ($\\log_B (MN) = \\log_B M + \\log_B N$) to expand the left side:\n  $\\log_k (x^a) + \\log_k (y^b) + \\log_k (z^c) = \\log_k 1$ <marks>M1</marks>\n\n- Apply the power rule of logarithms ($\\log_B M^p = p \\log_B M$) to each term on the left side:\n  $a \\log_k x + b \\log_k y + c \\log_k z = \\log_k 1$ <marks>M1</marks>\n\n- Evaluate $\\log_k 1 = 0$ and apply the change of base property in its reciprocal form ($\\log_B A = \\frac{1}{\\log_A B}$) to each logarithmic term on the left side:\n  $a \\left(\\frac{1}{\\log_x k}\\right) + b \\left(\\frac{1}{\\log_y k}\\right) + c \\left(\\frac{1}{\\log_z k}\\right) = 0$ <marks>M1</marks>\n\n- Simplify the expression to match the required identity:\n  $\\frac{a}{\\log_x k} + \\frac{b}{\\log_y k} + \\frac{c}{\\log_z k} = 0$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467320,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "921a2a64-9fbd-4abb-bce7-ac555bedfdb2",
+    "specification": "Prove that for any positive real numbers $a$ and $b$,",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084539,
+        "content": "$$\\frac{1}{a} - \\frac{1}{a+b} \\equiv \\frac{b}{a(a+b)}$$",
+        "markscheme": "- Find a common denominator for the terms on the left-hand side:\n  Common denominator is $a(a+b)$.\n  $\\frac{1}{a} - \\frac{1}{a+b} = \\frac{a+b}{a(a+b)} - \\frac{a}{a(a+b)}$ <marks>M1</marks>\n\n- Combine the numerators over the common denominator:\n  $= \\frac{(a+b) - a}{a(a+b)}$\n  $= \\frac{a+b-a}{a(a+b)}$ <marks>M1</marks>\n\n- Simplify the numerator to conclude the proof:\n  $= \\frac{b}{a(a+b)}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Since the left-hand side simplifies to the right-hand side, the identity is proven.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467291,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9c93bcc0-9de4-4ade-afc2-65d7b6b884ec",
+    "specification": "In the context of computer science, we often analyze algorithms that involve integers. One interesting property of integers is how their squares can be categorized based on their divisibility by 4.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084560,
+        "content": "Prove that the square of any integer can be expressed in the form $4t$ or $4t + 1$, where $t$ is an integer.",
+        "markscheme": "- **Consider** possible forms of an integer (e.g., even and odd). Let $n$ be an integer. The possible forms are $n=2k$ and $n=2k+1$. <marks>M1</marks>\n\n- **Square** each form and simplify to show the structure: <marks>A1</marks>\n  $$\n  \\begin{aligned}\n  (2k)^2 &= 4k^2 \\implies 4t \\\\\n  (2k+1)^2 &= 4k^2 + 4k + 1 = 4(k^2+k) + 1 \\implies 4t+1\n  \\end{aligned}\n  $$\n\n- **Conclude** that the square of any integer can be expressed in the form $4t$ or $4t+1$. <marks>R1</marks>\n\n3 marks total\n\n<note>Award full marks for a correct proof using modulo 4 cases.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467312,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c5035400-0d54-4d7b-9d8c-c5f82f95e53b",
+    "specification": "Given that $a, b, x$ are real numbers.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999912,
+        "content": "Prove that $a(x+3) + b(x-5) \\equiv (a+b)x + 3a - 5b$.",
+        "markscheme": "<marks> M1 </marks>: Correctly expands both terms on the left-hand side.\n        \n$a(x+3) = ax + 3a$\n        \n$b(x-5) = bx - 5b$\n\n<marks> M1 </marks>: Correctly combines the expanded terms.\n        \n$ax + 3a + bx - 5b$\n\n<marks> A1 </marks>: Rearranges and factors to match the right-hand side, concluding the proof.\n        \n$(ax + bx) + (3a - 5b)$\n        \n$x(a+b) + 3a - 5b$ (or $(a+b)x + 3a - 5b$)\n\nSince the left-hand side simplifies to the right-hand side, the identity is proven.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326349,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e85e6488-6fa6-4364-b683-3d3594319e81",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 2,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999909,
+        "content": "Prove that for any real number $x$, $(x + 2)^2 - (x - 2)^2$ is always a multiple of $8$.",
+        "markscheme": "<marks> M1 </marks>: Correctly expands both squared terms.\n        \n$(x + 2)^2 = x^2 + 4x + 4$\n        \n$(x - 2)^2 = x^2 - 4x + 4$\n\n<marks> M1 </marks>: Correctly subtracts the expanded terms.\n        \n$(x^2 + 4x + 4) - (x^2 - 4x + 4)$\n        \n$= x^2 + 4x + 4 - x^2 + 4x - 4$\n        \n$= 8x$\n\n<marks> A1 </marks>: Factors out 8 (if applicable) and makes a clear concluding statement.\n        \nThe result is $8x$.\n        \nSince $x$ is an integer (implied by \"real number\" in this context when looking for a multiple, or can be specified as integer for clarity, but standard proofs of this type would accept $x$ as integer), and $8x$ is a product of $8$ and an integer $x$, $8x$ is always a multiple of $8$.\n        \nTherefore, $(x + 2)^2 - (x - 2)^2$ is always a multiple of $8$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326346,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e43b3d7e-affe-4842-99f8-7226a8b1ae80",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084390,
+        "content": "Prove that $\\log_{b^2} a + \\log_b a = \\frac{3}{2} \\log_b a$, where $a, b > 0$ and $b \\neq 1$.",
+        "markscheme": "- Apply the logarithm property $\\log_{B^n} A = \\frac{1}{n} \\log_B A$ (or change of base) to the first term: $\\log_{b^2} a = \\frac{1}{2} \\log_b a$ <marks>M1</marks>\n\n- Substitute this back into the left-hand side and factorize: $\\text{LHS} = \\frac{1}{2} \\log_b a + \\log_b a = \\left(\\frac{1}{2} + 1\\right) \\log_b a$ <marks>M1</marks>\n\n- Simplify the coefficients to obtain the right-hand side: $= \\frac{3}{2} \\log_b a$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467172,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ebd69d56-cbea-4532-9884-2ad5bb04213c",
+    "specification": "Consider the functions $f(x) = 2x + 1$ and $g(x) = \\frac{x-1}{2}$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084243,
+        "content": "Prove that $f(g(x)) = x$ for all real numbers $x$.",
+        "markscheme": "- Substitute $g(x)$ into $f(x)$ to form the composite function: $f(g(x)) = f\\left(\\frac{x-1}{2}\\right)$ <marks>M1</marks>\n- Expand and simplify the expression: $2\\left(\\frac{x-1}{2}\\right) + 1 = (x-1) + 1$ <marks>M1</marks>\n- Obtain the final result to conclude the proof: $f(g(x)) = x$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467051,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "08020b7d-a7c0-4071-9e5d-d440ae632541",
+    "specification": "In a study of population growth, researchers are examining the product of two consecutive years, represented by $a$ and $a + 1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083910,
+        "content": "Show that the product of these two consecutive years, $a$ and $a + 1$, is always even.",
+        "markscheme": "- State the expression for the product: $a(a + 1)$ <marks>A1</marks>\n\n- Consider the parity of $a$ (Case 1): If $a$ is even ($a=2k$), then the product is a multiple of 2, so it is even <marks>R1</marks>\n\n- Case 2: If $a$ is odd ($a=2k+1$), then $a + 1$ is even, so the product contains an even factor <marks>R1</marks>\n\n- Conclude the result: Since one of the factors ($a$ or $a+1$) is always even, the product is always even <marks>R1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466754,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "081d827e-5f1c-44c8-911c-309752cae829",
+    "specification": "Consider the expressions involving exponents and logarithms.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1072741,
+        "content": "Prove, by working from the LHS to the RHS, that for any $x>0$ and positive integer $n$,\n$$ (x^m)^n = x^{mn}. $$",
+        "markscheme": "- Begin with LHS: $(x^m)^n$. <marks>M1</marks>\n- Expand as repeated multiplication: $x^m \\times x^m \\times \\dots \\times x^m$ ($n$ times). <marks>M1</marks>\n- Apply exponent law: $x^{m+m+\\dots+m}=x^{mn}$. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072742,
+        "content": "By taking logarithms, show that for any $a>0, a\\neq1$, $x>0$, and integers $m,n$,\n$$ \\log_a(x^{mn}) = n\\log_a(x^m). $$",
+        "markscheme": "- State property: $\\log_a(x^k)=k\\log_a x$. <marks>M1</marks>\n- Apply to $x^{mn}$: $\\log_a(x^{mn})=mn\\log_a x$. <marks>M1</marks>\n- Compare with RHS: $n\\log_a(x^m)=n(m\\log_a x)=mn\\log_a x$. Equality shown. <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072743,
+        "content": "Use parts 1 and 2 to justify why the identity\n$$ \\log_a((x^m)^n)=\\log_a(x^{mn}) $$\nholds for all integers $m,n$, and explain briefly why this identity supports consistency between the laws of exponents and the laws of logarithms.",
+        "markscheme": "- From part 1, $(x^m)^n=x^{mn}$. <marks>M1</marks>\n- Apply log to both sides: $\\log_a((x^m)^n)=\\log_a(x^{mn})$. <marks>M1</marks>\n- From part 2, both sides simplify to $mn\\log_a x$. <marks>M1</marks>\n- Conclude: exponent laws and logarithm laws are consistent, as logs are inverses of exponents. <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "exponent_law_transformation",
+              "label": "Applying Logs to Exponent Law",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Start with exponent law",
+                  "content": "To justify the identity, we start with the fundamental law of exponents established in Part 1. This law states that when you raise a power to another power, you multiply the exponents:\n\n$$(x^m)^n = x^{mn}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "From part 1, $(x^m)^n=x^{mn}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply logarithm to both sides",
+                  "content": "Since the two expressions are equal, their logarithms with the same base $a$ must also be equal. Applying the logarithm function to both sides gives us the required identity immediately:\n\n$$\\log_a((x^m)^n) = \\log_a(x^{mn})$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Apply log to both sides: $\\log_a((x^m)^n)=\\log_a(x^{mn})$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Check consistency using Part 2",
+                  "content": "To explain the consistency, we use the power law for logarithms from Part 2 ($ \\log_a(u^k) = k\\log_a u $). We can simplify both sides of our identity to show they represent the same value:\n\nLeft Hand Side:\n$$\\log_a((x^m)^n) = n\\log_a(x^m) = n(m\\log_a x) = mn\\log_a x$$\n\nRight Hand Side:\n$$\\log_a(x^{mn}) = mn\\log_a x$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "From part 2, both sides simplify to $mn\\log_a x$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Conclude regarding consistency",
+                  "content": "Both sides simplify to $mn\\log_a x$. This demonstrates that the laws of exponents and logarithms are consistent with each other. Specifically, the operation of multiplying exponents in the \"power of a power\" rule corresponds exactly to the multiplication of coefficients in the logarithm laws. This consistency holds because logarithmic functions are the inverse of exponential functions.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "exponent laws and logarithm laws are consistent, as logs are inverses of exponents",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "algebraic_expansion",
+              "label": "Simplifying Both Sides",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Strategy: Simplifying both sides",
+                  "content": "To prove the identity $\\log_a((x^m)^n)=\\log_a(x^{mn})$, we will simplify the left-hand side (LHS) and the right-hand side (RHS) separately using the power rule for logarithms from Part 2.\n\nThe power rule states:\n$$\\log_a(x^k) = k \\log_a x$$",
+                  "highlights": [
+                    {
+                      "text": "logarithm power rule from Part 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Simplify the Left-Hand Side (LHS)",
+                  "content": "We start with the LHS expression: $\\log_a((x^m)^n)$.\n\nFirst, apply the power rule to the outer exponent $n$. The entire term inside the log is $(x^m)^n$, so we bring $n$ to the front:\n$$\\log_a((x^m)^n) = n \\log_a(x^m)$$\n\nNext, apply the power rule again to the inner exponent $m$. We bring $m$ to the front of the log term:\n$$n \\log_a(x^m) = n(m \\log_a x)$$\n$$= mn \\log_a x$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify the Right-Hand Side (RHS)",
+                  "content": "Now we simplify the RHS expression: $\\log_a(x^{mn})$.\n\nHere, the exponent is the product $mn$. We apply the power rule once to bring the entire exponent $mn$ to the front:\n$$\\log_a(x^{mn}) = (mn) \\log_a x$$\n$$= mn \\log_a x$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Compare results to prove identity",
+                  "content": "Comparing our results from Step 1 and Step 2:\n- LHS simplified to $mn \\log_a x$\n- RHS simplified to $mn \\log_a x$\n\nSince both sides simplify to the exact same expression, the identity is proven:\n$$\\log_a((x^m)^n)=\\log_a(x^{mn})$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Explain consistency of laws",
+                  "content": "The question asks why this supports consistency between laws of exponents and logarithms.\n\nFrom Part 1, we know the exponent law is $(x^m)^n = x^{mn}$. Our work shows that applying a logarithm to both sides of this exponent law yields a valid equality ($mn \\log_a x = mn \\log_a x$).\n\nThis confirms that **logarithms and exponents are consistent** because logarithms are the **inverse operation** of exponents. The log laws perfectly map the structure of the exponent laws.",
+                  "highlights": [
+                    {
+                      "text": "explain briefly why this identity supports consistency",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Numerical Verification",
+                  "content": "We can verify this identity with a calculator. Let's test with $a=10$, $x=2$, $m=3$, and $n=4$.\n\n**LHS:** $\\log_{10}((2^3)^4) = \\log_{10}(8^4) = \\log_{10}(4096) \\approx 3.612$\n**RHS:** $\\log_{10}(2^{3 \\times 4}) = \\log_{10}(2^{12}) = \\log_{10}(4096) \\approx 3.612$\n\nBoth sides yield the exact same value.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log10((2^3)^4)",
+                        "instructions": "Calculate log((2^3)^4)"
+                      },
+                      "ti84": {
+                        "expression": "log((2^3)^4)",
+                        "instructions": "Calculate log((2^3)^4)"
+                      },
+                      "desmos": {
+                        "expression": "\\log((2^3)^4)",
+                        "instructions": "Type log((2^3)^4)"
+                      },
+                      "description": "Verify LHS with a=10, x=2, m=3, n=4"
+                    },
+                    {
+                      "gdc": {
+                        "expression": "log10(2^12)",
+                        "instructions": "Calculate log(2^(12))"
+                      },
+                      "ti84": {
+                        "expression": "log(2^(3*4))",
+                        "instructions": "Calculate log(2^(3*4))"
+                      },
+                      "desmos": {
+                        "expression": "\\log(2^{3 \\cdot 4})",
+                        "instructions": "Type log(2^{3*4})"
+                      },
+                      "description": "Verify RHS with a=10, x=2, m=3, n=4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:47:24.002Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458611,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "10b58402-0a67-40b3-bcea-beb27132569a",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1097864,
+        "content": "For $x>0$ and integers $m,n$, show that\n$$\\frac{x^m}{x^n}=x^{m-n}.$$",
+        "markscheme": "- State the LHS expression: $\\frac{x^m}{x^n}$ <marks>M1</marks>\n- Expand numerator and denominator: $\\frac{\\underbrace{x\\cdots x}_{m}}{\\underbrace{x\\cdots x}_{n}}$ and cancel $n$ common factors (or multiply numerator and denominator by $x^{-n}$) <marks>M1</marks>\n- Conclude the result: Remaining $m-n$ factors of $x$ yield $x^{m-n}$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1097865,
+        "content": "Using the power law of logarithms (base $a>0$, $a\\neq1$), show that\n$$\\log_a(x^{m-n})=\\log_a(x^m)-\\log_a(x^n).$$",
+        "markscheme": "- State the power law of logarithms: $\\log_a(x^k)=k\\log_a x$ <marks>M1</marks>\n- Apply the power law to the LHS: $\\log_a(x^{m-n})=(m-n)\\log_a x$ <marks>M1</marks>\n- Apply the power law to the RHS and verify equality: $\\log_a(x^m)-\\log_a(x^n)=m\\log_a x-n\\log_a x=(m-n)\\log_a x$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1097866,
+        "content": "Using parts 1 and 2, justify the identity $$\\log_a\\left(\\frac{x^m}{x^n}\\right)=\\log_a\\left(x^{m-n}\\right),$$\nand explain the consistency between quotient and logarithm laws.",
+        "markscheme": "- State the result from part 1: $\\frac{x^m}{x^n}=x^{m-n}$ <marks>M1</marks>\n- Apply logarithms to both sides: $\\log_a\\left(\\frac{x^m}{x^n}\\right)=\\log_a(x^{m-n})$ <marks>M1</marks>\n- Substitute the result from part 2 to show both sides equal $(m-n)\\log_a x$ <marks>M1</marks>\n- Conclude that the quotient rule for exponents matches the log subtraction rule, verifying consistency <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1479041,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2bba8d72-3f81-4490-8b3e-e24810746e5c",
+    "specification": "Consider any three consecutive numbers, $m-1$, $m$ and $m+1$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066296,
+        "content": "Prove that the sum of these three numbers is always divisible by 3.",
+        "markscheme": "- Attempt to sum the three numbers: $(m-1)+m+(m+1)$\n- Simplify the expression: $= 3m$ <marks>A1</marks>\n- Reason that the result is a multiple of 3: $3m$ is clearly divisible by 3 for any integer $m$ <marks>R1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066297,
+        "content": "Prove that the sum of the squares of these three numbers is never divisible by 3.",
+        "markscheme": "- Attempt to expand the squares: $(m-1)^2+m^2+(m+1)^2$ ($= m^2-2m+1+m^2+m^2+2m+1$) <marks>M1</marks>\n- Simplify the expression: $= 3m^2+2$\n- Recognize that 2 is not divisible by 3, or show the term $\\frac{2}{3}$ after dividing the expression by 3 <marks>M1</marks>\n- Reason that $3m^2$ is divisible by 3, so the sum is not divisible by 3 <marks>R1</marks>\n- State the final conclusion: Hence the sum of the squares is never divisible by 3 <marks>A1</marks>\n\n4 marks total\n\n<note>Do not accept $m^2-1$ or $m^2+1$ for the expansion.</note>\n<note>Accept equivalent reasoning, e.g. \"The first term is divisible by 3, the second is not\".</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456124,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2c1869fd-ca96-42f0-9d57-b40771096085",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084515,
+        "content": "For base $a>0$ and any positive integers $m, n$, use the definition of exponentiation to show that\n$$a^{m+n} = a^m a^n.$$",
+        "markscheme": "- **Consider** LHS: $a^{m+n}$ <marks>M1</marks>\n- **Apply** definition of exponentiation: $a^{m+n} = \\underbrace{a \\times \\cdots \\times a}_{m+n \\text{ factors}} = \\left(\\underbrace{a \\times \\cdots \\times a}_{m}\\right)\\left(\\underbrace{a \\times \\cdots \\times a}_{n}\\right) = a^m a^n$ <marks>M1</marks>\n- **Conclude** LHS $=$ RHS <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084516,
+        "content": "Taking logs (base $c>0$, $c\\neq1$), show that\n$$\\log_c(a^{m+n}) = \\log_c(a^m) + \\log_c(a^n).$$",
+        "markscheme": "- **Apply** logarithm laws: $\\log_c(xy) = \\log_c x + \\log_c y$ and $\\log_c(a^k) = k\\log_c a$ <marks>M1</marks>\n- **Expand** both sides to show equality: LHS $= \\log_c(a^{m+n}) = (m+n)\\log_c a$ and RHS $= \\log_c(a^m) + \\log_c(a^n) = (m+n)\\log_c a$ <marks>M1</marks>\n- **Conclude** identity is valid <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084517,
+        "content": "Hence justify\n$$\\log_c(a^{m+n}) = \\log_c(a^m a^n),$$\nand comment on the consistency between exponent addition and log of a product.",
+        "markscheme": "- **State** result from part 1: $a^{m+n} = a^m a^n$ <marks>M1</marks>\n- **Apply** $\\log_c$ to both sides: $\\log_c(a^{m+n}) = \\log_c(a^m a^n)$ <marks>M1</marks>\n- **Use** result from part 2 to show equivalence: both sides equal $(m+n)\\log_c a$ <marks>M1</marks>\n- **Conclude** that exponent and logarithm laws are consistent <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467271,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2d2efcb7-36ff-4bb4-949e-dda8fab66ac7",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1072628,
+        "content": "For $x>0$ and integers $m,n$, prove—via LHS–RHS—that\n$$\\big(x^m\\big)^{-n}=x^{-mn}.$$",
+        "markscheme": "- Begin with LHS: $(x^m)^{-n}$. <marks>M1</marks>\n- Use negative exponent as reciprocal: $(x^m)^{-n}=\\dfrac{1}{(x^m)^n}$. Then by the power-of-a-power law, $(x^m)^n=x^{mn}$. <marks>M1</marks>\n- Hence $(x^m)^{-n}=\\dfrac{1}{x^{mn}}=x^{-mn}$; LHS $=$ RHS. <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072629,
+        "content": "Taking logs (base $a>0$, $a\\neq1$), show\n$$\\log_a\\!\\big(x^{-mn}\\big)=-n\\,\\log_a(x^m).$$",
+        "markscheme": "- Use $\\log_a(x^k)=k\\log_a x$. <marks>M1</marks>\n- LHS: $\\log_a(x^{-mn})=-mn\\,\\log_a x$, RHS: $-n\\,\\log_a(x^m)=-n(m\\log_a x)=-mn\\,\\log_a x$. <marks>M1</marks>\n- Since both simplify to $-mn\\,\\log_a x$, equality holds. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072630,
+        "content": "Deduce that\n$$\\log_a\\!\\big((x^m)^{-n}\\big)=\\log_a\\!\\big(x^{-mn}\\big),$$\nand explain why this exhibits compatibility of negative powers with logarithms.",
+        "markscheme": "- From part 1, $(x^m)^{-n}=x^{-mn}$. <marks>M1</marks>\n- Apply $\\log_a$ to both sides. <marks>M1</marks>\n- Using part 2, both sides equal $-mn\\,\\log_a x$. <marks>M1</marks>\n- Conclude negative exponents correspond to multiplying logs by negative factors; laws are consistent. <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "argument_equality",
+              "label": "Argument Equality Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the arguments",
+                  "content": "To deduce the relationship using the **Argument Equality Approach**, we first look at the arguments inside the logarithms on both sides: $(x^m)^{-n}$ and $x^{-mn}$.\n\nUsing the laws of exponents (specifically the power of a power rule), we know that we multiply the exponents when a power is raised to another power:\n\n$$(x^m)^{-n} = x^{m \\times (-n)} = x^{-mn}$$",
+                  "highlights": []
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply logarithms to both sides",
+                  "content": "Since the arguments are identical ($$ (x^m)^{-n} = x^{-mn} $$), their logarithms with respect to base $a$ must also be equal.\n\nTherefore:\n$$\\log_a\\!\\big((x^m)^{-n}\\big) = \\log_a\\!\\big(x^{-mn}\\big)$$",
+                  "highlights": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Use the power law for logs",
+                  "content": "To explain the compatibility, we expand the result using the power law of logarithms, $\\log_a(x^k) = k\\log_a x$ (which was established in Part 2).\n\nApplying this rule to the right-hand side:\n$$\\log_a\\!\\big(x^{-mn}\\big) = -mn \\log_a x$$\n\nThis shows that the exponent $-mn$ can be brought to the front as a multiplier.",
+                  "highlights": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Explain compatibility",
+                  "content": "This result exhibits the compatibility of negative powers with logarithms because it demonstrates that a **negative exponent** inside the logarithm corresponds exactly to multiplying the logarithm by a **negative factor**.\n\nThe operation of raising to a negative power $-n$ results in multiplying the log value by $-n$, consistent with the laws of logarithms for positive integers.",
+                  "highlights": []
+                }
+              ]
+            },
+            {
+              "id": "log_expansion",
+              "label": "Logarithmic Expansion Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Expand the LHS",
+                  "content": "To deduce the relationship, we will expand both sides of the equation using the logarithmic power rule: $$\\log_a(u^k) = k \\log_a u$$\n\nFirst, consider the left-hand side (LHS), $\\log_a\\big((x^m)^{-n}\\big)$. Applying the power rule for the outer exponent $-n$:\n$$\\log_a\\big((x^m)^{-n}\\big) = -n \\log_a(x^m)$$\n\nNow, apply the power rule again for the inner exponent $m$:\n$$-n (m \\log_a x) = -mn \\log_a x$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Expand the RHS",
+                  "content": "Next, we expand the right-hand side (RHS), $\\log_a\\big(x^{-mn}\\big)$.\n\nTreating $-mn$ as the single exponent, we apply the power rule directly:\n$$\\log_a\\big(x^{-mn}\\big) = -mn \\log_a x$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Deduce the equality",
+                  "content": "Comparing the results from the previous steps, we see that both the LHS and RHS expand to the exact same expression:\n$$-mn \\log_a x$$\n\nSince both sides are equal to the same value, we have successfully deduced that:\n$$\\log_a\\big((x^m)^{-n}\\big)=\\log_a\\big(x^{-mn}\\big)$$",
+                  "highlights": [
+                    {
+                      "text": "Deduce that",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Explain compatibility",
+                  "content": "The question asks to explain the compatibility of negative powers with logarithms. \n\nOur derivation shows that raising a term to a negative power ($-n$) corresponds to multiplying its logarithm by that negative factor. This demonstrates that the laws of logarithms are consistent for both positive and negative exponents.",
+                  "highlights": [
+                    {
+                      "text": "explain why this exhibits compatibility of negative powers with logarithms",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:46:01.518Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458562,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "388868e5-b85c-4f98-8db9-bb310f7d1eb1",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049485,
+        "content": "For $x>0$ and positive integer $m$, prove—using LHS–RHS—that\n$$\\big(\\sqrt[m]{x}\\,\\big)^{m}=x.$$",
+        "markscheme": "- Begin with LHS: $(\\sqrt[m]{x})^{m}$. <marks>M1</marks>  \n- By definition of $m$th root, $\\sqrt[m]{x}$ is the unique positive $y$ with $y^{m}=x$. <marks>M1</marks>  \n- Hence $(\\sqrt[m]{x})^{m}=x$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049486,
+        "content": "Taking logarithms (base $a>0$, $a\\neq1$), show that for $x>0$,\n$$\\log_a\\!\\big((\\sqrt[m]{x})^{m}\\big)=\\log_a(x).$$",
+        "markscheme": "- Use part (a) or $\\log_a(t^m)=m\\log_a t$. <marks>M1</marks>  \n- LHS $=m\\log_a(\\sqrt[m]{x})=m\\cdot \\dfrac{1}{m}\\log_a(x)=\\log_a x$. <marks>M1</marks>  \n- Therefore equality holds. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049487,
+        "content": "Combine part 1 and part 2 to justify\n$$\\log_a\\!\\big((\\sqrt[m]{x})^{m}\\big)=\\log_a(x),$$\nand explain how this reflects the compatibility of rational exponents/roots with logarithms.",
+        "markscheme": "- From part 1, $(\\sqrt[m]{x})^{m}=x$. <marks>M1</marks>  \n- Apply $\\log_a$ to both sides. <marks>M1</marks>  \n- From part 2, both sides equal $\\log_a x$. <marks>M1</marks>  \n- Conclude rational exponent interpretation via roots is consistent with log power rule. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431584,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "813bbe7d-dbf4-41ed-9f0c-1039d2944694",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049501,
+        "content": "For $x>0$, prove—using LHS–RHS—that\n$$x^0=1.$$",
+        "markscheme": "- Consider $x^m/x^m$ for integer $m\\neq0$: $\\dfrac{x^m}{x^m}=1$. <marks>M1</marks>  \n- Using the quotient rule $x^m/x^m=x^{m-m}=x^0$. <marks>M1</marks>  \n- Hence $x^0=1$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049502,
+        "content": "By taking logarithms (base $a>0$, $a\\neq1$), show that\n$$\\log_a(1)=0.$$",
+        "markscheme": "- Note $a^0=1$ for any base $a>0$. <marks>M1</marks>  \n- Since $\\log_a$ is the inverse of $a^{(\\cdot)}$, $\\log_a(1)=0$. <marks>M1</marks>  \n- Therefore the result holds for all permitted $a$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049503,
+        "content": "Use parts (a) and (b) to justify\n$$\\log_a(x^0)=\\log_a(1),$$\nand explain how this demonstrates consistency between zero exponents and logarithms.",
+        "markscheme": "- From part 1, $x^0=1$. <marks>M1</marks>  \n- Apply $\\log_a$ to both sides. <marks>M1</marks>  \n- From part 2, both sides equal $0$. <marks>M1</marks>  \n- Conclude the zero-exponent law and $\\log_a(1)=0$ are compatible via inverse functions. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431589,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a26e134f-ae75-4ee2-9ace-ab7f3cad9b28",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049488,
+        "content": "For any real numbers $a>0$, $b>0$ and any integer $n$, prove—using an LHS–RHS argument—that\n$$(ab)^n=a^n b^n.$$",
+        "markscheme": "- Begin with LHS: $(ab)^n$. <marks>M1</marks>  \n- Interpret as repeated multiplication: $(ab)(ab)\\cdots(ab)$ ($n$ factors) and regroup as $a^n b^n$ by commutativity/associativity. <marks>M1</marks>  \n- Hence LHS $=$ RHS: $(ab)^n=a^n b^n$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049489,
+        "content": "By taking logarithms (base $c>0$, $c\\neq1$), show that for $a,b>0$ and integer $n$,\n$$\\log_c\\!\\big((ab)^n\\big)=\\log_c(a^n)+\\log_c(b^n).$$",
+        "markscheme": "- Use $\\log_c(xy)=\\log_c x+\\log_c y$ for $x,y>0$. <marks>M1</marks>  \n- Apply to $(ab)^n$: $\\log_c\\!\\big((ab)^n\\big)=\\log_c(a^n b^n)=\\log_c(a^n)+\\log_c(b^n)$. <marks>M1</marks>  \n- Note each term simplifies via $\\log_c(t^n)=n\\log_c t$ if desired; equality holds. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049490,
+        "content": "Using parts (a) and (b), justify why the identity\n$$\\log_c\\!\\big((ab)^n\\big)=\\log_c\\!\\big(a^n b^n\\big)$$\nholds for all integers $n$, and explain how this reflects consistency between exponent and logarithm laws.",
+        "markscheme": "- From part 1, $(ab)^n=a^n b^n$. <marks>M1</marks>  \n- Take $\\log_c$ of both sides to obtain $\\log_c\\!\\big((ab)^n\\big)=\\log_c\\!\\big(a^n b^n\\big)$. <marks>M1</marks>  \n- From part 2 (or $\\log$ product rule), both sides equal $\\log_c(a^n)+\\log_c(b^n)$. <marks>M1</marks>  \n- Conclude: since logs convert products to sums and are inverses of exponentials, the product and power laws agree, showing internal consistency. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431585,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "43c86d8e-087c-4ac8-b26b-824dd31ca367",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073158,
+        "content": "For $a>0$, $b>0$ and positive integer $m$, working from the LHS to the RHS, prove that\n$$\\left(\\frac{a}{b}\\right)^{\\!m}=\\frac{a^m}{b^m}.$$",
+        "markscheme": "- Begin with LHS: $\\left(\\dfrac{a}{b}\\right)^{\\!m}$ <marks>M1</marks>\n- Interpret as repeated product: $\\dfrac{a}{b}\\cdot\\dfrac{a}{b}\\cdots\\dfrac{a}{b}=\\dfrac{a^m}{b^m}$ <marks>M1</marks>\n- Conclude LHS $=$ RHS <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "repeated_multiplication",
+              "label": "Repeated Multiplication",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Start with the Left Hand Side",
+                  "content": "To prove the identity, we must start with the expression on the Left Hand Side (LHS) and manipulate it until it matches the Right Hand Side (RHS). \n\n$$ \text{LHS} = \bigg(\frac{a}{b}\bigg)^m $$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "working from the LHS to the RHS",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Expand as repeated multiplication",
+                  "content": "Since $m$ is a **positive integer**, the definition of raising a term to the power of $m$ is to multiply that term by itself $m$ times.\n\n$$ \bigg(\frac{a}{b}\bigg)^m = \frac{a}{b} \times \frac{a}{b} \times \frac{a}{b} \times \text{...} \times \frac{a}{b} \text{ ($m$ times)} $$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "positive integer $m$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Group numerators and denominators",
+                  "content": "When multiplying fractions, we multiply all the numerators together and all the denominators together. \n\n$$ \frac{a}{b} \times \frac{a}{b} \times \text{...} \times \frac{a}{b} = \frac{a \times a \times \text{...} \times a \text{ ($m$ times)}}{b \times b \times \text{...} \times b \text{ ($m$ times)}} $$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(2/3)^4",
+                        "instructions": "Calculate (2/3)^4 and (2^4)/(3^4)"
+                      },
+                      "ti84": {
+                        "expression": "(2/3)^4",
+                        "instructions": "Enter (2/3)^4 and compare with (2^4)/(3^4)"
+                      },
+                      "desmos": {
+                        "expression": "(2/3)^4",
+                        "instructions": "Type (2/3)^4 and (2^4)/(3^4) to verify they are equal"
+                      },
+                      "description": "Verify the property with specific values (e.g., a=2, b=3, m=4)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Rewrite using exponents",
+                  "content": "Using the definition of indices in reverse, a product of $m$ identical terms can be written as that term raised to the power of $m$.\n\n$$ \frac{a \times a \times \text{...} \times a}{b \times b \times \text{...} \times b} = \frac{a^m}{b^m} $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Conclude the proof",
+                  "content": "We have shown that the Left Hand Side is equal to the Right Hand Side.\n\n$$ \text{LHS} = \frac{a^m}{b^m} = \text{RHS} $$\n\nTherefore, proved.",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "induction",
+              "label": "Proof by Induction",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the proposition",
+                  "content": "Let $P(m)$ be the proposition that we wish to prove for all positive integers $m$:\n\n$$P(m): \\left(\\frac{a}{b}\\right)^{\\!m}=\\frac{a^m}{b^m}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Base Case (m = 1)",
+                  "content": "First, we verify that the statement is true for the first positive integer, $m=1$.\n\n$$\\begin{aligned} \\text{LHS} &= \\left(\\frac{a}{b}\\right)^1 = \\frac{a}{b} \\\\ \\text{RHS} &= \\frac{a^1}{b^1} = \\frac{a}{b} \\end{aligned}$$\n\nSince $\\text{LHS} = \\text{RHS}$, the proposition $P(1)$ is true.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(2/3)^3",
+                        "instructions": "Calculate (2/3)^3 and 2^3/3^3 to verify they are equal."
+                      },
+                      "ti84": {
+                        "expression": "(2/3)^3",
+                        "instructions": "Calculate (2/3)^3 and 2^3/3^3 to verify they are equal."
+                      },
+                      "desmos": {
+                        "expression": "(2/3)^3",
+                        "instructions": "Type (2/3)^3 and 2^3/3^3 to verify they are equal."
+                      },
+                      "description": "Verify the property with a numerical example (e.g., a=2, b=3, m=3)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Inductive Hypothesis",
+                  "content": "We assume that the proposition is true for some positive integer $k$. This becomes our assumption for the next step.\n\nAssume $P(k)$ is true:\n$$\\left(\\frac{a}{b}\\right)^{\\!k}=\\frac{a^k}{b^k}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Inductive Step (m = k + 1)",
+                  "content": "Now we must prove that if $P(k)$ is true, then $P(k+1)$ is also true. We start with the LHS for $m=k+1$ and use algebraic manipulation to reach the RHS.\n\n$$\\text{LHS} = \\left(\\frac{a}{b}\\right)^{k+1}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Apply exponent laws and hypothesis",
+                  "content": "Rewrite the expression by separating one factor of $\\frac{a}{b}$:\n\n$$ \\left(\\frac{a}{b}\\right)^{k+1} = \\left(\\frac{a}{b}\\right)^k \\cdot \\left(\\frac{a}{b}\\right)^1 $$\n\nNow, substitute our **Inductive Hypothesis** ($P(k)$) into the first term:\n\n$$ = \\frac{a^k}{b^k} \\cdot \\frac{a}{b} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Simplify to reach RHS",
+                  "content": "Multiply the numerators and denominators:\n\n$$ = \\frac{a^k \\cdot a}{b^k \\cdot b} $$\n\nUsing the law of indices $x^k \\cdot x = x^{k+1}$, we combine the terms:\n\n$$ = \\frac{a^{k+1}}{b^{k+1}} $$\n\nThis equals the RHS for $P(k+1)$. Therefore, $P(k)$ implies $P(k+1)$."
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Conclusion",
+                  "content": "Since $P(1)$ is true, and $P(k) \\Rightarrow P(k+1)$, the statement is true for all positive integers $m$ by the principle of mathematical induction.",
+                  "highlights": [
+                    {
+                      "text": "Conclude LHS $=$ RHS",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:44:48.241Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073159,
+        "content": "Taking logs (base $c>0$, $c\\neq1$), show that\n$$\\log_c\\!\\left(\\left(\\frac{a}{b}\\right)^{\\!m}\\right)=m\\big(\\log_c a-\\log_c b\\big).$$",
+        "markscheme": "- Use $\\log_c\\!\\left(\\dfrac{u}{v}\\right)=\\log_c u-\\log_c v$ and $\\log_c(t^m)=m\\log_c t$ <marks>M1</marks>\n- Compute LHS as $m(\\log_c a-\\log_c b)$ <marks>M1</marks>\n- Conclude equality holds for $a,b>0$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073160,
+        "content": "Deduce that\n$$\\log_c\\!\\left(\\left(\\frac{a}{b}\\right)^{\\!m}\\right)=\\log_c\\!\\left(\\frac{a^m}{b^m}\\right),$$\nand explain how this illustrates consistency of exponent rules with logarithm quotient and power rules.",
+        "markscheme": "- State result from part 1: $\\left(\\dfrac{a}{b}\\right)^m=\\dfrac{a^m}{b^m}$ <marks>M1</marks>\n- Apply $\\log_c$ to both sides <marks>M1</marks>\n- Simplify using part 2 to $m(\\log_c a-\\log_c b)$ <marks>M1</marks>\n- Conclude agreement between exponent distribution over quotients and logarithm laws <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "exponent_identity",
+              "label": "Using Exponent Identity",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "State the exponent identity",
+                  "content": "To begin the deduction, we start with the fundamental exponent rule for raising a quotient to a power. This rule states that:\n\n$$\\left(\\frac{a}{b}\\right)^m = \\frac{a^m}{b^m}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "State result from part 1: $\\left(\\dfrac{a}{b}\\right)^m=\\dfrac{a^m}{b^m}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply logarithm to both sides",
+                  "content": "Since the two expressions are equal, their logarithms with respect to any base $c$ must also be equal. Applying $\\log_c$ to both sides gives us the required equation:\n\n$$\\log_c\\!\\left(\\left(\\frac{a}{b}\\right)^{\\!m}\\right)=\\log_c\\!\\left(\\frac{a^m}{b^m}\\right)$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Apply $\\log_c$ to both sides",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply log laws to LHS",
+                  "content": "Now we explain the consistency by simplifying both sides separately. For the left-hand side (LHS), we apply the logarithm **power rule** first, followed by the **quotient rule**:\n\n$$\\begin{aligned} \\text{LHS} &= \\log_c\\!\\left(\\left(\\frac{a}{b}\\right)^{\\!m}\\right) \\\\ &= m\\log_c\\left(\\frac{a}{b}\\right) \\\\ &= m(\\log_c a - \\log_c b) \\\\ &= m\\log_c a - m\\log_c b \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply log laws to RHS",
+                  "content": "For the right-hand side (RHS), we apply the logarithm **quotient rule** first, followed by the **power rule**:\n\n$$\\begin{aligned} \\text{RHS} &= \\log_c\\!\\left(\\frac{a^m}{b^m}\\right) \\\\ &= \\log_c(a^m) - \\log_c(b^m) \\\\ &= m\\log_c a - m\\log_c b \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Conclusion of consistency",
+                  "content": "Comparing the results from Step 2 and Step 3, we see that both sides simplify to the same expression:\n\n$$m\\log_c a - m\\log_c b$$\n\nThis illustrates consistency because it shows that the **exponent rule** for quotients is mathematically equivalent to distributing the multiplication by $m$ across the subtracted logarithms (the log version of division).",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Conclude agreement between exponent distribution over quotients and logarithm laws",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "log_expansion",
+              "label": "Expanding with Log Laws",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the approach",
+                  "content": "To deduce the relationship, we will expand both the left-hand side (LHS) and the right-hand side (RHS) of the equation separately using the laws of logarithms. This will show they simplify to the exact same expression.\n\nThe equation to verify is:\n$$\\log_c\\!\\left(\\left(\\frac{a}{b}\\right)^{\\!m}\\right)=\\log_c\\!\\left(\\frac{a^m}{b^m}\\right)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Expand the Left-Hand Side (LHS)",
+                  "content": "First, we look at the LHS: $\\log_c\\!\\left(\\left(\\frac{a}{b}\\right)^{\\!m}\\right)$.\n\nWe apply the **power rule for logarithms** ($$\\log_x(y^n) = n\\log_x y$$) to move the exponent $m$ to the front:\n\n$$m \\log_c\\!\\left(\\frac{a}{b}\\right)$$\n\nNext, we apply the **quotient rule for logarithms** ($$\\log_x\\left(\\frac{y}{z}\\right) = \\log_x y - \n\\log_x z$$) to the term inside the logarithm:\n\n$$m(\\log_c a - \\log_c b) = m\\log_c a - m\\log_c b$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Using laws of logarithms",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Expand the Right-Hand Side (RHS)",
+                  "content": "Now, we look at the RHS: $\\log_c\\!\\left(\\frac{a^m}{b^m}\\right)$.\n\nFirst, we apply the **quotient rule** to separate the fraction:\n\n$$\\log_c(a^m) - \\log_c(b^m)$$\n\nNext, we apply the **power rule** to each term to move the exponent $m$ to the front:\n\n$$m\\log_c a - m\\log_c b$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Deduce the equality",
+                  "content": "Comparing our results from Step 1 and Step 2, we see that both sides expand to the identical expression:\n\n$$\\begin{aligned} \\text{LHS} &= m\\log_c a - m\\log_c b \\\\ \\text{RHS} &= m\\log_c a - m\\log_c b \\end{aligned}$$\n\nSince LHS = RHS, we have successfully deduced that:\n\n$$\\log_c\\!\\left(\\left(\\frac{a}{b}\\right)^{\\!m}\\right)=\\log_c\\!\\left(\\frac{a^m}{b^m}\\right)$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log((2/3)^4)",
+                        "instructions": "Enter the expressions to check equality:\n1. log((2/3)^4)\n2. log((2^4)/(3^4))"
+                      },
+                      "ti84": {
+                        "expression": "log((2/3)^4)",
+                        "instructions": "Calculate both sides to confirm they are equal:\n1. Press [LOG], enter (2/3)^4\n2. Press [LOG], enter (2^4)/(3^4)"
+                      },
+                      "desmos": {
+                        "expression": "log((2/3)^4)",
+                        "instructions": "Type the expressions in two lines:\n1. log((2/3)^4)\n2. log((2^4)/(3^4))"
+                      },
+                      "description": "Verify the equality numerically with a=2, b=3, m=4"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Explain the consistency",
+                  "content": "The question asks to explain how this illustrates the consistency of exponent rules with logarithm rules. \n\nThe equality shows that the **exponent power rule** for quotients, $\\left(\\frac{a}{b}\\right)^m = \\frac{a^m}{b^m}$, perfectly matches the behavior of logarithms:\n\n*   **Exponent side:** The power $m$ is distributed to both the numerator and denominator.\n*   **Logarithm side:** The multiplier $m$ distributes over the subtraction (which represents division in logs).\n\nEssentially, the operation of raising a quotient to a power corresponds exactly to multiplying the difference of logarithms by a scalar.",
+                  "highlights": [
+                    {
+                      "text": "illustrates consistency of exponent rules with logarithm quotient and power rules",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:48:48.710Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458851,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "48da5b7d-6a4b-40ce-8230-c0bb6eb505d7",
+    "specification": "Consider an arithmetic sequence with $n$ terms.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084151,
+        "content": "Prove that for an arithmetic sequence with an odd number of terms, the mean is equal to the median.",
+        "markscheme": "- Let $n$ be odd and consider an arithmetic sequence with first term $a$ and common difference $d$. The sum of all terms is $S_n=\\frac{n}{2}(2a+(n-1)d)$.\n\n- Express the mean: $$M=\\frac{S_n}{n} = \\dfrac{\\frac{n}{2}(2a+(n-1)d)}{n} = a+\\frac{(n-1)d}{2}$$ <marks>M1</marks> <marks>A1</marks>\n\n- Identify the median position: Since $n$ is odd, the middle term is at position $\\frac{n+1}{2}$ <marks>M1</marks>\n\n- Calculate the median: $a + (\\frac{n+1}{2}-1)d = a + \\frac{(n-1)d}{2}$ <marks>A1</marks>\n\n- Conclude that for odd $n$, the median is equal to the mean <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084152,
+        "content": "Now show that the result from part 1 holds for $n$ being even as well.",
+        "markscheme": "- State that if $n$ is even, the median is the average of the two middle terms at positions $\\frac{n}{2}$ and $\\frac{n}{2}+1$ <marks>M1</marks>\n\n- Calculate the median: $$m = \\dfrac{\\left(a+(\\frac{n}{2}-1)d\\right) + \\left(a+\\frac{n}{2}d\\right)}{2}$$ <marks>M1</marks>\n\n- Simplify the expression: $$m = \\dfrac{2a + d(\\frac{n}{2}-1+\\frac{n}{2})}{2} = \\dfrac{2a+(n-1)d}{2} = a+\\frac{(n-1)d}{2}$$ <marks>A1</marks>\n\n- Conclude that this is the same as the mean from part 1, thus it holds for even $n$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic-substitution",
+              "label": "Algebraic Substitution",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify middle term positions",
+                  "content": "For a sequence with an **even** number of terms $n$, there is no single middle term. The median is found by taking the average of the two middle terms.\n\nThese terms are located at positions:\n1. $\\dfrac{n}{2}$\n2. $\\dfrac{n}{2} + 1$",
+                  "highlights": [
+                    {
+                      "text": "if $n$ is even, the median is the average of the two middle terms at positions \\frac{n}{2} and \\frac{n}{2}+1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find expressions for middle terms",
+                  "content": "We find the value of the terms at these positions using the general term formula from the data booklet:\n\n$$u_n = u_1 + (n-1)d$$\n\nSubstituting the positions $\\frac{n}{2}$ and $\\frac{n}{2}+1$ for $n$:\n\n**1. First middle term:**\n$$u_{\\frac{n}{2}} = u_1 + \\left(\\frac{n}{2} - 1\\right)d$$\n\n**2. Second middle term:**\n$$u_{\\frac{n}{2}+1} = u_1 + \\left(\\left(\\frac{n}{2} + 1\\right) - 1\\right)d = u_1 + \\frac{n}{2}d$$",
+                  "highlights": [
+                    {
+                      "text": "$$$u_{n}=u_{1}+(n-1)d$$",
+                      "location": "data_booklet",
+                      "sectionName": "Sequences and Series"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the average",
+                  "content": "To find the median $m$, we calculate the mean of these two expressions:\n\n$$m = \\frac{\\text{term}_1 + \\text{term}_2}{2}$$\n\nSubstituting our expressions:\n\n$$m = \\dfrac{\\left[u_1 + (\\frac{n}{2}-1)d\\right] + \\left[u_1 + \\frac{n}{2}d\\right]}{2}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify the expression",
+                  "content": "Now we simplify the numerator by collecting like terms.\n\nCombine the $u_1$ terms:\n$$u_1 + u_1 = 2u_1$$\n\nCombine the $d$ terms:\n$$(\\frac{n}{2}-1)d + \\frac{n}{2}d = d(\\frac{n}{2} - 1 + \\frac{n}{2}) = d(n - 1)$$\n\nPutting it back into the fraction:\n$$m = \\dfrac{2u_1 + (n-1)d}{2}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Final Conclusion",
+                  "content": "We can split the fraction to match the form of the arithmetic mean:\n\n$$m = \\frac{2u_1}{2} + \\frac{(n-1)d}{2} = u_1 + \\frac{(n-1)d}{2}$$\n\nThis expression is identical to the arithmetic mean derived in Part 1. Therefore, the result holds for even $n$."
+                }
+              ]
+            },
+            {
+              "id": "sequence-symmetry",
+              "label": "Sequence Symmetry Properties",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define median for even n",
+                  "content": "First, recall that for a dataset with an even number of terms $n$, the median is found by taking the average of the two middle terms. These terms are located at positions $\\frac{n}{2}$ and $\\frac{n}{2} + 1$.\n\nFor example, if $n=6$, the median is the average of the 3rd and 4th terms."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Express the middle terms",
+                  "content": "Using the arithmetic sequence formula from the data booklet, we can write expressions for these two terms.\n\n$$u_{n} = u_{1} + (n-1)d$$\n\nSubstituting the positions $\\frac{n}{2}$ and $\\frac{n}{2} + 1$ for $n$:\n1. The term at $\\frac{n}{2}$ is $$u_{\\frac{n}{2}} = u_1 + \\left(\\frac{n}{2} - 1\\right)d$$\n2. The term at $\\frac{n}{2} + 1$ is $$u_{\\frac{n}{2}+1} = u_1 + \\left(\\frac{n}{2}\\right)d$$",
+                  "highlights": [
+                    {
+                      "text": "$$$u_{n}=u_{1}+(n-1)d$$",
+                      "location": "data_booklet",
+                      "sectionName": "Sequences and Series"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Sum the middle terms",
+                  "content": "Now, we find the sum of these two middle terms to calculate their average. We can simplify the expression algebraically:\n\n$$\\begin{aligned} \\text{Sum} &= u_{\\frac{n}{2}} + u_{\\frac{n}{2}+1} \\\\ &= \\left[u_1 + \\left(\\frac{n}{2} - 1\\right)d\\right] + \\left[u_1 + \\frac{n}{2}d\\right] \\\\ &= 2u_1 + \\left(\\frac{n}{2} - 1 + \\frac{n}{2}\\right)d \\\\ &= 2u_1 + (n - 1)d \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply symmetry property",
+                  "content": "Notice that the expression $2u_1 + (n - 1)d$ can be separated into:\n\n$$u_1 + [u_1 + (n-1)d]$$\n\nRecognizing that $u_n = u_1 + (n-1)d$, we see that the sum of the middle terms is exactly equal to the sum of the first and last terms:\n\n$$u_{\\frac{n}{2}} + u_{\\frac{n}{2}+1} = u_1 + u_n$$\n\nThis confirms the **symmetry property** of arithmetic sequences: the sum of symmetric terms equals the sum of the first and last terms."
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate the median",
+                  "content": "Finally, we calculate the median by taking the average of this sum. \n\n$$\\text{Median} = \\frac{u_{\\frac{n}{2}} + u_{\\frac{n}{2}+1}}{2} = \\frac{u_1 + u_n}{2}$$\n\nThis formula is identical to the arithmetic mean derived in Part 1. Therefore, the result holds true for even values of $n$ as well.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(8+11)/2",
+                        "instructions": "Verify the average of the middle terms (8 and 11) equals the average of the first and last (2 and 17)."
+                      },
+                      "ti84": {
+                        "expression": "mean({2,5,8,11,14,17})",
+                        "instructions": "Calculate the mean of the sequence manually and using the formula to confirm they match."
+                      },
+                      "desmos": {
+                        "expression": "\\frac{8+11}{2} = \\frac{2+17}{2}",
+                        "instructions": "Type the expression to verify equality."
+                      },
+                      "description": "Verify this property with a specific example: n=6, u1=2, d=3 (Sequence: 2, 5, 8, 11, 14, 17)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:45:06.265Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466979,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4d930c98-ebe4-42fa-b4c5-bfc23a8c772c",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073152,
+        "content": "For $x>0$ and positive integer $n$, show that\n$$\\left(\\frac{1}{x}\\right)^{n}=x^{-n}.$$",
+        "markscheme": "- Consider the LHS: $\\left(\\dfrac{1}{x}\\right)^n$ <marks>M1</marks>\n- Express as repeated product: $\\underbrace{\\dfrac{1}{x}\\cdot\\dfrac{1}{x}\\cdots\\dfrac{1}{x}}_{n \\text{ times}}=\\dfrac{1}{x^n}$ <marks>M1</marks>\n- State result: $\\dfrac{1}{x^n}=x^{-n}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "expansion",
+              "label": "Definition of Exponentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Start with the Left Hand Side",
+                  "content": "To prove the identity, we begin by considering the expression on the left-hand side (LHS).\n\n$$LHS = \\left(\\frac{1}{x}\\right)^{n}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply definition of exponentiation",
+                  "content": "Using the definition of exponentiation for a positive integer $n$, we expand the term as a repeated product. This means multiplying the fraction $\\frac{1}{x}$ by itself $n$ times:\n\n$$\\left(\\frac{1}{x}\\right)^{n} = \\underbrace{\\frac{1}{x} \\cdot \\frac{1}{x} \\cdot \\dots \\cdot \\frac{1}{x}}_{n \\text{ times}}$$ \n\nThis step corresponds to the markscheme requirement to \"express as repeated product\"."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Multiply the fractions",
+                  "content": "When multiplying fractions, we multiply the numerators together and the denominators together:\n\n$$= \\frac{\\overbrace{1 \\cdot 1 \\cdot \\dots \\cdot 1}^{n \\text{ times}}}{\\underbrace{x \\cdot x \\cdot \\dots \\cdot x}_{n \\text{ times}}}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify the fraction",
+                  "content": "Since $1$ multiplied by itself is always $1$, and $x$ multiplied by itself $n$ times is the definition of $x^n$, we can simplify the expression:\n\n$$= \\frac{1}{x^n}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Convert to negative index",
+                  "content": "Finally, we use the definition of negative exponents, which states that $\\frac{1}{x^n} = x^{-n}$. This matches the right-hand side (RHS) of the original equation.\n\n$$\\frac{1}{x^n} = x^{-n}$$ \n\nThus, we have shown that $\\left(\\frac{1}{x}\\right)^{n}=x^{-n}$."
+                }
+              ]
+            },
+            {
+              "id": "quotient_law",
+              "label": "Power of a Quotient Law",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the Power of a Quotient Law",
+                  "content": "To solve this problem using the **Power of a Quotient Law**, we recall that an exponent applied to a fraction applies to both the numerator and the denominator separately.\n\nThe law is given by:\n$$\\left(\\frac{a}{b}\\right)^n = \\frac{a^n}{b^n}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply the law to the expression",
+                  "content": "We apply this law to the left-hand side of the equation, $\\left(\\frac{1}{x}\\right)^n$. Here, our numerator is $1$ and our denominator is $x$.\n\n$$\\left(\\frac{1}{x}\\right)^n = \\frac{1^n}{x^n}$$",
+                  "highlights": [
+                    {
+                      "text": "\\left(\\frac{1}{x}\\right)^{n}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify the numerator",
+                  "content": "Next, we simplify the numerator. We know that $1$ raised to any positive integer power $n$ remains $1$ (since $1 \\times 1 \\times \\dots \\times 1 = 1$).\n\n$$\\frac{1^n}{x^n} = \\frac{1}{x^n}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply negative exponent definition",
+                  "content": "Finally, we use the fundamental definition of negative exponents, which states that $\\frac{1}{x^n} = x^{-n}$.\n\nTherefore:\n$$\\left(\\frac{1}{x}\\right)^n = x^{-n}$$"
+                }
+              ]
+            },
+            {
+              "id": "power_law",
+              "label": "Power of a Power Law",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Start with the LHS",
+                  "content": "To prove the identity, we will start with the expression on the left-hand side (LHS) and transform it step-by-step to match the right-hand side.\n\n$$\\text{LHS} = \\left(\\frac{1}{x}\\right)^{n}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Rewrite the fraction",
+                  "content": "First, we rewrite the fraction inside the brackets using a negative exponent. Recall from **Topic 1.7 (Laws of exponents)** that $\\frac{1}{x}$ is equivalent to $x^{-1}$.\n\nSubstituting this into our expression:\n\n$$\\left(\\frac{1}{x}\\right)^{n} = \\left(x^{-1}\\right)^{n}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply power of a power law",
+                  "content": "Now we apply the **Power of a Power** law, which states that $(a^m)^n = a^{m \\times n}$. This means we multiply the exponents together.\n\nMultiplying the exponent $-1$ by $n$:\n\n$$\\left(x^{-1}\\right)^{n} = x^{-1 \\cdot n}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the result",
+                  "content": "Performing the multiplication in the exponent gives us $-n$. This transforms our expression into the required form.\n\n$$x^{-n} = \\text{RHS}$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:43:30.601Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073153,
+        "content": "Taking logs to base $a$ (where $a>0$, $a\\neq 1$), show that\n$$\\log_a\\left(\\left(\\frac{1}{x}\\right)^{n}\\right)=-n\\,\\log_a x.$$",
+        "markscheme": "- Apply power rule for logarithms: $\\log_a\\left(\\left(\\dfrac{1}{x}\\right)^n\\right) = n\\log_a\\left(\\dfrac{1}{x}\\right)$ <marks>M1</marks>\n- Apply reciprocal rule for logarithms: $\\log_a\\left(\\dfrac{1}{x}\\right) = -\\log_a x$ <marks>M1</marks>\n- Combine results to show: $n(-\\log_a x) = -n\\,\\log_a x$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073154,
+        "content": "Use the results from part 1 and part 2 to justify\n$$\\log_a\\left(\\left(\\frac{1}{x}\\right)^{n}\\right)=\\log_a(x^{-n}),$$\nand comment on the alignment of reciprocal and logarithm rules.",
+        "markscheme": "- State result from part 1: $\\left(\\dfrac{1}{x}\\right)^n=x^{-n}$ <marks>M1</marks>\n- Apply logarithm to both sides: $\\log_a\\left(\\left(\\dfrac{1}{x}\\right)^n\\right) = \\log_a(x^{-n})$ <marks>M1</marks>\n- Compare with result from part 2: $\\text{LHS} = -n\\,\\log_a x$, which matches power rule for $\\log_a(x^{-n})$ <marks>M1</marks>\n- Conclude that reciprocals correspond to negating the log, confirming coherence of laws <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458849,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "641f1206-1547-4cbd-89ca-ee9f571b51eb",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084349,
+        "content": "For $x>0$, $y>0$ and positive integer $m$, prove—using LHS–RHS—that\n$$x^m y^m=(xy)^m.$$",
+        "markscheme": "- State LHS: $x^m y^m$. <marks>M1</marks>\n- Express $\\displaystyle x^m=\\underbrace{x\\cdots x}_{m}$, $\\displaystyle y^m=\\underbrace{y\\cdots y}_{m}$ and pair each $x$ with a $y$ to form $m$ factors $xy$. <marks>M1</marks>\n- Conclude LHS = RHS: $(xy)^m$. <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "definition_expansion",
+              "label": "Definition of Exponents",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "State the Left Hand Side",
+                  "content": "To prove the identity, we begin by writing down the expression on the Left Hand Side (LHS).\n\n$$ \\text{LHS} = x^m y^m $$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "LHS–RHS",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Expand using definition of exponents",
+                  "content": "Since $m$ is a **positive integer**, the definition of an exponent allows us to write $x^m$ and $y^m$ as repeated multiplication of $x$ and $y$, $m$ times each.\n\n$$ \\text{LHS} = \\underbrace{(x \\cdot x \\cdot \\dots \\cdot x)}_{m \\text{ factors}} \\cdot \\underbrace{(y \\cdot y \\cdot \\dots \\cdot y)}_{m \\text{ factors}} $$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "positive integer m",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Group terms into pairs",
+                  "content": "Multiplication is commutative, meaning the order of factors does not matter. We can rearrange the $x$'s and $y$'s to form $m$ identical pairs of $(xy)$.\n\n$$ \\text{LHS} = \\underbrace{(xy) \\cdot (xy) \\cdot \\dots \\cdot (xy)}_{m \\text{ pairs}} $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify to RHS",
+                  "content": "By the definition of exponents, multiplying the term $(xy)$ by itself $m$ times is equivalent to raising $(xy)$ to the power of $m$.\n\n$$ \\underbrace{(xy) \\cdot (xy) \\cdot \\dots \\cdot (xy)}_{m \\text{ times}} = (xy)^m $$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Conclude the proof",
+                  "content": "We have successfully transformed the LHS into the RHS.\n\n$$ \\text{LHS} = (xy)^m = \\text{RHS} $$\n\nThe identity is proven.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "x^m y^m=(xy)^m",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:43:36.924Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1084350,
+        "content": "Taking logs (base $a>0$, $a\\neq1$), show that\n$$\\log_a(x^m y^m)=\\log_a\\big((xy)^m\\big).$$",
+        "markscheme": "- Apply result from part 1 or $\\log_a(uv)=\\log_a u+\\log_a v$ and $\\log_a(t^m)=m\\log_a t$. <marks>M1</marks>\n- Simplify LHS: $\\log_a(x^m)+\\log_a(y^m)=m\\log_a x+m\\log_a y=m\\log_a(xy)$. <marks>M1</marks>\n- Conclude RHS: $\\log_a((xy)^m)=m\\log_a(xy)$; equality holds. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084351,
+        "content": "Explain how parts 1 and 2 together show the identity\n$$\\log_a(x^m y^m)=\\log_a\\!\\big((xy)^m\\big),$$\nand interpret this as compatibility of distributing exponents over products with the logarithm power/product rules.",
+        "markscheme": "- State result from part 1: $x^m y^m=(xy)^m$. <marks>M1</marks>\n- Apply $\\log_a$ to both sides. <marks>M1</marks>\n- Verify using part 2 that both sides equal $m\\log_a(xy)$. <marks>M1</marks>\n- Conclude the product distribution for exponents aligns with log rules; systems are consistent. <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467138,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "809e929d-3f68-4d66-9bd3-24feea7edb46",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1072631,
+        "content": "For $x>0$ and integer $m$, show that\n$$x^{-m}=\\frac{1}{x^m}.$$",
+        "markscheme": "- Start with LHS: $x^{-m}$ <marks>M1</marks>\n- Use definition $x^{-m}=x^{0-m}=\\dfrac{x^0}{x^m}$ and $x^0=1$ to obtain $\\dfrac{1}{x^m}$ <marks>M1</marks>\n- Conclude $x^{-m}=\\dfrac{1}{x^m}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072632,
+        "content": "Taking logs (base $a>0$, $a\\neq1$), show that\n$$\\log_a(x^{-m})=-\\log_a(x^m).$$",
+        "markscheme": "- State power rule $\\log_a(x^k)=k\\log_a x$ <marks>M1</marks>\n- Show substitution: LHS $=-m\\log_a x$; RHS $=-\\log_a(x^m)=-(m\\log_a x)=-m\\log_a x$ <marks>M1</marks>\n- Conclude equality holds <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072633,
+        "content": "Therefore justify\n$$\\log_a(x^{-m})=\\log_a\\left(\\frac{1}{x^m}\\right),$$\nand explain why negative exponents correspond to negating logarithms.",
+        "markscheme": "- State result from part 1: $x^{-m}=\\dfrac{1}{x^m}$ <marks>M1</marks>\n- Apply $\\log_a$ to both sides <marks>M1</marks>\n- Note that from part 2, both sides simplify to $-m\\log_a x$ <marks>M1</marks>\n- Conclude consistency between negative powers and log rules <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458563,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b16b32e9-41ff-4ffe-93ea-e8d196331fd7",
+    "specification": "In a computer programming class, two students, Alex and Jamie, are working on a project. They are analyzing the performance of their code, represented by two integers $x$ and $y$. They find that the sum of the squares of their performance scores, $x^2 + y^2$, is exactly divisible by 4.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069955,
+        "content": "Show that if both Alex's and Jamie's scores are odd, then $x^2 + y^2$ is not divisible by 4.",
+        "markscheme": "- Express $x$ and $y$ as odd integers: Let $x = 2a + 1$ and $y = 2b + 1$ for integers $a, b$ <marks>M1</marks>\n- Calculate squares:\n$$\n\\begin{aligned}\nx^2 &= (2a + 1)^2 = 4a^2 + 4a + 1 = 4a(a + 1) + 1 \\\\\ny^2 &= (2b + 1)^2 = 4b^2 + 4b + 1 = 4b(b + 1) + 1\n\\end{aligned}\n$$\n<marks>A1</marks>\n- Add $x^2$ and $y^2$: $x^2 + y^2 = (4a(a + 1) + 1) + (4b(b + 1) + 1) = 4(a(a + 1) + b(b + 1)) + 2$ <marks>A1</marks>\n- Conclude that the sum is not divisible by 4: The expression is of the form $4k + 2$, which leaves a remainder of 2 when divided by 4 <marks>R1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069956,
+        "content": "Hence, or otherwise, prove by contradiction that Alex and Jamie cannot both have odd scores if $x^2 + y^2$ is divisible by 4.",
+        "markscheme": "- Assume for contradiction that $x$ and $y$ are both odd <marks>M1</marks>\n- Assume that $x^2 + y^2$ is divisible by 4 <marks>M1</marks>\n- State the result from Part 1: If $x, y$ are odd, then $x^2 + y^2$ has a remainder of 2 when divided by 4 <marks>A1</marks>\n- Identify the contradiction: This contradicts the assumption that $x^2 + y^2$ is divisible by 4 <marks>R1</marks>\n- Conclude the proof: Therefore, it is impossible for both Alex and Jamie to have odd scores if $x^2 + y^2$ is divisible by 4 <marks>R1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457476,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e088a6af-dd2d-4d66-ad14-386af420d68b",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084198,
+        "content": "For any real number $x>0$ and positive integers $m,n$, prove—using an LHS–RHS argument—that\n$$x^m\\cdot x^n=x^{m+n}.$$",
+        "markscheme": "- State the LHS expression: $x^m\\cdot x^n$. <marks>M1</marks>\n- Expand as repeated multiplication: $(\\underbrace{x\\cdots x}_{m \\text{ factors}})\\cdot(\\underbrace{x\\cdots x}_{n \\text{ factors}})$ to get $m+n$ factors of $x$. <marks>M1</marks>\n- Conclude that LHS = RHS: $x^{m+n}$. <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "definition_expansion",
+              "label": "Definition of Exponents",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "State the Left-Hand Side",
+                  "content": "To prove the identity, we start by stating the expression on the Left-Hand Side (LHS). \n\n$$LHS = x^m \\cdot x^n$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "x^m\\cdot x^n",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Expand using definition of exponents",
+                  "content": "Using the definition of positive integer exponents, we write each term as repeated multiplication. $x^m$ represents $x$ multiplied by itself $m$ times, and $x^n$ represents $x$ multiplied by itself $n$ times.\n\n$$\\begin{aligned} x^m &= \\underbrace{x \\cdot x \\cdot \\dots \\cdot x}_{m \\text{ factors}} \\\\ x^n &= \\underbrace{x \\cdot x \\cdot \\dots \\cdot x}_{n \\text{ factors}} \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Combine the factors",
+                  "content": "Now, multiply the expanded forms together. This combines the two groups of factors into a single product sequence.\n\n$$x^m \\cdot x^n = \\left(\\underbrace{x \\cdot x \\cdot \\dots \\cdot x}_{m \\text{ factors}}\\right) \\cdot \\left(\\underbrace{x \\cdot x \\cdot \\dots \\cdot x}_{n \\text{ factors}}\\right)$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Count the total factors",
+                  "content": "When we multiply a group of $m$ factors by a group of $n$ factors, the total number of factors is the sum $m+n$. We can write this as a single group of repeated multiplication.\n\n$$\\underbrace{x \\cdot x \\cdot \\dots \\cdot x}_{m+n \\text{ factors}}$$ \n\nThis step is crucial for earning the mark for expansion.",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Rewrite as a single power",
+                  "content": "By the definition of exponents, $x$ multiplied by itself $m+n$ times is written as $x^{m+n}$. This matches our Right-Hand Side (RHS).\n\n$$= x^{m+n} = RHS$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Conclusion",
+                  "content": "Since we have shown that the Left-Hand Side is equivalent to the Right-Hand Side using the definition of exponents, the identity is proven.\n\n$$x^m \\cdot x^n = x^{m+n}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Verify with a calculator",
+                  "content": "We can verify this law works numerically. Let's test with $x=2$, $m=3$, and $n=4$.\n\nLHS: $2^3 \\cdot 2^4 = 8 \\cdot 16 = 128$\nRHS: $2^{3+4} = 2^7 = 128$\n\nThe values match.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2^3 * 2^4",
+                        "instructions": "Enter 2^3 * 2^4"
+                      },
+                      "ti84": {
+                        "expression": "2^3 * 2^4",
+                        "instructions": "Enter 2^3 * 2^4"
+                      },
+                      "desmos": {
+                        "expression": "2^3 * 2^4",
+                        "instructions": "Type 2^3 * 2^4"
+                      },
+                      "description": "Calculate 2^3 * 2^4"
+                    },
+                    {
+                      "gdc": {
+                        "expression": "2^7",
+                        "instructions": "Enter 2^7"
+                      },
+                      "ti84": {
+                        "expression": "2^7",
+                        "instructions": "Enter 2^7"
+                      },
+                      "desmos": {
+                        "expression": "2^7",
+                        "instructions": "Type 2^7"
+                      },
+                      "description": "Calculate 2^7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:43:55.779Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1084199,
+        "content": "Using the laws of logarithms (base $a>0$, $a\\neq1$), show that for $x>0$ and positive integers $m,n$,\n$$\\log_a(x^{m+n})=\\log_a(x^m)+\\log_a(x^n).$$",
+        "markscheme": "- State the logarithmic properties: $\\log_a(uv)=\\log_a u+\\log_a v$ and $\\log_a(x^k)=k\\log_a x$. <marks>M1</marks>\n- Apply the power rule to the LHS: $\\log_a(x^{m+n})=(m+n)\\log_a x$. <marks>M1</marks>\n- Show that the RHS simplifies to the same expression: $\\log_a(x^m)+\\log_a(x^n)=m\\log_a x+n\\log_a x=(m+n)\\log_a x$. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084200,
+        "content": "Using parts 1 and 2, justify\n$$\\log_a(x^m\\cdot x^n)=\\log_a(x^{m+n}).$$\nExplain how this shows consistency of the sum-of-exponents law with the logarithm product rule.",
+        "markscheme": "- State the result from Part 1: $x^m\\cdot x^n=x^{m+n}$. <marks>M1</marks>\n- Apply $\\log_a$ to both sides of the equation. <marks>M1</marks>\n- Compare with the result from Part 2 where both sides equal $(m+n)\\log_a x$. <marks>M1</marks>\n- Conclude that the exponent addition law corresponds to the log product rule, evidencing consistency. <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467016,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

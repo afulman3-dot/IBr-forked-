@@ -1,0 +1,239 @@
+[
+  {
+    "id": "22f75040-c674-49b2-9344-52021d43918c",
+    "specification": "A person standing on a cliff observes two boats at sea. Boat A is 100 meters away from the base of the cliff, observed at an angle of depression of 35°. The boat B is 200 meters away from the base of the cliff.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 289,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 2,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 583597,
+        "content": "Assuming the cliff is perfectly perpendicular to the ground, calculate the height of the cliff using the given angle of depression to Boat A.",
+        "markscheme": "- We have a right angle triangle with our opposite length as our distance, the adjacent length as our height, and we still need to find our angle since the angle of depression is outside the triangle formed. <marks>M1</marks>\n- Our triangle inside is $90-35=55^\\circ$ hence we use the tangent such that $\\tan(55)=\\frac{O}{A}=\\frac{100}{h}$ <marks>A1</marks>\n- Hence $h\\approx\\frac{100}{\\tan55}=70.02$ meters <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 583598,
+        "content": "Find the angle of depression for boat B.",
+        "markscheme": "\n- Finding the angle that $B$ is away using the angle $x$ and the height of the cliff $70.02$ and the distance of 200 such that $\\tan(x)=\\frac{200}{70.02}$ <marks>M1</marks>\n- Hence $x=\\tan^{-1}(\\frac{200}{70.02})\\approx70.7^\\circ$ <marks>A1</marks>\n- Hence angle of elevation is $90-70.7=19.3^\\circ$ since the angle of elevation sits outside",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 834469,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "2b549e50-a28b-45fc-969a-dc7076851226",
+    "specification": "Two planes, P and Q, depart from the same airport on different bearings. Plane P flies on a bearing of $045^\\circ$ for 150 km, and plane Q flies on a bearing of $135^\\circ$ for 200 km.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066228,
+        "content": "Calculate the distance between the two planes after completing their flights.",
+        "markscheme": "- **Identify** the angle between the paths: $135^\\circ - 045^\\circ = 90^\\circ$ <marks>M1</marks>\n- **Substitute** values into the Pythagorean theorem: $d^2 = 150^2 + 200^2$ <marks>A1</marks>\n- **Calculate** the final distance: $d = \\sqrt{62500} = 250$ km <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066229,
+        "content": "Another plane F is travelling on a bearing of $280^\\circ$. Determine the smallest angle between the path of plane F and the path of plane Q.",
+        "markscheme": "- **Calculate** the difference between the bearings of F and Q: $280^\\circ - 135^\\circ = 145^\\circ$ <marks>M1</marks>\n- **Identify** the two possible angles (clockwise and counter-clockwise): $145^\\circ$ and $360^\\circ - 145^\\circ = 215^\\circ$ <marks>A1</marks>\n- **State** the smallest angle: $145^\\circ$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456097,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "674cde01-6245-4b6b-810d-cb57140bca0c",
+    "specification": "Two ships, A and B, leave a port, travelling in different directions. Ship A travels $60$ km on a bearing of $030^\\circ$, while ship B travels $80$ km on a bearing of $120^\\circ$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1096817,
+        "content": "Calculate the distance between the two ships after they complete their journeys.",
+        "markscheme": "- Calculate the angle between the ships: $120^\\circ - 30^\\circ = 90^\\circ$ <marks>M1</marks>\n- Identify the triangle properties: $a = 60$ km, $b = 80$ km, angle $= 90^\\circ$ $\\implies$ right-angled triangle <marks>A1</marks>\n- Substitute into the Pythagorean theorem: $d^2 = 60^2 + 80^2$\n- Calculate the distance: $d = 100$ km <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1478116,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "bdee0bdd-4d25-40c9-8d45-0d9462c037c5",
+    "specification": "A ship travels 30 km due East, then turns and sails 40 km due North.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070190,
+        "content": "Calculate the distance of the ship from its starting point.",
+        "markscheme": "- Recognize right triangle and use Pythagorean theorem: $d^2 = 30^2 + 40^2$ <marks>M1</marks>\n\n- Correct substitution and calculation: $d = \\sqrt{900 + 1600} = \\sqrt{2500} = 50$ km <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070191,
+        "content": "Calculate the direction of the ship from its starting point as a bearing.",
+        "markscheme": "- Use tangent ratio: $\\tan(\\theta) = \\frac{\\text{opposite}}{\\text{adjacent}} = \\frac{40}{30} = \\frac{4}{3}$ <marks>M1</marks>\n\n- $\\theta = \\arctan\\left(\\frac{4}{3}\\right) = 53.13^\\circ$\n\n- Calculate bearing: $90^\\circ - 53.13^\\circ = 36.9^\\circ$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to express the bearing as an angle from north, measured clockwise</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457562,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "ccc254cb-6a06-41fc-9f74-e46d77be9dc5",
+    "specification": "The diagram below shows a helicopter hovering at point H, 380 m vertically above a lake. Point A is the point on the surface of the lake, directly below the helicopter. ![](https://wccyusoueahdpdicsyrg.supabase.co/storage/v1/object/public/question-images/images/ffc1fbdd-2025-472e-8e74-5083ff2f462c.jpg) Minta is swimming at a constant speed in the direction of point A. Minta observes the helicopter from point C as she looks upward at an angle of 25°. After 15 minutes, Minta is at point B and she observes the same helicopter at an angle of 40°.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070593,
+        "content": "Write down the size of the angle of depression from H to C.",
+        "markscheme": "- Angle of depression $= 25^{\\circ}$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070594,
+        "content": "Find the distance from A to C.",
+        "markscheme": "- Identify correct trigonometric ratio: $\\tan 25^{\\circ} = \\frac{380}{AC}$ <marks>M1</marks>\n- Rearrange to solve for AC: $AC = \\frac{380}{\\tan 25^{\\circ}}$\n- Calculate result: $AC = 814.91...$\n- $AC = 815$ m (3 s.f.) <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070595,
+        "content": "Find the distance from B to C.",
+        "markscheme": "- Identify correct trigonometric ratio for AB: $\\tan 40^{\\circ} = \\frac{380}{AB}$ <marks>M1</marks>\n- Calculate AB: $AB = \\frac{380}{\\tan 40^{\\circ}} = 452.86...$ m\n- Subtract AB from AC: $BC = AC - AB$ <marks>M1</marks>\n- $BC = 814.91... - 452.86...$\n- $BC = 362$ m (3 s.f.) <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070596,
+        "content": "Find Minta's speed, in metres per hour.",
+        "markscheme": "- Convert time to hours: 15 minutes = 0.25 hours\n- Use speed formula: $\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}$\n- Substitute values: $\\text{Speed} = \\frac{362.04...}{0.25}$\n- $\\text{Speed} = 1450$ metres per hour (3 s.f.) <marks>A1</marks>\n\n1 mark total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457718,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

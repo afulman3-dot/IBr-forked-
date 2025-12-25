@@ -1,0 +1,1297 @@
+[
+  {
+    "id": "12fe1f08-0e78-4f76-9e1b-90e3bcf9208f",
+    "specification": "In a text processing program, we need to count the occurrences of a specific character.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459810,
+        "content": "Construct code that uses a for loop to iterate through a string text and counts how many times the character 'e' appears.",
+        "markscheme": "- Initialize counter variable to 0 <marks>1 mark</marks>\n```java\nint count = 0;\n```\n\n- Set up for loop to iterate through string using text.length() <marks>1 mark</marks>\n```java\nfor (int i = 0; i < text.length(); i++)\n```\n\n- Use if statement to check if current character equals 'e' using charAt() <marks>1 mark</marks>\n```java\nif (text.charAt(i) == 'e')\n```\n\n- Increment counter inside if statement when 'e' is found <marks>1 mark</marks>\n```java\ncount++;\n```\n\n<note>Full solution should look like:\n```java\nint count = 0;\nfor (int i = 0; i < text.length(); i++) {\n    if (text.charAt(i) == 'e') {\n        count++;\n    }\n}\n```\n</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459811,
+        "content": "Explain how the loop and selection statements work together in your code.",
+        "markscheme": "- The for loop iterates over each character in the string <marks>1 mark</marks>\n\n- The if statement checks if the current character matches 'e' and increments the counter accordingly <marks>1 mark</marks>\n\n<note>Maximum 2 marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459812,
+        "content": "Define the term 'parameter variable' in the context of a method that performs this counting task.",
+        "markscheme": "- A parameter variable is a variable used to pass information into a method <marks>1 mark</marks>\n\n- It is declared in the method signature and holds the value of the argument passed when the method is called <marks>1 mark</marks>\n\n<note>Maximum 2 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 815368,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "16965b01-25e3-4c5f-9dfb-65faadc60f15",
+    "specification": "A company provides car parking services in large cities and needs a computer system to keep track of the number of vehicles using its parking areas.\n\nWhen a vehicle arrives, its registration plate is recorded on the system and it is allocated a number that identifies where it should park. When the vehicle leaves, that space is made available for other vehicles to use.\n\nVehicles are identified by their unique registration plate, which is an alphanumeric code of eight characters (e.g. `X1234567`). This is clearly displayed on the vehicle.\n\nA programmer created the classes `ParkingArea`and`Vehicle`to model the above situation.\n\n\tpublic class ParkingArea {  \n    private Vehicle vehicles\\[\\];  \n    private String name;  \n  \n    ParkingArea(String name, int capacity) {  \n        this.name = name;  \n        if (capacity > 300) capacity = 300;  \n        this.vehicles = new Vehicle\\[capacity\\];  \n    }  \n  \n    String getName() {  \n        return name;  \n    }  \n      \n    public int getCapacity() {  \n        return vehicles.length;  \n    }  \n  \n    public int findVehicle(String reg) {  \n        //find where the vehicle is located in the array and  \n        //return the index not yet written  \n    }  \n\t}\n\n\tpublic class Vehicle {  \n    private String registration;  \n    private byte colour;  \n    private boolean broken;  \n  \n    public final static byte BLACK=1;  \n    public final static byte WHITE=2;  \n    public final static byte BLUE=3;  \n    public final static byte RED=4;  \n    public final static byte GREEN=5;  \n    private final static double ADMIN\\_FEE = 3;  \n  \n    public Vehicle() {}  \n  \n    public Vehicle(String registration) {  \n        this.registration = registration;  \n    }  \n    public Vehicle(String registration, byte colour) {  \n        this.registration = registration;  \n        this.colour=colour;  \n    }  \n    public void setBroken(boolean broken) {  \n        this.broken=broken;  \n    }  \n    public void setColour(byte colour) {  \n        this.colour=colour;  \n    }  \n    public boolean getBroken() {  \n        return broken;  \n    }  \n    public String getRegistration() {  \n        return registration;  \n    }  \n    public double pay(int hours) {  \n        // code to return admin fee - only if applicable  \n    }  \n\t}",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852371,
+        "content": "Construct code to create an instance of the `Vehicle`class that has a registration of `X1234567`.",
+        "markscheme": "### Method #1\n\n```java\nVehicle v = new Vehicle(\"X1234567\"); <marks>2 marks</marks>\n```\n\n- <marks>1 mark</marks> for correctly declaring the variable `v` as type `Vehicle`\n- <marks>1 mark</marks> for using the correct constructor with the registration `\"X1234567\"`",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852372,
+        "content": "Outline why it is necessary to use the keyword `this`in the `setBroken`method of the `Vehicle`class.",
+        "markscheme": "To distinguish between the instance variable `broken` and the parameter `broken`:\n- $${\\\\text{this.broken}}$$ refers to the instance variable <marks>A1</marks>\n- `broken` (without `this`) refers to the parameter <marks>A1</marks>\n\n<note>Award [1] if the incorrect technical terms for variables are given but the idea of distinguishing between 2 types of variables with the same name is expressed.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852373,
+        "content": "Construct code that sets the colour of the object created in part (i) as black.",
+        "markscheme": "### Method #1\n\n```java\nv.setColour(Vehicle.BLACK); <marks>A1</marks><marks>A1</marks>\n```\n\n<marks>A1</marks> for calling the correct method on the correct instance variable name\n\n<marks>A1</marks> for using the constant correctly, i.e. Vehicle.BLACK\n\n<note>accept the constant prefixed by the name of the instance instead of the class</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852374,
+        "content": "Describe the relationship between the classes `Vehicle`and `ParkingArea`.",
+        "markscheme": "### Describe the relationship between the classes `Vehicle` and `ParkingArea`\n\nAward <marks>1 mark</marks> for aggregation (accept Composition also);\n\nAward <marks>1 mark</marks> for An instance of ParkingArea can contain Vehicles;\n\nAward <marks>1 mark</marks> for A single ParkingArea can contain between 0 and 300 instances of Vehicle;\n\n<totalMarks>3</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852375,
+        "content": "Outline **one** effect of using the modifier `static`when declaring a variable.",
+        "markscheme": "<markscheme>\n### Method #1\n\n- Static variables are associated with the class itself rather than any specific instance of the class <marks>1 mark</marks>\n- All instances of the class share the same static variable <marks>1 mark</marks>\n\n### Method #2\n\n- Static variables are stored in memory only once, regardless of how many instances of the class are created <marks>1 mark</marks>\n- This saves memory compared to non-static variables, which are duplicated for each instance <marks>1 mark</marks>\n\n<note>Award maximum 2 marks</note>\n</markscheme>\n<totalMarks>\n2\n</totalMarks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166969,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.SL.TZ0.10"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "178aa3eb-c94c-4e2c-bb3e-23955d80ffee",
+    "specification": "A hotel chain has a loyalty scheme in which customers are awarded 1000 points for each day they stay in one of their hotels. With these points, customers can achieve one of three status levels: Gold, Silver or Bronze. The level will determine the extra services to which they are entitled.\n\nThe total number of points collected during the **current** year will determine which of the three status levels they are assigned for the **following** year: For example **only** the points collected in 2018 will determine the status level for 2019.\n\nOccasionally, new customers receive additional **bonus** points as part of a promotion.\n\nThe `Points`class keeps details of the points and status levels of each customer.\n\n**public class** Points  \n{  \n  **private** String memberId;    // id of the hotel customer  \n  **private int** totalPoints;    // this year's points  \n  **private int** bonusPoints;    // any bonus points given to this year's new member  \n  **private** String statusNow;   // current(this year's)status  \n  **private** String statusNextYear;   // following year's status  \n  **private** Visits\\[\\] allVisits = **new** Visits\\[366\\];//details of each visit  \n                                               // during this year  \n  **int** y;                      // number of visits this year  \n  **public** Points(String id) // constructor for new member  \n  {  \n    memberId = id;  \n    bonusPoints = 0;  \n    y = 0;  \n    statusNow = 'Bronze';  \n  }  \n  \n  //constructor for new member given bonus points (valid for current year only)  \n  **public** Points(String id, **int** bp)  \n  {  \n    memberId = id;  \n    bonusPoints = bp; // multiples of 1000 - maximum number is 5000  \n    y = 0;  \n    statusNow = 'Bronze';  \n  }  \n    \n  // all the accessor and mutator methods are present but not shown  \n  **public** Visits getAllVisits(int v)  \n  {  \n    **return** allVisits\\[v\\];  \n  }  \n  **public void** addVisit(Visits v) // adds a new Visit object to the array  \n  {  \n    allVisits\\[y\\] = v;  \n    y = y + 1;  \n  }  \n  \n  isGold() {code missing}  \n  calculateTotalPoints(){code missing}  \n  daysMissing(){code missing}  \n}\n\nThe instance variables in the `Points`class are preceded by the modifier `private`. The choice of modifier affects the way in which these variables are accessed or used.\n\nThe customers will be assigned one of three levels for the following year (Gold, Silver or Bronze) depending upon the current year’s total points as follows.\n\n*   Bronze = less than 10 000 points\n*   Silver = 10 000 or more but less than 50 000\n*   Gold = 50 000 or more.\n\nIn 2018, Tim became a member for the first time and was awarded a bonus of 1000 points. So far, in 2018, Tim has stayed three times at one of these hotels. The first visit lasted 2 days, the second visit lasted 1 day and the third visit lasted 6 days.\n\nThe different `Points`objects are stored in an array which is declared globally in the main (driver) class as follows:`Points[] allPoints = new Points[10000]`;",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 26779,
+        "content": "With the use of **two** examples other than `private`, outline how the choice of this modifier affects the way in which these variables are accessed or used.",
+        "markscheme": "`public`;  \nAllows access to variables from outside of the class/unlimited access;\n\n`protected`;  \nAllows access to variable from within the package (project) in which they are created/subclasses;\n\n`final`;  \nPrevents variables from being modified;\n\n`static`;  \nRefers to variables that act on the class as a whole (and not on individual objects);\n\n_**Note****:**_\n\n*   _Accept at most one example pertaining to methods._\n*   _Do not accept two examples pertaining to the same modifier_.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26780,
+        "content": "With reference to the **two** methods with the same name in the `Points`class, explain the OOP feature that makes it possible to successfully implement either of these methods.",
+        "markscheme": "The OOP feature shown in the constructors (accept the 2 signatures) is overloading (accept polymorphism);  \nThe constructor methods have a different number / type of parameters / different parameters;  \nThe method calling the constructor / compiler will determine which of these methods is selected;  \nBy matching up with the parameters;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26781,
+        "content": "State the status level that Tim has been assigned, for 2019, following these visits.",
+        "markscheme": "Silver;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26782,
+        "content": "State how an individual object can be identified using this array.",
+        "markscheme": "Through the use of the (appropriate) array index / appropriate code description;\n\n_Example_:\n\n`Individual object = allVisits[individual object’s location]`",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26783,
+        "content": "The attribute `statusNow`is assigned its correct value at the beginning of every year for existing members. It cannot be changed during the year.\n\nConstruct the method `isGold()`in the `Points`class, which will return whether the current status is “Gold”.",
+        "markscheme": "**public** boolean isGold()  \n{  \n  **return** (statusNow.**equals**('Gold'); // allows =  \n}\n\n_Award marks as follows:_  \nSignature;  \nCorrect comparison (allow use of `getStatusNow()`);  \nReturn (that matches the signature – allow FT);\n\n_**Note****:**_\n\n*   _Allow the equivalent use of IF/THEN statements._\n*   _Do not accept parameters to be passed._\n*   _Do not allow the use of__`totalPoints`._",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149971,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.SL.TZ0.10"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1bf28255-5569-42fe-97f1-482569e8c1e1",
+    "specification": "A restaurant uses an object-oriented program to manage the cost of the food and drink consumed by customers. Everytime a table is occupied a `Payment`object is instantiated which will contain details of the items ordered. As each item is ordered, a `FoodItem`or a `DrinkItem`object is added to the `Payment`object as appropriate.\n\n**public class** Payment  \n{  \n  **private** FoodItem[] fi = **new** FoodItem[100];  \n  **private int** fiCount;  \n  **private static double** foodTax = 0.2;   // 20 % sales tax added to  \n                                         // all food prices  \n  **private** DrinkItem[] di = new DrinkItem[100];  \n  **private int** diCount;  \n  **private static double** drinkTax = 0.1;  // 10 % sales tax added to  \n                                         // all drink prices  \n  **public** Payment()  \n  {  \n    fiCount = 0;  \n    diCount = 0;  \n  }  \n    **public** DrinkItem getDi(int x)  \n  {  \n    **return** di[x];  \n  }  \n  \n  // all other accessor and mutator methods are included  \n    \n  // addFoodItem() – this method adds a new FoodItem object  \n  // addDrinkItem() – this method adds a new DrinkItem object  \n  \n  **public static double** findPrice(Item[] pl, String c)  \n  { //code missing }  \n  \n  // calculateBill() – This method returns the bill (the total value of  \n  // the items consumed for a particular table)  \n}  \n  \n**public class** FoodItem  \n{  \n  **private** String itemCode;  \n  **private int** quantity;  \n  \n  **public** FoodItem(String x, int y)  \n  {  \n    itemCode = x;  \n    quantity = y;  \n  }  \n  // all accessor and mutator methods are included  \n}\n\nThe DrinkItemclass is defined in a similar way.\n\nWhenever a Payment object is instantiated, the variables fiCount and diCount are initialized to 0 through the code in the constructor.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998942,
+        "content": "Outline an alternative method of initializing these variables that would not require the use of the code in the constructor.",
+        "markscheme": "_Award **\\[1\\]** for identifying the code and **\\[1\\]** for identifying the new position_.  \n`private int fiCount = 0`and `private int diCount = 0`;  \nIn the variable/attribute section of the class and not in the constructor);",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998943,
+        "content": "State the implication of the use of the term `static`in the `Payment`class.",
+        "markscheme": "_**EITHER**_  \nThe values of these (static) variables;  \nAre the same for all objects;  \nThey belong to the class (not to the objects);  \nAnd are only created/declared once;  \n_**Note**: Do not accept “cannot be changed”_.\n\n_**OR**_  \nThe static methods;  \nAre class methods (not object methods);  \nAre independent of the objects in the class;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998944,
+        "content": "With reference to **two** examples from the classes in the resource, explain the benefits gained by the use of different data types.",
+        "markscheme": "_Award **\\[2 × 2\\]** for each clear example. Only award **\\[2\\]** for an example if the benefit is clearly shown_;\n\nHaving different data types allow different operations to be carried out depending upon the type;  \ne.g.  \nCalculations in the integer “quantity” variable;  \nwhich are not possible for a String;\n\nDouble instead of integer allows the use of decimals;  \nwhich mirrors real-life scenarios/allows more precise calculations;\n\nUsing an array (of objects);  \nAllows individual items to be accessed/processed more easily;\n\nMemory usage can be reduced;  \ne.g. “`fiCount`” takes up less space as an integer than it would as a double (assuming it’s just a number);",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998945,
+        "content": "Describe the purpose of the following statement:  \n  \n`**private** FoodItem[] fi = **new** FoodItem[100]`",
+        "markscheme": "The variable `fi`is declared as an array of `FoodItem`objects / of type `FoodItem`;  \nWith (a maximum of) 100 values;  \nIt cannot be directly accessed/it is encapsulated within the Payment class;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998946,
+        "content": "The `Payment`class method `addFoodItem()`is passed a `FoodItem`object as a parameter.\n\nConstruct the method `addFoodItem()`.",
+        "markscheme": "_Award **\\[1\\]** for each correct line of code_.\n\npublic void addFoodItem(FoodItem f)  \n{  \n  fi[fiCount] = f;  \n  fiCount++;  \n}",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323832,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "38169280-9246-482c-81e0-0abc6dcc8e11",
+    "specification": "When the number of customers in the supermarket is low, some check-out counters will close. When there are many customers waiting, a new check-out counter will open.\n\nWhen a new check-out counter opens, some customers from the nearest line will choose to move their carts to this check-out counter.\n\nFor this simulation, the assumption is made that every second cart in the old line will move to the new line and the other carts will remain in the original line.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852376,
+        "content": "Outline why the variable `active`in the UML of the class `POSline`was defined as a boolean data type.",
+        "markscheme": "### Method #1\n\nThe variable `active` in the UML of the class `POSline` was defined as a boolean data type because:\n\n- It indicates whether a POS counter is either open (`true`) or closed (`false`). <marks>1 mark</marks>\n- A boolean data type uses the least memory space/one bit to represent this data. <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852377,
+        "content": "Construct the code for a method `split`(part of the class `POSsystem`), that takes an existing, non-empty `POSline`as a parameter. It should copy every second cart from the original line into a new line. Afterwards it should delete every second cart from the original line.\n\nAn example call in `POSsystem`would be: `POSline number2 = split(number1)`, where `number1`is an existing `POSline`.\n\nYou may use any method declared or developed.",
+        "markscheme": "Here is the markscheme formatted with LaTeX:\n\n<marks>Award [8 max]</marks>  \n<marks>Award [1]</marks> for a correct method header;  \n<marks>Award [1]</marks> for correctly declaring and returning a new `POSLine` variable;  \n<marks>Award [1]</marks> for attempting to use modulo division / declaring and initialising a flag;  \n<marks>Award [1]</marks> for a loop with one correct terminal condition, including increment of i;  \n<marks>Award [1]</marks> for the second correct loop condition;  \n<marks>Award [1]</marks> for correctly checking that i is odd / checking and setting the flag;  \n<marks>Award [1]</marks> for copying a cart from the original line;  \n<marks>Award [1]</marks> for correctly adding every second cart to the new line;  \n<marks>Award [1]</marks> for a reasonable attempt at removing every second cart;  \n<marks>Award [1]</marks> for correctly removing every second cart from the original line;\n\n```java\npublic POSline split(POSline oldLine){\n   POSline newLine = new POSLine();\n   Cart temp;                            // optional, see below\n   int i=0;\n   boolean remove=false;\n   while((i<20)\\u0026\\u0026(oldLine.getLine(i)!=null)){\n      if (remove) {\n         temp = oldLine.getLine(i);      // can be combined\n         newLine.joinLine(temp);\n      }\n      remove = !remove;\n      i++;\n   }\n   remove=false;\n   while((i<20)\\u0026\\u0026(oldLine.getLine(i)!=null)){\n      if (remove) {\n         temp = oldLine.leaveLine(i)); // shifts carts\n         remove = !remove;\n      }\n      else{\n        i++;\n      }\n   }\n   return newLine;\n}\n```\n\n<note>Example answer using modulo division (MOD):</note>\n\n```java\npublic POSline split(POSLine oldLine){\n   POSLine newLine = new POSLine();\n   int i=0;\n   while((i<20)\\u0026\\u0026(oldLine.getLine(i)!=null)){\n      if (i%2==1) {\n         newLine.joinLine(oldLine.getLine(i));//combined\n      }\n      i++;\n   }\n   while(i>0){                  // must be reverse order\n      if (i%2==1) {\n         temp = oldLine.leaveLine(i);\n      }\n      i--;\n    }\n    return newLine;\n}\n```\n\n<note>Example answer using a flag that combines both copy and remove actions (not anticipated):</note>\n\n```java\npublic POSline split(POSLine oldLine){\n   POSLine newLine = new POSLine();\n   int i=0;\n   boolean flag=false;\n   while((i<20)\\u0026\\u0026(oldLine.getLine(i)!=null)){\n      if (flag) {\n         newLine.joinLine(oldLine.leaveLine(i));\n      }\n      else i++;\n      flag = !flag;\n   }\n   return newLine;\n}\n```",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852378,
+        "content": "As a result of the simulation, the company has decided to create a new POS system for their supermarkets.\n\nThere have been discussions about adapting existing open source code when developing modules of the new POS system.\n\nDescribe **two** ethical issues that may arise if modules of the new POS system are developed from open source code.",
+        "markscheme": "### Ethical Issue #1\n<marks>2 marks</marks>\n\nOpen source software may have undergone many changes from the original, so adequate testing of the final product must take place to prevent any malfunction that will affect their customers.\n\n### Ethical Issue #2\n<marks>2 marks</marks>\n\nThe use of open-source software means that the code can (more easily) be read/understood/hacked by others, leading to possible data breaches for their customers' information.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 764435,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3b974e9c-88e9-42bb-873b-91aa0bb42768",
+    "specification": "A sorting algorithm needs to be implemented using selection statements.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459789,
+        "content": "Construct code that finds the minimum value in an array numbers of integers.",
+        "markscheme": "- Initialize `min` variable with first array element `min = numbers[0]` <marks>1 mark</marks>\n\n- Create loop to iterate through array `for (int i = 1; i < numbers.length; i++)` <marks>1 mark</marks>\n\n- Compare current element with minimum using if statement `if (numbers[i] < min)` <marks>1 mark</marks>\n\n- Update minimum when smaller value found `min = numbers[i]` <marks>1 mark</marks>\n\nExample solution:\n```java\nint min = numbers[0];\nfor (int i = 1; i < numbers.length; i++) {\n    if (numbers[i] < min) {\n        min = numbers[i];\n    }\n}\n```\n\n<note>Code must handle array of any size</note>\n\n<commonMistake>Starting loop from index 0 instead of 1 (since min is initialized with first element)</commonMistake>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459790,
+        "content": "Explain how the if statement is used in your code to compare values.",
+        "markscheme": "- The if statement compares the current array element with the current minimum <marks>1 mark</marks>\n\n- If the current element is less than the minimum, the minimum is updated to this new value <marks>1 mark</marks>\n\n<note>Maximum 2 marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459791,
+        "content": "Define the term 'local variable' and explain its scope in the context of your code.",
+        "markscheme": "- A local variable is a variable declared within a method <marks>1 mark</marks>\n\n- Its scope is limited to the method/block in which it is declared <marks>1 mark</marks>\n\n<note>Maximum 2 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 881285,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3f33ac12-db2d-435a-afa7-585720096ddc",
+    "specification": "In a banking application, there's a static method to calculate interest rates.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459777,
+        "content": "Define the term static in the context of object-oriented programming.",
+        "markscheme": "- Static members belong to the class rather than instances of the class <marks>1 mark</marks>\n\n- Static members are shared among all instances of the class <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459778,
+        "content": "Explain one advantage of using static methods in a class.",
+        "markscheme": "- Static methods can be called without creating an instance/object of the class <marks>1 mark</marks>\n\n- Useful for utility/helper methods that don't rely on object state/instance variables <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459779,
+        "content": "Construct a static method called calculateInterest in a class Bank that takes a principal amount (double) and returns the interest (double). Assume a static interest rate of 5%.",
+        "markscheme": "- Correct method signature with `static` keyword and appropriate return type `double` <marks>1 mark</marks>\n\n- Method takes `principal` as parameter of type `double` <marks>1 mark</marks>\n\n- Correct calculation of interest using formula: `principal * 0.05` <marks>1 mark</marks>\n\n- Appropriate return statement for the calculated interest amount <marks>1 mark</marks>\n\nExample solution:\n```java\npublic class Bank {\n    public static double calculateInterest(double principal) {\n        double interestRate = 0.05;\n        double interest = principal * interestRate;\n        return interest;\n    }\n}\n```\n\n<note>Award full marks for alternative valid implementations that meet all criteria</note>\n\n<examTip>Remember to include the static keyword as it is specifically required in the question</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 776105,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "78f5d30b-491e-4291-a9e6-7312acdaae58",
+    "specification": "A method needs to perform different actions based on user input.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 850416,
+        "content": "Explain one advantage of using a switch statement over multiple if-else statements.",
+        "markscheme": "- Improves readability and clarity when dealing with multiple discrete values <marks>1 mark</marks>\n\n- May offer better performance due to optimized jump tables (depending on the language) <marks>1 mark</marks>\n\n<note>Maximum 2 marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 850417,
+        "content": "Construct code using a switch statement that performs different actions when a variable choice has values 1, 2, or 3.",
+        "markscheme": "- Correct switch statement syntax with parentheses and curly braces <marks>1 mark</marks>\n\n- Cases for values 1, 2, and 3 correctly defined using `case` keyword <marks>1 mark</marks>\n\n- Meaningful actions/code within each case block <marks>1 mark</marks>\n\n- Either break statements after each case OR default case included <marks>1 mark</marks>\n\nExample solution:\n```java\nswitch (choice) {\n    case 1:\n        // Action for choice 1\n        break;\n    case 2:\n        // Action for choice 2\n        break;\n    case 3:\n        // Action for choice 3\n        break;\n    default:\n        // Default action\n        break;\n}\n```\n\n<note>Accept any reasonable actions within the case blocks</note>\n\n<commonMistake>Missing break statements can cause fall-through behavior</commonMistake>\n\n<examTip>Remember to include curly braces {} around the entire switch statement</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 850418,
+        "content": "Define the term 'signature' of a method and describe what it includes.",
+        "markscheme": "- The signature of a method includes the method's name and parameter list (types and order of parameters) <marks>1 mark</marks>\n\n- It uniquely identifies a method within a class <marks>1 mark</marks>\n\n<note>Maximum 2 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 851055,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "82a0f8eb-c2e4-4ad5-a5e9-15800ba47c31",
+    "specification": "A company is developing a simple calculator application in Java. The application will perform basic arithmetic operations like addition, subtraction, multiplication, and division.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459732,
+        "content": "Define the term 'primitive data type' in programming.",
+        "markscheme": "- A primitive data type is a basic data type provided by a programming language as a building block <marks>1 mark</marks>\n\n- It represents simple values and is not composed of other data types <marks>1 mark</marks>\n\n- Examples include int, double, char, boolean <marks>1 mark</marks>\n\n<note>Maximum 2 marks total</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459733,
+        "content": "Describe the uses of the primitive data types int and double in this calculator application.",
+        "markscheme": "- Uses of `int`:\n  - Represents integer values without decimal points <marks>1 mark</marks>\n  - Used for operations requiring whole numbers, such as counting or indexing <marks>1 mark</marks>\n\n- Uses of `double`:\n  - Represents floating-point numbers with decimal points <marks>1 mark</marks>\n  - Necessary for calculations involving fractions or precise decimal values, such as division results <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459734,
+        "content": "Construct code that declares two variables of type double, assigns them values, and calculates their sum.",
+        "markscheme": "- Declare two variables of type double <marks>1 mark</marks>\n```java\ndouble num1;\ndouble num2;\n```\n\n- Assign values to the variables <marks>1 mark</marks>\n```java\nnum1 = 5.5;\nnum2 = 3.2;\n```\nor\n```java\ndouble num1 = 5.5;\ndouble num2 = 3.2;\n```\n\n- Calculate sum of the two variables <marks>1 mark</marks>\n```java\ndouble sum = num1 + num2;\n```\n\n- Output or store the result <marks>1 mark</marks>\n```java\nSystem.out.println(\"The sum is: \" + sum);\n```\n\n<note>Accept any valid variable names and numeric values</note>\n\n<note>Accept any valid output format that displays the result</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 852675,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9a5514bc-db9c-4d6e-8622-999f685ee6d5",
+    "specification": "The following code implements the Parcel class used in the delivery company's program. \n```\npublic class Parcel\n{ \n\tprivate int trackingID;\n\tprivate double weight; \n\tpublic String destinationAddress; \n\tpublic String originAddress; \n\tpublic Parcel(int ID) { \n\t\ttrackingID = ID; weight = 0; \n\t} \n\tpublic void setWeight(double newWeight) { \n\t\tweight = newWeight; \n\t} \n\tpublic double getWeight() { \n\t\treturn weight; \n\t}\n}\n```\n The origin and destination addresses are stored in a Parcel object as simple strings. However, addresses are complex and there are a lot of different pieces of information that may or may not be present such as a first name or a business name, in addition to house number, street name, city and country. It has been decided to create a new Address class to handle this information.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998949,
+        "content": "Outline one advantage of using standard library collections.",
+        "markscheme": "Award [1 mark] for stating an advantage and [1 mark] for a more complete outline, up to [2 marks max].\n\nExample:\nSupports code reuse;\nProgrammers can select an appropriate object class from the library and not have to design, implement and test it;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998950,
+        "content": "Describe two ways in which programming by a team differs from programming by an individual working alone.",
+        "markscheme": "Award [1 mark] for stating the difference and [1 mark] for describing it, for two differences, up to [4 marks max].\n\nExample:\nProgrammers can be specialized;\nSome programmers can develop special expertise in testing, while others focus on User Interfaces, etc; Information hiding can be used to reduce module dependencies;\nDifferent programmers can work on different classes independently because the internals of those classes are hidden;\nEasier to resolve problems when many heads;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998951,
+        "content": "State the appropriate data type to be used in the Address class to store the street name.",
+        "markscheme": "String;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998952,
+        "content": "State the appropriate data type to be used in the Address class to store the building number.",
+        "markscheme": "int;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998953,
+        "content": "State the appropriate data type to be used in the Address class to store an indication of whether or not this is a business address.",
+        "markscheme": "Boolean;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998954,
+        "content": "Identify the changes to the Parcel class that will be needed to make use of the new Address class.",
+        "markscheme": "It needs to modify the instance variable declarations;\n\nChange the formal parameters of the constructor;\nAdd \"get\" and \"set\" methods;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998955,
+        "content": "Outline how these two new classes can be created with minimal duplication of code.",
+        "markscheme": "Inheritance avoids duplicating code in the two new classes;\n\nThe new DestinationAddress class will have a member variable to store the special delivery instructions;\nThe OriginAddress class will have a member variable indicating where the parcel was collected from;\nThey will inherit common attributes from the parent;\nExamples of these;",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323835,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9deb3117-2148-470e-8489-5d090ad31e1d",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331119,
+        "content": "Consider the following code fragment\n\n```\nTrain A = new Train(123);\nEngine B = new Engine(7);\nA.addEngine(B);\nWagon C = new Wagon(23);\nA.addWagon(C);\nWagon D = new Wagon(66);\nA.addWagon(D);\nWagon E = new Wagon(71);\nA.addWagon(E);\nA.addEngine(new Engine(9));\n```\n\nDraw the mEngines array after the code fragment has been executed.",
+        "markscheme": "Award [1 mark] for showing the correct engines (7 and 9). Award [1 mark] for showing the engines in the correct order.\n\n| [0] | [1] | [2] | ... |\n| :--- | :--- | :--- | :--- |\n| 7 | 9 |  |  |",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331120,
+        "content": "State the value of mEngineCount after the code fragment has been executed.",
+        "markscheme": "2 ;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331121,
+        "content": "Draw the mWagons array after both the code fragment above and the code fragment below have been executed.\n\n```\nWagon F = A.removeWagon();\nF = A.removeWagon();\nA.addWagon(new Wagon(214));\n```",
+        "markscheme": "Award [1 mark] for showing the correct Wagons (23 and 214). Award [1 mark] for showing the wagons in the correct order.\n\n| [0] | [1] | [2] | ... |\n| :--- | :--- | :--- | :--- |\n| 23 | 214 |  |  |",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331122,
+        "content": "Construct the getWeight() method in the Wagon class that returns the total combined weight of the parcels currently in the wagon and the wagon itself.",
+        "markscheme": "Award [1 mark] for calling getweight () on parent class.\n\nAward [1 mark] for adding weight of individual parcels in a loop.\nAward [1 mark] for using correct loop index endpoints.\nAward [1 mark] for returning the correct value.\n\nExample:\n\n```\npublic double getWeight()\n    double totalWeight = super.getWeight(); // or totalWeight=32000\n    for(int i=0; i < mParcelCount; i++)\n    {\n        totalWeight += mParcels[i].getWeight();\n    }\n    return totalWeight;\n}\n```",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331123,
+        "content": "Construct the getWeight() method in the Train class that returns the total combined weight of all the parcels, engines and wagons in a train.",
+        "markscheme": "Award [1 mark] for intitializing total weight to zero. Award [1 mark] for correctly adding the weights of all the engines. Award [1 mark] for correctly adding the weights of all the wagons. Award [1 mark] for returning the correct value.\n\n```\nExample:\npublic double getWeight()\n{\n    double totalWeight = 0;\n    for (int i = 0; i < mEngineCount; i++ )\n    {\n        totalWeight += mEngines[i].getWeight();\n    }\n    for (int i = 0; i < mWagonCount; i++ )\n    {\n        totalWeight += mWagons[i].getWeight();\n    }\n    return totalWeight;\n}\n```",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331124,
+        "content": "Explain why having a getWeight() method in both the Train and Wagon classes does not cause a compiler error, even though the Train class does not inherit from the RollingStock class.",
+        "markscheme": "The compiler can tell which is which;\n\nThe compiler checks to see what class of object the method is being invocated on and therefore choose the correct one; They are in different classes;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157252,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-14N.2.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a43731ce-58be-4b3e-ad7c-1617d8cfebae",
+    "specification": "A social media app uses a Message class to represent user messages.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459744,
+        "content": "Define the term 'method signature'.",
+        "markscheme": "- Method signature consists of the method name and parameter list <marks>1 mark</marks>\n\n- Parameter list includes types and order of parameters, uniquely identifying a method within a class <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459745,
+        "content": "Explain why the return type is not part of the method signature.",
+        "markscheme": "- Method signature consists of method name and parameter list <marks>1 mark</marks>\n\n- Return type is not included because compiler cannot differentiate between methods with same name/parameters but different return types <marks>1 mark</marks>\n\n<note>Both points needed for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459746,
+        "content": "Construct a method in the Message class called send that takes a User object as a parameter and returns a boolean indicating success.",
+        "markscheme": "- Correct method signature: `public boolean send(User user)` <marks>1 mark</marks>\n\n- Method logic includes attempt to send message to user <marks>1 mark</marks>\n\n- Returns boolean value indicating success/failure of send operation <marks>1 mark</marks>\n\n- Includes appropriate comments and/or exception handling <marks>1 mark</marks>\n\nExample implementation:\n```java\npublic boolean send(User user) {\n    try {\n        // Attempt to send message to user\n        boolean success = messageService.sendTo(user, this);\n        return success;\n    } catch (MessageException e) {\n        // Handle any sending errors\n        return false;\n    }\n}\n```\n\n<note>Award marks for alternative valid implementations that meet the core requirements</note>\n\n<examTip>Remember to include both the return type and parameter type in the method signature</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 859220,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a54a6664-0899-438e-b0bc-709905dd708b",
+    "specification": "A software application needs to support multiple languages.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459786,
+        "content": "Discuss one feature of modern programming languages that enables internationalization.",
+        "markscheme": "- Support for Unicode character encoding allowing representation of characters from different languages/scripts <marks>1 mark</marks>\n\n- Built-in libraries for localization and internationalization (e.g., handling date formats, currency, translations) <marks>1 mark</marks>\n\n- Resource bundles to manage different language resources <marks>1 mark</marks>\n\n<note>Award maximum 2 marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459787,
+        "content": "Explain how using Unicode character sets supports internationalization.",
+        "markscheme": "- Unicode provides a unique code point for every character, regardless of platform, program, or language <marks>1 mark</marks>\n\n- Allows software to represent text in any language, supporting multilingual data <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459788,
+        "content": "Describe two ethical obligations of programmers when developing software for a global audience.",
+        "markscheme": "- Respect cultural diversity <marks>1 mark</marks>\n  - Ensure content is appropriate and sensitive to different cultures\n  - Avoid offensive or culturally insensitive material\n\n- Accessibility <marks>1 mark</marks>\n  - Make software usable by people with disabilities\n  - Implement features like text-to-speech, adjustable text sizes, etc.\n\n### Alternative Answer\n\n- Privacy and data protection <marks>1 mark</marks>\n  - Protect user data according to international laws and regulations\n  - Be transparent about data usage and obtain consent <marks>1 mark</marks>\n\n<note>Award maximum 2 marks for any two ethical obligations fully explained</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 795638,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b67f7859-4ee3-4e51-bbea-a4bff5870547",
+    "specification": "An online store uses a Product class to represent items for sale.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459738,
+        "content": "Define the terms 'accessor method' and 'mutator method'.",
+        "markscheme": "- Accessor method: A method used to retrieve the value of a private instance variable <marks>1 mark</marks>\n\n- Often called a 'getter' method <marks>1 mark</marks>\n\n- Mutator method: A method used to modify or set the value of a private instance variable <marks>1 mark</marks>\n\n- Often called a 'setter' method <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459739,
+        "content": "Explain why accessor and mutator methods are important in object-oriented programming.",
+        "markscheme": "- Provide controlled access to private instance variables <marks>1 mark</marks>\n\n- Help in encapsulation by preventing unauthorized access and modification of data <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459740,
+        "content": "Construct accessor and mutator methods for the instance variable price (double) in the Product class.",
+        "markscheme": "- Correct accessor method signature `public double getPrice()` <marks>1 mark</marks>\n\n- Return statement `return price;` <marks>1 mark</marks>\n\n- Correct mutator method signature `public void setPrice(double price)` <marks>1 mark</marks>\n\n- Assignment statement `this.price = price;` <marks>1 mark</marks>\n\n<note>Full solution:\n```java\npublic double getPrice() {\n    return price;\n}\n\npublic void setPrice(double price) {\n    this.price = price;\n}\n```\n</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 862795,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d1d2bf78-1433-4967-a8ac-fc13834a2713",
+    "specification": "The global variable `tables`is declared as follows:\n\n`Payment[] tables = **new** Payment[50]`;\n\nThe indices in this array represent the table number, so `tables[1]`is a `Payment`object for the customers occupying table number 1.\n\nThe driver (main) class contains the following code. **Note**: You can assume that all appropriate accessor and mutator methods have been included in their respective classes.\n\ntables\\[1\\] = **new** Payment();  \ntables\\[2\\] = **new** Payment();  \nFoodItem a  = **new** FoodItem('f102', 2);  \nFoodItem b  = **new** FoodItem('f100', 1);  \nDrinkItem c = **new** DrinkItem('d102', 3);  \ntables\\[1\\].addFoodItem(a);  \ntables\\[1\\].addFoodItem(b);  \ntables\\[2\\].addDrinkItem(c);  \ntables\\[2\\].addDrinkItem(new DrinkItem('d103',1));  \nSystem.out.println(tables\\[1\\].getFiCount());  \nSystem.out.println(Payment.getFoodTax());  \nSystem.out.println(tables\\[2\\].getDi(1).getItemCode());\n\nThe price of each item is stored in an object of the `Item`class.  \nThe class is outlined below:\n\n**public class** Item  \n{  \n  **private** String code;    // item code  \n  **private** String name;    // item name  \n  **private double** price;   // unit price before tax  \n  // all accessor, mutator and constructor methods are included  \n}\n\nAll of the objects in this class are held in the global array `pl`according to the following declaration:\n\n`Item[] pl = new Item[200]`;\n\n**Note**: The number of objects held in this array will change from week to week.\n\nThe method `findPrice(Item[] pl, String c)`in the `Payment`class looks up and returns the price of the item with code `c`.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 12552,
+        "content": "State the output after this code is executed.",
+        "markscheme": "_Award **\\[1\\]** for each correct value_.  \n2;  \n0.2;  \nd103;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 12553,
+        "content": "Construct statements, in code, that will print out the following:The number of drink items ordered by table 40.",
+        "markscheme": "`System.out.println(tables[40].getDiCount())`;\n\n_Allow variations of the `get`method name_\n\n_**Note**: Ignore minor syntax errors._",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 12554,
+        "content": "Construct statements, in code, that will print out the following:The item code of the third food item ordered by table 2.",
+        "markscheme": "`System.out.println(tables[2].getFi(2).getItemCode());`\n\n_Allow variations of the `get`method name_\n\n_**Note**: Ignore minor syntax errors._",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 12555,
+        "content": "Construct the method `findPrice()`. You may assume that the item exists in the array.",
+        "markscheme": "_Award marks as follows up to **\\[6 max\\]**._  \n_Award **\\[1\\]** for correct initialization._  \n_Award **\\[2\\]** for loop that checks entries, but has early exit._  \n_Award **\\[1\\]** for a loop that checks all 200 entries with no early exit._  \n_Award **\\[1\\]** for correct assignment._  \n_Award **\\[1\\]** for correct comparison._  \n_Award **\\[1\\]** for correct return value._  \n_Award **\\[1\\]** for both the assignment and comparison **IF** `get`methods are not used._\n\npublic static double findPrice(Item\\[\\] pl, String c)  \n{  \n  int x = 0;  \n  double price = 0.0;  \n  boolean found = false;  \n  while(!found)  \n  {  \n    if ((pl\\[x\\].getCode()) == c)  \n    {  \n      price = pl\\[x\\].getPrice();  \n      found = true;  \n    }  \n    x++;  \n  }  \n  return price;  \n}",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 12556,
+        "content": "When a customer wishes to pay the bill, the calculateBill() method is called. If the bill was for table 10 then the following call would be made:\n\n`**double** finalBill = tables[10].calculateBill(Item[] pl)`;\n\nConstruct the `calculateBill()`method. You should make use of any previously defined methods.",
+        "markscheme": "_Award marks as follows up to **\\[7 max\\]**._  \n_Award **\\[1\\]** for correct method header._  \n_Award **\\[1\\]** for correct initialization._  \n_Award **\\[1\\]** for correct loop._  \n_Award **\\[1\\]** for finding item code._  \n_Award **\\[1\\]** for use of `findPrice`method._  \n_Award **\\[2\\]** for the calculation if completely correct, award only **\\[1\\]** if taxes are wrong and/or no use of accessor._  \n_Award **\\[1\\]** for consideration of both food and drink objects (whether correct or not);_\n\npublic double calculateBill(Item\\[\\] pl)  \n{  \n  double total = 0.0;  \n  \n  for(int x = 0; x < fiCount; x++)  \n  {  \n    String c = fi\\[x\\].getItemCode();  \n    double price = findPrice(pl,c);  \n    total = total + fi\\[x\\].getQuantity()\\*price\\*(1 + foodTax);  \n  }  \n  \n  for(int y = 0; y < diCount; y++)  \n  {  \n    String c = di\\[y\\].getItemCode();  \n    double price = findPrice(pl,c);  \n    total = total + di\\[y\\].getQuantity()\\*price\\*(1 + drinkTax);  \n  }  \n  return total;  \n}",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1160054,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.11"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d4aa9e5f-718d-4824-8b04-79abb88a0fd8",
+    "specification": "A programmer is writing code that needs to handle unexpected conditions gracefully.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459819,
+        "content": "Explain the ethical obligations of programmers in testing and releasing software products.",
+        "markscheme": "- Ensure software reliability through thorough testing to minimize bugs and defects <marks>1 mark</marks>\n\n- Prevent potential harm by avoiding risks that could lead to:\n  - Financial losses\n  - Data breaches \n  - Physical harm to users\n<marks>1 mark</marks>\n\n- Practice transparency by:\n  - Informing users of known issues\n  - Documenting software limitations\n<marks>1 mark</marks>\n\n- Maintain professional responsibility through:\n  - Following legal requirements\n  - Adhering to data protection regulations\n  - Upholding quality standards\n<marks>1 mark</marks>\n\n<note>Maximum 4 marks total</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459820,
+        "content": "Discuss why acknowledging the work of other programmers is important in software development.",
+        "markscheme": "- Respect for intellectual property and contributions of others <marks>1 mark</marks>\n\n- Encourages collaboration and trust within the programming community <marks>1 mark</marks>\n\n- Avoids legal issues related to plagiarism and copyright infringement <marks>1 mark</marks>\n\n<note>Maximum 2 marks total</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459821,
+        "content": "Define the term 'identifier' in programming and give an example.",
+        "markscheme": "- An identifier is a name given to a variable, method, class, or other entity in code to identify it <marks>1 mark</marks>\n\n- Example: `totalScore` could be an identifier for a variable holding a score total <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 804896,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e49a6372-fada-44e2-bc86-f2c85256e0b0",
+    "specification": "A school management system includes a Student class with instance variables to store student information.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459735,
+        "content": "Define the term 'instance variable'.",
+        "markscheme": "- An instance variable is a variable defined in a class for which each instantiated object of the class has its own copy <marks>1 mark</marks>\n\n- It represents the attributes or properties of an object <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459736,
+        "content": "Explain the difference between an 'instance variable' and a 'local variable' in the context of the Student class.",
+        "markscheme": "- Instance variable:\n  - Declared within a class but outside any method <marks>1 mark</marks>\n  - Accessible by all methods of the class and exists as long as the object exists <marks>1 mark</marks>\n\n- Local variable:\n  - Declared within a method <marks>1 mark</marks>\n  - Accessible only within that method and exists only during the method execution <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459737,
+        "content": "Construct the constructor method for the Student class that initializes the instance variables name (String) and age (int).",
+        "markscheme": "- Correct constructor method signature `public Student(String name, int age)` <marks>1 mark</marks>\n\n- Initializing name parameter with instance variable `name = name` or `this.name = name` <marks>1 mark</marks>\n\n- Initializing age parameter with instance variable `age = age` or `this.age = age` <marks>1 mark</marks>\n\n- Appropriate use of `this` keyword to distinguish instance variables from parameters <marks>1 mark</marks>\n\n<note>Award full marks for either using this keyword or not, as long as the code functions correctly</note>\n\nExample solution:\n```public class Student {\n    private String name;\n    private int age;\n\n    public Student(String name, int age) { // Constructor method\n        this.name = name;\n        this.age = age;\n    }\n}\n\n```",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 871898,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e7b18e54-053c-43c8-8232-b669dcba4975",
+    "specification": "An inventory system uses an array to store product quantities.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459780,
+        "content": "Construct code to declare a static array quantities of integers with a size of 10.",
+        "markscheme": "- Correct declaration of array with keyword `int[]` <marks>1 mark</marks>\n\n- Correct initialization with `new int[10]` and size 10 <marks>1 mark</marks>\n\nExample solution:\n```java\nint[] quantities = new int[10];\n```\n\n<note>Both elements must be present for full marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459781,
+        "content": "Write a loop that initializes each element of the array quantities to zero.",
+        "markscheme": "- Correct loop structure (e.g., for/while loop with initialization, condition, increment) <marks>1 mark</marks>\n\n- Loop iterates through complete array using valid index range/length <marks>1 mark</marks>\n\n- Assignment of 0 to each array element using correct array syntax <marks>1 mark</marks>\n\nExample solution:\n```java\nfor (int i = 0; i < quantities.length; i++) {\n    quantities[i] = 0;\n}\n```\n\n<note>Alternative valid solutions using while or do-while loops are acceptable</note>\n\n<commonMistake>Using <= instead of < in array length comparison</commonMistake>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459782,
+        "content": "Explain why static arrays have fixed sizes and one disadvantage of this in programming.",
+        "markscheme": "- Static arrays have fixed sizes because the size is determined at compile time <marks>1 mark</marks>\n\n- Disadvantage: Cannot adjust to accommodate more elements if needed, leading to potential wasted space or insufficient capacity <marks>1 mark</marks>\n\n<note>Award maximum 2 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 825677,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f61c8460-f6bb-45b4-ae41-ba4500d6630e",
+    "specification": "An application requires a class Counter that can be incremented or reset.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459813,
+        "content": "Construct the Counter class with an instance variable count initialized to zero, and methods increment() and reset().",
+        "markscheme": "- Class declaration with private instance variable `count` <marks>1 mark</marks>\n\n- Constructor or direct initialization of `count` to 0 <marks>1 mark</marks>\n\n- `increment()` method implementation that adds 1 to `count` <marks>1 mark</marks>\n\n- `reset()` method implementation that sets `count` to 0 <marks>1 mark</marks>\n\nExample solution:\n```java\npublic class Counter {\n    private int count = 0;  // instance variable with initialization\n\n    public void increment() {\n        count++;\n    }\n\n    public void reset() {\n        count = 0;\n    }\n}\n```\n\n<note>Alternative initialization using constructor is also acceptable:\n```java\npublic class Counter {\n    private int count;\n    \n    public Counter() {\n        count = 0;\n    }\n    // ... other methods\n}\n```\n</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459814,
+        "content": "Explain the difference between a 'class' and an 'object' in object-oriented programming.",
+        "markscheme": "- A class is a blueprint or template that defines the structure and behavior of objects <marks>1 mark</marks>\n\n- An object is an instance of a class; it is created based on the class definition and can have its own state <marks>1 mark</marks>\n\n<note>Maximum 2 marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459815,
+        "content": "Define the term 'constructor' and explain its purpose in the Counter class.",
+        "markscheme": "- A constructor is a special method used to initialize new objects of a class <marks>1 mark</marks>\n\n- In the Counter class, the constructor sets up the initial state, such as initializing count to zero <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 811368,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "fc4ffdee-12b7-4fcf-8142-07ad3de555fc",
+    "specification": "An employee management system uses a class Employee with some variables and methods.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459774,
+        "content": "Define the terms private and public access modifiers in object-oriented programming.",
+        "markscheme": "- Private access modifier restricts visibility to only within the class it is declared in <marks>1 mark</marks>\n\n- Private members cannot be accessed from outside the class <marks>1 mark</marks>\n\n- Public access modifier allows visibility from any other class <marks>1 mark</marks>\n\n- Public members can be accessed from outside the class <marks>1 mark</marks>\n\n<note>Maximum 4 marks total, award 2 marks for private and 2 marks for public</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459775,
+        "content": "Explain why instance variables are often declared private and methods public.",
+        "markscheme": "- Instance variables are declared private to encapsulate and protect the data <marks>1 mark</marks>\n\n- Methods are declared public to provide an interface for accessing and manipulating the object's data <marks>1 mark</marks>\n\n<note>Maximum 2 marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459776,
+        "content": "Construct the Employee class with a private instance variable salary (double) and a public method getSalary().",
+        "markscheme": "- Class declaration with correct syntax `public class Employee` <marks>1 mark</marks>\n\n- Declaration of private instance variable `private double salary` <marks>1 mark</marks>\n\n- Public method declaration `public double getSalary()` <marks>1 mark</marks>\n\n- Return statement `return salary` in getSalary() method <marks>1 mark</marks>\n\n```java\npublic class Employee {\n    private double salary;\n    \n    public double getSalary() {\n        return salary;\n    }\n}\n```\n\n<note>Maximum 4 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 826723,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]
