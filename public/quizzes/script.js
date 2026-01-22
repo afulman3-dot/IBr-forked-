@@ -868,6 +868,342 @@ Respond ONLY with valid JSON, no additional text, formatting, markdown, or spaci
         });
     }
 
+    // Audio player functionality
+    function initAudioPlayers() {
+        // Find all audio players in the document
+        const audioPlayers = document.querySelectorAll('div.w-full.rounded-2xl.bg-white');
+        
+        audioPlayers.forEach(playerContainer => {
+            const audioElement = playerContainer.querySelector('audio');
+            if (!audioElement) return;
+            
+            // Get player controls
+            const playButton = playerContainer.querySelector('button[aria-label="Play"]');
+            const backButton = playerContainer.querySelector('button[aria-label="Jump back 5 seconds"]');
+            const forwardButton = playerContainer.querySelector('button[aria-label="Jump forward 5 seconds"]');
+            const timeDisplay = playerContainer.querySelector('span.whitespace-nowrap');
+            const slider = playerContainer.querySelector('span[aria-label="Seek"]');
+            
+            if (!audioElement || !playButton || !timeDisplay || !slider) {
+                console.warn('Audio player elements not found');
+                return;
+            }
+            
+            // Get slider elements
+            const sliderTrack = slider.querySelector('span.relative.h-2');
+            const sliderFill = sliderTrack?.querySelector('span.absolute.h-full');
+            const sliderThumb = slider.querySelector('span.block.h-5.w-5');
+            
+            // Initialize variables
+            let isDragging = false;
+            let audioDuration = 0;
+            let isDurationLoaded = false;
+            
+            // Make thumb visible initially
+            if (sliderThumb) {
+                sliderThumb.style.display = 'block';
+                sliderThumb.style.position = 'absolute';
+                sliderThumb.style.top = '50%';
+                sliderThumb.style.transform = 'translate(-50%, -50%)';
+                sliderThumb.style.cursor = 'pointer';
+                sliderThumb.style.zIndex = '10';
+            }
+            
+            // Function to update slider position
+            function updateSlider() {
+                if (!isDurationLoaded || !audioElement.duration) return;
+                
+                const currentTime = audioElement.currentTime;
+                const duration = audioElement.duration || audioDuration;
+                const percentage = (currentTime / duration) * 100;
+                
+                // Clamp percentage between 0 and 100
+                const clampedPercentage = Math.max(0, Math.min(100, percentage));
+                
+                // Update fill width
+                if (sliderFill) {
+                    sliderFill.style.left = '0%';
+                    sliderFill.style.right = `${100 - clampedPercentage}%`;
+                }
+                
+                // Update thumb position
+                if (sliderThumb && sliderTrack) {
+                    // Calculate absolute position in pixels
+                    const trackRect = sliderTrack.getBoundingClientRect();
+                    const thumbPosition = (clampedPercentage / 100) * trackRect.width;
+                    
+                    // Position the thumb at the percentage
+                    sliderThumb.style.left = `${clampedPercentage}%`;
+                    sliderThumb.style.transform = 'translate(-50%, -50%)';
+                }
+            }
+            
+            // Function to seek to a specific time
+            function seekToTime(percentage) {
+                if (!isDurationLoaded || !audioElement.duration) return;
+                
+                const duration = audioElement.duration || audioDuration;
+                const targetTime = (percentage / 100) * duration;
+                
+                // Clamp time between 0 and duration
+                const clampedTime = Math.max(0, Math.min(duration, targetTime));
+                
+                audioElement.currentTime = clampedTime;
+                updateSlider();
+                updateTimeDisplay();
+            }
+            
+            // Format time as MM:SS
+            function formatTime(seconds) {
+                if (isNaN(seconds) || seconds === Infinity) return "0:00";
+                
+                const mins = Math.floor(seconds / 60);
+                const secs = Math.floor(seconds % 60);
+                return `${mins}:${secs.toString().padStart(2, '0')}`;
+            }
+            
+            // Update time display
+            function updateTimeDisplay() {
+                if (!isDurationLoaded) {
+                    timeDisplay.textContent = "0:00 / 0:00";
+                    return;
+                }
+                
+                const currentTime = formatTime(audioElement.currentTime);
+                const duration = formatTime(audioElement.duration || audioDuration);
+                timeDisplay.textContent = `${currentTime} / ${duration}`;
+            }
+            
+            // Handle click on slider track
+            function handleSliderClick(e) {
+                if (!isDurationLoaded) return;
+                
+                e.preventDefault();
+                e.stopPropagation();
+                
+                const rect = sliderTrack.getBoundingClientRect();
+                const clickX = e.clientX - rect.left;
+                const trackWidth = rect.width;
+                
+                // Calculate percentage (0 to 100)
+                const percentage = (clickX / trackWidth) * 100;
+                
+                // Seek to clicked position
+                seekToTime(percentage);
+            }
+            
+            // Handle drag on slider thumb
+            function startDrag(e) {
+                if (!isDurationLoaded) return;
+                
+                e.preventDefault();
+                isDragging = true;
+                
+                // Add event listeners for drag
+                document.addEventListener('mousemove', handleDrag);
+                document.addEventListener('mouseup', stopDrag);
+                
+                if (e.type === 'touchstart') {
+                    document.addEventListener('touchmove', handleDrag);
+                    document.addEventListener('touchend', stopDrag);
+                }
+            }
+            
+            function handleDrag(e) {
+                if (!isDragging || !isDurationLoaded) return;
+                
+                e.preventDefault();
+                
+                // Get client X position from mouse or touch event
+                let clientX;
+                if (e.type === 'mousemove') {
+                    clientX = e.clientX;
+                } else if (e.type === 'touchmove' && e.touches.length > 0) {
+                    clientX = e.touches[0].clientX;
+                } else {
+                    return;
+                }
+                
+                const rect = sliderTrack.getBoundingClientRect();
+                const dragX = clientX - rect.left;
+                const trackWidth = rect.width;
+                
+                // Calculate percentage (0 to 100)
+                let percentage = (dragX / trackWidth) * 100;
+                
+                // Clamp percentage
+                percentage = Math.max(0, Math.min(100, percentage));
+                
+                // Update slider visuals during drag
+                if (sliderFill) {
+                    sliderFill.style.left = '0%';
+                    sliderFill.style.right = `${100 - percentage}%`;
+                }
+                
+                if (sliderThumb) {
+                    sliderThumb.style.left = `${percentage}%`;
+                    sliderThumb.style.transform = 'translate(-50%, -50%)';
+                }
+                
+                // Update time display during drag (but don't seek yet)
+                const duration = audioElement.duration || audioDuration;
+                const currentTime = (percentage / 100) * duration;
+                
+                // Update just the current time in display during drag
+                const currentTimeFormatted = formatTime(currentTime);
+                const durationFormatted = formatTime(duration);
+                timeDisplay.textContent = `${currentTimeFormatted} / ${durationFormatted}`;
+            }
+            
+            function stopDrag(e) {
+                if (!isDragging) return;
+                
+                e.preventDefault();
+                isDragging = false;
+                
+                // Remove event listeners
+                document.removeEventListener('mousemove', handleDrag);
+                document.removeEventListener('mouseup', stopDrag);
+                document.removeEventListener('touchmove', handleDrag);
+                document.removeEventListener('touchend', stopDrag);
+                
+                if (!isDurationLoaded) return;
+                
+                // Get final position
+                let clientX;
+                if (e.type === 'mouseup') {
+                    clientX = e.clientX;
+                } else if (e.type === 'touchend' && e.changedTouches.length > 0) {
+                    clientX = e.changedTouches[0].clientX;
+                } else {
+                    return;
+                }
+                
+                const rect = sliderTrack.getBoundingClientRect();
+                const dragX = clientX - rect.left;
+                const trackWidth = rect.width;
+                
+                // Calculate final percentage
+                let percentage = (dragX / trackWidth) * 100;
+                percentage = Math.max(0, Math.min(100, percentage));
+                
+                // Seek to final position
+                seekToTime(percentage);
+            }
+            
+            // Play/pause functionality
+            playButton.addEventListener('click', (e) => {
+                e.stopPropagation();
+                if (audioElement.paused) {
+                    audioElement.play().catch(err => {
+                        console.error('Error playing audio:', err);
+                    });
+                } else {
+                    audioElement.pause();
+                }
+            });
+            
+            // Update play button icon based on playback state
+            function updatePlayButton() {
+                const svg = playButton.querySelector('svg');
+                if (!svg) return;
+                
+                if (audioElement.paused) {
+                    svg.innerHTML = `
+                        <path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" fill-rule="evenodd"></path>
+                    `;
+                } else {
+                    svg.innerHTML = `
+                        <path clip-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zM7 8a1 1 0 012 0v4a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v4a1 1 0 102 0V8a1 1 0 00-1-1z" fill-rule="evenodd"></path>
+                    `;
+                }
+            }
+            
+            // Jump back 5 seconds
+            if (backButton) {
+                backButton.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    if (!isDurationLoaded) return;
+                    
+                    audioElement.currentTime = Math.max(0, audioElement.currentTime - 5);
+                    updateSlider();
+                });
+            }
+            
+            // Jump forward 5 seconds
+            if (forwardButton) {
+                forwardButton.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    if (!isDurationLoaded) return;
+                    
+                    const duration = audioElement.duration || audioDuration;
+                    audioElement.currentTime = Math.min(duration, audioElement.currentTime + 5);
+                    updateSlider();
+                });
+            }
+            
+            // Add drag listeners to thumb
+            if (sliderThumb) {
+                sliderThumb.addEventListener('mousedown', startDrag);
+                sliderThumb.addEventListener('touchstart', startDrag);
+            }
+            
+            // Add click listener to slider track
+            if (sliderTrack) {
+                sliderTrack.style.cursor = 'pointer';
+                sliderTrack.addEventListener('click', handleSliderClick);
+            }
+            
+            // Audio event listeners
+            audioElement.addEventListener('loadedmetadata', () => {
+                audioDuration = audioElement.duration;
+                isDurationLoaded = true;
+                
+                if (!isNaN(audioDuration) && audioDuration > 0) {
+                    updateTimeDisplay();
+                    updateSlider();
+                }
+            });
+            
+            audioElement.addEventListener('timeupdate', () => {
+                if (!isDragging) {
+                    updateSlider();
+                    updateTimeDisplay();
+                }
+            });
+            
+            audioElement.addEventListener('play', updatePlayButton);
+            audioElement.addEventListener('pause', updatePlayButton);
+            
+            audioElement.addEventListener('ended', () => {
+                audioElement.currentTime = 0;
+                updateSlider();
+                updateTimeDisplay();
+                updatePlayButton();
+            });
+            
+            audioElement.addEventListener('error', (e) => {
+                console.error('Audio error:', audioElement.error);
+                timeDisplay.textContent = "Error / 0:00";
+            });
+            
+            // Initialize
+            updatePlayButton();
+            updateTimeDisplay();
+            updateSlider(); // Initial slider position
+            
+            // Try to load duration if already available
+            if (audioElement.readyState >= 1) { // HAVE_METADATA or higher
+                audioDuration = audioElement.duration;
+                if (!isNaN(audioDuration) && audioDuration > 0) {
+                    isDurationLoaded = true;
+                    updateTimeDisplay();
+                    updateSlider();
+                }
+            }
+        });
+    }
+
     function handleMultipleChoiceClick(event) {
         if (event.target.closest('.show-markscheme') || event.target.closest('.bloom-question-feedback')) {
             return;
@@ -1124,6 +1460,7 @@ Respond ONLY with valid JSON, no additional text, formatting, markdown, or spaci
         loadQuestionData().then(() => {
             initializeAIButtons();
             setupEventListeners();
+            initAudioPlayers();
         });
     }
 

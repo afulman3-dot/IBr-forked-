@@ -37,39 +37,9 @@ export default defineConfig({
           }
           
           if (id.includes('node_modules')) {
-            if (id.includes('@react-pdf-viewer')) {
-              return 'vendor-pdf';
-            }
             
             if (id.includes('pdfjs-dist')) {
               return 'vendor-pdfjs';
-            }
-            
-            if (id.includes('jszip')) {
-              return 'vendor-jszip';
-            }
-            
-            if (id.includes('react') || 
-                id.includes('react-dom') || 
-                id.includes('react-router-dom') ||
-                id.includes('scheduler')) {
-              return 'vendor-react-core';
-            }
-            
-            if (id.includes('@heroicons/react') || id.includes('lucide-react')) {
-              return 'vendor-icons';
-            }
-            
-            if (id.includes('fuse.js')) {
-              return 'vendor-search';
-            }
-            
-            if (id.includes('sonner')) {
-              return 'vendor-ui';
-            }
-            
-            if (id.includes('tailwindcss')) {
-              return 'vendor-styles';
             }
             
           }
