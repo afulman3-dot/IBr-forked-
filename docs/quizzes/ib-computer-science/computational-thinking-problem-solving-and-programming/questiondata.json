@@ -1,0 +1,1821 @@
+[
+  {
+    "id": "069168c6-d936-4071-831a-f303ae8e9f4f",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 20039,
+        "content": "For an identified application, explain why a binary search would be preferred to a linear search.",
+        "markscheme": "[2 max]\n\nSearching through a database of names:\n- That contains a large amount of data\n- That is already sorted\n- And needs to be searched in the least amount of time\n- Is faster because binary search divides and searches smaller blocks of data/does not have to compare each element in the list",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1094310,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-Science-18M.1.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "0f947ee9-3d1f-4840-8806-0f42144a0991",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331386,
+        "content": "Describe the steps involved in using the bubble sort algorithm to sort an array.",
+        "markscheme": "Award [4 max]:\n\n* Award [1] for looping through array\n* Award [1] for comparing each pair of adjacent items (in the array)\n* Award [1] for swapping them if they are in the wrong order\n* Award [1] for repeating this until no swaps is required (which indicates that the array is sorted)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1167234,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.1.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "14eced08-fabb-4c11-90bc-fdbe1358d69c",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331070,
+        "content": "The case study states: \"Successful implementations of genetic algorithms strike a natural balance between exploration and exploitation, and techniques such as simulated annealing can fine-tune that balance as the algorithm progresses towards convergence\" (page 7, Discussion). Discuss the role of convergence in genetic algorithms and how exploration and exploitation can affect its success.",
+        "markscheme": "Award [12 max]\n\nConvergence\n\nConvergence causes evolution to halt because precisely every individual/route in the population is identical.\nIdeally, this will be a near-optimal route.\nPremature convergence is when a GA reaches convergence but not at a near-optimal route;\nPremature convergence tends to occur when there is no mutation present (i.e. random swapping of routes), and only crossover has been used.\nNovelty search does not define progress by performance and instead rewards being different, which may assist with overcoming local minima/maxima problems.\nAs the GA approaches convergence, a stopping condition may cause the algorithm to stop.\nThe nature of the stopping condition will affect convergence.\nGAs tend to be slow so waiting until convergence may take too long.\n\nTerminating before convergence\n\nThe algorithm may be programmed to stop after a set number of generations or a specific period of time.\nSet a probability p of accepting a worse solution, where p decreases over time.\nA set number of iterations (generations) when the best route does not change. For example, if after $X$ generations, the value doesn't change, the algorithm terminates.\nSpecify a target distance for the route and run the algorithm until that distance is reached.\n\nExploration vs. exploitation\n\nEvery search algorithm addresses the exploration and exploitation of a search space (i.e. number of potential routes).\nExploration is the process of visiting entirely new regions of a search space (i.e. routes that have not been considered).\nExploitation is the process of visiting those regions of search space within the neighbourhood of previous routes (i.e. similar routes to the best solution so far).\nA search algorithm needs to establish a good ratio between exploration and exploitation to be successful.\nExploitation can be achieved by choosing certain selection types (i.e. choosing the fittest parents). Exploration can be achieved through crossover and mutation (i.e. swapping cities).\nExploration vs exploitation is a balance between the combinations of selection, crossover, and mutation.\nFor example, tournament selection with a large pool will ensure the strongest routes are chosen (exploitation). Tournament selection with a small pool may have a relatively weak route winning and move the balance towards exploration.\nExploration vs exploitation in the travelling salesman problem is which chromosomes (i.e. cities) to keep and which ones to change.\nNovelty search moves the balance towards exploration because it rewards being different, which may assist with overcoming local minima/maxima problems.\nWhen a GA finds a near-optimal local maxima a decision to carry these chromosomes (i.e. city routes) to the next generation is made. Keeping these cities is called exploitation, whereas discarding them for a potentially better global maximum is called exploration.\nThe crossover operator is used for exploring the sample space, so it is called the exploration operator, while the mutation operator is used to exploit the promising locations found by the crossover operator, so it is called the exploitation operator.\nAlgorithms may start off with higher exploration and increase exploitation over time.\nBy estimating the global optimum, it is possible to ensure that the GA does not suffer from premature convergence.\n\nSimulated annealing (SA)\n\nSA is a probabilistic technique for approximating the global optimum in a large search space (i.e. billions of potential routes).\nSuited to NP-hard optimization problems.\nAnalogous to annealing in metallurgy (how the slow cooling is implemented), the simulated annealing algorithm is interpreted as a slow decrease in the probability of accepting worse solutions as the solution space (potential routes) is explored.\nAccepting worse solutions/routes allows for a more extensive search for the global optimal solution.\nThe algorithm randomly selects a solution (i.e. route) close to the current best route; It then measures its quality (i.e. total distance of random against total distance of best route so far).\n\nConclusion\n\nA final measured conclusion is included in which the candidate links together the various points in evaluating convergence.\n\nNote that simulated annealing is not required, but credit students who mention it.\nPlease see markband on page 11.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 12,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1129304,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22N.3.HL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1f77b57d-3741-4e07-b5ee-6df570714f2d",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856312,
+        "content": "Outline the need for a translation process from high level language to machine code.",
+        "markscheme": "### Method #1\n\n- (The program written in HLL must be translated into machine code) so that the computer can execute the program; <marks>1 mark</marks>\n- as the computer only understands machine language / as code written in HLL can only be understood by humans and cannot be interpreted by the computers (which work in binary); <marks>1 mark</marks>\n\n<note>Award \\[2 max\\]</note>\n\n<totalMarks>2</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149160,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.1.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "2d3118fc-1376-41d2-ba4b-44d6f9951114",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856421,
+        "content": "Identify **one** fundamental operation of a computer.",
+        "markscheme": "### Identify one fundamental operation of a computer\n\n- Retrieve <marks>1 mark</marks>\n- Compare <marks>1 mark</marks>  \n- Store <marks>1 mark</marks>\n- Add <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856422,
+        "content": "Distinguish between fundamental and compound operations of a computer.",
+        "markscheme": "### Distinguish between fundamental and compound operations of a computer\n\n- Fundamental operation requires one machine instruction cycle/do not require the processor to go through many machine instruction cycles to reach a result <marks>1 mark</marks>\n\n- A compound operation is complex / it is an operation that involves a number of other operations to reach the result <marks>1 mark</marks>\n\n- For example, find the largest number in an array/ sort the array in ascending order etc.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149217,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.1.SL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3040586f-886a-4649-b2ab-259f577977dc",
+    "specification": "Two selection methods that could be applied to the travelling salesman problem are roulette wheel selection and tournament selection.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331069,
+        "content": "Evaluate these two selection methods.",
+        "markscheme": "Award [6 max]\n\nAward up to [3] for evaluating roulette wheel selection.\nAward up to [3] for evaluating tournament selection.\nAward up to [1] for a direct evaluation against each other.\n\nRoulette wheel selection\n\nRoutes are mapped to a roulette wheel with higher fitness routes occupying a greater area/parents occupy space that is proportional to their fitness;\nThe stochastic nature of RWS supports exploration/allows for diverse routes/any route has a chance to be selected;\nRWS is computationally intensive (because the fitness of every solution must be calculated);\nRWS can perform poorly when one parent has a very large fitness score;\nRWS (native) is biased, favouring earlier routes;\n\nTournament selection\n\nSeveral tournaments between routes chosen at random with the winners (best routes) going through to the next stage where they compete against other winners;\nTournament selection works well on parallel architectures allowing it to be scaled horizontally; Large sample tournaments only select the very strongest members (routes)/promotes elitism;\nSmaller tournaments give weaker members/routes a greater chance to move through (it limits diversity/exploration);\nTournament selection does not need to be sorted/computationally inexpensive;\nTournament selection can lead to premature convergence;\n\nDirect evaluation against each other\n\nTournament selection has been shown to outperform RWS for large populations;\nNote: Accept diagrams that evaluate the selection methods.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179674,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22N.3.HL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3c2ddb59-c3c1-4876-b728-12d58a3fc7f7",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856338,
+        "content": "Two fundamental operations of a computer are _add_ and _retrieve_. State another **two** fundamental operations.",
+        "markscheme": "### Method #1\n\n- <marks>1 mark</marks> Compare (_accept_ Check)\n- <marks>1 mark</marks> Store (_accept_ Write / Save)\n\n<note>Accept the following wording for categories of operations:\nInput (Read);\nProcessing/execution (e.g. calculate, decode, fetch, delete, evaluate, sort, transfer, transmit);\nOutput;\nControl;</note>\n\n<note>Beware of repetitions with the wording in the question paper, or repetitions between the two given examples. Marks should not be awarded twice in those cases.</note>\n\n<commonMistake>For example,\nSearch/look up, or comparable wording, are synonyms of the given Retrieve;\nInsert/put, or comparable wording, are synonyms of the given Add;\nLists of repeated arithmetic operations that fall under examples of calculations (subtract, divide, multiply, square) are all examples of calculations, and hence processing.</commonMistake>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149168,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.1.SL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3e5c83dc-3302-40e0-bf3d-5c5c218de022",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 12718,
+        "content": "Outline the need for higher level languages.",
+        "markscheme": "_Award **\\[1\\]** for the answer identifying improved programmer productivity and **\\[1\\]** for making reference to machine independence up to **\\[2 max\\]**_.\n\nHigh-level language(HLL) provides statements (for example, high level `if`(…), `while`(…) , etc.) which are not dependent on the specific machine / and ability to create various data structures;  \nWhich saves the programmer’s time;\n\nHigher level languages are closer to human language;  \nSo programmers find them easier to understand/work with than lower level languages;\n\nHLL saves programmer from knowing details of computer architecture (and using all the specific (machine) instructions);  \nSo giving more time to creating/developing the best way of coding a problem/process of coding is simpler and more understandable;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 12719,
+        "content": "Explain **two** benefits of using sub-procedures within a computer program.",
+        "markscheme": "_Award **\\[4 max\\]**_.  \n_Mark as **\\[2\\]** and **\\[2\\]**_.\n\n_Award **\\[1\\]** for an answer stressing the usefulness of sub-procedures in any of the following_:  \n_Program organization;_  \n_Program coding;_  \n_Program testing;_  \n_Maintenance;_  \n_etc._\n\n_Award **\\[1\\]** for the expansion up to **\\[2 max\\]**_.\n\nProblem could be divided into smaller/easier parts;  \nWhich means solving easier/smaller parts of the problem for one programmer;  \nOr for a team of programmers, each programmer could work on different smaller parts;\n\nSimpler testing;  \nEach part of the program could be separately tested;  \nBy the programmer who created the code or someone else in the team of programmers;\n\nReusable code;  \nSub-procedures already written/tested could be used in various programs;\n\nSimpler maintenance and changes;  \nCould be done only on required sub-programs;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 12720,
+        "content": "Identify **three** characteristics of a collection.",
+        "markscheme": "_Award **\\[3 max\\]**_.\n\n_Award **\\[1\\]** for data structure implementation/objects/elements of collections._  \n_Award **\\[1\\]** for algorithms/methods/callback functions._  \n_Award **\\[1\\]** for showing that collection reduces programming effort / increases performance (by providing efficient implementations of data structures and algorithms)._\n\n_Award marks for description of a specific example collections (in Java or any other programming language) such as arrays, dictionaries, sets, lists, trees (theyhave some characteristics in common, but also each of them has different way of organizing the data elements/objects they contain)._\n\nCollection is a container of discrete values;  \nUsually of the same type (primitive data values and also some other data structures);  \n(But) collection objects can be of different types (pointers afford a flexibility and thus collection objects permit references to any data structure as well as to primitive values);  \nCollections have a set of methods that define operations performed on the elements/objects of that collection;  \nSuch as adding/removing elements to/from collection, comparing elements of collection, searching, etc.;  \nWhich reduces programming effort (because implementations of data structures and algorithms are provided);  \nWhich increases performance of the program (because efficient implementations are provided);",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 12721,
+        "content": "Collection `NUMBERS`already exists and stores real numbers.\n\nConstruct in pseudocode an algorithm, using the access methods of a collection, which will iterate through the collection `NUMBERS`and count how many elements stored in the collection are in the interval \\[−1,1\\].\n\nThe final answer should be output.",
+        "markscheme": "_Award **\\[6 max\\]**._\n\n_Award **\\[1\\]** for initialization and for outputting **correct** result (COUNTER)._  \n_Award **\\[1\\]** for using collection methods._  \n_Award **\\[1\\]** for correct loop._  \n_Award **\\[1\\]** for retrieving a number (`ELEMENT`) from the collection._  \n_Award **\\[1\\]** for if statement within the loop._  \n_Award **\\[1\\]** for correct condition in if statement._  \n_Award **\\[1\\]** for increasing `COUNTER`if needed._\n\n_Example answer_:\n\nCOUNTER = 0  \nNUMBERS.resetNext()  \nloop while NUMBERS.hasNext()  \n  ELEMENT = NUMBERS.getNext()  \n  if ELEMENT >= −1 and ELEMENT <= 1 then // abs(ELEMENT) <= 1  \n    COUNTER = COUNTER + 1  \n  end if  \nend loop  \noutput COUNTER\n\n_**Note**: be flexible over the method names. For example, NUMBERS.getData() is acceptable instead of `NUMBERS.getNext()`_.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1151992,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "48c75bae-7c9d-450d-b5a8-137e194f7197",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856609,
+        "content": "List the output from the given algorithm for the following input.\n\n2, 6, 8, 9, 12, 15, 18, 20\n\nloop for Count from 0 to 7  \n    input NUMBER  \n    if NUMBER div 2 = NUMBER / 2 then  \n        if NUMBER div 3 = NUMBER / 3 then  \n        output NUMBER  \n        end if  \n    end if  \nend loop",
+        "markscheme": "_Award **\\[3 max\\]**_  \n6;  \n12;  \n18;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162076,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21M.1.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "54d434a9-43fb-4eb0-bf06-a96074191968",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331020,
+        "content": "Outline the need for higher level languages.",
+        "markscheme": "[2 marks]\n\nAward marks according to the following:\n\n- [1] for identifying improved programmer productivity:\n  - Higher level languages are closer to human language\n  - Programmers find them easier to understand/work with\n  - Process of coding is simpler and more understandable\n  - Saves programmer's time\n  - Ability to create various data structures\n\n- [1] for referencing machine independence:\n  - HLL provides statements (e.g. high level if(...), while(...)) which are not dependent on specific machines\n  - HLL saves programmer from knowing details of computer architecture\n  - No need to use specific machine instructions",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331021,
+        "content": "Explain two benefits of using sub-procedures within a computer program.",
+        "markscheme": "[4 marks]\n\n[2 marks]\n• Explain the usefulness of sub-procedures in any of:\n  - Program organization\n  - Program coding\n  - Program testing\n  - Maintenance\n  - Other valid aspects\n\n[2 marks]\n• Expansion of points such as:\n  - Problems can be divided into smaller, more manageable parts\n  - Enables individual programmers to work on separate components\n  - Allows for modular testing of individual components\n  - Code reusability across different programs\n  - Easier maintenance as changes can be isolated to specific sub-procedures\n  - Facilitates team collaboration with different programmers working on separate modules\n  - Simpler testing process as each sub-procedure can be tested independently\n  - More efficient debugging as issues can be isolated to specific components",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331022,
+        "content": "Identify three characteristics of a collection.",
+        "markscheme": "Award [3 max]\n\nCollections in programming languages:\n\n- Award [1] for data structure implementation/objects/elements of collections\n  - Collections are containers that store discrete values/objects\n  - Usually contain elements of the same type (primitive data or other structures)\n  - Can store objects of different types through references/pointers\n  - Examples include arrays, dictionaries, sets, lists, and trees\n\n- Award [1] for algorithms/methods/callback functions\n  - Collections provide built-in methods for common operations:\n    - Adding/removing elements\n    - Comparing elements\n    - Searching through elements\n    - Organizing/sorting data\n\n- Award [1] for showing that collections reduce programming effort/increase performance\n  - Reduces programming effort by providing pre-implemented data structures\n  - Increases program performance through efficient implementations\n  - Each collection type has specific characteristics and organization methods\n  - Built-in methods optimize common operations",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331023,
+        "content": "Construct in pseudocode an algorithm, using the access methods of a collection, which will iterate through the collection NUMBERS and count how many elements stored in the collection are in the interval [-1,1]. The final answer should be output.",
+        "markscheme": "Award [6 max]\n\nAward [1] for:\n- initialization and for outputting correct result (COUNTER)\n\nAward [1] for:\n- using collection methods\n\nAward [1] for:\n- correct loop\n\nAward [1] for:\n- retrieving a number (ELEMENT) from the collection\n\nAward [1] for:\n- if statement within the loop\n\nAward [1] for:\n- correct condition in if statement and increasing COUNTER if needed\n\nExample answer:\n```\nCOUNTER = 0\nNUMBERS.resetNext()\nloop while NUMBERS.hasNext()\n    ELEMENT = NUMBERS.getNext()\n    if ELEMENT >= -1 and ELEMENT <= 1 then // abs(ELEMENT) <= 1\n        COUNTER = COUNTER + 1\n    end if\nend loop\noutput COUNTER\n```\n\nNote: be flexible over the method names. For example, NUMBERS.getData() is acceptable instead of NUMBERS.getNext().",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 818771,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.HL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "54d434a9-43fb-4eb0-bf06-a96074191968",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331020,
+        "content": "Outline the need for higher level languages.",
+        "markscheme": "[2 marks]\n\nAward marks according to the following:\n\n- [1] for identifying improved programmer productivity:\n  - Higher level languages are closer to human language\n  - Programmers find them easier to understand/work with\n  - Process of coding is simpler and more understandable\n  - Saves programmer's time\n  - Ability to create various data structures\n\n- [1] for referencing machine independence:\n  - HLL provides statements (e.g. high level if(...), while(...)) which are not dependent on specific machines\n  - HLL saves programmer from knowing details of computer architecture\n  - No need to use specific machine instructions",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331021,
+        "content": "Explain two benefits of using sub-procedures within a computer program.",
+        "markscheme": "[4 marks]\n\n[2 marks]\n• Explain the usefulness of sub-procedures in any of:\n  - Program organization\n  - Program coding\n  - Program testing\n  - Maintenance\n  - Other valid aspects\n\n[2 marks]\n• Expansion of points such as:\n  - Problems can be divided into smaller, more manageable parts\n  - Enables individual programmers to work on separate components\n  - Allows for modular testing of individual components\n  - Code reusability across different programs\n  - Easier maintenance as changes can be isolated to specific sub-procedures\n  - Facilitates team collaboration with different programmers working on separate modules\n  - Simpler testing process as each sub-procedure can be tested independently\n  - More efficient debugging as issues can be isolated to specific components",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331022,
+        "content": "Identify three characteristics of a collection.",
+        "markscheme": "Award [3 max]\n\nCollections in programming languages:\n\n- Award [1] for data structure implementation/objects/elements of collections\n  - Collections are containers that store discrete values/objects\n  - Usually contain elements of the same type (primitive data or other structures)\n  - Can store objects of different types through references/pointers\n  - Examples include arrays, dictionaries, sets, lists, and trees\n\n- Award [1] for algorithms/methods/callback functions\n  - Collections provide built-in methods for common operations:\n    - Adding/removing elements\n    - Comparing elements\n    - Searching through elements\n    - Organizing/sorting data\n\n- Award [1] for showing that collections reduce programming effort/increase performance\n  - Reduces programming effort by providing pre-implemented data structures\n  - Increases program performance through efficient implementations\n  - Each collection type has specific characteristics and organization methods\n  - Built-in methods optimize common operations",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331023,
+        "content": "Construct in pseudocode an algorithm, using the access methods of a collection, which will iterate through the collection NUMBERS and count how many elements stored in the collection are in the interval [-1,1]. The final answer should be output.",
+        "markscheme": "Award [6 max]\n\nAward [1] for:\n- initialization and for outputting correct result (COUNTER)\n\nAward [1] for:\n- using collection methods\n\nAward [1] for:\n- correct loop\n\nAward [1] for:\n- retrieving a number (ELEMENT) from the collection\n\nAward [1] for:\n- if statement within the loop\n\nAward [1] for:\n- correct condition in if statement and increasing COUNTER if needed\n\nExample answer:\n```\nCOUNTER = 0\nNUMBERS.resetNext()\nloop while NUMBERS.hasNext()\n    ELEMENT = NUMBERS.getNext()\n    if ELEMENT >= -1 and ELEMENT <= 1 then // abs(ELEMENT) <= 1\n        COUNTER = COUNTER + 1\n    end if\nend loop\noutput COUNTER\n```\n\nNote: be flexible over the method names. For example, NUMBERS.getData() is acceptable instead of NUMBERS.getNext().",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 818771,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.HL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5afd459e-f7c7-4e28-bc4c-d3dd9efbc527",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 23032,
+        "content": "Explain why abstraction is required in the design of algorithms.",
+        "markscheme": "_Award **[3 max]**_\n\nAbstraction allows us to create a general idea of what the problem is and how to solve it.\n\nAbstraction removes all specific detail, and any patterns that will not help in solving a problem. This helps in forming a \"model\" (If designers don't abstract they may end up with the wrong solution to the problem they are trying to solve).\n\nAbstraction is widely used because there exist a number of \"patterns\" in programming that keeps repeating in every application/program.\n\nThe pattern corresponding to an issue can be found, then the abstract solution to it can be found and implemented, and the problem is solved.\n\nMost programming languages provide some built-in abstract patterns, which are easy to use (some API provides more advanced patterns).\n\nAbstraction is the process of taking away or removing characteristics from something in order to reduce it to a set of essential characteristics.\n\nIn object-oriented programming, abstraction is one of three central principles (along with encapsulation and inheritance).\n\nThrough the process of abstraction, a programmer hides all but the relevant data about an object in order to reduce complexity and increase efficiency.\n\nThe resulting object itself can be referred to as an abstraction, meaning a named entity made up of selected attributes and behavior specific to a particular usage of the originating entity. Abstraction is related to both encapsulation and data hiding.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1170877,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.1.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5da5ca2b-ffdd-420a-8fe1-fd89f962fdfe",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998907,
+        "content": "Identify **two** essential features of a computer language.",
+        "markscheme": "### Essential Features of a Computer Language\n\n- Fixed vocabulary, the language must have a defined set of keywords, symbols, and syntax rules that cannot be changed arbitrarily. <marks>1 mark</marks>\n\n- Unambiguous meaning, each statement or expression in the language must have a clear and precise meaning that can be interpreted by the computer without ambiguity. <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323803,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5f749f55-faa2-4487-92d8-ad2c6cea67b2",
+    "specification": "Two selection methods used in genetic algorithms are:\n• roulette wheel\n• truncation.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331063,
+        "content": "Compare and contrast these two selection methods.",
+        "markscheme": "Award [1 max]\nSolutions are mapped to a roulette wheel / occupying space that is proportional to their fitness; Better solutions have a greater probability of being selected / Worse solutions have a lower probability of being selected;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 819310,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.3.HL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "645f75a5-c768-4082-8dd1-f7f305afcb86",
+    "specification": "A library in a college loans books to students. The current book borrowing system, which was developed years ago, is prone to error. You are a member of the new program development team which has decided to develop a system using an object-oriented programming (OOP) approach. The team will be divided into small sub-groups. The program development team is aware of the following user requirements. - Certain books are classified as short term and can only be borrowed for 5 days. Other books are classified as long term and can be borrowed for 30 days.\n- Fines are charged at a rate of $1.50 for each day that a short term book is overdue.\n- Fines are charged at a rate of 10 cents for each day that a long term book is overdue.\n- If the overdue period exceeds 4 days for any short term loan book students are not allowed to borrow any more books and their borrowing rights are suspended; this does not apply for long term book loans.\n- Students can borrow a total of 10 books.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331159,
+        "content": "Outline two advantages that the programming team should expect from using an OOP approach.",
+        "markscheme": "Award up to [4 max].\n\nAward [1] for an advantage and [1] for an elaboration for up to two advantages.\nRe-use objects/modules across sub-groups;\nWhich will speed up development;\nWork can be split up across the sub-groups;\nWhich will speed up development;\nSub-groups can re-use objects;\nWithout having to re-program;\nQuicker to test;\nAs each module is small/independent;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331160,
+        "content": "Explain two ethical issues which should be taken into account when working on the project.",
+        "markscheme": "Award up to [4 max].\n\nAward [1] for an issue and [1] for an explanation stating its importance, for two issues, up to [4 max].\n\nTesting;\nOf system is extremely important to see that loans, fines, borrowing and rights work correctly;\n(Any one of the reasons on the list, not all required)\nAcknowledgement of code sources;\nImportant to avoid any potential legal issues;\nAccept other reasonable explanations that clearly refer to ethical aspects for the work of the programmers.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331161,
+        "content": "Outline, with direct reference to the Student class, how security can be enhanced by using encapsulation.",
+        "markscheme": "Award up to [3 max].\n\nBy using private for variables for example studentID;\nData can be protected from accidental changes;\nFrom outside the object;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331162,
+        "content": "Construct a statement to create a student object for a student with an ID of 93003 and a name of \"Smith\".",
+        "markscheme": "Award up to [2 max].\n\nStudent newStudent = new Student(93003, \"Smith\")\nAward [1] for Student newStudent\nAward [1] for new Student(93003, \"Smith\").",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331163,
+        "content": "Explain the use of the term static for the variable numBooksLoaned in the Loan class.",
+        "markscheme": "Award up to [3 max].\n\nStatic means that the variable is declared once only;\nStatic variable is a class variable not re-declared in each object;\nAnd not each time an object is created;\nThe variable represents the number of times a Loan object is created;\nAnd hence is a total of how many books have been borrowed;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331164,
+        "content": "Construct the code needed to add a loan with a book ID of 212000 and a book title of \"The Stars\" to a Student object, ST.",
+        "markscheme": "Award up to [3 max].\n\nST.addLoan (new Loan(212000, \"The Stars\"))\nAward [1] for ST . addLoan.\nAward [1] for new.\nAward [1] for Loan (212000, \"The Stars\").",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1171401,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-15M.2.SL.TZ0.10"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6accf77e-36a0-4257-b893-c2dceaef3200",
+    "specification": "RunAndBeyond is a sports knowledge website, offering expert knowledge and technical tips on sport disciplines. Official teams and associations are invited to include some of their own multimedia digital resources to RunAndBeyond. A team of triathletes, finding their sport discipline under-represented in the website, wants to contribute content for RunAndBeyond. The team intends to use a wiki in collaborating online with other similar interested groups in triathlon when creating and updating their own resource.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331329,
+        "content": "Describe how a wiki can support the ongoing collaboration in producing the triathletes' resource.",
+        "markscheme": "Award up to [3 max].\n\nNote: An expansion from the technical/computational perspective only (not sociological one) is expected about aspects of the chosen method of online interaction.\n\nAspects that can gain credit:\nEditing, permissions layer, ownership, tracking of updates, security (open to vandalism/non-monitored contributors), open source (interoperability).\n\nSoftware for wikis provides collaborative editing sharing of information of content, directly from the browser;\nUpdates are usually tracked in wikis (also to be removed afterwards) as they come from different authors / usually non-moderated / added content can also be removed later on (also by others);\nThe evolution of a wiki is more immediate and spontaneous because updates are immediately visible;\nThe wiki can easily be vandalized with incorrect/unauthoritative information, but it can also be quickly amended/corrected if this is realized quickly;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331330,
+        "content": "State the reason why the above link is a URL.",
+        "markscheme": "Award up to [1 max].\n\nIt specifies how to access the resource/show the path/contains domain name, with the ftp protocol;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331331,
+        "content": "Outline the processing that takes place when the line of code above is executed.",
+        "markscheme": "Award up to [3 max]:\n\nIt sends a GET/PHP request to the server tri-events.cc;\nTo execute en/general-info (index.php);\nAnd the result of this execution is made available to the client /browser (with ftp);\n(It specifies to use the ftp protocol to send the request and to return the resource;\n\nNote: Do not accept DNS.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331332,
+        "content": "Suggest why lossy compression should be the compression technique used.",
+        "markscheme": "Award up to [4 max].\n\nLossy compression results in files of smaller size;\nIt may be needed for video streaming because the server provides execution through scripting;\nAnd guaranteeing streaming without interruptions is a priority;\nIt may be a choice for downloading video for local execution to manage outgoing traffic on popular servers/increases the speed (using smaller files);",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331333,
+        "content": "Suggest how a dynamic web page would function in providing this service to the user.",
+        "markscheme": "Award up to [4 max].\n\nAward [1 max] for identifying a technology that is needed award up to [3 max] for an extension describing how the technology is used and interacts with other components.\n\nExample 1:\n\nAn interactive web page that has an auto-refresh/automatic update extension;\nSo that every N seconds a script is executed to reload the page;\nThe web page is linked to an underlined database/data source\nOR interrogates specific databases/news databanks;\nThat are distributed and collectively provide regular updates;\nAnd they can be displayed back using the script;\n\nExample 2:\n\nA dynamic web page equipped with a RSS feed;\nThat collects/aggregates news from sources that cover that live event;\nThe feed is in form of an update in XML;\nTherefore, it can be used to feed an underlining (distributed) database or the web page/uses syndication/can be immediately interpreted by the browser;\nAnd it can then be processed by some script to be displayed back in the original web page;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 848325,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18M.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "73dcf0c7-1f11-4ca2-b40d-62a54861c80a",
+    "specification": "A web application (app) runs on mobile devices such as smartphones and tablets. It allows users to locate their position in real time on a map, as they walk around a city, as well as the surrounding attractions. The app uses icons to represent tourist attractions such as art galleries and museums. When the user clicks on the icon, further details are shown, such as opening times. The app includes some use of client-side scripting.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331334,
+        "content": "Outline the functioning of this app. Include specific references to the technology and software involved.",
+        "markscheme": "Award up to [3 max].\n\nAward [1] for showing understanding of the need of each of the following: GPS, mapping software, underlying distributed information.\n\nThe GPS of the device gives its current location (coordinates);\nCoordinates sent out through the Internet (with 3G/4G/5G/Wifi/using the specific features of the mobile device OS);\n\nCoordinates are linked to map software (eg Googlemaps) to retrieve current's device position and neighbourhood information (using thematic databases);\n\nAnd integrated with further annotations (relative to museums) that can be provided by third-party services;\n\nOR by information incrementally gathered from users;\nOR by further databases (GIS services);\nOR by interrogating an (incremental) database accessible from the server where the app has been downloaded from, for its first installation;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331335,
+        "content": "With reference to the use on mobile devices, outline a feature of this application that may rely on client-side scripting.",
+        "markscheme": "Award up to [2 max].\n\nAward [1] for identifying a feature and award [1] for reasonable expansion of the feature up to [2 max].\n\nExample 1:\nThe design of the front-end (the user interface) with the specific mobile device;\nSo that the commands are specific (and built-in) within the device, to support interactive use;\n(With the effect that the app can be used across a range of devices and mobile operating systems;)\n\nExample 2:\nTo personalize the app with a \"history\" on the client's side, after the first use of the application;\nSo that only the new information added in the database (underlying sources used by the app) can be fetched by the client's script;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331336,
+        "content": "State two metrics used by search engines.",
+        "markscheme": "Award up to [2 max].\n\nNumber of hits;\nPopularity of linking pages;\nAmount of links to the same page departing from the source page;\nTrustworthiness of the linking domain;\nRelevance of content between source and target page;\nTime to download;\n...(there are others).",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331337,
+        "content": "Explain why maintaining a clean HTML source code of a website by removing old information optimizes the search process.",
+        "markscheme": "Award up to [5 max].\n\nOld information is more likely to be retrieved by web crawlers;\nBut this requires time to crawl;\nBut this interferes with the response time for the current search;\nAnd it may even be penalised by policies in search engines;\nWithout returning currently relevant information;\nExample of old information are old or broken links/orphan pages/old text masked by comments in the HTML code, and it can be revised from time to time;\nCleanly written code allows for a more efficient search process;\nWhich facilitates correct indexing;\nNote: Award [2 max] for a generic response",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331338,
+        "content": "Explain how a P2P network can provide more reliability than a client-server model.",
+        "markscheme": "Award up to [4 max].\n\nIn P2P all machines can interchangeably be client as well as server (no division of client-server);\nData and services can be replicated across sites, and be retrieved from them;\nServices are virtualized/reside on virtual machines;\nTherefore, if one node is unavailable the service can still be provided by resorting to other nodes;\nOR\nSystem updates can be made while not interrupting the provision of the service OR\nThe failure of a node does not imply the failure of the entire network",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1172145,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18M.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "7d6df5f1-0221-46dc-95dc-645d3dc798ca",
+    "specification": "A group of programmers are involved in creating a new software product. They create many new sub-programs but also use existing sub-programs within the product.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856610,
+        "content": "Outline why a sub-program is considered an example of abstraction.",
+        "markscheme": "### Method #1\n\nA sub-program is a named section of code that performs a specific task (in a program) / can be called by name / referred by the identifier when needed; <marks>1 mark</marks>  \nwithout knowing the details (of code and data structures) as these are wrapped / hidden within the sub-program; <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856611,
+        "content": "Evaluate the use of designing and developing different parts of software products concurrently.",
+        "markscheme": "### Method #1\n\nDifferent parts of the software product are designed and developed simultaneously/concurrently <marks>1 mark</marks>\n\nThis decreases the overall product development time/time to market <marks>1 mark</marks>\n\nLeading to improved productivity/reduced costs <marks>1 mark</marks>\n\n<commonMistake>However, concurrent development requires more resources/software developers</commonMistake>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856612,
+        "content": "Outline **one** way in which users can be informed of software updates.",
+        "markscheme": "### Method #1\nA message can be sent to the user <marks>1 mark</marks>\n- When the software is installed and registered, the user provides an email address / phone number\n- With a link to the update\n\n<note>Award maximum 2 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109018,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21N.1.HL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "7da35382-8192-4de5-8998-afe5410e7f55",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331057,
+        "content": "Compare and contrast the effectiveness of heuristic and non-heuristic algorithms for optimizing solutions.",
+        "markscheme": "Award [6 max].\n\nA heuristic is an algorithm that does not guarantee an optimal solution;\nInstead, a stopping criterion is determined before running;\nHeuristic sacrifices accuracy (optimization) for speed;\nHeuristics use randomness to escape local extrema / for exploration;\nUnlike heuristics, brute-force does not build off previous success/is entirely explorative and novel;\nGiven enough processing power/time, a brute force approach will always produce an optimal solution;\nA brute-force approach is not suitable / heuristic only suitable approach for nonpolynomial (computationally intractable) problems;\nThe number of different permutations if the number of cities is high will make the problem difficult to solve computationally;\nIn some situations, an optimal solution may be necessary ethically (e.g. where people's;\nlives are at risk) / In other situations, a non-optimal solution can be used;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1145567,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21N.3.HL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "93202afa-6423-45a5-a746-2c500d851b01",
+    "specification": "An annual cycling race is scheduled to take place between 20 cities. The race starts and finishes in the same city. All other cities on the route are visited only once. Each day, competitors race between two cities on the route. Each year, the organizers of the race plan a new route. However, an independent cycling organization has suggested that a genetic algorithm could be used instead. This has several social and ethical implications.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331067,
+        "content": "Compare and contrast the suitability of using a genetic algorithm to plan the route against the race organizers planning the route.",
+        "markscheme": "Award [4 max]\n\nGA can produce multiple potential routes more quickly than the organizers doing so manually;\nGAs calculate distances automatically whereas the organizers may make mistakes; GA only looks for the fittest(shortest) route, whereas the organizers may have other requirements (e.g. surroundings)/do not need a short route;\nThe fitness function algorithm may bias the process towards easily measurable properties rather than the more holistic subjective properties that humans make.\nGA planned routes might cause unacceptable disruptions (e.g. stop traffic flow), whereas the organizers may consider this;\nGA is not biased/does not favour any rider, whereas the organizers may plan the route to favour riders specific riders;\nGA won't consider the suitability of road surface/safety whereas the organizers may plan the route for safety/ensure roads are suitable;\nGA will not consider spectators whereas the organizers may plan the route to ensure spectators have a good view / see tourist attractions;\nGA is likely to only plan in 2D whereas the organizers might consider the terrain depth (e.g. hills, mountains);\nGA is unlikely to consider local knowledge (e.g. holidays) whereas the organizers would consider cultural/religious events;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331068,
+        "content": "After several generations of selection followed by order crossover (OX), the parent routes between eight cities have become similar:\n\n| P1 | B | A | G | C | J | D | H | E | F | I |\n| P2 | I | A | G | C | J | D | H | E | F | B |\n\nExplain why mutation would be introduced into this example.",
+        "markscheme": "Award [4 max]\n\nThe algorithm is approaching convergence;\nNo way of knowing if this is local or global optimum (so mutation will look for better routes)/has fully exploited the mating pool options;\nMutation provides a method for escaping from local optimum/allows the algorithm to explore more diverse solutions/introduces more routes;\nMutation ensures that you don't have to start again with a new set of random routes; Applying OX may not produce a new route (preserves features)/offspring route may be identical to one of the parents/ e.g. Offspring I A G C J D H E F B;\nThe search process will halt early (if only crossover is used);\nMutation ensures that the route inherited/sequence from P1 can change/be reordered; Mutation does not alter which cities are inherited from P1 and P2, just their order because to do otherwise might result in invalid routes;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109170,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22N.3.HL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9a5514bc-db9c-4d6e-8622-999f685ee6d5",
+    "specification": "The following code implements the Parcel class used in the delivery company's program. \n```\npublic class Parcel\n{ \n\tprivate int trackingID;\n\tprivate double weight; \n\tpublic String destinationAddress; \n\tpublic String originAddress; \n\tpublic Parcel(int ID) { \n\t\ttrackingID = ID; weight = 0; \n\t} \n\tpublic void setWeight(double newWeight) { \n\t\tweight = newWeight; \n\t} \n\tpublic double getWeight() { \n\t\treturn weight; \n\t}\n}\n```\n The origin and destination addresses are stored in a Parcel object as simple strings. However, addresses are complex and there are a lot of different pieces of information that may or may not be present such as a first name or a business name, in addition to house number, street name, city and country. It has been decided to create a new Address class to handle this information.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998949,
+        "content": "Outline one advantage of using standard library collections.",
+        "markscheme": "Award [1 mark] for stating an advantage and [1 mark] for a more complete outline, up to [2 marks max].\n\nExample:\nSupports code reuse;\nProgrammers can select an appropriate object class from the library and not have to design, implement and test it;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998950,
+        "content": "Describe two ways in which programming by a team differs from programming by an individual working alone.",
+        "markscheme": "Award [1 mark] for stating the difference and [1 mark] for describing it, for two differences, up to [4 marks max].\n\nExample:\nProgrammers can be specialized;\nSome programmers can develop special expertise in testing, while others focus on User Interfaces, etc; Information hiding can be used to reduce module dependencies;\nDifferent programmers can work on different classes independently because the internals of those classes are hidden;\nEasier to resolve problems when many heads;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998951,
+        "content": "State the appropriate data type to be used in the Address class to store the street name.",
+        "markscheme": "String;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998952,
+        "content": "State the appropriate data type to be used in the Address class to store the building number.",
+        "markscheme": "int;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998953,
+        "content": "State the appropriate data type to be used in the Address class to store an indication of whether or not this is a business address.",
+        "markscheme": "Boolean;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998954,
+        "content": "Identify the changes to the Parcel class that will be needed to make use of the new Address class.",
+        "markscheme": "It needs to modify the instance variable declarations;\n\nChange the formal parameters of the constructor;\nAdd \"get\" and \"set\" methods;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998955,
+        "content": "Outline how these two new classes can be created with minimal duplication of code.",
+        "markscheme": "Inheritance avoids duplicating code in the two new classes;\n\nThe new DestinationAddress class will have a member variable to store the special delivery instructions;\nThe OriginAddress class will have a member variable indicating where the parcel was collected from;\nThey will inherit common attributes from the parent;\nExamples of these;",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323835,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9deb3117-2148-470e-8489-5d090ad31e1d",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331119,
+        "content": "Consider the following code fragment\n\n```\nTrain A = new Train(123);\nEngine B = new Engine(7);\nA.addEngine(B);\nWagon C = new Wagon(23);\nA.addWagon(C);\nWagon D = new Wagon(66);\nA.addWagon(D);\nWagon E = new Wagon(71);\nA.addWagon(E);\nA.addEngine(new Engine(9));\n```\n\nDraw the mEngines array after the code fragment has been executed.",
+        "markscheme": "Award [1 mark] for showing the correct engines (7 and 9). Award [1 mark] for showing the engines in the correct order.\n\n| [0] | [1] | [2] | ... |\n| :--- | :--- | :--- | :--- |\n| 7 | 9 |  |  |",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331120,
+        "content": "State the value of mEngineCount after the code fragment has been executed.",
+        "markscheme": "2 ;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331121,
+        "content": "Draw the mWagons array after both the code fragment above and the code fragment below have been executed.\n\n```\nWagon F = A.removeWagon();\nF = A.removeWagon();\nA.addWagon(new Wagon(214));\n```",
+        "markscheme": "Award [1 mark] for showing the correct Wagons (23 and 214). Award [1 mark] for showing the wagons in the correct order.\n\n| [0] | [1] | [2] | ... |\n| :--- | :--- | :--- | :--- |\n| 23 | 214 |  |  |",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331122,
+        "content": "Construct the getWeight() method in the Wagon class that returns the total combined weight of the parcels currently in the wagon and the wagon itself.",
+        "markscheme": "Award [1 mark] for calling getweight () on parent class.\n\nAward [1 mark] for adding weight of individual parcels in a loop.\nAward [1 mark] for using correct loop index endpoints.\nAward [1 mark] for returning the correct value.\n\nExample:\n\n```\npublic double getWeight()\n    double totalWeight = super.getWeight(); // or totalWeight=32000\n    for(int i=0; i < mParcelCount; i++)\n    {\n        totalWeight += mParcels[i].getWeight();\n    }\n    return totalWeight;\n}\n```",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331123,
+        "content": "Construct the getWeight() method in the Train class that returns the total combined weight of all the parcels, engines and wagons in a train.",
+        "markscheme": "Award [1 mark] for intitializing total weight to zero. Award [1 mark] for correctly adding the weights of all the engines. Award [1 mark] for correctly adding the weights of all the wagons. Award [1 mark] for returning the correct value.\n\n```\nExample:\npublic double getWeight()\n{\n    double totalWeight = 0;\n    for (int i = 0; i < mEngineCount; i++ )\n    {\n        totalWeight += mEngines[i].getWeight();\n    }\n    for (int i = 0; i < mWagonCount; i++ )\n    {\n        totalWeight += mWagons[i].getWeight();\n    }\n    return totalWeight;\n}\n```",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331124,
+        "content": "Explain why having a getWeight() method in both the Train and Wagon classes does not cause a compiler error, even though the Train class does not inherit from the RollingStock class.",
+        "markscheme": "The compiler can tell which is which;\n\nThe compiler checks to see what class of object the method is being invocated on and therefore choose the correct one; They are in different classes;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157252,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-14N.2.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a6587057-3ac7-4f32-9490-e5f1e9e85e9e",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331064,
+        "content": "To what extent do the characteristics of genetic algorithms make them an appropriate approach to solving the route optimization problems?",
+        "markscheme": "Award [12 max]\n\nBetter essays will be structured to include the following areas:\n\n- An introduction of genetic algorithms (GAs) and route optimization and the problem of vast search space / computational intractability.\n- Advantages and disadvantages of GAs.\n- Discussion of the characteristics that influence GA outcomes (population size, population diversity, selection method, crossover technique, mutation rate, stopping conditions, and hyperparameters).\n- How GAs overcome limitations of premature convergence.\n- A final measured conclusion in which the candidate links together the various points (good and bad) in evaluating the extent GAs can solve route optimization problems.\n\n\nIntroduction\n\n- A GA is a search heuristic that a near optimal solution.\n- Based on the principle of natural selection.\n- Designed for non-polynomial (NP) / computationally intractable combinatory optimization problems.\n- GAs sacrifice accuracy for speed by using a combination of exploration and exploitation.\n- GAs are useful in problems where an optimal solution is not critical (like route optimization).\n- The route optimization in the scenario is the kind of problem where brute force is unsuitable.\n- That is because the search space is factorial $20 / 2$ or $1.216451 \\\times 10^{\\\text{sd}}$ different routes.\n\n\nDiscussion points\n\nGAs are suitable when:\n\n- An optimal solution is not required.\n- A deterministic algorithm is unavailable or impractical.\n- Other heuristic methods are difficult to implement.\n\n\nAdvantages\n\n- Relatively easy to understand and implement.\n- Can be easily configured using initialisation parameters.\n- Can find near-optimal solutions in a much shorter time than other methods.\n- Can use parallel sampling of the search space.\n- Variety of approaches can be used including selection method, crossover technique, simulated annealing, and novelty search.\n- Different techniques can be combined to improve performance (e.g. truncation selection may be used to provide an initial mating pool then switched to roulette wheel selection).\n- A terminating condition can be used (e.g. time, number of generations) to limit the algorithms to use only the available time (e.g. before Lotte leaves).\n- Techniques such as simulated annealing can combine early exploration and later exploitation of the problem space.\n- Many implementations of GAs are readily available and require no specific algorithm development.\n\n\nDisadvantages\n\n- Not guaranteed to find the optimum solution.\n- Prone to converge prematurely on a local optimum, exploring only a small part of the solution space.\n- The population may not converge at all.\n- Because of the random aspect, the algorithm will miss good solutions and, even when it finds them, may destroy them with mutation.\n- The performance of the algorithm may be highly sensitive to initial conditions (initial population, mutation rate) or other arbitrary choices, such as selection or crossover methods.\n- The selection of these initial conditions is mostly by trial and error.\n- They only take consider the quantitative data which is available (in this case distance between cities) and do not consider qualitative data (eg. driving conditions, road closures etc).\n- They require some expertise to run effectively (ie. correctly set up initialisation parameters, choose appropriate selection strategy etc).\n- Due to the \"trial and error\" nature, a GA is not able to \"explain\" how it arrived at the near optimum solution.\n\n\nCharacteristics that might be discussed\n\n- Since GAs are so dependent on initial conditions, it often happens that they are run with a range of different sets of initial conditions, in order to find fruitful ones.\n- All of the initial conditions affect the others so the balance between them is difficult to determine.\n- One GA can be used to find a set of initial conditions for another.\n- Initial populations can be 'seeded' with better-than-average solutions.\n- It is difficult to choose the ideal population size (too large and the algorithm runs slowly but too small and it lacks diversity).\n- The mutation rate can be varied during the run. For example, mutation can be high at the beginning (exploration) and decrease as the algorithm progresses (exploitation), or it can be tied to an indicator of the current diversity of the population.\n- The method of calculating the fitness value can slow down GAs.\n- The method of terminating the algorithm may affect the solution.\n- Stopping conditions include a set number of iterations/specified run time/ minimum target distance/frequency of better solutions found or a combination of these.\n- Novelty search can be used to preserve diversity in the population.\n- The balance between exploration and exploitation is the key to a successful algorithm;\n- Both necessary but fundamentally opposed to each other.\n- Functional Programming.\n\n\nConclusion\n\nAny reasoned conclusion is fine. For example:\nIn this scenario with only 20 cities, a GA is not appropriate because alternative methods such as the route inspection algorithm would be more suitable. Besides, the distance covered may not be the most important aspect of the tour. Particular sites of interest or events occurring on a particular day might be more important than a near-optimal route based on distance only.\n\nA GA is a suitable solution because a brute force approach on a home laptop would be computationally intractable and an optimal route is not required, any near-optimal one is fine. Since GAs are likely to be easier to implement than other heuristic approaches, a high school student may find it the best solution for their purpose.\n\nPlease see markband below.\n\n| Marks | Level descriptor |\n| :---: | :---: |\n| No marks | - No knowledge or understanding of the relevant issues and concepts. <br> - No use of appropriate terminology. |\n| Basic <br> $1-3$ <br> marks | - Minimal knowledge and understanding of the relevant issues or concepts. <br> - Minimal use of appropriate terminology. <br> - The answer may be little more than a list. <br> - No reference is made to the information in the case study or independent <br> research. |\n| Adequate <br> $4-6$ <br> marks | - A descriptive response with limited knowledge and/or understanding of the <br> relevant issues or concepts. <br> - A limited use of appropriate terminology. <br> - There is limited evidence of analysis. <br> - There is evidence that limited research has been undertaken. |\n| Competent <br> 7-9 <br> marks | - A response with knowledge and understanding of the related issues and/or <br> concepts. <br> - A response that uses terminology appropriately in places. <br> - There is some evidence of analysis. <br> - There is evidence that research has been undertaken. |\n| Proficient <br> 12-12 <br> marks | - A response with a detailed knowledge and clear understanding of the <br> computer science. <br> - A response that uses terminology appropriately throughout. <br> - There is competent and balanced analysis. <br> - Conclusions are drawn that are linked to the analysis. <br> - There is clear evidence that extensive research has been undertaken. |",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 12,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1174524,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.3.HL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ad054e8f-8b6b-409e-8ecd-36e69373d4f3",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 829643,
+        "content": "Outline the differences between a _variable_ and a _constant_.",
+        "markscheme": "_Award **[2 max]**_\n\nThe value of a variable can change while value of a constant does not change;\n\nDuring program execution/ during run-time / while stored in the memory;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1117154,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21M.1.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b464123a-f638-4107-ad0e-9700da28db7c",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 12533,
+        "content": "Compilers translate source code into object code. Identify **two** other operations performed by a compiler.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \nPre-processing;  \nLexical analysis;  \nParsing;  \nSemantic analysis;  \nSyntax analysis;  \nLinking;  \nOptimisation;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1158475,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.1.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b4e8cc7b-41f8-487f-9614-d7335b7a3b64",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331059,
+        "content": "Outline what is meant by a heuristic algorithm.",
+        "markscheme": "Award [2 max]\n\nA heuristic does not guarantee an optimal solution/finds an approximate solution;\nHeuristics produce a solution relatively quickly/sacrifices optimisation accuracy for speed;\nUsed when exact algorithms (e.g. brute force) are impractical/used for computationally intractable problems;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331060,
+        "content": "Identify two reasons why premature convergence may occur.",
+        "markscheme": "Award [2 max]\n\nSmall (initial) population/Lack of diversity in (initial) population;\nFailure to preserve population diversity/Genes of high rated individuals dominate the population early in the process;\nLow/zero mutation rate;\nStopping condition occurs too soon;\nSelection strategy that reduces diversity/Elitism;\nCrossover strategy that reduces diversity;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1175203,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.3.HL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b5163c70-c3da-4b10-bac2-85e94ea3dabc",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856578,
+        "content": "Outline **one** difference between a bubble sort algorithm and a selection sort algorithm.",
+        "markscheme": "### Method #1\n- Bubble sort swaps adjacent items <marks>1 mark</marks>\n- Selection sort finds the next smallest (each time it goes through the list) <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856579,
+        "content": "Outline what is meant by a sorting algorithm.",
+        "markscheme": "<markscheme>\n### Method #1\n\nA sorting algorithm is a method for reorganizing a number of items; <marks>1 mark</marks>\n\ninto a specific order (such as alphabetical order, highest-to-lowest value); <marks>1 mark</marks>\n\n### Method #2\n\nSorting algorithm performs specific operations on the input list/array; <marks>1 mark</marks>\n\nIn order to deliver ordered list/array as output; <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>\n</markscheme>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1128946,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21N.1.HL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b7d8a75b-f33e-42c5-9ed6-d71a96b8ff40",
+    "specification": "The following example shows two tours of ten cities (A–J) that are to be used to produce a new tour using the order crossover (OX) method. Parent 1\n| B | G | H | D | E | C | J | F | I | A | Parent 2\n| A | E | I | D | G | F | J | C | H | B | Copy and complete the tables below to calculate the offspring.\nThe initial sub-sequence of the offspring has been completed in the first row. Offspring\n| | | H | D | E | C | J | | | |",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331061,
+        "content": "Complete the tables to calculate the offspring.",
+        "markscheme": "Award [4 max]\n\nAward [1] for two values correctly entered;\nAward [2] for three values correctly entered;\nAward [3] for four values correctly entered;\nAward [4] for five values correctly entered;\n\n|  |  | H | D | E | C | J |  |  |  |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n\n\n|  |  | H | D | E | C | J | B |  |  |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n\n\n|  |  | H | D | E | C | J | B | A |  |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n\n\n|  |  | H | D | E | C | J | B | A | I |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n\n\n| G |  | H | D | E | C | J | B | A | I |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n\n\n| G | F | H | D | E | C | J | B | A | I |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n\nAward full marks for a correct last stage, even if the stages are not shown.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331062,
+        "content": "Explain how the initial population size and the mutation rate will affect the probability that an implementation of a genetic algorithm will provide an optimal solution.",
+        "markscheme": "Award [4 max]\n\nInitial population size\n\nA large population size gives enough diversity (that makes an optimum solution more likely)/ A small population size lacks diversity (that makes an optimum salutation unlikely);\nA large population takes too long to calculate (very long conversion) / A small population is calculated quickly (converges early);\n\nMutation rate\n\nA very low mutation rate gives little diversity / A high mutation rate provides high diversity; A low mutation rate tends toward exploitation (narrow search and local optima) / A high mutation rate tends towards exploration (search for too long and never converge);\n\nExample answers with mutation and population size interaction\n\nA low initial population size will give limited diversity/fewer good routes;\nSo the mutation rate will need to be higher/more cities swapped;\nA high initial population size gives plenty of diversity/many good routes;\nSo a low mutation rate will be needed;\nA mid-point sized initial population size and low(ish) mutation rate is necessary;\nTo stop the GA from converging on a local optima/to ensure the GA converges to a nearglobal optimum;\n\nTo explore the search space a balance between exploration and exploitation is needed; A medium-sized population size with a low(ish) mutation rate will achieve this;\n\nMark as [2] for population size + [2] mutation.\nYou can also award up to [4] if comparisons only are made.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1175355,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.3.HL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "baf0bf24-5c0d-4a5c-be66-bbe432bff201",
+    "specification": "Two new scientific magazines have been made available online.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331099,
+        "content": "By making reference to both content and links, describe how a search engine using the HITS algorithm might produce different page rankings for the two magazines.",
+        "markscheme": "In the HITS algorithm the page is ranked on a combination of its importance as a hub and an authority;\nIts value as an authority will depend upon the ranking of the in-links (pages pointing to it);\nIts value as a hub will depend upon the ranking of the out-links;\nSo if high profile scientific magazines (eg Nature, Science) have more links to one of these magazines than the other, the page rankings will be different (or similar);\nOnly award the fourth mark if an example in context (last point above) is given.\n[4 marks]",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331100,
+        "content": "Outline why different compression techniques might be used for transferring this information.",
+        "markscheme": "Lossless compression would be used when no (significant) data can be lost;\n\nAs in the delivery of text;\nLossy compression can be used when (certain) images are downloaded;\nAs reduced resolution may not be noticeable/an issue;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331101,
+        "content": "Explain, with an example, how the same search terms on the same search engine might produce different results for different users.",
+        "markscheme": "This can happen as a result of browsing history being recorded;\n\nFor example, the search term \"Paris Hilton\" for a businessman who travels frequently might produce hotel links;\nWhilst someone who regularly accesses society magazines might be linked with the website of this celebrity;\nAccept other examples of search terms that could be interpreted in different ways by the search engine depending on the user eg car models or film titles.\n[3 marks]",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331102,
+        "content": "Identify two different types of distributed systems, giving an example of how each one might be used.",
+        "markscheme": "Award [1 mark] for each system identified, up to [2 marks max].\n\nAward [1 mark] for each example, up to [2 marks max].\n\nExamples:\n\nGrid computing;\nUsed to share out work amongst different computers, eg analyzing astronomical data;\nPeer-2-peer networks;\nUsed for sharing data, eg music files;\nAlso allow answers referring to ubiquitous and mobile computing.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1158834,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-14N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "c6914d22-9db2-48eb-b8e7-23315c3fe4f5",
+    "specification": "The Treatment object needs to be developed further. There are three possible types of treatment and this is to now be recorded.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331229,
+        "content": "Construct diagrams to show how inheritance can be used to re-design the Treatment class.",
+        "markscheme": "Award marks as follows up to [6 max].\n\nAward [1] for a common super-class.\nAward [1] for all common fields: id field (integer) date field (String) doctor field (String).\nAward [1] for three sub-classes and award [1] for arrows with correct direction. Award [1] for the medication fields in Ambulatory and InPatient, but not in Referral.\nAward [1] for the additional fields (Hospital and Ambulance) in Referral.\nAward [1] for the additional fields (RoomNumber and ReleaseDate) in InPatient.\n\nDo not penalize if data types are not specified.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331230,
+        "content": "Describe three advantages of modularity in program development.",
+        "markscheme": "Award [1] for identifying each advantage and an additional [1] for an elaboration of this advantage, up to [6 max].\n\nExample answer:\nFaster development;\nBecause different programming teams can work on different modules;\nEasier to debug;\nBecause the smaller modules will have fewer mistakes than one big program;\nEasier to update (in the future);\nBecause it is easier to update a module than the full program;\nRe-usability;\nModules can be stored in libraries and reused for different programs;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 866063,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-15N.2.SL.TZ0.13"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "cf1df259-615f-4de4-af1b-044e64420a63",
+    "specification": "Treatment objects are being instantiated throughout the day and added to a collection. The object treatmentFile contains the following methods which act on that collection: - getNext() which reads the next treatment from the collection and returns it\n- hasNext() which returns false when there are no more treatments in the collection.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331228,
+        "content": "Construct the method showMedicationByDoctor(), which will take the name of a doctor as a parameter and output the medication for each treatment in the collection that has been provided by that doctor. You may assume that treatmentFile has been declared as a global variable, that it is open for reading, and that the first time getNext() is called it will return the first treatment from the collection.",
+        "markscheme": "Award marks as follows up to [6 max].\n\nAward [1] for correctly initialized method.\nAward [1] for creating a new Treatment object.\nAward [1] for loop through treatment file.\nAward [1] for setting current equal to next in file.\nAward [2] for correct if statement that checks names.\nAward [1] for correct output statement.\nvoid showMedicationByDoctor(String name)\n{\nTreatment current;\nwhile (treatmentFile.hasNext())\n{\ncurrent = treatmentFile.getNext();\nif (current.getDoctor().equals(name))\n{\noutput(current.getMedication()); }\n}\n}",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1159953,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-15N.2.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d051a423-f3ef-4bd0-a76c-45eb34168cfb",
+    "specification": "Calculate the offspring from parents P1 and P2 using the cycle crossover (CX) method. | P1 | B | A | G | C | J | D | H | E | F | I |\n| P2 | D | C | I | E | B | G | A | H | J | F |",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 549016,
+        "content": "Show all your working.",
+        "markscheme": "Award [4 max].\n\nSolution 1\n\nAward [1] for B D in correct place\nAward [1] for G I F J in correct place\nAward [1] for C E in correct place\nAward [1] for A H in correct place\n\nSolution 2\n\nAward [1] for D G in correct place\nAward [1] for IF J B in correct place\nAward [1] for A C in correct place\nAward [1] for H E in correct place\nNote to examiners: allow follow through errors, so that if a candidates' logic is correct from the point of an error, they are awarded marks that point onwards.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 549017,
+        "content": "The partially matched crossover (PMX) operator is a genetic operator that can be used with a genetic algorithm written to solve the travelling salesman problem. PMX combines two chromosomes (parents) to produce a new chromosome (offspring). Outline how the parental characteristics (cities) are preserved when two offspring are generated through PMX crossover.",
+        "markscheme": "Award [4 max].\n\nOffspring 1\n\nPMX algorithm randomly selected sub-sequence of P1 is copied into the first offspring;\nP2 contributes the remaining cities to the first offspring;\nTo ensure that P2 cities are not duplicated, they are mapped against P1;\n\nOffspring 2\n\nThe remaining cities in P1 (i.e. not copied to offspring 1) are copied into the second offspring;\nP2 contributes the remaining cities to the second offspring;\nTo ensure that P2 cities are not duplicated, they are mapped against P1;\nAward [1] for this alternative offspring 2 solution if offspring 1 is correctly described\n\nAlternative Offspring 2\nThe process for offspring 1 is repeated but with a different P1 random subsequence;\nMark as [2 max] for Offspring 1 and [2 max] for Offspring 2\n\nAccept a correct example that explains the process but not replicated from the case study.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 760834,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21N.3.HL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "df71f7c2-16a6-4cd6-ab9c-4c79256aea43",
+    "specification": "An examination office of a university must securely store students' examination papers and their grades. The office keeps the documentation of past students for two years. After two years the office only stores the student grades. All documentation of current students is frequently accessed for other operations and the volume of the data increases quickly. To better support its operations, the office is creating a new system to provide this storage.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331241,
+        "content": "Identify two aspects of the data that need to be taken into account during the planning of the new system.",
+        "markscheme": "Award up to [2 max] for two aspects:\n\nThe type of access needed;\nFor example read only/read write/online or offline;\nAccess rights;\nFor example, data available only for administrators / different permissions for students;\n\nFrequency of access;\nSome data (of non-current students) are not frequently accessed and can be archived;\nOther data (of current students) are frequently used, subject to a variety of operations;\n\nQuantity/size of the data;\nFor example should not exceed storage capacity of the new system;\nType/nature/format;\nFor example incompatibility issues;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331242,
+        "content": "Describe how direct observations on the current system may provide information to help propose a suitable new system.",
+        "markscheme": "Award up to [3 max].\n\nQuick/first hand/realistic information on data/software/hardware/users/procedures in the current system;\nHelp better understand positive and negative features of the current system (for example problems in accessing or validating data/user errors/security issues, etc.);\nWhich can be used when specifying requirements of the new system (keep/improve positive and change negative features);",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331243,
+        "content": "Describe the purpose of this prototype.",
+        "markscheme": "Award up to [3 max].\n\nPrototype is used to ensure all essential functions/operations of the system are present/meets the needs of the users;\nPrototype is used to speed up development process;\nPositive user's feedback helps in refining the acceptable prototype in order to develop the complete system/product;\nOr else a further prototype should be created in order to develop the satisfactory system/product;\netc.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331244,
+        "content": "Discuss two possible problems that may occur during data migration.",
+        "markscheme": "Award [1] for identifying a problem and [1] for a discussion, for two problems, up to [4 max].\n\nData loss/data corruption;\nWhen moving data, from one storage device to another (via network/ cables or transferred by people), data could be corrupted/lost and not useful anymore;\n\nIncompatibility of data formats;\nNecessary to translate from one format to another, to be able to use the data in the new system which causes delays/performance issues in business/office operation;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331245,
+        "content": "Outline one economic aspect that the examination office needs to take into account to support parallel running.",
+        "markscheme": "Award up to [3 max].\n\nExample answer 1\nTwo systems are running simultaneously so that operations are not disrupted;\nThis is a costly operation;\nBecause both systems and all their resources should be maintained / More staff should be hired;\n\nExample answer 2\nSafe way of validating the new system;\nRunning two systems could be cheaper;\nThan losing all data in case of failure;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 870925,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-16M.1.SL.TZ0.11"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e4e49f0a-07d7-4f45-829d-d7b420ca5a37",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856548,
+        "content": "Construct a trace table for the following algorithm.\n\nK = 1  \nN = 1  \nM = 2  \nloop while K < 5  \n   output(N,M)  \n   K = K + 1  \n   N = N + 2  \n   M = M \\* 2  \nend loop",
+        "markscheme": "- Award <marks>1 mark</marks> for a trace table with at least three columns (headings K, N, M, K<5 and output)\n- Award <marks>1 mark</marks> for each correct output up to <marks>4 max</marks>\n\n$$\n\\begin{array}{c|c|c|c|c}\n\\text{K} & \\text{N} & \\text{M} & \\text{K<5} & \\text{output(N,M)} \\\\\n\\hline\n1 & 1 & 2 & \\text{True} & (1,2) \\\\\n2 & 3 & 4 & \\text{True} & (3,4) \\\\\n3 & 5 & 8 & \\text{True} & (5,8) \\\\\n4 & 7 & 16 & \\text{True} & (7,16)\n\\end{array}\n$$",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828779,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.1.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "fdfcbea6-dcb3-4fd7-8fb3-f2b4823f11c3",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 549015,
+        "content": "Fenna has decided to use roulette wheel selection and cycle crossover (CX) for her genetic algorithm. She has two other important decisions to make:\n- What values to assign to the variables when they are first initialized. These variables include population size, initial population routes, and mutation rate.\n- What stopping criteria to use for the genetic algorithm.\n\nDiscuss the impact that these decisions may have on the success of the genetic algorithm.",
+        "markscheme": "Award [12 max].\n\nRoulette wheel selection\n- Effective with large-sized problems.\n- Low fitness parents of the population have a chance for be selected.\n- This is important in hill climbing/avoiding local minima.\n- When a population contains only individuals with scores of large, nearly equal values, the selection probability of all individuals becomes nearly identical.\n- Other types of selection may be more suitable for smaller search spaces.\n- Prevents overly quick convergence.\n- Populations must be sorted on every cycle.\n\nCyclic crossover (CX)\n- Allows for two parents chromosomes/cities to be combined/preserved.\n- And not be duplicated during crossover.\n- Ensures diversity of chromosomes/cities from parents\n- Accelerates the search process in genetic algorithms.\n\nPopulation size\n- It is difficult to decide upon a population size.\n- Too large a population will increase the likelihood of a near-optimal solutions but will increase the length of time to run through a generation.\n- A large enough population may have enough diversity to arrive at a near-optimal solution without any mutation.\n- Too small a population may mean that you may never arrive at a near-optimal solutions;\n- Because there is not enough variation in the parents.\n- This may require you to increase the mutation rate, which will add greater variation.\n- But may also not arrive at a near-optimal solution.\n\nInitial routes\n- A random generation of cities would not be an optimal initial population.\n- Some form of optimization of the initial population could be done.\n- A scale map of the cities could be created and people attempt an optimal route by drawing the path between.\n- These human attempts at the optimal solution could be used for the initial population.\n- Along with some random routes to ensure variation\n\nMutation rate\n- Typical mutation rate is around $1\\%$.\n- A higher value will result in a more random population.\n- Too high and the population will not evolve towards a near-optimal solution.\n- Too low and there may not be enough diversity in the population to find a nearoptimal solution.\n- Mutation allows you to escape from local minima optimisation.\n\nStopping criterion\n- A set number of iterations (generations). This could be based on run for 100 iterations or run for a set period of time. This solution would rely on chance for estimating the number of iterations required to ensure convergence.\n- A set number of iterations (generations) when the best route does not change. For example, if after 100 generations the value doesn't change for another 30 generations (ie, 30\\%) then the algorithm stops. This would increase the likelihood of convergence.\n- Set a target distance for the route and run the algorithm until that distance is reached.\n\nConclusion\n- A final measured conclusion is included in which the candidate links together the various points in evaluating the probability of success.\n\nPlease see markband.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 12,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 826824,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21N.3.HL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

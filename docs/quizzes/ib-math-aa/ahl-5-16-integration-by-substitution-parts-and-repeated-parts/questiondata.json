@@ -1,0 +1,1268 @@
+[
+  {
+    "id": "02806904-1d06-43e9-b21f-740192e51ecf",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076183,
+        "content": "By using the substitution $u = \\sec x$ or otherwise, find an expression for $$\\int_0^{\\frac{\\pi}{3}} \\sec^n x \\tan x \\, dx$$ in terms of $n$, where $n$ is a non-zero real number.",
+        "markscheme": "### Method #1\n\n- Let $u = \\sec x \\Rightarrow du = \\sec x \\\tan x \\, dx$ <marks>A1</marks>\n\n- Attempt to express the integral in terms of $u$ <marks>M1</marks>\n\n- $\\int_{1}^{2}u^{n-1} \\, du$ <marks>A1</marks>\n\n- $= \\frac{1}{n} [u^n]^2_1 = \\frac{1}{n} [\\sec^n x]^{\\frac{\\pi}{3}}_0$ <marks>A1</marks>\n\n- $= \\frac{2^n-1^n}{n}$ <marks>M1</marks>\n\n- $= \\frac{2^n-1}{n}$ <marks>A1</marks>\n\n### Method #2\n\n- $\\int\\sec^n x \\\tan x \\, dx = \\int\\sec^{n-1} x \\sec x \\\tan x \\, dx$ <marks>A1</marks>\n\n- Applies integration by inspection <marks>M1</marks>\n\n- $= \\frac{1}{n} [\\sec^n x]^{\\frac{\\pi}{3}}_0$ <marks>A2</marks>\n\n- $= \\frac{2^n-1^n}{n}$ <marks>M1</marks>\n\n- $= \\frac{2^n-1}{n}$ <marks>A1</marks>\n\n6 marks total\n\n<note>Method #1: Condone the absence of or incorrect limits up to the integration step.</note>\n<note>Method #1: Award M1 for correct substitution of their limits for $u$ into their antiderivative for $u$ (or given limits for $x$ into their antiderivative for $x$).</note>\n<note>Method #2: Award A2 if the limits are not stated.</note>\n<note>Method #2: Award M1 for correct substitution into their antiderivative.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461085,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "0e6ca5af-8cda-4041-82f1-ffb7e262c91d",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852154,
+        "content": "Find the integral $\\int \\frac{x}{\\sqrt{1-x^2}} \\, dx$ using the substitution $u = 1 - x^2$.",
+        "markscheme": "- Let $u = 1 - x^2$\n\n- Differentiate: $\\frac{du}{dx} = -2x$ therefore $du = -2x \\, dx$ \n\n- Rearrange to get $x \\, dx = -\\frac{1}{2} \\, du$ \n\n- Substitute into integral: $\\int \\frac{x}{\\sqrt{1-x^2}} \\, dx = \\int \\frac{-\\frac{1}{2} \\, du}{\\sqrt{u}}$ <marks>M1</marks>\n\n- Integrate: $-\\frac{1}{2} \\cdot 2u^{1/2} + C = -\\sqrt{u} + C$ <marks>M1</marks>\n\n- Substitute back $u = 1 - x^2$ to get final answer: $-\\sqrt{1-x^2} + C$ <marks>A1</marks>\n\n<marks>4 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 764363,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "10eec313-5886-473a-bf79-35dea0b06dec",
+    "specification": "Consider the function $f(x) = \\frac{2x}{x^2 + 1}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1065993,
+        "content": "Evaluate the integral $\\int \\frac{2x}{x^2 + 1} \\, dx$.",
+        "markscheme": "- Attempt to use substitution method <marks>M1</marks>\n- Let $u = x^2 + 1$ <marks>A1</marks>\n- Find $\\frac{du}{dx} = 2x$ or $du = 2x \\, dx$ <marks>A1</marks>\n- Express integral in terms of $u$: $\\int \\frac{1}{u} \\, du$ <marks>M1</marks>\n- $\\ln|x^2 + 1| + C$ <marks>A1</marks>\n\n5 marks total\n\n<note>The constant of integration C is required for the final A1.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456010,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "44cc2bfe-e24d-44b1-9430-68e88a3569d4",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075758,
+        "content": "Use the substitution $v = y^{\\frac{1}{2}}$ to find\n\n$$ \\int \\frac{\\mathrm{d}y}{y^{\\frac{3}{2}} + y^{\\frac{1}{2}}} $$",
+        "markscheme": "- Find the derivative of $v$: $\\frac{\\mathrm{d}v}{\\mathrm{d}y} = \\frac{1}{2}y^{-\\frac{1}{2}}$ <marks>A1</marks>\n\n- Attempt to substitute to obtain an integrand in terms of $v$ <marks>M1</marks>\n\n- Obtain the integral in terms of $v$: $\\int \\frac{2v \\, \\mathrm{d}v}{v^3 + v}$ or equivalent <marks>A1</marks>\n\n- Express the final answer in terms of $y$: $2 \\arctan (\\sqrt{y}) + c$ <marks>A1</marks>\n\n4 marks total\n\n<note>Accept $\\mathrm{d}v = \\frac{1}{2}y^{-\\frac{1}{2}}\\mathrm{d}y$ or equivalent for the first step</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1075759,
+        "content": "Hence find the value of $\\frac{1}{2}\\int_{1}^{9} \\frac{\\mathrm{d}y}{y^{\\frac{3}{2}} + y^{\\frac{1}{2}}}$, expressing your answer in the form $\\arctan r$, where $r \\in \\mathbb{Q}$.",
+        "markscheme": "- Substitute limits to obtain the difference of arctans: $\\frac{1}{2}\\int_{1}^{9} \\frac{\\mathrm{d}y}{y^{\\frac{3}{2}} + y^{\\frac{1}{2}}} = \\arctan 3 - \\arctan 1$ <marks>A1</marks>\n\n- Apply the compound angle formula: $\\tan(\\arctan 3 - \\arctan 1) = \\frac{3 - 1}{1 + 3(1)}$ <marks>M1</marks>\n\n- Calculate the tangent value: $\\tan(\\arctan 3 - \\arctan 1) = \\frac{1}{2}$\n\n- State the final answer: $\\arctan 3 - \\arctan 1 = \\arctan \\frac{1}{2}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460739,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "59d3fcc0-f4cb-478d-b14c-2042c3e3ac75",
+    "specification": "This question explores integration using substitution and integration by parts.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 792457,
+        "content": "Evaluate the integral $$\\int x e^{2x} \\, dx$$ using integration by parts.",
+        "markscheme": "- Let $u = x$ and $dv = e^{2x} \\, dx$. Then, $du = dx$ and $v = \\frac{1}{2} e^{2x}$. <marks>1 mark</marks>\n\n- Using integration by parts formula: $\\int u \\, dv = uv - \\int v \\, du$ <marks>1 mark</marks>\n\n- Substituting the values:\n  $$\\int x e^{2x} \\, dx = x \\cdot \\frac{1}{2} e^{2x} - \\int \\frac{1}{2} e^{2x} \\, dx$$ <marks>1 mark</marks>\n\n- Simplifying:\n  $$= \\frac{x}{2} e^{2x} - \\frac{1}{2} \\int e^{2x} \\, dx$$\n  $$= \\frac{x}{2} e^{2x} - \\frac{1}{2} \\cdot \\frac{1}{2} e^{2x} + C$$ <marks>1 mark</marks>\n\n- Final answer:\n  $$= \\frac{x}{2} e^{2x} - \\frac{1}{4} e^{2x} + C$$ <marks>1 mark</marks>\n\n<marks>5 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 792458,
+        "content": "Evaluate the integral $$\\int \\frac{\\ln(x)}{x^2} \\, dx$$ using integration by parts.",
+        "markscheme": "- Let $u = \\ln(x)$ and $dv = \\frac{1}{x^2} \\, dx$ <marks>1 mark</marks>\n\n- Then, $du = \\frac{1}{x} \\, dx$ and $v = -\\frac{1}{x}$ <marks>1 mark</marks>\n\n- Using integration by parts formula: $$\\int u \\, dv = uv - \\int v \\, du$$ <marks>1 mark</marks>\n\n- Substituting the values:\n\n  $$\\int \\frac{\\ln(x)}{x^2} \\, dx = \\ln(x) \\cdot \\left(-\\frac{1}{x}\\right) - \\int \\left(-\\frac{1}{x}\\right) \\cdot \\frac{1}{x} \\, dx$$\n\n  $$= -\\frac{\\ln(x)}{x} + \\int \\frac{1}{x^2} \\, dx$$ <marks>1 mark</marks>\n\n- Completing the integration:\n\n  $$= -\\frac{\\ln(x)}{x} + \\int x^{-2} \\, dx$$\n\n  $$= -\\frac{\\ln(x)}{x} + \\left(-x^{-1}\\right) + C$$\n\n  $$= -\\frac{\\ln(x)}{x} - \\frac{1}{x} + C$$ <marks>1 mark</marks>\n\n<marks>5 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 792459,
+        "content": "Evaluate the integral $$\\int \\frac{1}{x \\ln(x)} \\, dx$$ using the substitution $u = \\ln(x)$.",
+        "markscheme": "- Let $u = \\ln(x)$, then $du = \\frac{1}{x} \\, dx$ <marks>1 mark</marks>\n\n- Substituting into the integral:\n  $$\\int \\frac{1}{x \\ln(x)} \\, dx = \\int \\frac{1}{u} \\, du$$ <marks>1 mark</marks>\n\n- Integrating:\n  $$= \\ln|u| + C$$ <marks>1 mark</marks>\n\n- Substituting back $u = \\ln(x)$:\n  $$\\ln|\\ln(x)| + C$$ <marks>1 mark</marks>\n\n<marks>4 marks total</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 792460,
+        "content": "Evaluate the integral $$\\int x \\sin(x) \\, dx$$ using integration by parts.",
+        "markscheme": "- Let $u = x$ and $dv = \\sin(x) \\, dx$ <marks>1 mark</marks>\n\n- Then, $du = dx$ and $v = -\\cos(x)$ <marks>1 mark</marks>\n\n- Using integration by parts formula: $$\\int u \\, dv = uv - \\int v \\, du$$ <marks>1 mark</marks>\n\n- Substituting the values:\n  $$\\int x \\sin(x) \\, dx = x \\cdot (-\\cos(x)) - \\int (-\\cos(x)) \\, dx$$ <marks>1 mark</marks>\n\n- Simplifying and integrating:\n  $$= -x \\cos(x) + \\int \\cos(x) \\, dx$$\n  $$= -x \\cos(x) + \\sin(x) + C$$ <marks>1 mark</marks>\n\n<marks>5 marks total</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 792461,
+        "content": "Evaluate the integral $$\\int e^{x} \\cos(x) \\, dx$$ using integration by parts twice.",
+        "markscheme": "- Let $u = e^x$ and $dv = \\cos(x) \\, dx$. Then, $du = e^x \\, dx$ and $v = \\sin(x)$. <marks>A1</marks>\n\n- Using integration by parts: $\\int u \\, dv = uv - \\int v \\, du$ <marks>M1</marks>\n\n- Substituting the values:\n  $$\\int e^x \\cos(x) \\, dx = e^x \\sin(x) - \\int \\sin(x) e^x \\, dx$$ <marks>A1</marks>\n\n- Let $u = e^x$ and $dv = \\sin(x) \\, dx$. Then, $du = e^x \\, dx$ and $v = -\\cos(x)$. <marks>A1</marks>\n\n- Using integration by parts again:\n  $$\\int e^x \\sin(x) \\, dx = e^x (-\\cos(x)) - \\int (-\\cos(x)) e^x \\, dx$$\n  $$\\\\= -e^x \\cos(x) + \\int e^x \\cos(x) \\, dx$$ <marks>M1</marks>\n\n- Let $I = \\int e^x \\cos(x) \\, dx$. Then:\n  $$\\\\I = e^x \\sin(x) - (-e^x \\cos(x) + I)$$\n  $$\\\\I = e^x \\sin(x) + e^x \\cos(x) - I$$\n  $$\\\\2I = e^x (\\sin(x) + \\cos(x))$$\n  $$\\\\I = \\frac{e^x (\\sin(x) + \\cos(x))}{2} + C$$ <marks>A1</marks>\n\n<marks>6 marks total</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1084500,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "easy"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "601277fc-c2ba-4107-84e6-c54f4b341e98",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067743,
+        "content": "Find $\\int \\arcsin y \\,dy$",
+        "markscheme": "- Attempt at integration by parts with $u = \\arcsin y$ and $v' = 1$ <marks>M1</marks>\n\n- $$\\int \\arcsin y\\,dy = y\\arcsin y - \\int \\frac{y}{\\sqrt{1 - y^2}}\\,dy$$ <marks>A1A1</marks>\n\n- Solving $\\int \\frac{y}{\\sqrt{1 - y^2}}\\,dy$ by substitution with $u = 1 - y^2$ or inspection <marks>M1</marks>\n\n- $$\\int \\arcsin y\\,dy = y\\arcsin y + \\sqrt{1 - y^2} + c$$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award A1 for $y\\arcsin y$ and A1 for $-\\int \\frac{y}{\\sqrt{1 - y^2}}\\,dy$</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456648,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "61ee6c3a-79f4-497a-8513-1ea6529cc3cc",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079191,
+        "content": "Evaluate: $\\int_0^{\\pi} \\cos(\\pi - x) \\, dx$.",
+        "markscheme": "**Method 1**\n\n- Use the trigonometric identity $\\cos(a - b) = \\cos(a)\\cos(b) + \\sin(a)\\sin(b)$:\n  $$ \\int_0^{\\pi} \\cos(\\pi - x) \\, dx = \\int_0^{\\pi} (\\cos(\\pi)\\cos(x) + \\sin(\\pi)\\sin(x)) \\, dx $$\n  <marks>M1</marks>\n\n- Substitute known values $\\cos(\\pi) = -1$ and $\\sin(\\pi) = 0$ to simplify:\n  $$ \\int_0^{\\pi} -\\cos(x) \\, dx $$\n  <marks>A1</marks>\n\n- Evaluate the definite integral:\n  $$ [-\\sin(x)]_0^{\\pi} = -\\sin(\\pi) - (-\\sin(0)) = 0 $$\n  <marks>A1</marks>\n\n**Method 2**\n\n- Use the substitution $u = \\pi - x$, which implies $du = -dx$. Change limits: when $x = 0$, $u = \\pi$, and when $x = \\pi$, $u = 0$:\n  $$ \\int_0^{\\pi} \\cos(\\pi - x) \\, dx = -\\int_{\\pi}^{0} \\cos(u) \\, du $$\n  <marks>M1</marks>\n\n- Rewrite the integral with flipped limits:\n  $$ \\int_0^{\\pi} \\cos(u) \\, du $$\n  <marks>A1</marks>\n\n- Evaluate the integral:\n  $$ [\\sin(u)]_0^{\\pi} = \\sin(\\pi) - \\sin(0) = 0 $$\n  <marks>A1</marks>\n\n3 marks total\n\n<note>Award at most M1A1 if limits are not substituted correctly during the evaluation.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463313,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "64e6f649-c16a-4aff-9b71-a3aea1f06f34",
+    "specification": "Consider the integral of the function $f(x) = (4x^3 - 9x^2 + 7x + 3)e^{-x}$ with respect to $x$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075856,
+        "content": "Evaluate the integral $$\\int (4x^3 - 9x^2 + 7x + 3)e^{-x} \\, dx$$",
+        "markscheme": "- Let $u = 4x^3 - 9x^2 + 7x + 3$ and $dv = e^{-x}dx$\n\n- Then $du = (12x^2 - 18x + 7)dx$ and $v = -e^{-x}$\n\n- Apply integration by parts:\n$$\\int (4x^3 - 9x^2 + 7x + 3)e^{-x} \\, dx = -(4x^3 - 9x^2 + 7x + 3)e^{-x} + \\int (12x^2 - 18x + 7)e^{-x} \\, dx$$ <marks>M1 A1</marks>\n\n- Apply integration by parts again with $u = 12x^2 - 18x + 7$ and $dv = e^{-x}dx$:\n$$= -(4x^3 - 9x^2 + 7x + 3)e^{-x} - (12x^2 - 18x + 7)e^{-x} + \\int (24x - 18)e^{-x} \\, dx$$ <marks>M1 A1</marks>\n\n- Apply integration by parts a third time with $u = 24x - 18$ and $dv = e^{-x}dx$:\n$$= -(4x^3 - 9x^2 + 7x + 3)e^{-x} - (12x^2 - 18x + 7)e^{-x} - (24x - 18)e^{-x} - 24e^{-x} + C$$ <marks>M1 A1</marks>\n\n- Simplify and collect like terms:\n$$= -e^{-x}(4x^3 + 3x^2 + 13x + 16) + C$$ <marks>A1</marks>\n\n7 marks total\n\n<note>Award partial marks for correct intermediate steps even if final answer is incorrect</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460830,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "1a3d510c-915c-4c95-8276-419ef8de8c3f",
+    "specification": "Consider the function $f(x) = x^5 \\ln(x)$ and its behavior over the interval $[1, e]$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076184,
+        "content": "Calculate the definite integral $\\int_{1}^{e} x^5 \\ln(x) \\, \\mathrm{d}x$.",
+        "markscheme": "- Let $u = \\ln(x)$ and $\\mathrm{d}v = x^5 \\, \\mathrm{d}x$\n- Then $\\mathrm{d}u = \\frac{1}{x} \\, \\mathrm{d}x$ and $v = \\frac{x^6}{6}$\n- Using integration by parts: $\\int u \\, \\mathrm{d}v = uv - \\int v \\, \\mathrm{d}u$\n- $\\int_{1}^{e} x^5 \\ln(x) \\, \\mathrm{d}x = \\left[\\frac{x^6}{6}\\ln(x)\\right]_{1}^{e} - \\int_{1}^{e} \\frac{x^6}{6} \\cdot \\frac{1}{x} \\, \\mathrm{d}x$ <marks>A1</marks>\n- Simplify second integral: $\\frac{1}{6} \\int_{1}^{e} x^5 \\, \\mathrm{d}x$\n- Integrate $x^5$: $\\int_{1}^{e} x^5 \\, \\mathrm{d}x = \\left[\\frac{x^6}{6}\\right]_{1}^{e} = \\frac{e^6}{6} - \\frac{1}{6}$ <marks>A1</marks>\n- Substitute back and evaluate boundaries: $\\frac{e^6}{6} - \\frac{1}{6}\\left(\\frac{e^6}{6} - \\frac{1}{6}\\right)$ <marks>M1</marks>\n- Simplify: $\\frac{e^6}{6} - \\frac{e^6}{36} + \\frac{1}{36}$\n- State final answer: $\\frac{5e^6 + 1}{36}$ <marks>A1</marks>\n\n4 marks total\n\n<examTip>Remember to clearly show each step of integration by parts and boundary substitutions</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461084,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "30de50ec-dece-4c20-b82d-9df8fa95b3ba",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075101,
+        "content": "Using the substitution $v = \\sin y$, find \n\n$$ \\int \\frac{\\cos^3 y}{\\sqrt{\\sin y}} \\, dy $$",
+        "markscheme": "- **Differentiate** the substitution: $v = \\sin y \\Rightarrow dv = \\cos y \\, dy$ <marks>A1</marks>\n- **Attempt** to write integral in terms of $v$ and $dv$ <marks>M1</marks>\n- **Substitute** expressions into integral: $\\int \\frac{\\cos^3 y}{\\sqrt{\\sin y}} \\, dy = \\int \\frac{1 - v^2}{\\sqrt{v}} \\, dv$ <marks>A1</marks>\n- **Express** in power form: $= \\int \\left( v^{-\\frac{1}{2}} - v^{\\frac{3}{2}} \\right) \\, dv$\n- **Integrate** terms: $= 2v^{\\frac{1}{2}} - \\frac{2v^{\\frac{5}{2}}}{5} (+ c)$ <marks>A1</marks>\n- **Substitute** back $v = \\sin y$: $= 2\\sqrt{\\sin y} - \\frac{2(\\sin y)^{\\frac{5}{2}}}{5} (+ c)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460171,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "433d4cb3-c8d8-4520-abb7-ced9557a103d",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075398,
+        "content": "By using the substitution $y^2 = 2\\sec \\alpha$, show that $\\int \\frac{dy}{y\\sqrt{y^4 - 4}} = \\frac{1}{4}\\arccos \\left( \\frac{2}{y^2} \\right) + c$.",
+        "markscheme": "### Method 1\n\n- State substitution: $y^2 = 2\\sec \\alpha$ <marks>M1</marks>\n\n- Differentiate: $2y\\frac{dy}{d\\alpha} = 2\\sec \\alpha \\\tan \\alpha$ <marks>A1</marks>\n\n- Substitute into integral: $\\int \\frac{dy}{y\\sqrt{y^4 - 4}} = \\int \\frac{\\sec \\alpha \\\tan \\alpha}{2\\sec \\alpha \\sqrt{4\\sec^2\\alpha - 4}} \\, d\\alpha$ <marks>M1A1</marks>\n\n### Method 2\n\n- Rearrange for $y$: $y = \\sqrt{2} (\\sec \\alpha)^{\\frac{1}{2}} = \\sqrt{2} (\\cos \\alpha)^{-\\frac{1}{2}}$ <marks>M1</marks>\n\n- Differentiate: $\\frac{dy}{d\\alpha} = \\frac{\\sqrt{2}}{2}(\\sec \\alpha)^{\\frac{1}{2}}\\\tan \\alpha = \\frac{\\sqrt{2}}{2}(\\cos \\alpha)^{-\\frac{3}{2}}\\sin \\alpha$ <marks>A1</marks>\n\n- Substitute into integral: $\\int \\frac{dy}{y\\sqrt{y^4 - 4}} = \\int \\frac{\\sqrt{2} (\\sec \\alpha)^{\\frac{1}{2}}\\\tan \\alpha}{2\\sqrt{2} (\\sec \\alpha)^{\\frac{1}{2}}\\sqrt{4\\sec^2\\alpha - 4}} \\, d\\alpha$ <marks>M1A1</marks>\n\n### Continuation\n\n- Simplify the integrand: $= \\frac{1}{2}\\int \\frac{\\\tan \\alpha}{2\\\tan \\alpha} \\, d\\alpha = \\frac{1}{4}\\int d\\alpha$ <marks>M1</marks>\n\n- Integrate with respect to $\\alpha$: $= \\frac{\\alpha}{4} + c$ <marks>A1</marks>\n\n- Substitute back for $y$: $y^2 = 2\\sec \\alpha \\Rightarrow \\cos \\alpha = \\frac{2}{y^2}$ <marks>M1</marks>\n\n- State final answer: $= \\frac{1}{4}\\arccos \\left(\\frac{2}{y^2}\\\right) + c$ <marks>AG</marks>\n\n7 marks total\n\n<note>The back substitution M1 may be seen anywhere, including a sketch of an appropriate triangle.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "implicit_differentiation",
+              "label": "Implicit Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Differentiate implicitly",
+                  "content": "We start by differentiating the substitution equation $y^2 = 2\\sec \\alpha$ implicitly to find an expression for $dy$. Differentiate both sides with respect to $\\alpha$:\n\n$$\\frac{d}{d\\alpha}(y^2) = \\frac{d}{d\\alpha}(2\\sec \\alpha)$$\n\nUsing implicit differentiation on the left (chain rule) and the standard derivative of $\\sec \\alpha$ on the right:\n\n$$2y \\frac{dy}{d\\alpha} = 2\\sec \\alpha \\tan \\alpha$$\n\nMultiply by $d\\alpha$ to separate the differentials:\n\n$$2y \\, dy = 2\\sec \\alpha \\tan \\alpha \\, d\\alpha$$\n\nSolving for $dy$:\n\n$$dy = \\frac{\\sec \\alpha \\tan \\alpha}{y} \\, d\\alpha$$",
+                  "highlights": [
+                    {
+                      "text": "y^2 = 2\\sec \\alpha",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Substitute into the integral",
+                  "content": "Now substitute $dy$ into the integral $\\int \\frac{dy}{y\\sqrt{y^4 - 4}}$. We replace $dy$ with the expression found in Step 0:\n\n$$\\int \\frac{1}{y\\sqrt{y^4 - 4}} \\cdot \\left( \\frac{\\sec \\alpha \\tan \\alpha}{y} \\, d\\alpha \\right)$$\n\nCombine the $y$ terms in the denominator ($y \\cdot y = y^2$):\n\n$$\\int \\frac{\\sec \\alpha \\tan \\alpha}{y^2\\sqrt{y^4 - 4}} \\, d\\alpha$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Express terms using alpha",
+                  "content": "We need to replace the remaining $y$ terms with $\\alpha$. From our substitution $y^2 = 2\\sec \\alpha$, we can deduce:\n\n$$y^4 = (y^2)^2 = (2\\sec \\alpha)^2 = 4\\sec^2 \\alpha$$\n\nSubstitute $y^2$ and $y^4$ into the integral:\n\n$$\\int \\frac{\\sec \\alpha \\tan \\alpha}{(2\\sec \\alpha)\\sqrt{4\\sec^2 \\alpha - 4}} \\, d\\alpha$$",
+                  "highlights": [
+                    {
+                      "text": "y^2 = 2\\sec \\alpha",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify using trig identities",
+                  "content": "Focus on the square root term. Factor out the 4:\n\n$$\\sqrt{4\\sec^2 \\alpha - 4} = \\sqrt{4(\\sec^2 \\alpha - 1)} = 2\\sqrt{\\sec^2 \\alpha - 1}$$\n\nUsing the Pythagorean identity $\\tan^2 \\alpha + 1 = \\sec^2 \\alpha$, we replace $\\sec^2 \\alpha - 1$ with $\\tan^2 \\alpha$:\n\n$$2\\sqrt{\\tan^2 \\alpha} = 2\\tan \\alpha$$\n\nNow substitute this back into the integral:\n\n$$\\int \\frac{\\sec \\alpha \\tan \\alpha}{(2\\sec \\alpha)(2\\tan \\alpha)} \\, d\\alpha$$",
+                  "highlights": [
+                    {
+                      "text": "\\cos^{2}\\theta+\\sin^{2}\\theta=1",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Simplify and integrate",
+                  "content": "Cancel the common terms in the numerator and denominator:\n\n$$\\int \\frac{\\color{red}\\sec \\alpha \\tan \\alpha}{4\\color{red}\\sec \\alpha \\tan \\alpha} \\, d\\alpha = \\int \\frac{1}{4} \\, d\\alpha$$\n\nPerform the integration with respect to $\\alpha$:\n\n$$\\frac{1}{4}\\alpha + c$$"
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Substitute back for y",
+                  "content": "Finally, we express $\\alpha$ in terms of $y$. Starting from the substitution equation:\n\n$$y^2 = 2\\sec \\alpha \\implies \\sec \\alpha = \\frac{y^2}{2}$$\n\nUsing the identity $\\sec \\alpha = \\frac{1}{\\cos \\alpha}$, we invert the fraction:\n\n$$\\cos \\alpha = \\frac{2}{y^2}$$\n\nTherefore, $\\alpha = \\arccos\\left( \\frac{2}{y^2} \\right)$. Substituting this into our integrated result gives:\n\n$$\\frac{1}{4}\\arccos\\left( \\frac{2}{y^2} \\right) + c$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "∫(1/(x√(x^4-4)), 2, 3)",
+                        "instructions": "1. In Run-Matrix mode, select OPTN > CALC > ∫dx\n2. Enter the function 1/(x*sqrt(x^4-4))\n3. Set limits 2 and 3\n4. Execute to find the value\n5. Compare with (1/4)*(acos(2/9) - acos(2/4))"
+                      },
+                      "ti84": {
+                        "expression": "fnInt(1/(X*√(X^4-4)), X, 2, 3)",
+                        "instructions": "1. Press MATH > 9 (fnInt)\n2. Enter the integrand: 1/(X*sqrt(X^4-4))\n3. Set bounds from 2 to 3\n4. Calculate the result (~0.043)\n5. Calculate the formula result: (1/4)*(acos(2/3^2) - acos(2/2^2))\n6. Verify the values match."
+                      },
+                      "desmos": {
+                        "expression": "\\int_{2}^{3} \\frac{1}{x\\sqrt{x^4-4}} dx",
+                        "instructions": "1. Type 'int(1/(x*sqrt(x^4-4))) dx from 2 to 3'\n2. Evaluate (1/4)*(arccos(2/3^2) - arccos(2/2^2))\n3. Check if the decimal values are identical."
+                      },
+                      "description": "Verify the result numerically by evaluating the definite integral between two bounds (e.g., 2 to 3) and comparing it with the result formula."
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "\\frac{1}{4}\\arccos \\left( \\frac{2}{y^2} \\right) + c",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "explicit_substitution",
+              "label": "Explicit Substitution",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Solve for y explicitly",
+                  "content": "First, we rearrange the substitution equation to express $y$ explicitly in terms of $\\alpha$. This allows us to find $dy$ directly.\n\nGiven the substitution:\n$$y^2 = 2\\sec \\alpha$$\n\nTaking the square root of both sides:\n$$y = \\sqrt{2\\sec \\alpha} = \\sqrt{2}(\\sec \\alpha)^{\\frac{1}{2}}$$ \n\nWe will use this expression to substitute for $y$ in the integral.",
+                  "highlights": [
+                    {
+                      "text": "y^2 = 2\\sec \\alpha",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate to find dy",
+                  "content": "Now we differentiate $y = \\sqrt{2}(\\sec \\alpha)^{\\frac{1}{2}}$ with respect to $\\alpha$ using the chain rule.\n\n$$\\frac{dy}{d\\alpha} = \\sqrt{2} \\cdot \\frac{1}{2}(\\sec \\alpha)^{-\\frac{1}{2}} \\cdot (\\sec \\alpha \\tan \\alpha)$$\n\nNotice that $(\\sec \\alpha)^{-\\frac{1}{2}} \\cdot \\sec \\alpha = (\\sec \\alpha)^{\\frac{1}{2}}$. Simplifying gives:\n$$\\frac{dy}{d\\alpha} = \\frac{\\sqrt{2}}{2}(\\sec \\alpha)^{\\frac{1}{2}}\\tan \\alpha$$\n\nTherefore:\n$$dy = \\frac{\\sqrt{2}}{2}\\sqrt{\\sec \\alpha}\\tan \\alpha \\, d\\alpha$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify the radical term",
+                  "content": "Next, we simplify the term $\\sqrt{y^4 - 4}$ found in the denominator of the integral.\n\nUsing $y^2 = 2\\sec \\alpha$, we have $y^4 = (2\\sec \\alpha)^2 = 4\\sec^2 \\alpha$.\n\nSubstituting this into the radical:\n$$\\sqrt{y^4 - 4} = \\sqrt{4\\sec^2 \\alpha - 4} = \\sqrt{4(\\sec^2 \\alpha - 1)}$$\n\nUsing the Pythagorean identity $\\tan^2 \\theta + 1 = \\sec^2 \\theta$, we replace $(\\sec^2 \\alpha - 1)$ with $\\tan^2 \\alpha$:\n$$\\sqrt{4\\tan^2 \\alpha} = 2\\tan \\alpha$$",
+                  "highlights": [
+                    {
+                      "text": "\\cos^{2}\\theta+\\sin^{2}\\theta=1",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Substitute into the integral",
+                  "content": "We can now substitute all terms into the original integral $\\int \\frac{dy}{y\\sqrt{y^4 - 4}}$.\n\n- Replace $dy$ with $\\frac{\\sqrt{2}}{2}\\sqrt{\\sec \\alpha}\\tan \\alpha \\, d\\alpha$\n- Replace $y$ with $\\sqrt{2\\sec \\alpha} = \\sqrt{2}\\sqrt{\\sec \\alpha}$\n- Replace $\\sqrt{y^4 - 4}$ with $2\\tan \\alpha$\n\n$$ \\int \\frac{\\frac{\\sqrt{2}}{2}\\sqrt{\\sec \\alpha}\\tan \\alpha \\, d\\alpha}{(\\sqrt{2}\\sqrt{\\sec \\alpha})(2\\tan \\alpha)} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Simplify the expression",
+                  "content": "Now we cancel out the common terms in the numerator and denominator.\n\n- Cancel $\\sqrt{\\sec \\alpha}$ and $\\tan \\alpha$ from top and bottom.\n- Simplify the constants: $\\frac{\\frac{\\sqrt{2}}{2}}{2\\sqrt{2}} = \\frac{\\sqrt{2}}{2} \\cdot \\frac{1}{2\\sqrt{2}} = \\frac{1}{4}$.\n\nThe integral simplifies drastically to:\n$$ \\int \\frac{1}{4} \\, d\\alpha $$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(sqrt(2)/2) / (2*sqrt(2))",
+                        "instructions": "Calculate the fraction to verify simplification"
+                      },
+                      "ti84": {
+                        "expression": "(√(2)/2) / (2*√(2))",
+                        "instructions": "Calculate the fraction to verify simplification"
+                      },
+                      "desmos": {
+                        "expression": "(\\sqrt{2}/2) / (2\\sqrt{2})",
+                        "instructions": "Calculate the fraction to verify simplification"
+                      },
+                      "description": "Verify the constant simplification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Perform the integration",
+                  "content": "Integrate the constant with respect to $\\alpha$.\n\n$$ \\int \\frac{1}{4} \\, d\\alpha = \\frac{1}{4}\\alpha + c $$",
+                  "highlights": [
+                    {
+                      "text": "\\int x^{n}dx=\\frac{x^{n+1}}{n+1}+C",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Substitute back for y",
+                  "content": "Finally, we need to express the answer in terms of $y$. We rearrange the original substitution equation to find $\\alpha$.\n\n$$y^2 = 2\\sec \\alpha \\implies \\sec \\alpha = \\frac{y^2}{2}$$\n\nSince $\\sec \\alpha = \\frac{1}{\\cos \\alpha}$, we have:\n$$\\frac{1}{\\cos \\alpha} = \\frac{y^2}{2} \\implies \\cos \\alpha = \\frac{2}{y^2}$$\n\nTherefore, $\\alpha = \\arccos\\left(\\frac{2}{y^2}\\right)$.\n\nSubstituting this back into our integrated result:\n$$ \\frac{1}{4}\\arccos\\left( \\frac{2}{y^2} \\right) + c $$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:01:02.734Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460428,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "44150bb7-63b9-4661-b142-d022a043f0df",
+    "specification": "Consider the identity $$\\frac{3x^2 + 5x - 2}{(x-1)(x+2)(x-3)} \\equiv \\frac{A}{x-1} + \\frac{B}{x+2} + \\frac{C}{x-3}$$, where $A, B, C \\in \\mathbb{R}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066968,
+        "content": "Find the values of $A$, $B$, and $C$.",
+        "markscheme": "- Express the equation with a common denominator:\n\n  $\\frac{3x^2 + 5x - 2}{(x-1)(x+2)(x-3)} = \\frac{A(x+2)(x-3) + B(x-1)(x-3) + C(x-1)(x+2)}{(x-1)(x+2)(x-3)}$ <marks>M1</marks>\n\n- Equate the numerators:\n\n  $3x^2 + 5x - 2 = A(x+2)(x-3) + B(x-1)(x-3) + C(x-1)(x+2)$\n\n- Expand and collect like terms (or substitute values) to form a system of equations:\n\n  $$ \\begin{aligned} A + B + C &= 3 \\quad (\\text{coefficient of } x^2) \\\\ -A - 4B + C &= 5 \\quad (\\text{coefficient of } x) \\\\ -6A + 3B - 2C &= -2 \\quad (\\text{constant term}) \\end{aligned} $$ <marks>M1</marks>\n\n- Solve the system of equations: <marks>M1</marks>\n\n  Add (1) and (2): $2C - 3B = 8$\n\n  Multiply (1) by 2 and add to (3): $-4A + 5B = 4$. Using $A=-1-2.5B$, etc.\n\n  (Alternatively, substitute $x=1$, $x=-2$, $x=3$ into the numerator equation)\n\n- State the correct values:\n\n  $A = -1$ <marks>A1</marks>\n\n  $B = 0$ and $C = 4$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066969,
+        "content": "Hence, express $$\\frac{3x^2 + 5x - 2}{(x-1)(x+2)(x-3)}$$ as the sum of partial fractions.",
+        "markscheme": "- Substitute the values of $A$, $B$, and $C$ found in part 1:\n\n  $\\frac{3x^2 + 5x - 2}{(x-1)(x+2)(x-3)} = \\frac{-1}{x-1} + \\frac{0}{x+2} + \\frac{4}{x-3}$ <marks>M1</marks>\n\n- Simplify the expression:\n\n  $\\frac{3x^2 + 5x - 2}{(x-1)(x+2)(x-3)} = \\frac{-1}{x-1} + \\frac{4}{x-3}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066970,
+        "content": "Determine the value of the integral $$\\int \\frac{3x^2 + 5x - 2}{(x-1)(x+2)(x-3)} \\, dx$$.",
+        "markscheme": "- Substitute the partial fraction decomposition:\n\n  $\\int \\left( \\frac{-1}{x-1} + \\frac{4}{x-3} \\right) \\, dx$ <marks>M1</marks>\n\n- Integrate term by term:\n\n  $-\\ln |x-1| + 4 \\ln |x-3|$ <marks>A1</marks>\n\n- Final answer with constant of integration (using $K$ to avoid confusion with $C$):\n\n  $-\\ln |x-1| + 4 \\ln |x-3| + K$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456380,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "6a4e1260-b0c8-4118-b553-a5e310c44c49",
+    "specification": "Consider the function $f(x) = \\int (2x+3)e^{x^2+3x} \\, dx$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068021,
+        "content": "Using the substitution $u = x^2 + 3x$, show that $f(x) = e^{x^2 + 3x} + C$.",
+        "markscheme": "- Let $u = x^2 + 3x$ <marks>A1</marks>\n\n- Differentiate $u$ with respect to $x$:\n  $\\frac{du}{dx} = 2x + 3$\n  Thus, $du = (2x + 3) \\, dx$ <marks>A1</marks>\n\n- Substitute $u$ and $du$ into the integral:\n  $$ \\int (2x + 3)e^{x^2 + 3x} \\, dx = \\int e^u \\, du $$ <marks>M1</marks>\n\n- Integrate $e^u$ with respect to $u$:\n  $e^u + C$\n\n- Substitute back $u = x^2 + 3x$:\n  $$ f(x) = e^{x^2 + 3x} + C $$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068022,
+        "content": "Given that $f(0) = 5$, find the constant $C$.",
+        "markscheme": "- Using the result from part 1: $f(x) = e^{x^2 + 3x} + C$ <marks>A1</marks>\n\n- Given that $f(0) = 5$, substitute $x = 0$ into the equation:\n  $$\n  \\begin{aligned}\n  5 &= e^{0^2 + 3 \\cdot 0} + C \\\\\n  5 &= e^0 + C \\\\\n  5 &= 1 + C\n  \\end{aligned}\n  $$\n\n- Solving for $C$:\n  $C = 4$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456756,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "72b0f0e7-61e0-4e25-b4a6-99466541b1c0",
+    "specification": "(No specification provided)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1074847,
+        "content": "Evaluate the integral $\\int \\sin(x) \\cos(x) \\, \\mathrm{d}x$ using the substitution $u = \\sin(x)$.",
+        "markscheme": "- Let $u = \\sin(x)$\n\n- Differentiate $u$ with respect to $x$: $\\frac{\\mathrm{d}u}{\\mathrm{d}x} = \\cos(x) \\Rightarrow \\mathrm{d}u = \\cos(x) \\, \\mathrm{d}x$\n\n- Rewrite integral as $\\int u \\, \\mathrm{d}u$\n\n- Integrate to obtain $\\frac{u^2}{2} + C$ <marks>M1</marks>\n\n- Substitute back $u = \\sin(x)$ to obtain $\\frac{\\sin^2(x)}{2} + C$ <marks>A1</marks>\n\n2 marks total\n\n<note>Follow through marks available for correct integration after incorrect substitution</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459970,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "7d963205-8769-41d5-a17f-b2ffb2abf39b",
+    "specification": "Evaluate the definite integral using integration by parts.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068339,
+        "content": "Evaluate $\\int_0^1 x \\ln(x) \\, dx$ using integration by parts.",
+        "markscheme": "- **State** variables for integration by parts: Let $u = \\ln(x)$ and $dv = x\\,dx$ <marks>M1</marks>\n\n- **Determine** derivatives and integrals: $du = \\frac{1}{x}\\,dx$ and $v = \\frac{x^2}{2}$ <marks>A1</marks>\n\n- **Apply** integration by parts formula: $\\int u\\,dv = uv - \\int v\\,du$ <marks>M1</marks>\n\n- **Substitute** terms into formula: $\\int_0^1 x\\ln(x)\\,dx = \\left[\\frac{x^2}{2}\\ln(x)\\right]_0^1 - \\int_0^1 \\frac{x^2}{2} \\cdot \\frac{1}{x}\\,dx$ <marks>M1</marks>\n\n- **Simplify** the integral term: $- \\int_0^1 \\frac{x}{2}\\,dx$ <marks>A1</marks>\n\n- **Evaluate** the second integral: $-\\frac{1}{2}\\left[\\frac{x^2}{2}\\right]_0^1 = -\\frac{1}{4}$ <marks>A1</marks>\n\n- **Evaluate** the first term (noting limit as $x \\to 0$): $\\left[\\frac{x^2}{2}\\ln(x)\\right]_0^1 = 0 - 0 = 0$ <marks>A1</marks>\n\n- **Calculate** the final answer: $\\int_0^1 x\\ln(x)\\,dx = 0 - \\frac{1}{4} = -\\frac{1}{4}$ <marks>A1</marks>\n\n8 marks total\n\n<note>Award full marks for correct solution with clear working</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456879,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "908b1b57-a449-42f3-8c4d-c64270ac94b9",
+    "specification": "Consider the function $f(x) = x^2 e^{x^3}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068881,
+        "content": "Use integration by substitution to find the indefinite integral $\\int x^2 e^{x^3} \\, dx$.",
+        "markscheme": "- State substitution: Let $u = x^3$ <marks>M1</marks>\n\n- Differentiate: $\\frac{du}{dx} = 3x^2 \\implies x^2 \\, dx = \\frac{1}{3} \\, du$ <marks>A1</marks>\n\n- Substitute into integral: $\\int x^2 e^{x^3} \\, dx = \\int e^u \\cdot \\frac{1}{3} \\, du$ <marks>M1</marks>\n\n- Integrate: $= \\frac{1}{3} e^u (+ C)$ <marks>A1</marks>\n\n- Substitute back: $= \\frac{1}{3} e^{x^3} + C$ <marks>A1</marks>\n\n5 marks total\n\n<examTip>Remember to substitute back the original variable at the end</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068882,
+        "content": "Verify the result by differentiating your answer.",
+        "markscheme": "- Apply chain rule: $\\frac{d}{dx}\\left(\\frac{1}{3} e^{x^3}\\right) = \\frac{1}{3} \\cdot e^{x^3} \\cdot \\frac{d}{dx}(x^3)$ <marks>M1</marks>\n\n- Differentiate inner function: $= \\frac{1}{3} \\cdot e^{x^3} \\cdot 3x^2$ <marks>A1</marks>\n\n- Simplify to show original function: $= x^2 e^{x^3}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks if student shows clear steps using chain rule and arrives at correct final answer</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457092,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ba10aec1-5c99-4d40-99f3-ad208b6f5f86",
+    "specification": "\nThe region $B$ is enclosed by the graph of $y = 2\\arcsin (x - 1) - \\frac{\\pi }{4}$, the $y$-axis and the line $y = \\frac{\\pi }{4}$.\n",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 427487,
+        "content": "Write down a definite integral to represent the area of $$B$$.",
+        "markscheme": "- Correct definite integral: $\\int_1^2 [2\\arcsin(x-1) - \\frac{\\pi}{4}] dx$ <marks>1 mark</marks>\n\n<note>Accept equivalent forms of the integral, such as $\\int_1^2 2\\arcsin(x-1) dx - \\frac{\\pi}{4}$</note>\n\n<marks>1 mark total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1139758,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Mathematics:-Analysis-and-Approaches-17M.2.AHL.TZ1.H_4"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "be885c0f-d298-44a4-9d33-04dc74b0e3c5",
+    "specification": "Consider the integral $\\int x^2 e^x \\, dx$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076203,
+        "content": "Evaluate the integral using repeated integration by parts.",
+        "markscheme": "Let $u = x^2$ and $dv = e^x \\, dx$ <marks>M1</marks>\nFind $du = 2x \\, dx$ and $v = e^x$ <marks>A1</marks>\nApply first integration by parts: $\\int x^2 e^x \\, dx = x^2 e^x - \\int 2x e^x \\, dx$ <marks>M1</marks>\nFor second part, let $u = 2x$ and $dv = e^x \\, dx$ <marks>M1</marks>\nFind $du = 2 \\, dx$ and $v = e^x$ <marks>A1</marks>\nApply second integration by parts: $\\int 2x e^x \\, dx = 2x e^x - \\int 2e^x \\, dx$ <marks>M1</marks>\nSolve final integral: $\\int 2e^x \\, dx = 2e^x$ <marks>A1</marks>\nSubstitute back: $\\int x^2 e^x \\, dx = x^2 e^x - (2x e^x - 2e^x)$ <marks>M1</marks>\nFinal answer: $\\int x^2 e^x \\, dx = x^2 e^x - 2x e^x + 2e^x + C$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 9,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461101,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d3556bc8-f650-46c9-84c4-e5bcac0a5b83",
+    "specification": "Consider the function $f(x) = 3x^2 - 2x + 1$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070669,
+        "content": "Find the indefinite integral of $f(x)$ with respect to $x$.",
+        "markscheme": "- Integrate term by term: <marks>M1</marks>\n  - $\\int 3x^2 \\, dx = x^3$\n  - $\\int -2x \\, dx = -x^2$\n  - $\\int 1 \\, dx = x$\n\n- Add constant of integration $C$ <marks>A1</marks>\n\n- Final answer: $\\int (3x^2 - 2x + 1) \\, dx = x^3 - x^2 + x + C$ <marks>A1</marks>\n\n3 marks total\n\n<examTip>Remember to include the constant of integration C when finding indefinite integrals</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070670,
+        "content": "Evaluate the definite integral of $f(x)$ from $x = 1$ to $x = 3$.",
+        "markscheme": "- Correct antiderivative: $F(x) = x^3 - x^2 + x$ <marks>A1</marks>\n\n- Correct substitution of limits: $\\left[ x^3 - x^2 + x \\right]_{1}^{3} = (27 - 9 + 3) - (1 - 1 + 1)$ <marks>M1</marks>\n\n- Correct evaluation: $(21) - (1) = 20$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>\n\n<commonMistake>Forgetting to subtract the lower bound evaluation</commonMistake>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457750,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "dff63253-ccc8-426a-962e-b1558e06dad7",
+    "specification": "Consider the function $f(x) = x e^x$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071053,
+        "content": "Use integration by parts to find $\\int x e^x \\, dx$.",
+        "markscheme": "- Let $u = x$ and $dv = e^x \\, dx$\n\n- Then $du = dx$ and $v = e^x$\n\n- Apply the integration by parts formula: $\\int u \\, dv = uv - \\int v \\, du$ <marks>M1</marks>\n\n- Substitute: $\\int x e^x \\, dx = x e^x - \\int e^x \\, dx$\n\n- Obtain the final result: $x e^x - e^x + C$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct solution with clear working shown</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457889,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e650a1d3-c47f-42af-b830-e87ecf4fb5c4",
+    "specification": "Consider the function $h(x) = x^2 \\sin(x)$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073971,
+        "content": "Use integration by parts to find $\\int x^2 \\sin(x) \\, dx$.",
+        "markscheme": "- Let $u = x^2$ and $dv = \\sin(x) \\, dx$\n\n- Then $du = 2x \\, dx$ and $v = -\\cos(x)$\n\n- Apply integration by parts:\n$$ \\int x^2 \\sin(x) \\, dx = -x^2 \\cos(x) + \\int 2x \\cos(x) \\, dx $$ <marks>M1 A1</marks>\n\n- For the second integral, let $u = 2x$ and $dv = \\cos(x) \\, dx$\n\n- Then $du = 2 \\, dx$ and $v = \\sin(x)$\n\n- Apply integration by parts again and evaluate:\n$$ \\int 2x \\cos(x) \\, dx = 2x \\sin(x) - \\int 2 \\sin(x) \\, dx = 2x \\sin(x) + 2 \\cos(x) $$ <marks>A1</marks>\n\n- State the complete solution:\n$$ \\int x^2 \\sin(x) \\, dx = -x^2 \\cos(x) + 2x \\sin(x) + 2 \\cos(x) + C $$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct solution with clear working shown.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "repeated_parts",
+              "label": "Repeated Integration by Parts",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the method",
+                  "content": "To integrate the product of a polynomial ($x^2$) and a trigonometric function ($\\sin(x)$), we use **Integration by Parts**. The formula for integration by parts is:\n\n$$ \\int u \\frac{dv}{dx} dx = uv - \\int v \\frac{du}{dx} dx $$\n\nWe will need to apply this method **twice** to fully reduce the $x^2$ term to a constant."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "First integration by parts",
+                  "content": "We choose $u$ to be the polynomial $x^2$ so that its derivative reduces the power. \n\nLet:\n$$\\begin{aligned} u &= x^2 & \\frac{dv}{dx} &= \\sin(x) \\\\ \\frac{du}{dx} &= 2x & v &= -\\cos(x) \\end{aligned}$$\n\nApplying the formula:\n$$\\begin{aligned} \\int x^2 \\sin(x) \\, dx &= x^2(-\\cos(x)) - \\int (-\\cos(x))(2x) \\, dx \\\\ &= -x^2 \\cos(x) + \\int 2x \\cos(x) \\, dx \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "f(x)=\\cos x \\Rightarrow f'(x)=-\\sin x",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Second integration by parts",
+                  "content": "Now we need to solve the remaining integral $\\int 2x \\cos(x) \\, dx$. We apply integration by parts a second time. \n\nLet:\n$$\\begin{aligned} u &= 2x & \\frac{dv}{dx} &= \\cos(x) \\\\ \\frac{du}{dx} &= 2 & v &= \\sin(x) \\end{aligned}$$\n\nApplying the formula again:\n$$\\begin{aligned} \\int 2x \\cos(x) \\, dx &= (2x)(\\sin(x)) - \\int (\\sin(x))(2) \\, dx \\\\ &= 2x \\sin(x) - 2 \\int \\sin(x) \\, dx \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "f(x)=\\sin x \\Rightarrow f'(x)=\\cos x",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Resolve the final integral",
+                  "content": "The final integral is straightforward. Since the derivative of $\\cos(x)$ is $-\\sin(x)$, the integral of $\\sin(x)$ is $-\\cos(x)$.\n\n$$\\begin{aligned} \\int 2x \\cos(x) \\, dx &= 2x \\sin(x) - 2(-\\cos(x)) \\\\ &= 2x \\sin(x) + 2 \\cos(x) \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Combine and state the solution",
+                  "content": "Substitute the result from Step 3 back into our equation from Step 1. Don't forget to add the constant of integration, $C$.\n\n$$\\begin{aligned} \\int x^2 \\sin(x) \\, dx &= -x^2 \\cos(x) + [2x \\sin(x) + 2 \\cos(x)] + C \\\\ &= -x^2 \\cos(x) + 2x \\sin(x) + 2 \\cos(x) + C \\end{aligned}$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:56:33.167Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459379,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ed3d8312-3c40-40e1-9cc6-63bb21bcbfe8",
+    "specification": "Consider the function $f(x) = \\int (4x+6)e^{2x^2+6x} \\, dx$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071558,
+        "content": "Using the substitution $u = 2x^2 + 6x$, show that $f(x) = e^{2x^2 + 6x} + C$.",
+        "markscheme": "- Let $u = 2x^2 + 6x$ <marks>A1</marks>\n\n- Differentiate $u$ with respect to $x$:\n  $$\\frac{du}{dx} = 4x + 6 \\implies du = (4x + 6)dx$$ <marks>A1</marks>\n\n- Substitute $u$ and $du$ into the integral:\n  $$\\int (4x + 6)e^{2x^2 + 6x} \\, dx = \\int e^u \\, du$$ <marks>M1</marks>\n\n- Integrate $e^u$ with respect to $u$:\n  $\\int e^u \\, du = e^u + C$\n\n- Substitute back $u = 2x^2 + 6x$:\n  $$f(x) = e^{2x^2 + 6x} + C$$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071559,
+        "content": "Given that $f(0) = 10$, find the constant $C$.",
+        "markscheme": "- Using the result from part 1: $f(x) = e^{2x^2 + 6x} + C$ <marks>A1</marks>\n\n- Given that $f(0) = 10$, substitute $x = 0$ into the equation:\n  $$10 = e^{2(0)^2 + 6(0)} + C$$\n\n- Solve for $C$:\n  $$10 = 1 + C \\implies C = 9$$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458083,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "f28e061a-7a2c-4ed7-8094-ba70c6da048c",
+    "specification": "The following diagram shows the graph of $y = \\frac{1}{x}$ and the lines $x = 1$ and $x = 2$.\n![Image](https://pub-images.revisiondojo.com/plots/967a8fdf-fa95-4d29-b250-d406f4a5c10e.png)",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071492,
+        "content": "Find the area of the region bounded by the curve $y = \\frac{1}{x}$, the $x$-axis, and the lines $x = 1$ and $x = 2$.",
+        "markscheme": "- Correct setup of integral: $\\int_{1}^{2} \\frac{1}{x} \\, dx$ <marks>M1</marks>\n\n- Correct antiderivative: $\\ln|x|$ <marks>A1</marks>\n\n- Correct evaluation at bounds: $\\left[ \\ln|x| \\right]_{1}^{2} = \\ln(2) - \\ln(1)$ <marks>M1</marks>\n\n- Final answer: $\\ln(2)$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071493,
+        "content": "Find the volume of the solid formed when the region bounded by the curve $y = \\frac{1}{x}$, the $x$-axis, and the lines $x = 1$ and $x = 2$ is revolved about the $x$-axis.",
+        "markscheme": "- Correct setup of integral: $V = \\pi \\int_{1}^{2} \\left(\\frac{1}{x}\\right)^2 \\, dx$ <marks>M1</marks>\n\n- Correct antiderivative: $-\\frac{1}{x}$ <marks>A1</marks>\n\n- Correct evaluation at bounds: $\\pi \\left[-\\frac{1}{x}\\right]_{1}^{2} = \\pi \\left(-\\frac{1}{2} - (-1)\\right)$ <marks>M1</marks>\n\n- Final answer: $V = \\frac{\\pi}{2}$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458060,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f34c9a70-b9b4-4dd3-85ea-de3ec7c71e30",
+    "specification": "Let $y = \\arccos\\left( \\frac{x}{2} \\right)$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071583,
+        "content": "Find $$\\int_0^1 \\arccos\\left( \\frac{x}{2} \\right) \\text{d}x$$",
+        "markscheme": "- Attempt at integration by parts <marks>M1</marks>\n\n- $u = \\arccos\\left(\\frac{x}{2}\\right) \\Rightarrow \\frac{\\text{d}u}{\\text{d}x} = -\\frac{1}{\\sqrt{4-x^2}}$\n\n- $v = x \\Rightarrow \\frac{\\text{d}v}{\\text{d}x} = 1$ <marks>A1</marks>\n\n- $\\int_0^1 \\arccos\\left(\\frac{x}{2}\\right)\\text{d}x = \\left[x \\arccos\\left(\\frac{x}{2}\\right)\\right]_0^1 + \\int_0^1 \\frac{x}{\\sqrt{4-x^2}} \\text{d}x$ <marks>A1</marks>\n\n- Using integration by substitution or inspection <marks>M1</marks>\n\n- $\\left[x \\arccos\\left(\\frac{x}{2}\\right)\\right]_0^1 + \\left[-\\left(4-x^2\\right)^{\\frac{1}{2}}\\right]_0^1$ <marks>A1</marks>\n\n<note>Award A1 for $-\\left(4-x^2\\right)^{\\frac{1}{2}}$ or equivalent.</note>\n\n<note>Condone lack of limits to this point.</note>\n\n- Attempt to substitute limits into their integral <marks>M1</marks>\n\n- $= \\frac{\\pi}{3} - \\sqrt{3} + 2$ <marks>A1</marks>\n\n7 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071584,
+        "content": "Find $\\frac{\\text{d}y}{\\text{d}x}$.",
+        "markscheme": "- $y = \\arccos\\left( \\frac{x}{2} \\right) \\Rightarrow \\frac{\\text{d}y}{\\text{d}x} = - \\frac{1}{2\\sqrt {1 - \\left( \\frac{x}{2} \\right)^2}}$ <marks>M1</marks>\n\n- $= - \\frac{1}{\\sqrt {4 - x^2}}$ <marks>A1</marks>\n\n<note>M1 is for use of the chain rule.</note>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458091,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "fc83fd33-fd33-4927-8ad7-d354ab2a3b0f",
+    "specification": "Consider the differential equation\n\\[\n\\frac{dy}{dx} + y = 2xe^{-x}, \\text{given } y=1 \\text{ when } x=0.\n\\]\nThis is a linear differential equation of the form $\\frac{dy}{dx} + P(x)y = Q(x)$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076355,
+        "content": "Determine the integrating factor $I(x) = e^{\\int P(x) \\, dx}$.",
+        "markscheme": "- Identify the function $P(x) = 1$ <marks>M1</marks>\n- Calculate the integrating factor: $I(x) = e^{\\int 1 \\, dx} = e^x$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076356,
+        "content": "Hence, find the exact solution $y = f(x)$ to the differential equation.",
+        "markscheme": "- Multiply the differential equation by $e^x$: $e^x \\frac{dy}{dx} + e^x y = 2x$ <marks>M1</marks>\n- Recognize the LHS as the derivative of a product: $\\frac{d}{dx}(y e^x) = 2x$ <marks>M1</marks>\n- Integrate both sides with respect to $x$: $y e^x = \\int 2x \\, dx \\implies y e^x = x^2 + C$ <marks>A1</marks>\n- Apply the initial condition ($x=0, y=1$): $1 \\cdot e^0 = 0 + C \\implies C = 1$ <marks>M1</marks>\n- Substitute $C=1$ and solve for $y$: $y = (x^2 + 1)e^{-x}$ <marks>A1 A1</marks>\n\n6 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076357,
+        "content": "Find the $x$-coordinates of the points of inflection of the graph of $y = f(x)$.",
+        "markscheme": "- Find the first derivative:\n$$\ny' = 2xe^{-x} - (x^2+1)e^{-x} = e^{-x}(2x - x^2 - 1) = -e^{-x}(x-1)^2\n$$\n<marks>M1</marks>\n- Find the second derivative using the product rule:\n$$\ny'' = e^{-x}(x-1)^2 + (-e^{-x})(2(x-1))\n$$\n<marks>M1</marks>\n- Factorize the expression: $y'' = e^{-x}(x-1)[(x-1) - 2] = e^{-x}(x-1)(x-3)$ <marks>A1</marks>\n- Set $y'' = 0$ to identify potential inflection points: $x=1$ or $x=3$ <marks>A1</marks>\n- State the $x$-coordinates: $x = 1, x = 3$ <marks>A1</marks>\n\n5 marks total\n\n<note>At $x=1$, $y' = 0$ (stationary inflection point). At $x=3$, $y' \\neq 0$ (non-stationary inflection point). Both are valid inflection points.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461225,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

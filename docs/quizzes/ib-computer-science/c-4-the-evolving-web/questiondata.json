@@ -1,0 +1,1454 @@
+[
+  {
+    "id": "0f98d118-67be-478e-9d68-06d9be76c662",
+    "specification": "A university stores its research data on a private cloud, which is accessible only by faculty and students.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459360,
+        "content": "Define cloud computing and outline its difference from traditional client-server architecture.",
+        "markscheme": "- Cloud computing involves storing and accessing data and programs over the internet <marks>1 mark</marks>\n\n- In contrast, a client-server model relies on data stored on specific local servers <marks>1 mark</marks>\n\n- Cloud services offer more flexibility for remote access compared to a fixed client-server setup <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459361,
+        "content": "Explain two benefits of using a private cloud for the university’s research data.",
+        "markscheme": "- Enhanced data security through restricted access to authorized users only <marks>1 mark</marks>\n\n- Reduced costs by eliminating need for physical storage infrastructure on campus <marks>1 mark</marks>\n\n- Scalable storage capacity that can grow with university's research data needs <marks>1 mark</marks>\n\n- Remote access capabilities enabling researcher collaboration <marks>1 mark</marks>\n\n<note>Award maximum 2 marks from the above points</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459362,
+        "content": "Describe one disadvantage of a private cloud model for this university.",
+        "markscheme": "- Higher costs for maintaining infrastructure compared to public cloud options <marks>1 mark</marks>\n\n- Limited flexibility if additional capacity is needed urgently, as expansion may require hardware upgrades <marks>1 mark</marks>\n\n- Requires IT expertise for private cloud management, adding operational complexity <marks>1 mark</marks>\n\n<note>Award maximum 1 mark for any valid disadvantage</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 830581,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1a6d85d7-edce-4e58-922d-b77b4674d4a1",
+    "specification": "Here's the formatted question in markdown:\n\nPugh University has a website that allows computer science students to enter their name and customize the web pages.\n\nConsider the section of HTML and CSS code shown below.\n\nFile name: index.html\n```html\n<!DOCTYPE html>  \n<html>  \n<body>  \n<script>  \n    function setVar(){  \n    var subject=document.getElementById('kippers').value;  \n    document.getElementById('subj').innerHTML = subject;  \n    }  \n</script>  \n<h2>My First Page</h2>  \n<p>Welcome to the <span id='subj'></span> Faculty</p>  \n  \n<input type='text' id='kippers'/>  \n<button onclick='setVar();'/>clickme</button>  \n</body>  \n</html>\n```\n\nWhen a student enrolls, they must enter their name on a web page. Before being added to the database, the system should check that the name typed is not blank and that it has not already been added to the database.\n\nConsider the following URL:\n\nhttps://www.revisiondojo.com\n\nThe common gateway interface (CGI) offers a standard protocol for web servers.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853868,
+        "content": "Pugh University uses cloud computing services, such as Google Docs or Office 365.\n\nDescribe how cloud computing is different to a client–server architecture.",
+        "markscheme": "### Cloud computing vs client-server architecture\n\n- Cloud computing is based on sharing computing resources over the internet <marks>1 mark</marks>\n- Cloud computing can be offered as a service (SaaS) which means users do not have to maintain the infrastructure <marks>1 mark</marks>\n- Cloud computing and applications are more scalable than client-server architectures <marks>1 mark</marks>\n- Client-server architecture does not need to operate over the internet, but can be limited to a local network <marks>1 mark</marks>\n- Client-server architectures may require more maintenance of infrastructure by the organization using it <marks>1 mark</marks>\n- Cloud computing is typically more resilient as services are widely distributed, rather than concentrated on one server <marks>1 mark</marks>\n\n<note>Award \\[4 max\\]</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853869,
+        "content": "Describe the working of the common gateway interface (CGI).",
+        "markscheme": "### Method #1\n\nThe Common Gateway Interface (CGI) is used to provide interactivity to web applications/enable forms to be submitted; <marks>1 mark</marks>\n\nIt uses a standard protocol that acts as an intermediary between the CGI program and the web server; <marks>1 mark</marks>\n\nThe CGI allows the web server to pass a user's request to an application program; <marks>1 mark</marks>\n\nAnd then the forwarded data is received to the user's browser; <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853870,
+        "content": "Explain why these **two** validation checks occur on different computer systems.",
+        "markscheme": "### Presence check\n\n- It happens in JavaScript in the web page on the **client**; <marks>1 mark</marks>\n- Because this will save the server handling many transactions/to avoid sending a null value that will need to be handled by the server; <marks>1 mark</marks>\n\n### Lookup check\n\n- It happens on the **server**; <marks>1 mark</marks>\n- Because the database is stored on the server rather than on the client's computer; <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853871,
+        "content": "Describe the processing that takes place when the user inputs “Pugh” into the text box and then uses the `clickme`button.",
+        "markscheme": "<markscheme>\n### Method #1\n\n1. When the user inputs \"Pugh\" into the text box, no processing occurs yet <marks>1 mark</marks>\n2. When the user clicks the `clickme` button, the `onclick` event handler is triggered, which calls the `setVar()` function <marks>1 mark</marks>\n3. Inside `setVar()`, the value of the text box (with id `kippers`) is retrieved and stored in the `subject` variable <marks>1 mark</marks>\n4. The `innerHTML` of the span element (with id `subj`) is set to the value of `subject`, which is \"Pugh\" <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>\n</markscheme>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853872,
+        "content": "Explain how website certificates are used to authenticate a user’s browser through secure protocol communications like HTTPS.",
+        "markscheme": "### Explain how website certificates are used to authenticate a user's browser through secure protocol communications like HTTPS.\n\n1. The website certificate is used to initiate sessions between the user's browser and the server. <marks>1 mark</marks>\n\n2. The web server sends the browser a copy of its SSL certificate. <marks>1 mark</marks>\n\n3. If the browser trusts the certificate, it sends a message to the web server. <marks>1 mark</marks>\n\n4. The web server sends back a digitally signed acknowledgement to start an SSL encrypted session.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853873,
+        "content": "State the output of the `index.html`file in the web browser.",
+        "markscheme": "### Output of `index.html` in the web browser\n\n<marks>1 mark</marks>\n- My First Page (in large font)\n- Welcome to the Faculty (in smaller font)\n- A text box and a button labeled \"clickme\"\n\n<marks>1 mark</marks>\nIf text is entered in the text box and the \"clickme\" button is clicked, the text between \"Welcome to the\" and \"Faculty\" is updated to the entered text.\n\nFor example, if \"Pugh\" is entered and the button is clicked, it will display:\n\"Welcome to the Pugh Faculty\"\n\n<note>Students can either show the output on the web browser or describe what would be displayed.</note>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166852,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "26401269-26b2-4a63-9437-7630cace45ff",
+    "specification": "Open source code is made available by a community of developers and is frequently updated. The code can be downloaded for free, but users must register with the website and have their access authenticated.\n\nAuthentication is based on signing in to an established third-party company, for example a user’s existing email or a social network account. The third-party company then verifies the user, granting them access to the open source code website.\n\nThe URL of this website is www.OpenSourceDev.org. Any new pieces of code that the developers make available become new resources on the website. A script generates weekly automatic notifications of new code available on the site, and sends this notification to users as an email.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852492,
+        "content": "Explain how the user’s privacy can be maintained whilst using this method of authentication.",
+        "markscheme": "### Method #1\n\n- Your email address and associated password are private: <marks>1 mark</marks>\n- Both are needed to register with the initial website, but at most only the email address is stored there: <marks>1 mark</marks>\n- They are forwarded to the third-party website for identification: <marks>1 mark</marks>\n- The third-party identifies/confirms whether or not the person is who they say they are, based on their email/social network services that the third party provides: <marks>1 mark</marks>\n- This yes–no answer/confirmation provides the authentication for the open-source developers: <marks>1 mark</marks>\n\n<note>Award up to \\[4 max\\]</note>\n\n<totalMarks>4</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852493,
+        "content": "Outline the steps that the script could perform for sending out these notifications.",
+        "markscheme": "### Method #1\n\n1. The script accesses the file of new URLs (in a file) <marks>1 mark</marks>\n2. And adds the URLs to an email template <marks>1 mark</marks>  \n3. Then accesses the file of email addresses of subscribers (and sends email) <marks>1 mark</marks>\n\n<totalMarks>3</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852494,
+        "content": "Outline, with an example, how the URL for these new pieces of code will be generated.",
+        "markscheme": "### Method #1\n\n- The URL is generated by combining the base URL of the website with the specific path for the new code: <marks>1 mark</marks>\n\n$$\n\\text{URL} = \\text{Base URL} + \\text{Path for new code}\n$$\n\n- Example: If the base URL is www.OpenSourceDev.org and the new code is located at /newcode/json/fakecode007, then the full URL would be: <marks>1 mark</marks>\n\n$$\n\\text{www.OpenSourceDev.org/newcode/json/fakecode007}\n$$\n\n<totalMarks>2</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852495,
+        "content": "$5b",
+        "markscheme": "### Method #1\n\n- Award <marks>1 mark</marks> for the value passing from the form to php via `POST`.\n- Award <marks>1 mark</marks> for the operation of the code to generate the short URL with final `$v`.\n- Award <marks>1 mark</marks> for access to update database.\n- Award <marks>1 mark</marks> for a new correct triple in database.\n- Award <marks>1 mark</marks> for remote access operated by server through the database to retrieve the URL.\n\n<note>Award marks as follows, up to <marks>3 max</marks>. (Note: there are <marks>5</marks> marking points)</note>\n\n<note>Competent use of terminology is needed to award full marks. Generic answers that show general good understanding of the process, but lack use of competent language should not be awarded full marks.</note>\n\n<examTip>Example:\nThe value of the URL that is inputted (and submitted) via the form is stored in the variable URL which Interacts with the php code, because the method `POST` is specified in the form, therefore starting a communication process;\n\nThe process generates a different value for the name for the URL that is used to update a database of URLs together with the IP address;\n\nThe IP address is retrieved by the server through a remote call requested from the insertion in database;\n\nThe new value for the URL that is generated, given the one in input, is `thenhpid.td` and is stored in `$v`;  \n(detail of intermediate operations:  \n$x = thendorgbinphpid  \n$y = thenhpid  \n$z = td  \n$v = thenhpid.td)\n\nThe new record inserted in the database url_db will be the following triple www.the2nd.org/bin.php?id=70, thenhpid.td, 172.16.254.1;\n</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852496,
+        "content": "Evaluate the use of server-side scripting to provide the mechanism for registration.",
+        "markscheme": "<markscheme>\n### Method #1\n\n- Server-side scripting allows for secure authentication and registration by keeping sensitive information like email addresses and passwords private on the server: <marks>1 mark</marks>\n- The user's email and password are required for initial registration on the website, but only the email address is stored on the website's server: <marks>1 mark</marks>\n- The user's credentials are forwarded to a third-party authentication service for verification: <marks>1 mark</marks>\n- The third-party service confirms the user's identity based on their email or social network accounts: <marks>1 mark</marks>\n- This confirmation from the third-party provides the necessary authentication for the open-source developers: <marks>1 mark</marks>\n\n### Advantages of Server-Side Scripting for Registration\n\n- No need to install additional resources or plugins on the user's computer: <marks>1 mark</marks>\n- Independent of the user's browser version, as the user only interacts with the HTML interface: <marks>1 mark</marks>\n- More secure than client-side scripting, as it is harder to hack into the server: <marks>1 mark</marks>\n- Can be linked to data storage for faster login for regular visitors: <marks>1 mark</marks>\n\n### Disadvantages of Server-Side Scripting for Registration\n\n- The login process may be slower due to the round-trip communication with the server: <marks>1 mark</marks>\n- Potential performance degradation if too many users are running scripts simultaneously on the server: <marks>1 mark</marks>\n- A security breach on the server could compromise all user logins and registrations: <marks>1 mark</marks>\n\n<note>Award up to \\[4 max\\] for the evaluation of server-side scripting for registration.</note>\n\n<totalMarks>4</totalMarks>\n</markscheme>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149051,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "2aa9009b-7b1b-418d-98d2-e89833292e26",
+    "specification": "An e-commerce company, ShopEase, operates a global online marketplace where users can buy and sell products. To protect user data, ShopEase employs identification and authentication protocols.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459363,
+        "content": "Define identification and authentication in the context of online security.",
+        "markscheme": "- Identification: The process of recognizing a user's identity, such as by username <marks>1 mark</marks>\n\n- Authentication: The verification of a user's identity, often through passwords or biometrics <marks>1 mark</marks>\n\n- Together, they help ensure that users are who they claim to be <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459364,
+        "content": "Explain one method of identification and one method of authentication that ShopEase might use.",
+        "markscheme": "- Identification:\n  - Email addresses/usernames serve as unique identifiers for users <marks>1 mark</marks>\n  - Allows ShopEase to recognize each user individually <marks>1 mark</marks>\n\n- Authentication:\n  - Passwords verify the user's identity, enhancing account security <marks>1 mark</marks>\n  - Multi-factor authentication adds extra security (e.g., sending code to phone) <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459365,
+        "content": "Describe one potential impact on user privacy when both identification and authentication are required on ShopEase.",
+        "markscheme": "- Collecting personal data for identification may risk user privacy if not securely stored <marks>1 mark</marks>\n\n- Requires compliance with data protection regulations to prevent misuse <marks>1 mark</marks>\n\n- Adds complexity to user interactions, which could reduce user engagement if privacy concerns are not managed effectively <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 772033,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "45b12a94-1dcc-4345-b86f-346681dc17a4",
+    "specification": "ConnectCo, a global communications company, is exploring a decentralized web model to provide internet services to users in areas with unreliable infrastructure. ConnectCo envisions a decentralized model where individual devices can act as network nodes to improve connectivity.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852497,
+        "content": "Define decentralized web and explain its relevance to ConnectCo’s model.",
+        "markscheme": "- A decentralized web operates without a central authority, relying on independent nodes to store and share data <marks>1 mark</marks>\n\n- Individual devices act as network nodes, promoting connectivity in areas lacking infrastructure <marks>1 mark</marks>\n\n- Increases reliability by enabling local devices to maintain data access when the broader internet is unavailable <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852498,
+        "content": "Outline one benefit and one drawback of a decentralized network model for internet services in remote areas.",
+        "markscheme": "- Benefit:\n  - Improves network resilience in remote areas by allowing devices to connect directly, reducing reliance on traditional infrastructure <marks>1 mark</marks>\n  - Allows users to access data even if one part of the network goes offline <marks>1 mark</marks>\n\n- Drawback:\n  - Decentralization complicates network coordination and management, increasing potential for data inconsistencies <marks>1 mark</marks>\n  - May lack sufficient security protections compared to centralized models, exposing data to risks <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852499,
+        "content": "Explain one challenge that ConnectCo may face in ensuring data consistency across decentralized nodes.",
+        "markscheme": "- Lack of centralized control makes managing data consistency challenging <marks>1 mark</marks>\n\n- Data updates in one node may not immediately propagate to other nodes, leading to temporary inconsistencies <marks>1 mark</marks>\n\n- Complex implementation required for robust real-time synchronization protocols <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852500,
+        "content": "Describe one way open standards could support ConnectCo’s transition to a decentralized web model.",
+        "markscheme": "- Open standards facilitate compatibility among diverse devices, ensuring network cohesion <marks>1 mark</marks>\n\n- Allows ConnectCo to use widely accepted protocols, reducing development costs and ensuring interoperability across nodes <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852501,
+        "content": "To what extent could a decentralized internet model impact international data accessibility?",
+        "markscheme": "- Positive impacts on data accessibility:\n  - Bypasses national censorship restrictions and firewalls <marks>1 mark</marks>\n\n  - Data stored across multiple locations increases availability in restricted regions <marks>1 mark</marks>\n\n  - Reduces dependency on centralized service providers, promoting internet freedom <marks>1 mark</marks>\n\n- Limitations and challenges:\n  - Lack of regulatory oversight raises concerns over data misuse and illegal content <marks>1 mark</marks>\n\n  - Network fragmentation makes global governance and coordination difficult <marks>1 mark</marks>\n\n  - Security challenges limit effectiveness for sensitive/confidential information <marks>1 mark</marks>\n\n<note>Award marks for other relevant points with clear reasoning</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828340,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "713d6e06-0658-4e74-b5a4-08f23c72b5a0",
+    "specification": "The Large Hadron Collider at CERN in Switzerland produces an average of 15 petabytes (15 million gigabytes) of experimental data every year. This data must be accessed and analysed by scientists around the world.\n\nCERN has established the _Worldwide LHC_ _Computing Grid_.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853742,
+        "content": "With reference to the URL https://home.cern/topics/large-hadron-collider\n\nState the protocol used.",
+        "markscheme": "<marks>1 mark</marks>\n\nHTTPS / hypertext transport protocol secure;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853743,
+        "content": "With reference to the URL https://home.cern/topics/large-hadron-collider\n\nIdentify the steps taken by the domain name server when the scientist enters a URL such as https://home.cern into their web browser.",
+        "markscheme": "### Steps taken by the domain name server\n\n1. The DNS looks up the domain name \"home.cern\" in its database <marks>1 mark</marks>\n2. If it doesn't have this string, it passes the query to another DNS according to defined rules <marks>1 mark</marks>\n3. This process continues until either an IP address is passed back to the starting DNS or an error message is returned <marks>1 mark</marks>\n4. The IP address (or error message) is sent back to the client that initiated the call to the DNS",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853744,
+        "content": "Instead of copyrighting its experimental results, CERN has decided to publish its experimental results using Creative Commons licensing.\n\nExplain **two** reasons why CERN would publish its experimental results using Creative Commons licensing.",
+        "markscheme": "### Reason 1\nCERN wants their experimental results to be freely accessible (within specified limits), allowing for the more rapid dissemination of data/information while preventing people from repackaging them and selling them as a commercial product. <marks>3 marks</marks>\n\n### Reason 2\nIt may further the advance of scientific knowledge and be seen as an altruistic gesture. Additionally, there is no need to contact CERN about using the work, allowing CERN to focus on their primary function of scientific research. <marks>3 marks</marks>\n\n<note>Candidates are not required to make comparisons with copyright, however credit should be given where valid limitations of copyright are explained.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853745,
+        "content": "Explain **two** reasons why CERN would use grid computing to support its research.",
+        "markscheme": "### Reason 1\nMultiple copies of all or part of the data can be kept at different sites; <marks>3 marks</marks>\nThis ensures that there is no single point of failure;\nand the redundant data helps to ensure against data loss;\n\n### Reason 2\nDifferent computers on the grid can use different analysis and data visualization tools; <marks>3 marks</marks>\nThis allows scientists to run whatever analysis tools best suit their own specialism/area of interest;\nRather than being limited to the tools provided by CERN;\n\n<note>Candidates can also receive marks for the following valid reasons:</note>\n\n- Analysis can be performed using distributed processing time/capacity;\nThis reduces load and/or reliance on a centralized system;\nAllowing a greater number of processes to be run concurrently;\n\n- Computers on the grid can be in multiple time zones; \nThis gives scientists more equitable access to data;\nAnd facilitates round-the-clock monitoring and the availability of expert support;\n\n- Resources can be distributed across the world rather than being held in one country;\nThis may attract funding from governments for their own locally-based research;\nAs they may see the benefits of international cooperation;\n\n<totalMarks>\n6\n</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162065,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "86bf1fc2-12a2-44eb-bfdd-d8a9a91dfbaf",
+    "specification": "A major search engine company wants to ensure its website and services comply with open standards to increase accessibility and interoperability.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459398,
+        "content": "Define open standards.",
+        "markscheme": "- Open standards are publicly available protocols that ensure compatibility across various systems <marks>1 mark</marks>\n\n- Allow different services and software to communicate effectively <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459399,
+        "content": "Explain two benefits of using open standards for web services.",
+        "markscheme": "- Ensures compatibility with a wide range of devices and browsers, improving accessibility <marks>1 mark</marks>\n\n- Reduces development time, as widely accepted protocols can be used <marks>1 mark</marks>\n\n- Encourages innovation, as developers can build compatible tools without proprietary restrictions <marks>1 mark</marks>\n\n- Increases user trust by using standardized protocols, ensuring reliable interactions <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459400,
+        "content": "Describe one limitation of relying on open standards for a web-based company.",
+        "markscheme": "- Limited customization/flexibility as companies must follow standard protocols and formats <marks>1 mark</marks>\n\n- Regular updates required to maintain compatibility with evolving standards, increasing maintenance costs/effort <marks>1 mark</marks>\n\n- Development can be slowed by standardization process, as open standards may evolve more slowly than proprietary solutions <marks>1 mark</marks>\n\n<note>Award marks for any one valid limitation with explanation</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 789728,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8f2c48af-e59b-4981-9552-7f06d592bc50",
+    "specification": "An art museum, ArtVault, uses cloud storage to manage high-resolution images of its collection, which curators and researchers can access remotely. ArtVault recently switched from a private cloud to a public cloud model.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459404,
+        "content": "Define public cloud.",
+        "markscheme": "- Public cloud is a cloud environment provided by an external vendor, available for use by multiple organizations <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459405,
+        "content": "Explain one reason why ArtVault might have chosen a public cloud over a private cloud.",
+        "markscheme": "- Public clouds are typically less expensive since ArtVault doesn't need to manage its own servers <marks>1 mark</marks>\n\n- Allows more flexible scaling as demand for image access varies <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459406,
+        "content": "Outline one risk to data security when using a public cloud to store high-resolution images.",
+        "markscheme": "- Data in a public cloud may be more vulnerable to unauthorized access due to shared resources with multiple organizations <marks>1 mark</marks>\n\n- Less direct control over cloud security measures <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459407,
+        "content": "Describe two ways in which the cloud could enable ArtVault’s curators to work more collaboratively.",
+        "markscheme": "- Cloud enables curators to access and annotate images from any location, facilitating remote collaboration <marks>1 mark</marks>\n\n- Allows multiple curators to work on the same image data simultaneously, speeding up project timelines <marks>1 mark</marks>\n\n- Provides real-time updates, ensuring all team members see the latest changes <marks>1 mark</marks>\n\n- Simplifies sharing large files, as they do not need to be sent individually via email or transfer services <marks>1 mark</marks>\n\n<note>Award up to 2 marks for any two valid points</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 855138,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "908c2ecf-f858-49f4-846b-42b4ad392517",
+    "specification": "A non-profit organization, *GreenAid*, which operates in a less economically developed country (LEDC), uses old computers that have been donated to them. The organization relies on WiFi and satellite-based transmission for access to the Internet.\n\n*GreenAid* is considering using a cloud-based service provided by a large IT company based in one of the more economically developed countries (MEDC).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853806,
+        "content": "Outline **one** technical challenge that _GreenAid_ may encounter in setting up its own website with the technologies that it has available.",
+        "markscheme": "_Award up to **\\[2 max\\]**_.  \n_Award **\\[1\\]** for describing the challenge resulting from some limitation and **\\[1\\]** expansion, possibly with example up to **\\[2 max\\]**_.  \nOld computers impose memory and processing constraints;  \nIt is likely that they cannot make sophisticated web pages;  \nFor example, they may need to reduce the number of interactions/transmissions;  \nBy deciding not to have dynamic web pages;  \nTo the purpose of not generating loss of processing power on their side;\n\nThe software might not be up-to-date/the OS is old;  \nThis poses a threat for viruses or deliberate attacks (attack the weakest nodes);  \nTo the point that not even the charities will link to their website, rather just listing the name of the association;  \nTo limit the risk of propagating malware;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853807,
+        "content": "Explain how the use of cloud-based services may help _GreenAid_ to overcome the limitations of the available technologies.",
+        "markscheme": "_Award up to **\\[4 max\\]**_.  \n_Award **\\[1\\]** for each reason how the use of cloud-based services may help GreenAid to overcome the limitations of the available technologies up to **\\[4 max\\]**_.  \nThey can host the website on the cloud;  \nEnabling a sophisticated site to be created / bypassing their own limitations;  \nThe cloud could store all of their data;  \nAs they will have limited storage on their own equipment;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853808,
+        "content": "_GreenAid_ wishes to improve its ranking in the major search engines.  \n  \nDiscuss whether _GreenAid_ should use black hat search engine optimization techniques in order to improve its ranking.",
+        "markscheme": "_Award up to **\\[5 max\\]**_.  \n_Award **\\[1\\]** for identifying an advantage of using black hat techniques and an additional **\\[1\\]** for each development of that advantage up to **\\[2 max\\]**._  \n_Award \\[1\\] for identifying a disadvantage of using black hat techniques and an additional **\\[1\\]** for each development of that disadvantage up to **\\[2 max\\]**._\n\n_Award **\\[1\\]** for a valid conclusion._\n\n**Advantages**:  \nThe use of black hat techniques + an example (e.g. hidden links, or reciprocal links, keyword stuffing, hidden content, content theft, etc.);  \nMay temporarily improve its ranking;\n\n**Disadvantages**:  \nHowever, this is unethical;  \nThis may not sit well with its image as a charity;\n\n**Conclusion**:  \nSearch engines will eventually discover that these techniques are being used;  \nThis may lead to the site being banned;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853809,
+        "content": "Describe **two** problems this may cause for an organizsation such as _GreenAid_.",
+        "markscheme": "_Award up to **\\[4 max\\]**_.  \n_Award **\\[1\\]** for identifying how the use of cloud-based services may cause problems and **\\[1\\]** for an expansion / development up to **\\[2 max\\]**_.  \n_Mark as **\\[2\\]** and **\\[2\\]**_.  \nThe costs are likely to be high;  \nAnd _GreenAid_ is clearly a company with limited funds;\n\nThe cloud company will be bound by rules and regulations in the country in which it is registered;  \nThese may cause conflicts with regard to the type of information that _GreenAid_ deals with;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149171,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "91c0c928-cd49-46f8-88fe-d41912c8d487",
+    "specification": "A startup company, FinSync, provides cloud-based accounting software for small businesses. Its services require users to upload sensitive financial data to the platform.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459408,
+        "content": "Outline two benefits for small businesses of using cloud-based software over traditional desktop software.",
+        "markscheme": "- Access data from any location, enabling flexibility and remote work capabilities <marks>1 mark</marks>\n\n- No need for local software installation, reducing maintenance costs <marks>1 mark</marks>\n\n- Automatic data backup in the cloud, reducing risk of data loss <marks>1 mark</marks>\n\n- Software updates managed by provider, ensuring latest features are available <marks>1 mark</marks>\n\n<note>Award any two valid benefits from the list above</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459409,
+        "content": "Describe one privacy risk associated with storing sensitive data on FinSync’s cloud platform.",
+        "markscheme": "- Sensitive financial data could be accessed by unauthorized parties if security is breached <marks>1 mark</marks>\n\n- Increases exposure to potential cyberattacks, as data is stored online rather than locally <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459410,
+        "content": "Explain how FinSync might address privacy concerns to increase user trust.",
+        "markscheme": "- Implement strong encryption to protect data in transit and at rest <marks>1 mark</marks>\n\n- Use multi-factor authentication to verify user identities <marks>1 mark</marks>\n\n- Offer transparency reports showing data handling procedures and security measures <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 855614,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "96428732-a008-49b6-bd8e-5797239a0d99",
+    "specification": "A software development company, CodeFlow, uses cloud-based project management tools and stores project files on a public cloud.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459366,
+        "content": "Define public cloud and describe how it differs from a private cloud.",
+        "markscheme": "- Public cloud is a shared cloud environment provided by external vendors <marks>1 mark</marks>\n\n- Accessible to multiple organizations over the internet <marks>1 mark</marks>\n\n- Differs from a private cloud, where resources are exclusively used by one organization <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459367,
+        "content": "Explain two advantages for CodeFlow in using a public cloud for project files.",
+        "markscheme": "- Reduces infrastructure costs as CodeFlow doesn't need to manage its own servers <marks>1 mark</marks>\n\n- Allows flexible scaling, as storage can be expanded based on need <marks>1 mark</marks>\n\n- Enables remote access, allowing team members to work from anywhere <marks>1 mark</marks>\n\n- Cloud providers handle maintenance, reducing the company's IT workload <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459368,
+        "content": "Describe one security risk of using a public cloud for storing project files.",
+        "markscheme": "- Public clouds are more vulnerable to cyberattacks due to shared infrastructure with multiple organizations <marks>1 mark</marks>\n\n- Risk of data breaches if the cloud provider's security measures are compromised <marks>1 mark</marks>\n\n- Lack of direct control over security practices may increase exposure to threats <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 856446,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a048b070-645e-4fe2-b79e-23bcf88b80fa",
+    "specification": "MediaHub is an international streaming service that offers films, documentaries, and music to users worldwide. The platform uses data analytics to personalize recommendations for users based on their viewing habits.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459411,
+        "content": "Define personalization and explain its importance for online streaming platforms like MediaHub.",
+        "markscheme": "- Personalization is the process of tailoring content recommendations based on user behavior and preferences <marks>1 mark</marks>\n\n- Helps engage users by providing relevant content that aligns with their interests <marks>1 mark</marks>\n\n- Increases time spent on the platform, enhancing user satisfaction and retention <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459412,
+        "content": "Outline two ethical concerns that may arise from MediaHub’s use of data analytics for personalization.",
+        "markscheme": "- Privacy concern: Collecting data on user viewing habits may lead to invasive profiling without user knowledge <marks>1 mark</marks>\n\n- Privacy concern: May raise questions of data ownership, as users may not realize how their data is being used <marks>1 mark</marks>\n\n- Bias concern: Personalization may reinforce viewing habits, limiting exposure to diverse content <marks>1 mark</marks>\n\n- Bias concern: Could affect younger audiences by promoting addictive or inappropriate content based on previous choices <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459413,
+        "content": "Describe one way MediaHub could implement data protection measures to mitigate these concerns.",
+        "markscheme": "- Use anonymization techniques to strip user identities from data profiles <marks>1 mark</marks>\n\n- Provide clear opt-out options for users who prefer not to have their data used for recommendations <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 858451,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a5edff15-5203-4c70-a819-6daab256c735",
+    "specification": "A large retail company, ShopCart, has implemented Creative Commons licensing for some of the digital materials it shares with the public, such as infographics, tutorials, and promotional images.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459414,
+        "content": "Define Creative Commons license.",
+        "markscheme": "- Creative Commons license allows creators to specify terms for how their content can be used by others <marks>1 mark</marks>\n\n- Provides various levels of permissions, such as allowing for sharing or modifications <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459415,
+        "content": "Describe two advantages for ShopCart of using Creative Commons licensing for its digital materials.",
+        "markscheme": "- Increases visibility as licensed materials can be freely shared, expanding brand reach <marks>1 mark</marks>\n\n- Promotes user engagement as customers can use and modify materials under certain conditions <marks>1 mark</marks>\n\n- Reduces legal complexity by providing a clear framework for sharing content <marks>1 mark</marks>\n\n- Enables ShopCart to retain credit for its work while allowing broader use <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459416,
+        "content": "Explain one limitation of Creative Commons licensing for a retail company like ShopCart.",
+        "markscheme": "- Limited control over materials as users may alter or redistribute content without requiring additional permission <marks>1 mark</marks>\n\n- Users may misunderstand or ignore licensing terms, leading to potential misuse of content <marks>1 mark</marks>\n\n- Potential loss of revenue if users choose free licensed content instead of paid alternatives <marks>1 mark</marks>\n\n<note>Award marks for any one valid limitation explained</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459417,
+        "content": "To what extent do open licensing options like Creative Commons influence intellectual property protection on the web?",
+        "markscheme": "- Creative Commons helps standardize legal permissions for content sharing and supports creative collaboration <marks>1 mark</marks>\n\n- Allows content creators to maintain IP rights while enabling controlled sharing and reuse of their work <marks>1 mark</marks>\n\n- Facilitates education and research through free access to licensed materials <marks>1 mark</marks>\n\n### Counter Arguments:\n\n- Open licenses can limit content monetization opportunities, potentially impacting creator revenue streams <marks>1 mark</marks>\n\n- Global enforcement of open license compliance presents challenges, weakening IP protection effectiveness <marks>1 mark</marks>\n\n- Not suitable for all content types where creators require stricter control over their intellectual property <marks>1 mark</marks>\n\n<note>Award marks for other relevant points that address the extent of influence on IP protection</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 758682,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a8ae121b-114d-4a58-bc28-d4e88da7a096",
+    "specification": "The online edition of a newspaper includes a collection of audio podcasts. These podcasts are interviews with artists and scientists and last for up to 10 minutes. They may have been provided by other broadcasters and agencies.\n\nAt any time, no more than eight podcasts are available on the online edition of the newspaper.\n\nThe podcasts can either be downloaded or streamed.\n\nThe podcast can be stored online using either lossy or lossless compression.\n\nA person is streaming one of these podcasts at home. However, he is experiencing buffering problems, where the podcast keeps stopping and starting.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852530,
+        "content": "Identify **two** actions relating to the source of these podcasts that should be taken by the newspaper before publishing them.",
+        "markscheme": "### Method #1\n\n- Provide a reference to the source/provider <marks>1 mark</marks>\n- Obtain permission from the interviewee <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852531,
+        "content": "Outline **one** technical reason for restricting the number of podcasts to eight.",
+        "markscheme": "### Method #1\n\n- To better control access to their servers <marks>1 mark</marks>\n- Because it could cause a bottleneck on the server / to reduce/minimize risks of DDoS <marks>1 mark</marks>\n\n### Method #2  \n\n- To better manage the UI <marks>1 mark</marks>\n- So that the offer of podcasts is well visible also from small devices <marks>1 mark</marks>\n\n### Method #3\n\n- To have a smaller system that is easier to maintain <marks>1 mark</marks>\n- That can be maintained more effectively also remotely by one person <marks>1 mark</marks>\n\n<note>Award up to [2 max]</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852532,
+        "content": "State **one** format for an audio file.",
+        "markscheme": "### Method #1\n\n- MP3 <marks>1 mark</marks>\n- FLAC <marks>1 mark</marks>  \n- WAV <marks>1 mark</marks>\n- WMA <marks>1 mark</marks>\n\n<note>Award up to [1 max]</note>\n<totalMarks>1</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852533,
+        "content": "Outline **one** reason for this problem.",
+        "markscheme": "### Method #1\n\n- Too many people are using their own Internet access point at home simultaneously <marks>1 mark</marks>\n  - Possibly on different devices, including tablets, smartphones on WiFi <marks>1 mark</marks>\n\n### Method #2\n\n- There is low bandwidth because it is peak time <marks>1 mark</marks>\n  - Possibly too many people are downloading simultaneously <marks>1 mark</marks>\n\n### Method #3\n\n- Old router/modem/computer / outdated software may slow performance <marks>1 mark</marks>\n- Computer that is not protected by antivirus may have performance affected by malware <marks>1 mark</marks>\n\n### Method #4\n\n- There are too many applications running simultaneously on the computer <marks>1 mark</marks>\n  - So, memory is insufficient and one should close some applications <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852534,
+        "content": "These podcasts are normally displayed on the website in the chronological order in which they were added, with the most recent on top. However, users who regularly access the site for science podcasts, may see them presented in a different order, with all the scientific ones on top.\n\nWith reference to the technology involved, explain how this is made possible.",
+        "markscheme": "### Method #1\n\n- Podcasts are associated with XML objects <marks>1 mark</marks>\n- Scripts can re-arrange the order of the XML objects <marks>1 mark</marks>\n- To present podcasts based on user preferences monitored over time <marks>1 mark</marks>\n- By tracking user clicks, themes, IP address, browser history/cookies <marks>1 mark</marks>\n\n<note>Award up to [2 max] for the use of dynamic scripting.\nAward up to [2 max] for the means of tracking a person's preferences.</note>\n\n<totalMarks>4</totalMarks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852535,
+        "content": "Compare these **two** approaches for a person who downloads or streams these podcasts.",
+        "markscheme": "### Method #1\n\n- Provide a reference to the source/provider <marks>1 mark</marks>\n- Obtain permission from the interviewee <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>\n\n### Method #1\n\n- To better control access to their servers <marks>1 mark</marks>\n- Because it could cause a bottleneck on the server / to reduce/minimize risks of DDoS <marks>1 mark</marks>\n\n### Method #2  \n\n- To better manage the UI <marks>1 mark</marks>\n- So that the offer of podcasts is well visible also from small devices <marks>1 mark</marks>\n\n### Method #3\n\n- To have a smaller system that is easier to maintain <marks>1 mark</marks>\n- That can be maintained more effectively also remotely by one person <marks>1 mark</marks>\n\n<note>Award up to [2 max]</note>\n\n### Method #1\n\n- MP3 <marks>1 mark</marks>\n- FLAC <marks>1 mark</marks>  \n- WAV <marks>1 mark</marks>\n- WMA <marks>1 mark</marks>\n\n<note>Award up to [1 max]</note>\n<totalMarks>1</totalMarks>\n\n### Method #1\n\n- Too many people are using their own Internet access point at home simultaneously <marks>1 mark</marks>\n  - Possibly on different devices, including tablets, smartphones on WiFi <marks>1 mark</marks>\n\n### Method #2\n\n- There is low bandwidth because it is peak time <marks>1 mark</marks>\n  - Possibly too many people are downloading simultaneously <marks>1 mark</marks>\n\n### Method #3\n\n- Old router/modem/computer / outdated software may slow performance <marks>1 mark</marks>\n- Computer that is not protected by antivirus may have performance affected by malware <marks>1 mark</marks>\n\n### Method #4\n\n- There are too many applications running simultaneously on the computer <marks>1 mark</marks>\n  - So, memory is insufficient and one should close some applications <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>\n\n_Award up to **\\[4 max\\]**_.  \n_Award up to **\\[2 max\\]** for the use of dynamic scripting.  \nAward up to **\\[2 max\\]** for the means of tracking a person's preferences._\n\n**Dynamic web pages / scripting**  \nPodcasts are associated to XML objects;  \nSo, that the list of podcasts can be processed by scripts that can re-arrange the order of the XML objects;  \nTo present them in a way that takes into account the previous uses from the user;  \nBy monitoring their preferences, over time;\n\n**Tracking a person's preferences**  \nFor example, counting the clicks and themes to extract regularities / support data analytics;  \nThat can be identified for example by the IP of their device when this is not anonymised;  \nAnd also stored in the history of the browser/by use of cookies;\n\n<question>\nCompare these **two** approaches for a person who downloads or streams these podcasts.\n</question>\n<markscheme>\n_Award up to **\\[5 max\\]**_.  \n_Award up to **\\[4 max\\]** for comparing lossless and lossy_.  \n_Award **\\[1\\]** for a conclusion with reference to the scenario_.\n\nIn terms of audio quality for spoken language there is not much difference in using lossy or lossless compression/ lossless compression does not really bring benefit to the spoken audio;\n\nA minor benefit could be in using lossy compression in relation to transmission while downloading (and also in streaming);\n\nAnd it is relevant, in general, in a situation with low bandwidth;\n\nHowever, these files are small in size anyway, because their duration is limited to 10 minutes;\n\nAnd this suggests that for the specific nature and size of the files (spoken and 10 minutes duration) lossy might be slightly preferable for some users for downloading without compromising on quality of audio.\n</markscheme>\n<totalMarks>\n5\n</totalMarks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149050,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "cf4e5135-c726-40b0-b98b-8e916a4a2ce0",
+    "specification": "A digital publishing company relies on Creative Commons licensing to legally distribute multimedia content.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459401,
+        "content": "Define intellectual property and describe how Creative Commons helps protect it.",
+        "markscheme": "- Intellectual property refers to creations of the mind, such as music, art, or literature <marks>1 mark</marks>\n\n- Creative Commons allows creators to set terms for sharing their work <marks>1 mark</marks>\n\n- Provides clear licensing, reducing unauthorized use by establishing permissions <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459402,
+        "content": "Explain one advantage and one disadvantage for the company of using Creative Commons licenses.",
+        "markscheme": "- **Advantage (any one):** <marks>1 mark</marks>\n  - Expands content reach through permissive sharing, increasing visibility\n  - Makes licensing easier and reduces legal costs through pre-defined terms\n\n- **Disadvantage (any one):** <marks>1 mark</marks>\n  - Reduces revenue potential as free access may discourage paid content use\n  - Difficult to monitor compliance with Creative Commons terms, leading to unauthorized use\n\n<note>Award maximum 2 marks - one for an advantage and one for a disadvantage</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459403,
+        "content": "Describe one challenge of enforcing intellectual property rights in an online environment.",
+        "markscheme": "- Digital content is easy to copy and redistribute, increasing the risk of unauthorized use <marks>1 mark</marks>\n\n- Requires monitoring systems, which can be expensive and complex <marks>1 mark</marks>\n\n- Jurisdictional issues make enforcement challenging across countries with differing IP laws <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 867653,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d01dce2f-4747-41ff-8a3e-54e5e6f01152",
+    "specification": "The IB Coordinator of AB World Academy introduces the Extended Essay to the Grade 11 students in January by researching the difference between primary and secondary data on the internet.\n\nSome of the students used the Google search engine (Google.com) and others used the Ask search engine (Ask.com). These search engines gave results.\n\nGoogle uses the PageRank algorithm and Ask uses the HITS algorithm.\n\nThe IB coordinator uploaded the assignments onto a cloud-based Learning Management Platform.\n\nAs part of their research, students downloaded images from the internet. Most of the downloaded JPG images were compressed using lossy compression.\n\n[Note: This question was already properly formatted with appropriate spacing between paragraphs and did not contain any mathematical expressions requiring LaTeX formatting. No changes were necessary.]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853797,
+        "content": "Evaluate the advantages and disadvantages for students of using compressed images in their IB Coursework.",
+        "markscheme": "### Advantages of using compression <marks>2 max</marks>\n\n- Allows for more rapid upload/download as the compressed file is smaller than the original: $$\\text{Compressed file size} < \\text{Original file size}$$\n\n- Scrolling through the coursework may be quicker\n\n### Disadvantages of using compression <marks>2 max</marks>\n\n- This may mean that the overall quality of the work is reduced\n- This may be an issue when printing the work / or the quality of the image is a key contributor to the overall quality of the work\n\n<note>Overall comment <marks>1 max</marks></note>\nThe impact of using compression may be dependent on the context in which the work is compressed\n\n<totalMarks>4</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853798,
+        "content": "State the alternative type of compression to lossy.",
+        "markscheme": "### Method #1\n\n<marks>1 mark</marks>\nLossless (Compression)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853799,
+        "content": "A PNG image uses open standards.\n\nDistinguish between interoperability and open standards.",
+        "markscheme": "### Interoperability and Open Standards\n\nInteroperability means a computer program can communicate and exchange information across a range of platforms; <marks>1 mark</marks>\n\nOpen standards are publically and free standards that enable interoperability; <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853800,
+        "content": "Define the term _search engine_.",
+        "markscheme": "### Define the term _search engine_\n\nA search engine is $${latex}\n\\text{software that interrogates a database of web pages}\n$$\n<marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853801,
+        "content": "Describe the difference between cloud computing and local client-server architecture.",
+        "markscheme": "### Local client-server architecture\n- The server is the central communicator between clients (e.g. email/chat server)/allows different clients to access and manipulate data; <marks>1 mark</marks>\n\n### Cloud computing\n- Cloud computing puts the focus on sharing computing resources over the internet; <marks>1 mark</marks>\n\n### Differences between the two\n- Cloud computing is often offered as a service to individuals and companies whereas local client server architecture is based at an organizational level;\n- Cloud computing can scale up or down depending on current demands more easily than local client server networks;\n- Client / server networks are more secure than the cloud as the data transmission is carried out locally;\n- Client / server networks have lower levels of latency than the cloud as the data transmission is carried out locally; <marks>1 mark</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853802,
+        "content": "Distinguish between the principles of these two algorithms.",
+        "markscheme": "### Method #1\n\nAdvantages of using compression <marks>2 max</marks>\n- Allows for more rapid upload/download as the compressed file is smaller than the original: $$\\\text{Advantage}$$\n- Scrolling through the coursework may be quicker: $$\\\text{Advantage}$$\n\nDisadvantages of using compression <marks>2 max</marks>\n- This may mean that the overall quality of the work is reduced: $$\\\text{Disadvantage}$$\n- This may be an issue when printing the work / or the quality of the image is a key contributor to the overall quality of the work: $$\\\text{Disadvantage}$$\n\nOverall comment <marks>1 max</marks>\n- The impact of using compression may be dependent on the context in which the work is compressed.\n\n<marks>1 max</marks>\nLossless (Compression)\n\nInteroperability means a computer program can communicate and exchange information across a range of platforms.\nOpen standards are publically and free standards that enable interoperability. <marks>2 max</marks>\n\n<marks>1 max</marks>\nSoftware that interrogates a database of web pages.\n\nLocal client-server architecture <marks>1 max</marks>\n- The server is the central communicator between clients (e.g. email/chat server)/allows different clients to access and manipulate data.\n\nCloud computing <marks>1 max</marks>\n- Cloud computing puts the focus on sharing computing resources over the internet.\n\nDifferences between the two <marks>1 max</marks>\n- Cloud computing is often offered as a service to individuals and companies whereas local client server architecture is based at an organizational level.\n- Cloud computing can scale up or down depending on current demands more easily than local client server networks.\n- Client / server networks are more secure than the cloud as the data transmission is carried out locally.\n- Client / server networks have lower levels of latency than the cloud as the data transmission is carried out locally.\n\nPageRank algorithm <marks>2 max</marks>\n- PageRank works by counting the number and quality of in links of a page to determine a rough estimate of how important the website is.\n- The assumption is that more important websites are likely to receive more links from other websites.\n- Pages are given a score (rank) / counts links per pages.\n\nHITS algorithm <marks>2 max</marks>\n- Based on authorities and hubs.\n- Authorities: A page is called an authority, if it contains valuable information and if it is truly relevant for the search query. It is assumed that such a page has a high number of in-links.\n- Hubs: These are pages that are relevant for finding authorities. They contain useful links towards them. It is therefore assumed that these pages have a high number of out-links.\n\n<marks>4 max</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179222,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d71c7701-be20-456c-abef-49e588d1519a",
+    "specification": "A photo-sharing platform, SnapIt, has implemented Creative Commons licenses to help users protect their photos.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459369,
+        "content": "Define Creative Commons license.",
+        "markscheme": "- Creative Commons is a license that allows creators to specify how others may use their work <marks>1 mark</marks>\n\n- Offers various options, such as allowing sharing with or without modifications <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459370,
+        "content": "Explain two benefits of using Creative Commons for user-generated content on SnapIt.",
+        "markscheme": "- Allows photographers to retain copyright while permitting sharing, increasing exposure <marks>1 mark</marks>\n\n- Users can easily understand how they can legally use images without needing explicit permission <marks>1 mark</marks>\n\n- Provides legal protection by establishing clear guidelines on content usage <marks>1 mark</marks>\n\n- Encourages sharing and collaboration, as licensed content can be reused under specified terms <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459371,
+        "content": "Describe one potential limitation for photographers using Creative Commons licensing on SnapIt.",
+        "markscheme": "- Creative Commons limits photographer's control over image use once shared <marks>1 mark</marks>\n\n- May lead to unauthorized commercial use if terms are not strictly enforced <marks>1 mark</marks>\n\n- Could reduce potential revenue as users may choose free licensed images over paid ones <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 869213,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "dfda434c-c6b2-4da4-98f3-f57552c56065",
+    "specification": "A small online business uses cloud computing to manage its e-commerce platform, including inventory and customer orders.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459395,
+        "content": "Describe two differences between cloud computing and traditional client-server architecture.",
+        "markscheme": "- Cloud computing provides on-demand access to computing resources, while client-server models depend on specific physical servers <marks>1 mark</marks>\n\n- Cloud computing allows dynamic scalability by adding/removing resources as needed, unlike client-server systems which require physical hardware upgrades <marks>1 mark</marks>\n\n- Cloud services are accessible globally through the internet, while traditional client-server systems may limit access to local networks <marks>1 mark</marks>\n\n- In cloud computing, the service provider manages maintenance and updates, reducing the need for in-house IT support compared to client-server architecture <marks>1 mark</marks>\n\n<note>Award marks for any two valid differences, maximum 2 marks total</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459396,
+        "content": "Explain two ways cloud computing benefits the scalability of the business.",
+        "markscheme": "- Enables easy scaling by adding storage or processing power without needing physical hardware changes <marks>1 mark</marks>\n\n- Supports seasonal demand spikes by allowing resources to be adjusted on demand <marks>1 mark</marks>\n\n- Reduces downtime risk through distribution of resources across multiple cloud locations <marks>1 mark</marks>\n\n- Minimizes costs by only paying for resources used rather than maintaining full infrastructure <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459397,
+        "content": "Outline one risk of storing customer data in a cloud environment.",
+        "markscheme": "- Data may be stored across multiple locations/servers, increasing exposure to potential data breaches <marks>1 mark</marks>\n\n- Reliance on third-party security practices reduces direct control over data protection measures <marks>1 mark</marks>\n\n- Regulatory compliance challenges due to data being stored in regions with different privacy laws <marks>1 mark</marks>\n\n<note>Award up to max 3 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 761541,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e0ac080c-ada0-421b-b16f-26b12bf37fd9",
+    "specification": "A tech start-up, SocialHub, aims to build an online social networking platform that fosters community interaction and allows users to share content and message each other.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852509,
+        "content": "Define Web 2.0 and describe one way it has influenced online social networking platforms like SocialHub.",
+        "markscheme": "- Web 2.0 refers to the evolution of the web that emphasizes user interaction and content creation <marks>1 mark</marks>\n\n- Enables users to contribute content and engage directly with other users rather than just consuming content passively <marks>1 mark</marks>\n\n- SocialHub demonstrates Web 2.0 principles through social features like comments, shares, and user interactions that enhance engagement <marks>1 mark</marks>\n\n<note>Accept other relevant examples of Web 2.0 features on social networking platforms</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852510,
+        "content": "Outline two features that SocialHub might implement to encourage user interaction.",
+        "markscheme": "- Feature 1: Newsfeeds\n  - Keeps users updated on friend activities, encouraging engagement <marks>1 mark</marks>\n  - Personalizes content to maintain interest and increase platform time <marks>1 mark</marks>\n\n- Feature 2: Messaging\n  - Allows users to communicate privately or in groups, building stronger social connections <marks>1 mark</marks>\n  - Helps users build and maintain social networks directly on the platform <marks>1 mark</marks>\n\n<note>Award marks for any two reasonable features with clear explanations of how they encourage interaction</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852511,
+        "content": "Explain one positive and one negative impact of social networking on user behavior.",
+        "markscheme": "- Positive Impact: Builds a sense of community by connecting users with similar interests <marks>1 mark</marks>\n\n- Positive Impact: Enhances communication by bridging physical distances <marks>1 mark</marks>\n\n- Negative Impact: Can lead to addictive behavior, as users may spend excessive time on the platform <marks>1 mark</marks>\n\n- Negative Impact: Privacy concerns arise from oversharing or data misuse by third parties <marks>1 mark</marks>\n\n<note>Award marks for either positive impact and either negative impact with clear explanation</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828336,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f7687aca-fddd-40c2-8091-faae3756dec5",
+    "specification": "The growth of the Internet has led to increased levels of collaboration between different IB World Schools.\n\nThe World World Web consisted of over 1350 million web pages in 2017. Each web page is accessed by typing its uniform resource locator (URL) into the address bar of the browser.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852519,
+        "content": "Explain why a distributed network such as the World Wide Web may act as a catalyst to increase the collaboration between different IB World Schools.",
+        "markscheme": "### Method #1\n\n- The Internet is growing exponentially, meaning that more and more nodes (in this case IB World Schools) can be added <marks>1 mark</marks>\n- This has led to greater connectivity between the different nodes <marks>1 mark</marks>\n- However, the number of hops required to transmit information from one node to another is growing linearly <marks>1 mark</marks>\n- Therefore, each node can access the increased number of nodes with no discernible latency, which makes increased levels of collaboration between these nodes possible and desirable",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852520,
+        "content": "Explain **one** function of a web browser.",
+        "markscheme": "Here is the markscheme for explaining one function of a web browser:\n\n### Method #1\n\n- The web browser retrieves (or fetches) code, usually written in HTML (HyperText Markup Language) and other computer languages, from a web server <marks>1 mark</marks>\n- Then, it interprets this code and displays it as a web page for you to view <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852521,
+        "content": "Explain how the use of a distributed network, such as the World Wide Web, may lead to copyright and intellectual property issues.",
+        "markscheme": "### Method #1\n\n- Copyright issues may occur because of the ease of access to materials on the World Wide Web <marks>1 mark</marks>\n- When material is accessed on the World Wide Web it may breach copyright rules in a number of ways (such as copying/publishing/public display), often without the user realizing they have done so <marks>1 mark</marks>\n- It may also be a potential issue if the user is not aware of the complicated and extensive copyright laws <marks>1 mark</marks>\n\n### Method #2\n\n- Potential IP issues may occur with web sites for a number of reasons such as being linked to copyright, trademarks, patents <marks>1 mark</marks>\n- When material is downloaded it may breach IP rights <marks>1 mark</marks>\n- When material is modified without author's permission <marks>1 mark</marks>\n\n<note>Award \\[5 max\\]</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852522,
+        "content": "Describe how a domain name server (DNS) functions.",
+        "markscheme": "### Method #1\n\n- User types the domain name into the URL search area on the web browser and presses \"Enter\" on the keyboard <marks>1 mark</marks>\n\n- The domain name is intercepted by a \"Domain Name Server\" or DNS <marks>1 mark</marks>\n\n- The main function of the DNS is to look up in its database the domain name you have typed and find the matching IP address <marks>1 mark</marks>\n\n- It then forwards the request onwards, using this address\n\n- If it cannot find the IP address in its own database, it then contacts other Domain Name Servers until it finds it, or if it can't find it anywhere, it displays a \"web site not found\" message to you\n\n- When the request reaches the destination, the pages are sent back",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166722,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f83f46b3-50f6-47df-b950-e48626dc97ee",
+    "specification": "An international news website uses a decentralized web model to distribute content, allowing content servers to operate independently.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459372,
+        "content": "Define a decentralized web.",
+        "markscheme": "- A decentralized web distributes control across multiple servers, with no central authority <marks>1 mark</marks>\n\n- Allows independent nodes to manage and distribute content <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459373,
+        "content": "Describe one benefit and one drawback of using a decentralized web model for news distribution.",
+        "markscheme": "- Benefit (any one): <marks>1 mark</marks>\n  - Enhances reliability as content remains accessible if one server fails\n  - Reduces vulnerability to censorship due to distributed control\n\n- Additional benefit point: <marks>1 mark</marks>\n  - Must match the selected benefit with appropriate explanation\n\n- Drawback (any one): <marks>1 mark</marks>\n  - Synchronization challenges leading to inconsistent content updates\n  - Increased storage and management costs due to redundancy\n\n- Additional drawback point: <marks>1 mark</marks>\n  - Must match the selected drawback with appropriate explanation\n\n<note>Award marks for either benefit/drawback pair with valid explanation</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459374,
+        "content": "Explain how a decentralized web model could reduce international boundaries in content access.",
+        "markscheme": "- Decentralized servers allow users to access content from geographically closer locations <marks>1 mark</marks>\n\n- Content can bypass regional censorship and restrictions through distributed hosting <marks>1 mark</marks>\n\n- Reduced dependency on centralized servers improves global accessibility and reliability <marks>1 mark</marks>\n\n- Enables a more open and inclusive internet with globally accessible content <marks>1 mark</marks>\n\n<note>Award marks for any valid technical explanation of how decentralization reduces geographical barriers</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 762724,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "fb3c56b3-2c54-4266-8b7d-e83a62dba410",
+    "specification": "The World Wide Web can be divided into three categories: the surface web, the dark web and the deep web.\n\nThe dark web is only accessible by using specialist software, such as TOR and I2P. Many users of the dark web use it to protect their anonymity.\n\nMany users of the dark web use peer-2-peer (P2P) networks for activities like torrent streaming. This opens up ports on the computer to upload and download data.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852515,
+        "content": "Explain why users have concerns about opening up ports to upload and download data.",
+        "markscheme": "### Explain why users have concerns about opening up ports to upload and download data.\n\n- A port is used to facilitate the communication between a computer and an application <marks>1 mark</marks>\n- Certain ports such as Port 21 (FTP), 23 (Telnet) and 80 (HTTP) are reserved <marks>1 mark</marks>\n- Every time a port is opened on a computer it provides access to that computer <marks>1 mark</marks>\n- This means that the security of that computer may be potentially compromised every time a new port is opened <marks>1 mark</marks>\n- Or port conflicts may occur when more than one application tries to use a specified port <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852516,
+        "content": "Distinguish between the surface web and the deep web.",
+        "markscheme": "### Surface Web vs Deep Web\n\n- The surface web is the part of the web that can be reached by a search engine, whereas the deep web cannot. <marks>1 mark</marks>\n- The deep web may consist of dynamic content such as the result of database queries or may be protected proprietary content. <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852517,
+        "content": "The founders of the World Wide Web intended it to be a decentralized and democratic environment.\n\nTo what extent have the aspirations of the founders of the World Wide Web been met?",
+        "markscheme": "### Explain why users have concerns about opening up ports to upload and download data\n\n- A port is used to facilitate the communication between a computer and an application <marks>1 mark</marks>\n- Certain ports such as Port 21 (FTP), 23 (Telnet) and 80 (HTTP) are reserved <marks>1 mark</marks>\n- Every time a port is opened on a computer it provides access to that computer <marks>1 mark</marks>\n- This means that the security of that computer may be potentially compromised every time a new port is opened <marks>1 mark</marks>\n- Or port conflicts may occur when more than one application tries to use a specified port <marks>1 mark</marks>\n\n### Distinguish between the surface web and the deep web\n\n- The surface web is the part of the web that can be reached by a search engine whereas the deep web cannot <marks>1 mark</marks>\n- The deep web may consist of dynamic content such as the result of database queries or may be protected proprietary content <marks>1 mark</marks>\n\n### The founders of the World Wide Web intended it to be a decentralized and democratic environment\n\nTo what extent have the aspirations of the founders of the World Wide Web been met?\n\n- World Wide Web has enabled citizens to communicate easily and for 'ordinary' citizens to express their opinions <marks>1 mark</marks>\n- Therefore, the ability to publish is not confined to certain 'privileged' groups such as broadcasters and journalists <marks>1 mark</marks>\n- The World Wide Web has to a large degree given access to common resources to all citizens globally who have access to the Internet <marks>1 mark</marks>\n- However, it can be argued that the evolution of the World Wide Web has led to a greater centralization of power, for example the digital oligarchs (Microsoft, Google, Amazon, Apple, Facebook) <marks>1 mark</marks>\n- This centralization has led to a reduction in democracy as the digital oligarchs have an increasing stranglehold over the lives of their 'digital subjects' through the aggregation, analysis and monetarization of their data <marks>1 mark</marks>\n- There are still issues with a lack of digital democracy, for example, many citizens may not have access to the World Wide Web, either through income, geography or necessary skills <marks>1 mark</marks>\n\n<totalMarks>6</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852518,
+        "content": "Explain how a user’s anonymity can be maintained while accessing the dark web.",
+        "markscheme": "### Explain how a user's anonymity can be maintained while accessing the dark web.\n\nThe dark web uses a layered encryption system; <marks>1 mark</marks>  \nData is routed through a large number of intermediate servers; <marks>1 mark</marks>  \nWhich means it is almost impossible to decrypt the information layer by layer; <marks>1 mark</marks>  \nWith the result that the user's details are practically untraceable, and their anonymity can be maintained;\n\n<totalMarks>3</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179224,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

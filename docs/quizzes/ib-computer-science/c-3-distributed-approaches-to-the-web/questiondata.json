@@ -1,0 +1,1745 @@
+[
+  {
+    "id": "02417420-f7bc-4277-8265-7245ec8389a0",
+    "specification": "A technology firm is deploying a new distributed network architecture to support its global team.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459314,
+        "content": "Describe two components of a distributed network.",
+        "markscheme": "- Nodes:\n  - Individual computers/devices in network that process and exchange data <marks>1 mark</marks>\n  - Each node performs independent tasks while sharing resources with other nodes <marks>1 mark</marks>\n\n- Server clusters:\n  - Group of servers working together to balance load, improving availability and redundancy <marks>1 mark</marks>\n  - Allows data/applications to be available in multiple locations, increasing resilience <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459315,
+        "content": "Explain one reason why distributed networks are beneficial for remote work.",
+        "markscheme": "- Allows employees to access resources from anywhere, supporting remote and global work <marks>1 mark</marks>\n\n- Improves response times as data is closer to end-users, enhancing productivity <marks>1 mark</marks>\n\n- Reduces dependency on a single location, providing business continuity in case of local issues <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459316,
+        "content": "Outline one challenge that the technology firm may encounter when implementing a distributed network.",
+        "markscheme": "- Complex infrastructure requirements increase setup and maintenance costs <marks>1 mark</marks>\n\n- High latency may occur if data synchronization across regions is not managed effectively <marks>1 mark</marks>\n\n- Security challenges due to data traveling between multiple locations <marks>1 mark</marks>\n\n<note>Award up to [3] marks maximum</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 814714,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1194f359-8793-431c-a5d7-7c688486fb0c",
+    "specification": "The internet and World Wide Web are often considered to be the same, or the terms are used in the wrong context.\n\nMany organizations produce computer-based solutions that implement open standards.\n\nA search engine is software that allows a user to search for information. The most commonly used search algorithms are the PageRank and HITS algorithms.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853755,
+        "content": "Outline why a search engine using the HITS algorithm might produce different page ranking from one using the PageRank algorithm.",
+        "markscheme": "### Method #1\n\nThe HITS algorithm ranks pages based on a combination of their importance as a hub and an authority:\n- A \"hub\" is a page that links to many other relevant pages <marks>1 mark</marks>\n- An \"authority\" is a page that many other relevant pages link to <marks>1 mark</marks>\n\n### Method #2\n\nThe PageRank algorithm ranks pages by counting the number and quality of links to a page to determine its relative importance. <marks>2 marks</marks>\n\nThe HITS algorithm considers both the hub and authority scores of a page, while PageRank only considers the number and quality of inbound links. Therefore, a search engine using HITS may produce different rankings compared to one using PageRank, as HITS takes into account the hub score (how good a page is at linking to relevant authorities) in addition to the authority score (how many good hubs link to the page).\n\n<note>Maximum 2 marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853756,
+        "content": "Outline **two** advantages of using open standards.",
+        "markscheme": "### Advantage 1\nOpen standards provide a publicly available specification for a specified task; <marks>2 marks</marks>\n\nThis is an agreed set of parameters that enable interoperability and/or compatibility to occur;\n\n### Advantage 2\nUsing Open standards means that you are not subject to a governing body with its own agenda/self-interest; <marks>2 marks</marks>\n\nThus, you can be confident that you won't be subject to fees/bias;\n\n<note>Mark as [2] + [2]</note>\n\n<examTip>Ensure to outline two distinct advantages of using open standards.</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853757,
+        "content": "Web crawlers browse the World Wide Web.\n\nExplain how data stored in a meta-tag is used by a web crawler.",
+        "markscheme": "### Explaining how data stored in a meta-tag is used by a web crawler\n\nMeta tags are included in the header of a web-page which are available to a web-crawler and give information about the page that it could make use of; <marks>1 mark</marks>\n\nWhen the web-page is crawled, a copy of the HTML is replicated in the search engine database; <marks>1 mark</marks>\n\nWhen a user enters text into a search the search engine retrieves the data indexed from the web-page; <marks>1 mark</marks>\n\nAnd the search engine ranks and displays the content (in order of relevance);",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853758,
+        "content": "Distinguish between the internet and the World Wide Web.",
+        "markscheme": "### Distinguish between the internet and the World Wide Web\n\n- The internet is a global network of interconnected computers / a network of networks; <marks>1 mark</marks>\n\n- The World Wide Web is software / a service that runs on the hardware of the internet and provides access to content / a collection of pages that can be accessed through hyperlinks / a way of accessing and sharing the information that is held on the internet in webpages; <marks>1 mark</marks>\n\n$$\n\\text{The World Wide Web uses the http protocol. This is only one of the many protocols used by the internet;}\n$$\n\n$$\n\\text{E-mail, File Transfer Protocol (FTP), and instant messaging services are part of the internet but not of the web;}\n$$\n\n<totalMarks>2</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149165,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "183fe28a-2c1e-4e00-93af-26fd14e4722c",
+    "specification": "A medical research facility uses grid computing to analyze large datasets for genetic research.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459293,
+        "content": "Define grid computing.",
+        "markscheme": "- Grid computing involves pooling resources from multiple computers to tackle large tasks collaboratively <marks>1 mark</marks>\n\n- Enables sharing of processing power across multiple locations <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459294,
+        "content": "Outline two benefits of using grid computing for analyzing genetic data.",
+        "markscheme": "- Provides increased computational power, enabling faster data analysis for complex tasks like genetic mapping <marks>1 mark</marks>\n\n- Allows the facility to share resources with other research centers, reducing costs <marks>1 mark</marks>\n\n- Facilitates large-scale collaborative projects across different institutions <marks>1 mark</marks>\n\n- Improves efficiency by distributing workloads over multiple machines <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459295,
+        "content": "Explain one potential data security issue that may arise from using grid computing in this context.",
+        "markscheme": "- Sensitive data is shared across different systems, increasing the risk of unauthorized access <marks>1 mark</marks>\n\n- Potential for data breaches if any participating system lacks robust security measures <marks>1 mark</marks>\n\n- Regulatory compliance is challenging when data crosses borders or institutions <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 832299,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "31f91cf1-17e1-4bef-b17f-4a8cadad86ff",
+    "specification": "A university plans to create a cloud-based research network to allow researchers across campuses to collaborate on projects and share resources.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852540,
+        "content": "Define the term grid computing.",
+        "markscheme": "- Grid computing is a type of distributed computing that combines resources from multiple computers to achieve a common goal <marks>1 mark</marks>\n\n- Resources are shared across different organizations or locations <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852541,
+        "content": "Outline two benefits of using grid computing for research collaboration.",
+        "markscheme": "- Provides access to large computational power, allowing researchers to process complex calculations faster <marks>1 mark</marks>\n\n- Facilitates collaboration by connecting research labs and resources across campuses <marks>1 mark</marks>\n\n- Enables resource sharing, reducing the need for dedicated hardware at each campus <marks>1 mark</marks>\n\n- Supports large-scale data processing, essential for research in fields like genetics and physics <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852542,
+        "content": "Describe one limitation of grid computing in this context.",
+        "markscheme": "### Describe one limitation of grid computing in this context.\n\n- Network latency issues may slow down data processing in large projects <marks>1 mark</marks>\n\n- Requires high-quality, consistent internet connections across campuses <marks>1 mark</marks>\n\n- Security concerns may arise if sensitive research data is shared across multiple sites <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 764440,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3b92e393-28bf-43a4-9000-9af0c7ad1f7a",
+    "specification": "Here's the formatted question in markdown:\n\nA web application (app) runs on mobile devices such as smartphones and tablets. It allows users to locate their position in real time on a map, as they walk around a city, as well as the surrounding attractions. The app uses icons to represent tourist attractions such as art galleries and museums. When the user clicks on the icon, further details are shown, such as opening times. The app includes some use of client-side scripting.\n\nMany art galleries have websites that can be found by search engines. White hat techniques and practices allow website developers to optimize the search process. It is good practice to maintain the source code of websites up-to-date with actual information.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853881,
+        "content": "Explain why maintaining a clean HTML source code of a website by removing old information optimizes the search process.",
+        "markscheme": "### Explain why maintaining a clean HTML source code of a website by removing old information optimizes the search process.\n\n- Old information is more likely to be retrieved by web crawlers <marks>1 mark</marks>\n- But this requires time to crawl <marks>1 mark</marks>\n- But this interferes with the response time for the current search <marks>1 mark</marks>\n- And it may even be penalized by policies in search engines <marks>1 mark</marks>\n- Without returning currently relevant information <marks>1 mark</marks>\n- Examples of old information are old or broken links/orphan pages/old text masked by comments in the HTML code, and it can be revised from time to time <marks>1 mark</marks>\n- Cleanly written code allows for a more efficient search process <marks>1 mark</marks>\n- Which facilitates correct indexing <marks>1 mark</marks>\n\n<note>Award [2 max] for a generic response.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853882,
+        "content": "State **two** metrics used by search engines.",
+        "markscheme": "### Part 1\n\nExplain why maintaining a clean HTML source code of a website by removing old information optimizes the search process.\n\n- Old information is more likely to be retrieved by web crawlers <marks>1 mark</marks>\n- But this requires time to crawl <marks>1 mark</marks>\n- But this interferes with the response time for the current search <marks>1 mark</marks>\n- And it may even be penalised by policies in search engines <marks>1 mark</marks>\n- Without returning currently relevant information <marks>1 mark</marks>\n- Example of old information are old or broken links/orphan pages/old text masked by comments in the HTML code, and it can be revised from time to time\n- Cleanly written code allows for a more efficient search process\n- Which facilitates correct indexing\n\n<note>Award [2 max] for a generic response.</note>\n\n### Part 2\n\nState **two** metrics used by search engines.\n\n- Number of hits <marks>1 mark</marks>\n- Popularity of linking pages <marks>1 mark</marks>\n- Amount of links to the same page departing from the source page\n- Trustworthiness of the linking domain\n- Relevance of content between source and target page\n- Time to download\n\n<totalMarks>2</totalMarks>5a:T4d3,### Reason 1\nMultiple copies of all or part of the data can be kept at different sites; <marks>3 marks</marks>\nThis ensures that there is no single point of failure;\nand the redundant data helps to ensure against data loss;\n\n### Reason 2\nDifferent computers on the grid can use different analysis and data visualization tools; <marks>3 marks</marks>\nThis allows scientists to run whatever analysis tools best suit their own specialism/area of interest;\nRather than being limited to the tools provided by CERN;\n\n<note>Candidates can also receive marks for the following valid reasons:</note>\n\n- Analysis can be performed using distributed processing time/capacity;\nThis reduces load and/or reliance on a centralized system;\nAllowing a greater number of processes to be run concurrently;\n\n- Computers on the grid can be in multiple time zones; \nThis gives scientists more equitable access to data;\nAnd facilitates round-the-clock monitoring and the availability of expert support;\n\n- Resources can be distributed across the world rather than being held in one country;\nThis may attract funding from governments for their own locally-based research;\nAs they may see the benefits of international cooperation;\n\n<totalMarks>\n6\n</totalMarks>5b:T410,### Method #1\n\nAward <marks>1 mark</marks> for identifying a technology that is needed.\n\nAward up to <marks>3 marks</marks> for an extension describing how the technology is used and interacts with other components.\n\nAn interactive web page that has an auto-refresh/automatic update extension:\n- So that every N seconds a script is executed to reload the page\n- The web page is linked to an underlying database/data source\n- OR interrogates specific databases/news databanks\n- That are distributed and collectively provide regular updates\n- And they can be displayed back using the script\n\n### Method #2\n\nA dynamic web page equipped with an RSS feed:\n- That collects/aggregates news from sources that cover that live event\n- The feed is in the form of an update in XML\n- Therefore, it can be used to feed an underlying (distributed) database or the web page/uses syndication/can be immediately interpreted by the browser\n- And it can then be processed by some script to be displayed back in the original web page\n\n<totalMarks>4</totalMarks>5c:T410,### Describing how a wiki supports ongoing collaboration\n\nA wiki provides the following features to support ongoing collaboration in producing the triathletes' resource:\n\n- Collaborative editing and sharing of information directly from the browser, allowing multiple users to contribute and edit content simultaneously.\n- Tracking of updates, with the ability to view the history of changes made by different authors. <marks>1 mark</marks>\n- Permissions layer and ownership controls, allowing administrators to manage who can edit or m",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853883,
+        "content": "With reference to the use on mobile devices, outline a feature of this application that may rely on client-side scripting.",
+        "markscheme": "### Feature relying on client-side scripting\n\n- Responsive design/layout for mobile devices <marks>1 mark</marks>\n  - Adjusting the user interface and layout based on the device's screen size and capabilities using client-side JavaScript <marks>1 mark</marks>\n\n- Client-side data caching <marks>1 mark</marks>\n  - Storing frequently accessed data on the client-side to reduce server requests and improve performance <marks>1 mark</marks>\n\n- Form validation <marks>1 mark</marks>\n  - Validating user input in forms before submitting to the server using client-side JavaScript <marks>1 mark</marks>\n\n- Interactive UI elements <marks>1 mark</marks>\n  - Providing interactive UI elements like drop-down menus, sliders, and pop-ups using client-side scripting <marks>1 mark</marks>\n\n<note>Award up to [2 max]</note>\n<note>Award [1] for identifying a feature and [1] for reasonable expansion of the feature up to [2 max]</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853884,
+        "content": "The evolution of the web, architectures, protocols and their uses has led to increasingly sophisticated services that run on peer-2-peer (P2P) architectures.\n\nExplain how a P2P network can provide more reliability than a client-server model.",
+        "markscheme": "### Method #1\n\nIn a peer-to-peer (P2P) network, all machines can interchangeably act as both clients and servers <marks>1 mark</marks>\n\nData and services are replicated across multiple nodes in the network <marks>1 mark</marks>\n\n$$\n\\text{Therefore, if one node becomes unavailable, the service can still be provided by other nodes} \\\\\n\\text{This provides more reliability compared to a client-server model where failure of the server} \\\\ \\text{results in complete service disruption}\n<marks>2 marks</marks>\n$$\n\n<examTip>Clearly explain how the decentralized nature of P2P networks leads to increased reliability by allowing other nodes to take over if one node fails.</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853885,
+        "content": "Outline the functioning of this app. Include specific references to the technology and software involved.",
+        "markscheme": "### Method #1\n\nThe GPS of the device gives its current location (coordinates): <marks>1 mark</marks>\n\nCoordinates sent out through the Internet (with 3G/4G/5G/Wifi/using the specific features of the mobile device OS):\n\nCoordinates are linked to map software (e.g. Googlemaps) to retrieve current's device position and neighbourhood information (using thematic databases): <marks>1 mark</marks>\n\nAnd integrated with further annotations (relative to museums) that can be provided by third-party services; <marks>1 mark</marks>\n$$ \\\\text{OR} $$\nby information incrementally gathered from users;\n$$ \\\\text{OR} $$  \nby further databases (GIS services);\n$$ \\\\text{OR} $$\nby interrogating an (incremental) database accessible from the server where the app has been downloaded from, for its first installation;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162066,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5c1ad0ef-4141-4a89-8e39-360e2e6fcb8b",
+    "specification": "A smart city initiative uses ubiquitous computing to manage city resources, such as lighting, waste collection, and traffic monitoring.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459324,
+        "content": "Define ubiquitous computing.",
+        "markscheme": "- Ubiquitous computing refers to embedding computing devices in the environment, enabling information access without active user involvement <marks>1 mark</marks>\n\n- Integrates technology seamlessly into daily activities, often through sensors and smart devices <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459325,
+        "content": "Describe two benefits of implementing ubiquitous computing in a smart city.",
+        "markscheme": "- Enhances efficiency through automated resource management (e.g., smart lighting systems responding to traffic/time) <marks>1 mark</marks>\n\n- Improves public services through real-time data tracking and schedule optimization (e.g., smart waste collection) <marks>1 mark</marks>\n\n- Enhances security through traffic monitoring and smart camera management in public spaces <marks>1 mark</marks>\n\n- Promotes sustainability by optimizing energy usage and reducing waste <marks>1 mark</marks>\n\n<note>Award up to 2 marks for any two valid benefits with appropriate examples</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459326,
+        "content": "Outline one challenge of maintaining interoperability among the different systems in the smart city.",
+        "markscheme": "- Different systems may use various protocols, complicating data sharing and integration <marks>1 mark</marks>\n\n- Achieving consistent communication across devices from multiple manufacturers can be difficult <marks>1 mark</marks>\n\n- Requires regular updates and management to ensure all components work together seamlessly <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459327,
+        "content": "Explain how open standards could support the integration of new devices and technologies into the city’s ubiquitous computing network.",
+        "markscheme": "- Open standards provide shared protocols and specifications that promote compatibility between new and existing devices <marks>1 mark</marks>\n\n- Integration is simplified since devices from different manufacturers can communicate easily using common standards <marks>1 mark</marks>\n\n- Reduces vendor lock-in and dependence on proprietary technology, increasing system flexibility <marks>1 mark</marks>\n\n- Supports future scalability by enabling straightforward addition of new technologies as the city's network expands <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 819114,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6b29345a-ca21-46d6-9555-8fda9c94d8cb",
+    "specification": "A game development company is considering using a peer-to-peer (P2P) network to facilitate multiplayer gaming.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459279,
+        "content": "Define a peer-to-peer network.",
+        "markscheme": "- A peer-to-peer (P2P) network allows devices to connect directly with each other without a central server <marks>1 mark</marks>\n\n- Each device, or \"peer,\" can act as both a client and a server <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459280,
+        "content": "Explain two advantages of using a P2P network for multiplayer games.",
+        "markscheme": "- Reduces server load by distributing data among players <marks>1 mark</marks>\n\n- Allows for quicker data transfers as connections are direct <marks>1 mark</marks>\n\n- Can reduce latency as game data travels directly between users, improving response times <marks>1 mark</marks>\n\n- Potentially lowers costs as fewer centralized servers are needed <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459281,
+        "content": "Describe one potential security concern associated with using P2P for gaming.",
+        "markscheme": "- P2P networks expose users to greater security risks as data is directly exchanged between players <marks>1 mark</marks>\n\n- Malware or hacking attempts may be harder to prevent without centralized monitoring <marks>1 mark</marks>\n\n- User IP addresses are visible to others, increasing vulnerability to targeted attacks <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 784503,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "713d6e06-0658-4e74-b5a4-08f23c72b5a0",
+    "specification": "The Large Hadron Collider at CERN in Switzerland produces an average of 15 petabytes (15 million gigabytes) of experimental data every year. This data must be accessed and analysed by scientists around the world.\n\nCERN has established the _Worldwide LHC_ _Computing Grid_.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853742,
+        "content": "With reference to the URL https://home.cern/topics/large-hadron-collider\n\nState the protocol used.",
+        "markscheme": "<marks>1 mark</marks>\n\nHTTPS / hypertext transport protocol secure;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853743,
+        "content": "With reference to the URL https://home.cern/topics/large-hadron-collider\n\nIdentify the steps taken by the domain name server when the scientist enters a URL such as https://home.cern into their web browser.",
+        "markscheme": "### Steps taken by the domain name server\n\n1. The DNS looks up the domain name \"home.cern\" in its database <marks>1 mark</marks>\n2. If it doesn't have this string, it passes the query to another DNS according to defined rules <marks>1 mark</marks>\n3. This process continues until either an IP address is passed back to the starting DNS or an error message is returned <marks>1 mark</marks>\n4. The IP address (or error message) is sent back to the client that initiated the call to the DNS",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853744,
+        "content": "Instead of copyrighting its experimental results, CERN has decided to publish its experimental results using Creative Commons licensing.\n\nExplain **two** reasons why CERN would publish its experimental results using Creative Commons licensing.",
+        "markscheme": "### Reason 1\nCERN wants their experimental results to be freely accessible (within specified limits), allowing for the more rapid dissemination of data/information while preventing people from repackaging them and selling them as a commercial product. <marks>3 marks</marks>\n\n### Reason 2\nIt may further the advance of scientific knowledge and be seen as an altruistic gesture. Additionally, there is no need to contact CERN about using the work, allowing CERN to focus on their primary function of scientific research. <marks>3 marks</marks>\n\n<note>Candidates are not required to make comparisons with copyright, however credit should be given where valid limitations of copyright are explained.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853745,
+        "content": "Explain **two** reasons why CERN would use grid computing to support its research.",
+        "markscheme": "$5a",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162065,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "81b3d0ff-6c62-4ac9-97b2-97a385c8f8ca",
+    "specification": "Here's the formatted question in markdown:\n\n_RunAndBeyond_ is a sports knowledge website, offering expert knowledge and technical tips on sport disciplines. Official teams and associations are invited to include some of their own multimedia digital resources to _RunAndBeyond_.\n\nA team of triathletes, finding their sport discipline under-represented in the website, wants to contribute content for _RunAndBeyond_. The team intends to use a wiki in collaborating online with other similar interested groups in triathlon when creating and updating their own resource.\n\nThe triathlete's online resource provides a variety of references through external links, and one of them points to:\n\nftp://files.tri-events.cc/site/index.php/en/general-info\n\nThere are also external links on the website to videos and some of these are transferred using lossy compression. When these videos are transferred, they can either be streamed or downloaded for future viewing.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853825,
+        "content": "The _RunAndBeyond_ website continually automatically updates its content regarding a live sporting event.\n\nSuggest how a dynamic web page would function in providing this service to the user.",
+        "markscheme": "$5b",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853826,
+        "content": "Suggest why lossy compression should be the compression technique used.",
+        "markscheme": "### Method #1\n\nLossy compression results in files of smaller size; <marks>1 mark</marks>\nIt may be needed for video streaming because the server provides execution through scripting; <marks>1 mark</marks>\nAnd guaranteeing streaming without interruptions is a priority; <marks>1 mark</marks>\nIt may be a choice for downloading video for local execution to manage outgoing traffic on popular servers/increases the speed (using smaller files); <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853827,
+        "content": "Describe how a wiki can support the ongoing collaboration in producing the triathletes’ resource.",
+        "markscheme": "$5c",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853828,
+        "content": "Outline the processing that takes place when the line of code above is executed.",
+        "markscheme": "### Method #1\n\n- It sends a GET/PHP request to the server tri-events.cc; <marks>1 mark</marks>\n- To execute en/general-info (index.php); <marks>1 mark</marks>\n- And the result of this execution is made available to the client/browser (with ftp); <marks>1 mark</marks>\n\n<note>Do not accept DNS.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853829,
+        "content": "State the reason why the above link is a URL.",
+        "markscheme": "<markscheme>\nIt specifies how to access the resource/show the path/contains domain name, with the ftp protocol; <marks>1 mark</marks>\n</markscheme>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162088,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8467a8e3-40ba-4c34-842d-94c0b13d2ec0",
+    "specification": "GameWorld is an online gaming platform where players can compete and interact in a virtual environment. The platform is accessible on mobile devices and supports cross-platform gameplay between mobile and desktop users.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459328,
+        "content": "Define mobile computing and explain its relevance to GameWorld.",
+        "markscheme": "- Mobile computing involves accessing data and applications from portable devices like smartphones or tablets <marks>1 mark</marks>\n\n- Allows GameWorld users to play games on-the-go, increasing engagement <marks>1 mark</marks>\n\n- Enables greater accessibility, as users can participate from various devices <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459329,
+        "content": "Describe two advantages of GameWorld supporting cross-platform gameplay.",
+        "markscheme": "- Increases player base by allowing users from different platforms to connect, enhancing gameplay variety <marks>1 mark</marks>\n\n- Enhances social engagement, as players can interact regardless of device type <marks>1 mark</marks>\n\n- Improves user retention, as players can switch devices without losing progress <marks>1 mark</marks>\n\n- Maximizes accessibility by enabling more users to participate in the gaming community <marks>1 mark</marks>\n\n<note>Any two advantages from the above list</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459330,
+        "content": "Explain one challenge GameWorld might face in ensuring a smooth experience for both mobile and desktop players.",
+        "markscheme": "- Different performance capabilities between mobile and desktop devices need to be balanced <marks>1 mark</marks>\n\n- Mobile users may experience connectivity issues leading to lag or gameplay delays <marks>1 mark</marks>\n\n- Challenge of maintaining consistent graphics quality across devices with varying hardware capabilities <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459331,
+        "content": "Outline one benefit and one limitation of using open standards for GameWorld’s cross-platform development.",
+        "markscheme": "- **Benefit:**\n  - Open standards facilitate communication between different platforms, simplifying cross-platform development <marks>1 mark</marks>\n  - Enables quicker updates and integration of new features across all platforms simultaneously <marks>1 mark</marks>\n\n- **Limitation:**\n  - Open standards may limit advanced customization for specific platforms, impacting optimized performance <marks>1 mark</marks>\n  - Some features may not be supported equally across all devices, affecting user experience <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 789224,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8c43bd27-5173-4226-bfa9-87d039a11f62",
+    "specification": "A music streaming service uses distributed networks to manage and deliver content to users.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459288,
+        "content": "Define distributed network.",
+        "markscheme": "- A distributed network is a network where resources and data are spread across multiple locations or devices <marks>1 mark</marks>\n\n- Allows data and resources to be processed and accessed in a decentralized manner <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459289,
+        "content": "Describe how a distributed network improves the efficiency of content delivery for the streaming service.",
+        "markscheme": "- Content is closer to end-users, reducing latency and improving streaming speed <marks>1 mark</marks>\n\n- Data is balanced across multiple servers, preventing overload and maintaining performance <marks>1 mark</marks>\n\n- Offers redundancy, as multiple nodes ensure continuous access even if one server fails <marks>1 mark</marks>\n\n- Scales easily to accommodate growing user demand without central bottlenecks <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459290,
+        "content": "Explain one challenge of managing a distributed network in this context.",
+        "markscheme": "- Synchronizing data across multiple nodes creates high complexity <marks>1 mark</marks>\n\n- Data security risks increase due to information being spread across various locations <marks>1 mark</marks>\n\n- Extensive network management and monitoring required to prevent service disruptions <marks>1 mark</marks>\n\n<note>Award up to 3 marks maximum</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 790786,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8c50c97b-6513-428a-839d-2c2155cec328",
+    "specification": "HealthNet is a medical database system that stores patient records from various clinics. The system relies on a distributed network to enable access across different medical centers.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459332,
+        "content": "Define a distributed network and explain its role in HealthNet.",
+        "markscheme": "- A distributed network spreads resources and data across multiple locations <marks>1 mark</marks>\n\n- Enables HealthNet to provide consistent access to patient records from different clinics <marks>1 mark</marks>\n\n- Improves availability by allowing data to be accessed even if one part of the network goes offline <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459333,
+        "content": "Describe two advantages of using a distributed network for sharing patient records in HealthNet.",
+        "markscheme": "- Enables quick access to patient data from any clinic, supporting better care coordination <marks>1 mark</marks>\n\n- Reduces dependency on a single server, improving reliability and reducing risk of data loss <marks>1 mark</marks>\n\n- Supports scalability by adding new clinics without overwhelming a central server <marks>1 mark</marks>\n\n- Facilitates faster response times, improving access to critical patient information <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459334,
+        "content": "Explain one data privacy issue that HealthNet might face with this setup.",
+        "markscheme": "- Sharing data across multiple centers increases the risk of unauthorized access <marks>1 mark</marks>\n\n- Clinics with varying security standards may not adequately protect data <marks>1 mark</marks>\n\n- Data breaches in one clinic could expose information across the entire network <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459335,
+        "content": "Outline how interoperability could improve HealthNet’s efficiency when adding new clinics to the network.",
+        "markscheme": "- Interoperability allows new clinics to join the network without extensive configuration <marks>1 mark</marks>\n\n- Supports seamless data exchange between clinics, improving efficiency <marks>1 mark</marks>\n\n- Reduces time and cost needed to integrate new systems or software <marks>1 mark</marks>\n\n- Simplifies management, as standard protocols facilitate communication across diverse systems <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 757272,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9a5da5bc-213b-42eb-9f93-44970754c1c8",
+    "specification": "_Brownsville Council_ run several public libraries in different areas of the city. The libraries use an Integrated Library Management System (ILMS) to manage all items (for example books, DVDs, etc.) held by the libraries. Details of the items are stored in a database on a central server.\n\nBelow is part of the extensible markup language (XML) code used to describe an item.\n\n```xml\n<item id = '97812'>  \n  <category>Book</category>  \n  <author>Stark, Elizabeth</author>  \n  <title>Handheld Device Usability</title>  \n  <genre>Computer Science</genre>  \n  <publisher>Taylor & Orams Inc.</publisher>  \n</item>\n```\n\nXML is based on open standards.\n\nLibrary users interact with the ILMS through a web page that includes a form to search for items stored on the database.\n\nThe library managers have decided to extend their web pages to include a blog and a forum, maintained by the head librarian, in order to increase engagement with library users.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853893,
+        "content": "Define the term _extensibility_.",
+        "markscheme": "### Definition\n\nThe ability of something to be extended or expanded from its initial state, e.g. software / file formats / programming languages; <marks>1 mark</marks>\n\nThe ability to add custom / user-defined elements (e.g. XML tags, plug-ins, add-ons); <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853894,
+        "content": "Outline **one** advantage of XML for sharing data on the web.",
+        "markscheme": "### Outline one advantage of XML for sharing data on the web\n\n- In the real world, computer systems and databases contain data in incompatible formats <marks>1 mark</marks>\n- XML data is stored in plain text format. This provides a software- and hardware-independent way of storing data / makes it much easier to create data that can be shared by different applications <marks>1 mark</marks>\n- XML makes it easier to expand or upgrade to new operating systems / applications / browsers <marks>1 mark</marks>\n\n<note>Award \\[2 max\\]</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853895,
+        "content": "Distinguish between open standards and interoperability.",
+        "markscheme": "### Open Standards\n- Open standards are standards that are publicly available and (normally) free to use\n\n### Interoperability\n- Interoperability is the ability of different computer systems (including operating systems and applications) to work cooperatively / share data\n- Open standards are one factor aiding interoperability\n\n<marks>2 marks</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853896,
+        "content": "Describe the role of the common gateway interface (CGI) in processing search requests made via the web form.",
+        "markscheme": "### Describe the role of the common gateway interface (CGI) in processing search requests made via the web form.\n\n- The Common Gateway Interface (CGI) is part of the Web's Hypertext Transfer Protocol (HTTP)\n- CGI is a method or convention for passing data back and forth between the server and the application\n- A programmer can write a CGI application in a number of different languages. CGI provides a more efficient mechanism for data to be passed from the user's request to the application program (and back to the user)\n- CGI is not dependent on the operating system used by the server. The methods / conventions remain the same\n\n<marks>2 max</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853897,
+        "content": "Distinguish between a blog and a forum.",
+        "markscheme": "### Distinguishing between a blog and a forum\n\n- In a blog, only the owner can post an article / open a thread of discussion / start a theme; <marks>1 mark</marks>\n- In a forum, all registered participants can post an article / open a thread; <marks>1 mark</marks>\n\n- In a blog, registered visitors may be allowed to comment but the blog owner may moderate the comments before displaying them;\n- In a forum, all registered users are allowed to comment (without moderation);\n\n- In a blog, users cannot edit or delete posts;\n- In a forum, there may be moderators who can edit or delete posts after they have been made;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853898,
+        "content": "To what extent has the use of social media, blogs and forums enabled the head librarian to be a more effective decision maker?",
+        "markscheme": "### Advantages of Social Media, Blogs and Forums\n\n- **Blog**\n  - Allows the head librarian to post articles/entries providing background context and issues affecting decisions <marks>1 mark</marks>\n  - Readers can provide informed and focused comments <marks>1 mark</marks>\n  - Fosters a sense of participation and community <marks>1 mark</marks>\n  - Ability to moderate posts and filter out unhelpful/offensive comments <marks>1 mark</marks>\n  - <commonMistake>However, moderation can also censor legitimate criticism</commonMistake>\n\n- **Forum**\n  - Users can raise issues they find important, beyond what the head librarian posts <marks>1 mark</marks>\n  - Lack of moderation allows controversial issues to be raised <marks>1 mark</marks>\n  - <commonMistake>But lack of moderation can also lead to off-topic/unhelpful posts</commonMistake>\n  - Encourages more discussion and justification from the head librarian <marks>1 mark</marks>\n  - <commonMistake>However, excessive time may be spent clarifying issues</commonMistake>\n\n- **Both Blog and Forum**\n  - Comments/posts may not reflect the general/majority view <marks>1 mark</marks>\n  - May cater to a vocal minority of library users <marks>1 mark</marks>\n\n<note>Award marks based on the markband and best-fit approach</note>5a:T605,Sestra.com is a website maintained by a company who sell items made by local craftspeople.\n\nThe website is compatible with different screen sizes and formats ranging from desktop computers to mobile smartphones. All the site’s pages contain the following code fragment:\n\n`<link rel = 'stylesheet' href = '../css/default.css'>`\n\nVisitors to the site can search categories of products (for example “Toys”, “Bags”, “Dresses” etc.) selected from a drop-down menu. The menu is populated from the records stored in the `CATEGORY`table of the site’s database.\n\nParts of the code of the file `search.php`is shown below:\n\n// Other code present here  \n<?php  \n  $categoryquerytext = 'SELECT 'category\\_id', 'category\\_name' FROM  \n  'CATEGORY' ORDER BY 'category\\_name'';  \n  $categoryqueryresult = mysqli\\_query($con, $categoryquerytext);  \n?>  \n// Other code present here  \n<form action = 'showresults.php' method = 'post'>  \n  <select name = 'category'>  \n  <?php  \n    while($row = mysqli\\_fetch\\_array($categoryqueryresult))  \n    {  \n      echo '<option value = ''. $row\\['category\\_id'\\]. ''>'.  \n      $row\\['category\\_name'\\]. '</option>';  \n    }  \n  ?>  \n  </select>  \n  <button type = 'submit'>Search</button>  \n</form>  \n  \n// Other code present here\n\nThe owners of the company have noticed that Sestra.com does not appear very prominently in search engine results.\n\nThe Sestra.com site includes:\n\n*   images of each product\n*   pdf documents giving background information about the craftspeople who produced the products.",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179225,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9b14c52e-46a6-472c-a417-b348720121ff",
+    "specification": "$5a",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 26275,
+        "content": "Identify **two** ways that a cascading style sheet (CSS) can be used to ensure web pages are compatible with different screen sizes and formats.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \nChange/re-flow the layout of the page to suit different screen sizes/formats;  \nadjust font sizes;  \nadjust image sizes;  \nprovide alternative menus / link options;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26276,
+        "content": "Explain the processing this code enables on the server before`search.php` is sent to the client.",
+        "markscheme": "_Award **\\[3 max\\]**_.  \nThe code:\n\n*   uses SQL to query the `CATEGORY`table in a database, selecting all pairs of`<category_id, category_name>`ordered by category\\_name;\n*   stores the results of the query in a variable / array `$categoryqueryresult`;\n*   prepares HTML for a drop-down menu which consists of a list of option tags derived from iterating through each pair in $categoryqueryresult;\n*   sets the `“value”`attribute of each menu item to `category_id`;\n*   sets the `“text”`attribute of each menu item to `category_name`.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26277,
+        "content": "Describe **two** ways in which the site developers could use white hat optimization to improve the site’s search engine ranking.",
+        "markscheme": "_Award **\\[4 max\\]**_.  \n_Mark as **\\[2\\]** and **\\[2\\]**_.\n\nInclude authoritative / high quality website content;  \nTo attract other reputable sites to link to it / promote it in the search engine ranking;\n\nUse appropriate use meta tags (e.g. keywords/descriptions);  \nTo provide clear data for web-crawlers/robots to use when categorising the page;\n\nSeparate content from formatting (e.g. use of CSS etc.);  \nTo allow search engines to index the content of the site more effectively;\n\nUse site maps / site diagrams;  \nTo aid indexing by web-crawlers/robots;\n\nInclude a robots.txt file in the page header;  \nTo give instructions to web-crawlers/robots as to how to index and describe the various pages on the site;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26278,
+        "content": "Distinguish between lossy and lossless compression.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \n**Lossy compression**  \nReduces the file-size by removing some of the data in the file;  \nOnce removed, the data cannot be recovered;  \nThis generally results in a loss of quality (e.g. picture resolution, audio frequency range);  \nFiles compressed using lossy compression are used in their compressed form (e.g. images, video, audio);\n\n**Lossless compression**  \nReduces file size by looking for repeated patterns of data / redundant data and replacing those with a single shorter 'token';  \nThe tokens are associated with the data they represent by using a dictionary added to the file;  \nFlies must be decompressed before they can be used;  \nDecompression software reads the dictionary and replaces all the tokens with the original data They represent;  \nFiles do not lose any of the data they contain when compressed / decompressed;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26279,
+        "content": "Explain why the developers at Sestra.com would use lossless compression for the pdf documents.",
+        "markscheme": "_Award **\\[3 max\\]**_.  \nLossless compression reduces file size while preserving all the data;  \nOnce decompressed, the pdf document will contain all the data in the original document;  \nSome pdf software allows for the automatic lossless compression of the document / the developers would not have to apply compression retrospectively;  \nIt would be hard for a lossy compression algorithm to distinguish between data that can be removed (e.g. reducing the resolution of the images) and data that is necessary for the pdf documents to make sense (e.g. parts of the text);  \nUsing lossy compression may result in an unusable/unreadable document;  \n_Accept answers that focus on why lossy compression would be unsuitable for the pdf files_.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157111,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a8ae121b-114d-4a58-bc28-d4e88da7a096",
+    "specification": "The online edition of a newspaper includes a collection of audio podcasts. These podcasts are interviews with artists and scientists and last for up to 10 minutes. They may have been provided by other broadcasters and agencies.\n\nAt any time, no more than eight podcasts are available on the online edition of the newspaper.\n\nThe podcasts can either be downloaded or streamed.\n\nThe podcast can be stored online using either lossy or lossless compression.\n\nA person is streaming one of these podcasts at home. However, he is experiencing buffering problems, where the podcast keeps stopping and starting.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852530,
+        "content": "Identify **two** actions relating to the source of these podcasts that should be taken by the newspaper before publishing them.",
+        "markscheme": "### Method #1\n\n- Provide a reference to the source/provider <marks>1 mark</marks>\n- Obtain permission from the interviewee <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852531,
+        "content": "Outline **one** technical reason for restricting the number of podcasts to eight.",
+        "markscheme": "### Method #1\n\n- To better control access to their servers <marks>1 mark</marks>\n- Because it could cause a bottleneck on the server / to reduce/minimize risks of DDoS <marks>1 mark</marks>\n\n### Method #2  \n\n- To better manage the UI <marks>1 mark</marks>\n- So that the offer of podcasts is well visible also from small devices <marks>1 mark</marks>\n\n### Method #3\n\n- To have a smaller system that is easier to maintain <marks>1 mark</marks>\n- That can be maintained more effectively also remotely by one person <marks>1 mark</marks>\n\n<note>Award up to [2 max]</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852532,
+        "content": "State **one** format for an audio file.",
+        "markscheme": "### Method #1\n\n- MP3 <marks>1 mark</marks>\n- FLAC <marks>1 mark</marks>  \n- WAV <marks>1 mark</marks>\n- WMA <marks>1 mark</marks>\n\n<note>Award up to [1 max]</note>\n<totalMarks>1</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852533,
+        "content": "Outline **one** reason for this problem.",
+        "markscheme": "### Method #1\n\n- Too many people are using their own Internet access point at home simultaneously <marks>1 mark</marks>\n  - Possibly on different devices, including tablets, smartphones on WiFi <marks>1 mark</marks>\n\n### Method #2\n\n- There is low bandwidth because it is peak time <marks>1 mark</marks>\n  - Possibly too many people are downloading simultaneously <marks>1 mark</marks>\n\n### Method #3\n\n- Old router/modem/computer / outdated software may slow performance <marks>1 mark</marks>\n- Computer that is not protected by antivirus may have performance affected by malware <marks>1 mark</marks>\n\n### Method #4\n\n- There are too many applications running simultaneously on the computer <marks>1 mark</marks>\n  - So, memory is insufficient and one should close some applications <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852534,
+        "content": "These podcasts are normally displayed on the website in the chronological order in which they were added, with the most recent on top. However, users who regularly access the site for science podcasts, may see them presented in a different order, with all the scientific ones on top.\n\nWith reference to the technology involved, explain how this is made possible.",
+        "markscheme": "### Method #1\n\n- Podcasts are associated with XML objects <marks>1 mark</marks>\n- Scripts can re-arrange the order of the XML objects <marks>1 mark</marks>\n- To present podcasts based on user preferences monitored over time <marks>1 mark</marks>\n- By tracking user clicks, themes, IP address, browser history/cookies <marks>1 mark</marks>\n\n<note>Award up to [2 max] for the use of dynamic scripting.\nAward up to [2 max] for the means of tracking a person's preferences.</note>\n\n<totalMarks>4</totalMarks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852535,
+        "content": "Compare these **two** approaches for a person who downloads or streams these podcasts.",
+        "markscheme": "### Method #1\n\n- Provide a reference to the source/provider <marks>1 mark</marks>\n- Obtain permission from the interviewee <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>\n\n### Method #1\n\n- To better control access to their servers <marks>1 mark</marks>\n- Because it could cause a bottleneck on the server / to reduce/minimize risks of DDoS <marks>1 mark</marks>\n\n### Method #2  \n\n- To better manage the UI <marks>1 mark</marks>\n- So that the offer of podcasts is well visible also from small devices <marks>1 mark</marks>\n\n### Method #3\n\n- To have a smaller system that is easier to maintain <marks>1 mark</marks>\n- That can be maintained more effectively also remotely by one person <marks>1 mark</marks>\n\n<note>Award up to [2 max]</note>\n\n### Method #1\n\n- MP3 <marks>1 mark</marks>\n- FLAC <marks>1 mark</marks>  \n- WAV <marks>1 mark</marks>\n- WMA <marks>1 mark</marks>\n\n<note>Award up to [1 max]</note>\n<totalMarks>1</totalMarks>\n\n### Method #1\n\n- Too many people are using their own Internet access point at home simultaneously <marks>1 mark</marks>\n  - Possibly on different devices, including tablets, smartphones on WiFi <marks>1 mark</marks>\n\n### Method #2\n\n- There is low bandwidth because it is peak time <marks>1 mark</marks>\n  - Possibly too many people are downloading simultaneously <marks>1 mark</marks>\n\n### Method #3\n\n- Old router/modem/computer / outdated software may slow performance <marks>1 mark</marks>\n- Computer that is not protected by antivirus may have performance affected by malware <marks>1 mark</marks>\n\n### Method #4\n\n- There are too many applications running simultaneously on the computer <marks>1 mark</marks>\n  - So, memory is insufficient and one should close some applications <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>\n\n_Award up to **\\[4 max\\]**_.  \n_Award up to **\\[2 max\\]** for the use of dynamic scripting.  \nAward up to **\\[2 max\\]** for the means of tracking a person's preferences._\n\n**Dynamic web pages / scripting**  \nPodcasts are associated to XML objects;  \nSo, that the list of podcasts can be processed by scripts that can re-arrange the order of the XML objects;  \nTo present them in a way that takes into account the previous uses from the user;  \nBy monitoring their preferences, over time;\n\n**Tracking a person's preferences**  \nFor example, counting the clicks and themes to extract regularities / support data analytics;  \nThat can be identified for example by the IP of their device when this is not anonymised;  \nAnd also stored in the history of the browser/by use of cookies;\n\n<question>\nCompare these **two** approaches for a person who downloads or streams these podcasts.\n</question>\n<markscheme>\n_Award up to **\\[5 max\\]**_.  \n_Award up to **\\[4 max\\]** for comparing lossless and lossy_.  \n_Award **\\[1\\]** for a conclusion with reference to the scenario_.\n\nIn terms of audio quality for spoken language there is not much difference in using lossy or lossless compression/ lossless compression does not really bring benefit to the spoken audio;\n\nA minor benefit could be in using lossy compression in relation to transmission while downloading (and also in streaming);\n\nAnd it is relevant, in general, in a situation with low bandwidth;\n\nHowever, these files are small in size anyway, because their duration is limited to 10 minutes;\n\nAnd this suggests that for the specific nature and size of the files (spoken and 10 minutes duration) lossy might be slightly preferable for some users for downloading without compromising on quality of audio.\n</markscheme>\n<totalMarks>\n5\n</totalMarks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149050,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "acb7df8d-43ec-4102-ac84-9d2de3d2f967",
+    "specification": "A technology company relies on open standards to ensure compatibility between its applications and a variety of third-party software.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459285,
+        "content": "Define open standards.",
+        "markscheme": "- Open standards are publicly accessible protocols that allow software and systems to work together <marks>1 mark</marks>\n\n- Ensure compatibility across different products and platforms <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459286,
+        "content": "Explain one difference between interoperability and open standards.",
+        "markscheme": "- Interoperability refers to the ability of systems to work together regardless of underlying differences <marks>1 mark</marks>\n\n- Open standards are protocols that facilitate this interoperability by providing common guidelines <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459287,
+        "content": "Outline two benefits of using open standards for this company.",
+        "markscheme": "- Ensures compatibility with third-party applications, reducing development costs <marks>1 mark</marks>\n\n- Increases flexibility, allowing easy integration with diverse platforms and software <marks>1 mark</marks>\n\n- Encourages innovation by enabling developers to build compatible solutions <marks>1 mark</marks>\n\n- Provides reliability, as open standards undergo extensive testing and development <marks>1 mark</marks>\n\n<note>Any two of the above points</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 797046,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "afd7e4b7-11cc-4d4a-bff9-8c0274e5d470",
+    "specification": "PhotoCloud is an app that uses distributed networks and open standards to store and share high-quality photos across multiple devices.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459353,
+        "content": "Define open standards and explain their relevance to PhotoCloud.",
+        "markscheme": "- Definition: Open standards are public protocols that facilitate compatibility across different systems and devices <marks>1 mark</marks>\n\n- Application: PhotoCloud can support a range of devices by using standard data formats <marks>1 mark</marks>\n\n- Impact: Ensures easy integration of new devices, supporting scalability <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459354,
+        "content": "Describe two benefits of using a distributed network for PhotoCloud’s photo storage.",
+        "markscheme": "- Enhances speed by storing photos closer to end-users, improving load times <marks>1 mark</marks>\n\n- Distributes storage load, reducing demand on individual servers and preventing congestion <marks>1 mark</marks>\n\n- Offers redundancy, ensuring that users can access their photos even if one server fails <marks>1 mark</marks>\n\n- Supports large-scale photo storage across various regions, improving global access <marks>1 mark</marks>\n\n<note>Any two of the above points needed</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459355,
+        "content": "Explain one interoperability challenge that PhotoCloud may face when users access photos from different types of devices.",
+        "markscheme": "- Different devices may use various protocols, complicating access to standardized photos <marks>1 mark</marks>\n\n- File format inconsistencies across devices may result in display issues or compatibility errors <marks>1 mark</marks>\n\n- Requires PhotoCloud to ensure all devices can interpret data, increasing complexity <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459356,
+        "content": "Outline one advantage and one disadvantage of using open standards to support new devices on PhotoCloud.",
+        "markscheme": "- Advantage: Open standards allow easy integration of new devices, expanding user options <marks>1 mark</marks>\n\n- Advantage: Reduces cost of supporting new devices as development resources are minimal <marks>1 mark</marks>\n\n- Disadvantage: May not allow advanced customization for device-specific features <marks>1 mark</marks>\n\n- Disadvantage: Delays adoption of cutting-edge technology if not yet standardized, limiting functionality <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 861463,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d01dce2f-4747-41ff-8a3e-54e5e6f01152",
+    "specification": "The IB Coordinator of AB World Academy introduces the Extended Essay to the Grade 11 students in January by researching the difference between primary and secondary data on the internet.\n\nSome of the students used the Google search engine (Google.com) and others used the Ask search engine (Ask.com). These search engines gave results.\n\nGoogle uses the PageRank algorithm and Ask uses the HITS algorithm.\n\nThe IB coordinator uploaded the assignments onto a cloud-based Learning Management Platform.\n\nAs part of their research, students downloaded images from the internet. Most of the downloaded JPG images were compressed using lossy compression.\n\n[Note: This question was already properly formatted with appropriate spacing between paragraphs and did not contain any mathematical expressions requiring LaTeX formatting. No changes were necessary.]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853797,
+        "content": "Evaluate the advantages and disadvantages for students of using compressed images in their IB Coursework.",
+        "markscheme": "### Advantages of using compression <marks>2 max</marks>\n\n- Allows for more rapid upload/download as the compressed file is smaller than the original: $$\\text{Compressed file size} < \\text{Original file size}$$\n\n- Scrolling through the coursework may be quicker\n\n### Disadvantages of using compression <marks>2 max</marks>\n\n- This may mean that the overall quality of the work is reduced\n- This may be an issue when printing the work / or the quality of the image is a key contributor to the overall quality of the work\n\n<note>Overall comment <marks>1 max</marks></note>\nThe impact of using compression may be dependent on the context in which the work is compressed\n\n<totalMarks>4</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853798,
+        "content": "State the alternative type of compression to lossy.",
+        "markscheme": "### Method #1\n\n<marks>1 mark</marks>\nLossless (Compression)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853799,
+        "content": "A PNG image uses open standards.\n\nDistinguish between interoperability and open standards.",
+        "markscheme": "### Interoperability and Open Standards\n\nInteroperability means a computer program can communicate and exchange information across a range of platforms; <marks>1 mark</marks>\n\nOpen standards are publically and free standards that enable interoperability; <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853800,
+        "content": "Define the term _search engine_.",
+        "markscheme": "### Define the term _search engine_\n\nA search engine is $${latex}\n\\text{software that interrogates a database of web pages}\n$$\n<marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853801,
+        "content": "Describe the difference between cloud computing and local client-server architecture.",
+        "markscheme": "### Local client-server architecture\n- The server is the central communicator between clients (e.g. email/chat server)/allows different clients to access and manipulate data; <marks>1 mark</marks>\n\n### Cloud computing\n- Cloud computing puts the focus on sharing computing resources over the internet; <marks>1 mark</marks>\n\n### Differences between the two\n- Cloud computing is often offered as a service to individuals and companies whereas local client server architecture is based at an organizational level;\n- Cloud computing can scale up or down depending on current demands more easily than local client server networks;\n- Client / server networks are more secure than the cloud as the data transmission is carried out locally;\n- Client / server networks have lower levels of latency than the cloud as the data transmission is carried out locally; <marks>1 mark</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853802,
+        "content": "Distinguish between the principles of these two algorithms.",
+        "markscheme": "### Method #1\n\nAdvantages of using compression <marks>2 max</marks>\n- Allows for more rapid upload/download as the compressed file is smaller than the original: $$\\\text{Advantage}$$\n- Scrolling through the coursework may be quicker: $$\\\text{Advantage}$$\n\nDisadvantages of using compression <marks>2 max</marks>\n- This may mean that the overall quality of the work is reduced: $$\\\text{Disadvantage}$$\n- This may be an issue when printing the work / or the quality of the image is a key contributor to the overall quality of the work: $$\\\text{Disadvantage}$$\n\nOverall comment <marks>1 max</marks>\n- The impact of using compression may be dependent on the context in which the work is compressed.\n\n<marks>1 max</marks>\nLossless (Compression)\n\nInteroperability means a computer program can communicate and exchange information across a range of platforms.\nOpen standards are publically and free standards that enable interoperability. <marks>2 max</marks>\n\n<marks>1 max</marks>\nSoftware that interrogates a database of web pages.\n\nLocal client-server architecture <marks>1 max</marks>\n- The server is the central communicator between clients (e.g. email/chat server)/allows different clients to access and manipulate data.\n\nCloud computing <marks>1 max</marks>\n- Cloud computing puts the focus on sharing computing resources over the internet.\n\nDifferences between the two <marks>1 max</marks>\n- Cloud computing is often offered as a service to individuals and companies whereas local client server architecture is based at an organizational level.\n- Cloud computing can scale up or down depending on current demands more easily than local client server networks.\n- Client / server networks are more secure than the cloud as the data transmission is carried out locally.\n- Client / server networks have lower levels of latency than the cloud as the data transmission is carried out locally.\n\nPageRank algorithm <marks>2 max</marks>\n- PageRank works by counting the number and quality of in links of a page to determine a rough estimate of how important the website is.\n- The assumption is that more important websites are likely to receive more links from other websites.\n- Pages are given a score (rank) / counts links per pages.\n\nHITS algorithm <marks>2 max</marks>\n- Based on authorities and hubs.\n- Authorities: A page is called an authority, if it contains valuable information and if it is truly relevant for the search query. It is assumed that such a page has a high number of in-links.\n- Hubs: These are pages that are relevant for finding authorities. They contain useful links towards them. It is therefore assumed that these pages have a high number of out-links.\n\n<marks>4 max</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179222,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d8dc124f-c225-4006-a574-629a52272abd",
+    "specification": "A company uses mobile computing to enable employees to access data remotely via smartphones and tablets.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459282,
+        "content": "Define mobile computing.",
+        "markscheme": "- Mobile computing enables users to access data and applications from mobile devices <marks>1 mark</marks>\n\n- Allows connectivity and computing capabilities on-the-go <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459283,
+        "content": "Describe two challenges of implementing mobile computing in a business environment.",
+        "markscheme": "- Security risks due to mobile devices being more prone to theft/loss, increasing data breach risks <marks>1 mark</marks>\n\n- Managing different devices and operating systems complicates IT support and policy enforcement <marks>1 mark</marks>\n\n- Requires robust network infrastructure for consistent access, which may be costly <marks>1 mark</marks>\n\n- Challenges with data privacy as mobile usage occurs in less secure environments <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459284,
+        "content": "Explain one benefit of mobile computing for employee productivity.",
+        "markscheme": "- Increases flexibility, allowing employees to work from different locations, improving efficiency <marks>1 mark</marks>\n\n- Enables real-time data access, supporting quicker decision-making <marks>1 mark</marks>\n\n- Boosts productivity by providing tools directly to employees wherever they are <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 869558,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e43a62e3-bac0-4008-83ac-3cc9e9cd4d20",
+    "specification": "A media platform offers both high-definition and standard-definition streaming options using lossy compression.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459317,
+        "content": "Explain why lossy compression is commonly used in streaming.",
+        "markscheme": "- Reduces file sizes significantly, allowing faster streaming with less buffering <marks>1 mark</marks>\n\n- Optimizes bandwidth usage, enabling more simultaneous users on the platform <marks>1 mark</marks>\n\n- Provides adequate quality for users, balancing storage efficiency and viewing experience <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459318,
+        "content": "Describe one benefit and one drawback of offering both high-definition and standard-definition streaming options.",
+        "markscheme": "- Benefit: Provides flexibility for users with different internet speeds, improving accessibility <marks>1 mark</marks>\n\n- Benefit: High-definition options enhance the experience for users with faster connections <marks>1 mark</marks>\n\n- Drawback: Requires additional storage and processing to support multiple versions <marks>1 mark</marks>\n\n- Drawback: Managing quality consistency across different definitions can be challenging <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459319,
+        "content": "Outline one potential user experience issue that may arise if compression quality is too low in standard-definition videos.",
+        "markscheme": "- Poor image quality may detract from the user experience, especially on larger screens <marks>1 mark</marks>\n\n- Frequent buffering or pixelation could frustrate users, impacting platform reputation <marks>1 mark</marks>\n\n- May discourage users from using the service if quality is below expectation <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 871825,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ef657355-e9c7-45ff-a295-d4062190e842",
+    "specification": "A video hosting website uses both lossy and lossless compression techniques to store video files.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459291,
+        "content": "Explain the difference between lossy and lossless compression.",
+        "markscheme": "- Lossy compression reduces file size by removing some data, resulting in a slight reduction in quality <marks>1 mark</marks>\n\n- Lossy compression commonly used for multimedia where exact data recovery is not necessary <marks>1 mark</marks>\n\n- Lossless compression reduces file size without any data loss, enabling the exact original file to be reconstructed <marks>1 mark</marks>\n\n- Lossless compression typically used for text or archival files where quality and accuracy are crucial <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459292,
+        "content": "Describe one advantage and one disadvantage of using lossy compression for video files on the website.",
+        "markscheme": "- Advantage:\n  - Reduces storage costs significantly, allowing more content to be hosted <marks>1 mark</marks>\n  - Smaller files result in faster streaming and download speeds, enhancing user experience <marks>1 mark</marks>\n\n- Disadvantage:\n  - Loss of video quality may affect viewer experience if compression is too high <marks>1 mark</marks>\n  - Lossy compression may not be suitable for high-quality or archival purposes <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 873969,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f1ccc351-6a5f-42da-8946-00edf33912ec",
+    "specification": "_BuildYourWebSite_ is an online company that provides a number of common templates for building your own website. Each template includes:\n- one HTML file\n- one CSS file\n- a folder of web images\n- a folder of special sound effects\n\nEach template can be downloaded as a single compressed file, using a web browser.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853842,
+        "content": "Identify **two** characteristics of HTML.",
+        "markscheme": "### Identify two characteristics of HTML\n\n- Mark-up language <marks>1 mark</marks>\n- Can contain scripting commands/code <marks>1 mark</marks>\n- Can embed objects <marks>1 mark</marks>\n- Uses tags to structure page <marks>1 mark</marks>\n- Provides constructs to build hyperlinks <marks>1 mark</marks>\n- Can be integrated with CSS and JavaScript <marks>1 mark</marks>\n\n<note>Accept other reasonable characteristics</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853843,
+        "content": "Evaluate lossy compression and lossless compression when used to download files.",
+        "markscheme": "### Lossy Compression\n- Used for compressing multimedia data like images and audio\n- Reduces file size by removing some data that is less important for human perception\n- Allows for faster transmission times\n- However, there is some loss of quality compared to the original file\n\n### Lossless Compression\n- Used for compressing data files like text, code, and documents\n- Reduces file size without any loss of data\n- The decompressed file is an exact copy of the original\n- Suitable for files where any data loss is unacceptable, like HTML, CSS, and scripts\n\n<marks>1 mark</marks> for outlining lossy compression\n<marks>1 mark</marks> for outlining lossless compression\n\n<marks>1 mark</marks> for relating lossy compression to appropriate file types (images, audio)\n<marks>1 mark</marks> for relating lossless compression to appropriate file types (HTML, CSS, scripts)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853844,
+        "content": "Discuss the benefits and disadvantages of the template including a CSS file in addition to the HTML page.",
+        "markscheme": "### Benefits\n\n- It saves time (in web development) <marks>1 mark</marks>\n  - Because modification of style needs to only be made to the CSS\n- It saves space <marks>1 mark</marks>\n  - Because the code (of the style) is not repeated in each HTML file\n- Quicker load of many pages / Quicker download of many pages from the same site <marks>1 mark</marks>\n  - HTML files are smaller\n- It gives a uniform appearance to the entire website <marks>1 mark</marks>\n  - Which makes it more attractive/appealing/easy to navigate\n- It can be integrated with outside sources (e.g. RSS feeds) <marks>1 mark</marks>\n  - Which makes the website more interactive/dynamic for the user\n- Quicker to make changes to layout/formatting/page positioning <marks>1 mark</marks>\n- Therefore, it helps separating the jobs/tasks of illustrators (designer) from those that produce content <marks>1 mark</marks>\n- Increases accessibility of authoring to non-experts <marks>1 mark</marks>\n- Supported by most browsers <marks>1 mark</marks>\n  - Increasing the number of users\n\n### Disadvantages\n\n- Downloading pages from different sites can be slow (general browsing) <marks>1 mark</marks>\n  - Because each page may have its own CSS\n  - (However, downloading many pages from the same site is instead faster)\n- CSS syntax is different from HTML and can be slightly ambiguous <marks>1 mark</marks>\n  - Not a user-friendly language (but available as IDE) that the developer needs to learn\n  - (e.g. the same cascade style name may have slightly different effects when used by different browsers)\n- An HTML page saved without CSS, and seen offline, will not display nicely <marks>1 mark</marks>\n  - Because it would require access to external files, including CSS (including images, video, sound)\n- Anybody with read/write permission to the CSS can easily override just the CSS <marks>1 mark</marks>\n  - Showing unwanted information to an entire web-site (risk of hacking in just one point/internal threat with high risk)\n- Some browsers do not support exactly the same CSS (some styles/fonts for example) <marks>1 mark</marks>\n  - The view can be slightly different using different browsers/risk of slight incompatibility\n- (For large, corporate sites) Integration of HTML + CSS with other content management systems (CMS) may be tricky <marks>1 mark</marks>\n  - Because CMS also use their own CSS, and there can be collisions, and it requires technical competence",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853845,
+        "content": "Explain why TCP/IP is a reliable protocol in relation to downloading operations.",
+        "markscheme": "### Markscheme\n\n- TCP uses the header of the data packets to order them and to **check** their contents; <marks>1 mark</marks>\n- And **sends an acknowledgement** signal to the transmitter upon correct reception, before preparing a new data packet with a further header for the IP/Internet level; <marks>1 mark</marks>\n- If the transmitter does not receive the acknowledgement from the TCP, the **transmitter re-sends** the packet; <marks>1 mark</marks>\n\n$$\n\\text{Therefore, all correct packets will be available to the TCP at some point}\n$$\n$$\n\\text{to be made available to the IP and specifically to the IP destination/receiver}\n$$\n$$\n\\text{(in the header);}\n$$\n\n<note>IP ensures that the package reaches the correct address;</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1136974,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f3e02ac7-da25-4f44-b229-9a67c0dded33",
+    "specification": "BookShare is a peer-to-peer (P2P) platform that allows users to exchange e-books directly with each other. The platform does not use a central server, and all transactions are handled between individual users.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459320,
+        "content": "Define a peer-to-peer (P2P) network.",
+        "markscheme": "- A peer-to-peer network is a decentralized network where devices, or \"peers,\" connect directly to each other <marks>1 mark</marks>\n\n- Each peer acts as both a client and a server, enabling data sharing without a central server <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459321,
+        "content": "Explain two advantages of using a P2P network for BookShare’s file exchange system.",
+        "markscheme": "- Lowers operational costs as no central server infrastructure is required <marks>1 mark</marks>\n\n- Makes the platform scalable, as users can connect directly with each other <marks>1 mark</marks>\n\n- Reduces single points of failure, increasing the system's robustness <marks>1 mark</marks>\n\n- Allows for faster file sharing among users by using direct connections <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459322,
+        "content": "Describe one security risk associated with P2P networks in this context.",
+        "markscheme": "- Difficult to monitor all transactions in P2P networks, increasing risk of unauthorized content sharing <marks>1 mark</marks>\n\n- Users may inadvertently share files containing malicious software or viruses <marks>1 mark</marks>\n\n- User IP addresses are exposed to other network participants, raising privacy and security concerns <marks>1 mark</marks>\n\n<note>Award marks for any ONE valid security risk with appropriate explanation</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459323,
+        "content": "Explain how the lack of a central server in a P2P network might affect BookShare’s ability to monitor and control file exchanges.",
+        "markscheme": "- No central server means BookShare cannot track or verify file exchanges, making copyright law enforcement difficult <marks>1 mark</marks>\n\n- Absence of centralized moderation increases risk of unauthorized content distribution <marks>1 mark</marks>\n\n- Network quality maintenance is challenging due to lack of control over peer reliability <marks>1 mark</marks>\n\n- Difficult to provide user support or address complaints without a central authority <marks>1 mark</marks>\n\n<note>Award marks for any reasonable explanation of how P2P decentralization impacts monitoring and control</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 826317,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f7687aca-fddd-40c2-8091-faae3756dec5",
+    "specification": "The growth of the Internet has led to increased levels of collaboration between different IB World Schools.\n\nThe World World Web consisted of over 1350 million web pages in 2017. Each web page is accessed by typing its uniform resource locator (URL) into the address bar of the browser.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852519,
+        "content": "Explain why a distributed network such as the World Wide Web may act as a catalyst to increase the collaboration between different IB World Schools.",
+        "markscheme": "### Method #1\n\n- The Internet is growing exponentially, meaning that more and more nodes (in this case IB World Schools) can be added <marks>1 mark</marks>\n- This has led to greater connectivity between the different nodes <marks>1 mark</marks>\n- However, the number of hops required to transmit information from one node to another is growing linearly <marks>1 mark</marks>\n- Therefore, each node can access the increased number of nodes with no discernible latency, which makes increased levels of collaboration between these nodes possible and desirable",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852520,
+        "content": "Explain **one** function of a web browser.",
+        "markscheme": "Here is the markscheme for explaining one function of a web browser:\n\n### Method #1\n\n- The web browser retrieves (or fetches) code, usually written in HTML (HyperText Markup Language) and other computer languages, from a web server <marks>1 mark</marks>\n- Then, it interprets this code and displays it as a web page for you to view <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852521,
+        "content": "Explain how the use of a distributed network, such as the World Wide Web, may lead to copyright and intellectual property issues.",
+        "markscheme": "### Method #1\n\n- Copyright issues may occur because of the ease of access to materials on the World Wide Web <marks>1 mark</marks>\n- When material is accessed on the World Wide Web it may breach copyright rules in a number of ways (such as copying/publishing/public display), often without the user realizing they have done so <marks>1 mark</marks>\n- It may also be a potential issue if the user is not aware of the complicated and extensive copyright laws <marks>1 mark</marks>\n\n### Method #2\n\n- Potential IP issues may occur with web sites for a number of reasons such as being linked to copyright, trademarks, patents <marks>1 mark</marks>\n- When material is downloaded it may breach IP rights <marks>1 mark</marks>\n- When material is modified without author's permission <marks>1 mark</marks>\n\n<note>Award \\[5 max\\]</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852522,
+        "content": "Describe how a domain name server (DNS) functions.",
+        "markscheme": "### Method #1\n\n- User types the domain name into the URL search area on the web browser and presses \"Enter\" on the keyboard <marks>1 mark</marks>\n\n- The domain name is intercepted by a \"Domain Name Server\" or DNS <marks>1 mark</marks>\n\n- The main function of the DNS is to look up in its database the domain name you have typed and find the matching IP address <marks>1 mark</marks>\n\n- It then forwards the request onwards, using this address\n\n- If it cannot find the IP address in its own database, it then contacts other Domain Name Servers until it finds it, or if it can't find it anywhere, it displays a \"web site not found\" message to you\n\n- When the request reaches the destination, the pages are sent back",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166722,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f930e78b-af36-4d5b-9a2d-b844ae497790",
+    "specification": "RideFast is a ride-sharing company that uses mobile computing and peer-to-peer (P2P) networking to allow users to connect directly with drivers.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459349,
+        "content": "Define peer-to-peer networking and explain its relevance to RideFast.",
+        "markscheme": "- Peer-to-peer networking allows direct connections between devices without a central server <marks>1 mark</marks>\n\n- Enables RideFast users to connect with drivers directly, improving response times <marks>1 mark</marks>\n\n- Reduces server costs by relying on distributed connections <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459350,
+        "content": "Describe one benefit and one drawback of using P2P networking for RideFast’s operations.",
+        "markscheme": "- Benefit: Reduces load on RideFast's central servers, lowering infrastructure costs <marks>1</marks>\n\n- Benefit: Improves scalability as each driver acts as a node, reducing need for centralized resources <marks>1</marks>\n\n- Drawback: Security risks arise as user data is shared directly between users and drivers <marks>1</marks>\n\n- Drawback: Less control over data flow may increase risk of data breaches or misuse <marks>1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459351,
+        "content": "Explain one challenge RideFast may face in ensuring secure connections between users and drivers.",
+        "markscheme": "- Data transmitted directly between users and drivers increases risk of interception <marks>1 mark</marks>\n\n- Strong encryption needed to protect privacy and secure communications <marks>1 mark</marks>\n\n- User IP addresses could be exposed to other network participants, compromising privacy <marks>1 mark</marks>\n\n<note>Award marks for other valid security challenges with appropriate technical explanation</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459352,
+        "content": "Describe how using mobile computing improves the convenience of RideFast’s services.",
+        "markscheme": "- Mobile computing allows users to request rides from anywhere, providing flexibility and accessibility <marks>1 mark</marks>\n\n- Enables real-time location tracking of vehicles, enhancing user convenience and safety <marks>1 mark</marks>\n\n- Provides live updates on driver location and estimated arrival times, improving user satisfaction and engagement <marks>1 mark</marks>\n\n- Supports on-the-go mobile payments, streamlining the transaction process for users <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 812000,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "fb3c56b3-2c54-4266-8b7d-e83a62dba410",
+    "specification": "The World Wide Web can be divided into three categories: the surface web, the dark web and the deep web.\n\nThe dark web is only accessible by using specialist software, such as TOR and I2P. Many users of the dark web use it to protect their anonymity.\n\nMany users of the dark web use peer-2-peer (P2P) networks for activities like torrent streaming. This opens up ports on the computer to upload and download data.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852515,
+        "content": "Explain why users have concerns about opening up ports to upload and download data.",
+        "markscheme": "### Explain why users have concerns about opening up ports to upload and download data.\n\n- A port is used to facilitate the communication between a computer and an application <marks>1 mark</marks>\n- Certain ports such as Port 21 (FTP), 23 (Telnet) and 80 (HTTP) are reserved <marks>1 mark</marks>\n- Every time a port is opened on a computer it provides access to that computer <marks>1 mark</marks>\n- This means that the security of that computer may be potentially compromised every time a new port is opened <marks>1 mark</marks>\n- Or port conflicts may occur when more than one application tries to use a specified port <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852516,
+        "content": "Distinguish between the surface web and the deep web.",
+        "markscheme": "### Surface Web vs Deep Web\n\n- The surface web is the part of the web that can be reached by a search engine, whereas the deep web cannot. <marks>1 mark</marks>\n- The deep web may consist of dynamic content such as the result of database queries or may be protected proprietary content. <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852517,
+        "content": "The founders of the World Wide Web intended it to be a decentralized and democratic environment.\n\nTo what extent have the aspirations of the founders of the World Wide Web been met?",
+        "markscheme": "### Explain why users have concerns about opening up ports to upload and download data\n\n- A port is used to facilitate the communication between a computer and an application <marks>1 mark</marks>\n- Certain ports such as Port 21 (FTP), 23 (Telnet) and 80 (HTTP) are reserved <marks>1 mark</marks>\n- Every time a port is opened on a computer it provides access to that computer <marks>1 mark</marks>\n- This means that the security of that computer may be potentially compromised every time a new port is opened <marks>1 mark</marks>\n- Or port conflicts may occur when more than one application tries to use a specified port <marks>1 mark</marks>\n\n### Distinguish between the surface web and the deep web\n\n- The surface web is the part of the web that can be reached by a search engine whereas the deep web cannot <marks>1 mark</marks>\n- The deep web may consist of dynamic content such as the result of database queries or may be protected proprietary content <marks>1 mark</marks>\n\n### The founders of the World Wide Web intended it to be a decentralized and democratic environment\n\nTo what extent have the aspirations of the founders of the World Wide Web been met?\n\n- World Wide Web has enabled citizens to communicate easily and for 'ordinary' citizens to express their opinions <marks>1 mark</marks>\n- Therefore, the ability to publish is not confined to certain 'privileged' groups such as broadcasters and journalists <marks>1 mark</marks>\n- The World Wide Web has to a large degree given access to common resources to all citizens globally who have access to the Internet <marks>1 mark</marks>\n- However, it can be argued that the evolution of the World Wide Web has led to a greater centralization of power, for example the digital oligarchs (Microsoft, Google, Amazon, Apple, Facebook) <marks>1 mark</marks>\n- This centralization has led to a reduction in democracy as the digital oligarchs have an increasing stranglehold over the lives of their 'digital subjects' through the aggregation, analysis and monetarization of their data <marks>1 mark</marks>\n- There are still issues with a lack of digital democracy, for example, many citizens may not have access to the World Wide Web, either through income, geography or necessary skills <marks>1 mark</marks>\n\n<totalMarks>6</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852518,
+        "content": "Explain how a user’s anonymity can be maintained while accessing the dark web.",
+        "markscheme": "### Explain how a user's anonymity can be maintained while accessing the dark web.\n\nThe dark web uses a layered encryption system; <marks>1 mark</marks>  \nData is routed through a large number of intermediate servers; <marks>1 mark</marks>  \nWhich means it is almost impossible to decrypt the information layer by layer; <marks>1 mark</marks>  \nWith the result that the user's details are practically untraceable, and their anonymity can be maintained;\n\n<totalMarks>3</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179224,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

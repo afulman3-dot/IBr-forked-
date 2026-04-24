@@ -1,0 +1,1787 @@
+[
+  {
+    "id": "0d7ee060-ab97-4cb5-958b-8634b277b167",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066026,
+        "content": "Prove that: $$\\tan(\\arcsin(x)) = \\frac{x}{\\sqrt{1 - x^2}}$$ for \\( |x| < 1 \\)",
+        "markscheme": "- **State** relationship between angle and value: Let $\\theta = \\arcsin(x)$, so $\\sin(\\theta) = x$ <marks>M1</marks>\n\n- **Apply** Pythagorean identity: $\\cos^2(\\theta) = 1 - \\sin^2(\\theta) = 1 - x^2$ <marks>M1</marks>\n\n- **Justify** positive root: Since $\\theta \\in [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$, $\\cos(\\theta) \\ge 0$, so $\\cos(\\theta) = \\sqrt{1 - x^2}$ <marks>R1</marks>\n\n- **Substitute** to obtain tangent: $\\tan(\\theta) = \\frac{\\sin(\\theta)}{\\cos(\\theta)} = \\frac{x}{\\sqrt{1 - x^2}}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_identities",
+              "label": "Using Pythagorean Identities",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the angle",
+                  "content": "To simplify the expression $\\tan(\\arcsin(x))$, we start by defining an angle $\\theta$ to replace the inverse trigonometric part.\n\nLet $\\theta = \\arcsin(x)$. By the definition of the inverse sine function, this implies:\n$$\\sin(\\theta) = x$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply Pythagorean identity",
+                  "content": "To evaluate $\\tan(\\theta)$, we first need to find an expression for $\\cos(\\theta)$ in terms of $x$. We use the fundamental Pythagorean identity from the data booklet:\n\n$$\\cos^{2}\\theta+\\sin^{2}\\theta=1$$\n\nSubstituting $\\sin(\\theta) = x$, we get:\n$$\\cos^2(\\theta) + x^2 = 1$$\n$$\\cos^2(\\theta) = 1 - x^2$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\cos^{2}\\theta+\\sin^{2}\\theta=1$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Determine the sign of cosine",
+                  "content": "Taking the square root gives two possibilities: $\\cos(\\theta) = \\pm\\sqrt{1 - x^2}$.\n\nWe must determine the correct sign. The range of the principal value of $\\arcsin(x)$ is $\\theta \\in [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$. In this interval (the first and fourth quadrants), the cosine function is always positive (or zero).\n\nTherefore, we take the positive root:\n$$\\cos(\\theta) = \\sqrt{1 - x^2}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Substitute into tangent formula",
+                  "content": "Now we use the definition of tangent to find the final expression:\n\n$$\\tan(\\theta) = \\frac{\\sin(\\theta)}{\\cos(\\theta)}$$\n\nSubstituting our expressions for sine and cosine:\n\n$$\\tan(\\arcsin(x)) = \\frac{x}{\\sqrt{1 - x^2}}$$ \n\nThis completes the proof."
+                }
+              ]
+            },
+            {
+              "id": "reference_triangle",
+              "label": "Reference Triangle Method",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the angle",
+                  "content": "First, let's define an angle $\\theta$ to represent the inverse sine part of the expression.\n\nLet $$\\theta = \\arcsin(x)$$ \n\nBy definition, this means:\n$$\\sin(\\theta) = x$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Construct the reference triangle",
+                  "content": "Using the **Reference Triangle Method**, we interpret $\\sin(\\theta)$ as a ratio of sides in a right-angled triangle:\n\n$$\\sin(\\theta) = \\frac{\\text{Opposite}}{\\text{Hypotenuse}} = \\frac{x}{1}$$\n\nWe can now visualize a right-angled triangle where:\n*   The angle is $\\theta$\n*   The **Opposite** side has length $x$\n*   The **Hypotenuse** has length $1$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find the adjacent side",
+                  "content": "To find $\\tan(\\theta)$, we need the length of the adjacent side. We apply **Pythagoras' theorem** ($a^2 + b^2 = c^2$) to our triangle:\n\n$$\\begin{aligned} (\\text{Adjacent})^2 + (\\text{Opposite})^2 &= (\\text{Hypotenuse})^2 \\\\ (\\text{Adjacent})^2 + x^2 &= 1^2 \\\\ (\\text{Adjacent})^2 &= 1 - x^2 \\\\ \\text{Adjacent} &= \\sqrt{1 - x^2} \\end{aligned}$$\n\n*Note: We take the positive root because the range of $\\arcsin(x)$ is $[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$, where the cosine (and thus the adjacent side) is always positive.*"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the tangent ratio",
+                  "content": "Now we can determine the value of the tangent using the sides of our triangle:\n\n$$\\tan(\\theta) = \\frac{\\text{Opposite}}{\\text{Adjacent}}$$\n\nSubstituting the values we found:\n\n$$\\tan(\\theta) = \\frac{x}{\\sqrt{1 - x^2}}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final result",
+                  "content": "Since we defined $\\theta = \\arcsin(x)$, we have successfully proven that:\n\n$$\\tan(\\arcsin(x)) = \\frac{x}{\\sqrt{1 - x^2}}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "tan(arcsin(x))",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "trig_substitution",
+              "label": "Trigonometric Substitution",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the substitution",
+                  "content": "To prove the identity using trigonometric substitution, we define an angle $\\theta$ such that the term inside the tangent function becomes a single variable. \n\nLet $\\theta = \\arcsin(x)$. By the definition of the inverse sine function, this implies:\n$$x = \\sin(\\theta)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Substitute into the RHS",
+                  "content": "We will work with the right-hand side (RHS) to show it simplifies to the left-hand side. Substitute $x = \\sin(\\theta)$ into the expression:\n\n$$\\begin{aligned} \\frac{x}{\\sqrt{1 - x^2}} &= \\frac{\\sin(\\theta)}{\\sqrt{1 - (\\sin(\\theta))^2}} \\\\ &= \\frac{\\sin(\\theta)}{\\sqrt{1 - \\sin^2(\\theta)}} \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply Pythagorean identity",
+                  "content": "We can simplify the denominator using the Pythagorean identity from the data booklet. \n\nUsing $$\\cos^{2}\\theta+\\sin^{2}\\theta=1$$, we can rearrange to find $1 - \\sin^2(\\theta) = \\cos^2(\\theta)$. Substituting this into our expression:\n\n$$\\frac{\\sin(\\theta)}{\\sqrt{1 - \\sin^2(\\theta)}} = \\frac{\\sin(\\theta)}{\\sqrt{\\cos^2(\\theta)}}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\cos^{2}\\theta+\\sin^{2}\\theta=1$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Resolve the square root",
+                  "content": "We need to evaluate $\\sqrt{\\cos^2(\\theta)}$. The question states that $|x| < 1$, which means the angle $\\theta = \\arcsin(x)$ must be in the range $-\\frac{\\pi}{2} < \\theta < \\frac{\\pi}{2}$.\n\nIn this interval (Quadrants I and IV), $\\cos(\\theta)$ is always positive. Therefore, $\\sqrt{\\cos^2(\\theta)} = \\cos(\\theta)$.\n\n$$\\text{RHS} = \\frac{\\sin(\\theta)}{\\cos(\\theta)}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Simplify to tangent",
+                  "content": "Using the definition $\\tan(\\theta) = \\frac{\\sin(\\theta)}{\\cos(\\theta)}$, the expression simplifies to:\n\n$$\\text{RHS} = \\tan(\\theta)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Final conclusion",
+                  "content": "Finally, we substitute back $\\theta = \\arcsin(x)$ to show that the result equals the left-hand side:\n\n$$\\text{RHS} = \\tan(\\arcsin(x)) = \\text{LHS}$$\n\nThe identity is proven."
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Verify graphically (Optional)",
+                  "content": "You can verify this result by graphing both sides of the equation on your GDC. If the graphs overlap completely for $|x| < 1$, the identity holds.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Go to Graph menu\n2. Enter f1(x) = tan(arcsin(x))\n3. Enter f2(x) = x / sqrt(1 - x^2)\n4. Verify the graphs coincide"
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = tan(sin⁻¹(X))\n3. Enter Y2 = X / √(1 - X²)\n4. Press [GRAPH] and check that only one curve appears (they overlap)"
+                      },
+                      "desmos": {
+                        "instructions": "1. Type y = tan(arcsin(x))\n2. Type y = x / sqrt(1 - x^2)\n3. Check that the graphs overlap perfectly"
+                      },
+                      "description": "Graph both functions to verify they are identical."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:32:17.061Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456024,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "61ee6c3a-79f4-497a-8513-1ea6529cc3cc",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079191,
+        "content": "Evaluate: $\\int_0^{\\pi} \\cos(\\pi - x) \\, dx$.",
+        "markscheme": "**Method 1**\n\n- Use the trigonometric identity $\\cos(a - b) = \\cos(a)\\cos(b) + \\sin(a)\\sin(b)$:\n  $$ \\int_0^{\\pi} \\cos(\\pi - x) \\, dx = \\int_0^{\\pi} (\\cos(\\pi)\\cos(x) + \\sin(\\pi)\\sin(x)) \\, dx $$\n  <marks>M1</marks>\n\n- Substitute known values $\\cos(\\pi) = -1$ and $\\sin(\\pi) = 0$ to simplify:\n  $$ \\int_0^{\\pi} -\\cos(x) \\, dx $$\n  <marks>A1</marks>\n\n- Evaluate the definite integral:\n  $$ [-\\sin(x)]_0^{\\pi} = -\\sin(\\pi) - (-\\sin(0)) = 0 $$\n  <marks>A1</marks>\n\n**Method 2**\n\n- Use the substitution $u = \\pi - x$, which implies $du = -dx$. Change limits: when $x = 0$, $u = \\pi$, and when $x = \\pi$, $u = 0$:\n  $$ \\int_0^{\\pi} \\cos(\\pi - x) \\, dx = -\\int_{\\pi}^{0} \\cos(u) \\, du $$\n  <marks>M1</marks>\n\n- Rewrite the integral with flipped limits:\n  $$ \\int_0^{\\pi} \\cos(u) \\, du $$\n  <marks>A1</marks>\n\n- Evaluate the integral:\n  $$ [\\sin(u)]_0^{\\pi} = \\sin(\\pi) - \\sin(0) = 0 $$\n  <marks>A1</marks>\n\n3 marks total\n\n<note>Award at most M1A1 if limits are not substituted correctly during the evaluation.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463313,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "026d4b54-c09f-48c6-b891-95c38f1817ad",
+    "specification": "Prove that \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show that\n\\((\\sec\\theta-\\tan\\theta)(\\sec\\theta+\\tan\\theta)=1\\)",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062579,
+        "content": "Prove that \\(1 + \\tan^2\\theta = \\sec^2\\theta\\) and hence show that\n\\[\n(\\sec\\theta - \\tan\\theta)(\\sec\\theta + \\tan\\theta) = 1.\n\\]",
+        "markscheme": "- Start from the Pythagorean identity \\(\\sin^2\\theta + \\cos^2\\theta = 1\\). <marks>M1</marks>\n\n- Divide throughout by \\(\\cos^2\\theta\\) (assuming \\(\\cos\\theta \\neq 0\\)):\n  \\[\n    \\frac{\\sin^2\\theta}{\\cos^2\\theta}\n    + \\frac{\\cos^2\\theta}{\\cos^2\\theta}\n    = \\frac{1}{\\cos^2\\theta}\n    \\;\\Rightarrow\\;\n    \\tan^2\\theta + 1 = \\sec^2\\theta.\n  \\]\n  <marks>A1</marks>\n\n- Expand:\n  \\[\n    (\\sec\\theta - \\tan\\theta)(\\sec\\theta + \\tan\\theta)\n    = \\sec^2\\theta - \\tan^2\\theta.\n  \\]\n  <marks>M1</marks>\n\n- Using \\(1 + \\tan^2\\theta = \\sec^2\\theta\\), we get\n  \\[\n    \\sec^2\\theta - \\tan^2\\theta = 1.\n  \\]\n  Hence the required result. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062580,
+        "content": "Solve, for \\(0\\le x<2\\pi\\), the equation \\(\\sec x+\\tan x=1.7\\).  \n(You may use \\(\\displaystyle \\sec x+\\tan x=\\frac{1+\\sin x}{\\cos x}=\\tan\\!\\bigl(\\tfrac{\\pi}{4}+\\tfrac{x}{2}\\bigr)\\).)  \nGive your answer to 3 significant figures.",
+        "markscheme": "- Use the given identity:\n  \\[\n    \\sec x + \\tan x = \\tan\\!\\Bigl(\\frac{\\pi}{4} + \\frac{x}{2}\\Bigr).\n  \\]\n  <marks>M1</marks>\n\n- Solve:\n  \\[\n    \\tan\\!\\Bigl(\\tfrac{\\pi}{4} + \\tfrac{x}{2}\\Bigr)\n      = 1.7\n      \\;\\Rightarrow\\;\n      \\tfrac{\\pi}{4} + \\tfrac{x}{2}\n      = \\arctan(1.7) + k\\pi,\\quad k \\in \\mathbb{Z}.\n  \\]\n  <marks>M1</marks>\n\n- Hence:\n  \\[\n    x = 2\\Bigl(\\arctan(1.7) - \\tfrac{\\pi}{4}\\Bigr) + 2k\\pi.\n  \\]\n\n  For \\(0 \\le x < 2\\pi\\), only \\(k = 0\\) gives a valid solution:\n  \\[\n    x \\approx 0.507\\ \\text{rad} \\quad (3\\ \\text{s.f.}).\n  \\]\n  <marks>A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062581,
+        "content": "Let \\(\\phi=\\arccos(0.45)\\). Find exact decimal values of \\(\\sin\\phi\\) and \\(\\sin(2\\phi)\\).  \nState the quadrant of \\(\\phi\\) and verify that \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\).",
+        "markscheme": "- Since \\(\\phi = \\arccos(0.45)\\) with \\(0 \\le \\phi \\le \\pi\\) and \\(\\cos\\phi > 0\\), we have \\(\\phi\\) in quadrant I. <marks>A1</marks>\n\n- Compute:\n  \\[\n    \\sin\\phi\n      = \\sqrt{1 - \\cos^2\\phi}\n      = \\sqrt{1 - 0.45^2}\n      = \\sqrt{1 - 0.2025}\n      = \\sqrt{0.7975}\n      \\approx 0.893.\n  \\]\n  <marks>M1</marks>\n\n- Then:\n  \\[\n    \\sin(2\\phi)\n      = 2\\sin\\phi\\cos\\phi\n      \\approx 2(0.893)(0.45)\n      \\approx 0.804.\n  \\]\n  <marks>A1</marks>\n\n- Using the identity \\(\\cos(\\pi - \\phi) = -\\cos\\phi\\), we have\n  \\[\n    \\cos(\\pi - \\phi) = -0.45,\n  \\]\n  which matches the expected symmetry of the cosine function. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062582,
+        "content": "A line through the origin has equation \\(y=mx\\) and makes an angle \\(\\alpha\\) with the positive \\(x\\)-axis, so that \\(m=\\tan\\alpha\\).  \nFind all \\(\\alpha\\in[0,\\pi)\\) such that \\(\\sec(2\\alpha)=1.5\\), and the corresponding slopes \\(m\\) (to 3 significant figures).",
+        "markscheme": "- \\(\\sec(2\\alpha) = 1.5 \\Rightarrow \\cos(2\\alpha) = \\frac{1}{1.5} = \\frac{2}{3}.\\) <marks>M1</marks>\n\n- For \\(0 \\le 2\\alpha < 2\\pi\\), the solutions are\n  \\[\n    2\\alpha = \\arccos\\!\\Bigl(\\tfrac{2}{3}\\Bigr)\n    \\quad\\text{or}\\quad\n    2\\alpha = 2\\pi - \\arccos\\!\\Bigl(\\tfrac{2}{3}\\Bigr).\n  \\]\n  Hence\n  \\[\n    \\alpha_1 = \\tfrac12 \\arccos\\!\\Bigl(\\tfrac{2}{3}\\Bigr) \\approx 0.421\\ \\text{rad},\\qquad\n    \\alpha_2 = \\pi - \\tfrac12 \\arccos\\!\\Bigl(\\tfrac{2}{3}\\Bigr) \\approx 2.72\\ \\text{rad}.\n  \\]\n  <marks>M1</marks>\n\n- Slopes:\n  \\[\n    m_1 = \\tan\\alpha_1 \\approx 0.447,\\qquad\n    m_2 = \\tan\\alpha_2 \\approx -0.447\n    \\quad (3\\ \\text{s.f.\\ each}).\n  \\]\n  <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454727,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "1f8d3c5b-2bbb-49db-9469-1b952425c46c",
+    "specification": "1. Show that",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1048611,
+        "content": "$$\\tan x+\\cot x=2 \\csc 2 x$$",
+        "markscheme": "$$\\tan x+\\cot x=\\frac{\\sin x}{\\cos x}+\\frac{\\cos x}{\\sin x}$\n<marks>A1</marks>\n\n$\\frac{\\sin ^{2} x+\\cos ^{2} x}{\\sin x \\cos x}$\n\n$\\frac{1}{\\frac{1}{2} \\sin 2 x}$\n<marks>A1</marks>\n\n$2 \\csc 2 x$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048612,
+        "content": "Find the coordinates of the local maximum and local minimum points on the graph of $y=\\tan 2 x+\\cot 2 x$, for $0 \\leq x \\leq \\frac{\\pi}{2}$",
+        "markscheme": "As $\\tan x+\\cot x=2 \\csc 2 x$, then $\\tan 2 x+\\cot 2 x=2 \\csc 4 x$ \n\nGraphing $y=2 \\csc 4 x$\n<marks>M1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-28.jpg?height=1449&width=1435&top_left_y=245&top_left_x=242)\n\nMax point is $\\left(\\frac{3 \\pi}{8},-2\\right)$ and Min point is $\\left(\\frac{\\pi}{8}, 2\\right)$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048613,
+        "content": "Find the solution of the equation $\\csc 2 x=1.5 \\tan x-0.5$, for $0 \\leq x \\leq \\frac{\\pi}{2}$",
+        "markscheme": "As equation is $\\csc 2 x=1.5 \\tan x-0.5$\n\n$\\frac{1}{2} \\tan x+\\frac{1}{2} \\cot x=\\frac{3}{2} \\tan x-\\frac{1}{2}$\n<marks>A1</marks>\n\n$\\tan x+\\cot x=3 \\tan x-1$\n\n$2 \\tan x-\\frac{1}{\\tan x}-1=0$\n\n$2 \\tan ^{2} x-\\tan x-1=0$\n<marks>A1</marks>\n\n$\\tan x=\\frac{-1}{2}$ or 1\n<marks>A1</marks>\n\nThat is $x=\\frac{\\pi}{4}$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1430967,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "2d487855-42ea-4be8-85da-50c21ad757ee",
+    "specification": "Prove that \\(1+\\cot^2\\theta=\\csc^2\\theta\\) and hence show that\n\\[\n(\\csc\\theta+\\cot\\theta)(\\csc\\theta-\\cot\\theta)=1.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062587,
+        "content": "Prove that \\(1+\\cot^2\\theta=\\csc^2\\theta\\) and hence show that\n\\[\n(\\csc\\theta+\\cot\\theta)(\\csc\\theta-\\cot\\theta)=1.\n\\]",
+        "markscheme": "- Start from \\(\\sin^2\\theta+\\cos^2\\theta=1\\). <marks>M1</marks>  \n- Divide throughout by \\(\\sin^2\\theta\\) (assuming \\(\\sin\\theta\\neq0\\)):\n  \\[\n  \\frac{\\sin^2\\theta}{\\sin^2\\theta}+\\frac{\\cos^2\\theta}{\\sin^2\\theta}\n  =\\frac{1}{\\sin^2\\theta}\n  \\Rightarrow 1+\\cot^2\\theta=\\csc^2\\theta.\n  \\] <marks>A1</marks>  \n- Expand\n  \\[\n  (\\csc\\theta+\\cot\\theta)(\\csc\\theta-\\cot\\theta)\n  =\\csc^2\\theta-\\cot^2\\theta.\n  \\] <marks>M1</marks>  \n- Using \\(1+\\cot^2\\theta=\\csc^2\\theta\\), we get\n  \\(\\csc^2\\theta-\\cot^2\\theta=1\\). Hence the required result. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062588,
+        "content": "Solve, for \\(0<x<2\\pi\\), the equation \\(\\csc x+\\cot x=2.3\\).  \n(You may use \\(\\displaystyle \\csc x+\\cot x=\\frac{1+\\cos x}{\\sin x}=\\cot\\!\\bigl(\\tfrac{x}{2}\\bigr)\\).)  \nGive your answer to 3 significant figures.",
+        "markscheme": "- Use the given identity:\n  \\[\n    \\csc x + \\cot x = \\cot\\!\\Bigl(\\tfrac{x}{2}\\Bigr).\n  \\]\n  <marks>M1</marks>\n\n- Solve:\n  \\[\n    \\cot\\!\\Bigl(\\tfrac{x}{2}\\Bigr) = 2.3\n    \\;\\Rightarrow\\;\n    \\tfrac{x}{2} = \\text{arccot}(2.3) + k\\pi.\n  \\]\n  Using \\(\\text{arccot}(2.3) = \\arctan\\!\\bigl(\\tfrac{1}{2.3}\\bigr)\\), we get\n  \\[\n    \\tfrac{x}{2} = \\arctan\\!\\Bigl(\\tfrac{1}{2.3}\\Bigr) + k\\pi.\n  \\]\n  <marks>M1</marks>\n\n- Hence:\n  \\[\n    x = 2\\,\\arctan\\!\\Bigl(\\tfrac{1}{2.3}\\Bigr) + 2k\\pi.\n  \\]\n\n  For \\(0 < x < 2\\pi\\), only \\(k = 0\\) is valid:\n  \\[\n    x \\approx 0.820\\ \\text{rad} \\quad (3\\ \\text{s.f.}).\n  \\]\n  <marks>A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062589,
+        "content": "Let \\(\\phi=\\arccos(0.40)\\). Find exact decimal values of \\(\\sin\\phi\\) and \\(\\sin(2\\phi)\\).  \nState the quadrant of \\(\\phi\\) and verify that \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\).",
+        "markscheme": "- \\(\\phi=\\arccos(0.40)\\) lies in \\([0,\\pi]\\) with \\(\\cos\\phi>0\\), so \\(\\phi\\) is in quadrant I. <marks>A1</marks>  \n- Compute\n  \\[\n  \\sin\\phi=\\sqrt{1-0.40^2}\n  =\\sqrt{1-0.16}\n  =\\sqrt{0.84}\\approx0.917.\n  \\] <marks>M1</marks>  \n- Then\n  \\[\n  \\sin(2\\phi)=2\\sin\\phi\\cos\\phi\n  \\approx2(0.917)(0.40)\\approx0.734.\n  \\] <marks>A1</marks>  \n- Using \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\), we obtain \\(\\cos(\\pi-\\phi)=-0.40\\), which matches the expected symmetry of cosine about \\(\\tfrac{\\pi}{2}\\). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062590,
+        "content": "A line through the origin has equation \\(y=mx\\) and makes an angle \\(\\alpha\\) with the positive \\(x\\)-axis, so that \\(m=\\tan\\alpha\\).  \nFind all \\(\\alpha\\in[0,\\pi)\\) such that \\(\\csc(2\\alpha)=1.8\\), and the corresponding slopes \\(m\\) (to 3 significant figures).",
+        "markscheme": "- \\(\\csc(2\\alpha)=1.8\\Rightarrow\\sin(2\\alpha)=\\dfrac{1}{1.8}\\approx0.556.\\) <marks>M1</marks>  \n- For \\(0\\le2\\alpha<2\\pi\\), the solutions of \\(\\sin(2\\alpha)=0.556\\) are\n  \\[\n  2\\alpha=\\arcsin(0.556)\n  \\quad\\text{or}\\quad\n  2\\alpha=\\pi-\\arcsin(0.556).\n  \\]\n  Hence\n  \\[\n  \\alpha_1=\\tfrac12\\arcsin(0.556)\\approx0.295\\ \\text{rad},\\quad\n  \\alpha_2=\\tfrac12\\bigl(\\pi-\\arcsin(0.556)\\bigr)\\approx1.28\\ \\text{rad}.\n  \\] <marks>M1</marks>  \n- Slopes:\n  \\[\n  m_1=\\tan\\alpha_1\\approx0.303,\\quad\n  m_2=\\tan\\alpha_2\\approx3.30\n  \\quad(\\text{3 s.f. each}).\n  \\] <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454729,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "312bc31a-a185-433e-babb-940cdcbc18b1",
+    "specification": "It is given that $\\sin \\theta=x$ where $0^{\\circ}<x<90^{\\circ}$. Use the following triangle,",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040972,
+        "content": "Find $\\cos \\theta, \\tan \\theta, \\csc \\theta, \\sec \\theta, \\cot \\theta$.",
+        "markscheme": "Finding third side as $\\sqrt{1-x^{2}}$\n<marks>M1</marks>\n\nFigure is :\n\n$$\n\\begin{array}{lc}\n\\cos \\theta=\\sqrt{1-x^{2}} & {} \\\\\n\\tan \\theta=\\frac{x}{\\sqrt{1-x^{2}}} & {} \\\\\n\\csc \\theta=\\frac{1}{x} & {} \\\\\n\\sec \\theta=\\frac{1}{\\sqrt{1-x^{2}}} & {} \\\\\n\\cot \\theta=\\frac{\\sqrt{1-x^{2}}}{x} & {}\n\\end{array}\n$$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423548,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "32967838-909f-4bf6-8ccd-b3a53801d368",
+    "specification": "Consider the function $f(x)=\\csc x+\\tan (2 x)$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1048608,
+        "content": "Sketch the graph of $y=f(x)$, in the interval $\\frac{-\\pi}{2} \\leq x \\leq \\frac{\\pi}{2}$ and state $x$ -intercepts, the equations of the asymptotes and the coordinates of the maximum and minimum points.",
+        "markscheme": "Graph is:\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-25.jpg?height=1075&width=1180&top_left_y=1570&top_left_x=245)\n$x$-intercept is $-1.16,1.16$\n<marks>A1</marks>\n\n\nAsymptote is $x=\\frac{-\\pi}{4}, x=0, x=\\frac{\\pi}{4}$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n\nMax point is $(-0.441,-3.56)$ \n<marks>A1</marks>\n\nand Min point is $(0.441,3.56)$ \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048609,
+        "content": "Show that roots of the equation $f(x)=0$ satisfy the equation $2 \\cos ^{3} x-2 \\cos ^{2} x-2 \\cos x+1=0$",
+        "markscheme": "As $f(x)=\\csc x+\\tan (2 x)=0$ \n\nThen $\\frac{1}{\\sin x}+\\frac{\\sin 2 x}{\\cos 2 x}=0$ \n<marks>M1</marks>\n\n$\\frac{1}{\\sin x}+\\frac{2 \\sin x \\cos x}{2 \\cos ^{2} x-1}=0$ \n<marks>A1</marks>\n\n$2 \\cos ^{2} x-1+2 \\sin ^{2} x \\cos x=0$ \n\n$2 \\cos ^{2} x-1+2 \\cos x-2 \\cos ^{3} x=0$ \n<marks>A1</marks>\n\n$2 \\cos ^{3} x-2 \\cos ^{2} x-2 \\cos x+1=0$ \n<marks>A1</marks>\n\nHence shown.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048610,
+        "content": "Show that $f(\\pi-x)+f(\\pi+x)=0$",
+        "markscheme": "Now $f(x-\\pi)=\\frac{1}{\\sin (x-\\pi)}+\\tan (2 \\pi-2 x) \\quad$ \n\n$\\frac{1}{\\sin x}-\\tan (2 x)$ \n<marks>A1</marks>\n\nf(x+\\pi)=\\frac{1}{\\sin (x+\\pi)}+\\tan (2 \\pi+2 x) \\quad$\n\n$-\\frac{1}{\\sin x}+\\tan (2 x)$ \n<marks>A1</marks>\n\nThat is $f(x-\\pi)+f(x+\\pi)=\\frac{1}{\\sin x}-\\tan (2 x)-\\frac{1}{\\sin x}+\\tan (2 x)=0$ \n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1430966,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1614b09d-6926-4310-9fa2-a70e239535ac",
+    "specification": "Prove that $1+\\tan^2\\theta=\\sec^2\\theta$ and hence show that\n$$\n\\frac{\\sec\\theta+\\tan\\theta}{\\sec\\theta-\\tan\\theta}=\\frac{1+\\sin\\theta}{1-\\sin\\theta}.\n$$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079549,
+        "content": "Prove $1+\\tan^2\\theta=\\sec^2\\theta$ and hence show that\n$$\n\\frac{\\sec\\theta+\\tan\\theta}{\\sec\\theta-\\tan\\theta}=\\frac{1+\\sin\\theta}{1-\\sin\\theta}.\n$$",
+        "markscheme": "- Start from $\\sin^2\\theta+\\cos^2\\theta=1$, divide by $\\cos^2\\theta$ to obtain $1+\\tan^2\\theta=\\sec^2\\theta$. <marks>M1A1</marks>\n- **METHOD 1** (Using identity)\n- Multiply LHS by $\\frac{\\sec\\theta+\\tan\\theta}{\\sec\\theta+\\tan\\theta}$:\n  $$ \\frac{(\\sec\\theta+\\tan\\theta)^2}{\\sec^2\\theta-\\tan^2\\theta} $$ <marks>M1</marks>\n- Since $\\sec^2\\theta-\\tan^2\\theta=1$:\n  $$ = (\\sec\\theta+\\tan\\theta)^2 = \\left(\\frac{1+\\sin\\theta}{\\cos\\theta}\\right)^2 = \\frac{(1+\\sin\\theta)^2}{1-\\sin^2\\theta} = \\frac{1+\\sin\\theta}{1-\\sin\\theta} $$ <marks>A1</marks>\n- **METHOD 2** (Direct substitution)\n- Substitute $\\sec\\theta = \\frac{1}{\\cos\\theta}$ and $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$:\n  $$ \\frac{\\frac{1+\\sin\\theta}{\\cos\\theta}}{\\frac{1-\\sin\\theta}{\\cos\\theta}} $$ <marks>M1</marks>\n- Simplify to obtain $\\frac{1+\\sin\\theta}{1-\\sin\\theta}$. <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079550,
+        "content": "Solve, for $0\\le x<2\\pi$, the equation $\\sec x+\\tan x=2.0$.\n\nGive your answer to 3 significant figures.",
+        "markscheme": "- Use $\\sec x+\\tan x=\\tan\\!\\bigl(\\tfrac{\\pi}{4}+\\tfrac{x}{2}\\bigr)$. <marks>M1</marks>\n- Solve\n  $$ \\tan\\!\\Bigl(\\frac{\\pi}{4}+\\frac{x}{2}\\Bigr)=2.0 \\Rightarrow \\frac{\\pi}{4}+\\frac{x}{2}=\\arctan(2.0)+k\\pi $$ <marks>M1</marks>\n- Thus\n  $$ x=2\\bigl(\\arctan(2.0)-\\tfrac{\\pi}{4}\\bigr)+2k\\pi $$\n  For $0\\le x<2\\pi$, only $k=0$ gives a solution:\n  $x\\approx0.644\\ \\text{rad}$ (3 s.f.). <marks>A1A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079551,
+        "content": "Let $\\phi=\\arccos(-0.28)$. Find exact decimal values of $\\sin\\phi$ and $\\sin(2\\phi)$.\n\nState the quadrant of $\\phi$ and verify that $\\cos(\\pi-\\phi)=-\\cos\\phi$.",
+        "markscheme": "- State that $\\cos\\phi=-0.28<0$ with $0\\le\\phi\\le\\pi$, so $\\phi$ lies in quadrant II. <marks>A1</marks>\n- Calculate $\\sin\\phi=\\sqrt{1-(-0.28)^2} =\\sqrt{1-0.0784} =\\sqrt{0.9216}=0.96$. <marks>M1</marks>\n- Calculate $\\sin(2\\phi)=2\\sin\\phi\\cos\\phi =2(0.96)(-0.28)=-0.5376$. <marks>A1</marks>\n- Verify $\\cos(\\pi-\\phi)=-\\cos\\phi=0.28$, consistent with the identity. <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079552,
+        "content": "A line through the origin has slope $m=\\tan\\alpha$.\n\nFind all $\\alpha\\in[0,\\pi)$ such that $\\sec(2\\alpha)=1.6$, and the corresponding slopes $m$ (3 s.f.).",
+        "markscheme": "- Set $\\sec(2\\alpha)=1.6 \\Rightarrow \\cos(2\\alpha)=\\tfrac{1}{1.6}=0.625$. <marks>M1</marks>\n- Thus\n  $$ 2\\alpha=\\arccos(0.625)\\quad\\text{or}\\quad 2\\alpha=2\\pi-\\arccos(0.625) $$\n  so $\\alpha\\approx0.448$ rad or $\\alpha\\approx2.69$ rad. <marks>M1</marks>\n- Calculate slopes $m=\\tan\\alpha$:\n  $$ m\\approx\\tan(0.4478\\dots)\\approx0.480 $$\n  $$ m\\approx\\tan(2.693\\dots)\\approx-0.480 $$ <marks>A1A1</marks>\n\n4 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463570,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "1a6a6735-be81-4ba1-9b83-5685bd84ad95",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079163,
+        "content": "Prove that $\\frac{\\tan^2(\\theta)}{\\sec^2(\\theta) - 1} = 1$",
+        "markscheme": "- Recognize the Pythagorean identity: $\\sec^2(\\theta) - 1 = \\tan^2(\\theta)$ <marks>M1</marks>\n- Substitute into the expression: $\\frac{\\tan^2(\\theta)}{\\tan^2(\\theta)}$ <marks>A1</marks>\n- Simplify to obtain the final answer: $1$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463288,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4e97f69b-3b5d-4f64-9fe8-af00e2d46fe9",
+    "specification": "Sketch the graph of $y=\\cos(4x)$, in the interval $0 \\leq x \\leq \\pi$ [4]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079082,
+        "content": "Sketch the graph of $y=\\cos(4x)$, in the interval $0 \\leq x \\leq \\pi$",
+        "markscheme": "Graph is\n<marks>A1</marks>\n<marks>A1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-21.jpg?height=935&width=1092&top_left_y=1727&top_left_x=242)\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079083,
+        "content": "On the same diagram sketch the graph of $y=\\sec(4x)$, in the interval $0 \\leq x \\leq \\pi$, indicating clearly the equations of any asymptotes.",
+        "markscheme": "Graph including all the asymptotes:\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-22.jpg?height=1345&width=1112&top_left_y=374&top_left_x=245)\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079084,
+        "content": "Use your sketch to solve:\n\n(i) the equation $\\sec(4x)=-1$ in the interval $0 \\leq x \\leq \\pi$\n\n(ii) the inequality $\\sec(4x)<0$ in the interval $0 \\leq x \\leq \\pi$",
+        "markscheme": "(i) Solution of the equation is $x=\\frac{\\pi}{4}, x=\\frac{3 \\pi}{4}$\n<marks>A1</marks>\n<marks>A1</marks>\n\n(ii) Solution of the inequality is $\\frac{\\pi}{8} < x < \\frac{3 \\pi}{8}$ or $\\frac{5 \\pi}{8} < x < \\frac{7 \\pi}{8}$\n<marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463221,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "67d7eb4d-fb89-42fc-81af-7f404908601f",
+    "specification": "Prove that \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show that\n\\[\n\\frac{\\sec\\theta-1}{\\tan\\theta}=\\tan\\frac{\\theta}{2}.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062559,
+        "content": "Prove \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show that\n\\[\n\\frac{\\sec\\theta-1}{\\tan\\theta}=\\tan\\frac{\\theta}{2},\n\\quad (0<\\theta<\\pi).\n\\]",
+        "markscheme": "- As before, divide \\(\\sin^2\\theta+\\cos^2\\theta=1\\) by \\(\\cos^2\\theta\\) to obtain  \n  \\(1+\\tan^2\\theta=\\sec^2\\theta.\\) <marks>M1A1</marks>  \n- Use half-angle formulas or the identity\n  \\[\n  \\tan\\frac{\\theta}{2}=\\frac{\\sin\\theta}{1+\\cos\\theta}.\n  \\]\n  Note that\n  \\[\n  \\frac{\\sec\\theta-1}{\\tan\\theta}\n  =\\frac{\\frac{1}{\\cos\\theta}-1}{\\frac{\\sin\\theta}{\\cos\\theta}}\n  =\\frac{1-\\cos\\theta}{\\sin\\theta}\n  =\\frac{\\sin\\theta}{1+\\cos\\theta}=\\tan\\frac{\\theta}{2}.\n  \\] <marks>M1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062560,
+        "content": "Solve, for \\(0\\le x<2\\pi\\), the equation \\(\\sec x+\\tan x=1.2\\).  \nGive your answers to 3 significant figures.",
+        "markscheme": "- Use \\(\\sec x+\\tan x=\\tan\\!\\bigl(\\tfrac{\\pi}{4}+\\tfrac{x}{2}\\bigr)\\). <marks>M1</marks>  \n- Solve\n  \\[\n  \\tan\\!\\Bigl(\\frac{\\pi}{4}+\\frac{x}{2}\\Bigr)=1.2\n  \\Rightarrow\\frac{\\pi}{4}+\\frac{x}{2}=\\arctan(1.2)+k\\pi.\n  \\] <marks>M1</marks>  \n- Hence\n  \\[\n  x=2\\bigl(\\arctan(1.2)-\\tfrac{\\pi}{4}\\bigr)+2k\\pi.\n  \\]\n  For \\(0\\le x<2\\pi\\), only \\(k=0\\) is valid:\n  \\[\n  x\\approx0.181\\ \\text{rad}\\quad(\\text{3 s.f.}).\n  \\] <marks>A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062561,
+        "content": "Let \\(\\phi=\\arccos(0.60)\\). Find exact values of \\(\\sin\\phi\\) and \\(\\sin(2\\phi)\\).  \nState the quadrant of \\(\\phi\\) and verify that \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\).",
+        "markscheme": "- \\(\\phi=\\arccos(0.6)\\) lies in quadrant I. <marks>A1</marks>  \n- \\(\\sin\\phi=\\sqrt{1-0.6^2}=\\sqrt{1-0.36}=\\sqrt{0.64}=0.8.\\) <marks>M1</marks>  \n- \\(\\sin(2\\phi)=2\\sin\\phi\\cos\\phi=2(0.8)(0.6)=0.96.\\) <marks>A1</marks>  \n- Using the identity \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\), we have \\(\\cos(\\pi-\\phi)=-0.6\\), consistent with the graph of cosine. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062562,
+        "content": "A line through the origin, \\(y=mx\\), has slope \\(m=\\tan\\alpha\\).  \nFind all \\(\\alpha\\in[0,\\pi)\\) such that \\(\\sec(2\\alpha)=1.25\\), and the corresponding slopes \\(m\\) (to 3 s.f.).",
+        "markscheme": "- \\(\\sec(2\\alpha)=1.25\\Rightarrow\\cos(2\\alpha)=0.8.\\) <marks>M1</marks>  \n- So\n  \\[\n  2\\alpha=\\arccos(0.8)\\quad\\text{or}\\quad\n  2\\alpha=2\\pi-\\arccos(0.8).\n  \\]\n  Hence\n  \\(\\alpha\\approx0.322\\) rad or \\(\\alpha\\approx2.82\\) rad. <marks>M1</marks>  \n- Slopes: \\(m=\\tan\\alpha\\approx0.333\\) or \\(m\\approx-0.333\\). <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454722,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "722ee04c-4871-4ad5-82f3-fd1ab3fabb08",
+    "specification": "Prove that \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show that\n\\[\n\\sec^2\\theta-\\tan^2\\theta=1.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062563,
+        "content": "Prove \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show that\n\\[\n\\sec^2\\theta-\\tan^2\\theta=1.\n\\]",
+        "markscheme": "- From \\(\\sin^2\\theta+\\cos^2\\theta=1\\), divide by \\(\\cos^2\\theta\\) to obtain  \n  \\(1+\\tan^2\\theta=\\sec^2\\theta.\\) <marks>M1A1</marks>  \n- Rearranging gives \\(\\sec^2\\theta-\\tan^2\\theta=1.\\) <marks>M1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062564,
+        "content": "Solve, for \\(0\\le x<2\\pi\\), the equation \\(\\sec x+\\tan x=2.2\\).  \nGive your answer to 3 significant figures.",
+        "markscheme": "- Use \\(\\sec x+\\tan x=\\tan\\!\\bigl(\\tfrac{\\pi}{4}+\\tfrac{x}{2}\\bigr)\\). <marks>M1</marks>  \n- Solve\n  \\[\n  \\tan\\!\\Bigl(\\frac{\\pi}{4}+\\frac{x}{2}\\Bigr)=2.2\n  \\Rightarrow\\frac{\\pi}{4}+\\frac{x}{2}=\\arctan(2.2)+k\\pi.\n  \\] <marks>M1</marks>  \n- Hence\n  \\[\n  x=2\\bigl(\\arctan(2.2)-\\tfrac{\\pi}{4}\\bigr)+2k\\pi.\n  \\]\n  In \\(0\\le x<2\\pi\\), only \\(k=0\\) gives a solution:\n  numerically \\(x\\approx0.739\\ \\text{rad}\\) (3 s.f.). <marks>A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062565,
+        "content": "Let \\(\\phi=\\arccos(-0.40)\\). Find exact decimal values of \\(\\sin\\phi\\) and \\(\\sin(2\\phi)\\).  \nState the quadrant of \\(\\phi\\) and verify that \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\).",
+        "markscheme": "- \\(\\phi\\in[0,\\pi]\\) with \\(\\cos\\phi=-0.40<0\\), so \\(\\phi\\) is in quadrant II. <marks>A1</marks>  \n- \\(\\sin\\phi=\\sqrt{1-(-0.40)^2}\n  =\\sqrt{1-0.16}\n  =\\sqrt{0.84}\\approx0.917.\\) <marks>M1</marks>  \n- \\(\\sin(2\\phi)=2\\sin\\phi\\cos\\phi\n  \\approx2(0.917)(-0.40)\\approx-0.734.\\) <marks>A1</marks>  \n- Using \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\), we get \\(\\cos(\\pi-\\phi)=0.40\\), as expected. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062566,
+        "content": "A line through the origin has equation \\(y=mx\\) with \\(m=\\tan\\alpha\\).  \nFind all \\(\\alpha\\in[0,\\pi)\\) such that \\(\\sec(2\\alpha)=1.8\\), and the corresponding slopes \\(m\\) (3 s.f.).",
+        "markscheme": "- \\(\\sec(2\\alpha)=1.8\\Rightarrow\\cos(2\\alpha)=\\dfrac{1}{1.8}\\approx0.556.\\) <marks>M1</marks>  \n- So\n  \\[\n  2\\alpha=\\arccos(0.556)\\quad\\text{or}\\quad\n  2\\alpha=2\\pi-\\arccos(0.556).\n  \\]\n  Then\n  \\(\\alpha\\approx0.488\\) rad or \\(\\alpha\\approx2.65\\) rad. <marks>M1</marks>  \n- Corresponding slopes: \\(m\\approx\\tan(0.488)\\approx0.532,\\; m\\approx-0.532.\\) <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454723,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "811b6cd0-0af8-4ee2-b246-528225118ae2",
+    "specification": "1. Find the value of",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1048614,
+        "content": "$$\\tan (\\arccos (0.1))$$",
+        "markscheme": "By using the triangle method, let $\\theta=\\arccos (0.1)$\n\n\nThen $\\cos \\theta=0.1$\n<marks>M1</marks>\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-30.jpg?height=758&width=921&top_left_y=1393&top_left_x=379)\n1\n\n$\\tan (\\arccos (0.1))=\\tan \\theta=\\sqrt{99}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048615,
+        "content": "Find the value of $\\sin (2 \\arctan (5))$",
+        "markscheme": "By using the triangle method, let $\\theta=\\arctan (5)$\n<marks>M1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-31.jpg?height=735&width=826&top_left_y=371&top_left_x=365)\n1\n\n$\\sin (2 \\arctan (5))=\\sin 2 \\theta$ \n<marks>A1</marks>\n\n$\\sin 2 \\theta=2 \\sin \\theta \\cos \\theta$ \n\n$2 \\frac{1}{\\sqrt{26}} \\frac{5}{\\sqrt{26}}=\\frac{5}{13}$ \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048616,
+        "content": "Solve for $x$ in $16 \\sec \\left(\\frac{\\pi x}{36}\\right)-32=-6$",
+        "markscheme": "$$16 \\sec \\left(\\frac{\\pi x}{36}\\right)-32=-6$ \n \n$\\cos \\left(\\frac{\\pi x}{36}\\right)=\\frac{8}{13}$ \n<marks>A1</marks>\n\n$\\left(\\frac{\\pi x}{36}\\right)= \\pm \\arccos \\left(\\frac{8}{13}\\right)$ \n\n$x= \\pm \\frac{36}{\\pi} \\arccos \\left(\\frac{8}{13}\\right)$ \n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1430968,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "8b806570-9074-4f9a-baee-a760264ad949",
+    "specification": "Consider the function $f(x)=|\\csc (\\pi x)|$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1048601,
+        "content": "Sketch the graph of $y=\\sin (\\pi x)$, in the interval $0 \\leq x \\leq 4$",
+        "markscheme": "Graph is :\n<marks>A1</marks>\n<marks>A1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-23.jpg?height=901&width=1315&top_left_y=1701&top_left_x=245)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048602,
+        "content": "On the same diagram sketch the graph of $y=f(x)$, in the interval $0 \\leq x \\leq 4$, indicating clearly the equations of any asymptotes.",
+        "markscheme": "Graph including all the asymptote:\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-24.jpg?height=1106&width=1089&top_left_y=371&top_left_x=242)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048603,
+        "content": "Solve the equation $f(x)=1$, for $0 \\leq x \\leq 4$",
+        "markscheme": "Solution is $x=\\frac{1}{2}, x=\\frac{3}{2}, x=\\frac{5}{2}, x=\\frac{7}{2}$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048604,
+        "content": "Write down the number of solutions of the equation $f(x)=2$, for $0 \\leq x \\leq 4$",
+        "markscheme": "Number of solutions are 8\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1430964,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a1f985e2-6048-4d19-a981-dfee9c0bc82c",
+    "specification": "Prove that \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show that\n\\[\n\\frac{1-\\sin\\theta}{1+\\sin\\theta}=(\\sec\\theta-\\tan\\theta)^2.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062555,
+        "content": "Prove \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show that\n\\[\n\\frac{1-\\sin\\theta}{1+\\sin\\theta}=(\\sec\\theta-\\tan\\theta)^2.\n\\]",
+        "markscheme": "- From \\(\\sin^2\\theta+\\cos^2\\theta=1\\), divide by \\(\\cos^2\\theta\\) to obtain  \n  \\(1+\\tan^2\\theta=\\sec^2\\theta.\\) <marks>M1A1</marks>  \n- Using the result from part 1 that \\((\\sec\\theta-\\tan\\theta)(\\sec\\theta+\\tan\\theta)=1\\), we have  \n  \\[\n  \\sec\\theta-\\tan\\theta=\\frac{1}{\\sec\\theta+\\tan\\theta}\n  =\\frac{\\cos\\theta}{1+\\sin\\theta}.\n  \\] <marks>M1</marks>  \n- Therefore\n  \\[\n  (\\sec\\theta-\\tan\\theta)^2=\\frac{\\cos^2\\theta}{(1+\\sin\\theta)^2}\n  =\\frac{1-\\sin^2\\theta}{(1+\\sin\\theta)^2}\n  =\\frac{(1-\\sin\\theta)(1+\\sin\\theta)}{(1+\\sin\\theta)^2}\n  =\\frac{1-\\sin\\theta}{1+\\sin\\theta}.\n  \\] <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062556,
+        "content": "Solve, for \\(0\\le x<2\\pi\\), the equation \\(\\sec x+\\tan x=2.1\\).  \n(You may use \\(\\displaystyle \\sec x+\\tan x=\\tan\\!\\bigl(\\tfrac{\\pi}{4}+\\tfrac{x}{2}\\bigr)\\).)  \nGive your answers to 3 significant figures.",
+        "markscheme": "- Use \\(\\sec x+\\tan x=\\tan\\!\\bigl(\\tfrac{\\pi}{4}+\\tfrac{x}{2}\\bigr)\\). <marks>M1</marks>  \n- Solve\n  \\[\n  \\tan\\!\\Bigl(\\frac{\\pi}{4}+\\frac{x}{2}\\Bigr)=2.1\n  \\Rightarrow \\frac{\\pi}{4}+\\frac{x}{2}=\\arctan(2.1)+k\\pi.\n  \\] <marks>M1</marks>  \n- Thus\n  \\[\n  x=2\\bigl(\\arctan(2.1)-\\tfrac{\\pi}{4}\\bigr)+2k\\pi.\n  \\]\n  In \\(0\\le x<2\\pi\\), only \\(k=0\\) gives a solution:\n  \\[\n  x\\approx0.682\\ \\text{rad}\\quad(\\text{3 s.f.}).\n  \\] <marks>A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062557,
+        "content": "Let \\(\\phi=\\arccos(0.30)\\). Find exact decimal values of \\(\\sin\\phi\\) and \\(\\sin(2\\phi)\\).  \nState the quadrant of \\(\\phi\\) and verify that \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\).",
+        "markscheme": "- \\(\\phi=\\arccos(0.30)\\) has \\(0\\le\\phi\\le\\pi\\) and \\(\\cos\\phi>0\\), so \\(\\phi\\) lies in quadrant I. <marks>A1</marks>  \n- Compute\n  \\[\n  \\sin\\phi=\\sqrt{1-0.30^2}\n  =\\sqrt{1-0.09}\n  =\\sqrt{0.91}\\approx0.954.\n  \\] <marks>M1</marks>  \n- Then\n  \\[\n  \\sin(2\\phi)=2\\sin\\phi\\cos\\phi\n  \\approx2(0.954)(0.30)\\approx0.572.\n  \\] <marks>A1</marks>  \n- The identity \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\) gives\n  \\(\\cos(\\pi-\\phi)=-0.30\\), which is correct since \\(\\pi-\\phi\\) is in quadrant II. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062558,
+        "content": "A line through the origin, \\(y=mx\\), makes an angle \\(\\alpha\\) with the positive \\(x\\)-axis, so \\(m=\\tan\\alpha\\).  \nFind all \\(\\alpha\\in[0,\\pi)\\) such that \\(\\sec(2\\alpha)=1.4\\), and the corresponding slopes \\(m\\) (to 3 s.f.).",
+        "markscheme": "- \\(\\sec(2\\alpha)=1.4\\Rightarrow\\cos(2\\alpha)=\\dfrac{1}{1.4}\\approx0.7142857.\\) <marks>M1</marks>  \n- Then\n  \\[\n  2\\alpha=\\arccos(0.7142857)\\quad\\text{or}\\quad\n  2\\alpha=2\\pi-\\arccos(0.7142857),\n  \\]\n  so\n  \\[\n  \\alpha\\approx0.388\\ \\text{rad},\\quad\n  \\alpha\\approx2.75\\ \\text{rad}.\n  \\] <marks>M1</marks>  \n- Slopes:\n  \\[\n  m=\\tan(0.388)\\approx0.408,\\qquad\n  m=\\tan(2.75)\\approx-0.408.\n  \\] <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454721,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "53a695cb-17fb-401d-9930-8b23dd25cc0e",
+    "specification": "A local artist is creating a mural that incorporates the shape of the arcsine function, $y = \\arcsin(x)$, to symbolize the journey of self-discovery. The artist decides to modify the original function to $y = \\arcsin(x - 1) + \\frac{\\pi}{6}$ to represent a shift in perspective.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079267,
+        "content": "Sketch the graph of $y = \\arcsin(x - 1) + \\frac{\\pi}{6}$. Label key points, domain, range and transformations applied to the original function.",
+        "markscheme": "- Identify the horizontal shift of $x \\to x - 1$ (shift right by 1) and vertical shift of $y \\to y + \\frac{\\pi}{6}$ (shift up by $\\frac{\\pi}{6}$) <marks>A1</marks>\n\n- State the domain: $0 \\leq x \\leq 2$ <marks>A1</marks>\n\n- State the range: $-\\frac{\\pi}{3} \\leq y \\leq \\frac{2\\pi}{3}$ <marks>A1</marks>\n\nOriginal key points of $y = \\arcsin(x)$:\n- $(-1, -\\frac{\\pi}{2})$, $(0, 0)$, $(1, \\frac{\\pi}{2})$\n\nTransformed key points:\n- $(0, -\\frac{\\pi}{3})$, $(1, \\frac{\\pi}{6})$, $(2, \\frac{2\\pi}{3})$\n\n- Sketch the graph showing the correct shape and domain <marks>A1</marks>\n\n- Label the key points $(0, -\\frac{\\pi}{3})$, $(1, \\frac{\\pi}{6})$ and $(2, \\frac{2\\pi}{3})$ <marks>A1</marks>\n\n![Graph of y = arcsin(x-1) + pi/6](https://pub-images.revisiondojo.com/plots/6a662026-979f-4e11-8105-b82d13ee9434.png)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463353,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "68047628-6cd8-4451-8770-ccebcfa6f766",
+    "specification": "Prove that $1+\\tan^2\\theta=\\sec^2\\theta$ and hence show that\n\\[\n\\frac{1}{\\sec\\theta-\\tan\\theta}=\\sec\\theta+\\tan\\theta.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079244,
+        "content": "Prove $1+\\tan^2\\theta=\\sec^2\\theta$ and hence show that\n\\[\n\\frac{1}{\\sec\\theta-\\tan\\theta}=\\sec\\theta+\\tan\\theta.\n\\]",
+        "markscheme": "From $\\sin^2\\theta+\\cos^2\\theta=1$, dividing by $\\cos^2\\theta$:\n\\[\n\\frac{\\sin^2\\theta}{\\cos^2\\theta} + \\frac{\\cos^2\\theta}{\\cos^2\\theta} = \\frac{1}{\\cos^2\\theta} \\Rightarrow \\tan^2\\theta + 1 = \\sec^2\\theta\n\\] <marks>M1A1</marks>\n\nUsing $\\sec^2\\theta-\\tan^2\\theta=1$, we have\n\\[\n(\\sec\\theta-\\tan\\theta)(\\sec\\theta+\\tan\\theta)=1\n\\]\n\\[\n\\Rightarrow \\frac{1}{\\sec\\theta-\\tan\\theta}=\\sec\\theta+\\tan\\theta\n\\] <marks>M1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079245,
+        "content": "Solve, for $0\\le x<2\\pi$, the equation $\\sec x-\\tan x=0.80$.\n(You may use $\\sec x-\\tan x=\\tan\\bigl(\\frac{\\pi}{4}-\\frac{x}{2}\\bigr)$.)\nGive your answer to 3 significant figures.",
+        "markscheme": "Using the given identity:\n\\[\n\\sec x-\\tan x=\\tan\\Bigl(\\frac{\\pi}{4}-\\frac{x}{2}\\Bigr)\n\\] <marks>M1</marks>\n\nSolve\n\\[\n\\tan\\Bigl(\\frac{\\pi}{4}-\\frac{x}{2}\\Bigr)=0.80\n\\Rightarrow\\frac{\\pi}{4}-\\frac{x}{2}=\\arctan(0.80)+k\\pi\n\\] <marks>M1</marks>\n\nHence\n\\[\nx=2\\Bigl(\\frac{\\pi}{4}-\\arctan(0.80)\\Bigr)+2k\\pi\n\\]\nFor $0\\le x<2\\pi$, only $k=0$ gives a solution in the range:\n$x\\approx0.221$ (3 s.f.) <marks>A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079246,
+        "content": "Let $\\phi=\\arccos(0.25)$. Find the values of $\\sin\\phi$ and $\\sin(2\\phi)$ correct to 3 significant figures.\nState the quadrant of $\\phi$ and verify that $\\cos(\\pi-\\phi)=-\\cos\\phi$.",
+        "markscheme": "$$\\phi=\\arccos(0.25)$ lies in quadrant I. <marks>A1</marks>\n\n$\\sin\\phi=\\sqrt{1-0.25^2}=\\sqrt{1-0.0625}=\\sqrt{0.9375}\\approx0.968$ <marks>M1</marks>\n\n$\\sin(2\\phi)=2\\sin\\phi\\cos\\phi\\approx2(0.968)(0.25)\\approx0.484$ <marks>A1</marks>\n\n$\\cos(\\pi-\\phi)=-\\cos\\phi=-0.25$, consistent with cosine symmetry. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079247,
+        "content": "A line through the origin has slope $m=\\tan\\alpha$.\nFind all $\\alpha\\in[0,\\pi)$ such that $\\sec(2\\alpha)=1.3$, and the corresponding slopes $m$ (to 3 s.f.).",
+        "markscheme": "$$\\sec(2\\alpha)=1.3\\Rightarrow\\cos(2\\alpha)=\\frac{1}{1.3}\\approx0.769$ <marks>M1</marks>\n\nSo\n\\[\n2\\alpha=\\arccos\\left(\\frac{1}{1.3}\\right)\\quad\\text{or}\\quad 2\\alpha=2\\pi-\\arccos\\left(\\frac{1}{1.3}\\right)\n\\]\ngiving $\\alpha\\approx0.347$ rad or $\\alpha\\approx2.80$ rad. <marks>M1</marks>\n\nThe slopes are:\n$m=\\tan(0.347)\\approx0.361,\\quad m=\\tan(2.80)\\approx-0.361$ <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463341,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7f188102-4927-4481-83d0-1bb89639f6a6",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068496,
+        "content": "Determine the relationship between the vectors $\\vec{w} = \\vec{i} + 4\\vec{j} - 2\\vec{k}$ and $\\vec{v} = -3\\vec{i} - 12\\vec{j} + 6\\vec{k}$.",
+        "markscheme": "- Identify that $\\vec{v} = -3\\vec{w}$ by comparing components:\n  $$\n  \\begin{aligned}\n  \\vec{w} &= \\vec{i} + 4\\vec{j} - 2\\vec{k} \\\\\n  \\vec{v} &= -3\\vec{i} - 12\\vec{j} + 6\\vec{k}\n  \\end{aligned}\n  $$\n\n- Since $\\vec{v}$ is a scalar multiple of $\\vec{w}$, the vectors are parallel <marks>A1</marks>\n\n1 mark total\n\n<note>Accept valid alternative explanations that show understanding of parallel vectors being scalar multiples of each other</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068497,
+        "content": "Find the angle between the vectors $\\vec{w}$ and $\\vec{v}$.",
+        "markscheme": "**Method 1**\n- Recognize from Part 1 that $\\vec{v} = -3\\vec{w}$ implies vectors are parallel and in opposite directions <marks>M1</marks>\n- Conclude that the angle is $180^\\circ$ (or $\\pi$ radians) <marks>A2</marks>\n\n**Method 2**\n- Calculate dot product and magnitudes: $\\vec{w} \\cdot \\vec{v} = -63$, $\\|\\vec{w}\\| = \\sqrt{21}$, $\\|\\vec{v}\\| = 3\\sqrt{21}$ <marks>M1</marks>\n- Substitute into formula: $\\cos \\theta = \\frac{-63}{(\\sqrt{21})(3\\sqrt{21})} = -1$ <marks>M1</marks>\n- $\\theta = 180^\\circ$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct answer in degrees or radians.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456936,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "91e2ed25-9480-40cb-b9ed-5cea8a5e5056",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079254,
+        "content": "Prove \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show that\n\\[\n(\\sec\\theta-\\tan\\theta)(\\sec\\theta+\\tan\\theta)=1.\n\\]",
+        "markscheme": "- From \\(\\sin^2\\theta+\\cos^2\\theta=1\\), divide by \\(\\cos^2\\theta\\) to obtain \\(1+\\tan^2\\theta=\\sec^2\\theta\\). <marks>M1</marks>\n- Expand \\((\\sec\\theta-\\tan\\theta)(\\sec\\theta+\\tan\\theta)=\\sec^2\\theta-\\tan^2\\theta\\). <marks>M1</marks>\n- Substitute \\(\\sec^2\\theta=1+\\tan^2\\theta\\Rightarrow \\sec^2\\theta-\\tan^2\\theta=1\\). <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079255,
+        "content": "Solve, for \\(0\\le x<2\\pi\\), the equation \\(\\sec x+\\tan x=2.4\\).\n(You may use \\(\\sec x+\\tan x=\\dfrac{1+\\sin x}{\\cos x}=\\tan\\left(\\tfrac{\\pi}{4}+\\tfrac{x}{2}\\right)\\).)\nGive answers to 3 s.f.",
+        "markscheme": "- Use \\(\\sec x+\\tan x=\\tan(\\tfrac{\\pi}{4}+\\tfrac{x}{2})\\). <marks>M1</marks>\n- \\(\\tan(\\tfrac{\\pi}{4}+\\tfrac{x}{2})=2.4\\Rightarrow \\tfrac{\\pi}{4}+\\tfrac{x}{2}=\\arctan(2.4)+k\\pi\\). <marks>M1</marks>\n- Hence \\(x=2\\big(\\arctan(2.4)-\\tfrac{\\pi}{4}\\big)+2k\\pi\\). In \\(0\\le x<2\\pi\\) only \\(k=0\\) fits: \\(x\\approx 0.781\\ \\text{rad}\\) (≈ \\(0.781214\\)). <marks>A1</marks>\n- State final solution: \\(x=0.781\\) (3 s.f.). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079256,
+        "content": "Let \\(\\phi=\\arccos(-0.28)\\). Find exact values of \\(\\sin\\phi\\) and \\(\\sin(2\\phi)\\). State the quadrant of \\(\\phi\\) and verify \\( \\cos(\\pi-\\phi)=-\\cos\\phi\\).",
+        "markscheme": "- Since \\(0\\le \\phi\\le \\pi\\) for \\(\\arccos\\), with \\(\\cos\\phi=-0.28\\), \\(\\phi\\) is in quadrant II. <marks>A1</marks>\n- \\(\\sin\\phi=\\sqrt{1-\\cos^2\\phi}=\\sqrt{1-0.0784}= \\sqrt{0.9216}=0.96\\) (exact decimal). <marks>M1</marks>\n- \\(\\sin(2\\phi)=2\\sin\\phi\\cos\\phi=2(0.96)(-0.28)=-0.5376\\). Also \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\) holds by symmetry. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079257,
+        "content": "A line through the origin \\(y=mx\\) makes an angle \\(\\alpha\\) with the positive \\(x\\)-axis, so \\(m=\\tan\\alpha\\).\nFind all \\(\\alpha\\in[0,\\pi)\\) such that \\(\\sec(2\\alpha)=1.6\\), and the corresponding slopes \\(m\\) (3 s.f.).",
+        "markscheme": "- \\(\\sec(2\\alpha)=1.6\\Rightarrow \\cos(2\\alpha)=\\dfrac{1}{1.6}=0.625\\). <marks>M1</marks>\n- Solutions for \\(2\\alpha\\) in \\([0,2\\pi)\\): \\(2\\alpha=\\arccos(0.625)\\) or \\(2\\alpha=2\\pi-\\arccos(0.625)\\).\nThus \\(\\alpha=\\tfrac{1}{2}\\arccos(0.625)\\) or \\(\\alpha=\\pi-\\tfrac{1}{2}\\arccos(0.625)\\). <marks>M1</marks>\n- Numerically: \\(\\arccos(0.625)\\approx 0.895665\\) rad \\(\\Rightarrow \\alpha\\approx 0.448\\) rad or \\(\\alpha\\approx 2.69\\) rad. <marks>A1</marks>\n- \\(m=\\tan\\alpha\\): \\(m\\approx 0.480\\) (for \\(\\alpha\\approx0.448\\)) and \\(m\\approx -0.480\\) (for \\(\\alpha\\approx2.69\\)). <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463346,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b2216b3f-0360-49d5-982c-a4e007b9813d",
+    "specification": "Solve the equation",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079035,
+        "content": "$$\\cos (2 \\arcsin x)=0.68$$",
+        "markscheme": " - Recognize that $\\theta = \\arcsin x \\Rightarrow \\sin \\theta = x$ <marks>M1</marks>\n\n - Attempt to use double angle identity $\\cos 2\\theta = 1 - 2\\sin^2\\theta$ <marks>M1</marks>\n\n - Obtain correct equation in terms of $x$: $1 - 2x^2 = 0.68$ <marks>A1</marks>\n\n - Solve for $x$: $2x^2 = 0.32 \\Rightarrow x^2 = 0.16$\n\n - $x = \\pm 0.4$ <marks>A1</marks>\n\n 4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463179,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b2708c3c-66cf-46da-9876-9bd5a4139706",
+    "specification": "Let $f(x)=x \\arccos x+\\frac{1}{2} x$ for $-1 \\leq x \\leq 1$ and $g(x)=\\cos 2 x$ for $-1 \\leq x \\leq 1$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1048591,
+        "content": "Sketch the graph of $f$ and $g$",
+        "markscheme": "Graph is:\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-19.jpg?height=1081&width=644&top_left_y=1427&top_left_x=239)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048592,
+        "content": "To find the solution of $f(x)=g(x)$",
+        "markscheme": "Solution is $x=0.412 \\quad$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048593,
+        "content": "Write down the range of $g$.",
+        "markscheme": "Range of $g$ is $[-0.416,1] \\quad$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1430961,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b63a109a-7256-48e9-87f4-df98995c71c1",
+    "specification": "By sketching an appropriate right-angle triangle, or otherwise, find the values of:",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1048587,
+        "content": "$$\\sin \\left(\\arcsin \\frac{2}{3}\\right)$$",
+        "markscheme": "$$\\sin \\left(\\arcsin \\frac{2}{3}\\right)$ is $\\frac{2}{3}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048588,
+        "content": "$$\\tan \\left(\\arcsin \\frac{2}{3}\\right)$$",
+        "markscheme": "Making triangle as let $\\sin \\left(\\arcsin \\frac{2}{3}\\right)$ be $\\theta$, then $\\sin \\theta=\\frac{2}{3}$ \n<marks>A1</marks>\n\nThen $\\tan \\left(\\arcsin \\frac{2}{3}\\right)$ is $\\tan \\theta$, that is $\\frac{2}{\\sqrt{5}}$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1048589,
+        "content": "$$\\cos \\left(2 \\arcsin \\frac{2}{3}\\right)$$",
+        "markscheme": "$$\\cos \\left(2 \\arcsin \\frac{2}{3}\\right)$ is $\\cos 2 \\theta$\n<marks>A1</marks>\n\n\nThat is $1-2 \\sin ^{2} \\theta$ or $1-2\\left(\\frac{4}{9}\\right)$\n<marks>A1</marks>\n\n$\\frac{1}{9}$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1430959,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "b66fdb9a-d7cb-4d9f-885d-9c17297a9fd9",
+    "specification": "It is given that $\\tan \\theta=3$, where $\\theta$ is an angle in the first quadrant.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 2,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040983,
+        "content": "Use an appropriate Pythagorean trigonometric identity to find $\\sec \\theta$",
+        "markscheme": "As $\\tan ^{2} \\theta+1=\\sec ^{2} \\theta$ \n\nThat is $3^{2}+1=\\sec ^{2} \\theta$ \n<marks>A1</marks>\n\nSo $\\sec \\theta=\\sqrt{10}$ \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423554,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "bfd8f88a-29ae-4dab-845e-770765481ae7",
+    "specification": "Prove that \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show that\n\\[\n\\frac{\\tan\\theta}{\\sec\\theta+1}=\\tan\\frac{\\theta}{2}.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062571,
+        "content": "Prove \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show\n\\[\n\\frac{\\tan\\theta}{\\sec\\theta+1}=\\tan\\frac{\\theta}{2},\n\\quad (0<\\theta<\\pi).\n\\]",
+        "markscheme": "- As before, \\(\\sin^2\\theta+\\cos^2\\theta=1\\Rightarrow1+\\tan^2\\theta=\\sec^2\\theta.\\) <marks>M1A1</marks>  \n- Note\n  \\[\n  \\frac{\\tan\\theta}{\\sec\\theta+1}\n  =\\frac{\\frac{\\sin\\theta}{\\cos\\theta}}{\\frac{1}{\\cos\\theta}+1}\n  =\\frac{\\sin\\theta}{1+\\cos\\theta}\n  =\\tan\\frac{\\theta}{2}.\n  \\] <marks>M1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062572,
+        "content": "Solve, for \\(0\\le x<2\\pi\\), the equation \\(\\sec x+\\tan x=1.9\\).  \nGive your answer to 3 significant figures.",
+        "markscheme": "- Use \\(\\sec x+\\tan x=\\tan\\!\\bigl(\\tfrac{\\pi}{4}+\\tfrac{x}{2}\\bigr)\\). <marks>M1</marks>  \n- Solve\n  \\[\n  \\tan\\!\\Bigl(\\frac{\\pi}{4}+\\frac{x}{2}\\Bigr)=1.9\n  \\Rightarrow\\frac{\\pi}{4}+\\frac{x}{2}=\\arctan(1.9)+k\\pi.\n  \\] <marks>M1</marks>  \n- Hence\n  \\[\n  x=2\\bigl(\\arctan(1.9)-\\tfrac{\\pi}{4}\\bigr)+2k\\pi.\n  \\]\n  In \\(0\\le x<2\\pi\\), only \\(k=0\\) is acceptable:\n  \\(x\\approx0.614\\ \\text{rad}\\) (3 s.f.). <marks>A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062573,
+        "content": "Let \\(\\phi=\\arccos(-0.32)\\). Find exact decimal values of \\(\\sin\\phi\\) and \\(\\sin(2\\phi)\\).  \nState the quadrant of \\(\\phi\\) and verify that \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\).",
+        "markscheme": "- \\(\\phi\\in[0,\\pi]\\) with \\(\\cos\\phi=-0.32<0\\), so \\(\\phi\\) is in quadrant II. <marks>A1</marks>  \n- \\(\\sin\\phi=\\sqrt{1-(-0.32)^2}\n  =\\sqrt{1-0.1024}\n  =\\sqrt{0.8976}\\approx0.948.\\) <marks>M1</marks>  \n- \\(\\sin(2\\phi)=2\\sin\\phi\\cos\\phi\n  \\approx2(0.948)(-0.32)\\approx-0.607.\\) <marks>A1</marks>  \n- \\(\\cos(\\pi-\\phi)=-\\cos\\phi=0.32\\), consistent with the cosine graph. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062574,
+        "content": "For a line through the origin, \\(y=mx\\) with \\(m=\\tan\\alpha\\), find all \\(\\alpha\\in[0,\\pi)\\) such that \\(\\sec(2\\alpha)=1.7\\), and the corresponding slopes \\(m\\) (3 s.f.).",
+        "markscheme": "- \\(\\sec(2\\alpha)=1.7\\Rightarrow\\cos(2\\alpha)=1/1.7\\approx0.588.\\) <marks>M1</marks>  \n- Then\n  \\[\n  2\\alpha=\\arccos(0.588)\\quad\\text{or}\\quad2\\alpha=2\\pi-\\arccos(0.588),\n  \\]\n  so \\(\\alpha\\approx0.463\\) rad or \\(\\alpha\\approx2.68\\) rad. <marks>M1</marks>  \n- Slopes: \\(m\\approx\\tan(0.463)\\approx0.498,\\quad m\\approx-0.498.\\) <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454725,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "dcd35dde-d92f-4e83-9bf3-5a7342fa3cf1",
+    "specification": "Prove that \\(1+\\cot^2\\theta=\\csc^2\\theta\\) and hence show that\n[\\\n(\\csc\\theta+\\cot\\theta)(\\csc\\theta-\\cot\\theta)=1.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062551,
+        "content": "Prove \\(1+\\cot^2\\theta=\\csc^2\\theta\\) and hence show that\n[\\\n(\\csc\\theta+\\cot\\theta)(\\csc\\theta-\\cot\\theta)=1.\n\\]",
+        "markscheme": "- From \\(\\sin^2\\theta+\\cos^2\\theta=1\\), divide by \\(\\sin^2\\theta\\):\n  \n  \n  \\[\n  1+\\cot^2\\theta=\\csc^2\\theta.\n  \\] <marks>M1A1</marks>  \n- Note\n  \n  \\[\n  (\\csc\\theta+\\cot\\theta)(\\csc\\theta-\\cot\\theta)\n  =\\csc^2\\theta-\\cot^2\\theta.\n  \\]\n  Using \\(1+\\cot^2\\theta=\\csc^2\\theta\\), we get\n  \\(\\csc^2\\theta-\\cot^2\\theta=1.\\) <marks>M1</marks>  \n- Hence \\((\\csc\\theta+\\cot\\theta)(\\csc\\theta-\\cot\\theta)=1.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062552,
+        "content": "Solve, for \\(0\\le x<2\\pi\\), the equation \\(\\sec x+\\tan x=1.5\\).  \n(You may use \\(\\displaystyle \\sec x+\\tan x=\\tan\\!\\bigl(\\tfrac{\\pi}{4}+\\tfrac{x}{2}\\bigr)\\).)  \nGive your answers to 3 significant figures.",
+        "markscheme": "- Use the identity\n  \n  \\[\n  \\sec x+\\tan x=\\tan\\!\\Bigl(\\frac{\\pi}{4}+\\frac{x}{2}\\Bigr).\n  \\] <marks>M1</marks>  \n- Solve\n  \\[\n  \\tan\\!\\Bigl(\\frac{\\pi}{4}+\\frac{x}{2}\\Bigr)=1.5\n  \\Rightarrow\\frac{\\pi}{4}+\\frac{x}{2}=\\arctan(1.5)+k\\pi.\n  \\] <marks>M1</marks>  \n- Hence\n  \\[\n  x=2\\bigl(\\arctan(1.5)-\\tfrac{\\pi}{4}\\bigr)+2k\\pi.\n  \\]\n  For \\(0\\le x<2\\pi\\), only \\(k=0\\) gives a solution:\n  \\[\n  x\\approx0.395\\ \\text{rad}\\quad(\\text{3 s.f.}).\n  \\] <marks>A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062553,
+        "content": "Let \\(\\phi=\\arccos(-0.50)\\). Find exact values of \\(\\sin\\phi\\) and \\(\\sin(2\\phi)\\).  \nState the quadrant of \\(\\phi\\) and verify that \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\).",
+        "markscheme": "- \\(\\phi=\\arccos(-0.5)\\) lies in \\([0,\\pi]\\) with \\(\\cos\\phi<0\\), so \\(\\phi\\) is in quadrant II. <marks>A1</marks>  \n- \\(\\sin\\phi=\\sqrt{1-(-0.5)^2}=\\sqrt{1-0.25}=\\sqrt{\\tfrac{3}{4}}=\\tfrac{\\sqrt{3}}{2}.\\) <marks>M1</marks>  \n- \\(\\sin(2\\phi)=2\\sin\\phi\\cos\\phi\n  =2\\cdot\\tfrac{\\sqrt{3}}{2}\\cdot(-\\tfrac12)\n  =-\\tfrac{\\sqrt{3}}{2}.\\) <marks>A1</marks>  \n- Using the identity \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\), we have\n  \\(\\cos(\\pi-\\phi)=-(-0.5)=0.5\\), consistent with cosine symmetry. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062554,
+        "content": "A line through the origin, \\(y=mx\\), makes an angle \\(\\alpha\\) with the positive \\(x\\)-axis \\((m=\\tan\\alpha)\\).  \nFind all \\(\\alpha\\in[0,\\pi)\\) such that \\(\\sec(2\\alpha)=1.5\\), and the corresponding slopes \\(m\\) (to 3 s.f.).",
+        "markscheme": "- \\(\\sec(2\\alpha)=1.5\\Rightarrow\\cos(2\\alpha)=\\tfrac{2}{3}.\\) <marks>M1</marks>  \n- Thus\n  \\[\n  2\\alpha=\\arccos\\!\\Bigl(\\tfrac{2}{3}\\Bigr)\n  \\quad\\text{or}\\quad\n  2\\alpha=2\\pi-\\arccos\\!\\Bigl(\\tfrac{2}{3}\\Bigr).\n  \\]\n  Hence\n  \\[\n  \\alpha=\\tfrac12\\arccos\\!\\Bigl(\\tfrac{2}{3}\\Bigr)\n  \\quad\\text{or}\\quad\n  \\alpha=\\pi-\\tfrac12\\arccos\\!\\Bigl(\\tfrac{2}{3}\\Bigr).\n  \\] <marks>M1</marks>  \n- Numerically:\n  \\(\\arccos(2/3)\\approx0.841\\) rad, so \\(\\alpha\\approx0.421\\) rad or \\(\\alpha\\approx2.72\\) rad.  \n  Then \\(m=\\tan\\alpha\\approx0.447\\) or \\(m\\approx-0.447\\). <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454720,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "eac65d49-a4b6-4678-8483-eab7c380cb1c",
+    "specification": "The graph of $f(x)=\\sin x$, for $\\frac{-\\pi}{2} \\leq x \\leq \\frac{\\pi}{2}$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-09.jpg?height=1040&width=1306&top_left_y=779&top_left_x=239)",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040982,
+        "content": "On the same diagram, sketch the graph of $f^{-1}(x)=\\arcsin (x)$",
+        "markscheme": "Graph is :\n<marks>A1</marks>\n<marks>A1</marks>\n\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-10.jpg?height=1349&width=1241&top_left_y=242&top_left_x=239)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423553,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b8864b82-75f4-47d9-8439-f10f5413cd0a",
+    "specification": "A researcher is exploring the relationship between angles and their sine and cosine values.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079069,
+        "content": "Find all values of $x \\in \\left[0, \\frac{\\pi}{2}\\right]$ such that:\n$$ \\arctan(\\sin x) + \\arctan(\\cos x) = \\frac{\\pi}{4} $$",
+        "markscheme": "- Attempt to use the compound angle formula for tangent:\n  $$ \\tan(\\arctan(\\sin x) + \\arctan(\\cos x)) = \\tan\\left(\\frac{\\pi}{4}\\right) $$\n  $$ \\frac{\\sin x + \\cos x}{1 - \\sin x \\cos x} = 1 $$ <marks>M1</marks>\n\n- Obtain a correct equation in terms of $\\sin x$ and $\\cos x$:\n  $$ \\sin x + \\cos x = 1 - \\sin x \\cos x $$ <marks>A1</marks>\n\n- Attempt to solve the equation (e.g., by substitution or factorization): <marks>M1</marks>\n  **EITHER**\n  Let $u = \\sin x + \\cos x$. Then $\\sin x \\cos x = \\frac{u^2-1}{2}$.\n  $$ u = 1 - \\frac{u^2-1}{2} \\implies u^2 + 2u - 3 = 0 $$\n  $$ (u+3)(u-1) = 0 $$\n  **OR**\n  $$ \\sin x \\cos x + \\sin x + \\cos x + 1 = 2 $$\n  $$ (\\sin x + 1)(\\cos x + 1) = 2 $$\n\n- Find the valid values of $x$:\n  Since $u=1$ (as $u>0$ for $x \\in [0, \\pi/2]$):\n  $$ \\sin x + \\cos x = 1 $$\n  $$ x = 0 \\quad \\text{or} \\quad x = \\frac{\\pi}{2} $$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463208,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c6c7ea86-05f5-4a90-bbc3-7cb762f6f2f1",
+    "specification": "The graph of $f(x)=\\cos x$, for $0 \\leq x \\leq \\pi$ is shown below.\n\n![](https://pub-images.revisiondojo.com/plots/d7afaca9-25fe-4242-952b-e090fb405a7f.png)",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079107,
+        "content": "On the same diagram, sketch the graph of $f^{-1}(x)=\\arccos(x)$.",
+        "markscheme": "- Sketch of $f^{-1}(x)$ with correct shape (reflection of $f(x)$ in $y=x$) <marks>A1</marks>\n\n- Correct endpoints at $(1, 0)$ and $(-1, \\pi)$ <marks>A1</marks>\n\n2 marks total\n\n![](https://pub-images.revisiondojo.com/plots/f8f443a6-e2b1-4673-b1c8-a330f6392dd0.png)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463242,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d3e5261d-52b9-4fad-88d4-cdb0af677b1b",
+    "specification": "The graph of $f(x)=\\tan x$, for $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$ is shown below.\n![](https://pub-images.revisiondojo.com/plots/d0004695-3c28-4d6b-aa79-d6a9e4da5c2f.png)",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1079132,
+        "content": "On the same diagram, sketch the graph of $f^{-1}(x)=\\arctan(x)$.",
+        "markscheme": "- Correct shape of $y = \\arctan(x)$ passing through the origin <marks>A1</marks>\n- Asymptotic behavior clearly shown at $y = \\pm \\frac{\\pi}{2}$ <marks>A1</marks>\n\n2 marks total\n\n![](https://pub-images.revisiondojo.com/plots/57cb8cee-d83d-4a56-8f6f-b70fa05ae67c.png)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079133,
+        "content": "On the same diagram, sketch the graph of $g(x)=\\cot(x)$ for $-\\pi < x < \\pi, x \\neq 0$.",
+        "markscheme": "- Correct shape of $\\cot(x)$ with asymptotes at $x=0, \\pm \\pi$ <marks>A1</marks>\n- Curve passing through $(\\pm \\frac{\\pi}{2}, 0)$ <marks>A1</marks>\n\n2 marks total\n\n![](https://pub-images.revisiondojo.com/plots/b040a3d2-2fa5-4998-a447-a37b2ef0d66a.png)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463265,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e2897c6b-35a4-4c09-bca1-8e3ab1a41507",
+    "specification": "The diagram shows the part of the graph of $y=\\sin x$.\n![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-05.jpg?height=729&width=1592&top_left_y=631&top_left_x=242)",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079078,
+        "content": "On the same diagram, sketch the graph of $y=\\csc x$.",
+        "markscheme": "- Sketch the graph of $y=\\csc x$:\n  ![](https://cdn.mathpix.com/cropped/2025_08_30_33035bdc402de6eb8ecdg-06.jpg?height=849&width=1532&top_left_y=242&top_left_x=242)\n  <marks>A1</marks><marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079079,
+        "content": "Write down the domain and the range of $y=\\csc x$.",
+        "markscheme": "- State the domain: $x \\neq k \\pi, k \\in \\mathbb{Z}$ <marks>A1</marks>\n\n- State the range: $y \\in(-\\infty, -1] \\cup [1, \\infty)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463218,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f5c8d304-deae-4351-8d9b-c28241c9bf84",
+    "specification": "Prove that \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show that\n\\[\n(\\sec\\theta-1)(\\sec\\theta+1)=\\tan^2\\theta.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062547,
+        "content": "Prove \\(1+\\tan^2\\theta=\\sec^2\\theta\\) and hence show that\n\\[\n(\\sec\\theta-1)(\\sec\\theta+1)=\\tan^2\\theta.\n\\]",
+        "markscheme": "- Start from the Pythagorean identity \\(\\sin^2\\theta+\\cos^2\\theta=1\\). <marks>M1</marks>  \n- Divide throughout by \\(\\cos^2\\theta\\) (for \\(\\cos\\theta\\neq0\\)):\n  \\[\n  \\tan^2\\theta+1=\\sec^2\\theta.\n  \\] <marks>A1</marks>  \n- Note that\n  \\[\n  (\\sec\\theta-1)(\\sec\\theta+1)=\\sec^2\\theta-1.\n  \\]\n  Using \\(1+\\tan^2\\theta=\\sec^2\\theta\\), we get\n  \\(\\sec^2\\theta-1=\\tan^2\\theta\\). <marks>M1</marks>  \n- Hence \\((\\sec\\theta-1)(\\sec\\theta+1)=\\tan^2\\theta.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062548,
+        "content": "Solve, for \\(0\\le x<2\\pi\\), the equation \\(\\sec x+\\tan x=1.8\\).  \n(You may use \\(\\displaystyle \\sec x+\\tan x=\\frac{1+\\sin x}{\\cos x}=\\tan\\!\\bigl(\\tfrac{\\pi}{4}+\\tfrac{x}{2}\\bigr)\\).)  \nGive your answers to 3 significant figures.",
+        "markscheme": "- Use the given identity:\n  \\[\n  \\sec x+\\tan x=\\tan\\!\\Bigl(\\frac{\\pi}{4}+\\frac{x}{2}\\Bigr).\n  \\] <marks>M1</marks>  \n- Solve\n  \\[\n  \\tan\\!\\Bigl(\\frac{\\pi}{4}+\\frac{x}{2}\\Bigr)=1.8\n  \\Rightarrow \\frac{\\pi}{4}+\\frac{x}{2}=\\arctan(1.8)+k\\pi.\n  \\] <marks>M1</marks>  \n- Hence\n  \\[\n  x=2\\bigl(\\arctan(1.8)-\\tfrac{\\pi}{4}\\bigr)+2k\\pi.\n  \\]\n  In \\(0\\le x<2\\pi\\), only \\(k=0\\) gives a solution:\n  \\[\n  x\\approx 0.557\\ \\text{rad}\\quad(\\text{3 s.f.}).\n  \\] <marks>A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062549,
+        "content": "Let \\(\\phi=\\arccos(-0.36)\\). Find exact decimal values of \\(\\sin\\phi\\) and \\(\\sin(2\\phi)\\).  \nState the quadrant of \\(\\phi\\), and verify that \\(\\cos(\\pi-\\phi)=-\\cos\\phi\\).",
+        "markscheme": "- For \\(\\phi=\\arccos(-0.36)\\), we have \\(0\\le\\phi\\le\\pi\\) and \\(\\cos\\phi<0\\), so \\(\\phi\\) lies in quadrant II. <marks>A1</marks>  \n- Compute\n  \\[\n  \\sin\\phi=\\sqrt{1-\\cos^2\\phi}\n  =\\sqrt{1-(-0.36)^2}\n  =\\sqrt{1-0.1296}\n  =\\sqrt{0.8704}=0.932952\\ldots\\approx0.933.\n  \\] <marks>M1</marks>  \n- Then\n  \\[\n  \\sin(2\\phi)=2\\sin\\phi\\cos\\phi\n  =2(0.932952\\ldots)(-0.36)\\approx -0.672.\n  \\] <marks>A1</marks>  \n- Since \\(\\pi-\\phi\\) is also in \\([0,\\pi]\\), we use the standard identity\n  \\(\\cos(\\pi-\\phi)=-\\cos\\phi,\\) which holds by cosine symmetry. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062550,
+        "content": "A line through the origin, \\(y=mx\\), makes an angle \\(\\alpha\\) with the positive \\(x\\)-axis, so that \\(m=\\tan\\alpha\\).  \nFind all \\(\\alpha\\in[0,\\pi)\\) such that \\(\\sec(2\\alpha)=2.0\\), and the corresponding slopes \\(m\\) (to 3 s.f.).",
+        "markscheme": "- \\(\\sec(2\\alpha)=2.0\\Rightarrow\\cos(2\\alpha)=\\frac{1}{2}=0.5.\\) <marks>M1</marks>  \n- Solutions in \\(0\\le2\\alpha<2\\pi\\) are\n  \\[\n  2\\alpha=\\frac{\\pi}{3},\\ \\frac{5\\pi}{3}\\Rightarrow\n  \\alpha=\\frac{\\pi}{6},\\ \\frac{5\\pi}{6}.\n  \\] <marks>M1</marks>  \n- Slopes:\n  \\[\n  m=\\tan\\frac{\\pi}{6}\\approx0.577,\\qquad\n  m=\\tan\\frac{5\\pi}{6}\\approx-0.577.\n  \\] <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454719,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "efa45c97-b3ba-4782-a79b-964fb585c921",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079313,
+        "content": "Show that $\\arctan(x) + \\arctan\\left(\\frac{1}{x}\\right) = \\frac{\\pi}{2}$ for $x > 0$, and that for $x < 0$, the sum equals $-\\frac{\\pi}{2}$.",
+        "markscheme": "- Define the angles: Let $\\theta_1 = \\arctan(x)$ and $\\theta_2 = \\arctan\\left(\\frac{1}{x}\\right)$\n- Apply the tangent addition formula: $\\tan(\\theta_1 + \\theta_2) = \\frac{\\tan(\\theta_1) + \\tan(\\theta_2)}{1 - \\tan(\\theta_1)\\tan(\\theta_2)} = \\frac{x + \\frac{1}{x}}{1 - x \\cdot \\frac{1}{x}}$ <marks>M1</marks>\n- Simplify the expression: Note that the denominator is $1 - 1 = 0$, so $\\tan(\\theta_1 + \\theta_2)$ is undefined.\n- Consider the case $x > 0$: Since $x$ and $1/x$ are positive, $\\theta_1, \\theta_2 \\in \\left(0, \\frac{\\pi}{2}\\right)$. Thus $\\theta_1 + \\theta_2 = \\frac{\\pi}{2}$ <marks>A1</marks>\n- Consider the case $x < 0$: Since $x$ and $1/x$ are negative, $\\theta_1, \\theta_2 \\in \\left(-\\frac{\\pi}{2}, 0\\right)$. Thus $\\theta_1 + \\theta_2 = -\\frac{\\pi}{2}$ <marks>A1</marks>\n- Conclude the final result: $\\arctan(x) + \\arctan\\left(\\frac{1}{x}\\right) = \\begin{cases} \\frac{\\pi}{2} & \\text{if } x > 0 \\\\ -\\frac{\\pi}{2} & \\text{if } x < 0 \\end{cases}$ <marks>R1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463389,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

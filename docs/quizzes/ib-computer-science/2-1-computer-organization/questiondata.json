@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "06048ad1-bc1f-45b8-baf9-e05beb818791",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 21164,
+        "content": "Calculate, showing your working in each case:the binary (base 2) value of the denary (base 10) number: 105.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \n_Award **\\[1\\]** for showing workings_.\n\n(0)1101001;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 21165,
+        "content": "Calculate, showing your working in each case: the hexadecimal (base 16) value of the denary (base 10) number: 200.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \n_Award **\\[1\\]** for showing workings_.\n\nC8;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1101397,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-Science-22M.1.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "096156eb-0cc9-4c2c-996f-4c536f3042fb",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854102,
+        "content": "Construct a logic diagram for the following expression.\n\nNOT A OR (A AND B)",
+        "markscheme": "### Method #1\n\n- <marks>1 mark</marks> for a logic diagram representing A OR B with 2 inputs, 1 output and 3 logic gates.\n- <marks>1 mark</marks> for the OR gate having 2 inputs, one of which is NOT A.\n- <marks>1 mark</marks> for another input to the OR gate, which is A AND B.\n\n$$\n\\begin{array}{c}\n\\text{NOT} \\\\\n\\overline{A}\n\\end{array}\n\\qquad\n\\begin{array}{c}\n\\text{AND} \\\\\nA \\cdot B\n\\end{array}\n\\qquad\n\\begin{array}{c}\n\\text{OR} \\\\\n\\overline{A} + (A \\cdot B)\n\\end{array}\n$$",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1096561,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-Science-18N.1.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "0985973d-d927-4b6f-845c-6de8f4fbb872",
+    "specification": "Colours are represented by a computer as a combination of the three primary colours: red, green and blue.\n\nNumerical values are used to represent the different shades of each primary colour. These values range from 0 to 255 in decimal, or 00 to FF in hexadecimal.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856682,
+        "content": "State the maximum number of colours that can be represented in a computer pixel.",
+        "markscheme": "### Method #1\n\n$${latex}\n2^{24} = 2^8 \\times 2^8 \\times 2^8 = 256 \\times 256 \\times 256 = 16777216\n$$\n\nTherefore, the maximum number of colors that can be represented in a computer pixel is <marks>16777216</marks>.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856683,
+        "content": "State the number of bits used to represent a non-primary colour, such as yellow.",
+        "markscheme": "_Award **\\[1 max\\]**_.  \n24;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856684,
+        "content": "State why hexadecimal numbers are frequently used in computing.",
+        "markscheme": "### Method #1\n\nHexadecimal numbers are used for shorter representation of data because a (modern) byte can be represented exactly by two hexadecimal digits; <marks>1 mark</marks>\n\n### Method #2\n\nHexadecimal numbers are used for shorter representation of data, because computers store and handle binary digits, and four binary digits make one hexadecimal digit; <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1101258,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-Science-19N.1.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1b0cb4ef-2456-405a-8447-8ec4d439dbf6",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 488013,
+        "content": "Copy and complete the following truth table where:\n\n- X = A XOR B  \n- Y = A NOR C  \n- Z = X OR NOT Y\n\n| $\\mathbf{A}$ | $\\mathbf{B}$ | $\\mathbf{C}$ | $\\mathbf{X}$ | $\\mathbf{Y}$ | $\\mathbf{Z}$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 0 | 0 | 0 | ... | ... | ... |\n| ... | ... | ... | ... | ... | ... |",
+        "markscheme": "Award **[4 max]**.\n\nAward **[1]** for all 8 input values correct;  \nAward **[1]** for correct X column;  \nAward **[1]** for correct Y column;  \nAward **[1]** for correct Z column;  \nAllow follow through from incorrect columns X or Y.\n\n| $\\mathbf{A}$ | $\\mathbf{B}$ | $\\mathbf{C}$ | $\\mathbf{X}$ | $\\mathbf{Y}$ | $\\mathbf{Z}$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 0 | 0 | 0 | 0 | 1 | 0 |\n| 0 | 0 | 1 | 0 | 0 | 1 |\n| 0 | 1 | 0 | 1 | 1 | 1 |\n| 0 | 1 | 1 | 1 | 0 | 1 |\n| 1 | 0 | 0 | 1 | 0 | 1 |\n| 1 | 0 | 1 | 1 | 0 | 1 |\n| 1 | 1 | 0 | 0 | 0 | 1 |\n| 1 | 1 | 1 | 0 | 0 | 1 |",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107350,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.1.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "29807718-e234-46ff-8e2e-810bbc5dfef7",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 488015,
+        "content": "Calculate how many different colours can be represented using two hexadecimal characters.",
+        "markscheme": "- There are 16 possible hexadecimal digits (0-9, A-F) <marks>M1</marks>\n- For 2 hexadecimal digits, there are 16 choices for the first digit and 16 choices for the second digit\n- Therefore, the total number of possible combinations is 16 × 16 = 256 <marks>A1</marks>\n\n$$\n\\text{Number of possible colours} = 16 \\times 16 = 256\n$$\n\n<marks>2 marks</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1168545,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.1.SL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "37081d9d-70d1-4eb1-bba7-541631535b5e",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 488016,
+        "content": "State the hexadecimal equivalent of the following binary number:\n\n**11011111**",
+        "markscheme": "<marks>1 mark</marks>\n\n$$\\text{DF}$$",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109085,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.1.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "4b8d4683-24be-4303-8ae4-aa9d9d52e85f",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 2,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999270,
+        "content": "Identify **one** function of a single-user operating system.",
+        "markscheme": "Valid answers:\n\n- Interpreting user's commands <marks>1 mark</marks>\n- File management <marks>1 mark</marks>\n- Memory management <marks>1 mark</marks>\n- Input/output management <marks>1 mark</marks>\n- Resource allocation <marks>1 mark</marks>\n- Managing process <marks>1 mark</marks>\n- Provides security <marks>1 mark</marks>\n<note>Accept one max. Accept other valid functions.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1324078,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "53be2b58-5688-4f55-abdd-2cf08c587b13",
+    "specification": "Website developers need to consider a range of usability factors when designing a website.\n\nA company promotes its products online. To make a purchase, customers are required to register with the company and provide data like their:\n- name\n- date of birth\n- age\n- gender\n- email address\n\nOnce registered, more than one customer is able to access the server to retrieve and modify their data at the same time.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856672,
+        "content": "State where the customer data is held during the process of modifying their data.",
+        "markscheme": "\n\nCustomer data is held in RAM/primary memory  during the process of modifying their data. <marks>1 mark</marks>\n\n<commonMistake>\nIt's held by the process/thread handling the customer access, which may be in RAM or in other storage if the process is swapped out while handling the access.\n</commonMistake>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856673,
+        "content": "The company is considering sharing its customers’ data with marketing organizations.\n\nExplain why there could be ethical issues for the company when sharing its customers’ data.",
+        "markscheme": "### Ethical Issues for Sharing Customer Data\n\n- Privacy of customer/personal data <marks>1 mark</marks>\n- Company needs to gain permission from customer <marks>1 mark</marks>\n- Customer would need to be able to view all data details <marks>1 mark</marks>\n- Customer must be informed about all uses that will be made of data <marks>1 mark</marks>\n- Customer must be informed to whom data will be disclosed <marks>1 mark</marks>\n- Legal issues related to unauthorized disclosure of customer data <marks>1 mark</marks>\n\n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856674,
+        "content": "Explain how the operating system ensures that each customer’s data is secure when multiple users are accessing the data at the same time.",
+        "markscheme": "\n\n- The OS (memory management function) allocates/deallocates memory to each process/customer task, and guarantees each customer task the resources it needs to run correctly <marks>1 mark</marks>\n- It moves processes back and forth between main memory and secondary memory during execution to prevent overwriting/accidental interchange <marks>1 mark</marks>\n- The OS (hardware memory protection - part of an OS) isolates/protects customers' data/applications <marks>1 mark</marks>\n- It controls access rights to the specified memory area (for example, prevents write access to the memory which is not allocated to the process/customer task) <marks>1 mark</marks>\n- It protects data/applications when in memory/RAM from malicious code (prevents attempts to execute the contents of the partition/allocated memory) <marks>1 mark</marks>\n\n<note>Maximum 4 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856675,
+        "content": "Identify **two** usability factors that need to be considered in the design of a website.",
+        "markscheme": "### Usability factors for website design\n\n- <marks>1 mark</marks> Readability/comprehensibility/reading or writing speed\n- <marks>1 mark</marks> Learnability/time to accomplish tasks on the first use\n\n<note>Award 1 mark for each valid usability factor up to a maximum of 2 marks.</note>\n",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856676,
+        "content": "Outline **one** reason why visual displays on a computer screen can create difficulties for some people.",
+        "markscheme": "\n- People with poor eye-sight/color blind can have difficulties to distinguish; \n- because of the way graphics, words and directions are used/combinations of some colours (e.g., red and green);\n\n<marks> 2 marks max </marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1069425,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.1.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6fd38f31-3c7b-4362-8e2f-80ece9a76147",
+    "specification": null,
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 850750,
+        "content": "State the hexadecimal representation of the binary number **10001010**.",
+        "markscheme": "8A\n\nAward **[1 max]**",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166888,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21N.1.HL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "7f5f4196-87ad-4447-b0ef-889b29672d72",
+    "specification": "$$$\n\\begin{array}{|l|l|l|l|l|l|l|l|}\n\n\\hline 0 & 1 & 0 & 1 & 1 & 1 & 1 & 0 \\\\\n\\hline\n\\end{array}\n$$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999278,
+        "content": "State how many integers could be represented in this byte.",
+        "markscheme": "256 <marks>1 mark</marks>\n\nAward **[1 max]**.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999279,
+        "content": "Construct a truth table with two input variables. If the input variables are equal the value of the output variable should be True, otherwise it should be False.",
+        "markscheme": "| $\\mathbf{A}$ | $\\mathbf{B}$ | $\\mathbf{C}$ |\n| :---: | :---: | :---: |\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 1 |\n\n_Award **[2 max]**_.\n\n_Award **\\[1\\]** for all four input combinations (A,B)_.  \n_Award **\\[1\\]** for all four correct output values (C)_.  \n_**Note**: 1 == True, 0 == False_.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999280,
+        "content": "State how the data stored in the byte will be represented in hexadecimal.",
+        "markscheme": "5E;\n\n_Award **[1 max]**_.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999281,
+        "content": "Outline why this byte could not be used to represent characters such as those used in Chinese.",
+        "markscheme": "- The characters must be represented as numbers so that computer can deal with them;  \n- One byte (gives us the ability to represent only 256 characters) is enough to hold every possible character in a language which uses a limited set of text symbols, punctuation marks and special characters (for example, English, Spanish, etc.);  \n- Chinese exceeds the 256 character limit and therefore requires more bytes to represent all of the characters in this language;\n\nAward **[1]** for identifying why this byte could not be used to represent characters such as those in Chinese and **[1]** for an expansion up to **[2 max]**.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999282,
+        "content": "Outline the function of an operating system in managing primary memory.",
+        "markscheme": "Award **[1]** for the answer saying that the function of OS in primary memory management is allocation of specific memory blocks to individual programs and **[1]** for reallocation up to **[2 max]**.\n\n- A part of the OS (memory manager) assigns that block of memory to the program when a running program requests a block of memory;  \n- When the program no longer needs the data in previously allocated memory blocks, they become available for reassignment;\n\n- OS ensures the availability of adequate memory for data structures/objects of each running program at all times;  \n- By allocating the memory portions to programs after freeing the space (of the computer memory);\n\n- OS (memory management unit) uses virtual memory which provides secondary memory (external storage) for program that does not have enough space in RAM for execution;  \n- After execution of the program this memory is reallocated (used by other programs)/freed;\n\n<note>Award only **\\[1\\]** an answer such as “OS maintains file allocation table”.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999283,
+        "content": "Explain the roles of the data bus and the address bus in the machine instruction cycle.",
+        "markscheme": "- Bus is defined as a system that transfers data between hardware components/data bus and address bus enable a processor to communicate with the primary memory;  \n- When the computer processor needs to fetch an instruction from the memory it uses the address bus to specify the (physical) address (of the memory block it needs to access);  \n- It will get the data from (the specific) memory (block) (after checking the address bus to get the read address);  \n- And then it will place this data on to the data bus/data bus carries the data;  \nWhen the processor wants to store results of execution to the memory it will set the write address on the address bus;  \n- And put the data/results/to be written to memory on to the data bus (to carry this data);\n\nAward **[4 max]**",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999284,
+        "content": "Distinguish between random access memory (RAM) and read only memory (ROM).",
+        "markscheme": "Award **[3 max]**.\n\n- RAM acts as temporary storage of data, instructions and programs currently running (for the operating system and for the running applications) whilst ROM is permanent memory (stores the instructions and data that won't change/stores the instructions that the computer needs in order to boot up;  \n- Memory access, both read and write operations are performed on RAM whilst ROM works with read only operation;  \n- If power failures happened during access to RAM then all data will be permanently lost/RAM is volatile memory/whilst if power failure happened during the ROM access no data will be lost/ROM is non-volatile memory;",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1324105,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "824c8eb8-a717-475e-9f1b-511dbf33a6da",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998961,
+        "content": "Assume X = 5, Y = 3 and A = TRUE.\n\nDetermine the value of the following expression:\n\n((X\\>5)XOR A) AND (Y+2\\>4)\n\nShow all your working.",
+        "markscheme": "### Method\n\n$$(5 > 5) \\text{ XOR } \\text{TRUE}$$\n$\\text{FALSE} \\text{ XOR } \\text{TRUE} = \\text{TRUE}$ <marks>A1</marks>\n\n$$\\text{TRUE} \\text{ AND } (3 + 2 > 4)$$\n$3 + 2 = 5$, so $5 > 4$ is <marks>TRUE</marks>\n$\\text{TRUE} \\text{ AND } \\text{TRUE} = \\text{TRUE}$ <marks>A1</marks>\n\nTherefore, the value of the expression $((X > 5) \\text{ XOR } A) \\text{ AND } (Y + 2 > 4)$ is <marks>TRUE</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323839,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "85242b2e-6a44-4810-bdc6-d441f78c9b25",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 825026,
+        "content": "Convert the hexadecimal number A3 into its equivalent denary (base 10) value.",
+        "markscheme": "10 × 16 + 3 = **163**\n\nAward **[2 max]**\n\n<note>\n- Allow solution via binary route 1 mark for working, 1 mark for answer.\n- Allow both marks if correct answer given.\n</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828920,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21M.1.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "89c249dd-b236-41b2-86ba-ae6a7e857545",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 487981,
+        "content": "Explain how **cache memory** affects system performance.",
+        "markscheme": "- Cache is high-speed memory <marks>1 mark</marks>\n- Located between CPU and RAM <marks>1 mark</marks>\n- Frequently used data/instructions are (temporarily) stored in cache memory <marks>1 mark</marks>\n- To reduce the access time needed/Speed up retrieval time/To improve the speed of processing <marks>1 mark</marks>\n- CPU searches as instruction's address first in the cache, and if not found, in RAM <marks>1 mark</marks>\n\nAward **[3 max]**",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107400,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.1.SL.TZ0.11"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8af1f7af-f752-49b6-a5cc-4934f8758e33",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 487982,
+        "content": "State the part of the **central processing unit (CPU)** that is responsible for carrying out **calculations**.",
+        "markscheme": "Arithmetic and Logic Unit (ALU) <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109159,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.1.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "aa570791-bab3-4237-8cd0-47eab597a13d",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 487983,
+        "content": "Define the term **bit**.",
+        "markscheme": "Binary digit: A (minimal) unit of storage that can be set to 0 or 1 <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109196,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.1.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ae706cdd-d233-49c2-8f19-8de8138555dc",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 487986,
+        "content": "Construct a truth table for the following logical expression.\n\n(A XOR B) AND NOT C",
+        "markscheme": "| A | B | C | (A XOR B) AND NOT C |\n|:-:|:-:|:-:|:--------------------|\n| 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 0 |\n| 0 | 1 | 0 | 1 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 0 | 1 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 0 |\n| 1 | 1 | 1 | 0 |\n\n- Award **[4 max]**.\n- Award [1] for a truth table with all 8 inputs and up to 3 correct outputs.\n- Award [2] for 4 or 5 correct rows in the truth table.\n- Award [3] for 6 or 7 correct rows in the truth table.\n- Award [4] for all 8 correct rows in the truth table.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109197,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.1.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b46aaa46-4b3d-4123-a86a-d3ffff2f48c4",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 487987,
+        "content": "Outline the role of the **memory data register (MDR)** in the machine execution cycle.",
+        "markscheme": "- Holds (a copy of) the contents of the memory <marks>1 mark</marks>\n- Which are to be transferred from/to memory to/from other CPU components <marks>1 mark</marks>\n- Allowing the processor and memory to act independently/processor not affected by differences in the speed of operation <marks>1 mark</marks>\n\nAward **[2 max]**",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 798604,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.1.SL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "c4654de4-8c1d-43c1-9427-ad29df89d544",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 487992,
+        "content": "State the function of the **control unit (CU)** in the central processing unit (CPU).",
+        "markscheme": "- It decodes the instructions and controls all the other internal components of the CPU to make it work. <marks>1 mark</marks>\n\nAward **[1 max]**.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 487993,
+        "content": "Explain the purpose of **cache memory**.",
+        "markscheme": "### Alternative #1\n- Cache memory is a memory that a computer microprocessor can access more quickly than it can access regular RAM. <marks>1 mark</marks>\n- It is integrated directly with the CPU chip or placed on a separate chip which has a separate bus interconnect with the CPU. <marks>1 mark</marks>\n- It stores frequently used data only until a computer is powered down. <marks>1 mark</marks>\n- Thus, when a processor requests data that already has an instance in the cache memory, it does not need to go to the main memory or the hard disk to fetch the data. <marks>1 mark</marks>\n\n### Alternative #2\n- Cache memory is a small-sized type of volatile computer memory that provides high-speed data access to a processor and stores frequently used computer programs, applications and data. <marks>1 mark</marks>\n- Cache memory can be primary or secondary cache memory, where primary cache memory is directly integrated to the processor. <marks>1 mark</marks>\n- And secondary cache memory is a reserved portion on a disk stores and provide access to frequently accessed data/applications from the disk. <marks>1 mark</marks>\n\nAward **[3 max]**",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107460,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.1.SL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "cb4c02d7-bb24-40b1-b205-b72c8e7be579",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 487994,
+        "content": "Define the term _usability_.",
+        "markscheme": "Award **[1 max]**\n\n- The extent to which a device can be used by specific/its users:\n  - To achieve specific goals effectively/efficiently/satisfactorily",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107464,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.1.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ce433b02-10e1-4d61-9a1b-68f272fd5e3d",
+    "specification": "Computer-aided design incorporates 2D and 3D visualization. A car manufacturer decides to adapt a current design to include extra features. The designer starts by loading a wire frame version of the current design.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998971,
+        "content": "Outline the way in which the wire frame graphic represents the car design.",
+        "markscheme": "Award up to [2 marks max].\n\nA wire frame is a representation of a 3D object;\nWhich shows the structure of the object;\nAs a series of vectors (lines) joining the vertices (corners);\nWhich are stored in memory;\nAnd positioned on screen according to the desired view;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998972,
+        "content": "Identify one change to the design of the car that could be made using the wire frame.",
+        "markscheme": "Award up to [1 mark max] for any reasonable example.\n\nFor example change a three door car to a five door car;\nChanging the shape of the car from one form to another;\n[1 mark]",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998973,
+        "content": "Outline how the wire frame could be manipulated to make this change.",
+        "markscheme": "Award up to [2 marks max].\n\nChange the points/coordinates;\nBy changing the vectors;\nWhich would change the shape;\nLengths and positions of lines change;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998974,
+        "content": "Outline how the designer could interact with the computer in order to achieve this.",
+        "markscheme": "Award up to [2 marks max].\n\nBy using a graphics pen/mouse;\nOn a touch screen;\nEntering different coordinates;\nSections can be copied from one part to another;\n[2 marks]",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998975,
+        "content": "Identify two changes to the interior and exterior that the designer may want to make.",
+        "markscheme": "Award up to [2 marks max].\n\nExperiment with colour combinations of interior and exterior;\nChange the fabric of the seats;\nFit different forms of headlights;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998976,
+        "content": "Describe the visualization techniques that would be applied to convert the wire frame to a 3D view of the car, as it would appear when manufactured.",
+        "markscheme": "The wire frame needs to be rendered;\n\nSo that the surface made by joining the lines and points are seen;\nEach time the model is moved or rotated the rendering has to be repeated;\nColour is also added to show light and shade;\nRay tracing is one on the techniques that apply a realistic 3D picture;\nBy working from a point of presumed light;\nAccept any other optimization techniques that are outlined including shading, rasterization etc.",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323843,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ceef8710-0f0c-4f2a-9711-23a219ddae7a",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 487998,
+        "content": "Identify **two** features of a graphical user interface (GUI).",
+        "markscheme": "Award **[2 max]**.\n\n- Menus\n- Dialogue boxes\n- Windows\n- Icons\n- Pointers\n- Buttons\n\n<note>\nAllow other correct user interface features\n</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109209,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.1.SL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d123f18d-4cc0-42a4-95fd-89ec2c49fc4d",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 488000,
+        "content": "Outline the purpose of the **memory address register (MAR)** in the central processing unit (CPU).",
+        "markscheme": "- The MAR holds the memory location of data/instructions;\n- That need to be accessed (read/write) (fetch/store);\n\nAward **[2 max]**",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1160036,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.1.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "dd5031e0-05e8-40f7-b48b-2387f9e3f7c8",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 488003,
+        "content": "Explain the importance of the memory management function of an operating system.",
+        "markscheme": "- The function of the memory management **[1]**\n- An example of its use **[1]**\n- Reason for the importance **[1]**\n\n### Example:\n- Allocates and de-allocates memory/assigns blocks of memory to programs\n- Ensures a program has sufficient memory to run/manages virtual memory if needed\n- To avoid overwriting/clashing of programs/optimize system performance/maximize memory usage\n\nAward **[3]** as follows:",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107493,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.1.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "dfb7976c-a881-4036-a8ee-a717eb922b2a",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 488004,
+        "content": "Complete the truth table.\n\nA | B | A NOR B | (A NOR B) OR A\n--|---|---------|----------------\n0 | 0 |         |\n0 | 1 |         |\n1 | 0 |         |\n1 | 1 |         |",
+        "markscheme": "| A | B | A NOR B | (A NOR B) OR A |\n| :---: | :---: | :---: | :---: |\n| FALSE | FALSE | TRUE | TRUE |\n| FALSE | TRUE | FALSE | FALSE |\n| TRUE | FALSE | FALSE | TRUE |\n| TRUE | TRUE | FALSE | TRUE |\n\n<note>\nAward **[1]** for all correct input values, **[1]** for a correct A NOR B column and **[1]** for a correct (A NOR B) OR A column.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109226,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.1.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ecbb084e-94b3-4d95-baae-05e57db6df50",
+    "specification": "The machine instruction cycle is the process by which a program instruction is fetched, decoded, executed and the results are stored.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 488005,
+        "content": "State where all instructions and data are stored.",
+        "markscheme": "- Primary memory / RAM <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 488006,
+        "content": "Outline the role of the data bus and address bus in this process.",
+        "markscheme": "**Example 1:**  \n- Buses are used as physical connections to carry information to the CPU <marks>1 mark</marks>\n- The data bus transports data from/to CPU, whereas the address bus the memory address where the data is supposed to go/be. <marks>1 mark</marks>\n\n**Example 2:**  \n- Data bus is a physical connection to transport data from-to CPU to be processed <marks>1 mark</marks>\n- Address bus is a physical connection to transport an address of memory storage where data (transported in the data bus) should be read/written <marks>1 mark</marks>\n\nNote: Award **[1]** mark, for responses that show some understanding of use of buses in CPU, for address location and data transport without using specialist terminology\n\nAward up to **[2 max]**.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107495,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.1.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "efab5669-ef4f-462e-a927-ca83f4a2805c",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998956,
+        "content": "Construct a truth table for the following expression:\n(A XOR B) AND B",
+        "markscheme": "Award [3] max.\n\nAward [1] for all four combinations of two inputs\nAward [1] for 3 correct outputs\nAward [1] for all 4 correct outputs\nExample:\n\n| A | B | (A XOR B) AND B |\n| :---: | :---: | :---: |\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 0 |\n| 1 | 1 | 0 |",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323836,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f5aa918e-39d7-414e-a44c-fcd91afd662a",
+    "specification": "The machine instruction cycle is a sequence of actions that a central processing unit (CPU) performs to execute each machine code instruction in a program.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331383,
+        "content": "State where the program is held.",
+        "markscheme": "$$[1$ mark]\n\nRAM;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331384,
+        "content": "State the part of the central processing unit (CPU) that performs the decoding.",
+        "markscheme": "Award [1 max]\n\nCU/Control Unit;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331385,
+        "content": "Outline the function of the memory address register (MAR).",
+        "markscheme": "Award [1 max].\n\nMAR (is a register in the CPU that) stores the address of the (next) instruction/data; to be read from/written to RAM;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107511,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.1.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

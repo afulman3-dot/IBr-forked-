@@ -1,0 +1,1985 @@
+[
+  {
+    "id": "033bed9e-f0cf-46a4-bdf0-39a8a7df7f05",
+    "specification": "A city council is using a model to predict electricity demand in different neighborhoods during peak summer months. The model currently uses temperature and population size as primary variables.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458411,
+        "content": "Identify two additional variables that could be added to the model to improve prediction accuracy, and explain how each variable would help.",
+        "markscheme": "- Income level: Higher income correlates with higher electricity use due to more appliances and larger homes <marks>2 marks</marks>\n\n- Building age/insulation quality: Older buildings with poor insulation consume more electricity for cooling in summer <marks>2 marks</marks>\n\n<note>Other valid answers include:\n- Household size\n- Proximity to industrial areas</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458412,
+        "content": "Describe one limitation of using this model to predict electricity demand over the next five years, and suggest an improvement to address this limitation.",
+        "markscheme": "- Limitation: Model assumes current factors (e.g., temperature, population) remain constant over time <marks>1 mark</marks>\n\n- Impact: Limits ability to predict changes due to population shifts, climate change, or new developments <marks>1 mark</marks>\n\n- Improvement: Update model annually with latest data to adjust for changing conditions <marks>1 mark</marks>\n\n<note>Award full marks only if limitation, impact and improvement are clearly linked</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 829056,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "096ad9cb-8d22-4de6-b748-d4634b84d748",
+    "specification": "A city planner develops a model to predict energy usage.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458359,
+        "content": "Identify three essential variables for this energy usage model.",
+        "markscheme": "- Number of households <marks>1 mark</marks>\n\n- Average temperature <marks>1 mark</marks>\n\n- Industrial power demand <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458360,
+        "content": "Explain how grouping usage by time of day could improve the model’s insights.",
+        "markscheme": "- Identifies peak and off-peak usage patterns by analyzing time-based groupings <marks>1 mark</marks>\n\n- Enables more efficient resource allocation based on identified usage patterns <marks>1 mark</marks>\n\n- Facilitates cost optimization through load balancing across different time periods <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 765669,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "0fb6b68c-af3f-4d1f-96e0-8cad664fac20",
+    "specification": "Ralph owns a furniture store that trades in second-hand furniture, lamps and musical instruments. He buys these items, repairs them where necessary and then resells them. He calculates the value of each item using the information below: - type: furniture, lamp, musical instrument\n- brand recognition: 1 (low), 2 (medium), 3 (high)\n- condition: \"very good\", \"good\", \"needs repair\"\n- estimated volume of item: maximum volume accepted is 2000 dm³ (note that 1 dm³ = 1 litre). Ralph is going to use a spreadsheet to model this information.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331310,
+        "content": "Copy and complete the following table showing the variables, each variable's data type and range of values that would represent the information shown above.",
+        "markscheme": "Award up to [3 max].\n\nNormalization leads to a reduction in the chance of data redundancy occurring;\nBecause each item of data only occurs on one location in the database;\nTherefore this can reduce the possibility of update anomalies occurring; More efficient use of memory;\n\nNormalization reduces the likelihood of update anomalies occurring;\nBecause each item of data only occurs on one location in the database;\nTherefore if the data is edited there is no chance that the data may exist in its original form anywhere else in the database;\n\nNormalization leads to smaller tables with less information in each row;\nThis leads to a reduction of input/output transfers;\nWhich means that the likelihood of CPU activities being suspended are reduced/the CPU is able to work at full capacity;\n\nNote: Do not award marks between clusters.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331311,
+        "content": "Using the above rules, construct the pseudocode that will help Ralph in deciding whether to buy an item.",
+        "markscheme": "Use a text field for the School_phone_no with a length of 9 characters (Accept limit check);\nUse an input mask such as 000000000 to ensure only numbers can be entered;\nUse a validation rule to ensure the first three entries can only be \"065\"\nAccept format check;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331312,
+        "content": "Describe two items that would have a calculated value of more than $90.",
+        "markscheme": null,
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331313,
+        "content": "Calculate the selling price of a top brand guitar with a volume of 96 dm³ that was damaged. You should show your working.",
+        "markscheme": "Award up to [2 max].\n\nSome values are not atomic in the Student_Choice and School_phone_no fields/attributes;\nrepeat rows for students with multiple choices / phone numbers with one choice per row;\nEach record must have a unique key;\nFor Student_Choice have three columns, Stud_Choice1, Stud_Choice2 and Stud_Choice3, with null values (or default values set to \"none\") as appropriate or two columns for School_phone_no;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331314,
+        "content": "With the help of a diagram, suggest an appropriate design for a spreadsheet used to calculate the final selling price, following this model.",
+        "markscheme": "Award up to [8 max].\n\nAlternative 1\n\nFor a three table solution:\n\nStudent table\nAward [1] for primary key: student_ID // Do not accept other suggestions for the primary key.\nAward [1] for attributes relating to student eg First_Name\nFamily_Name\nDate_of_birth\nNote: do not penalize additional attributes such as Student_choice.\n\nSchool table\nAward [1] for primary key. Either school_Name or user defined key such as\nSchoollD // Do not accept a composite key.\nAward [1] for attributes relating to school such as: School(School_Name)\nSchool_Post_code,\nSchool_phone_no.\nNote: do not penalize additional attributes such as Student_choice.\n\nStudent choice Table/Instrument table\nAward [1] for primary key. Either user-defined or a composite key.\nAward [1] for attributes relating to choice such as Student_choice/Instrument choice\n\nAward [1] for each foreign key up to a maximum of [2 max].\n\nExample of three table solution\n\nSTUDENT (Student ID, First_Name, Family_Name, Date_of_Birth)\nSCHOOL (School Name, School_PostCode, School_Phone_no)\nSTUDENT CHOICE (Choice ID, Student_ID*, School_Name*, Choice)\nNote: should candidates provide other reasonable solutions, please contact your Team Leader.\n\nAlternative 2\n\nFor a four table solution\n\nStudent table\nAward [1] for primary key: student_ID // Do not accept other primary keys\nAward [1] for attributes relating to student eg First_Name\nFamily_Name\nDate_of_birth\nNote: do not penalize additional attributes such as Student_choice.\n\nSchool table\nAward [1] for primary key. Either school_Name or user defined key such as\nSchoollD // Do not accept a composite key\nAward [1] for attributes relating to school such as: School(School_Name)\nSchool_Post_code\nSchool_phone_no\nNote: do not penalize for additional second School_Phone_no field.\n\nStudent choice Table/Instrument table\nAward [1] for primary key. Either Lesson_ID or Instrument_ID // Do not accept a composite key.\nAward [1] for attributes relating to choice such as Student_choice/Instrument choice.\n\nDetails Table/Lessons Table\nAward [1] for primary key. Any ID or composite.\nAward [1] for the correct foreign key in this table.\nNote: This is the only table in which marks can be awarded for the use of a composite [primary] key.\n\nExample of four table solution\nSTUDENT (Student ID, First_Name, Family_Name, Date_of_Birth)\nSCHOOL (School Name, School_PostCode, School_Phone_no)\nSTUDENTCHOICE(Lesson ID, Instrument)\nDETAILS (Lesson ID*, Student ID*, School Name*)\nNote: should candidates provide other reasonable solutions, please contact your Team Leader.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331315,
+        "content": "Identify two tests that should be included in the test plan for this model.",
+        "markscheme": "2NF allows non-prime attributes to be functionally dependent on non-prime attributes which means there are transitive dependencies at 2 NF ;\nWhile 3NF allows non-prime attributes to be functionally dependent only on the primary / super key and is already in 2 NF ;\nTherefore it is not possible for update anomalies to occur when a database is in 3NF;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1167241,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18M.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "175f56b0-b079-4803-b908-2d9b3a450a73",
+    "specification": "With the aid of a diagram, explain how fractal algorithms are able to generate terrain that looks realistic, starting from a simple rectangle.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854017,
+        "content": "Explain how fractal algorithms are able to generate terrain that looks realistic, starting from a simple rectangle.",
+        "markscheme": "Here is the markscheme formatted with LaTeX math and other changes related to fractal algorithms generating realistic terrain:\n\nExplain how fractal algorithms are able to generate terrain that looks realistic, starting from a simple rectangle.\n\nAward marks as shown below up to <marks>4 marks max</marks>.\n\n- Fractal algorithms use recursion/iteration to generate self-similar patterns $\\quad$ <marks>1 mark</marks>\n- Starting with a simple shape (e.g. rectangle), the algorithm subdivides the shape into smaller parts $\\quad$ <marks>1 mark</marks>\n- Each smaller part is then modified/transformed based on a set of rules $\\quad$ <marks>1 mark</marks>\n  - E.g. scaling, rotating, displacing the parts randomly within constraints\n- The process is repeated recursively on the smaller parts to add detail $\\quad$ <marks>1 mark</marks>\n\n<examTip>Mention that the recursive nature and self-similarity of fractals allow for realistic terrain generation by adding detail at finer scales.</examTip>\n\n<note>Do not accept verbatim answers from the Case Study.</note>\n\n<totalMarks>4</totalMarks>58:T4c7,### Method #1\n\nThe quantity and/or direction of diffusion of CO2 and fine particulates could be represented in 3D by the software using:\n\n- Color plots to map the emissions <marks>A1</marks>\n- Over the whole duration of the test in a 3D space <marks>A1</marks>\n- Choosing an intuitive color scheme to show how the density evolves over time <marks>A1</marks>\n\nFor example, plotting 3D points for CO2 with vectors $x$, $y$, $z$, where:\n- $x$ = time\n- $y$ = density of CO2 \n- $z$ = temperature <marks>A1</marks>\n\n<note>Do not accept generic answers that describe the process of 'rendering'</note>\n\n### Method #2\n\nWith relation to the activities that the software of an ECU has to perform, one reason why the auto-diagnostic program in the ECU depends upon the make and model of the vehicle is:\n\n- Different vehicles have different uses, so it doesn't make sense to have the same firmware for different requirements <marks>2 marks</marks>\n\n### Method #3\n\n- Different models operate at different parameters, requiring different algorithms <marks>2 marks</marks>\n\n### Method #4 \n\n- Different countries may have different regulations, therefore requiring country-specific ECUs for the same model/type of car <marks>2 marks</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1128935,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-16M.3.HL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1bd2b445-7a17-4adc-805d-911085142851",
+    "specification": "A healthcare organization creates a model to manage staffing requirements.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458381,
+        "content": "Outline three variables that would be essential in this model.",
+        "markscheme": "- Patient arrival rate <marks>1 mark</marks>\n\n- Average treatment time per patient <marks>1 mark</marks>\n\n- Staff availability <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458382,
+        "content": "Explain why validating the model with real patient data is essential before implementation.",
+        "markscheme": "- Ensures the model accurately reflects real-world requirements <marks>1 mark</marks>\n\n- Avoids under- or over-staffing by providing reliable predictions <marks>1 mark</marks>\n\n- Builds trust in the model's usefulness for future planning <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 879708,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "2820c2c0-cd19-42e5-b301-9a0e88a23c43",
+    "specification": "A town planner is using a computer model to predict the population of a rapidly growing town over the next decade. The current population is 25,000, and the town experienced a growth rate of 7% last year. The planner wants to use this model to anticipate future population sizes and to plan necessary infrastructure and resources.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458406,
+        "content": "State how a basic simulation could be set up to predict the town’s population over the next 10 years using only the current rate of growth.",
+        "markscheme": "- Set initial population at 25,000 <marks>1 mark</marks>\n\n- Multiply by 1.07 each year\n\n- Repeat annually for 10 years\n\n- Apply 7% growth rate each year\n\n<note>Award 1 mark for any reasonable description of a simulation process that includes initial population and applying growth rate repeatedly</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458407,
+        "content": "Identify three additional factors that could affect population growth in the town over the next decade.",
+        "markscheme": "- Identification of birth rate <marks>1 mark</marks>\n\n- Identification of death rate <marks>1 mark</marks>\n\n- Identification of net migration <marks>1 mark</marks>\n\n<note>Other acceptable factors include:\n- Job availability\n- Housing availability \n- Healthcare quality\n- Economic conditions</note>\n\n<examTip>Only three factors are required - no additional marks for listing more</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458408,
+        "content": "Outline how incorporating these three factors could improve the accuracy of the model’s predictions.",
+        "markscheme": "- Birth rate improves accuracy by accounting for population growth through new births <marks>1 mark</marks>\n\n- Death rate refines population predictions by incorporating mortality changes and population decreases <marks>1 mark</marks>\n\n- Migration rate accounts for population changes through movement into/out of the town <marks>1 mark</marks>\n\n<note>Award marks for clear explanation of how each factor improves the model's accuracy</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458409,
+        "content": "Discuss the limitations of using this type of simulation to predict population growth.",
+        "markscheme": "- Assumes constant growth rate which is unrealistic in real populations <marks>1 mark</marks>\n\n- Does not account for economic factors or changes in job availability that could impact population growth <marks>1 mark</marks>\n\n- May not be applicable to new towns/developments that have different growth patterns <marks>1 mark</marks>\n\n- Long-term predictions become increasingly unreliable as natural events/disasters can unexpectedly change trends <marks>1 mark</marks>\n\n<note>Accept other reasonable limitations such as:\n- Impact of policy changes on population\n- Inability to account for sudden population changes/migrations</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458410,
+        "content": "Identify two potential consequences of an inaccurate population growth prediction for town planning, and explain how each could impact the town.",
+        "markscheme": "- Overestimated population growth leads to excess infrastructure spending <marks>1 mark</marks>\n\n- Consequence: wasted funds that could have been used for other town needs <marks>1 mark</marks>\n\n- Underestimated population growth results in resource shortages (e.g., schools, hospitals) and overcrowding <marks>1 mark</marks>\n\n- Consequence: negative impact on town's budget planning and resource allocation <marks>1 mark</marks>\n\n<note>Alternative valid consequences can include:\n- Economic strain from misallocated resources\n- Reduced quality of life due to insufficient/excess amenities</note>\n\n<examTip>Make sure to clearly link each consequence to its specific impact on the town</examTip>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 835533,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3ef3e77d-75c2-4620-962c-8a697b6050e1",
+    "specification": "A specific type of fish lives and breeds in a lake. It is important that the fish population in the lake has stability and does not decrease too much. Each year people who want to fish from the lake are issued licences under the following conditions. - The estimated number of fish in the lake has not fallen by more than 5% over the last five years.\n- The estimated average length of fish is greater than 20 cm. These estimates are based on samples taken throughout the year from random sections of the lake.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331132,
+        "content": "Outline the steps involved in combining and recording the results from five separate samples taken from the lake in one year.",
+        "markscheme": "Award up to [4 max].\n\nGroup the five samples into \"number in sample\" and \"lengths in sample\";\nRecord the total number divided by the number of samples as the representative total for that year;\nLengths added and divided by total number as the average length;\nStore as data for that year;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331133,
+        "content": "Identify the variables needed to create a model that can be used to decide whether or not licences should be issued.",
+        "markscheme": "Award up to [2 max].\n\nDate;\nThe number of fish in the lake (accept \"Amount of Fish\");\n(Average) length of fish in the lake;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331134,
+        "content": "Explain how the model from part could be constructed and used. You should make reference to specific software with which you are familiar.",
+        "markscheme": "Award [1] for using sample data, [1] for correct calculation and [1] for correct decision up to [3 max].\nFor example:\nIn a spreadsheet, date, estimated number of fish, estimated average length\nwould be in columns A - C, one row per year;\nColumn D could hold % decrease since 5 years ($D6=100*(B6-B1)/B1)$;\nNo license if D6<-5;\nNo license if $C6<=20$;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331135,
+        "content": "Discuss how the model may be tested and corrected if necessary.",
+        "markscheme": "Award up to [6 max].\n\nAward [2] for testing the effectiveness of the rules, [2] for how changes could be made if needed.\n\nBy looking at the trend in number of fish;\nChange % up or down if needed;\nAnd size should increase or decrease;\nMaking tolerance bigger or smaller if need be;\nAward [2] for testing the effectiveness of data collection.\nBy sampling more often and comparing for similar yearly results;\nBy sampling in different places and comparing;\nIf results are not very different, improve sampling method;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 776065,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-15M.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "4443fd68-53d1-4c94-9e06-b251104ef1a2",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 330994,
+        "content": "Define the term rendering equation.",
+        "markscheme": "Award [1 mark] for the action/processing taking place and [1 mark] for where it is happening; For example: It evaluates / calculates (by integration) / finds etc. the total amount of light / radians / the intensity of the light (the radiance) / it is the integral equation that gives the light; Being emitted from a point/surface (allow \"bounces off\"); In order to determine the intensity/colour of each point; It finds the sum of; The light emitted and the light reflected from a point; It is used to calculate how light interacts at each point; In order to calculate the amount of light leaving the point; It describes the conservation of energy / light (or equivalent); For light entering and leaving a point/pixel;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 330995,
+        "content": "Outline the use of cels in the construction of a 2D scene.",
+        "markscheme": "Award [1 mark] the idea that a cel contains part of a scene; Award [1 mark] for the idea that cels can be combined or placed on a background to form a frame; For example: Each cel is a transparent sheet which contains one element of a scene / that is drawn on (not rendered) /any example (Note: do not accept verbatim answers from Case Study); Different cels can be overlaid / placed against a background to produce the complete scene; This allows cels to be reused in other scenes; Award both marks for any well-explained example;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1137425,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-16M.3.HL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "469a1464-a98c-4cd1-8065-d546eb2a5f4d",
+    "specification": "The electronic control unit (ECU) of a vehicle is an on-board computer that is constantly monitoring the performance of several components of a vehicle. For example, the ECU:\n\n* controls the functioning of the lights, the brakes, the airbag, and the fuel-level signal\n* permits the scale being changed in some digital displays, such as switching the speedometer from miles/hour to km/hour.\n\nThe software embedded in an ECU receives input data from a variety of sources when it runs auto-diagnostic tests.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854087,
+        "content": "Vehicles are tested for their exhaust gas emissions using simulation software at specialist garages. During a period of 5 minutes, a vehicle with the engine switched on is monitored for emissions of carbon dioxide (CO2) and fine particulates. The software uses 3D visualization techniques to display these parameters on a screen for the whole duration of the test.\n\nExplain how emissions of CO2 and fine particulates could be represented in 3D by the software.",
+        "markscheme": "### Method #1\n\nThe emissions of CO2 and fine particulates could be represented in 3D by the software using the following approach:\n\n- The x-axis could represent time (over the 5-minute test duration) <marks>1 mark</marks>\n- The y-axis could represent the density or concentration of CO2 emissions <marks>1 mark</marks>\n- The z-axis could represent the density or concentration of fine particulate emissions <marks>1 mark</marks>\n\n$$\n\\begin{array}{ccc}\n\\text{Density of} & \\text{Density of} & \\\\\n\\text{fine particulates} & \\text{CO2 emissions} & \\text{Time}\n\\end{array}\n$$\n\nThis 3D representation would allow the visualization of how the emissions of both CO2 and fine particulates evolve over the course of the 5-minute test. <marks>1 mark</marks>\n\n<note>Do not accept generic answers that describe the process of 'rendering'.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854088,
+        "content": "With relation to the activities that the software of an ECU has to perform, suggest **one** reason why the auto-diagnostic program in the ECU depends upon the make and model of the vehicle.",
+        "markscheme": "$58",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854089,
+        "content": "With relation to the activities that the software of an ECU has to perform, identify **two** of the sources that provide input data to the ECU.",
+        "markscheme": "### Sources that provide input data to the ECU\n\n- Crankshaft position sensor <marks>1</marks>\n- Throttle position sensor <marks>1</marks>\n- Mass air flow sensor <marks>1</marks>  \n- Oxygen sensors <marks>1</marks>\n- Knock sensor <marks>1</marks>\n- Coolant temperature sensor <marks>1</marks>\n\n<note>Award <marks>1</marks> for each valid input source identified, up to a maximum of <marks>2</marks>.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 765036,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "4afd9a97-650b-4cba-acc1-b35b77f9dac4",
+    "specification": "An educational institution models student performance to improve curriculum design.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458361,
+        "content": "Define the term data grouping.",
+        "markscheme": "- Data grouping is the organization of similar data items for ease of analysis <marks>1 mark</marks>\n\n- Supports identification of trends within specific categories <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458362,
+        "content": "Provide two examples of data groupings that would be effective in this model.",
+        "markscheme": "- Performance by grade level <marks>1 mark</marks>\n\n- Performance by subject area <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 842363,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "60beeaab-f8f3-4ce0-8773-b6b77ebfe776",
+    "specification": "A city council is using a computer model to predict water usage across different regions during the summer. The model includes several variables that influence water demand, such as temperature, population, and average household size.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458402,
+        "content": "Describe the role of variables in this computer model and explain how they influence the model’s outcomes.",
+        "markscheme": "- Variables represent measurable characteristics that impact the model's predictions <marks>1 mark</marks>\n\n- Variables allow the model to simulate real-world influences on water usage <marks>1 mark</marks>\n\n- Example: Temperature can influence higher water demand during hotter days <marks>1 mark</marks>\n\n- Population affects total water usage based on the number of residents per region <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458403,
+        "content": "Identify two limitations of using this model to predict water usage and discuss how these limitations might affect the accuracy of the predictions.",
+        "markscheme": "- Limitation 1: Models may rely on historical data that may not represent future patterns accurately <marks>1 mark</marks>\n\n- Impact: This affects accuracy if current conditions differ significantly from past conditions <marks>1 mark</marks>\n\n- Limitation 2: Models often simplify complex systems, ignoring minor factors that could influence outcomes <marks>1 mark</marks>\n\n- Impact: Sudden changes in water usage due to festivals or events might not be accounted for <marks>1 mark</marks>\n\n<note>Award marks for any reasonable limitation and corresponding impact on accuracy</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458404,
+        "content": "The city council wants to improve the accuracy of its predictions. Suggest two additional variables that could be included in the model to better predict water usage during the summer.",
+        "markscheme": "- Economic factors such as income levels, as they can influence water conservation habits <marks>1 mark</marks>\n\n- Water restriction policies to simulate their impact on reducing demand during peak periods <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458405,
+        "content": "Discuss how the accuracy of each variable’s data impacts the reliability of the model’s predictions. Provide one example to illustrate your answer.",
+        "markscheme": "- Accurate data ensures each variable correctly reflects its influence on water demand <marks>1 mark</marks>\n\n- Inaccurate data can lead to flawed predictions, reducing model reliability <marks>1 mark</marks>\n\n- Example: An incorrect temperature forecast would overestimate or underestimate water usage, affecting the council's ability to prepare resources efficiently <marks>1 mark</marks>\n\n<examTip>Support your discussion with a clear, relevant example that shows the impact of data accuracy</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 782392,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6b89a9ff-932f-4c14-b41d-ee641506a818",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 330996,
+        "content": "Compare the process of tweening with the process of morphing.",
+        "markscheme": "Award marks as shown below up to [4 marks max]. Award [3 marks max] if the two processes are treated separately. Note: Do not accept verbatim answers from the Case Study. General Process: Tweening / Morphing / Both processes involve interpolating / producing intermediate frames between key frames / two frames; Tweening / Morphing / Both techniques involve the use of corresponding points / avars / attributes (note: can imply corresponding); In order to smooth the transition (between the start and finish frames) / to give the illusion of movement; Application: Tweening produces in-between frames at different moments in the same scene / allow an example; Whereas morphing produces intermediate steps between two distinctly different images / allow an example; Note: - Acceptable examples: Moving/scaling/rotating the same object (tweening); changing one face (object) to a different face (object) (morphing). - Unacceptable examples (too vague): 3D animation (tweening); changing between two visual states (morphing). Algorithms: Tweening involves different algorithms depending upon the attribute being addressed; Morphing (algorithm) also involves distortion of the first scene/face to fit the shape of the second (distortion does not take place in tweening);",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 330997,
+        "content": "Explain why animators have to be aware of the degree of realism provided by their animations in order to avoid the uncanny valley effect.",
+        "markscheme": "The uncanny valley is a feeling of unease felt by viewers; When the realism is almost 100% but not quite; That is between a \"cartoon effect\" and photorealism (or equivalent); Animators must either stop short of this level / maintain a cartoon effect (allow example); So that viewers empathise with the characters (Note: Do not accept verbatim answers from the Case Study); Or go past it / create animation at a level of photorealism (allow example); Only award a maximum of [3] if the qualifiers (or equivalent) of \"cartoon effect\" and \"photorealism\" are omitted.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179911,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-16M.3.HL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "822c182f-0740-4ee3-b6b8-4baffba0559e",
+    "specification": "A school district models student performance to improve educational strategies.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458343,
+        "content": "Define the term variable in a computer model.",
+        "markscheme": "- A variable is an element in a model that can change and affect outcomes <marks>1 mark</marks>\n\n- It represents characteristics that vary within a system (e.g., test scores) <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458344,
+        "content": "Identify three possible variables that would be relevant in this model.",
+        "markscheme": "- Student attendance to track consistency <marks>1 mark</marks>\n\n- Test scores for performance assessment <marks>1 mark</marks>\n\n- Hours of study per week as a factor in student outcomes <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458345,
+        "content": "Explain how grouping data by semester can improve the model’s effectiveness.",
+        "markscheme": "- Grouping by semester helps identify patterns in student improvement or decline over time <marks>1 mark</marks>\n\n- Enables focused analysis on factors impacting performance in shorter intervals <marks>1 mark</marks>\n\n- Simplifies comparison across different time frames for targeted interventions <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 756754,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "86570bd2-7205-4bf7-9c74-85de0121f359",
+    "specification": "Climate is cyclical as well as being affected by other factors.\n\n(a) Explain what is meant by the term \"climate\". [2]\n\n(b) Describe how the Earth's climate has changed over the past 800,000 years. [3]\n\n(c) Explain how the Milankovitch cycles affect the Earth's climate. [4]\n\n(d) Discuss the extent to which human activities have contributed to climate change. [6]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854354,
+        "content": "Identify four factors that could be used to define the current weather in a particular area on a particular day.",
+        "markscheme": "### Method #1\n\n- <marks>1 mark</marks> Temperature\n- <marks>1 mark</marks> Precipitation (rain/snow)\n- <marks>1 mark</marks> Wind speed\n- <marks>1 mark</marks> Cloud cover\n\n### Method #2\n\n- <marks>1 mark</marks> Humidity\n- <marks>1 mark</marks> Atmospheric pressure\n- <marks>1 mark</marks> Visibility\n- <marks>1 mark</marks> Dew point\n\n<note>Award 1 mark for any four valid factors that define weather conditions.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854355,
+        "content": "Suggest how values for these factors could be presented to show weather patterns over one year.",
+        "markscheme": "<markscheme>\n### Method #1\n\n- <marks>1 mark</marks> Use a line graph with the x-axis representing the months/dates and the y-axis representing the values of the weather factors.\n- <marks>1 mark</marks> Use a bar chart or histogram with the x-axis representing the months/dates and the bars representing the values of the weather factors.\n- <marks>1 mark</marks> Use a table or spreadsheet with rows representing the months/dates and columns representing the different weather factors.\n\n### Method #2 \n\n- <marks>1 mark</marks> Use a polar area chart or radar chart with each axis representing a different weather factor and the data points showing the values for each month/date.\n- <marks>1 mark</marks> Use a heat map or color-coded calendar where each day is represented by a color corresponding to the values of the weather factors.\n\n<examTip>Remember to clearly label the axes, provide a legend or key, and choose an appropriate scale for the data.</examTip>\n\n<totalMarks>5</totalMarks>\n</markscheme>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854356,
+        "content": "Outline how a computer system could be used to detect displacement trends in climate change.",
+        "markscheme": "<markscheme>\n### Method #1\n- <marks>1 mark</marks> for mentioning the use of a database/data storage system to store climate data over time\n- <marks>1 mark</marks> for describing how the data can be analyzed to detect trends/patterns (e.g. using statistical analysis, data visualization, machine learning models)\n- <marks>1 mark</marks> for mentioning the use of computer simulations/models to predict future climate trends based on the data\n\n### Method #2  \n- <marks>1 mark</marks> for mentioning the use of remote sensing technologies (e.g. satellites, drones) to collect climate data\n- <marks>1 mark</marks> for describing how the collected data can be processed and analyzed by computer systems\n- <marks>1 mark</marks> for mentioning the use of geographic information systems (GIS) to visualize and analyze spatial climate data\n\n<commonMistake>\nFailing to recognize the role of computer systems in data collection, storage, analysis, and modeling for detecting climate change trends.\n</commonMistake>\n\n<examTip>\nEmphasize the specific capabilities of computer systems in handling large amounts of data, performing complex calculations, and simulating future scenarios, which are essential for detecting and predicting climate change trends.\n</examTip>\n</markscheme>\n<totalMarks>6</totalMarks>5d:T782,A water authority supplies water to its customers. The amount of water supplied to each customer is measured by a meter. There are two types of meter; an old meter and a new meter.\n\nThe water authority also provides sewage services. This is when waste water is returned from the customers’ houses to a central processing plant. Only the new meter is able to estimate the amount of waste water returned.\n\nThe authority reads the meters annually and the charges for these services are sent to the customers.\n\nThe annual charges to customers are calculated using a model that takes into account the following variables:\n\n`METER_TYPE`  \nThe type of meter which can be either old or new.\n\n`WATER_IN`  \nThe reading displayed on both meters (the reading is a 6-digit display in litres) which is used to measure the volume of water supplied.\n\n`WATER_OUT`  \nThe reading displayed on the new meter only (the reading gives a 6-digit integer display in litres) which is used in estimating the volume of waste water returned to the sewage system.\n\n`INFRA_CHARGE`  \nThe cost of maintaining the infrastructure for supplying water and providing the sewage service. This is an annual charge of $204.80. This amount is reduced by 10 % if a new meter is used.\n\nThe digital displays on each meter function as follows:\n\n*   The digital display on each meter increments by one every time a litre of water passes.\n*   If the display reaches its maximum value it resets to 0 and then continues to function as before.\n\nThe rules for calculating the annual bill for each household are as follows:\n\n*   The price for each litre of water supplied is $1.90.\n*   The total annual bill is the sum of the charge for the water supplied and the infrastructure charge.\n*   If the household has a new meter and at least 95 % of the water supplied is returned to the sewage system, then the infrastructure charge for that household is reduced by 10 %.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854357,
+        "content": "Discuss the advantages and disadvantages of using the results from a computer simulation to predict long term climate change.",
+        "markscheme": "### Advantages\n\n- Computer simulations can model complex systems and interactions that are difficult to study in the real world <marks>1 mark</marks>\n- Simulations allow testing of different scenarios and parameters to understand their effects <marks>1 mark</marks>\n- Large amounts of data can be processed and analyzed efficiently <marks>1 mark</marks>\n\n### Disadvantages\n\n- Simulations rely on assumptions and simplifications, which may not accurately represent real-world conditions <marks>1 mark</marks>\n- Input data and model parameters may contain uncertainties or errors, leading to inaccurate results <marks>1 mark</marks>\n- Complex systems like climate change involve many interrelated factors that may not be fully captured in simulations <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149275,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-15M.2.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "89601eb3-f9a5-4157-a55b-19c7d66ca715",
+    "specification": "A local wildlife reserve wants to model animal populations within the park.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458339,
+        "content": "(a) (i) Define the term system in the context of computer modeling.",
+        "markscheme": "- A system is an organized set of interrelated components or elements <marks>1 mark</marks>\n\n- In modeling, it is used to represent a real-world process or entity that can be analyzed or simulated <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458340,
+        "content": "(a) (ii) Identify one benefit of using a model to study animal populations.",
+        "markscheme": "- Enables prediction of population trends, which aids in resource planning <marks>1 mark</marks>\n\n- Allows testing of conservation strategies virtually before real-world application <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458341,
+        "content": "(b) Outline two variables that would be essential in this population model.",
+        "markscheme": "- Birth rate to simulate population growth <marks>1</marks>\n\n- Predation rate to model natural population decline <marks>1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458342,
+        "content": "(c) Explain why it is necessary to validate this model before implementation.",
+        "markscheme": "- Validation checks if the model correctly reflects real-world animal behavior and population changes <marks>1 mark</marks>\n\n- Reduces risk of errors when used for planning <marks>1 mark</marks>\n\n- Ensures predictions are reliable for conservation efforts <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 854005,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8b3971f5-a7d0-424d-b02d-8e81a8cb0dd6",
+    "specification": "An agricultural organization models crop yield based on weather and soil conditions.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458354,
+        "content": "Identify three variables crucial to this crop yield model.",
+        "markscheme": "- Rainfall levels <marks>1 mark</marks>\n\n- Soil fertility <marks>1 mark</marks>\n\n- Average temperature <marks>1 mark</marks>\n\n<note>Maximum 3 marks total</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458355,
+        "content": "Explain why testing different combinations of these variables is important.",
+        "markscheme": "- Testing combinations allows for understanding interactions between factors (e.g., high rainfall with poor soil) <marks>1 mark</marks>\n\n- Reveals which factors most significantly impact yield <marks>1 mark</marks>\n\n- Enables preparation for varied environmental conditions <marks>1 mark</marks>\n\n<note>Maximum 3 marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 854351,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8c95070a-dd6c-40ad-b3f6-7cb0104515f0",
+    "specification": "A new town has experienced population growth of 7% over the past year, which is more than was expected. At present there are 25000 inhabitants. For the town planner, it is important to predict the future population size in the town.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331083,
+        "content": "State how a simulation could be set up to predict the population over the next 10 years using only the current rate of growth.",
+        "markscheme": "Input the current population. For each successive year, multiply the previous year by 1.07 / increase by $7\\%$;\n[1 mark]",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331084,
+        "content": "Identify three factors that affect population growth in a town.",
+        "markscheme": "Award up to [3 marks max].\n\nChange in birth rate;\nChange in death rate;\nImmigration;\nEmigration;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331085,
+        "content": "Outline an improvement to the simulation that could be made using the three factors you identified in part .",
+        "markscheme": "Award up to [3 marks max]. Award [1 mark] for each of the factors included in a logical way.\n\nExample:\nBuild up percentage change from rise in birth rate;\n(Use previous trend figures to change the birth rate over the 10 years;)\nMinus the death rate;\n(Use previous trend figures to change the death rate over the 10 years;)\nSeen from registry;\nImmigration - most difficult to predict but could work on figures in similar new towns to give an average number/percentage rise;\nAny planned new factories/companies or known redundancies could be factored into immigration/emigration;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331086,
+        "content": "Discuss the accuracy of simulating population growth in this way.",
+        "markscheme": "Award [2 marks] for each source of inaccuracy which is discussed, up to [4 marks max]. A list of four or more which are not elaborated should get no more than [3 marks max].\n\nExample:\nThis method assumes that the change in population can be expressed as a combination of factors listed above;\nBut there are many other factors that have not been included such as economic climate of the country;\nIt also assumes a ten year span can be calculated on past figures;\nWhereas a new town has different population patterns from an established one;\nFor example the early years could see an influx which stops after a short while/or the opposite - takes time to get established;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331087,
+        "content": "Predict two social consequences of an inaccurate simulation of population growth in a town.",
+        "markscheme": "Award [1 mark] for each consequence identified and [1 mark] for a description, up to [4 marks max].\n\nExample:\nPredicted population is used to build schools/hospitals;\nIf the population is far greater there will not be enough services - if it is smaller then too much money will have been invested and the community could have economic problems;\n[4 marks]",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 790879,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-14N.2.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "95f2bc06-0190-438d-bfe8-0805e41175bd",
+    "specification": "A school district uses a model to track resource allocation for each school.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458356,
+        "content": "Outline two variables relevant to this model.",
+        "markscheme": "- Number of students per school <marks>1 mark</marks>\n\n- Current resources per school <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458357,
+        "content": "Explain one benefit of grouping resources by type (e.g., textbooks, equipment).",
+        "markscheme": "- Grouping by type enables easy analysis of shortages or surpluses in specific resources <marks>1 mark</marks>\n\n- Simplifies reallocation when required <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458358,
+        "content": "Describe a limitation of using such a model for resource distribution.",
+        "markscheme": "- May not account for unique needs of each school, leading to potential inequities <marks>1 mark</marks>\n\n- Could oversimplify the demand by focusing on averages rather than individual needs <marks>1 mark</marks>\n\n- Model may lack flexibility for sudden changes in student numbers <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 856394,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9a12295b-4bbe-4699-881c-fbb3dff7986d",
+    "specification": "$5d",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 14600,
+        "content": "Identify the possible range of values **and** their data type for each of the above variables.",
+        "markscheme": "_Award up to **\\[3 max\\]**_.  \n_Award **\\[1\\]** for **correctly** indicating type, and values expected, for each variable up to **\\[3 max\\]**_;\n\n“`MeterType`”, String/char; “old”,”new”;  \n“`WaterVol`”, Integer; 0–999999;  \n“`InfraCharges`”, Currency/Float /Double; 184.32–204.80;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 14601,
+        "content": "Outline how the yearly supply of water is calculated.",
+        "markscheme": "Making use of both the previous and new readings;  \nCalculating the difference between them;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 14602,
+        "content": "Construct the pseudocode that will calculate the annual bill for a household based on the information given above. You should introduce any new variables where necessary.",
+        "markscheme": "_Award up to **\\[7 max\\]** as follows_:  \nInvolving previous readings;  \nCalculation of water supplied **\\[2\\]** – allow **\\[1\\]** if correct apart from the reset;  \nSeparate code for use of new meter;  \nCorrect reduction of infrastructure charge **\\[2\\]** – allow **\\[1\\]** for an attempt to calculate this;  \nCalculation of final bill;\n\n_**Example**_:\n\nhouseholdBill(OLD\\_WATER\\_IN, OLD\\_WATER\\_OUT)  // the previous   \n                                            // meter readings  \nINFRACHARGE = 204.80  \n    if WATER\\_IN > OLD\\_WATER\\_IN // allows for possible   \n                               // resetting of meter   \n                               //reading to 0  \n        WATER\\_SUPPLIED = WATER\\_IN – OLD\\_WATER\\_IN  \n    else  \n        WATER\\_SUPPLIED = 1000000 – OLD\\_WATER\\_IN + WATER\\_IN  \n    end if  \n  \nif METER\\_TYPE = 'new' // possible reduction in sewage charges   \n                      // if new meter is used  \n    if WATER\\_OUT > OLD\\_WATER\\_OUT  \n        WATER\\_RETURNED = WATER\\_OUT – OLD\\_WATER\\_OUT  \n    else  \n        WATER\\_RETURNED = 1000000 – OLD\\_WATER\\_OUT + WATER\\_OUT  \n    end if  \n    if WATER\\_RETURNED > 0.95 \\* WATER\\_SUPPLIED  \n        INFRACHARGE = INFRACHARGE \\* 0.9  \n    end if  \nend if  \n  \nBILL = WATER\\_SUPPLIED \\* 1.9 + ",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 14603,
+        "content": "Identify **three** possible measures that customers could take to reduce their infrastructure charge.",
+        "markscheme": "Changing to a new meter (if they have an old one);  \nNot using the supplied water for watering the garden etc.;  \nDiverting rain water into the waste/sewage system;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157025,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a343fa05-c447-4bcd-9fa5-57916f42ffd3",
+    "specification": "A railway company has ticket machines and manually operated ticket offices in all of its stations. There are two types of ticket machine:\n\nType 1: where tickets which have been purchased online can be collected.\n\nType 2: where tickets can be bought by selecting a journey and date.\n\nThe ticket offices are manned by employees who sell and renew season tickets and can also carry out the same functions as the Type 2 ticket machines. The distribution of machines and ticket offices at each station causes some problems.\n\nCustomers complain that:\n- the ticket offices are often closed when they are needed\n- during busy periods they have to wait too long at the ticket machines and sometimes miss trains that they have already booked online\n\nThe railway company decides to run computer simulations to compare different ways of organizing the numbers and types of machines and ticket offices in one particular station.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854059,
+        "content": "Explain the difference between a model and a simulation in relation to this scenario.",
+        "markscheme": "$5f",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854060,
+        "content": "Identify the data that is needed to run the simulations.",
+        "markscheme": "<marks>1 mark</marks> for identifying aircraft specifications/performance data:\n- Aircraft dimensions/weight\n- Engine thrust/fuel consumption\n- Aerodynamic properties\n- Flight control systems\n\n<marks>1 mark</marks> for identifying environmental/operational data:\n- Weather conditions (wind, temperature, etc.)\n- Airport/airspace data\n- Flight plans/procedures\n- Air traffic control communications",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854061,
+        "content": "Outline an efficient method of data collection for this scenario.",
+        "markscheme": "<markscheme>\n### Method #1\n\n- Use sensors to collect real-time data from actual aircraft during flights <marks>1 mark</marks>\n- Collect data on various parameters such as altitude, speed, engine performance, etc. <marks>1 mark</marks>\n\n### Method #2\n\n- Interview experienced pilots and gather information on their experiences and reactions in different scenarios <marks>1 mark</marks>\n- Analyze flight data recorder (black box) data from previous flights to understand aircraft behavior <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>\n</markscheme>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854062,
+        "content": "Outline how different combinations of machines and ticket offices can be simulated using the data collected.",
+        "markscheme": "### Method #1\n\n- Collect data on the number of machines and ticket offices available <marks>1 mark</marks>\n- Collect data on the arrival rate of customers and service rates <marks>1 mark</marks>\n- Use a queueing model or simulation software to model different combinations of machines and ticket offices <marks>1 mark</marks>\n\n### Method #2\n\n- Develop a computer simulation program to model the ticket office scenario <marks>1 mark</marks>\n- Input data on the number of machines, ticket offices, arrival rates, and service rates <marks>1 mark</marks>\n- Run the simulation with different combinations of machines and ticket offices to analyze performance metrics like waiting times and queue lengths <marks>1 mark</marks>\n\n<note>Maximum 3 marks</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854063,
+        "content": "Suggest one criterion which could be used to compare the results of the simulations.",
+        "markscheme": "### Method #1\n\n<marks>1 mark</marks> for suggesting a criterion related to the accuracy or realism of the simulation, such as:\n- How closely the simulated flight dynamics match real-world conditions\n- The level of detail or fidelity in rendering the 3D landscape\n\n<marks>1 mark</marks> for suggesting a criterion related to the performance or efficiency of the simulation, such as:\n- The frame rate or smoothness of the rendered visuals\n- The computational resources (CPU, GPU, memory) required to run the simulation in real-time\n\n### Method #2\n\n<marks>1 mark</marks> for suggesting a criterion related to the user experience or training effectiveness, such as:\n- How immersive or realistic the simulation feels to the pilot\n- The ability of the simulation to accurately recreate challenging flight scenarios\n\n<marks>1 mark</marks> for suggesting a criterion related to the flexibility or customizability of the simulation, such as:\n- The ability to easily modify terrain, weather conditions, or other variables\n- The range of aircraft models or configurations that can be simulated\n\n<examTip>Remember to focus your criterion on aspects that are relevant to evaluating and comparing the performance or quality of the flight simulations.</examTip>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854064,
+        "content": "Discuss the validity of using the simulations of this station to install ticket systems in other stations.",
+        "markscheme": "Award up to <marks>4 marks</marks> for a relevant discussion. For example:\n\n- The simulation may not be valid for other stations as each station layout is different <marks>1</marks>\n- Factors such as passenger flow, entrance/exit locations, and station size may vary <marks>1</marks>\n$$\n\\text{Therefore, separate simulations would be needed for each station} \\\\\n\\text{to accurately model the ticket system requirements} \\\\ <marks>1</marks>\n$$\n- However, the same underlying simulation principles/software could be used <marks>1</marks>\n- With appropriate adjustments made for the specific station layout and conditions\n\n<note>Do not award marks for simply stating it is valid/not valid without justification</note>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 764866,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-16M.2.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a9f4bd95-5a92-42e6-9c8a-6f7ccc77d749",
+    "specification": "Many health agencies are using simulations in an attempt to understand how their resources could be used in the future. With many countries experiencing aging populations, health agencies have worked with computer scientists to develop simulations that will enable them to manage their resources more effectively.\n\nOne of the key features of these simulations is the development of \"what-if\" models.\n\nThe following variables can be considered as part of a model to be used to simulate the management of an aging population:\n\n* quality of health education\n* lifestyle choices such as smoking\n* residential region.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854029,
+        "content": "Describe the main features of a “what-if” model.",
+        "markscheme": "### Main Features of a \"What-If\" Model\n\n- Data is entered into a rule-based environment <marks>1 mark</marks>\n- The rules may be kept the same and the nature of the data input may be varied <marks>1 mark</marks>\n- Or the data that is input may remain the same and the rules may be varied <marks>1 mark</marks>\n- Which allows for a range of possible scenarios to be investigated <marks>1 mark</marks>\n\n<note>Award \\[4 max\\]</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854030,
+        "content": "Identify **three** other variables that could be included in this model.",
+        "markscheme": "### Identify three other variables that could be included in this model\n\n- Life expectancy <marks>1 mark</marks>\n- Gender <marks>1 mark</marks>\n- Availability of life-extending treatments <marks>1 mark</marks>\n- Genetic information <marks>1 mark</marks>\n\n<note>Allow other appropriate answers</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854031,
+        "content": "Explain the ethical issues that may arise from the collection of information for this model.",
+        "markscheme": "### Ethical Issues\n\n- Invasion of privacy <marks>1 mark</marks>\n- To get the best quality model, sensitive personal data will need to be collected <marks>1 mark</marks>\n- Trade-off between the benefits of this model and level of intrusion into people's lives <marks>1 mark</marks>\n- Especially if the data is being shared with third parties <marks>1 mark</marks>\n- <examTip>Discuss both sides of the privacy vs. benefit argument</examTip> <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854032,
+        "content": "Explain why the model would be converted to a simulation.",
+        "markscheme": "### Method #1\n\nTo handle uncertainty and provide ranges of expected outputs <marks>1 mark</marks>\n- e.g. repeatedly inputting data drawn from random samples of plausible input values\n\nTo look at the predicted spread of outcomes over time <marks>1 mark</marks>\n- consider the use of simulation in the analysis of queues\n\n### Method #2\n\nA simulation is considered to be a representation of a model over time <marks>1 mark</marks>\n- This means that the simulation can be used over a longer period of the development life cycle\n- It can be used to assist with stages such as the implementation stage",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166897,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "aab63d0a-f754-4985-9cb2-2744991a3521",
+    "specification": "A traffic authority is modeling rush hour congestion on major highways.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458349,
+        "content": "Identify four key variables that would be relevant in this model.",
+        "markscheme": "- Vehicle count per hour <marks>1 mark</marks>\n\n- Average speed <marks>1 mark</marks>\n\n- Road capacity <marks>1 mark</marks>\n\n- Incidents or accidents <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458350,
+        "content": "Explain why changes in one of these variables could affect the model’s output.",
+        "markscheme": "- Increase in vehicle count will likely lead to higher congestion levels <marks>1 mark</marks>\n\n- This affects overall travel time predictions <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 822676,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "abbf4da6-d783-474c-974d-ef1db2a2ddf1",
+    "specification": "The amount of an antibiotic medicine given to a patient in each dose depends on the weight, in kg, and the age of the patient at the start of the treatment. The amount to be given to different patients is calculated as follows: | Age | Amount of medicine per kg |\n| :--- | :--- |\n| 18-40 | 1.50 mg |\n| 41-60 | 1.75 mg |\n| over 60 | 2 mg |",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331077,
+        "content": "Calculate the amount in each dose to be given to a patient who is 20 years old and weighs 50 kg.",
+        "markscheme": "$$50 \\times 1.5=75 \\mathrm{mg}$;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331078,
+        "content": "State the variables and calculation needed to model the amount required for a patient.",
+        "markscheme": "Award [1 mark] for the variables and [1 mark] for the calculation.\n\nVariables: age, weight, amount;\nCalculation: $(\\text{total amount})=(\\text{weight}) \\times (\\text{amount per kg for their age group})$;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331079,
+        "content": "Construct an algorithm that uses this model to create a list of days, times and amount in each dose to be taken by a patient, assuming that the first dose is given at 8:00 on the morning of day1. The list should refer to the dates as day1, day 2 etc and the times should be in 24-hour format.",
+        "markscheme": "Award marks as follows, up to [4 marks max].\n\nAward [1 mark] for correct inputs.\nAward [1 mark] for calculating amount.\nAward [1 mark] for correct day loop.\nAward [1 mark] for correct time loop.\n\nExample:\ninput weight, age\ncalculate amount\noutput amount, \"to be taken at these times\"\nloop day from 1 to 10\n    output day\n    loop time from 0 to 2\n        output 8 + time*8\n    end loop\nend loop",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331080,
+        "content": "With reference to any software with which you are familiar, explain how a model could be constructed to calculate the amount of medicine in the blood of a particular patient immediately after each amount is given.",
+        "markscheme": "Award [2 marks] for describing how the software is used and [2 marks] for correct calculations. Spreadsheet is most likely to be used (the only one compulsory in the guide) but accept any suitable software reference.\n\nExample: (using a spreadsheet, description or illustration)\nConstruct column headings to show dose number (day and time) and amount of dose given (calculated from age and weight);\nAmount in blood at the moment in one (last) column;\nFirst dose entered is the first amount;\nFrom second dose onwards;\n$(\\\text{amount})=(\\\text{first dose})+(0.2 \\\times(\\\text{previous amount}))$;\nCopy down to last dose;\n\n| Dose # | Dose Given | Amount in Blood |\n| :--- | :--- | :--- |\n| 1 | D | = B2 |\n| 2 | D | $= B2+0.2*C2$ |\n| 3 | D | (copy down) |\n| 4 | D | etc. |\n\nExample: (using Insightmaker.com - a free simulation download)\nSet [initial] to dose calculated from weight and age;\nSet variable [amount] to initial dose;\nSet equation to [initial] $+0.2^{*}$ [amount];\nNumber of simulations $=29$ (accept 30);\nRun simulation to see graph or table of amounts;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331081,
+        "content": "Identify the effect of input errors that could occur in this model.",
+        "markscheme": "Award [1 mark max].\n\nInput errors that could occur are age category and weight.\n\nExample:\nIf input age was not within the categories due to mistyping then no dose would be given;\nIf weight was wrongly measured or rounded then the wrong dose could be given;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331082,
+        "content": "Suggest a suitable way of checking the accuracy of the model.",
+        "markscheme": "By measuring medicine levels in the blood at each dosage;\n\nAnd calculating/checking with the results expected from software;\nErrors in the input or in the model can be identified;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1158011,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-14N.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b281a5a0-57a2-42d6-b114-c365bb47329d",
+    "specification": "A manufacturing company that produces several products is using spreadsheet software to model its finances. This includes calculations that will estimate different quantities including the profit that the company will make in future years.\n\nThe model involves the use of spreadsheet software which will be organized using different sheets for different areas of the company's finances. Previously less sophisticated methods were used to keep track of costs and sales.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854334,
+        "content": "By including examples where appropriate, describe a basic structure for this model.",
+        "markscheme": "### Basic Structure\n\n- Different sheets will be dedicated to different categories, e.g. salaries, running expenses, sales, different products, different months etc. <marks>2 max</marks>\n<note>Award [2 max] for identifying at least two categories</note>\n\n- Each sheet will contain a list of items for that category including associated values\n- Formulas will be included as necessary\n- Each sheet/category will include a formula that totals the values in that category\n- Intermediate values will be calculated, e.g. tax to be paid\n- The final profit will be determined from the previous totals\n\n<marks>6 max</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854335,
+        "content": "The company has established certain profit targets that it wishes to achieve over the next three years.\n\nExplain how this model can be used to investigate different strategies that will reach these targets.",
+        "markscheme": "### Method #1\n\nDifferent (\"what-if\") scenarios can be run; <marks>1 mark</marks>\nIn which the values of different variables are changed; <marks>1 mark</marks>\nFor example, the number of items sold / the increase in the level of salaries; <marks>A1</marks>\n\n<note>Award [2 max] for identifying at least two items</note>\n\nSelling prices/other (acceptable) parameters can be adjusted to achieve the desired profit; <marks>1 mark</marks>\n\n<marks>Award up to [4 max]</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854336,
+        "content": "Suggest how the reliability of the model could be tested.",
+        "markscheme": "### Method #1\n\nFigures from previous years can be entered into the model; <marks>1 mark</marks>\nWith the results checked against the previously calculated results; <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149270,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b4080048-a322-47aa-81f0-7e967f4c3c95",
+    "specification": "Here's the formatted question in markdown:\n\n_EnviroBuild_ is a construction company that recently purchased land. It has permission to build either small houses **or** large houses but not both types of house. The maximum number of small houses that can be built is 10. The maximum number of large houses that can be built is five.\n\nThe cost of building the houses is calculated using a model with the following three variables:\n\n`House_Type`: The type of house (small or large).\n\n`House_Num`: The number of houses to be built.\n\n`Profit`: The total sales revenue minus the land costs, labour costs and material costs.\n\nThe decision whether to build small houses or large houses is a purely financial one and is based on the following information:\n\n* A single payment of $500 000 for the land, regardless of whether 10 small houses or five large houses are to be built.\n* The revenue from each house sale will be $220 000 for a small house and $400 000 for a large house.\n* The labour costs will be $2500 per day, regardless of the type of house built.\n* It will take 17 days to build each small house and 23 days to build each large house.  \n  Houses are built sequentially so that they can be sold as soon as they are completed.\n* The material costs will be $100 000 for each small house and $190 000 for each large house.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854065,
+        "content": "Construct a spreadsheet model that shows the total profit for the chosen type of house. The user must input the `House_Type`and `House_Num`to calculate the total profit.",
+        "markscheme": "### Method #1\n\n- Award <marks>1 mark</marks> for including `HOUSE_TYPE` and `HOUSE_NUM` as input\n- Award <marks>1 mark</marks> for calculating total revenue:\n  - Sales_price * House_Num based on the If statement\n- Award <marks>1 mark</marks> for calculating the number of days for each project:\n  - Correct number of days * house_num\n- Award <marks>1 mark</marks> for calculating the labour costs:\n  - NUM_DAYS * 2500\n- Award <marks>1 mark</marks> for calculating material costs:\n  - Checking the HOUSE_TYPE and then multiplying HOUSE_NUM by the correct material cost\n- Award <marks>1 mark</marks> for calculating the profit:\n  - Deducting all of the costs from the revenue\n\n### Method #2\n\n<note>Accept cell references such as B3 instead of variables</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854066,
+        "content": "Outline **two** validation tests that should be included in the test plan for this spreadsheet model.",
+        "markscheme": "### Validation Test 1\n<marks>1 mark</marks>\nType test for `HOUSE_TYPE`\n- Normal: 's' or 'l' (small or large)\n- Abnormal: 'm' (medium)\n\n### Validation Test 2\n<marks>2 marks</marks>\nRange test for `HOUSE_NUM`\n- Normal: `HOUSE_NUM` = 5\n- Abnormal: `HOUSE_NUM` = 12\n- Extreme: `HOUSE_NUM` = 6 or `HOUSE_NUM` = 10\n\n<note>Maximum 2 marks if testing for Boolean values instead of 's', 'l', 'm'</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854067,
+        "content": "Identify the data types for the `House_Type`, `House_Num`and `Profit`variables.",
+        "markscheme": "### Part 1\n\n_Award **<marks>1</marks>** for including `HOUSE_TYPE` and `HOUSE_NUM` as input_\n\n_Award **<marks>1</marks>** for calculating total revenue;_  \n`REVENUE`: _Award **<marks>1</marks>** for Sales_price \\* House_Num based on the If statement_\n\n_Award **<marks>1</marks>** for calculating the number of days for each project_  \n`NUM_DAYS`: _Award **<marks>1</marks>** for the correct number of days \\* house_num._\n\n_Award **<marks>1</marks>** for calculating the labour costs_  \n`LABOUR_COSTS`: _Award **<marks>1</marks>** for NUM_DAYS \\* 2500_\n\n_Award **<marks>1</marks>** for calculating material costs_  \n`MATERIAL_COSTS`: _Award **<marks>1</marks>** for checking the HOUSE_TYPE and then multiplying HOUSE_NUM by the correct material cost._\n\n_Award **<marks>1</marks>** for calculating the profit_  \n`PROFIT`: _Award **<marks>1</marks>** for deducting all of the costs from the revenue._\n\n<note>Accept cell references such as B3 instead of variables</note>\n\n### Part 2\n\n_Award **<marks>2 max</marks>** for each variable tested._  \n_Award **<marks>1</marks>** for the type of test and **<marks>1</marks>** for example test data_.\n\nType test for `HOUSE_TYPE`  \nNormal: s or l / small or large; Abnormal: m / medium.  \nIf Boolean has been used Normal: True or False; Abnormal: \"small\"\n\nRange test for `NUM_HOUSES`  \nNormal `HOUSE_NUM` = 5 / Abnormal `HOUSE_NUM` = 12 / Extreme `HOUSE_NUM` = 6 or `HOUSE_NUM` = 10\n\n<note>Accept any testing that relates to normal data, extreme data, abnormal data.</note>\n\n### Part 3\n\n_Award **<marks>3 max</marks>**_.  \n`House_Type`: char/string/Boolean;  \n`House_Num`: integer;  \n`Profit`: fixed-point decimal/currency/float/double;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854068,
+        "content": "To finance this project, _EnviroBuild_ took out a bank loan of $400 000 and will be required to pay interest on this loan. The project starts on 1 January 2021.\n\nThe following steps are used to calculate the total profit:\n\n*   Read the `Profit`variable and the `No_of_Days`variable from the spreadsheet model in (b).\n*   Calculate the number of months that the project will take.\n    *   There are no partial months.\n    *   For example, if a project finished on 1 July 2021, the loan interest rates will include July: the project will last for 7 months.\n*   The rate of interest on the bank loan of $400 000 is 1 % per month.\n*   The land tax is $500 per month.\n\nConstruct the pseudocode that will calculate the profit after these additional costs have been considered. You can introduce any new variables, if necessary.",
+        "markscheme": "### Read Profit and No_of_Days from spreadsheet\nprofit, no_of_days = read_from_spreadsheet()\n\n### Calculate end date\nstart_date = date(2021, 1, 1)\nend_date = start_date + timedelta(days=no_of_days)\n\n### Calculate number of months\nnum_months = (end_date.year - start_date.year) * 12 + end_date.month - start_date.month\nif end_date.day > start_date.day:\n    num_months += 1\n\n### Calculate additional costs\nloan_interest = 400000 * 0.01 * num_months\nland_tax = 500 * num_months\ntotal_costs = loan_interest + land_tax\n\n### Calculate final profit\nfinal_profit = profit - total_costs\nprint(f\"Final profit after additional costs: ${final_profit:.2f}\")\n\n<marks>5 marks</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166977,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d532e5e9-5e38-4ad6-8a58-6506eda99892",
+    "specification": "Computer simulations are often used in situations where practical experimentation is, for some reason, not possible. One of these reasons could be an ethical issue.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854093,
+        "content": "Identify **two** reasons why some systems are difficult to model successfully.",
+        "markscheme": "### Reason 1\nEither all of the variables are not known/difficult to define; <marks>1 mark</marks>\n\n### Reason 2\nOr the relationships between them cannot be expressed accurately/mathematically; <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854094,
+        "content": "State **three** other advantages, apart from ethical reasons, of simulating a computer model rather than constructing a physical one.",
+        "markscheme": "### Method #1\n\n- Make alterations and quickly see the outcomes <marks>1 mark</marks>\n- Repeat tests several times over <marks>1 mark</marks>\n- Model dangerous situations safely <marks>1 mark</marks>\n\n### Method #2\n\n- Learn from \"what if?\" scenarios <marks>1 mark</marks>\n- Saves costs if several different models have to be built <marks>1 mark</marks>\n\n<note>Award up to \\[3 max\\]</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854095,
+        "content": "With clear reference to the ethical issue, describe **one** example where practical experimentation would not be possible for ethical reasons.",
+        "markscheme": "### Example\n\n- Experiments on living animals in a high school science class; $\\\\ \\\\$\nSuch as effects of altering diet; $\\\\ \\\\$\nIt is not ethically acceptable to harm animals (for such purposes); <marks>3 marks</marks>\n\n<note>Accept reasonable examples, provided they are sufficiently explained</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854096,
+        "content": "Distinguish between a computer model and a computer simulation.",
+        "markscheme": "### Distinguish between a computer model and a computer simulation\n\nA computer model is a representation of a system; <marks>1 mark</marks>\nMade up of variables and formulae/mathematical representation; <marks>1 mark</marks>\n\nWhereas a computer simulation is a process that uses the model; <marks>1 mark</marks>\nIn order to see the outcome(s) when different values are used for the variables (in the model); <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149254,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "dd5f5027-0c87-44f3-bb91-8d9047c1a6f0",
+    "specification": "A local government uses a model to predict water demand.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458351,
+        "content": "Define test case in the context of model validation.",
+        "markscheme": "- A test case is a predefined scenario with specific inputs and expected outputs <marks>1 mark</marks>\n\n- Used to check if a model behaves as intended under particular conditions <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458352,
+        "content": "Describe two test cases that could be used to validate this water demand model.",
+        "markscheme": "- Test case for dry season with increased water demand <marks>1 mark</marks>\n\n- Test case for population growth leading to higher water demand <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458353,
+        "content": "Explain why using test cases is essential for validating the model’s accuracy.",
+        "markscheme": "- Test cases ensure model produces realistic outputs for varying scenarios <marks>1 mark</marks>\n\n- Test cases help detect any inaccuracies in the model's logic or data handling <marks>1 mark</marks>\n\n- Test cases build confidence that model predictions can be used to guide planning <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 761400,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e3d6a1db-e9c6-4b8a-bedc-f3a3c52ca6c1",
+    "specification": "Pacific FX is planning a computer game for the home computer market. This game will involve realistic, animated humans. Xiao-Ling and her team must decide which techniques are most appropriate for this project.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 330999,
+        "content": "Discuss the techniques, for both the creation of the 3D wire-frame computer models and the rendering of each scene, which the team would consider before making their decision. Your answer should include detailed references to the relevant technologies.",
+        "markscheme": "Discussion should focus on: A comparison between the use of standard 3D modelling techniques using software / 3D scanning to produce the wire-frame models. A comparison with regard to animation techniques such as tweening and Mo-Cap. A comparison between the use of scanline rendering and ray-tracing for the rendering of these models. The computer science details of how the above work. The processing power and overhead required for the above techniques. The limitations that arise from the market at which the project is aimed. A reasoned argument for deciding which is most appropriate for the company taking into the account: The size of the company, The nature of the project. A suitable conclusion. Marks Level descriptor: No marks - No knowledge or understanding of the relevant issues. - No use of appropriate terminology. Basic 1 - 3 marks - Minimal knowledge and understanding of the relevant issues. - Minimal use of appropriate terminology. - No reference is made to the information in the case study or independent research. - The answer may be little more than a list. Adequate 4 - 6 marks - A descriptive response with limited knowledge and/or understanding of the relevant issues. - A limited use of appropriate terminology. - There is limited evidence of analysis. - There is evidence that limited research has been undertaken. - The answer shows some understanding but is lacking in one or more of the issues. Competent 7 - 9 marks - A response with knowledge and understanding of the related issues. - A response that uses terminology appropriately in places. - There is some evidence of analysis. - There is evidence that research has been undertaken. - The answer shows a reasonable level of understanding of all related issues. Proficient 10 - 12 marks - A response with a detailed knowledge and clear understanding of: - the processes and technology involved in the modelling and rendering stages - the demands on resources - suitability of these processes for the specified project. - A response that uses terminology appropriately throughout. - There is competent and balanced analysis. - There is clear evidence that extensive research has been undertaken.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 12,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1067417,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-16M.3.HL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e8bb82ab-eeb7-42aa-8d14-8d984a87eb6f",
+    "specification": "A supermarket chain has identified four potential locations to build a distribution centre. The distribution centre will store goods and distribute them to a large number of supermarkets in the region.\n\nA computer simulation will be run to determine the best location to build the distribution centre.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854345,
+        "content": "Outline why the use of a computer simulation may not be beneficial.",
+        "markscheme": "### Outline why the use of a computer simulation may not be beneficial.\n\n- The cost outweighs the benefit <marks>A1</marks>\n- It may be impossible to simulate a simulation / too many variables / too many confounding factors <marks>A1</marks>\n- No positive reasons such as time/danger/modification <marks>A1</marks>\n\n<note>Award \\[2 max\\]</note>\n\n<totalMarks>2</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854346,
+        "content": "Outline **two** reasons for using a computer simulation in this scenario.",
+        "markscheme": "### Method #1\n\n- <marks>1 mark</marks> Cost;\n- <marks>1 mark</marks> Building a distribution centre is expensive so it is impractical to build four centres to see which one is the best location / build the centre in a poor site location;\n\n- <marks>1 mark</marks> Time;\n- <marks>1 mark</marks> The time to build and run the simulation is much less than building a distribution centre;\n\n- <marks>1 mark</marks> Amendments to input data / extra variables added;\n- <marks>1 mark</marks> The simulation could be adjusted to factor in unforeseen variables / run worst case scenario e.g. roadworks, changes in traffic congestion, new housing being built in the area;\n\n<note>Mark as \\[2\\] and \\[2\\]</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854347,
+        "content": "Identify **two** criteria that may be used to determine the best location to build the distribution centre.",
+        "markscheme": "### Method #1\n\n- Overall costs to build the distribution centre for each site <marks>1 mark</marks>\n- Running costs to receive shipments / distribute goods <marks>1 mark</marks>\n\n### Method #2  \n\n- Time taken to build the distribution centre at each of the sites <marks>1 mark</marks>\n- Time taken to distribute goods / shipments to arrive <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854348,
+        "content": "Identify **two** data inputs for this computer simulation model.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \nRoad networks to and from the distribution sites;  \nLocation of the supermarkets / distance to the supermarkets;  \nLocation of the port / airport / station that delivers the products to the distribution centre;  \nCost of the land for each of the sites;  \nAverage labour costs in the area;  \nTime taken to drive from the site to each supermarket at different times of the day;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854349,
+        "content": "Discuss how the simulation model will use the data inputs in (b)(i) and the criteria identified in (b)(ii) to generate recommendations.",
+        "markscheme": "### Method #1\n\nThe simulation model will use the data inputs in (b)(i) and the criteria identified in (b)(ii) to generate recommendations as follows:\n\n**Overall costs to build the distribution centre for each site**:\n- Inputs of labor rate, time taken to build, cost of land are inputted\n- Simulation is run with a variety of scenarios (e.g. number of workers, rate of pay for labor, cost of materials)\n\n**Running costs to receive shipments / distribute goods**:\n- Inputs of fuel cost, distance to each supermarket / sites, fuel economy, number of trips, etc.\n- Simulation is run with a variety of scenarios (e.g. fuel price increases, congestion reduces fuel economy, more trips needed to ship goods)\n\n**Time taken to build the distribution centre at each of the sites**:\n- Inputs for number of diggers, number of workers, building materials delivery schedule\n- Simulation is run with scenarios (delay in window deliveries, change in the number of builders, etc.)\n\n**Time taken to distribute goods / shipments to arrive**:\n- Inputs for time taken to travel to destination, number of vehicles, length of time to load / unload goods, etc.\n- Simulation is run with scenarios (e.g. increased traffic congestion, number of vehicles shipping goods, etc.)\n\n<marks>6 marks</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166939,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f1d5efb9-11fd-4fd6-8e76-fb52e78dfb86",
+    "specification": "A weather model aims to predict seasonal rainfall in a specific region.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458346,
+        "content": "Define data grouping in the context of model organization.",
+        "markscheme": "- Data grouping is the organization of similar data items together <marks>1 mark</marks>\n\n- Allows for easier analysis and pattern identification <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458347,
+        "content": "Identify two data groupings that would improve this rainfall prediction model.",
+        "markscheme": "- Monthly rainfall data for observing seasonal variations <marks>1 mark</marks>\n\n- Geographic region for analyzing localized weather patterns <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458348,
+        "content": "Explain why such grouping might be useful in analyzing rainfall patterns.",
+        "markscheme": "- Grouping by month helps to analyze seasonal trends <marks>1 mark</marks>\n\n- Grouping by region allows comparison across different areas <marks>1 mark</marks>\n\n- Improves prediction accuracy by isolating significant patterns within subsets of data <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 810575,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f448fbd4-08c2-465a-97df-d33125c5ed24",
+    "specification": "In a small shop two people prepare and sell bread rolls. The space for preparing the bread rolls is small. This space includes a sink and a cash register. Each of the ingredients used to fill the bread rolls is kept in a separate bowl with its own fork or spoon. Sometimes the bowls need to be refilled. Preparing a bread roll requires the following steps: - slice the bread roll\n- spread its base with some sauce\n- add lettuce\n- fill with at most two chosen fillings\n- cover the roll with the other half\n- wrap it in paper. After that, the roll is ready for payment and collection.\nEven when the shop is busy, each person only prepares one bread roll at a time.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331316,
+        "content": "Outline two problems with this method of preparation that could affect the time it takes the two people to prepare an order.",
+        "markscheme": "Award [4 max]:\n\nAward [1] for each fully correct row indicating variable name, type, and values (no marks for incomplete information, but do allow abbreviated strings)\n\n| eg |  |  |\n| :---: | :---: | :---: |\n| Variable | Data type | Range of values |\n| IType | String in (accept Char) | $\\{\\mathrm{f}, \\mathrm{I}, \\mathrm{m}\\}$ |\n| IBrand | Integer in | $\\{1,2,3\\}$ |\n| ICond | String in (accept <br> integers variants) | $\\{\\mathrm{vg}, \\mathrm{g}, \\mathrm{nr}\\}$ |\n| IVol | Integer (accept float <br> variant) | Between 1 and 2000 |\n\nNote: If a full column is missing, then award [1] for each correct column (for a max of [2]).",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331317,
+        "content": "Describe how the two people could improve the efficiency of their work, without compromising on the quality of service to the customers.",
+        "markscheme": "Award [4 max]:\n\nAward [1]: correct initialisation of Initvalue.\nAward [1]: correct calculation of Temp.\nAward [1]: correct comparison of Temp with 90.\nAward [1]: correct return/output.\n\n```\nproc Decide(Item, Vol)\nVar Temp\nif Item = f then Initvalue = 100\n    else if Item = l then Initvalue = 30\n        else if Item = m then Initvalue = 80;\nendif\nif Vol >= 500 then Temp = 0.7 * Initvalue // accept <,>\n    else if Vol =< 30 then Temp = 1.2 * Initvalue\n        else Temp = Initvalue;\nendif\nif Temp > 90 then\n    return \"Reject\" // accept any 2 reasonable outputs\n    else return \"Accept\";\nendif\n```",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331318,
+        "content": "Explain the difference between a model and a simulation.",
+        "markscheme": "Award [2 max]:\n\nAward [2] for completely correct answer (only the left or right-hand side needs to be shown).\nAward [1] for correctly writing just 4 factors from the left-hand side.\n5 * 80 * 3 * 3 * $(80 / 100)=$ 2880\nAlternative expression for the left-hand side:\n5 * (Item. IType.Initvalue) *(Item.IType.IBrand)*\n(Item.IVol.Percentage)* (Item.ICond.Multiplier)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331319,
+        "content": "Identify three elements that the simulation software might consider, in addition to the information already described above.",
+        "markscheme": "Award up to [4 max].\n\nAward [1] for some layout design.\nAward [1] for each of the following elements:\n\n- correct formula for It ype\n- correct formula for Ivol\n- correct formula for Icond\n- correct formula for Selling Price.\n\nExample for [4]:\n\n|  | $A$ | $C$ |  |\n| :--- | :--- | :--- | :--- |\n| 1 | Itype | $m$ | $=IF\\left(B 1=\" f \", 100, IF\\left(B 1=\" I \", 30, IF\\left(B 1=\" m^{\\prime\\prime}, 80\\\right)\\\right)\\\right)$ |\n| 2 | Ibrand | 3 | $=B 2$ |\n| 3 | Ivol | 96 | $=IF(B 3>=500,5, IF(B 3>=30,3,1))$ |\n| 4 | Icond | $n r$ | $=IF\\left(B 4=\" v g \", 3, IF\\left(B 4=\" g^{\\prime\\prime}, 2, IF\\left(B 4=\" n r^{\\prime\\prime}, 0.8\\\right)\\\right)\\\right)$ |\n| 5 |  |  |  |\n| 6 | Selling Price | $5^{*}\\mathrm{C} 1^{*}\\mathrm{C} 2^{*}\\mathrm{C} 3^{*}\\mathrm{C} 4$ |  |\n| 7 |  |  |  |\n\nExample for [1]:\n\n| - | A | B | C |\n| :---: | :---: | :---: | :---: |\n| 1 | Itype | m | 80 |\n| 2 | Ibrand | 3 | 3 |\n| 3 | Ivol | 96 | 3 |\n| 4 | Icond | nr | 0.8 |\n| 5 |  |  |  |\n| 6 | Selling Price | 2880 |  |\n| 7 |  |  |  |\n\nExample for [2]:\nAward [1] for the general layout.\nAward [1] for detail (Vlookup table, explanations).",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331320,
+        "content": "Suggest two elements that the software simulation may have not considered that may lead to complaints from the customers.",
+        "markscheme": "Award [3 max]:\n\nType consistency, eg currency, integer, floating\nRange consistency, depending on the decision procedure,\nValue at the limits given by the specification ( $e g<$ or $=<$ )\nAccept any testing that relates to\n\n- normal data // Note: an example will get this mark\n- extreme data,\n- abnormal data\n\nNote: Answers must be more specific than alpha/beta testing, dry-run, etc.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 811042,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18M.2.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f9e16ff8-1448-4f9d-a30e-b42100bf5a80",
+    "specification": "An estate agent calculates the estimated selling price of properties within a town, according to the following criteria:\n\n- the size (in square metres) of the property\n- whether the property is a house or an apartment\n- the district in which the property is located (the town is divided into districts 1, 2, 3 and 4)\n- the condition of the property, rated \"very good\", \"good\", \"medium\", \"poor\" or \"very poor\"\n\nA mathematical model is set up to store the above variables for each property that is for sale, and to calculate the estimated selling price.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854069,
+        "content": "Using a spreadsheet, construct a model which uses the values of the variables from part to find the appropriate multipliers and calculate the estimated price for a property.",
+        "markscheme": "### Method #1\n\n- Award <marks>2 marks</marks> for constructing a spreadsheet model that correctly calculates the estimated price for a property using the given variables and appropriate multipliers $$ \\text{Estimated Price} = \\sum_{i=1}^n \\text{Multiplier}_i \\times \\text{Variable}_i $$\n\n### Method #2\n\n- Award <marks>1 mark</marks> for correctly identifying the relevant variables from the given data\n- Award <marks>1 mark</marks> for determining appropriate multipliers for each variable (e.g., through regression analysis or other statistical techniques)\n- Award <marks>1 mark</marks> for correctly implementing the formula to calculate the estimated price in the spreadsheet model\n- Award <marks>1 mark</marks> for properly formatting and presenting the spreadsheet model\n\n<note>Deduct 1 mark if the spreadsheet model contains significant errors or omissions that affect the accuracy of the estimated price calculation.</note>\n\n<totalMarks>6</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854070,
+        "content": "Suggest how the data from sold properties could be used to test and change the rules of the model.",
+        "markscheme": "### Method #1\n\n- Use data from sold properties to test the accuracy of the model's estimated prices <marks>1 mark</marks>\n- Compare the model's estimated prices with the actual sale prices of properties <marks>1 mark</marks>\n- Identify any patterns or discrepancies between estimated and actual prices <marks>1 mark</marks>\n- Adjust the multipliers or rules in the model to improve its accuracy based on the analysis <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854071,
+        "content": "Suggest ways in which the estate agent could use the model to identify the characteristics that make a property difficult to sell.",
+        "markscheme": "### Method #1\n\n- The model could identify properties with characteristics that have historically been associated with longer times on the market or lower sale prices <marks>1 mark</marks>\n- These characteristics could include factors like location, size, age of the property, condition, etc. <marks>1 mark</marks>\n- The model could flag properties with combinations of these less desirable characteristics as potentially difficult to sell <marks>1 mark</marks>\n\n### Method #2\n\n- The model could analyze past sales data to determine which property characteristics tend to result in fewer offers or offers below the asking price <marks>1 mark</marks>\n- It could then identify current listings that share those characteristics and mark them as potentially difficult to sell <marks>1 mark</marks>\n- The estate agent could then adjust their marketing strategy or pricing for those properties accordingly <marks>1 mark</marks>\n\n<note>Maximum 3 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854072,
+        "content": "Outline, with an example, a suitable way of representing each of the variables that is needed to store the information in a spreadsheet.",
+        "markscheme": "### Method #1\n\n- Use a cell reference for each variable, e.g. A1 for number of bedrooms, B1 for number of bathrooms, etc. <marks>1 mark</marks>\n- Store text variables like location in a text format. <marks>1 mark</marks>\n\n### Method #2 \n\n- Create a separate sheet for each property with columns for each variable. <marks>1 mark</marks>\n$$\n\\begin{array}{c|c|c|c}\n\\text{Bedrooms} & \\text{Bathrooms} & \\text{Area} & \\text{Price}\\\\\n\\hline\n3 & 2 & 120 & 250000\\\\\n\\end{array}\n$$\n<marks>1 mark</marks>\n\n<note>Accept any sensible representation of variables in a spreadsheet format.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166899,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-16M.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

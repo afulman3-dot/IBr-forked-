@@ -1,0 +1,1783 @@
+[
+  {
+    "id": "0536978a-c060-481e-8fab-f250a210171f",
+    "specification": "A school maintains a database of students' details and teaching resources on a central server. This data can be accessed by all teachers in the school.\n\nTeachers may need to edit resources when preparing their lessons.\n\nWhen storing student details, data security is an important consideration.\n\nThe school has appointed a database administrator (DBA).\n\nA DBA is required to carry out tasks such as ensuring there is a strategy to recover the database if it becomes corrupted and that the data is shared ethically.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856092,
+        "content": "Suggest how the privacy of student data can be ensured.",
+        "markscheme": "### Method #1\n\n${latex}$\\bullet$ Data masking or data obfuscation <marks>1 mark</marks>\n- is the process of hiding original data with random characters <marks>1 mark</marks>\n- e.g.: suppressing certain characters in the student address, student id etc. <marks>1 mark</marks>\n\n### Method #2\n\n${latex}$\\bullet$ Data encryption <marks>1 mark</marks>\n- Conversion of data into non-readable gibberish creates highly secure results such as scrambling the student_ID <marks>1 mark</marks>\n- The only way to gain access to the data is to unlock it with a key or password which only those authorized can access <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856093,
+        "content": "Explain how concurrent use of the school database is possible in this situation.",
+        "markscheme": "### Method #1\n\nData masking or data obfuscation:\n- Is the process of hiding original data with random characters <marks>1 mark</marks>\n- Example: suppressing certain characters in the student address, student ID, etc. <marks>1 mark</marks>\n\nData encryption:\n- Conversion of data into non-readable gibberish creates highly secure results such as scrambling the student ID <marks>1 mark</marks>\n- The only way to gain access to the data is to unlock it with a key or password which only those authorized can access <marks>1 mark</marks>\n\n<note>Maximum 3 marks</note>\n\nExplain how concurrent use of the school database is possible in this situation:\n\n- The ability of a database to allow multiple teachers to affect multiple transactions <marks>1 mark</marks>\n- Allowing concurrent processing while ensuring transaction isolation <marks>1 mark</marks>\n- Thus, ensuring the update of one teacher does not affect the update of another teacher <marks>1 mark</marks>\n- While one transaction (by a teacher) is accessing a resource from a shared folder, it places a lock, an access restriction, on the resource, controlling the level of access allowed by another transaction by another teacher <marks>A1</marks>\n\n<totalMarks>3</totalMarks>60:T40e,### One-to-One Relationship\n- In a one-to-one relationship, a record in one table is associated with at most one record in another table.\n- Example: A person can have only one passport, and a passport can belong to only one person.\n\n### One-to-Many Relationship\n- In a one-to-many relationship, a record in one table can be associated with multiple records in another table.\n- Example: A customer can place multiple orders, but each order is associated with only one customer.\n\n### Many-to-One Relationship\n- This is the inverse of a one-to-many relationship.\n- Example: Multiple students can enroll in the same course, but each student enrollment is associated with only one course.\n\n### Many-to-Many Relationship\n- In a many-to-many relationship, multiple records in one table can be associated with multiple records in another table.\n- Example: A student can enroll in multiple courses, and a course can have multiple students enrolled.\n\n<marks>2 marks</marks> for identifying any two different types of relationships within databases.61:T41d,### Definition\n\nA database transaction is <marks>1 mark</marks>:\n- a unit of work/logical action\n- performed on a database\n- independent of other transactions\n- changes state of the database\n\n### Example Answers\n\n**Example answer 1**\nA database transaction is a logical unit that is independently executed \nfor data retrieval or updates.\n<marks>2 marks</marks>\n\n**Example answer 2**\nA database transaction is a unit of work\nthat is either executed in full or not executed at all.\n<marks>2 marks</marks>\n\n**Example answer 3**\nA database transaction is a way of representing a state change \nand has four properties, known as ACID.\n <marks>2 marks</marks>\n\n**Example answer 4**\nA database transaction is usually means a sequence of steps, treated as a unit for the purposes of satisfying a client's request.\n<marks>2 marks</marks>  \n\n**Example answer 5**\nA database transaction is a process carried out on a database\nwhich may change its state, for example: moving money between bank accounts.\n <marks>2 marks</marks>\n\n<note> Award 10 marks maximum </note>62:T6a2,### Part 1\nIdentify **two** different types of relationships within databases.\n\n<marks>2 max</marks>\n\n- One to one\n- One to many\n- Many to one\n- Many to many\n\n### Part 2\nDefine the term _database transaction_.\n\n<marks>2 max</marks>\n\nAward <marks>1</marks> for:\n- a unit of work/logical action;\n- performed on a database;\n- independent of other transactions;\n- changes state of the database;\n\n**Example answer 1**\nA database transaction is a logical unit that is independently executed;\nFor data retrieval or updates;\n\n**Example answer 2**\nA database transaction is a unit of work;\nThat is either executed in full or not executed at all;\n\n**Example answer 3**\nA database transaction is a way of representing a state change;\nAnd has four properties, known as ACID;\n\n**Example answer 4**\nA database transaction usually means a sequence of steps, treated as a unit;\nFor the purposes of satisfying a client's request;\n\n**Example answer 5**\nA database transaction is a process carried out on a database;\nWhich may change its state, for example: moving money between bank accounts;\n\n### Part 3\nExplain the importance of durability in a database transaction.\n\n<marks>2 max</marks>\n\n**Example answer 1**\nDurability is important because transaction data changes must be available;\nEven in the event of database failure;\n\n**Example answer 2**\nDurability means that if the system says the transaction has been committed;\nThe client does not need to worry about it because transactions that have been committed will survive permanently;\n\n**Example answer 3**\nDurability in databases is an important property because it ensures transactions are saved permanently;\nAnd do not accidentally disappear or get erased;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856094,
+        "content": "Describe **two** ways that data security in the school's database can be maintained.",
+        "markscheme": "### Way 1\nMinimizing permissions:\n<marks>1 mark</marks>\nRestrict users to have permission only to the means to do their job. Some can view, modify and insert, while some can only view etc.\n<marks>1 mark</marks>\n\n### Way 2\nAuditing changes:\n<marks>1 mark</marks>\nLog changes made to teachers and permissions through auditing. This gives a trail to follow should you have problems. Without authorization, no one gets grant of permissions.\n<marks>1 mark</marks>\n\n<note>Award [4 max]</note>\n<note>Award [1] for identifying a way of maintaining data security and [1] for a development up to [2 max]</note>\n<note>Mark as [2] and [2]</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856095,
+        "content": "Describe **one** strategy that could be used to ensure the data can be recovered if the database becomes corrupted.",
+        "markscheme": "### Strategy #1\n\nBack-up; <marks>1 mark</marks>\nBack-up copies of the entire database are made to ensure the database can be restored to the most updated version if it becomes corrupted; <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1102042,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1107703c-1b08-43ab-97d9-bf7d328129f3",
+    "specification": "A university wants to ensure that its student database remains secure and accurate.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452549,
+        "content": "Define the term data integrity.",
+        "markscheme": "- Data integrity refers to maintaining and assuring the accuracy and consistency of data <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452550,
+        "content": "Describe one advantage of maintaining data integrity in the university’s student records.",
+        "markscheme": "- Ensures reliable student information for academic and administrative purposes <marks>1 mark</marks>\n\n- Avoids issues in grading and certification <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452551,
+        "content": "Explain two measures that the university could implement to maintain data integrity.",
+        "markscheme": "- Implement constraints like unique keys on student IDs to prevent duplicate records <marks>2 marks</marks>\n\n- Implement validation checks on data entry (e.g., grade ranges, course codes) to ensure accuracy <marks>2 marks</marks>\n\n<note>Award 2 marks for each well-explained measure. Accept other reasonable measures like data audits or access control with proper explanation</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 830889,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1d5daac2-d58e-4e73-ada2-5bba78271fda",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856142,
+        "content": "Identify **two** different types of relationships within databases.",
+        "markscheme": "$60",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856143,
+        "content": "Define the term _database transaction_.",
+        "markscheme": "### Definition\n\nA database transaction is <marks>1 mark</marks>:\n- a unit of work/logical action\n- performed on a database\n- independent of other transactions\n- changes state of the database\n\n### Example Answers\n\n**Example answer 1**\nA database transaction is a logical unit that is independently executed \nfor data retrieval or updates.\n<marks>2 marks</marks>\n\n**Example answer 2**\nA database transaction is a unit of work\nthat is either executed in full or not executed at all.\n<marks>2 marks</marks>\n\n**Example answer 3**\nA database transaction is a way of representing a state change \nand has four properties, known as ACID.\n <marks>2 marks</marks>\n\n**Example answer 4**\nA database transaction is usually means a sequence of steps, treated as a unit for the purposes of satisfying a client's request.\n<marks>2 marks</marks>  \n\n**Example answer 5**\nA database transaction is a process carried out on a database\nwhich may change its state, for example: moving money between bank accounts.\n <marks>2 marks</marks>\n\n<note> Award 10 marks maximum </note>62:T6a2,### Part 1\nIdentify **two** different types of relationships within databases.\n\n<marks>2 max</marks>\n\n- One to one\n- One to many\n- Many to one\n- Many to many\n\n### Part 2\nDefine the term _database transaction_.\n\n<marks>2 max</marks>\n\nAward <marks>1</marks> for:\n- a unit of work/logical action;\n- performed on a database;\n- independent of other transactions;\n- changes state of the database;\n\n**Example answer 1**\nA database transaction is a logical unit that is independently executed;\nFor data retrieval or updates;\n\n**Example answer 2**\nA database transaction is a unit of work;\nThat is either executed in full or not executed at all;\n\n**Example answer 3**\nA database transaction is a way of representing a state change;\nAnd has four properties, known as ACID;\n\n**Example answer 4**\nA database transaction usually means a sequence of steps, treated as a unit;\nFor the purposes of satisfying a client's request;\n\n**Example answer 5**\nA database transaction is a process carried out on a database;\nWhich may change its state, for example: moving money between bank accounts;\n\n### Part 3\nExplain the importance of durability in a database transaction.\n\n<marks>2 max</marks>\n\n**Example answer 1**\nDurability is important because transaction data changes must be available;\nEven in the event of database failure;\n\n**Example answer 2**\nDurability means that if the system says the transaction has been committed;\nThe client does not need to worry about it because transactions that have been committed will survive permanently;\n\n**Example answer 3**\nDurability in databases is an important property because it ensures transactions are saved permanently;\nAnd do not accidentally disappear or get erased;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856144,
+        "content": "Explain the importance of durability in a database transaction.",
+        "markscheme": "$62",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856145,
+        "content": "Describe the nature of the data dictionary.",
+        "markscheme": "### Describe the nature of the data dictionary\n\nA data dictionary is a set of tables/a database that provides information/meta-data about the database.\n\nA data dictionary contains:\n\n- The definitions of records/entities in the database\n- How much space has been allocated for and is currently used\n- Default values for columns/attributes\n- Integrity constraint information\n- Names of (database) users, their privileges and roles\n- Auditing information such as who has accessed or updated data records\n\nThey do not contain any actual data from the database, it contains only information for managing it (without a data dictionary a DBMS cannot access data from the database).\n\nData dictionaries are usually hidden from users to prevent them from (accidentally) deleting/changing/destroying its contents.\n\n<marks>1</marks> for stating what a data dictionary is and up to <marks>3 max</marks> for describing its contents.\n\n<totalMarks>4</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856146,
+        "content": "Identify four responsibilities of a database administrator.",
+        "markscheme": "### Identify four responsibilities of a database administrator\n\n- Installing and configuring software <marks>1 mark</marks>\n- Creating new databases <marks>1 mark</marks>\n- Designing the database schema and creating any necessary database objects <marks>1 mark</marks>\n- Ensuring database security is implemented to safeguard the data <marks>1 mark</marks>\n- Backing up and recovering the database\n- Working closely with application developers and system administrators to ensure all database needs are being met\n- Applying patches or upgrades to the database as needed\n- Training employees who use the database",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 828569,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3ce60383-c114-4c0d-acd7-96f3482d6644",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856179,
+        "content": "Outline the difference between an information system and a database.",
+        "markscheme": "### Information System vs Database\n\n- An information system is the collection of software, hardware, networking infrastructure, human resources and databases that provide the storage, processing and communication/distribution of information. <marks>1 mark</marks>\n\n- A database is an organized collection of data (organized so that its contents can easily be accessed, processed, and updated). <marks>1 mark</marks>\n\n- A database is a subset of the information system. <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856180,
+        "content": "A bank maintains a database that stores details of clients and their accounts.\n\nA client wants to transfer money between two accounts held at the same bank.\n\nExplain how the ACID (Atomicity, Consistency, Isolation, Durability) properties would apply in the context of this database transaction.",
+        "markscheme": "### Atomicity\n- Ensures that either all changes to data are performed as if they are a single operation or none of them are performed <marks>1 mark</marks>\n- In moving money from one account to another, it ensures that if a debit is made successfully from one account then the corresponding credit is made to the other account <marks>1 mark</marks>\n\n### Consistency  \n- Ensures that data is in a consistent state when a transaction begins and when it ends / ensures that only valid data is written in the database <marks>1 mark</marks>\n- In transferring money from one account to another, it ensures that the total value of money in both the accounts is the same at the beginning and at the end of each transaction <marks>1 mark</marks>\n\n### Isolation\n- Ensures that intermediate state of a transaction is invisible to other transactions <marks>1 mark</marks>  \n- In moving money from one account to another the isolation property ensures that another transaction might see one account or the other but cannot see both accounts <marks>1 mark</marks>\n\n### Durability\n- Ensures that after a transaction successfully completes, changes to data persist and are not undone even in the event of a system failure <marks>1 mark</marks>\n- In moving money from one account to another durability property ensures that the changes made to each account are permanent <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856181,
+        "content": "A bank holds large volumes of financial and personal information about its clients in its database.  \n  \nDiscuss whether this database should be open to interrogation by the police or the Government.",
+        "markscheme": "### Part 1\n\nAward up to <marks>3 max</marks>.\n\nAward <marks>1</marks> for a definition of an information system, <marks>1</marks> for a definition of a database and <marks>1</marks> for the relationship between the two.\n\nAn information system is the collection of software, hardware, networking infrastructure, human resources and databases that provide the storage, processing and communication/distribution of information.\n\nA database is an organized collection of data (organized so that its contents can easily be accessed, processed, and updated).\n\nA database is a subset of the information system.\n\n### Part 2\n\nAward up to <marks>8 max</marks>.\n\nAward up to <marks>2 max</marks> for each of the four properties.\n\nAward <marks>1</marks> for an explanation of the property and <marks>1</marks> in relation to the money transfer transaction.\n\n**Atomicity**:\n- Ensures that either all changes to data are performed as if they are a single operation or none of them are performed\n- In moving money from one account to another, it ensures that if a debit is made successfully from one account then the corresponding credit is made to the other account\n\n**Consistency**:\n- Ensures that data is in a consistent state when a transaction begins and when it ends / ensures that only valid data is written in the database\n- In transferring money from one account to another, it ensures that the total value of money in both the accounts is the same at the beginning and at the end of each transaction\n\n**Isolation**:\n- Ensures that intermediate state of a transaction is invisible to other transactions\n- In moving money from one account to another the isolation property ensures that another transaction might see one account or the other but cannot see both accounts\n\n**Durability**:\n- Ensures that after a transaction successfully completes, changes to data persist and are not undone even in the event of a system failure\n- In moving money from one account to another durability property ensures that the changes made to each account are permanent\n\n### Part 3\n\nAward up to <marks>6 max</marks>.\n\nAward <marks>1</marks> for identifying an advantage of these databases being open to interrogation and an additional <marks>1</marks> for each development of that advantage up to <marks>3 max</marks>.\n\nAward <marks>1</marks> for identifying a disadvantage of these databases being open to interrogation and an additional <marks>1</marks> for each development of that disadvantage up to <marks>3 max</marks>.\n\nAward <marks>1</marks> for a valid conclusion.\n\nIf there is no conclusion, award <marks>5 max</marks>.\n\n**Advantages**:\n- Sharing the information may enable it to be made accessible to organizations such as the Police or the Government that may not have access to it;\n- This means that it could be used to detect fraudulent financial activities;\n- Leading to reduced insurance or health insurance premiums as monies are not lost from the system that create artificially high premiums;\n\n**Disadvantages**:\n- Misuse of information / security issues;\n- Information from this database may enable the account details of the clients to be shared with third parties;\n- Who may use this information to take money from their accounts;\n\n**Conclusion**:\nAlthough the information may be shared, the overall benefits from a reduction in fraudulent crime or inflated insurance premiums is greater than the potential for this information to get into the wrong hands;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149131,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.SL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "42ba768e-62b3-40d8-a0e0-8ff4081ccad0",
+    "specification": "A retail store uses a database to manage its inventory and customer transactions.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452374,
+        "content": "Define the term database transaction.",
+        "markscheme": "- A unit of work that makes a series of changes in a database as a single operation <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452375,
+        "content": "Describe two key characteristics of a database transaction.",
+        "markscheme": "- Must be atomic (all operations complete successfully or none do) <marks>1 mark</marks>\n\n- Ensures data consistency (database remains in valid state) <marks>1 mark</marks>\n\n- Must be isolated (transactions execute independently without interference) <marks>1 mark</marks>\n\n- Maintains durability (committed changes are permanent) <marks>1 mark</marks>\n\n<note>Any two characteristics required for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452376,
+        "content": "Explain the importance of transactions in maintaining database consistency when processing customer purchases.",
+        "markscheme": "- Ensures all parts of a purchase are completed or rolled back (all-or-nothing principle) <marks>1 mark</marks>\n\n- Prevents incomplete/partial updates to maintain data integrity <marks>1 mark</marks>\n\n- Maintains accurate inventory levels after each purchase transaction is processed <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 840633,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "674b9ea7-d50f-4b38-904d-c9cb2f59580c",
+    "specification": "A bank’s database holds customer account information and transaction histories.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452431,
+        "content": "Define concurrency in database systems.",
+        "markscheme": "- Locking mechanisms prevent multiple updates occurring simultaneously on the same record <marks>1 mark</marks>\n\n- Transaction isolation ensures changes are not visible to other transactions until completion <marks>1 mark</marks>\n\n- Timestamping tracks the order of transactions to maintain consistency <marks>1 mark</marks>\n\n<note>Award marks for any two valid methods with clear explanations</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452432,
+        "content": "Describe one issue that may arise from concurrent access to the bank’s database.",
+        "markscheme": "- Locking mechanisms prevent multiple updates occurring simultaneously on the same record <marks>1 mark</marks>\n\n- Transaction isolation ensures changes are not visible to other transactions until completion <marks>1 mark</marks>\n\n- Timestamping tracks the order of transactions to maintain consistency <marks>1 mark</marks>\n\n<note>Award marks for any two valid methods with clear explanations</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452433,
+        "content": "Explain two methods for managing concurrent access in the bank’s database system.",
+        "markscheme": "- Locking mechanisms prevent multiple updates occurring simultaneously on the same record <marks>1 mark</marks>\n\n- Transaction isolation ensures changes are not visible to other transactions until completion <marks>1 mark</marks>\n\n- Timestamping tracks the order of transactions to maintain consistency <marks>1 mark</marks>\n\n<note>Award marks for any two valid methods with clear explanations</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 847587,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6994488c-f23a-4593-9668-1ae68e2a328d",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331352,
+        "content": "Outline what is meant by a database management system.",
+        "markscheme": "Award [1] for identifying a feature of a database management system and [1] for an expansion up to [2 max].\n\nDatabase management system is an application software that allows users to define/create/maintain a database / provides (controlled) access to the data.\n\nExamples of database applications are computerized library, inventory, flight reservation, etc.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331353,
+        "content": "Outline one advantage of using beta testing prior to the release of a new product.",
+        "markscheme": "Award [1] for using beta testing and [1] for an expansion up to [2 max].\n\nBeta testing is done from the user/client perspective;\n\nSo, requirement mismatches can be easily identified;\n\nThe real users have an opportunity to test a new product before it is (publicly) released;\n\nSo, user acceptance is assured;\n\nAny bugs identified could be (easily) fixed before the public release of the product;\n\nSo, quality of the product is enhanced;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1132170,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18N.1.SL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8d6fb4fd-9761-4bfb-b0fa-d2f125aee8db",
+    "specification": "A university wants to track student enrollment and course information through a database system.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452477,
+        "content": "Define data validation.",
+        "markscheme": "- Data validation is the process of ensuring entered data meets specific criteria <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452478,
+        "content": "Outline two types of validation checks that could be used in the university’s database.",
+        "markscheme": "- Range check ensures valid ages (e.g., student age between 16-100) <marks>1 mark</marks>\n\n- Format check ensures proper email format (e.g., contains @ symbol and domain) <marks>1 mark</marks>\n\n- Presence check verifies all required fields are filled <marks>1 mark</marks>\n\n- Uniqueness check prevents duplicate student IDs <marks>1 mark</marks>\n\n<note>Any two of these points are sufficient for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452479,
+        "content": "Explain why validation is essential for maintaining accurate records.",
+        "markscheme": "- Prevents erroneous or incomplete data from entering the system <marks>1 mark</marks>\n\n- Ensures consistency and reliability in student records <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 791033,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "91665acd-192b-4e91-9a24-8e313af34524",
+    "specification": "Here's the formatted version in markdown:\n\nTaxonomy is the part of science that focuses on naming and classifying or grouping organisms. Swedish naturalist, Carl Linnaeus, developed the current hierarchical classification system of taxonomic classification in the 1700s. This classification is hierarchical so one class has many orders, and one order has many families.\n\nBirds can be classified under the Linnaean hierarchical taxonomy as \"Aves\". In one system of classification, Aves has 23 orders, one of which is the order Ciconiiformes, which holds six families within it.\n\nSpoonbills constitute one of the families within the order Ciconiiformes. Data can be collected about spoonbills, such as length of the bill or beak, and is included in the database.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856182,
+        "content": "Outline, using an example, how data verification can ensure that data is entered into the birds database correctly.",
+        "markscheme": "### Method #1\n\nData verification can ensure that data is entered into the birds database correctly through:\n\n- Double entry <marks>1 mark</marks>\n  - Data is entered twice\n  - The system will only allow data entry if both entries match, ensuring accuracy\n\n- Proof reading <marks>1 mark</marks>\n  - Provides a visual check that the data is correct before submission\n  - Allows the user to identify and correct any errors\n\n<note>Award \\[2 max\\]</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856183,
+        "content": "Identify **two** characteristics of a conceptual schema.",
+        "markscheme": "### Identify two characteristics of a conceptual schema.\n\n- A high-level / overall / general view of the database <marks>1 mark</marks>\n- Shows the main concepts <marks>1 mark</marks>\n\n<note>The markscheme provides 4 possible answers for a question that asks for only 2 characteristics. The total marks indicated in the markscheme is 2, which is consistent with the question asking for 2 characteristics.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856184,
+        "content": "Distinguish between data and information when entering the length of a spoonbill’s beak in the database.",
+        "markscheme": "### Data vs Information\n\n<marks>1 mark</marks>\n- When the length of the bill/beak of the spoonbill is measured, it is simply a decontextualized figure such as 10 cm, which is considered data.\n\n<marks>1 mark</marks>\n- When it is included in the database and interrogated, it will have a meaning, so it then becomes information.\n\n<note>The \"information\" mark must reference the database in some way.</note>\n\nAlternative:\n\n- The database will contain only the figure \"10\" as data.\n- The \"cm\" will not be included in the database and is part of the meaning/context of the attribute/field, making it information.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856185,
+        "content": "Explain, using the example described in the scenario, why referential integrity is important in databases.",
+        "markscheme": "### Explain, using the example described in the scenario, why referential integrity is important in databases.\n\nReferential integrity ensures that relationships between tables in a database are maintained and consistent. In the context of the birds database, referential integrity is important for the following reasons:\n\n- It requires that a value used as a foreign key (e.g., the order ID for a bird species) corresponds to a valid value of a primary key in the related table (e.g., the order table). <marks>1 mark</marks>\n- Therefore, if the order \"Ciconiiformes\" (the order to which the spoonbill belongs) is not present in the orders table, you will not be able to add the spoonbill record because of referential integrity constraints. <marks>1 mark</marks>\n\n$$\n\\begin{aligned}\n\\u0026\\\text{Referential integrity constraints:}\\\\\n\\u0026\\\text{- Ensure data consistency and accuracy across related tables}\\\\\n\\u0026\\\text{- Prevent orphan records (records with missing references)}\\\\\n\\u0026\\\text{- Reduce the possibility of update anomalies and data inconsistencies}\n\\end{aligned}\n$$\n<marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856186,
+        "content": "Explain why the use of data modelling is critical to the success of a database, such as the one used in this scenario.",
+        "markscheme": "### Method #1\n\nData modelling gives a visual representation of the proposed system; <marks>1 mark</marks>\nSo that all stakeholders have the same understanding of the system; <marks>1 mark</marks>\nShows basic relationships / establishes naming conventions etc.; <marks>1 mark</marks>\nSome that developers are able to develop the actual database;\nAvoiding issues such as redundancy/lack of integrity/lack of consistency;\n\n### Method #2\n\nThe data model will take the information from the conceptual schema and logical schema to informs the physical model for the development of the database; <marks>1 mark</marks>\nA lack of modelling may result in a structurally deficient implementation with poor data integrity / redundant data; <marks>1 mark</marks>\nThis may mean developing prototypes of the database to test whether the proposed structure of the database will function as intended; <marks>1 mark</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856187,
+        "content": "Outline, using an example, how data validation can ensure that data is entered into the birds database correctly.",
+        "markscheme": "### Method #1\n\nData validation can ensure that data is entered into the birds database correctly by using:\n\n<marks>1 mark</marks>\n- Length check\n  - This could ensure only a value within an acceptable range is entered for the length of a spoonbill's beak (e.g. between 10 cm and 20 cm)\n\n<marks>1 mark</marks>\n- Type/format check on bill length\n  - This would only allow numerical values (integer or float) to be entered for the bill length field",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856188,
+        "content": "Construct an entity-relationship-diagram that shows the relationships between the class, order and family.",
+        "markscheme": "### Method #1\n\n<marks>1 mark</marks>\nOne CLASS contains many ORDER\n\n<marks>1 mark</marks>  \nOne ORDER contains many FAMILY\n\n$$\n\\begin{array}{c}\n\\text{CLASS} \\\\\n\\downarrow \\\\\n\\text{ORDER} \\\\\n\\downarrow \\\\\n\\text{FAMILY}\n\\end{array}\n$$",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179206,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.SL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9a5514bc-db9c-4d6e-8622-999f685ee6d5",
+    "specification": "The following code implements the Parcel class used in the delivery company's program. \n```\npublic class Parcel\n{ \n\tprivate int trackingID;\n\tprivate double weight; \n\tpublic String destinationAddress; \n\tpublic String originAddress; \n\tpublic Parcel(int ID) { \n\t\ttrackingID = ID; weight = 0; \n\t} \n\tpublic void setWeight(double newWeight) { \n\t\tweight = newWeight; \n\t} \n\tpublic double getWeight() { \n\t\treturn weight; \n\t}\n}\n```\n The origin and destination addresses are stored in a Parcel object as simple strings. However, addresses are complex and there are a lot of different pieces of information that may or may not be present such as a first name or a business name, in addition to house number, street name, city and country. It has been decided to create a new Address class to handle this information.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998949,
+        "content": "Outline one advantage of using standard library collections.",
+        "markscheme": "Award [1 mark] for stating an advantage and [1 mark] for a more complete outline, up to [2 marks max].\n\nExample:\nSupports code reuse;\nProgrammers can select an appropriate object class from the library and not have to design, implement and test it;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998950,
+        "content": "Describe two ways in which programming by a team differs from programming by an individual working alone.",
+        "markscheme": "Award [1 mark] for stating the difference and [1 mark] for describing it, for two differences, up to [4 marks max].\n\nExample:\nProgrammers can be specialized;\nSome programmers can develop special expertise in testing, while others focus on User Interfaces, etc; Information hiding can be used to reduce module dependencies;\nDifferent programmers can work on different classes independently because the internals of those classes are hidden;\nEasier to resolve problems when many heads;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998951,
+        "content": "State the appropriate data type to be used in the Address class to store the street name.",
+        "markscheme": "String;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998952,
+        "content": "State the appropriate data type to be used in the Address class to store the building number.",
+        "markscheme": "int;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998953,
+        "content": "State the appropriate data type to be used in the Address class to store an indication of whether or not this is a business address.",
+        "markscheme": "Boolean;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998954,
+        "content": "Identify the changes to the Parcel class that will be needed to make use of the new Address class.",
+        "markscheme": "It needs to modify the instance variable declarations;\n\nChange the formal parameters of the constructor;\nAdd \"get\" and \"set\" methods;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 998955,
+        "content": "Outline how these two new classes can be created with minimal duplication of code.",
+        "markscheme": "Inheritance avoids duplicating code in the two new classes;\n\nThe new DestinationAddress class will have a member variable to store the special delivery instructions;\nThe OriginAddress class will have a member variable indicating where the parcel was collected from;\nThey will inherit common attributes from the parent;\nExamples of these;",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323835,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9deb3117-2148-470e-8489-5d090ad31e1d",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331119,
+        "content": "Consider the following code fragment\n\n```\nTrain A = new Train(123);\nEngine B = new Engine(7);\nA.addEngine(B);\nWagon C = new Wagon(23);\nA.addWagon(C);\nWagon D = new Wagon(66);\nA.addWagon(D);\nWagon E = new Wagon(71);\nA.addWagon(E);\nA.addEngine(new Engine(9));\n```\n\nDraw the mEngines array after the code fragment has been executed.",
+        "markscheme": "Award [1 mark] for showing the correct engines (7 and 9). Award [1 mark] for showing the engines in the correct order.\n\n| [0] | [1] | [2] | ... |\n| :--- | :--- | :--- | :--- |\n| 7 | 9 |  |  |",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331120,
+        "content": "State the value of mEngineCount after the code fragment has been executed.",
+        "markscheme": "2 ;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331121,
+        "content": "Draw the mWagons array after both the code fragment above and the code fragment below have been executed.\n\n```\nWagon F = A.removeWagon();\nF = A.removeWagon();\nA.addWagon(new Wagon(214));\n```",
+        "markscheme": "Award [1 mark] for showing the correct Wagons (23 and 214). Award [1 mark] for showing the wagons in the correct order.\n\n| [0] | [1] | [2] | ... |\n| :--- | :--- | :--- | :--- |\n| 23 | 214 |  |  |",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331122,
+        "content": "Construct the getWeight() method in the Wagon class that returns the total combined weight of the parcels currently in the wagon and the wagon itself.",
+        "markscheme": "Award [1 mark] for calling getweight () on parent class.\n\nAward [1 mark] for adding weight of individual parcels in a loop.\nAward [1 mark] for using correct loop index endpoints.\nAward [1 mark] for returning the correct value.\n\nExample:\n\n```\npublic double getWeight()\n    double totalWeight = super.getWeight(); // or totalWeight=32000\n    for(int i=0; i < mParcelCount; i++)\n    {\n        totalWeight += mParcels[i].getWeight();\n    }\n    return totalWeight;\n}\n```",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331123,
+        "content": "Construct the getWeight() method in the Train class that returns the total combined weight of all the parcels, engines and wagons in a train.",
+        "markscheme": "Award [1 mark] for intitializing total weight to zero. Award [1 mark] for correctly adding the weights of all the engines. Award [1 mark] for correctly adding the weights of all the wagons. Award [1 mark] for returning the correct value.\n\n```\nExample:\npublic double getWeight()\n{\n    double totalWeight = 0;\n    for (int i = 0; i < mEngineCount; i++ )\n    {\n        totalWeight += mEngines[i].getWeight();\n    }\n    for (int i = 0; i < mWagonCount; i++ )\n    {\n        totalWeight += mWagons[i].getWeight();\n    }\n    return totalWeight;\n}\n```",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331124,
+        "content": "Explain why having a getWeight() method in both the Train and Wagon classes does not cause a compiler error, even though the Train class does not inherit from the RollingStock class.",
+        "markscheme": "The compiler can tell which is which;\n\nThe compiler checks to see what class of object the method is being invocated on and therefore choose the correct one; They are in different classes;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157252,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-14N.2.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a662301d-6838-4605-96a5-d481410782ad",
+    "specification": "_Billetmania_ is an online company that sells tickets for theatre performances and music concerts. After a customer has chosen their seats, they can pay for the tickets through a secure online payment system. Once the transaction has been completed, the customer receives an email receipt.\n\nAn information system and a database are used for _Billetmania_'s day-to-day operations.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856084,
+        "content": "Explain the importance of transaction durability to _Billetmania_ when clients book tickets.",
+        "markscheme": "### Explain the importance of transaction durability to _Billetmania_ when clients book tickets.\n\nDurability ensures that transactions are saved permanently and do not accidentally disappear or get erased:\n- <marks>1 mark</marks>\n\n_Billetmania_ does not need to worry the transaction being lost even in the event of power loss, crashes, or errors:\n- <marks>1 mark</marks>\n\nA seat in a theatre is guaranteed even if the database crashes:\n- <marks>1 mark</marks>\n\n<totalMarks>3</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856085,
+        "content": "Explain how the _Billetmania_ database management system ensures that a seat is not booked by two people simultaneously.",
+        "markscheme": "### Method #1\n\nConcurrency allows multiple users try to book tickets at the same time / complete a transaction at the same time; <marks>1 mark</marks>\n\nConcurrency prevents access by more than one user to the same row/record; <marks>1 mark</marks>\n\nConcurrency uses row locking; <marks>1 mark</marks>\n\nSelect seats are locked for a short period of time to ensure that they aren't double booked/overwritten; <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856086,
+        "content": "Outline how the _Billetmania_ information system would utilize a database.",
+        "markscheme": "### Method #1\n\nDurability ensures that transactions are saved permanently and do not accidentally disappear or get erased: <marks>1 mark</marks>\n- _Billetmania_ does not need to worry the transaction being lost even in the event of power loss, crashes, or errors\n- A seat in a theatre is guaranteed even if the database crashes\n\n<note>Award [3 max]</note>\n\n### Method #2\n\nConcurrency allows multiple users try to book tickets at the same time / complete a transaction at the same time: <marks>1 mark</marks>\n- Concurrency prevents access by more than one user to the same row/record\n- Concurrency uses row locking\n- Select seats are locked for a short period of time to ensure that they aren't double booked/overwritten\n\n<note>Award [4 max]</note>  \n\n### Method #3\n\nThe database would store details of concerts, tickets sold, customers: <marks>1 mark</marks>\nAn information system would access the database to present data it in a way that aids informs managers / aids decision making (e.g. charts of ticket sales): <marks>1 mark</marks>\n\n<note>Award [2 max]</note>\n<note>Accept any other reasonable example</note>5c:T4bd,### Benefit 1\nA database management system (DBMS) allows for efficient storage and retrieval of large amounts of data. In a library setting, there are typically thousands of books, journals, and other materials that need to be cataloged and tracked. A DBMS can store and organize this information in a structured way, making it easy to search and locate specific items. <marks>1 mark</marks>\n\n### Benefit 2\nA DBMS ensures data integrity and consistency by enforcing rules and constraints on the data. This is particularly important in a library setting where multiple users (librarians, patrons) may be accessing and modifying the data simultaneously. The DBMS can prevent conflicting updates, maintain referential integrity, and ensure data accuracy. <marks>1 mark</marks>\n\n### Other Benefits\n\n- Data security and access control: A DBMS provides mechanisms for controlling who can access and modify the data, ensuring the confidentiality and privacy of sensitive information. <marks>1 mark</marks>\n\n- Backup and recovery: A DBMS typically includes features for backing up data regularly and recovering from failures or errors, minimizing the risk of data loss. <marks>1 mark</marks>\n\n<note>Maximum 4 marks</note>5d:T9ca,### Part 1\n\nIdentify **two** types of update anomaly.\n\n<marks>Award up to [2 max]</marks>\n\n- Insertion\n- Deletion  \n- Modification\n- Lost update\n\n### Part 2\n\nIdentify **three** tasks that are carried out by the database administrator (DBA).\n\n<marks>Award up to [3 max]</marks>\n\n- Authorizing/managing access to the database\n- Coordinating and monitoring its use\n- Capacity planning\n- Routine backups to safeguard from data loss during crash\n- Tried and tested strategies to recover the database after any crash\n- Reinstallation/overwrite of data <note>Do not accept installation of new software alone</note>\n- Manage security\n\n### Part 3\n\nOutline **two** methods of database recovery that can be used to restore the system.\n\n<marks>Award [1] for each method of recovery followed by [1] for brief explanation up to a maximum of [2]</marks>\n<marks>Mark as [2] and [2]</marks>\n\n<note>Do not accept generic back up responses. It must be DBMS related</note>\n\n**System log**:\nIn the event of a disk crash (any catastrophic failure)  \nThe recovery method recovers a past copy of the database  \nBacked up to archival storage and reconstructs a more current state by redoing the operations of committed transactions, up to the time of failure.\n\n$$\n\\\text{Deferred Update}\n$$\n\nTo support ABORT and machine failure scenarios  \nWhile a transaction runs, no changes made by that transaction are recorded in the Database  \nOn a commit, new data is recorded in a log file and flushed to the disk  \nNew data is then recorded in the database itself  \nOn abort, do not do anything (the database has not been changed)  \nOn a system restart after a system failure, REDO the log  \nData on disk is not updated until after a transaction commits fully  \n\n### Part 4\n\nCustomers can choose a credit card as their method of payment. However, some customers are concerned that their personal information could get shared with unauthorized third parties.\n\nExplain **one** way that the DBA at _ShowTime_ can ensure the anonymity of the customers is maintained.\n\n<marks>Award up to [3 max]</marks>\n\n- Important sensitive information like personal details such as names, social security\n- Number and addresses should be separated\n- A unique identifier should be assigned to each customer\n- This identifier is then used to access the booking details in the _ShowTime_\n\n<note>No generic access rights issues like authorisation should be accepted.</note>\n<note>Do not accept Encryption as it is a general point and not specific to DBMS</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856087,
+        "content": "Define the term _database transaction_.",
+        "markscheme": "### Definition\n\nA database transaction is a logical unit of work that is executed in full or not at all. <marks>1 mark</marks>\n\nOR\n\nA database transaction is a single logical operation that comprises of a sequence of database operations. <marks>1 mark</marks>\n\nOR\n\nA database transaction satisfies the ACID (Atomicity, Consistency, Isolation, Durability) properties. <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166790,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.SL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b61a5396-bc63-4c51-a601-2581ede80b8f",
+    "specification": "An online School Management System allows restricted access for the parents of students. Each parent is able to check their child's attendance and subject grades.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331255,
+        "content": "Define the term schema.",
+        "markscheme": "The logical structure of the data (in the database);",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331256,
+        "content": "With reference to this School Management System, distinguish between data and information.",
+        "markscheme": "\" 50 \" is data;\n\"Attendance $=50$ days\" is information;\nNote: Award [2] for any relevant examples that distinguish between data and information related to the question.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331257,
+        "content": "All teachers at the school are able to access and update the database in the School Management System. Describe a problem which could arise due to concurrency in this scenario.",
+        "markscheme": null,
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331258,
+        "content": "Explain which of the ACID properties of a database prevent concurrency problems.",
+        "markscheme": null,
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331259,
+        "content": "Student records are regularly inserted and grades are permanently stored in the system. Occasionally, while read or write operations are taking place, a system error occurs that prevents the transaction from being completed. Such a situation demands a rollback. With a suitable example, outline rollback as a transaction operation in this School Management System.",
+        "markscheme": null,
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331260,
+        "content": "Explain what is meant by durability, as a transaction property.",
+        "markscheme": null,
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109200,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-16M.2.SL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ba6b9c51-4539-4a39-8a86-ec20aff1f87c",
+    "specification": "A financial institution uses a database for managing customer information and transaction records.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452542,
+        "content": "Define data durability in a database context.",
+        "markscheme": "- Durability ensures completed transactions are permanently recorded, even after system failures <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452543,
+        "content": "Describe the importance of data durability in financial transactions.",
+        "markscheme": "- Ensures that customer account updates are preserved <marks>1 mark</marks>\n\n- Prevents data loss in case of system crashes <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452544,
+        "content": "Explain two ways the institution could ensure data durability in its database system.",
+        "markscheme": "- Regular data backups to maintain recent copies of data <marks>1 mark</marks>\n\n- Transaction logging to allow data restoration if needed <marks>1 mark</marks>\n\n- Data replication across multiple servers for redundancy <marks>1 mark</marks>\n\n- Uninterruptible Power Supply (UPS) systems to prevent data loss during power failures <marks>1 mark</marks>\n\n<note>Any two of the above points needed for full marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 863573,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "c2538469-569e-4474-bdc2-4e623a9a638f",
+    "specification": "A library uses an electronic system to store information about books and members.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 485846,
+        "content": "Define the term database.",
+        "markscheme": "A database is a structured collection of data/information stored in a computer system in such a way that it can be easily accessed, managed and updated. <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 485847,
+        "content": "Describe one reason why the library might need a database to manage its records.",
+        "markscheme": "\nOne reason why the library might need a database to manage its records:\n\n- To store large amounts of data/information about books, members, loans, etc. in an organized manner <marks>1 mark</marks>\n- To easily search, retrieve and update records <marks>1 mark</marks>\n- To maintain consistency and integrity of data <marks>1 mark</marks>\n- To generate reports (e.g. overdue books, most popular books) <marks>1 mark</marks>\n- To control access and security of data <marks>1 mark</marks>\n\n<note>Award 1 mark for any valid reason</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 485848,
+        "content": "Explain two benefits of a database management system (DBMS) over manual systems in a library setting.",
+        "markscheme": "$5c",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 823851,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "c38e5feb-5ab2-4e3c-81f7-c2bbf389819f",
+    "specification": "An e-commerce platform uses a database to store customer profiles, order history, and product inventory.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452539,
+        "content": "Define data concurrency in database systems.",
+        "markscheme": "- Concurrency is the simultaneous access or modification of data by multiple users <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452540,
+        "content": "Explain two issues that can arise from data concurrency in the e-commerce platform.",
+        "markscheme": "- When multiple users update the same data simultaneously (overlapping updates), it can lead to data conflicts and inconsistencies in the database <marks>1 mark</marks>\n\n- When multiple customers place orders concurrently for the same product, it may cause inventory tracking issues and mismatches between actual and recorded stock levels <marks>1 mark</marks>\n\n- Delayed propagation of updates across different parts of the system can result in inconsistent customer profile information <marks>1 mark</marks>\n\n- Simultaneous access by many users can impact system performance and slow down response times <marks>1 mark</marks>\n\n<note>Award marks for any two valid issues with appropriate explanations</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452541,
+        "content": "Describe one method that the platform could use to handle concurrent updates.",
+        "markscheme": "- Locking restricts access to records while they are being updated <marks>1 mark</marks>\n\n- Ensuring only one user modifies a record at a time <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 801693,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d295393a-d02a-4ab4-af38-e46327be9407",
+    "specification": "A hospital stores patient data and medical records in an electronic database.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452427,
+        "content": "Define data integrity in a healthcare database context.",
+        "markscheme": "- Data integrity is the accuracy and consistency of data stored over its lifecycle <marks>1 mark</marks>\n\n- Crucial to ensuring reliable medical records <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452428,
+        "content": "Explain one way in which a database management system can help maintain data integrity.",
+        "markscheme": "- DBMS applies constraints to enforce rules <marks>1 mark</marks>\n\n- Prevents incorrect data entries <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452429,
+        "content": "Describe two risks to data integrity in a hospital database.",
+        "markscheme": "- Accidental data entry errors (e.g. typos, incorrect patient details) <marks>1 mark</marks>\n\n- Unauthorized access causing data tampering (e.g. modifying medical records) <marks>1 mark</marks>\n\n- Software bugs causing inconsistent records <marks>1 mark</marks>\n\n- Hardware failures leading to data loss <marks>1 mark</marks>\n\n<note>Award marks for any TWO valid risks from the above</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 760929,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d5fab8d2-ba62-4144-9ec1-0a1c28b0055a",
+    "specification": "_ShowTime_ is a local theatre that allows online booking for its various shows.  \n\nAll customers are able to access the database to book a movie of their choice.\n\nHowever, some of the customers have received incorrect information when their booking has been made. This has been caused by update anomalies.\n\n_ShowTime_ have introduced a database recovery system in case the database becomes corrupted.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856175,
+        "content": "Identify **two** types of update anomaly.",
+        "markscheme": "### Identify two types of update anomaly.\n\n- Insertion anomaly <marks>1 mark</marks>\n- Deletion anomaly <marks>1 mark</marks>\n\n$$\n\\text{OR}\n$$\n\n- Modification anomaly <marks>1 mark</marks>\n- Lost update anomaly <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856176,
+        "content": "Identify **three** tasks that are carried out by the database administrator (DBA).",
+        "markscheme": "### Method #1\n\n- <marks>1 mark</marks> Authorizing/managing access to the database\n- <marks>1 mark</marks> Coordinating and monitoring its use\n- <marks>1 mark</marks> Capacity planning\n\n<note>Do not accept installation of new software alone</note>\n\n<totalMarks>3</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856177,
+        "content": "Outline **two** methods of database recovery that can be used to restore the system.",
+        "markscheme": "### Method #1\n**System log**; <marks>1 mark</marks>\nIn the event of a disk crash (any catastrophic failure);\nThe recovery method recovers a past copy of the database;\nBacked up to archival storage and reconstructs a more current state by redoing the operations of committed transactions, up to the time of failure. <marks>1 mark</marks>\n\n### Method #2\n**Deferred Update**; <marks>1 mark</marks>\nTo support ABORT and machine failure scenarios;\nWhile a transaction runs, no changes made by that transaction are recorded in the Database;\nOn a commit, new data is recorded in a log file and flushed to the disk;\nNew data is then recorded in the database itself;\nOn abort, do not do anything (the database has not been changed);\nOn a system restart after a system failure, REDO the log;\nData on disk is not updated until after a transaction commits fully; <marks>1 mark</marks>\n\n<note>Do not accept generic back up responses. It must be DBMS related</note>\n\n<totalMarks>4</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856178,
+        "content": "Customers can choose a credit card as their method of payment. However, some customers are concerned that their personal information could get shared with unauthorized third parties.\n\nExplain **one** way that the DBA at _ShowTime_ can ensure the anonymity of the customers is maintained.",
+        "markscheme": "$5d",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166807,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.SL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d7d0cd8f-21a8-4282-953c-3f804acdf4a6",
+    "specification": "A school wants to securely store student data and teacher evaluations in a database.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452527,
+        "content": "Define data security.",
+        "markscheme": "- Data security involves protecting data from unauthorized access and corruption <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452528,
+        "content": "Outline two security features a school database might use to protect student data.",
+        "markscheme": "- Access control limits who can view or edit data <marks>1 mark</marks>\n\n- Audit trails track data access <marks>1 mark</marks>\n\n<note>Accept other valid security features such as encryption, password protection, or data backup systems</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452529,
+        "content": "Explain why data security is essential for educational institutions.",
+        "markscheme": "- Protects student privacy (personal information, academic records, contact details) <marks>1 mark</marks>\n\n- Ensures compliance with data protection regulations and educational privacy laws <marks>1 mark</marks>\n\n- Prevents unauthorized access and misuse of sensitive information (grades, financial data, health records) <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 805498,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "db704342-112b-49fa-938e-ea9c7ef82ec6",
+    "specification": "A logistics company uses a database to keep track of deliveries, drivers, and schedules.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452535,
+        "content": "Define the term database management system (DBMS).",
+        "markscheme": "- Software that provides tools to create, manage, and manipulate a database <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452536,
+        "content": "Describe two functions of a DBMS that could support the logistics company in tracking deliveries.",
+        "markscheme": "- Querying functionality allows quick and efficient access to delivery data <marks>1 mark</marks>\n\n- Updates/data manipulation ensures driver and delivery information is kept current <marks>1 mark</marks>\n\n- Transaction management prevents partial/incomplete updates to delivery records <marks>1 mark</marks>\n\n- Concurrency control allows multiple users to simultaneously access delivery schedules <marks>1 mark</marks>\n\n<note>Any two of the above points needed for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452537,
+        "content": "Explain one challenge of maintaining data consistency in the company’s database.",
+        "markscheme": "- Synchronizing data between drivers and dispatchers can be challenging <marks>1 mark</marks>\n\n- May lead to conflicts if multiple users update the same delivery data <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 870093,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e3eb8907-53fe-4e38-8674-b584c8282452",
+    "specification": "A government agency stores data on public service usage in a centralized database.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452553,
+        "content": "Define data validation in a database context.",
+        "markscheme": "- Data validation ensures that input data meets certain predefined criteria <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452554,
+        "content": "Outline one method of validation that could help ensure accuracy in the agency’s data.",
+        "markscheme": "- Range check can ensure age data falls within a realistic limit <marks>1 mark</marks>\n\n- For example, ages 0-120 <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452555,
+        "content": "Explain two reasons why data validation is important for the agency.",
+        "markscheme": "- Prevents incorrect data from being used in policy decisions <marks>1 mark</marks>\n\n- Maintains trustworthiness of public service records <marks>1 mark</marks>\n\n- Ensures consistency for future analysis <marks>1 mark</marks>\n\n- Reduces potential for data entry errors impacting services <marks>1 mark</marks>\n\n<note>Award any two valid reasons from the above</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 761721,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e7206533-7f79-4f36-959e-20de95434f84",
+    "specification": "A company database keeps track of employees, departments, and payroll information.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452490,
+        "content": "Define information system.",
+        "markscheme": "- A system that collects, processes, stores, and distributes information <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452491,
+        "content": "Outline one way in which a database supports the functioning of an information system.",
+        "markscheme": "- Provides centralized data storage <marks>1 mark</marks>\n\n- Enables retrieval for decision-making <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452492,
+        "content": "Explain two reasons why a company might need to integrate a database into its information system.",
+        "markscheme": "- Allows efficient access to employee records <marks>1 mark</marks>\n\n- Centralizes payroll data <marks>1 mark</marks>\n\n- Supports managerial reporting <marks>1 mark</marks>\n\n- Reduces duplication across departments <marks>1 mark</marks>\n\n<note>Award any two valid reasons from the above</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 808444,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e9fe4a4f-ff49-44c1-86a6-c849e078cb74",
+    "specification": "A hospital’s database system stores data related to patients, doctors, and treatment plans.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452545,
+        "content": "Define the term data verification in the context of databases.",
+        "markscheme": "- Data verification is the process of ensuring data entered matches the original source <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452546,
+        "content": "Outline two methods that could be used to verify patient data upon entry into the hospital database.",
+        "markscheme": "- Double-entry verification to confirm data accuracy <marks>1 mark</marks>\n\n- Cross-checking with patient ID documentation <marks>1 mark</marks>\n\n- Manual verification by healthcare staff <marks>1 mark</marks>\n\n- Automated alerts for unusual data entries <marks>1 mark</marks>\n\n<note>Award marks for any two valid verification methods</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452547,
+        "content": "Explain why verification is essential in maintaining accurate patient records.",
+        "markscheme": "- Prevents errors that could impact patient care <marks>1 mark</marks>\n\n- Ensures data reliability for accurate treatment records <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 809045,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f143f7c3-5994-451b-b219-1679474eb615",
+    "specification": "A school system manages student records using a database to maintain accurate information on attendance and grades.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452316,
+        "content": "Define the term data in the context of databases.",
+        "markscheme": "- Data refers to raw facts or figures stored without context <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452317,
+        "content": "Outline the difference between data and information, using an example from the school system.",
+        "markscheme": "- Data is raw facts/numbers that are unprocessed and lack context <marks>1 mark</marks>\n\n- Information is data that has been processed to give meaning and context <marks>1 mark</marks>\n\n- Example from school system: Raw test scores (data) → Calculated letter grades/percentages (information) <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452318,
+        "content": "Explain one benefit of storing student records in a database rather than a paper system.",
+        "markscheme": "- Database allows quicker data retrieval <marks>1 mark</marks>\n\n- Reduces physical storage requirements <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 762394,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f4b92b1e-f914-45ec-bbf8-68a6ad27c5d6",
+    "specification": "After attending a database course, Paul, the owner of a small shop, decided to create and implement a customer database. Consider this section of his customer database file. CustomerTable | Name | Date | ItemOrdered | QuantityOrdered | InvoiceAmount |\n| :--- | :--- | :--- | :---: | :---: |\n| Ann Low | 18/04/2015 | 1713 | 4 | 200.00 |\n| Boris Nicke | 18/04/2015 | 1324 | 3 | 180.00 |\n| Greta Pink | 18/04/2015 | 1713 | 3 | 150.00 |\n| Rob Nool | 19/04/2015 | 1648 | 7 | 360.00 |\n| Ann Low | 19/04/2015 | 1713 | 5 | 250.00 |\n| Ivor Turk | 20/04/2015 | 1423 | 6 | 105.00 |",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331173,
+        "content": "Identify one benefit of creating a database.",
+        "markscheme": "Award up to [1 max].\n\nGreater financial control;\nSales analysis;\nBetter customer services/information;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331174,
+        "content": "Identify one cost of the implementation.",
+        "markscheme": "Award up to [1 max].\n\nCost of hardware / hardware maintenance;\nCost of software / software maintenance;\nTraining cost;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331175,
+        "content": "State the number of fields that are in each record of the CustomerTable.",
+        "markscheme": "5;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331176,
+        "content": "Describe, using an example from the table above, why the customer's name is not an appropriate primary key.",
+        "markscheme": "Award up to [2 max].\n\nPrimary key should be unique for each record;\nMany people can have the same name;\nSo the customer name does not uniquely identify the record (for example Ann Low);",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331177,
+        "content": "Define the term secondary key.",
+        "markscheme": "A candidate key that has not been chosen/field used for indexing;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331178,
+        "content": "Describe the steps in a query that will list all items for which more than five were ordered on 19/04/2015",
+        "markscheme": "SELECT Item_Ordered FROM Customer_Table\n\nWHERE Date $==19 / 04 / 15$ AND Quantity_Ordered $>5$\nAward marks as follows, up to [4 max].\nAward [1] for selecting correct field from the table.\nAward [1] for correct logical operation.\nAward [1] for correct date comparison.\nAward [1] for correct quantity comparison.\nAccept logically equivalent answers.",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331179,
+        "content": "Explain what Paul could do to improve the response time without making changes to his hardware.",
+        "markscheme": "Reorganize database to be relational;\n\nSo that records are accessed/retrieved faster;\nBecause relational reduces repeated data;\nDefragment the disk;\nIn order to reduce search time;\nNormalise the database;\nTo reduce redundancy;",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 811138,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-15N.2.SL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "fa0f994b-a3df-4980-8b75-7fe311e5773d",
+    "specification": "A restaurant database stores data about customers, orders, and inventory.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 452531,
+        "content": "Define ACID properties of database transactions.",
+        "markscheme": "- ACID stands for Atomicity, Consistency, Isolation, and Durability <marks>1 mark</marks>\n\n- Ensures reliable transaction processing <marks>1 mark</marks>\n\n<note>Both points needed for full marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452532,
+        "content": "Describe the importance of atomicity for processing customer orders.",
+        "markscheme": "- Ensures each order is fully processed or not at all <marks>1 mark</marks>\n\n- Prevents incomplete updates that could lead to errors <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 452533,
+        "content": "Explain two ways in which the isolation property ensures transaction accuracy in a busy restaurant.",
+        "markscheme": "- Each transaction is handled independently to avoid interference between concurrent operations <marks>1 mark</marks>\n\n- Database locks ensure one user cannot see incomplete data from another user's transaction <marks>1 mark</marks>\n\n- Allows accurate updating of inventory levels as each transaction completes fully <marks>1 mark</marks>\n\n- Prevents duplicate or partial orders from being processed <marks>1 mark</marks>\n\n<note>Award up to 4 marks total for any valid combinations of points</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 812137,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "fb31decf-ca52-4508-bdac-bd58752eb7f8",
+    "specification": "ShowTime is a local theatre that allows online booking for its various shows. All customers are able to access the database to book a movie of their choice.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856062,
+        "content": "Identify two types of update anomaly.",
+        "markscheme": "### Method #1\n\n- <marks>A1</marks> for identifying update anomaly: $${latex}\\\\text{Modification anomaly}$$\n\n- <marks>A1</marks> for identifying update anomaly: $${latex}\\\\text{Insertion anomaly}$$\n\n<note>Maximum 2 marks as the question asks for two types of update anomaly</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856063,
+        "content": "Outline two methods of database recovery that can be used to restore the system.",
+        "markscheme": "### Method #1\n\n<marks>1 mark</marks>\nSystem log;\n\n<marks>1 mark</marks>\n- In the event of a disk crash (any catastrophic failure)\n- The recovery method recovers a past copy of the database\n- Backed up to archival storage and reconstructs a more current state by redoing the operations of committed transactions, up to the time of failure.\n\n### Method #2\n\n<marks>1 mark</marks>\nDeferred Update;\n\n<marks>1 mark</marks>\n- To support ABORT and machine failure scenarios\n- While a transaction runs, no changes made by that transaction are recorded in the Database\n- On a commit, new data is recorded in a log file and flushed to the disk\n- New data is then recorded in the database itself\n- On abort, do not do anything (the database has not been changed)\n- On a system restart after a system failure, REDO the log\n- Data on disk is not updated until after a transaction commits fully\n\n<totalMarks>4</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856064,
+        "content": "Identify three tasks that are carried out by the database administrator (DBA).",
+        "markscheme": "- Defining the schema <marks>1 mark</marks>\n- Managing user access privileges <marks>1 mark</marks>\n- Monitoring performance and responding to changes in requirements <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856065,
+        "content": "Explain one way that the DBA at ShowTime can ensure the anonymity of the customers is maintained.",
+        "markscheme": "The provided markscheme does not address ensuring customer anonymity, which is the focus of the question. Here is a revised markscheme that explains ways to maintain customer anonymity:\n\n<markscheme>\n### Method #1\n- Use data anonymization techniques <marks>1 mark</marks>\n- Such as pseudonymization or data masking <marks>1 mark</marks>\n- To remove or obfuscate identifying customer information <marks>1 mark</marks>\n\n### Method #2  \n- Implement privacy-preserving data mining <marks>1 mark</marks>\n- Techniques that allow data analysis without revealing individual customer data <marks>1 mark</marks>\n- Such as differential privacy or secure multi-party computation <marks>1 mark</marks>\n\n<note>Award a maximum of 3 marks</note>\n</markscheme>\n<totalMarks>\n3\n</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 764671,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18M.2.SL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

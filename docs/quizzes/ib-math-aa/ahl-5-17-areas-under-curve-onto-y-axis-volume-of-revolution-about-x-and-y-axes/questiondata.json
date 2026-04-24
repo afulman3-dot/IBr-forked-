@@ -1,0 +1,731 @@
+[
+  {
+    "id": "6425a471-4890-4e9b-b328-ac4af9003592",
+    "specification": "Let $f(x)=4-x^2$, where $x \\geq 0$. The shaded region is enclosed by the graph of $f$, the $x$-axis, and the $y$-axis.\n\n![Image](https://pub-images.revisiondojo.com/plots/e3b042f3-c56e-4212-89af-4be500952f58.png)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076291,
+        "content": "Find the $x$-coordinate of the point where the graph of $f$ intersects the $x$-axis.",
+        "markscheme": "- Set $f(x) = 0$ to find $x$-coordinate of intersection <marks>M1</marks>\n\n- Solve $4-x^2=0$ to get $x = 2$ (since $x \\geq 0$) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076292,
+        "content": "Find the area of the shaded region.",
+        "markscheme": "- Recognize need to integrate area between curve and $x$-axis from $x=0$ to $x=2$ <marks>M1</marks>\n\n- Correct integration and evaluation:\n$$\\int_0^2(4-x^2) \\, \\mathrm{d}x = \\left[4x-\\frac{x^3}{3}\\right]_0^2 = 8-\\frac{8}{3} = \\frac{16}{3} \\, \\text{units}^2$$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076293,
+        "content": "Find the volume of the solid formed when the shaded region is revolved $360^{\\circ}$ about the $x$-axis.",
+        "markscheme": "- Recognize volume of revolution about $x$-axis requires $V = \\pi\\int[f(x)]^2 \\, \\mathrm{d}x$ <marks>M1</marks>\n\n- Set up integral: $V=\\pi \\int_0^2(4-x^2)^2 \\, \\mathrm{d}x$ <marks>A1</marks>\n\n- Expand $(4-x^2)^2 = 16-8x^2+x^4$ and integrate:\n$$V = \\pi\\int_0^2(16-8x^2+x^4) \\, \\mathrm{d}x = \\pi\\left[16x-\\frac{8x^3}{3}+\\frac{x^5}{5}\\right]_0^2$$ <marks>M1</marks>\n\n- Evaluate and simplify:\n$$V = \\pi\\left(32-\\frac{64}{3}+\\frac{32}{5}-0\\right) = \\frac{256\\pi}{15} \\, \\text{units}^3$$ <marks>A1</marks>\n\n<note>Award full marks for correct answer with clear working shown</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461174,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d87660c9-0934-498e-97e3-878830bf9f78",
+    "specification": "Consider the curve defined by $y = \\ln(x - 1)$ for $x > 2$.\nLet $R$ be the region enclosed by the curve, the $y$-axis, the line $y = 0$ and the line $y = \\ln 3$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062026,
+        "content": "Express $x$ in terms of $y$.",
+        "markscheme": "- $y = \\ln(x-1) \\Rightarrow e^y = x - 1$.\n- $x = e^y + 1$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062027,
+        "content": "Find the exact volume of the solid formed when the region $R$ is rotated $2\\pi$ radians about the **$y$-axis**.",
+        "markscheme": "- Use the formula for volume about $y$-axis: $V = \\pi \\int_a^b x^2 \\, dy$.\n- Limits are $y=0$ to $y=\\ln 3$. <marks>M1</marks>\n- $V = \\pi \\int_0^{\\ln 3} (e^y + 1)^2 \\, dy$. <marks>A1</marks>\n- Expand the integrand: $(e^y + 1)^2 = e^{2y} + 2e^y + 1$. <marks>A1</marks>\n- Integrate term by term:\n  $\\int (e^{2y} + 2e^y + 1) \\, dy = \\left[ \\frac{1}{2}e^{2y} + 2e^y + y \\right]_0^{\\ln 3}$. <marks>A1</marks>\n- Evaluate at upper limit ($y = \\ln 3$):\n  $e^{2\\ln 3} = (e^{\\ln 3})^2 = 3^2 = 9$.\n  $e^{\\ln 3} = 3$.\n  Val $= \\frac{1}{2}(9) + 2(3) + \\ln 3 = 4.5 + 6 + \\ln 3 = 10.5 + \\ln 3$. <marks>M1</marks>\n- Evaluate at lower limit ($y = 0$):\n  $\\frac{1}{2}e^0 + 2e^0 + 0 = 0.5 + 2 = 2.5$.\n- Subtract: $(10.5 + \\ln 3) - 2.5 = 8 + \\ln 3$.\n- Volume $V = \\pi(8 + \\ln 3)$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454606,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "0cf009d1-558b-4f68-a5a3-7c607a5243c7",
+    "specification": "Consider the function $g(x) = \\frac{\\sqrt x }{\\sin x}$, $0 < x < \\pi$.\n\nConsider the region bounded by the curve $y = g(x)$, the $x$-axis and the lines $x = \\frac{\\pi }{6}, x = \\frac{\\pi }{3}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074230,
+        "content": "This region is now rotated through $2\\pi$ radians about the $x$-axis. Find the volume of revolution.",
+        "markscheme": "- $V = \\pi \\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}} \\frac{x\\text{d}x}{\\sin^2 x}$ <marks>M1</marks><marks>A1</marks>\n\n<note>M1 is for an integral of the correct squared function (with or without limits and/or $\\pi$)</note>\n\n- $V = 2.68 \\text{ } (= 0.852\\pi)$ <marks>A1</marks>\n\n<marks>3 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074231,
+        "content": "Sketch the graph of $$y = g(x)$$ showing clearly the minimum point and any asymptotic behaviour.",
+        "markscheme": "![Graph of g(x)](https://pub-images.revisiondojo.com/plots/e13612b4-7946-4931-a7be-d36911d9f56c.png)\n\n- Concave up curve over correct domain $(0 < x < \\pi)$ with one minimum point above the $x$-axis. <marks>A1</marks>\n\n- Approaches $x = 0$ asymptotically <marks>A1</marks>\n\n- Approaches $x = \\pi$ asymptotically <marks>A1</marks>\n\n<note>For the final A1, an asymptote must be seen, and $\\pi$ must be seen on the $x$-axis or in an equation.</note>\n\n<marks>3 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074232,
+        "content": "Determine the values of $x$ for which $g(x)$ is a decreasing function.",
+        "markscheme": "- $x = 1.17$ <marks>A1</marks>\n\n- $0 < x \\leqslant 1.17$ <marks>A1</marks>\n\n<note>Award A1 for $0 < x$ and A1 for $x \\leqslant 1.17$. Accept $x < 1.17$.</note>\n\n<marks>2 marks total</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074233,
+        "content": "Show that the $x$-coordinate of the minimum point on the curve $y = g(x)$ satisfies the equation $\\tan(x) = 2x$.",
+        "markscheme": "- Attempt to use quotient rule or product rule <marks>M1</marks>\n\n- $g'(x) = \\frac{\\sin x \\left( \\frac{1}{2}x^{-\\frac{1}{2}} \\right) - \\sqrt x \\cos x}{\\sin^2 x}$ <marks>A1A1</marks>\n\n<note>Award A1 for $\\frac{1}{2\\sqrt x \\sin x}$ or equivalent and A1 for $ - \\frac{\\sqrt x \\cos x}{\\sin^2 x}$ or equivalent.</note>\n\n- Setting $g'(x) = 0$ <marks>M1</marks>\n\n- $\\frac{\\sin x}{2\\sqrt x } - \\sqrt x \\cos x = 0$\n\n- $\\frac{\\sin x}{2\\sqrt x } = \\sqrt x \\cos x$ or equivalent <marks>A1</marks>\n\n- $\\tan x = 2x$ <marks>AG</marks>\n\n<marks>5 marks total</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "quotient_rule",
+              "label": "Using Quotient Rule",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the condition for a minimum",
+                  "content": "To find the $x$-coordinate of the minimum point, we need to find the stationary point of the function. A stationary point occurs where the derivative of the function equals zero.\n\n$$g'(x) = 0$$",
+                  "highlights": [
+                    {
+                      "text": "minimum point",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Set up the Quotient Rule components",
+                  "content": "The function $g(x) = \\frac{\\sqrt{x}}{\\sin x}$ is a fraction, so we will use the **quotient rule**: $$\\left(\\frac{u}{v}\\right)' = \\frac{v u' - u v'}{v^2}$$\n\nFirst, let's identify $u$ and $v$ and find their derivatives using the standard formulas from the data booklet:\n\n1. Let $$u = \\sqrt{x} = x^{\\frac{1}{2}}$$. Using the power rule formula $$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$:\n   $$u' = \\frac{1}{2}x^{-\\frac{1}{2}} = \\frac{1}{2\\sqrt{x}}$$\n\n2. Let $$v = \\sin x$$. Using the trigonometric derivative formula:\n   $$v' = \\cos x$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    },
+                    {
+                      "text": "$$$f(x)=\\sin x \\Rightarrow f'(x)=\\cos x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply the Quotient Rule",
+                  "content": "Now substitute $u$, $u'$, $v$, and $v'$ into the quotient rule formula to find $g'(x)$:\n\n$$g'(x) = \\frac{\\sin x \\left( \\frac{1}{2\\sqrt{x}} \\right) - \\sqrt{x} (\\cos x)}{(\\sin x)^2}$$\n\n$$g'(x) = \\frac{\\frac{\\sin x}{2\\sqrt{x}} - \\sqrt{x}\\cos x}{\\sin^2 x}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Set the numerator to zero",
+                  "content": "For the derivative to be zero, the numerator of the fraction must be zero (assuming the denominator is non-zero).\n\n$$\\frac{\\sin x}{2\\sqrt{x}} - \\sqrt{x}\\cos x = 0$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Rearrange to the required form",
+                  "content": "We can now solve this equation to match the form requested in the question.\n\nFirst, move the cosine term to the right side:\n$$\\frac{\\sin x}{2\\sqrt{x}} = \\sqrt{x}\\cos x$$\n\nMultiply both sides by $$2\\sqrt{x}$$ to clear the fraction:\n$$\\sin x = 2\\sqrt{x} \\cdot \\sqrt{x} \\cos x$$\n$$\\sin x = 2x \\cos x$$\n\nFinally, divide both sides by $$\\cos x$$ to obtain the tangent function:\n$$\\frac{\\sin x}{\\cos x} = 2x$$\n\nSince $$\\frac{\\sin x}{\\cos x} = \\tan x$$, we have:\n$$\\tan x = 2x$$",
+                  "highlights": [
+                    {
+                      "text": "tan(x) = 2x",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "product_rule",
+              "label": "Using Product Rule",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Rewrite the function",
+                  "content": "To use the product rule, we first rewrite the function $g(x) = \\frac{\\sqrt{x}}{\\sin x}$ as a product of two terms. We convert the square root to a fractional exponent and the denominator to a term with a negative exponent:\n\n$$g(x) = x^{\\frac{1}{2}}(\\sin x)^{-1}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify product rule terms",
+                  "content": "We identify our $u$ and $v$ terms for the product rule formula $$y = uv \\implies \\frac{dy}{dx} = u\\frac{dv}{dx} + v\\frac{du}{dx}$$. \n\nLet:\n$$\\begin{aligned} u &= x^{\\frac{1}{2}} \\\\ v &= (\\sin x)^{-1} \\end{aligned}$$\n\nNow, we differentiate each term with respect to $x$:\n$$\\begin{aligned} \\frac{du}{dx} &= \\frac{1}{2}x^{-\\frac{1}{2}} \\\\ \\frac{dv}{dx} &= -1(\\sin x)^{-2}(\\cos x) = -\\frac{\\cos x}{\\sin^2 x} \\end{aligned}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$y = uv \\Rightarrow \\frac{dy}{dx} = u\\frac{dv}{dx} + v\\frac{du}{dx}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply the product rule",
+                  "content": "Substitute these components into the product rule formula to find $g'(x)$:\n\n$$\\begin{aligned} g'(x) &= x^{\\frac{1}{2}} \\left( -\\frac{\\cos x}{\\sin^2 x} \\right) + (\\sin x)^{-1} \\left( \\frac{1}{2}x^{-\\frac{1}{2}} \\right) \\\\ &= -\\frac{\\sqrt{x} \\cos x}{\\sin^2 x} + \\frac{1}{2\\sqrt{x} \\sin x} \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Set derivative to zero",
+                  "content": "To find the $x$-coordinate of the minimum point, we set the gradient function equal to zero:\n\n$$\\frac{1}{2\\sqrt{x} \\sin x} - \\frac{\\sqrt{x} \\cos x}{\\sin^2 x} = 0$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Rearrange the equation",
+                  "content": "We move the negative term to the right side:\n\n$$\\frac{1}{2\\sqrt{x} \\sin x} = \\frac{\\sqrt{x} \\cos x}{\\sin^2 x}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Simplify to find the result",
+                  "content": "Multiply both sides by $\\sin^2 x$ to clear the denominators (noting $\\sin x \\neq 0$):\n\n$$\\begin{aligned} \\frac{\\sin^2 x}{2\\sqrt{x} \\sin x} &= \\sqrt{x} \\cos x \\\\ \\frac{\\sin x}{2\\sqrt{x}} &= \\sqrt{x} \\cos x \\end{aligned}$$\n\nMultiply both sides by $2\\sqrt{x}$:\n\n$$\\sin x = 2x \\cos x$$\n\nFinally, divide by $\\cos x$ to obtain $\\tan x$:\n\n$$\\begin{aligned} \\frac{\\sin x}{\\cos x} &= 2x \\\\ \\tan x &= 2x \\end{aligned}$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:01:15.110Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1074234,
+        "content": "Find the coordinates of the point on the graph of $g$ where the normal to the graph is parallel to the line $y = -x$.",
+        "markscheme": "- Calculate the derivative of $g(x)$:\n\n  $$g'(x) = \\frac{\\sin x \\left(\\frac{1}{2}x^{-\\frac{1}{2}}\\right) - \\sqrt x \\cos x}{\\sin^2 x}$$ <marks>A1</marks>\n\n- Gradient of normal is $-1$, so set gradient of tangent $g'(x) = 1$\n\n- Attempt to solve for $x$ <marks>M1</marks>\n\n- $x = 1.96$ <marks>A1</marks>\n\n- Calculate $y$ coordinate:\n  $y = g(1.96 \\ldots) = 1.51$ <marks>A1</marks>\n\n<marks>4 marks total</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459541,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "72c49bf4-5934-47aa-b49c-dc72561e283c",
+    "specification": "Consider the function $f(x) = x^2 + 2x + 1$ on the interval $[0, 2]$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068152,
+        "content": "Calculate the volume of the solid formed by revolving the curve $f(x)$ around the $x$-axis from $x = 0$ to $x = 2$.",
+        "markscheme": "- Recognize the volume formula $V = \\pi \\int_{a}^{b} [f(x)]^2 \\, dx$ <marks>M1</marks>\n\n- Expand the integrand $(x^2 + 2x + 1)^2$ to obtain $x^4 + 4x^3 + 6x^2 + 4x + 1$ <marks>A1</marks>\n\n- Set up the definite integral $\\pi \\int_{0}^{2} (x^4 + 4x^3 + 6x^2 + 4x + 1) \\, dx$ <marks>A1</marks>\n\n- Integrate to obtain the antiderivative $\\pi \\left[ \\frac{x^5}{5} + x^4 + 2x^3 + 2x^2 + x \\right]_{0}^{2}$ <marks>A1</marks>\n\n- Substitute limits into the expression $\\pi \\left( \\frac{32}{5} + 16 + 16 + 8 + 2 \\right)$ <marks>M1</marks>\n\n- Calculate the final answer $V = \\frac{242\\pi}{5}$ <marks>A1</marks>\n\n6 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456804,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7b9299f4-29d8-4ad4-8d45-30376ec121a0",
+    "specification": "Let $g(x)=\\sqrt{9-x^2}$, for $-3 \\leq x \\leq 3$. The graph represents the upper half of a circle with radius 3, centered at the origin.\n\n![Image](https://pub-images.revisiondojo.com/plots/304a7145-e4bd-4a4e-aa1b-cac77878726a.png)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1076271,
+        "content": "Find the area enclosed by the graph of $g(x)$, the $x$-axis, and the limits $x=-3$ and $x=3$.",
+        "markscheme": "**Method 1**\n- Recognize this is the area of a semicircle $g(x)=\\sqrt{9-x^2}$ from $x=-3$ to $x=3$ <marks>M1</marks>\n\n- Set up the integral: $A=2\\int_0^3 \\sqrt{9-x^2} \\, \\mathrm{d}x$ <marks>A1</marks>\n\n- Use trigonometric substitution: $x=3\\sin\\theta$\n- When $x=0$, $\\theta=0$; when $x=3$, $\\theta=\\frac{\\pi}{2}$ <marks>M1</marks>\n\n- Complete integration and get final answer: $A=\\frac{9\\pi}{2}$ square units <marks>A1</marks>\n\n**Method 2**\n- Recognize $g(x)=\\sqrt{9-x^2}$ is a semicircle with radius 3 <marks>M1</marks>\n\n- Area of semicircle $= \\frac{1}{2}\\pi r^2$ <marks>M1</marks>\n\n- Substitute $r=3$: $A=\\frac{1}{2}\\pi(3)^2=\\frac{9\\pi}{2}$ square units <marks>A2</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076272,
+        "content": "Find the volume of the solid formed when the region is revolved $360^{\\circ}$ about the $x$-axis using integration.",
+        "markscheme": "- Using disk method for volume of revolution about $x$-axis <marks>M1</marks>\n\n- Setting up integral: $V=\\pi \\int_{-3}^3[g(x)]^2 \\, \\mathrm{d}x=\\pi \\int_{-3}^3(9-x^2) \\, \\mathrm{d}x$ <marks>A1</marks>\n\n- Using symmetry to simplify: $V=2\\pi \\int_0^3(9-x^2) \\, \\mathrm{d}x$ <marks>A1</marks>\n\n- Solving integral:\n$$\nV=2\\pi\\left[9x-\\frac{x^3}{3}\\right]_0^3\n$$\n<marks>M1</marks>\n\n- Evaluating:\n$$\nV=2\\pi[27-9]=36\\pi\n$$\n<marks>A1</marks>\n\n- Final answer: $V=36\\pi$ cubic units <marks>A1</marks>\n\n6 marks total\n\n<note>Award maximum 5 marks if units are omitted</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461157,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c221f21f-f8ab-42f7-b014-b8e8b2345fcd",
+    "specification": "Consider the function $f(x) = x^3 - 3x^2 + 4$ on the interval $[0, 2]$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076119,
+        "content": "Calculate the volume of the solid formed by revolving the region under the curve $f(x)$ from $x = 0$ to $x = 2$ about the $x$-axis.",
+        "markscheme": "- Attempt to use volume formula: $V = \\pi \\int_{0}^{2} [f(x)]^2 \\, dx$ <marks>M1</marks>\n- Expand the expression $(x^3 - 3x^2 + 4)^2$: $x^6 - 6x^5 + 9x^4 + 8x^3 - 24x^2 + 16$ <marks>A1</marks>\n- Integrate the expression: $V = \\pi \\left[ \\frac{x^7}{7} - x^6 + \\frac{9x^5}{5} + 2x^4 - 8x^3 + 16x \\right]_{0}^{2}$ <marks>A1</marks>\n- Substitute limits and calculate the final answer: $V = \\pi \\left( \\frac{128}{7} - 64 + \\frac{288}{5} + 32 - 64 + 32 \\right) = \\frac{416\\pi}{35}$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct answer obtained using a valid alternative method.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461041,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e19cf71f-cf29-43d0-b6c6-958671fe3663",
+    "specification": "Consider the function $g(x)=\\sqrt{x^2-1}$, where $1 \\leq x \\leq 2$. The coordinate axes are measured in metres.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1076349,
+        "content": "Show that the inverse function of $g$ is given by $g^{-1}(x)=\\sqrt{x^2+1}$.",
+        "markscheme": "- Interchanging $x$ and $y$: $y = \\sqrt{x^2-1}$ becomes $x = \\sqrt{y^2-1}$ <marks>M1</marks>\n\n- $x^2 = y^2 - 1$\n\n- $y^2 = x^2 + 1$\n\n- $y = \\sqrt{x^2 + 1}$\n\n- Therefore, $g^{-1}(x) = \\sqrt{x^2 + 1}$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to clearly show each step of the process when finding the inverse function</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_inversion",
+              "label": "Algebraic Inversion",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "Start by writing the function $g(x)$ as an equation using $y$.\n\n$$y = \\sqrt{x^2 - 1}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Interchange x and y",
+                  "content": "To find the inverse, swap the variables $x$ and $y$. This is the key step in the **Algebraic Inversion** method.\n\n$$x = \\sqrt{y^2 - 1}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Square both sides",
+                  "content": "To eliminate the square root, square both sides of the equation.\n\n$$x^2 = y^2 - 1$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Isolate y",
+                  "content": "Rearrange the equation to make $y^2$ the subject by adding 1 to both sides.\n\n$$y^2 = x^2 + 1$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for y",
+                  "content": "Take the square root of both sides. Since the original domain $1 \\leq x \\leq 2$ consists of positive values, the range of the inverse function (the new $y$) must also be positive. Therefore, we take the positive root.\n\n$$y = \\sqrt{x^2 + 1}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(3)",
+                        "instructions": "1. Calculate g(2): sqrt(2^2 - 1)\n2. Use the result in the inverse: sqrt(Ans^2 + 1)"
+                      },
+                      "ti84": {
+                        "expression": "√(3)",
+                        "instructions": "1. Calculate g(2): √(2^2 - 1)\n2. Use the result in the inverse: √(Ans^2 + 1)"
+                      },
+                      "desmos": {
+                        "expression": "sqrt((sqrt(2^2-1))^2 + 1)",
+                        "instructions": "Define g(x) = sqrt(x^2-1) and f(x) = sqrt(x^2+1). Check f(g(2))."
+                      },
+                      "description": "Verify the inverse relationship with a test value (e.g., x = 2)."
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "1 \\leq x \\leq 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final answer",
+                  "content": "Replace $y$ with the inverse notation $g^{-1}(x)$ to show the final result.\n\n$$g^{-1}(x) = \\sqrt{x^2 + 1}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:58:59.057Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1076350,
+        "content": "State the domain and range of $g^{-1}$.",
+        "markscheme": "- Domain: $0 \\leq x \\leq \\sqrt{3}$ or $[0, \\sqrt{3}]$ or $[0, 1.73]$ <marks>A1</marks>\n\n- Range: $1 \\leq y \\leq 2$ or $1 \\leq g^{-1}(x) \\leq 2$ or $[1, 2]$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076351,
+        "content": "Sketch the curve $y=g(x)$, clearly indicating the coordinates of the endpoints.\n\n![Graph of g(x)](https://pub-images.revisiondojo.com/plots/3665899c-c21a-4057-9ae9-8081114709ba.png)",
+        "markscheme": "- Correct shape (concave down) within the given domain $1 \\leq x \\leq 2$ <marks>A1</marks>\n\n- Correct endpoints: $(1,0)$ and $(2, \\sqrt{3})$ or $(2,1.73)$ <marks>A1</marks>\n\n2 marks total\n\n<note>The coordinates of endpoints may be seen on the graph or marked on the axes.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "point_evaluation",
+              "label": "Point Evaluation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify evaluation points",
+                  "content": "To sketch the curve accurately using the point evaluation method, we need to calculate the coordinates of the endpoints. The domain is given as $1 \\leq x \\leq 2$, so we will evaluate the function $g(x)$ at $x = 1$ and $x = 2$.",
+                  "highlights": [
+                    {
+                      "text": "1 \\leq x \\leq 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Evaluate at lower bound",
+                  "content": "Substitute $x = 1$ into the function $g(x) = \\sqrt{x^2 - 1}$ to find the starting point of the curve:\n\n$$g(1) = \\sqrt{1^2 - 1} = \\sqrt{1 - 1} = \\sqrt{0} = 0$$\n\nSo, the first endpoint is at coordinates $(1, 0)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(1^2 - 1)",
+                        "instructions": "Enter the expression for x=1:"
+                      },
+                      "ti84": {
+                        "expression": "√(1^2 - 1)",
+                        "instructions": "Enter the expression for x=1:"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{1^2 - 1}",
+                        "instructions": "Type the expression:"
+                      },
+                      "description": "Calculate g(1)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "g(x)=\\sqrt{x^2-1}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Evaluate at upper bound",
+                  "content": "Substitute $x = 2$ into the function to find the ending point of the curve:\n\n$$g(2) = \\sqrt{2^2 - 1} = \\sqrt{4 - 1} = \\sqrt{3}$$\n\nUsing a calculator, we find $\\sqrt{3} \\approx 1.73$. The coordinate is $(2, \\sqrt{3})$ or approximately $(2, 1.73)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(2^2 - 1)",
+                        "instructions": "Enter the expression for x=2:"
+                      },
+                      "ti84": {
+                        "expression": "√(2^2 - 1)",
+                        "instructions": "Enter the expression for x=2:"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{2^2 - 1}",
+                        "instructions": "Type the expression:"
+                      },
+                      "description": "Calculate g(2)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Sketch the curve",
+                  "content": "Plot the two endpoints $(1, 0)$ and $(2, \\sqrt{3})$ on a set of axes.\n\nSince $g(x)$ involves a square root, the rate of increase slows down as $x$ increases, giving the curve a **concave down** shape (bulging upwards). Draw a smooth curve connecting the points.\n\n**Marks awarded for:**\n1.  Correct shape (concave down).\n2.  Clearly labeling the endpoints $(1, 0)$ and $(2, \\sqrt{3})$.",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "gdc_graphing",
+              "label": "Graphing Calculator",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Plot function on GDC",
+                  "content": "First, enter the function $g(x)=\\sqrt{x^2-1}$ into your graphing calculator. Since the domain is restricted to $1 \\leq x \\leq 2$, you can adjust your viewing window or ignore the parts of the graph outside this range.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(x^2-1)",
+                        "instructions": "1. Go to Graph menu\n2. Input y1 = \\sqrt{x^2-1}\n3. Set View Window: x from 0 to 3\n4. Draw"
+                      },
+                      "ti84": {
+                        "expression": "\\sqrt{x^2-1}",
+                        "instructions": "1. Press [Y=]\n2. Enter \\Y1 = \\sqrt{X^2-1}\n3. Press [WINDOW]\n4. Set Xmin = 0, Xmax = 3, Ymin = -1, Ymax = 3\n5. Press [GRAPH]"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{x^2-1}",
+                        "instructions": "Type g(x) = \\sqrt{x^2-1} \\{1 <= x <= 2\\}"
+                      },
+                      "description": "Plot the function g(x)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "g(x)=\\sqrt{x^2-1}",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "1 \\leq x \\leq 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find endpoint coordinates",
+                  "content": "Use your calculator's **Trace** or **Table** feature to find the exact coordinates at the limits of the domain: $x=1$ and $x=2$.\n\nFor $x=1$:\n$$g(1) = \\sqrt{1^2 - 1} = \\sqrt{0} = 0$$\nPoint: $(1, 0)$\n\nFor $x=2$:\n$$g(2) = \\sqrt{2^2 - 1} = \\sqrt{3} \\approx 1.73$$\nPoint: $(2, \\sqrt{3})$ or $(2, 1.73)$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Select Trace or G-Solve\n2. Input x-value 1 -> y=0\n3. Input x-value 2 -> y=1.732"
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [2nd] [TRACE] (CALC)\n2. Select 1:value\n3. Enter X = 1, press [ENTER] -> y=0\n4. Repeat for X = 2 -> y=1.732..."
+                      },
+                      "desmos": {
+                        "instructions": "Click on the endpoints of the graph line segment."
+                      },
+                      "description": "Calculate function values at endpoints"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Observe the shape",
+                  "content": "Look at the graph on your screen between $x=1$ and $x=2$. Notice two key features required for the sketch:\n1. The function is **increasing**.\n2. The shape is **concave down** (the gradient is getting less steep as $x$ increases).\n\nThe curve starts steeply at $(1,0)$ and curves gently towards $(2, 1.73)$.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Correct shape (concave down)",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Draw the sketch",
+                  "content": "Draw the axes and plot the points you found. Connect them with a smooth, concave down curve.\n\n**Checklist for full marks:**\n- Mark the endpoint $(1, 0)$ on the x-axis.\n- Mark the endpoint $(2, \\sqrt{3})$ or $(2, 1.73)$.\n- Ensure the curve bows outward (concave down), not inward.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:03:02.089Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1076352,
+        "content": "When $g(x)$ is rotated about the $y$ axis, it forms a vessel.\n\nShow that the volume, $V \\text{ m}^3$, of liquid in the vessel when it is filled to a height of $h$ metres is given by $V=\\pi(\\frac{1}{3}h^3+h)$.",
+        "markscheme": "- Since $y=g(x)=\\sqrt{x^2-1}$ hence $x=\\sqrt{y^2+1}$ <marks>M1</marks>\n\n- $V=\\pi \\int_{0}^{h}\\left(\\sqrt{y^2+1}\\right)^2 \\mathrm{d} y\\left(=\\pi \\int_{0}^{h}\\left(y^2+1\\right) \\mathrm{d} y\\right)$ <marks>A1</marks>\n\n- $=\\pi\\left[\\frac{1}{3} y^3+y\\right]_{0}^{h}$\n\n- $=\\pi\\left(\\frac{1}{3} h^3+h\\right)$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award marks as appropriate for correct work using a different variable e.g. $\\pi \\int_{0}^{h}\\left(\\sqrt{x^2+1}\\right)^2 \\mathrm{d} x$</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076353,
+        "content": "Find the maximum volume of the vessel.",
+        "markscheme": "- $0 \\leq y \\leq \\sqrt{3}$ hence the maximum height is $h=\\sqrt{3}$\n\n- Maximum Volume $= \\pi(\\frac{1}{3}\\sqrt{3}^3 + \\sqrt{3}) = 2\\sqrt{3}\\pi \\approx 10.9$ <marks>A1</marks>\n\n1 mark total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076354,
+        "content": "Find the rate of change of the height of the liquid when the vessel is filled to half its maximum volume, given that liquid is flowing into the vessel at a rate of $0.4 \\text{ m}^3\\text{ s}^{-1}$.",
+        "markscheme": "- Attempt to find the height of the tank when $V=5.4414 \\ldots(=\\sqrt{3} \\pi)$ <marks>M1</marks>\n\n- $\\pi\\left(\\frac{1}{3} h^3+h\\right)=5.4414 \\ldots(=\\sqrt{3} \\pi)$\n\n- $h=1.1818...$ <marks>A1</marks>\n\n- Attempt to use the chain rule or differentiate $V=\\pi\\left(\\frac{1}{3} h^3+h\\right)$ with respect to $t$ <marks>M1</marks>\n\n- $\\frac{\\mathrm{d} h}{\\mathrm{d} t}=\\frac{\\mathrm{d} h}{\\mathrm{d} V} \\times \\frac{\\mathrm{d} V}{\\mathrm{d} t}=\\frac{1}{\\pi\\left(h^2+1\\right)} \\times \\frac{\\mathrm{d} V}{\\mathrm{d} t}$ OR $\\frac{\\mathrm{d} V}{\\mathrm{d} t}=\\pi\\left(h^2+1\\right) \\frac{\\mathrm{d} h}{\\mathrm{d} t}$\n\n- Attempt to substitute their $h$ and $\\frac{\\mathrm{d} V}{\\mathrm{d} t}=0.4$ <marks>M1</marks>\n\n- $\\frac{\\mathrm{d} h}{\\mathrm{d} t}=\\frac{0.4}{\\pi\\left((1.1818 \\ldots)^2+1\\right)}=0.053124 \\ldots$\n\n- $=0.0531\\left(\\mathrm{m} \\mathrm{s}^{-1}\\right)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461224,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

@@ -1,0 +1,2269 @@
+[
+  {
+    "id": "0e68c7cd-b2e9-4fcc-a35c-f400d69d5bed",
+    "specification": "",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073698,
+        "content": "Given the derivative of a function is $h'(x)=e^x-2$, determine the intervals where the original function $h(x)$ is increasing or decreasing.",
+        "markscheme": "- Find critical points by setting $h'(x) = 0$: $e^x - 2 = 0 \\Rightarrow e^x = 2 \\Rightarrow x = \\ln 2$ <marks>A1</marks>\n\n- Determine the sign of $h'(x)$ in intervals $(-\\infty, \\ln 2)$ and $(\\ln 2, \\infty)$ by testing values: <marks>M1</marks>\n  For $x=0$: $h'(0) = 1 - 2 = -1 < 0$ (negative)\n  For $x=1$: $h'(1) = e - 2 \\approx 0.718 > 0$ (positive)\n\n- State the conclusion: <marks>A1</marks>\n  The function is decreasing on $(-\\infty, \\ln 2)$ because $h'(x) < 0$.\n  The function is increasing on $(\\ln 2, \\infty)$ because $h'(x) > 0$.\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459240,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3102f5da-9267-412b-842b-443940c0f9a5",
+    "specification": "Daniela is planning to create a rectangular vegetable garden and wants to maximize her earnings from the produce. She has a fence of 200 meters to enclose the garden, with the length of the garden denoted by $x$ meters.\n\nDaniela sells her produce for 2 USD per square meter, so maximizing the garden's area will maximize her revenue.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073616,
+        "content": "Express the area of the garden in terms of $x$.",
+        "markscheme": "- State perimeter equation: $2x + 2w = 200$ <marks>M1</marks>\n\n- Express width in terms of $x$: $w = 100 - x$ <marks>M1</marks>\n\n- Substitute into area formula: $A(x) = x(100-x)$ <marks>M1</marks>\n\n- State final expression: $A(x) = 100x - x^2$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073617,
+        "content": "Determine the value of $x$ that maximizes the area of the garden.",
+        "markscheme": "- Find derivative of area function: $\\frac{dA}{dx} = 100 - 2x$ <marks>M1</marks>\n\n- Solve for zero derivative: $100 - 2x = 0 \\Rightarrow x = 50$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct answer without working.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073618,
+        "content": "Show that, with the maximum area, Daniela earns exactly 5000 USD from selling her produce.",
+        "markscheme": "- Calculate width and area: $w = 100 - 50 = 50 \\text{ m}$, $A = 50 \\times 50 = 2500 \\text{ m}^2$ <marks>A1</marks>\n\n- Calculate total earnings: $2500 \\times 2 = 5000 \\text{ USD}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459199,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3dcf8c20-3faa-45f1-ba80-2aa2b2ba3d8d",
+    "specification": "Given the function $g(x)=e^{2x}$:",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066650,
+        "content": "Find the derivative of $g(x)$ from first principles.",
+        "markscheme": "- State the definition of the derivative from first principles:\n\n$$\ng^{\\prime}(x)=\\lim _{h \\rightarrow 0} \\frac{g(x+h)-g(x)}{h}\n$$\n<marks>M1</marks>\n\n- Substitute $g(x)=e^{2 x}$ into the expression:\n\n$$\ng(x+h)=e^{2(x+h)}=e^{2 x+2 h}=e^{2 x} \\cdot e^{2 h}\n$$\n<marks>M1</marks>\n\n- Calculate the difference and factor out $e^{2 x}$:\n\n$$\ng(x+h)-g(x)=e^{2 x} \\cdot e^{2 h}-e^{2 x} = e^{2 x}\\left(e^{2 h}-1\\right)\n$$\n<marks>A1</marks>\n\n- Set up the difference quotient:\n\n$$\n\\frac{g(x+h)-g(x)}{h}=\\frac{e^{2 x}\\left(e^{2 h}-1\\right)}{h}\n$$\n<marks>M1</marks>\n\n- Take the limit as $h \\rightarrow 0$, using the standard limit $\\lim _{h \\rightarrow 0} \\frac{e^{2 h}-1}{h}=2$:\n\n$$\ng^{\\prime}(x)=e^{2 x} \\cdot 2=2 e^{2 x}\n$$\n<marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066651,
+        "content": "Determine the intervals where $g(x)$ is increasing or decreasing.",
+        "markscheme": "- State the behavior of the exponential function:\n\n$$\ne^{2 x} > 0 \\text{ for all } x \\in \\mathbb{R}\n$$\n<marks>R1</marks>\n\n- Analyze the sign of $g^{\\prime}(x)=2 e^{2 x}$:\nSince $e^{2 x}$ is always positive and $2$ is positive, $g^{\\prime}(x)>0$ for all $x$.\n<marks>A1</marks>\n\n- Conclude the intervals of increase/decrease:\nThe function is increasing for all $x \\in(-\\infty, \\infty)$ because $g^{\\prime}(x)>0$ for all $x$.\n<marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456264,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5760937e-5fb5-4a2a-8d18-09c9ea70a893",
+    "specification": "The function $f(x)=\\ln(x^2 +1)$ models the signal loss (in decibels) along a transmission line, where $x$ represents the displacement in kilometers from a central reference point.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073621,
+        "content": "Find the rate of change in signal loss with respect to displacement $x$.",
+        "markscheme": "- Attempt to use chain rule to differentiate $f(x)$ <marks>M1</marks>\n\n- State derivative as $f'(x) = \\frac{1}{x^2+1} \\cdot 2x$ <marks>A1</marks>\n\n- Simplify to final answer $f'(x) = \\frac{2x}{x^2+1}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073622,
+        "content": "Determine the interval(s) on which the signal loss is increasing.",
+        "markscheme": "- State derivative $f'(x) = \\frac{2x}{x^2+1}$ <marks>A1</marks>\n\n- Identify that denominator $x^2+1$ is always positive <marks>R1</marks>\n\n- Identify condition for increasing function ($f'(x) > 0$)\n\n- Analyze sign of numerator $2x$: When $x > 0$, $f'(x) > 0$ and when $x < 0$, $f'(x) < 0$ <marks>R1</marks>\n\n- Conclude signal loss is increasing on interval $(0, \\infty)$ <marks>A1</marks>\n\n4 marks total\n\n<note>Must include correct interval notation for final mark</note>\n<examTip>Remember to justify your answer by analyzing both numerator and denominator of the derivative</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459202,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5bd0d861-97e1-44f8-94a9-782c93418f2f",
+    "specification": "The derivative of a function $f$ is given by $f'(x)=2x^2-8x+6$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073645,
+        "content": "Determine the intervals where the original function $f(x)$ is increasing or decreasing.",
+        "markscheme": "- Find critical points by setting $f'(x)=0$: $2x^2-8x+6=0$\n\n- Factor the quadratic to solve for $x$: $2(x-3)(x-1)=0$\n\n- State the critical points: $x=1$ and $x=3$ <marks>A1</marks>\n\n- Determine the sign of $f'(x)$ in the intervals $(-\\infty, 1)$, $(1, 3)$, and $(3, \\infty)$ by testing values. For example: $f'(0)=6$ (positive), $f'(2)=-2$ (negative), and $f'(4)=6$ (positive) <marks>M1</marks>\n\n- Conclude the intervals: The function is increasing on $(-\\infty, 1) \\cup (3, \\infty)$ and decreasing on $(1, 3)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459215,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "04e80fa9-f8c1-46cd-a7e1-0edab6023a69",
+    "specification": "* Consider the function $f(x)=(x-1)^{2}(3-x)+2$. The graph of $y=f(x)$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_265e7fa8ddb2a00643deg-08.jpg?height=480&width=657&top_left_y=848&top_left_x=711)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007969,
+        "content": "Write down the $y$-intercept of the graph.",
+        "markscheme": "- $5$ <marks> A1 </marks>\n\nNote: Accept $(0,5)$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007970,
+        "content": "Expand the expression for $f(x)$.",
+        "markscheme": "- $f(x)=-x^{3}+5 x^{2}-7 x+5 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for correct expansion, <marks> A1 </marks> for correct constant term. Award at most <marks> A1 A0 </marks> if extra terms are seen.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007971,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- $f^{\\prime}(x)=-3 x^{2}+10 x-7 \\quad$<marks>A1 A1 A1</marks>\n\nNote: Award <marks> A1 </marks> for each correct term, following through from part 2. Award at most <marks> A1 </marks><marks> A1 A0</marks> if extra terms are seen.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007972,
+        "content": "Find the $x$-coordinates of the points where the tangent is horizontal.",
+        "markscheme": "- $-3 x^{2}+10 x-7=0 \\quad$ <marks> M1 </marks>\n- $x=\\frac{5 \\pm \\sqrt{4}}{3}=\\frac{7}{3}, 1 \\quad$ <marks> M1 </marks><marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for setting derivative to zero, <marks> M1 </marks> for solving the quadratic, <marks> A1 </marks> for both correct $x$-coordinates (accept $x \\approx 2.333,1$).",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007973,
+        "content": "Determine the intervals where the graph of $y=f(x)$ is increasing.",
+        "markscheme": "- $1<x<\\frac{7}{3} \\quad$ <marks>A1 A1</marks>\n\nNote: Award <marks> A1 </marks> for correct interval, following through from part 4. Accept interval notation.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007974,
+        "content": "Find the range of $f(x)$ for $x \\in[0,3]$.",
+        "markscheme": "- $f(0)=5, f\\left(\\frac{7}{3}\\right) \\approx 4.815, f(3)=2 \\quad$ <marks>M1</marks>\n- $2 \\leq y \\leq 5 \\quad$<marks>A1 A1</marks>\n\n\nNote: Award <marks> M1 </marks> for evaluating $f(x)$ at critical points and endpoints, <marks> A1 </marks> for correct endpoints, <marks> A1 </marks> for closed interval notation.",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332246,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1f081209-ed70-4523-9fff-ca11ba2d1d52",
+    "specification": "* Consider the function $f(x)=x^{3}-3 x^{2}-9 x+7$. The graph of $y=f(x)$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_265e7fa8ddb2a00643deg-09.jpg?height=461&width=652&top_left_y=849&top_left_x=708)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007975,
+        "content": "Write down the $y$-intercept of the graph.",
+        "markscheme": "- $7$ <marks> A1 </marks>\n\nNote: Accept $(0,7)$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007976,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- $f^{\\prime}(x)=3 x^{2}-6 x-9 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for $3 x^{2}$, <marks> A1 </marks> for $-6 x-9$. Award at most <marks> A1 A0 </marks> if extra terms are seen.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007977,
+        "content": "Find the $x$-coordinates of the points where the tangent is horizontal.",
+        "markscheme": "- $3 x^{2}-6 x-9=0 \\quad$ <marks> M1 </marks>\n- $3\\left(x^{2}-2 x-3\\right)=0 \\quad$<marks>M1</marks>\n- $x=-1,3 \\quad$ <marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for setting derivative to zero, <marks> M1 </marks> for solving the quadratic, <marks> A1 </marks> for both correct $x$-coordinates.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007978,
+        "content": "Determine the intervals where the graph of $y=f(x)$ is decreasing.",
+        "markscheme": "- $-1<x<3 \\quad$<marks>A1 A1</marks>\n\nNote: Award <marks> A1 </marks> for correct interval, following through from part 3. Accept interval notation.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007979,
+        "content": "Find the coordinates of the local minimum point.",
+        "markscheme": "- $f(3)=3^{3}-3\\left(3^{2}\\right)-9(3)+7=-20 \\quad$<marks>M1 A1</marks>\n- ( $3,-20$ ), local minimum <marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for substituting $x=3$, <marks> A1 </marks> for $f(3)=-20$, <marks> A1 </marks> for identifying as a local minimum based on graph or second derivative.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007980,
+        "content": "Find the value of $k$ such that $f(x)=k$ has exactly two solutions in $[-2,4]$.",
+        "markscheme": "- $k=7 \\quad$ <marks> M1 </marks><marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for analyzing $f(x)=k$ with two solutions (e.g., at $y=7$, roots at $x=-2,0$ ), <marks> A1 </marks> for correct $k$, <marks> A1 </marks> for verifying exactly two solutions in $[-2,4]$.",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332247,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "156f3a3a-6602-4dfc-a07c-970ec786cebd",
+    "specification": "The function $f(x)=x^3-3x^2-9x+1$ represents the elevation profile of a hiking trail, where $x$ is the distance in kilometers along the trail and $f(x)$ is the elevation in meters to help understand the terrain.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066143,
+        "content": "Find the slope of the trail from the derivative $f'(x)$",
+        "markscheme": "- Attempt to differentiate $f(x)$ <marks>M1</marks>\n\n- Correct derivative: $f'(x) = 3x^2 - 6x - 9$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066144,
+        "content": "Identify the potential peaks or valleys along the trail $f(x)$",
+        "markscheme": "- Set derivative equal to zero: $3x^2-6x-9=0$ <marks>M1</marks>\n\n- Solve for critical point: $x = 3$ <marks>A1</marks>\n\n2 marks total\n\n<note>The root $x = -1$ is outside the domain ($x \\ge 0$) and should be rejected.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066145,
+        "content": "Determine the intervals on which the trail elevation is increasing or decreasing, showing where the trail ascends or descends.",
+        "markscheme": "- Choose test points in intervals $(0, 3)$ and $(3, \\infty)$, e.g., $x=1$ and $x=4$ <marks>M1</marks>\n\n- Substitute into derivative:\n$f'(1) = 3(1)^2 - 6(1) - 9 = -12$ (negative)\n$f'(4) = 3(4)^2 - 6(4) - 9 = 15$ (positive) <marks>A1</marks>\n\n- Conclusion:\nTrail is decreasing (descending) on $[0,3]$\nTrail is increasing (ascending) on $[3, \\infty)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456068,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "20e423f1-e9ff-4720-90d7-121e9c722554",
+    "specification": "The function $g(x)= \\frac{x}{x^2 +1}$ models the tilt of a robotic arm as it reaches out to different positions $x$ from its base, helping determine the arm's stability as it extends further from the center.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073629,
+        "content": "Find the derivative $g'(x)$ to determine the rate of change of the robotic arm's tilt as it extends.",
+        "markscheme": "- **Attempt** to use quotient rule: $g'(x) = \\frac{(x^2+1) \\cdot 1 - x \\cdot 2x}{(x^2+1)^2}$ <marks>M1</marks>\n\n- **Simplify** numerator: $(x^2+1) - 2x^2 = 1-x^2$ <marks>A1</marks>\n\n- **State** correct denominator: $(x^2+1)^2$ <marks>A1</marks>\n\n- **State** final answer: $g'(x) = \\frac{1-x^2}{(x^2+1)^{2}}$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct answer with clear working</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073630,
+        "content": "Determine the intervals on which the tilt $g(x)$ is increasing or decreasing, indicating when the arm moves in a stable direction.",
+        "markscheme": "- **Recognize** that $g(x)$ is increasing when $g'(x)>0$ and decreasing when $g'(x)<0$ <marks>M1</marks>\n\n- **Solve** inequality, noting that $(x^2+1)^2 > 0$ for all $x$: $1-x^2 > 0 \\implies x^2 < 1$ <marks>A1</marks>\n\n- **State** correct intervals: increasing for $|x|<1$ and decreasing for $|x|>1$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459209,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "28fbf7a5-facc-402e-ba62-16610ba0986a",
+    "specification": "Consider the function $f(x)=-x^{3}+3 x^{2}+9 x-2$. The graph of $y=f(x)$ is shown below.\n![](https://pub-images.revisiondojo.com/plots/be71e310-6ecc-4192-8814-0e6b1e649a0d.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073707,
+        "content": "Write down the $y$-intercept of the graph.",
+        "markscheme": "- $y = -2$ <marks>A1</marks>\n\n1 mark total\n\n<note>Accept $(0,-2)$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073708,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- $f^{\\prime}(x)=-3 x^{2}+6 x+9$ <marks>A1</marks><marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks> for $-3 x^{2}$, <marks>A1</marks> for $+6 x+9$. Award at most <marks>A1 A0</marks> if extra terms are seen.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073709,
+        "content": "Find the $x$-coordinates of the points where the tangent is horizontal.",
+        "markscheme": "- Set derivative to zero: $-3 x^{2}+6 x+9=0$ <marks>M1</marks>\n- $-3\\left(x^{2}-2 x-3\\right)=0$ <marks>M1</marks>\n- $x=-1,3$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award <marks>M1</marks> for setting derivative to zero, <marks>M1</marks> for solving the quadratic, <marks>A1</marks> for both correct $x$-coordinates.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073710,
+        "content": "Determine the intervals where the graph of $y=f(x)$ is decreasing.",
+        "markscheme": "- $x < -1$ and $x > 3$ <marks>A1</marks><marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks> for each correct interval. Accept union notation $(-\\infty, -1) \\cup (3, \\infty)$. Follow through from part 3.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073711,
+        "content": "Find the coordinates of the local maximum point.",
+        "markscheme": "- Substitute $x=3$ into $f(x)$: $f(3)=-3^{3}+3(3^{2})+9(3)-2$ <marks>M1</marks>\n- $f(3) = -27 + 27 + 27 - 2 = 25$ <marks>A1</marks>\n- $(3, 25)$, local maximum <marks>A1</marks>\n\n3 marks total\n\n<note>Award <marks>M1</marks> for substituting $x=3$, <marks>A1</marks> for $f(3)=25$, <marks>A1</marks>(ft) for identifying as a local maximum.</note>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073712,
+        "content": "Find the number of solutions to $f(x)=0$ in the interval $[-2,4]$.",
+        "markscheme": "- Evidence of finding roots or analyzing graph in interval <marks>M1</marks>\n- 2 <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>M1</marks> for finding roots $x=-2$ and $x \\approx 0.21$ or identifying sign changes. Award <marks>A1</marks> for correct number of solutions.</note>",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459246,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2c643ead-81b6-4334-ae88-ed83956e8b39",
+    "specification": "* Consider the function $f(x)=x^{3}-6 x^{2}+12 x-4$. The graph of $y=f(x)$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_265e7fa8ddb2a00643deg-07.jpg?height=480&width=718&top_left_y=671&top_left_x=686)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007963,
+        "content": "Write down the $y$-intercept of the graph.",
+        "markscheme": "- $-4$ <marks> A1 </marks>\n\nNote: Accept $(0,-4)$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007964,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- $f^{\\prime}(x)=3 x^{2}-12 x+12 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for $3 x^{2}$, <marks> A1 </marks> for $-12 x+12$. Award at most <marks> A1 </marks>(A0) if extra terms are seen.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007965,
+        "content": "Show that the point at $x=2$ is a stationary point and determine its nature.",
+        "markscheme": "- $f^{\\prime}(2)=3\\left(2^{2}\\right)-12(2)+12=12-24+12=0 \\quad$ <marks> M1 </marks><marks> A1 </marks>\n\n- Local minimum (e.g., via second derivative $f^{\\prime \\prime}(x)=6 x-12, f^{\\prime \\prime}(2)=12-12=0$, or graph analysis) <marks> A1 </marks>\n\n\nNote: Award <marks> M1 </marks> for substituting $x=2$, <marks> A1 </marks> for $f^{\\prime}(2)=0$, <marks> A1 </marks>(ft) for identifying as a local minimum.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007966,
+        "content": "Determine the intervals where the graph of $y=f(x)$ is increasing.",
+        "markscheme": "- $x>2 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for correct interval, following through from part (c). Accept interval notation.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007967,
+        "content": "Find the range of $f(x)$ for $x \\in[0,4]$.",
+        "markscheme": "- $f(0)=-4, f(4)=4$<marks>M1</marks>\n- $-4 \\leq y \\leq 4 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for evaluating $f(x)$ at endpoints and critical points, <marks> A1 </marks> for correct endpoints, <marks> A1 </marks> for closed interval notation.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007968,
+        "content": "Find the value of $k$ such that $f(x)=k$ has exactly two solutions in $[0,4]$.",
+        "markscheme": "- $k=-4 \\quad$ <marks> M1 </marks><marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for analyzing $f(x)=k$ with two solutions (e.g., at $y=-4$, roots at $x=0,4$ ), <marks> A1 </marks> for correct $k$, <marks> A1 </marks> for verifying exactly two solutions in $[0, 4]$.",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332245,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "40446a09-c39c-486d-8918-6980a6e4f95c",
+    "specification": "* Consider a function $f$ defined over the domain $-3<x<3$. The graph of $f^{\\prime \\prime}$, the second derivative of $f$, is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_265e7fa8ddb2a00643deg-14.jpg?height=478&width=652&top_left_y=1537&top_left_x=708)\n\nThe graph of $f^{\\prime \\prime}$, the second derivative of $f$, has $x$-intercepts at $x=-1$ and $x=1$, with a local maximum at $x=0$. Suppose $f^{\\prime}(-2)=5, f^{\\prime}(2)=-5$, and the total area enclosed by the graph of $f^{\\prime}$ and the $x$-axis over $[-3,3]$ is 24 .",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1008786,
+        "content": "Determine the intervals where the graph of $f$ is concave down. Justify your answer.",
+        "markscheme": "- $f$ is concave down when $f^{\\prime \\prime}(x)<0$ <marks>R1</marks>\n- $x<-1, x>1 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> R1 </marks> for stating $f^{\\prime \\prime}(x)<0$, <marks> A1 </marks> for each correct interval from graph or $f^{\\prime \\prime}(x)=12 x^{2}-12$. Do not award <marks> A0 R1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008787,
+        "content": "Find the $x$-coordinates where the graph of $f$ has points of inflection, and justify your answer.",
+        "markscheme": "- Points of inflection at $f^{\\prime \\prime}(x)=0$ with sign change <marks> R1 </marks> \n- $x=-1,1 \\quad$<marks>A1 A1</marks>\n\nNote: Award <marks> R1 </marks> for stating condition, <marks> A1 </marks> for each correct $x$-coordinate. Award <marks>A0</marks> if extra points included.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008788,
+        "content": "Assuming $f^{\\prime}$ is odd, find the value of $f(0)$.",
+        "markscheme": "- Area: $\\int_{-3}^{3}\\left|f^{\\prime}(x)\\right| d x=24 \\quad$ <marks> M1 </marks>\n\n- Since $f^{\\prime}$ is odd, $\\int_{-3}^{0} f^{\\prime}(x) d x=-\\int_{0}^{3} f^{\\prime}(x) d x$, and total area $\\int_{-3}^{0}\\left|f^{\\prime}(x)\\right| d x+\\int_{0}^{3}\\left|f^{\\prime}(x)\\right| d x=$ 24 <marks> M1 </marks>\n- $\\int_{-3}^{3} f^{\\prime}(x) d x=f(3)-f(-3)=0$ (odd function)<marks>M1</marks>\n- $\\int_{-3}^{0} f^{\\prime}(x) d x=f(0)-f(-3)$, and $\\int_{0}^{3} f^{\\prime}(x) d x=f(3)-f(0)$ <marks>M1</marks>\n- Area implies $2 \\int_{0}^{3}\\left|f^{\\prime}(x)\\right| d x=24 \\Longrightarrow \\int_{0}^{3} f^{\\prime}(x) d x=-12 \\Longrightarrow f(3)-f(0)=-12$, and $f(0)=f(-3) \\quad(\\mathrm{A} 1)$ <marks>A1</marks>\n- $f(0)=6$ <marks>A1</marks>\n\nNote: Award <marks> M1 </marks> for area, <marks> M1 </marks> for odd property, <marks> M1 </marks> for integral setup, <marks> M1 </marks> for splitting, <marks> A1 </marks> for area equation, <marks> A1 </marks> for $f(0)$.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008789,
+        "content": "If $f^{\\prime}(x)=4 x^{3}-12 x+k$, find the value of $k$ such that the total area condition is satisfied.",
+        "markscheme": "- $f^{\\prime}(x)=4 x^{3}-12 x+k$, area $\\int_{-3}^{3}\\left|4 x^{3}-12 x+k\\right| d x=24 \\quad$ <marks> M1 </marks>\n\n- Given $f^{\\prime}(-2)=5,4(-2)^{3}-12(-2)+k=5 \\Longrightarrow-32+24+k=5 \\Longrightarrow k=13$ <marks> M1 </marks><marks> A1 </marks>\n- Verify area: $f^{\\prime}(x)=4 x^{3}-12 x+13$, roots at $x \\approx-2.3,0.7$ (numerical or graphical) <marks> M1 </marks>\n- Area calculation confirms $k=13$ <marks>A1</marks>\n\nNote: Award <marks> M1 </marks> for area setup, <marks> M1 </marks> for using $f^{\\prime}(-2)$, <marks> A1 </marks> for $k$, <marks> M1 </marks> for root analysis, <marks> A1 </marks> for verification.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332464,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "29d386b4-3468-4e5c-8c4c-c557c2ed135d",
+    "specification": "Consider the function $f(x)=2 x^{3}-9 x^{2}+12 x-3$. The graph of $y=f(x)$ is shown below.\n![](https://pub-images.revisiondojo.com/plots/71f996ad-9487-49b3-bd28-078a3d867f52.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073631,
+        "content": "Write down the $y$-intercept of the graph.",
+        "markscheme": "- State the $y$-intercept: $y = -3$ <marks>A1</marks>\n\n1 mark total\n\n<note>Accept $(0,-3)$.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073632,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- Attempt to find the derivative: $f^{\\prime}(x)=6 x^{2}-18 x+12$ <marks>A1 A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks> for $6 x^{2}$, <marks>A1</marks> for $-18 x+12$. Award at most <marks>A1 A0</marks> if extra terms are seen.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073633,
+        "content": "Find the $x$-coordinates of the points where the tangent to the graph is horizontal.",
+        "markscheme": "- Set the derivative equal to zero: $6 x^{2}-18 x+12=0$ <marks>M1</marks>\n- Attempt to solve the quadratic equation: $6(x-1)(x-2)=0$ <marks>M1</marks>\n- State the $x$-coordinates: $x=1, \\, x=2$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award <marks>M1</marks> for setting derivative to zero, <marks>M1</marks> for solving the quadratic equation, <marks>A1</marks> for both correct $x$-coordinates.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073634,
+        "content": "Determine the intervals where the graph of $y=f(x)$ is decreasing.",
+        "markscheme": "- State the interval where the graph is decreasing: $1<x<2$ <marks>A1 A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks>(ft) for correct interval, following through from part 3. Accept interval notation.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073635,
+        "content": "Find the value of $f(1)$ and state whether this point is a local maximum or minimum.",
+        "markscheme": "- Substitute $x=1$ into $f(x)$: $f(1)=2(1)^3-9(1)^2+12(1)-3$ <marks>M1</marks>\n- State the value: $f(1)=2$ <marks>A1</marks>\n- State the nature of the point: Local maximum <marks>A1</marks>\n\n3 marks total\n\n<note>Award <marks>M1</marks> for substituting $x=1$, <marks>A1</marks> for $f(1)=2$, <marks>A1</marks> for identifying as a local maximum based on graph or second derivative test.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459210,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2ef461bb-52c8-4488-a047-88d9a0daa16c",
+    "specification": "Consider the function $h$ with derivative $h'(x)=3x^2-2px+p^2-9$, where $x,p \\in \\R$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066298,
+        "content": "Show that the discriminant of $h'(x)$ is $-8p^2+108$.",
+        "markscheme": "- Attempt to substitute into discriminant formula $\\Delta = b^2 - 4ac$: $\\Delta = (-2p)^2 - 4(3)(p^2-9)$ <marks>M1</marks>\n\n- Correct expansion: $4p^2 - 12(p^2-9) = 4p^2 - 12p^2 + 108$ <marks>A1</marks>\n\n- State final result: $-8p^2 + 108$ <marks>AG</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "discriminant_formula",
+              "label": "Direct Formula Application",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the quadratic coefficients",
+                  "content": "The derivative is given as a quadratic expression in terms of $x$:\n$$h'(x) = 3x^2 - 2px + (p^2 - 9)$$\n\nComparing this to the standard quadratic form $ax^2 + bx + c$, we identify the coefficients:\n- $a = 3$\n- $b = -2p$\n- $c = p^2 - 9$",
+                  "highlights": [
+                    {
+                      "text": "h'(x)=3x^2-2px+p^2-9",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Substitute into discriminant formula",
+                  "content": "Using the discriminant formula $\\Delta = b^2 - 4ac$ from the data booklet, substitute our identified coefficients:\n\n$$\\Delta = (-2p)^2 - 4(3)(p^2 - 9)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Expand and simplify",
+                  "content": "First, square the $b$ term and multiply the constants in the $4ac$ term:\n\n$$\\Delta = 4p^2 - 12(p^2 - 9)$$\n\nNext, distribute the $-12$ into the parentheses:\n\n$$\\Delta = 4p^2 - 12p^2 + 108$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4 * 3 * 9",
+                        "instructions": "Calculate the constant term"
+                      },
+                      "ti84": {
+                        "expression": "4 * 3 * 9",
+                        "instructions": "Calculate the constant term"
+                      },
+                      "desmos": {
+                        "expression": "4 * 3 * 9",
+                        "instructions": "Calculate the constant term"
+                      },
+                      "description": "Calculate the constant product 4 * 3 * 9 to verify the expansion."
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final result",
+                  "content": "Combine the like terms ($4p^2$ and $-12p^2$) to arrive at the required expression:\n\n$$\\Delta = -8p^2 + 108$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:55:38.005Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1066299,
+        "content": "Given that $h$ is an increasing function, find all possible values of $p$.",
+        "markscheme": "- State condition for increasing function: $h'(x) > 0$ (or $\\ge 0$) for all $x$ <marks>M1</marks>\n\n- Recognize that the discriminant must be negative: $\\Delta < 0$ (or $\\le 0$) <marks>M1</marks>\n\n- Substitute and solve inequality: $-8p^2 + 108 < 0 \\implies p^2 > \\frac{27}{2}$ <marks>A1</marks>\n\n- Determine values of $p$: $p < -\\frac{3\\sqrt{6}}{2}, p > \\frac{3\\sqrt{6}}{2}$ <marks>A1</marks>\n\n4 marks total\n\n<note>Accept weak inequalities ($\\le$). Accept decimal equivalent $\\pm 3.67$.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "discriminant",
+              "label": "Using the Discriminant",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "State condition for increasing function",
+                  "content": "For the function $h(x)$ to be **increasing** for all real values of $x$, its derivative $h'(x)$ must be non-negative everywhere:\n\n$$h'(x) \\ge 0$$\n\nSubstituting the given derivative:\n$$3x^2 - 2px + p^2 - 9 \\ge 0$$",
+                  "highlights": [
+                    {
+                      "text": "increasing function",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply discriminant condition",
+                  "content": "The expression $3x^2 - 2px + p^2 - 9$ is a quadratic in $x$ with a positive leading coefficient ($a=3 > 0$).\n\nFor a quadratic graph to remain above or touching the x-axis (never negative), it must have no distinct real roots. Therefore, the **discriminant** ($\\Delta$) must be less than or equal to zero.\n\n$$\\Delta \\le 0$$",
+                  "highlights": [
+                    {
+                      "text": "Using the Discriminant",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the discriminant",
+                  "content": "Using the quadratic formula components from the data booklet, $\\Delta = b^2 - 4ac$. Identify the coefficients from $h'(x)$:\n- $a = 3$\n- $b = -2p$\n- $c = p^2 - 9$\n\nSubstitute these into the discriminant formula:\n$$\\begin{aligned} \\Delta &= (-2p)^2 - 4(3)(p^2 - 9) \\\\ &= 4p^2 - 12(p^2 - 9) \\\\ &= 4p^2 - 12p^2 + 108 \\\\ &= -8p^2 + 108 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(-2)^2 - 4*3*(-9)",
+                        "instructions": "Calculate -4*3*-9"
+                      },
+                      "ti84": {
+                        "expression": "(-2)^2 - 4*3*(-9)",
+                        "instructions": "Calculate -4*3*-9 to verify the constant term"
+                      },
+                      "desmos": {
+                        "expression": "(-2)^2 - 4*3*(-9)",
+                        "instructions": "Calculate -4*3*-9"
+                      },
+                      "description": "Verify the expansion of the discriminant"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve the inequality",
+                  "content": "Set the discriminant $\\le 0$ and solve for $p$:\n\n$$\\begin{aligned} -8p^2 + 108 &\\le 0 \\\\ 108 &\\le 8p^2 \\\\ \\frac{108}{8} &\\le p^2 \\\\ \\frac{27}{2} &\\le p^2 \\end{aligned}$$\n\nThis implies that $p^2 \\ge 13.5$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(13.5)",
+                        "instructions": "Find the square root of 13.5"
+                      },
+                      "ti84": {
+                        "expression": "sqrt(13.5)",
+                        "instructions": "Find the square root of 13.5"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{13.5}",
+                        "instructions": "Find the square root of 13.5"
+                      },
+                      "description": "Calculate the boundary value for p"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Determine final values",
+                  "content": "Find the critical values by taking the square root:\n\n$$p \\le -\\sqrt{\\frac{27}{2}} \\quad \\text{or} \\quad p \\ge \\sqrt{\\frac{27}{2}}$$\n\nSimplifying the surd form:\n$$\\sqrt{\\frac{27}{2}} = \\frac{\\sqrt{27}}{\\sqrt{2}} = \\frac{3\\sqrt{3}}{\\sqrt{2}} \\times \\frac{\\sqrt{2}}{\\sqrt{2}} = \\frac{3\\sqrt{6}}{2}$$\n\nThe possible values for $p$ are:\n$$p \\le -\\frac{3\\sqrt{6}}{2}, \\quad p \\ge \\frac{3\\sqrt{6}}{2}$$\n\n*(Note: Strict inequalities $p < -\\frac{3\\sqrt{6}}{2}$ and $p > \\frac{3\\sqrt{6}}{2}$ are also accepted per the markscheme)*"
+                }
+              ]
+            },
+            {
+              "id": "minimum_value",
+              "label": "Minimum Value Analysis",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "State condition for increasing function",
+                  "content": "For a function $h(x)$ to be increasing for all real values of $x$, its derivative $h'(x)$ must be non-negative everywhere.\n\n$$h'(x) \\ge 0$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "h is an increasing function",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Analyze the derivative function",
+                  "content": "The derivative is given as the quadratic function:\n\n$$h'(x) = 3x^2 - 2px + p^2 - 9$$\n\nSince the coefficient of $x^2$ is positive ($3 > 0$), this parabola opens upwards. For $h'(x)$ to be always non-negative, the **minimum value** of this parabola must be greater than or equal to 0.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "h'(x)=3x^2-2px+p^2-9",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find x-coordinate of the minimum",
+                  "content": "To find the minimum value, we first find the axis of symmetry (the x-coordinate of the vertex) using the formula from the data booklet.\n\nHere, $a = 3$ and $b = -2p$:\n\n$$x = -\\frac{b}{2a} = -\\frac{-2p}{2(3)} = \\frac{2p}{6} = \\frac{p}{3}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$x=-\\frac{b}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the minimum value",
+                  "content": "Substitute $x = \\frac{p}{3}$ back into the derivative equation to find the minimum value of $h'(x)$:\n\n$$\\begin{aligned} h'\\left(\\frac{p}{3}\\right) &= 3\\left(\\frac{p}{3}\\right)^2 - 2p\\left(\\frac{p}{3}\\right) + p^2 - 9 \\\\ &= 3\\left(\\frac{p^2}{9}\\right) - \\frac{2p^2}{3} + p^2 - 9 \\\\ &= \\frac{p^2}{3} - \\frac{2p^2}{3} + p^2 - 9 \\\\ &= \\frac{2}{3}p^2 - 9 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "3*(p/3)^2 - 2*p*(p/3) + p^2 - 9",
+                        "instructions": "Store 3 into p, then evaluate the expression."
+                      },
+                      "ti84": {
+                        "expression": "3*(P/3)^2 - 2*P*(P/3) + P^2 - 9",
+                        "instructions": "Store 3 into P, then evaluate the expression."
+                      },
+                      "desmos": {
+                        "expression": "3(p/3)^2 - 2p(p/3) + p^2 - 9",
+                        "instructions": "Define p=3 and evaluate the expression."
+                      },
+                      "description": "Verify the algebraic simplification with values (e.g., p=3)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Set minimum value condition",
+                  "content": "For the function to be increasing, this minimum value must be non-negative:\n\n$$\\frac{2}{3}p^2 - 9 \\ge 0$$\n\nSolving for $p^2$:\n\n$$\\begin{aligned} \\frac{2}{3}p^2 &\\ge 9 \\\\ 2p^2 &\\ge 27 \\\\ p^2 &\\ge \\frac{27}{2} = 13.5 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(13.5)",
+                        "instructions": "Calculate the square root of 13.5"
+                      },
+                      "ti84": {
+                        "expression": "√(13.5)",
+                        "instructions": "Calculate the square root of 13.5"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{13.5}",
+                        "instructions": "Calculate the square root of 13.5"
+                      },
+                      "description": "Solve for p by finding the square root of 13.5"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final values of p",
+                  "content": "The inequality $p^2 \\ge 13.5$ means $p$ must be outside the interval between the roots. We can express the exact roots:\n\n$$\\sqrt{\\frac{27}{2}} = \\sqrt{\\frac{54}{4}} = \\frac{\\sqrt{9 \\cdot 6}}{2} = \\frac{3\\sqrt{6}}{2}$$\n\nTherefore, the possible values are:\n\n$$p \\le -\\frac{3\\sqrt{6}}{2} \\quad \\text{or} \\quad p \\ge \\frac{3\\sqrt{6}}{2}$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:54:35.761Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456125,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "40df8d2c-6ec9-408a-becc-09aecee40658",
+    "specification": "The derivative of a function $h$ is given by $h'(x) = 3x^2 + 5e^x$, where $x \\in \\mathbb{R}$. The graph of $h$ passes through the point $(0, 4)$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073681,
+        "content": "Find $h(x)$.",
+        "markscheme": "**Method 1**\n\n- Recognizes that $h(x)=\\int(3x^2+5e^x)\\,\\mathrm{d}x$ <marks>M1</marks>\n\n- $h(x)=x^3+5e^x+C$ <marks>A1A1</marks>\n\n<note>Award A1 for each integrated term.</note>\n\n- Substitutes $x=0$ and $y=4$ into their integrated function (must involve $+C$) <marks>M1</marks>\n\n- $4=0+5+C \\Rightarrow C=-1$\n\n- $h(x)=x^3+5e^x-1$ <marks>A1</marks>\n\n**Method 2**\n\n- Attempts to write both sides in the form of a definite integral <marks>M1</marks>\n\n- $\\int_{0}^{x} h'(t) \\,\\mathrm{d}t=\\int_{0}^{x}(3t^2+5e^t)\\,\\mathrm{d}t$\n\n- Correct integration of terms: $t^3+5e^t$ <marks>A1A1</marks>\n\n<note>Award A1 for each correct term.</note>\n\n- Substitutes limits: $h(x)-4=x^3+5e^x-5$ <marks>M1</marks>\n\n- $h(x)=x^3+5e^x-1$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459231,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "6d265fbb-a8b2-42f9-b86d-55cdc560ac6c",
+    "specification": "Consider the function $f(x)=x^{4}-4 x^{3}+4 x^{2}+2$. The graph of $y=f(x)$ is shown below.\n![](https://pub-images.revisiondojo.com/plots/663e8c34-a774-4d5a-8a65-929d724ef827.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073734,
+        "content": "Write down the $y$-intercept of the graph.",
+        "markscheme": "- State the $y$-intercept: $2$ <marks>A1</marks>\n\n1 mark total\n\n<note>Accept $(0,2)$.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073735,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- Find the derivative: $f^{\\prime}(x)=4 x^{3}-12 x^{2}+8 x$ <marks>A1</marks><marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks> for $4 x^{3}$, <marks>A1</marks> for $-12 x^{2}+8 x$. Award at most 1 mark if extra terms are seen.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073736,
+        "content": "Show that the point at $x=2$ is a stationary point.",
+        "markscheme": "- Substitute $x=2$ into derivative: $f^{\\prime}(2)=4(2)^{3}-12(2)^{2}+8(2)$ <marks>M1</marks>\n- Show the result is zero: $32-48+16=0$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>M1</marks> for substituting $x=2$ into their derivative, <marks>A1</marks> for showing $f^{\\prime}(2)=0$.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073737,
+        "content": "Find the $x$-coordinates of the other stationary points.",
+        "markscheme": "- Set derivative to zero: $4 x^{3}-12 x^{2}+8 x=0$ <marks>M1</marks>\n- Factorize the expression: $4 x\\left(x^{2}-3 x+2\\right)=0$ <marks>M1</marks>\n- State the $x$-coordinates: $x=0, 1$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award <marks>M1</marks> for setting derivative to zero, <marks>M1</marks> for factoring, <marks>A1</marks> for both correct $x$-coordinates excluding $x=2$.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073738,
+        "content": "Determine the intervals where the graph of $y=f(x)$ is increasing.",
+        "markscheme": "- Identify increasing intervals: $0<x<1, \\quad x>2$ <marks>A1</marks><marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks> for each correct interval, following through from parts 3 and 4. Accept interval notation.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073739,
+        "content": "Find the range of $f(x)$ for $x \\in[0,3]$.",
+        "markscheme": "- Evaluate function at critical points and endpoints: $f(0)=2, f(2)=2, f(3)=11$ <marks>M1</marks>\n- State the range: $2 \\leq y \\leq 11$ <marks>A1</marks><marks>A1</marks>\n\n3 marks total\n\n<note>Award <marks>M1</marks> for evaluating $f(x)$ at critical points and endpoints, <marks>A1</marks> for correct endpoints, <marks>A1</marks> for closed interval notation.</note>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459254,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "704654d0-ea13-4680-a2d7-a169816e3d76",
+    "specification": "Given the function $f(x)=x^2+3x$:",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073649,
+        "content": "Find the derivative of $f(x)$ from first principles.",
+        "markscheme": "- **State** the definition of the derivative from first principles:\n$$\nf^{\\prime}(x)=\\lim _{h \\rightarrow 0} \\frac{f(x+h)-f(x)}{h}\n$$\n<marks>M1</marks>\n\n- **Substitute** $f(x)=x^2+3x$ into the expression:\n$$\nf(x+h)=(x+h)^2+3(x+h)=x^2+2xh+h^2+3x+3h\n$$\n<marks>A1</marks>\n\n- **Simplify** the numerator $f(x+h)-f(x)$:\n$$\n\\begin{aligned}\nf(x+h)-f(x) &= \\left(x^2+2xh+h^2+3x+3h\\right)-\\left(x^2+3x\\right) \\\\\n&= 2xh+h^2+3h\n\\end{aligned}\n$$\n<marks>A1</marks>\n\n- **Divide** by $h$:\n$$\n\\frac{f(x+h)-f(x)}{h}=\\frac{h(2x+h+3)}{h}=2x+h+3\n$$\n<marks>A1</marks>\n\n- **Calculate** the limit as $h \\rightarrow 0$:\n$$\nf^{\\prime}(x)=\\lim _{h \\rightarrow 0}(2x+h+3)=2x+3\n$$\n<marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073650,
+        "content": "Determine the intervals where $f(x)$ is increasing or decreasing.",
+        "markscheme": "- **Find** the critical points by setting $f^{\\prime}(x)=0$:\n$$\n2x+3=0 \\implies x=-\\frac{3}{2}\n$$\n<marks>A1</marks>\n\n- **Determine** the sign of $f^{\\prime}(x)$ in each interval by testing values:\n  Test values in the intervals $\\left(-\\infty,-\\frac{3}{2}\\right)$ and $\\left(-\\frac{3}{2}, \\infty\\right)$.\n\n  For $x=-2$: $f^{\\prime}(-2)=2(-2)+3=-1$ (negative)\n\n  For $x=0$: $f^{\\prime}(0)=2(0)+3=3$ (positive)\n<marks>M1</marks>\n\n- **Conclude** the intervals where the function is increasing or decreasing:\n  The function is decreasing on $\\left(-\\infty,-\\frac{3}{2}\\right)$ because $f^{\\prime}(x)<0$.\n  The function is increasing on $\\left(-\\frac{3}{2}, \\infty\\right)$ because $f^{\\prime}(x)>0$.\n<marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459219,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7fa7b40d-cc0d-4d22-8a5b-ec817baa9a73",
+    "specification": "Consider the function $f(x) = \\sqrt{1 + x^3}$ for $x \\ge 0$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074004,
+        "content": "Use the trapezoidal rule with 4 intervals of equal width to estimate the value of the integral $I = \\int_0^2 \\sqrt{1 + x^3} \\, dx$.\nGive your answer correct to four decimal places.",
+        "markscheme": "- Determine step size $h = \\frac{b-a}{n} = \\frac{2-0}{4} = 0.5$ <marks>M1</marks>\n- Calculate function values:\n  $x_0=0, f(0)=1$\n  $x_1=0.5, f(0.5)=\\sqrt{1.125} \\approx 1.06066$\n  $x_2=1.0, f(1)=\\sqrt{2} \\approx 1.41421$\n  $x_3=1.5, f(1.5)=\\sqrt{4.375} \\approx 2.09165$\n  $x_4=2.0, f(2)=\\sqrt{9} = 3$ <marks>A1</marks>\n- Apply formula: $T = \\frac{0.5}{2} \\left( f(0) + 2(f(0.5) + f(1) + f(1.5)) + f(2) \\right)$ <marks>M1</marks>\n- Calculate final estimate: $T = 0.25 (1 + 9.13304 + 3) = 0.25(13.13304) \\approx 3.2833$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074005,
+        "content": "Find $f'(x)$ and $f''(x)$.",
+        "markscheme": "- State first derivative: $f'(x) = \\frac{1}{2}(1+x^3)^{-1/2} \\cdot 3x^2 = \\frac{3x^2}{2\\sqrt{1+x^3}}$ <marks>A1</marks>\n- Differentiate again using quotient rule on $f'(x) = \\frac{3x^2}{2(1+x^3)^{1/2}}$\n- Let $u = 3x^2$ and $v = 2(1+x^3)^{1/2}$\n- $\\frac{du}{dx} = 6x$ and $\\frac{dv}{dx} = 3x^2(1+x^3)^{-1/2}$\n- Apply quotient rule: $f''(x) = \\frac{6x \\cdot 2(1+x^3)^{1/2} - 3x^2 \\cdot 3x^2(1+x^3)^{-1/2}}{4(1+x^3)}$ <marks>M1</marks>\n- Simplify numerator by multiplying by $(1+x^3)^{1/2}$:\n  Numerator $= 12x(1+x^3) - 9x^4 = 12x + 12x^4 - 9x^4 = 12x + 3x^4$\n- State final second derivative: $f''(x) = \\frac{3x(4+x^3)}{4(1+x^3)^{3/2}}$ <marks>A1 A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074006,
+        "content": "Hence, determine whether the estimate in Part 1 is an overestimate or an underestimate of the exact value of $I$. Justify your answer.",
+        "markscheme": "- Analyze the sign of $f''(x)$ on interval $[0, 2]$:\n  Since $x \\ge 0$, $3x \\ge 0$, $(4+x^3) > 0$ and denominator $> 0$, so $f''(x) > 0$ for $x > 0$ <marks>M1</marks>\n- Conclude that since the graph is concave up ($f''(x) > 0$), the trapezoids lie above the curve, so the approximation is an **overestimate** <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459406,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8bfa47db-7158-4293-8ad4-f11470a56d78",
+    "specification": "A scientist studying chemical reactions observes that the outcome depends on the concentration of a specific reactant. The function $g(x) = \\ln|x^2 - 3x + 2|$ models a reaction efficiency index based on the concentration level $x$ of the reactant.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068749,
+        "content": "Find the derivative $g'(x)$ to determine the rate of change of the efficiency index with respect to concentration $x$.",
+        "markscheme": "- Recognize that $g(x)$ requires the chain rule for differentiation <marks>M1</marks>\n\n- Correctly identify derivative of the argument $x^2 - 3x + 2$: $2x - 3$ <marks>A1</marks>\n\n- State the final derivative: $$g'(x) = \\frac{2x - 3}{x^2 - 3x + 2}$$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct final answer with clear working.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068750,
+        "content": "Identify the intervals where the efficiency index is increasing.",
+        "markscheme": "- Find values for sign analysis by factoring denominator and setting numerator to zero: $x^2 - 3x + 2 = (x - 1)(x - 2)$ and $2x - 3 = 0$ <marks>M1</marks>\n\n- Identify critical values at $x = 1$, $x = 2$, and $x = \\frac{3}{2}$ <marks>A1</marks>\n\n- Determine intervals where $g'(x) > 0$: $$(1, \\frac{3}{2}) \\text{ and } (2, \\infty)$$ <marks>A1</marks>\n\n3 marks total\n\n<note>Full marks require both intervals to be correctly stated with proper notation.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457040,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8c4f18b4-7584-4f61-af5b-adc8f7286c9a",
+    "specification": "The function $f(x)=e^{-x^2}$ models the intensity of a signal emitted by a transmitter, where $x$ represents the position relative to the source. This type of model shows how the signal’s intensity varies based on distance, peaking near the source and decreasing further away.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068776,
+        "content": "Find the derivative $f'(x)$, which represents the rate of change of signal intensity with respect to distance $x$.",
+        "markscheme": "- Recognize that we need to use the chain rule to differentiate $f(x) = e^{-x^2}$ <marks>M1</marks>\n\n- Apply chain rule: $f'(x) = e^{-x^2} \\cdot \\frac{d}{dx}(-x^2)$ <marks>M1</marks>\n\n- Final answer: $f'(x) = -2xe^{-x^2}$ <marks>A1</marks>\n\n3 marks total\n\n<examTip>When differentiating exponential functions with a variable exponent, remember to use the chain rule and multiply by the derivative of the exponent</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068777,
+        "content": "Determine the interval where the signal intensity is increasing, indicating the range where signal strength improves as one approaches the transmitter.",
+        "markscheme": "- Let $f'(x) = -2xe^{-x^2}$ <marks>M1</marks>\n\n- Recognize that $e^{-x^2}$ is always positive for all $x$ <marks>R1</marks>\n\n- Therefore sign of $f'(x)$ depends only on $-2x$:\n  - When $x < 0$: $-2x > 0$ so $f'(x) > 0$\n  - When $x > 0$: $-2x < 0$ so $f'(x) < 0$\n\n- Interval where signal intensity is increasing: $(-\\infty, 0)$ <marks>A1</marks>\n\n3 marks total\n\n<note>Must include correct interval notation for final mark</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457048,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9442a1cb-ae74-4369-b612-62d350db701a",
+    "specification": "Consider the function $f(x)=x^{4}-8 x^{2}+3$. The graph of $y=f(x)$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_265e7fa8ddb2a00643deg-03.jpg?height=469&width=686&top_left_y=254&top_left_x=691)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007912,
+        "content": "Write down the $y$-intercept of the graph.",
+        "markscheme": "- $3$ <marks> A1 </marks>\n\nNote: Accept $(0,3)$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007913,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- $f^{\\prime}(x)=4 x^{3}-16 x \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for $4 x^{3}$, <marks> A1 </marks> for $-16 x$. Award at most <marks> A1 A0</marks> if extra terms are seen.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007914,
+        "content": "Find the $x$-coordinates of the points where the tangent to the graph is horizontal.",
+        "markscheme": "- $4 x^{3}-16 x=0 \\quad$ <marks> M1 </marks>\n- $4 x\\left(x^{2}-4\\right)=0 $<marks> M1 </marks>\n- $x=-2,0,2 \\quad$ <marks> A1 </marks>\n\n\nNote: Award <marks> M1 </marks> for setting derivative to zero, <marks> M1 </marks> for factoring, <marks> A1 </marks> for all correct $x$-coordinates.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007915,
+        "content": "Determine the intervals where the graph of $y=f(x)$ is increasing.",
+        "markscheme": "- $-2<x<0, x>2 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for each correct interval, following through from part 3. Accept interval notation.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007916,
+        "content": "Write down the coordinates of the local minimum points.",
+        "markscheme": "- $(-2,-13),(2,-13)$<marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for each correct coordinate pair, following through from part 3.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332236,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9ccbdb56-8066-4d51-be42-48dbb256eda0",
+    "specification": "* The function $f$ is defined over the domain $-2<x<2$. The graph of $f^{\\prime \\prime}$, the second derivative of $f$, is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_265e7fa8ddb2a00643deg-12.jpg?height=487&width=683&top_left_y=616&top_left_x=692)\n\nThe graph of $f^{\\prime \\prime}$, the second derivative of $f$, has $x$-intercepts at $x=-1$ and $x=1$. There is a local maximum point at $x=0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007987,
+        "content": "Find all values of $x$ where the graph of $f$ is concave up. Justify your answer.",
+        "markscheme": "- $f$ is concave up when $f^{\\prime \\prime}(x)>0$  <marks>R1</marks>\n- $-1<x<1 \\quad$<marks> A1 </marks><marks> A1 </marks>\n\n\nNote: Award <marks> R1 </marks> for stating $f^{\\prime \\prime}(x)>0$, <marks> A1 </marks> for each correct boundary point -1 and 1 , identified from the graph or equation of $f^{\\prime \\prime}$. Do not award <marks>A0 R1 </marks>.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007988,
+        "content": "Find the values of $x$ where the graph of $f$ has points of inflection. Justify your answer.",
+        "markscheme": "- Points of inflection occur where $f^{\\prime \\prime}(x)=0$ and $f^{\\prime \\prime}$ changes sign <marks>R1</marks>\n- $x=-1,1 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> R1 </marks> for stating $f^{\\prime \\prime}(x)=0$ with sign change, <marks> A1 </marks> for each correct $x$-coordinate. Award <marks>A0</marks> if incorrect answers are given.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007989,
+        "content": "Given that $f^{\\prime}(0)=0$ and $f^{\\prime}(-1)+f^{\\prime}(1)=4$, find the value of $f(0)$ if the total area enclosed by the graph of $f^{\\prime}$ and the $x$-axis over $[-2,2]$ is $12$ .",
+        "markscheme": "- Area enclosed by $f^{\\prime}$ and the $x$-axis is $\\int_{-2}^{2}\\left|f^{\\prime}(x)\\right| d x=12 \\quad$ <marks> M1 </marks>\n- $\\int_{-2}^{2} f^{\\prime}(x) d x=f(2)-f(-2)$<marks>M1</marks>\n- $\\int_{-2}^{0} f^{\\prime}(x) d x+\\int_{0}^{2} f^{\\prime}(x) d x=f(0)-f(-2)+f(2)-f(0)=f(2)-f(-2)$<marks>M1</marks>\n- Given $f^{\\prime}(-1)+f^{\\prime}(1)=4$, and $f^{\\prime}(0)=0$, consider symmetry of $f^{\\prime}$ (since $f^{\\prime \\prime}$ is even) <marks> M1 </marks>\n- $\\int_{-2}^{0} f^{\\prime}(x) d x-\\int_{0}^{2} f^{\\prime}(x) d x=12$, and $f(2)-f(-2)=0$ (from symmetry)<marks>A1</marks>\n\n- $$2 \\int_{-2}^{0} f^{\\prime}(x) d x=12 \\Longrightarrow f(0)-f(-2)=6 \\Longrightarrow f(0)=6$$ <marks>A1</marks>\n\nNote: Award <marks> M1 </marks> for recognizing total area, <marks> M1 </marks> for integral evaluation, <marks> M1 </marks> for splitting integrals, <marks> M1 </marks> for using given conditions, <marks> A1 </marks> for correct setup, <marks> A1 </marks> for $f(0)=6$.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007990,
+        "content": "Suppose $f^{\\prime}(x)=x^{3}-3 x+k$. Determine the value of $k$ such that $f$ has a local maximum at $x=0$.",
+        "markscheme": "- $f^{\\prime}(x)=x^{3}-3 x+k$, and $f^{\\prime}(0)=0$ (local maximum)<marks>M1</marks>\n- $f^{\\prime}(0)=k=0$<marks>A1</marks>\n- Second derivative test: $f^{\\prime \\prime}(x)=3 x^{2}-3, f^{\\prime \\prime}(0)=-3<0$ confirms local maximum <marks> M1 </marks><marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for substituting $x=0$, <marks> A1 </marks> for $k=0$, <marks> M1 </marks> for second derivative test, <marks> A1 </marks> for confirming maximum.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332249,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "baed946e-bd1b-41aa-8126-a22382f618cc",
+    "specification": "* Consider the function $f(x)=\\frac{\\sin \\left(x^{2}\\right)}{x^{2}+1}$ for $x \\in \\mathbb{R}$, and let $g(x)=f(x)$ for $x \\geq 0$.\n![](https://cdn.mathpix.com/cropped/2025_07_11_265e7fa8ddb2a00643deg-15.jpg?height=487&width=692&top_left_y=1998&top_left_x=688)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1008781,
+        "content": "Prove that $f$ is an even function.",
+        "markscheme": "- $f(-x)=\\frac{\\sin \\left((-x)^{2}\\right)}{(-x)^{2}+1}=\\frac{\\sin \\left(x^{2}\\right)}{x^{2}+1}=f(x) \\quad$ <marks> R1 </marks><marks> A1 </marks>\n\nNote: Award <marks> R1 </marks> for substituting $-x$, <marks> A1 </marks> for concluding evenness.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008782,
+        "content": "Determine the horizontal asymptote of $f(x)$ by evaluating appropriate limits, and\nstate its equation.",
+        "markscheme": "- As $x \\rightarrow \\pm \\infty, x^{2} \\rightarrow \\infty, \\sin \\left(x^{2}\\right) \\leq 1$, so $f(x) \\approx \\frac{\\sin \\left(x^{2}\\right)}{x^{2}} \\rightarrow 0 \\quad$ <marks> M1 </marks><marks> A1 </marks>\n\n- Horizontal asymptote: $y=0 \\quad$ <marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for limit analysis, <marks> A1 </marks> for limit value, <marks> A1 </marks> for asymptote.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008783,
+        "content": "Show that $f^{\\prime}(x)=\\frac{2 x\\left(\\cos \\left(x^{2}\\right)\\left(x^{2}+1\\right)-\\sin \\left(x^{2}\\right)\\right)}{\\left(x^{2}+1\\right)^{2}}$.",
+        "markscheme": "- Quotient rule: $u=\\sin \\left(x^{2}\\right), v=x^{2}+1, u^{\\prime}=2 x \\cos \\left(x^{2}\\right), v^{\\prime}=2 x$ <marks>M1</marks>\n- $f^{\\prime}(x)=\\frac{2 x \\cos \\left(x^{2}\\right)\\left(x^{2}+1\\right)-\\sin \\left(x^{2}\\right) \\cdot 2 x}{\\left(x^{2}+1\\right)^{2}} \\quad$ <marks> M1 </marks><marks> A1 </marks>\n- Numerator: $2 x\\left[\\cos \\left(x^{2}\\right)\\left(x^{2}+1\\right)-\\sin \\left(x^{2}\\right)\\right]$<marks>A1 A1</marks>\n- Final form: $f^{\\prime}(x)=\\frac{2 x\\left(\\cos \\left(x^{2}\\right)\\left(x^{2}+1\\right)-\\sin \\left(x^{2}\\right)\\right)}{\\left(x^{2}+1\\right)^{2}}$ <marks>A1</marks>\n\nNote: Award <marks> M1 </marks> for quotient rule, <marks> M1 </marks> for derivatives, <marks> A1 </marks> for numerator, <marks> A1 </marks> for simplification, <marks> A1 </marks> for denominator, <marks> A1 </marks> for final form.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008784,
+        "content": "Prove that $f$ is decreasing for $x>\\sqrt{\\frac{\\pi}{2}}$.",
+        "markscheme": "- For $x>\\sqrt{\\frac{\\pi}{2}}, x^{2}>\\frac{\\pi}{2}, \\cos \\left(x^{2}\\right)<0$, and numerator $\\cos \\left(x^{2}\\right)\\left(x^{2}+1\\right)-\\sin \\left(x^{2}\\right)<0$ <marks> M1 </marks><marks> R1 </marks>\n- Denominator $\\left(x^{2}+1\\right)^{2}>0$, so $f^{\\prime}(x)<0$ for $x>0 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for analyzing numerator, <marks> R1 </marks> for sign reasoning, <marks> A1 </marks> for numerator sign, <marks> A1 </marks> for conclusion.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1008785,
+        "content": "Find the inverse function $g^{-1}(x)$, stating its domain and justifying your answer.",
+        "markscheme": "- Let $y=g(x)=\\frac{\\sin \\left(x^{2}\\right)}{x^{2}+1}$, solve for $x: y\\left(x^{2}+1\\right)=\\sin \\left(x^{2}\\right)$ <marks>M1</marks>\n\n- Let $u=x^{2}$, then $y(u+1)=\\sin (u), u=\\arcsin (y(u+1)) \\quad$ <marks> M1 </marks>\n- Numerical approximation needed, domain of $g^{-1}$ is $\\left[0, \\frac{1}{2}\\right]$ (since $g(x) \\leq \\frac{1}{2}$ ) <marks>A1 A1</marks>\n- $g^{-1}(x) \\approx \\sqrt{\\arcsin (x(u+1))}$ (iterative solution) <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for setup, <marks> M1 </marks> for substitution, <marks> A1 </marks> for domain, <marks> A1 </marks> for range analysis, <marks> A1 </marks> for approximation, <marks> A1 </marks> for justification.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332463,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "c4fa9913-8da7-4ab7-87c7-a4aed452b429",
+    "specification": "Consider the function $f(x)=-2 x^{3}+12 x^{2}-18 x+5$. The graph of $y=f(x)$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_265e7fa8ddb2a00643deg-02.jpg?height=460&width=692&top_left_y=444&top_left_x=688)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007917,
+        "content": "Write down the $y$-intercept of the graph.",
+        "markscheme": "- $5$ <marks> A1 </marks>\n\nNote: Accept $(0,5)$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007918,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- $f^{\\prime}(x)=-6 x^{2}+24 x-18 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for $-6 x^{2}$, <marks> A1 </marks> for $+24 x-18$. Award at most <marks> A1 A0</marks> if extra terms are seen.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007919,
+        "content": "Find the $x$-coordinates of the points where the tangent to the graph is horizontal.",
+        "markscheme": "- $-6 x^{2}+24 x-18=0 \\quad$ <marks> M1 </marks>\n- $-6\\left(x^{2}-4 x+3\\right)=0 \\quad$ <marks> M1 </marks>\n- $x=1,3 \\quad$ <marks> A1 </marks>\n\n\nNote: Award <marks> M1 </marks> for setting derivative to zero, <marks> M1 </marks> for solving the quadratic equation, <marks> A1 </marks> for both correct $x$-coordinates.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007920,
+        "content": "Determine the intervals where the graph of $y=f(x)$ is decreasing.",
+        "markscheme": "- $1<x<3 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for correct interval, following through from part 3. Accept interval notation.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007921,
+        "content": "Find the number of solutions to $f(x)=0$ in the interval $[0,4]$.",
+        "markscheme": "- $2$ <marks> A1 </marks><marks> M1 </marks>\n\nNote: Award <marks> M1 </marks> for analyzing the graph or equation in $[0, 4]$; <marks>  A1 </marks> for correct number of solutions.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332237,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "900b024d-2722-47ee-aa1b-c8c9bdede153",
+    "specification": "Consider the function $f(x)=x^{3}-6 x^{2}+9 x+1$. The graph of $y=f(x)$ is shown below.\n![](https://pub-images.revisiondojo.com/plots/8ac3a836-3fb2-4372-b3ae-a8f34da14447.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073676,
+        "content": "Write down the $y$-intercept of the graph.",
+        "markscheme": "- $1$ <marks>A1</marks>\n\n1 mark total\n\n<note>Accept $(0,1)$.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073677,
+        "content": "Find $f'(x)$.",
+        "markscheme": "- $f'(x)=3 x^{2}-12 x+9$ <marks>A1</marks> <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks> for $3 x^{2}$, <marks>A1</marks> for $-12 x+9$. Award at most <marks>A1 A0</marks> if extra terms are seen.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073678,
+        "content": "Find the $x$-coordinates of the points where the tangent to the graph is horizontal.",
+        "markscheme": "- Set derivative to zero: $3 x^{2}-12 x+9=0$ <marks>M1</marks>\n- Solve quadratic: $3\\left(x^{2}-4 x+3\\right)=0$ <marks>M1</marks>\n- $x=1,3$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award <marks>M1</marks> for setting derivative to zero, <marks>M1</marks> for solving the quadratic equation, <marks>A1</marks> for both correct $x$-coordinates.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073679,
+        "content": "Determine the intervals where the graph of $y=f(x)$ is increasing.",
+        "markscheme": "- $x<1, x>3$ <marks>A1</marks> <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks> for each correct interval, following through from part 3. Accept interval notation.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073680,
+        "content": "Write down the range of $f(x)$ for $x \\in[0,4]$.",
+        "markscheme": "- $1 \\leq y \\leq 5$ <marks>A1</marks> <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>A1</marks> for correct endpoints 1 and 5, <marks>A1</marks> for correct closed interval notation. Follow through from graph or part 3.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459230,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a2b0b956-5934-41c4-8a9a-eaf536c4ddeb",
+    "specification": "",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069364,
+        "content": "Given the derivative of a function is $g'(x)=x^3-6 x^2+9 x$, determine the intervals where the original function $g(x)$ is increasing or decreasing.",
+        "markscheme": "<ul>\n<li>\n<p><strong>Find</strong> critical points by setting $g'(x)=0$:</p>\n$$\nx^3-6 x^2+9 x=0\n$$\n<p>Factor the expression:</p>\n$$\n\\begin{gathered}\nx\\left(x^2-6 x+9\\\right)=0 \\\\\nx(x-3)^2=0\n\\end{gathered}\n$$\n<p>So, the critical points are $x=0$ and $x=3$. <marks>A1</marks></p>\n</li>\n<li>\n<p><strong>Determine</strong> the sign of $g'(x)$ in each interval by testing values in $(-\\infty, 0)$, $(0,3)$, and $(3, \\infty)$:</p>\n<ul>\n<li>For $x=-1$ in $(-\\infty, 0)$:\n$$\ng'(-1)=(-1)^3-6(-1)^2+9(-1)=-1-6-9=-16 \\quad \\\text { (negative) }\n$$\n</li>\n<li>For $x=1$ in $(0,3)$:\n$$\ng'(1)=(1)^3-6(1)^2+9(1)=1-6+9=4 \\quad \\\text { (positive) }\n$$\n</li>\n<li>For $x=4$ in $(3, \\infty)$:\n$$\ng'(4)=(4)^3-6(4)^2+9(4)=64-96+36=4 \\quad \\\text { (positive) }\n$$\n<marks>M1</marks>\n</li>\n</ul>\n</li>\n<li>\n<p><strong>State</strong> the conclusion:</p>\n<ul>\n<li>The function is decreasing on $(-\\infty, 0)$ because $g'(x)<0$.</li>\n<li>The function is increasing on $(0, \\infty)$ because $g'(x) \\geq 0$. <marks>A1</marks></li>\n</ul>\n</li>\n</ul>\n<p>3 marks total</p>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457269,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b1422f18-4a17-49cc-8ec1-28a9f5a7a0d7",
+    "specification": "Let $g(x)=3 x^{3}+a x^{2}+b x-12$. The sum of the roots is 6 and $(x-1)$ is a factor of $g(x)$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088218,
+        "content": "Determine the values of $a$ and $b$.",
+        "markscheme": "- Calculate $a$ using the sum of roots formula: Sum $= \\frac{-a}{3} = 6$ <marks>M1</marks>\n- Solve for $a$: $-a = 18 \\Rightarrow a = -18$ <marks>A1</marks>\n- Use the factor theorem: Since $(x-1)$ is a factor, $g(1) = 0$ <marks>M1</marks>\n- Substitute values into $g(1)$: $3(1)^3 - 18(1)^2 + b(1) - 12 = 0$ <marks>M1</marks>\n- Solve for $b$: $3 - 18 + b - 12 = 0 \\Rightarrow b - 27 = 0 \\Rightarrow b = 27$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088219,
+        "content": "Find the range of values of $c$ for which $g(x)=c$ has exactly three distinct real roots.",
+        "markscheme": "- Find the derivative of $g(x)$: $g'(x) = 9x^2 - 36x + 27$ <marks>M1</marks>\n- Set derivative to zero to find critical points: $9(x^2 - 4x + 3) = 0 \\Rightarrow 9(x-1)(x-3)=0$ <marks>M1</marks>\n- Identify critical values: $x=1$ and $x=3$ <marks>A1</marks>\n- Evaluate $g(x)$ at critical values:\n  $g(1) = 3(1) - 18(1) + 27(1) - 12 = 0$ (Local Maximum)\n  $g(3) = 3(27) - 18(9) + 27(3) - 12 = 81 - 162 + 81 - 12 = -12$ (Local Minimum) <marks>M1</marks>\n- State the condition for three distinct real roots: The horizontal line $y=c$ must lie strictly between the local minimum and local maximum values.\n- Range: $-12 < c < 0$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1470011,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "bcecf945-38ca-4527-9fc5-60832b996f86",
+    "specification": "Consider the function $f(x)=x^{3}-2 x, x \\in \\mathbb{R}, x \\leq a$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073795,
+        "content": "Find the derivative $f^{\\prime}(x)$ and determine where it is zero.",
+        "markscheme": "- Compute $f^{\\prime}(x)=3 x^{2}-2$. <marks>M1</marks>\n- Set $f^{\\prime}(x)=0: 3 x^{2}-2=0 \\Rightarrow x^{2}=\\frac{2}{3} \\Rightarrow x= \\pm \\sqrt{\\frac{2}{3}}$. <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073796,
+        "content": "Find the largest value of $a$ such that $f$ has an inverse function.",
+        "markscheme": "- Recognize $f$ is strictly increasing for $x \\leq -\\sqrt{\\frac{2}{3}}$ (since $f'(x) \\geq 0$). <marks>M1</marks>\n- Largest $a = -\\sqrt{\\frac{2}{3}}$. <marks>A1</marks>\n\n2 marks total\n\n![](https://pub-images.revisiondojo.com/plots/d1c3e084-13d6-4bf1-9957-68d3e98c7fcf.png)\n\n<note>For part 2, award <marks>M1A0</marks> if candidate incorrectly assumes $a=\\infty$ without checking monotonicity.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459288,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d8286805-f18d-42b1-b8a7-8b504060dea0",
+    "specification": "Consider the function $g(x) = \\sin(x) - \\frac{1}{2}x$ on the interval $[0, 2\\pi]$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070871,
+        "content": "Find the derivative of the function $g(x)$.",
+        "markscheme": "- Attempt to differentiate terms of $g(x)$ <marks>M1</marks>\n\n- State the derivative: $g'(x) = \\cos(x) - \\frac{1}{2}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "direct-differentiation",
+              "label": "Direct Differentiation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the terms",
+                  "content": "To find the derivative of $g(x)$, we can differentiate each term separately using the Sum/Difference Rule. The function has two terms:\n\n$$g(x) = \\underbrace{\\sin(x)}_{\\text{Term 1}} - \\underbrace{\\frac{1}{2}x}_{\\text{Term 2}}$$ \n\nWe will find the derivative of each term and then combine them.",
+                  "highlights": [
+                    {
+                      "text": "g(x) = \\sin(x) - \\frac{1}{2}x",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate the sine term",
+                  "content": "First, let's differentiate the trigonometric term $\\sin(x)$. Looking at the **Calculus** section of the data booklet, we find the standard derivative for sine:\n\n$$f(x)=\\sin x \\Rightarrow f'(x)=\\cos x$$\n\nTherefore, the derivative of the first term is $\\cos(x)$.",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\sin x \\Rightarrow f'(x)=\\cos x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Differentiate the linear term",
+                  "content": "Next, we differentiate the linear term $-\\frac{1}{2}x$. This is a term of the form $kx$, where the power of $x$ is 1. We can use the power rule from the data booklet where $n=1$:\n\n$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$\n\nApplying this:\n$$\\frac{d}{dx}\\left(-\\frac{1}{2}x^1\\right) = -\\frac{1}{2}(1)x^{1-1} = -\\frac{1}{2}x^0 = -\\frac{1}{2}$$\n\nAlternatively, simply recall that the derivative of a linear term $mx$ is just the coefficient $m$.",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Combine the results",
+                  "content": "Now we combine the derivatives of the two terms to state the final answer. \n\n$$g'(x) = \\cos(x) - \\frac{1}{2}$$\n\nThis step corresponds to the **A1** mark for stating the correct derivative.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:00:30.252Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1070872,
+        "content": "Determine the critical points of the function $g(x)$ within the interval $[0, 2\\pi]$.",
+        "markscheme": "- Set $g'(x) = 0$ <marks>M1</marks>\n\n- Solve $\\cos(x) = \\frac{1}{2}$ <marks>M1</marks>\n\n- State critical points: $x = \\frac{\\pi}{3}$ and $x = \\frac{5\\pi}{3}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Both values are required for the final mark.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070873,
+        "content": "Determine the intervals on which the function $g(x)$ is increasing within the interval $[0, 2\\pi]$.",
+        "markscheme": "- Recognize function is increasing where $g'(x) > 0$ <marks>M1</marks>\n\n- State correct intervals: $[0, \\frac{\\pi}{3}) \\cup (\\frac{5\\pi}{3}, 2\\pi]$ <marks>A1</marks>\n\n2 marks total\n\n<note>Accept open intervals $(0, \\frac{\\pi}{3}) \\cup (\\frac{5\\pi}{3}, 2\\pi)$. Award A1 for correct unions of intervals.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070874,
+        "content": "Determine the intervals on which the function $g(x)$ is decreasing within the interval $[0, 2\\pi]$.",
+        "markscheme": "- Recognize function is decreasing where $g'(x) < 0$ <marks>M1</marks>\n\n- State correct interval: $(\\frac{\\pi}{3}, \\frac{5\\pi}{3})$ <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457823,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e3881d65-0afc-464c-be3d-8651af29c9da",
+    "specification": "Consider a cubic function $f(x)=x^{3}-3 x^{2}+k$, where $k \\in \\mathbb{R}$. The graph of $f$ passes through the point $(2,5)$. Let $g(x)=f(x)-m$, where $m \\in \\mathbb{R}$.\n\n![](https://pub-images.revisiondojo.com/plots/5d206e9f-078f-469f-80d5-0ea7dac418b6.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073876,
+        "content": "Find the values of $k$ and the coordinates of the point of inflexion of $f$.",
+        "markscheme": "- Substitute $(2,5)$ into $f(x)$: $f(2) = 2^3 - 3(2)^2 + k = 5$ <marks>M1</marks>\n- Solve for $k$: $8 - 12 + k = 5 \\implies k = 9$ <marks>A1</marks>\n- Find second derivative: $f'(x) = 3x^2 - 6x$, $f''(x) = 6x - 6$ <marks>M1</marks>\n- Set $f''(x) = 0 \\implies x = 1$. Substitute into $f(x)$: $f(1) = 1 - 3 + 9 = 7$. Coordinates: $(1,7)$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award M1 for using $f(2)$, A1 for $k$, M1 for method to find inflexion (via $f''(x)$ or symmetry of extrema), A1 for coordinates.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073877,
+        "content": "Determine the intervals where $f(x)$ is increasing.",
+        "markscheme": "- Find derivative: $f'(x) = 3x^2 - 6x = 3x(x-2)$ <marks>M1</marks>\n- Identify increasing intervals where $f'(x) > 0$ (sign analysis or graph) <marks>R1</marks>\n- $x < 0, x > 2$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073878,
+        "content": "Find the values of $m$ for which $g(x)$ has exactly one real root.",
+        "markscheme": "- Consider the equation $g(x) = 0 \\implies f(x) = m$. One real root implies $m$ is outside the range of local extrema. <marks>M1</marks>\n- Find local extrema of $f(x)$ at $x=0$ and $x=2$ (roots of $f'(x)$). <marks>M1</marks>\n- Calculate extrema values: $f(0) = 9$ (local max), $f(2) = 5$ (local min). <marks>A1</marks>\n- Condition for one real root: $m > \\text{local max}$ or $m < \\text{local min}$. <marks>M1</marks>\n- $m > 9$ or $m < 5$ <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073879,
+        "content": "Find the equation of the tangent line to $f(x)$ at $x=1$, and determine the $x$ coordinates where this tangent intersects the graph of $f(x)$.",
+        "markscheme": "- Find slope at $x=1$: $f'(1) = 3(1)^2 - 6(1) = -3$. Point is $(1,7)$. <marks>M1</marks>\n- Equation of tangent: $y - 7 = -3(x - 1) \\implies y = -3x + 10$ <marks>A1</marks>\n- Set up intersection: $x^3 - 3x^2 + 9 = -3x + 10$ <marks>M1</marks>\n- Solve: $x^3 - 3x^2 + 3x - 1 = 0 \\implies (x-1)^3 = 0$ <marks>A1</marks>\n- The only intersection is at $x = 1$. <marks>A1</marks>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459325,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e534f3e1-deef-4114-aa6a-32a063ef9d14",
+    "specification": "* Consider the function $f(x)=2 x^{3}-9 x^{2}+12 x+1$. The graph of $y=f(x)$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_265e7fa8ddb2a00643deg-10.jpg?height=490&width=672&top_left_y=943&top_left_x=692)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007981,
+        "content": "Write down the $y$-intercept of the graph.",
+        "markscheme": "- $1$ <marks> A1 </marks>\n\nNote: Accept $(0,1)$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007982,
+        "content": "Find $f^{\\prime}(x)$.",
+        "markscheme": "- $f^{\\prime}(x)=6 x^{2}-18 x+12 \\quad$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> A1 </marks> for $6 x^{2}$, <marks> A1 </marks> for $-18 x+12$. Award at most <marks> A1  A0</marks> if extra terms are seen.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007983,
+        "content": "Find the $x$-coordinates of the points where the tangent is horizontal.",
+        "markscheme": "- $6 x^{2}-18 x+12=0 \\quad$ <marks> M1 </marks>\n- $6\\left(x^{2}-3 x+2\\right)=0 \\quad$<marks>M1</marks>\n- $x=1,2 \\quad$ <marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for setting derivative to zero, <marks> M1 </marks> for solving the quadratic, <marks> A1 </marks> for both correct $x$-coordinates.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007984,
+        "content": "Determine the intervals where the graph of $y=f(x)$ is increasing.",
+        "markscheme": "$$x<1, x>2 \\quad$<marks>A1 A1</marks>\n\nNote: Award <marks> A1 </marks> for each correct interval, following through from part 3. Accept interval notation.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007985,
+        "content": "Find the coordinates of the local maximum point.",
+        "markscheme": "- $f(1)=2\\left(1^{3}\\right)-9\\left(1^{2}\\right)+12(1)+1=6 \\quad$ <marks>M1 A1</marks>\n- $(1,6)$, local maximum <marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for substituting $x=1$, <marks> A1 </marks> for $f(1)=6$, <marks> A1 </marks> for identifying as a local maximum based on graph or second derivative.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007986,
+        "content": "The graph of $g(x)=k x+3$ intersects $f(x)$ at exactly two points in $[0,3]$. Find the possible values of $k$.",
+        "markscheme": "- $k=1 \\quad$ <marks>M1 A1 A1</marks>\n\nNote: Award <marks> M1 </marks> for setting $f(x)=k x+3$ and analyzing for two solutions in $[0,3]$, <marks> A1 </marks> for correct $k$, <marks> A1 </marks> for verifying exactly two intersections (e.g., at $x=0,2$ ).",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332248,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f7a20fa7-c7f6-476e-9176-4aebb0e90be0",
+    "specification": "* Consider the function $f(x)=\\frac{x^{4}-2 x^{2}+2}{x^{2}+1}$. The graph of $y=f(x)$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_265e7fa8ddb2a00643deg-13.jpg?height=461&width=655&top_left_y=1020&top_left_x=706)",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1007991,
+        "content": "Show that $f$ is an even function.",
+        "markscheme": "- $f(-x)=\\frac{(-x)^{4}-2(-x)^{2}+2}{(-x)^{2}+1}=\\frac{x^{4}-2 x^{2}+2}{x^{2}+1}=f(x)$ <marks>R1 A1</marks>\n\nNote: Award <marks> R1 </marks> for substituting $-x$, <marks> A1 </marks> for concluding $f(-x)=f(x)$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007992,
+        "content": "By considering limits, determine the horizontal asymptote of $f(x)$ and state its equation.",
+        "markscheme": "- As $x \\rightarrow \\pm \\infty, f(x) \\approx \\frac{x^{4}}{x^{2}}=x^{2}$, but divide numerator and denominator by $x^{2}$ : $f(x)=\\frac{x^{2}-2+\\frac{2}{x^{2}}}{1+\\frac{1}{x^{2}}} \\rightarrow 1 \\quad$ <marks> M1 </marks><marks> A1 </marks>\n- Horizontal asymptote: $y=1$<marks>A1</marks>\n\nNote: Award <marks> M1 </marks> for considering limit, <marks> A1 </marks> for limit value, <marks> A1 </marks> for asymptote equation.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007993,
+        "content": "Find $f^{\\prime}(x)$, expressing your answer in the form $f^{\\prime}(x)=\\frac{2 x\\left(x^{2}-a\\right)}{\\left(x^{2}+1\\right)^{2}}$, and state the value of $a$.",
+        "markscheme": "- Quotient rule: $u=x^{4}-2 x^{2}+2, v=x^{2}+1, u^{\\prime}=4 x^{3}-4 x, v^{\\prime}=2 x$<marks>M1</marks>\n- $f^{\\prime}(x)=\\frac{\\left(4 x^{3}-4 x\\right)\\left(x^{2}+1\\right)-\\left(x^{4}-2 x^{2}+2\\right)(2 x)}{\\left(x^{2}+1\\right)^{2}}$ <marks>M1</marks>\n- Numerator: $4 x^{5}+4 x^{3}-4 x^{3}-4 x-2 x^{5}+4 x^{3}-4 x=2 x^{5}+4 x^{3}-4 x$<marks>A1</marks>\n$=2 x\\left(x^{4}+2 x^{2}-2\\right)=2 x\\left(x^{2}-\\sqrt{2}\\right)\\left(x^{2}+\\sqrt{2}\\right) \\quad$ <marks> A1 </marks><marks> A1 </marks>\n- $f^{\\prime}(x)=\\frac{2 x\\left(x^{2}-\\sqrt{2}\\right)\\left(x^{2}+\\sqrt{2}\\right)}{\\left(x^{2}+1\\right)^{2}}$, so $a=\\sqrt{2}$<marks>A1</marks>\n\nNote: Award <marks> M1 </marks> for quotient rule, <marks> M1 </marks> for derivatives, <marks> A1 </marks> for numerator simplification, <marks> A1 </marks> for factoring, <marks> A1 </marks> for form, <marks> A1 </marks> for $a$.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007994,
+        "content": "Determine the intervals where $f(x)$ is increasing, justifying your answer.",
+        "markscheme": "- $f^{\\prime}(x)=\\frac{2 x\\left(x^{2}-\\sqrt{2}\\right)\\left(x^{2}+\\sqrt{2}\\right)}{\\left(x^{2}+1\\right)^{2}}$, denominator positive, so $f^{\\prime}(x)>0$ when $x\\left(x^{2}-\\sqrt{2}\\right)>0$ <marks> R1 </marks>\n- Critical points: $x=0, x= \\pm \\sqrt{\\sqrt{2}}$, increasing when $-\\sqrt{\\sqrt{2}}<x<0, x>\\sqrt{\\sqrt{2}}$ <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> R1 </marks> for sign analysis, <marks> A1 </marks> for each correct interval.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1007995,
+        "content": "Find the equation of the tangent line to $f(x)$ at $x=0$, and determine the number of points where this tangent intersects the graph of $f(x)$.",
+        "markscheme": "- At $x=0, f(0)=2, f^{\\prime}(0)=0$, so tangent: $y=2 \\quad$ <marks> M1 </marks><marks> A1 </marks>\n\n- Solve $f(x)=2: \\frac{x^{4}-2 x^{2}+2}{x^{2}+1}=2 \\Longrightarrow x^{4}-2 x^{2}+2=2 x^{2}+2 \\Longrightarrow x^{4}-4 x^{2}=0 \\Longrightarrow$ $x^{2}\\left(x^{2}-4\\right)=0 \\quad$ <marks> M1 </marks>\n- Roots: $x=0, \\pm 2$, three intersection points <marks> A1 </marks><marks> A1 </marks>\n\nNote: Award <marks> M1 </marks> for computing $f(0)$ and $f^{\\prime}(0)$, <marks> A1 </marks> for tangent, <marks> M1 </marks> for solving, <marks> A1 </marks> for roots, <marks> A1 </marks> for three intersections.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1332250,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  }
+]

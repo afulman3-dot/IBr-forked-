@@ -1,0 +1,396 @@
+[
+  {
+    "id": "0e224091-f8a8-45e7-ae8e-18ca407284b9",
+    "specification": "<div class='specification'><p>An object is placed into the top of a long vertical tube, filled with a thick viscous fluid,at time<span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='t = 0'>  <mi>t</mi>  <mo>=</mo>  <mn>0</mn></math></span> seconds.</p><p>Initially it is thought that the resistance of the fluid would be proportional to the velocity ofthe object. The following model was proposed, where the object’s displacement, <span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='x'>  <mi>x</mi></math></span>, fromthe top of the tube, measured in metres, is given by the differential equation</p><p style='text-align: center;'><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='\\frac{{{{\\\text{d}}^2}x}}{{{\\\text{d}}{t^2}}} = 9.81 - 0.9\\left( {\\frac{{{\\\text{d}}x}}{{{\\\text{d}}t}}} \\\right)'>  <mfrac>    <mrow>      <mrow>        <msup>          <mrow>            <mtext>d</mtext>          </mrow>          <mn>2</mn>        </msup>      </mrow>      <mi>x</mi>    </mrow>    <mrow>      <mrow>        <mtext>d</mtext>      </mrow>      <mrow>        <msup>          <mi>t</mi>          <mn>2</mn>        </msup>      </mrow>    </mrow>  </mfrac>  <mo>=</mo>  <mn>9.81</mn>  <mo>−<!-- − --></mo>  <mn>0.9</mn>  <mrow>    <mo>(</mo>    <mrow>      <mfrac>        <mrow>          <mrow>            <mtext>d</mtext>          </mrow>          <mi>x</mi>        </mrow>        <mrow>          <mrow>            <mtext>d</mtext>          </mrow>          <mi>t</mi>        </mrow>      </mfrac>    </mrow>    <mo>)</mo>  </mrow></math></span>.</p></div><div class='specification'><p>The maximum velocity approached by the object as it falls is known as the terminal velocity.</p></div><div class='specification'><p>An experiment is performed in which the object is placed in the fluid on a number of occasionsand its terminal velocity recorded. It is found that the terminal velocity was consistently smallerthan that predicted by the model used. It was suggested that the resistance to motion is actuallyproportional to the velocity squared and so the following model was set up.</p><p><span class='mjpage mjpage__block'><math xmlns='http://www.w3.org/1998/Math/MathML' display='block' alttext='\\frac{{{{\\\text{d}}^2}x}}{{{\\\text{d}}{t^2}}} = 9.81 - 0.9{\\left( {\\frac{{{\\\text{d}}x}}{{{\\\text{d}}t}}} \\\right)^2}'>  <mfrac>    <mrow>      <mrow>        <msup>          <mrow>            <mtext>d</mtext>          </mrow>          <mn>2</mn>        </msup>      </mrow>      <mi>x</mi>    </mrow>    <mrow>      <mrow>        <mtext>d</mtext>      </mrow>      <mrow>        <msup>          <mi>t</mi>          <mn>2</mn>        </msup>      </mrow>    </mrow>  </mfrac>  <mo>=</mo>  <mn>9.81</mn>  <mo>−<!-- − --></mo>  <mn>0.9</mn>  <mrow>    <msup>      <mrow>        <mo>(</mo>        <mrow>          <mfrac>            <mrow>              <mrow>                <mtext>d</mtext>              </mrow>              <mi>x</mi>            </mrow>            <mrow>              <mrow>                <mtext>d</mtext>              </mrow>              <mi>t</mi>            </mrow>          </mfrac>        </mrow>        <mo>)</mo>      </mrow>      <mn>2</mn>    </msup>  </mrow></math></span></p></div><div class='specification'><p>At terminal velocity the acceleration of an object is equal to zero.</p></div>",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 289,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009368,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>By substituting <span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='v = \\frac{{{\\text{d}}x}}{{{\\text{d}}t}}'> <mi>v</mi> <mo>=</mo> <mfrac> <mrow> <mrow> <mtext>d</mtext> </mrow> <mi>x</mi> </mrow> <mrow> <mrow> <mtext>d</mtext> </mrow> <mi>t</mi> </mrow> </mfrac> </math></span> into the equation, find an expression for the velocity of theparticle at time <span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='t'> <mi>t</mi> </math></span>. Give your answer in the form <span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='v = f(t)'> <mi>v</mi> <mo>=</mo> <mi>f</mi> <mo stretchy='false'>(</mo> <mi>t</mi> <mo stretchy='false'>)</mo> </math></span>.</p></div>",
+        "markscheme": "<div class='question' style='padding-left: 20px;'><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='\\frac{{{\\\text{d}}v}}{{{\\\text{d}}t}} = 9.81 - 0.9v'> <mfrac> <mrow> <mrow> <mtext>d</mtext> </mrow> <mi>v</mi> </mrow> <mrow> <mrow> <mtext>d</mtext> </mrow> <mi>t</mi> </mrow> </mfrac> <mo>=</mo> <mn>9.81</mn> <mo>−</mo> <mn>0.9</mn> <mi>v</mi> </math></span>    <em><strong>M1</strong></em></p><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='\\int {\\frac{1}{{9.81 - 0.9v}}} {\\\text{d}}v = \\int 1 \\,{\\\text{d}}t'> <mo>∫</mo> <mrow> <mfrac> <mn>1</mn> <mrow> <mn>9.81</mn> <mo>−</mo> <mn>0.9</mn> <mi>v</mi> </mrow> </mfrac> </mrow> <mrow> <mtext>d</mtext> </mrow> <mi>v</mi> <mo>=</mo> <mo>∫</mo> <mn>1</mn> <mspace width='thinmathspace'></mspace> <mrow> <mtext>d</mtext> </mrow> <mi>t</mi> </math></span>   <em><strong>M1</strong></em></p><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext=' - \\frac{1}{{0.9}}{\\\text{ln}}\\left( {9.81 - 0.9v} \\\right) = t + c'> <mo>−</mo> <mfrac> <mn>1</mn> <mrow> <mn>0.9</mn> </mrow> </mfrac> <mrow> <mtext>ln</mtext> </mrow> <mrow> <mo>(</mo> <mrow> <mn>9.81</mn> <mo>−</mo> <mn>0.9</mn> <mi>v</mi> </mrow> <mo>)</mo> </mrow> <mo>=</mo> <mi>t</mi> <mo>+</mo> <mi>c</mi> </math></span>  <strong><em>A1</em></strong></p><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='9.81 - 0.9v = A{{\\\text{e}}^{ - 0.9t}}'> <mn>9.81</mn> <mo>−</mo> <mn>0.9</mn> <mi>v</mi> <mo>=</mo> <mi>A</mi> <mrow> <msup> <mrow> <mtext>e</mtext> </mrow> <mrow> <mo>−</mo> <mn>0.9</mn> <mi>t</mi> </mrow> </msup> </mrow> </math></span>  <strong><em>A1</em></strong></p><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='v = \\frac{{9.81 - A{{\\\text{e}}^{ - 0.9t}}}}{{0.9}}'> <mi>v</mi> <mo>=</mo> <mfrac> <mrow> <mn>9.81</mn> <mo>−</mo> <mi>A</mi> <mrow> <msup> <mrow> <mtext>e</mtext> </mrow> <mrow> <mo>−</mo> <mn>0.9</mn> <mi>t</mi> </mrow> </msup> </mrow> </mrow> <mrow> <mn>0.9</mn> </mrow> </mfrac> </math></span>  <strong><em>A1</em></strong></p><p>when<span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='t = 0'> <mi>t</mi> <mo>=</mo> <mn>0</mn> </math></span>,<span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='v = 0'> <mi>v</mi> <mo>=</mo> <mn>0</mn> </math></span> hence<span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='A = 9.81'> <mi>A</mi> <mo>=</mo> <mn>9.81</mn> </math></span>  <strong><em>A1</em></strong></p><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='v = \\frac{{9.81\\left( {1 - {{\\\text{e}}^{ - 0.9t}}} \\\right)}}{{0.9}}'> <mi>v</mi> <mo>=</mo> <mfrac> <mrow> <mn>9.81</mn> <mrow> <mo>(</mo> <mrow> <mn>1</mn> <mo>−</mo> <mrow> <msup> <mrow> <mtext>e</mtext> </mrow> <mrow> <mo>−</mo> <mn>0.9</mn> <mi>t</mi> </mrow> </msup> </mrow> </mrow> <mo>)</mo> </mrow> </mrow> <mrow> <mn>0.9</mn> </mrow> </mfrac> </math></span></p><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='v = 10.9\\left( {1 - {{\\\text{e}}^{ - 0.9t}}} \\\right)'> <mi>v</mi> <mo>=</mo> <mn>10.9</mn> <mrow> <mo>(</mo> <mrow> <mn>1</mn> <mo>−</mo> <mrow> <msup> <mrow> <mtext>e</mtext> </mrow> <mrow> <mo>−</mo> <mn>0.9</mn> <mi>t</mi> </mrow> </msup> </mrow> </mrow> <mo>)</mo> </mrow> </math></span>  <strong><em>A1</em></strong></p><p><em><strong>[7 marks]</strong></em></p></div>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009369,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>From your solution to part 1, or otherwise, find the terminal velocity of the objectpredicted by this model.</p></div>",
+        "markscheme": "<div class='question' style='padding-left: 20px;'><p><strong>either</strong> let <span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='t'> <mi>t</mi> </math></span> tend to infinity, or<span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='\\frac{{{\\text{d}}v}}{{{\\text{d}}t}} = 0'> <mfrac> <mrow> <mrow> <mtext>d</mtext> </mrow> <mi>v</mi> </mrow> <mrow> <mrow> <mtext>d</mtext> </mrow> <mi>t</mi> </mrow> </mfrac> <mo>=</mo> <mn>0</mn> </math></span>   <em><strong>(M1)</strong></em></p><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='v= 10.9'> <mi>v</mi> <mo>=</mo> <mn>10.9</mn> </math></span>  <strong><em>A1</em></strong></p><p><em><strong>[2 marks]</strong></em></p></div>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009370,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>Write down the differential equation as a system of first order differential equations.</p></div>",
+        "markscheme": "<div class='question' style='padding-left: 20px;'><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='\\frac{{{\\text{d}}x}}{{{\\text{d}}t}} = y'> <mfrac> <mrow> <mrow> <mtext>d</mtext> </mrow> <mi>x</mi> </mrow> <mrow> <mrow> <mtext>d</mtext> </mrow> <mi>t</mi> </mrow> </mfrac> <mo>=</mo> <mi>y</mi> </math></span>  <em><strong>M1</strong></em></p><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='\\frac{{{\\text{dy}}}}{{{\\text{d}}t}} = 9.81 - 0.9{y^2}'> <mfrac> <mrow> <mrow> <mtext>dy</mtext> </mrow> </mrow> <mrow> <mrow> <mtext>d</mtext> </mrow> <mi>t</mi> </mrow> </mfrac> <mo>=</mo> <mn>9.81</mn> <mo>−</mo> <mn>0.9</mn> <mrow> <msup> <mi>y</mi> <mn>2</mn> </msup> </mrow> </math></span> <strong><em>A1</em></strong></p><p><em><strong>[2 marks]</strong></em></p></div>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009371,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>Use Euler’s method, with a step length of 0.2, to find the displacement and velocity ofthe object when<span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='t = 0.6'> <mi>t</mi> <mo>=</mo> <mn>0.6</mn> </math></span>.</p></div>",
+        "markscheme": "<div class='question' style='padding-left: 20px;'><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='{x_{n + 1}} = {x_n} + 0.2{y_n}'> <mrow> <msub> <mi>x</mi> <mrow> <mi>n</mi> <mo>+</mo> <mn>1</mn> </mrow> </msub> </mrow> <mo>=</mo> <mrow> <msub> <mi>x</mi> <mi>n</mi> </msub> </mrow> <mo>+</mo> <mn>0.2</mn> <mrow> <msub> <mi>y</mi> <mi>n</mi> </msub> </mrow> </math></span>,<span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='{y_{n + 1}} = {y_n} + 0.2\\left( {9.81 - 0.9{{\\left( {{y_n}} \\\right)}^2}} \\\right)'> <mrow> <msub> <mi>y</mi> <mrow> <mi>n</mi> <mo>+</mo> <mn>1</mn> </mrow> </msub> </mrow> <mo>=</mo> <mrow> <msub> <mi>y</mi> <mi>n</mi> </msub> </mrow> <mo>+</mo> <mn>0.2</mn> <mrow> <mo>(</mo> <mrow> <mn>9.81</mn> <mo>−</mo> <mn>0.9</mn> <mrow> <msup> <mrow> <mrow> <mo>(</mo> <mrow> <mrow> <msub> <mi>y</mi> <mi>n</mi> </msub> </mrow> </mrow> <mo>)</mo> </mrow> </mrow> <mn>2</mn> </msup> </mrow> </mrow> <mo>)</mo> </mrow> </math></span>  <em><strong>(M1)(A1)</strong></em></p><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='x = 1.04'> <mi>x</mi> <mo>=</mo> <mn>1.04</mn> </math></span>,<span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='\\frac{{{\\\text{d}}x}}{{{\\\text{d}}t}} = 3.31'> <mfrac> <mrow> <mrow> <mtext>d</mtext> </mrow> <mi>x</mi> </mrow> <mrow> <mrow> <mtext>d</mtext> </mrow> <mi>t</mi> </mrow> </mfrac> <mo>=</mo> <mn>3.31</mn> </math></span>  <em><strong>(M1)A1</strong></em></p><p><em><strong>[4 marks]</strong></em></p></div>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009372,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>By repeated application of Euler’s method, find an approximation for the terminal velocity,to five significant figures.</p></div>",
+        "markscheme": "<div class='question' style='padding-left: 20px;'><p>3.3015   <em><strong>A1</strong></em></p><p><em><strong>[1 mark]</strong></em></p></div>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009373,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>Use the differential equation to find the terminal velocity for the object.</p></div>",
+        "markscheme": "<div class='question' style='padding-left: 20px;'><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='0 = 9.81 - 0.9{\\left( v \\right)^2}'> <mn>0</mn> <mo>=</mo> <mn>9.81</mn> <mo>−</mo> <mn>0.9</mn> <mrow> <msup> <mrow> <mo>(</mo> <mi>v</mi> <mo>)</mo> </mrow> <mn>2</mn> </msup> </mrow> </math></span>  <em><strong>M1</strong></em></p><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext=' \\Rightarrow v = \\sqrt {\\frac{{9.81}}{{0.9}}} = 3.301511 \\ldots \\,\\,\\left( { = 3.30} \\right)'> <mo stretchy='false'>⇒</mo> <mi>v</mi> <mo>=</mo> <msqrt> <mfrac> <mrow> <mn>9.81</mn> </mrow> <mrow> <mn>0.9</mn> </mrow> </mfrac> </msqrt> <mo>=</mo> <mn>3.301511</mn> <mo>…</mo> <mspace width='thinmathspace'></mspace> <mspace width='thinmathspace'></mspace> <mrow> <mo>(</mo> <mrow> <mo>=</mo> <mn>3.30</mn> </mrow> <mo>)</mo> </mrow> </math></span>  <em><strong>A1</strong></em></p><p><em><strong>[2 marks]</strong></em></p></div>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009374,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>Use your answers to parts (d), (e) and (f) to comment on the accuracy of the Eulerapproximation to this model.</p></div>",
+        "markscheme": "<div class='question' style='padding-left: 20px;'><p>the model found the terminal velocity very accurately, so good approximation    <em><strong>R1</strong></em></p><p>intermediate values had object exceeding terminal velocity so notgood approximation    <em><strong>R1</strong></em></p><p><em><strong>[2 marks]</strong></em></p></div>",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1333515,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "33ac977c-3f62-4efb-8b94-c3c74c14f009",
+    "specification": "A mechanical engineer is analyzing the behavior of a car's suspension system, which can be modeled by the following differential equation:\n\n$$ \\frac{d^2 x}{d t^2} + 3 \\frac{d x}{d t} + 2 x = 0 $$\n\nAssume initial conditions $x(0)=1$ and $v(0)=0$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066536,
+        "content": "Rewrite the second-order differential equation as a system of two first-order equations that represent the motion of the car's suspension.",
+        "markscheme": "- Define $v=\\frac{dx}{dt}$, representing velocity. <marks>M1</marks>\n\n- Rewrite the second-order differential equation as two first-order equations:\n$$ \\frac{dx}{dt} = v $$\n$$ \\frac{dv}{dt} = -3v - 2x $$\n<marks>A1</marks>\n\n- Write the system as:\n$$ \\begin{cases} \\frac{dx}{dt} = v \\\\ \\frac{dv}{dt} = -3v - 2x \\end{cases} $$\n<marks>A1</marks>\n\n- Clearly indicate both first-order equations in terms of $x$ and $v$. <marks>A1</marks>\n\n- Indicate initial conditions $x(0)=1$ and $v(0)=0$. <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066537,
+        "content": "Use Euler's method with a step size of $h=0.1$ to approximate the values of $x(0.2)$ and $v(0.2)$, given the initial conditions $x(0)=1$ and $v(0)=0$.",
+        "markscheme": "- Begin with initial values: $x(0)=1$ and $v(0)=0$. <marks>M1</marks>\n\n- Apply Euler's method with $h=0.1$:\nFor $t=0.1$:\n  - Calculate $x(0.1) \\approx x(0)+h \\cdot v(0)=1+0.1 \\cdot 0=1$. <marks>M1</marks>\n  - Calculate $v(0.1) \\approx v(0)+h \\cdot(-3 v(0)-2 x(0))=0+0.1 \\cdot(-3 \\cdot 0-2 \\cdot 1)=-0.2$. <marks>M1</marks>\n\n- Continue for $t=0.2$:\n  - Calculate $x(0.2) \\approx x(0.1)+h \\cdot v(0.1)=1+0.1 \\cdot(-0.2)=0.98$. <marks>M1</marks>\n  - Calculate $v(0.2) \\approx v(0.1)+h \\cdot(-3 v(0.1)-2 x(0.1))=-0.2+0.1 \\cdot(-3 \\cdot -0.2-2 \\cdot 1)=-0.34$. <marks>M1</marks>\n\n- Provide all calculations and approximate values for each step. <marks>M1</marks>\n\n- State the final approximations:\n$$ x(0.2) \\approx 0.98, \\quad v(0.2) \\approx -0.34 $$ <marks>A1</marks>\n\n7 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066538,
+        "content": "Explain what happens to the motion of the car's suspension system over time based on the results.",
+        "markscheme": "- State that the differential equation $\\frac{dv}{dt} = -3v - 2x$ represents a damped harmonic oscillator. <marks>A1</marks>\n\n- Observe that the results $x(0.2) \\approx 0.98$ and $v(0.2) \\approx -0.34$ indicate the displacement is decreasing and velocity is negative, moving towards equilibrium. <marks>A1</marks>\n\n- Conclude that the system is overdamped (discriminant positive), meaning the suspension will return to the equilibrium position $(x, v) = (0, 0)$ without oscillating. <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456218,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5dd0bdc8-4252-451f-b090-b7cdbe0f0af9",
+    "specification": "A physics student is studying the motion of a pendulum, which can be modeled using differential equations. The equation of motion for a pendulum under the small angle approximation is given by:\n\n$$ \\frac{d^2 \\theta}{d t^2}+9.8\\text{ m/s}^2 \\theta=0 $$",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 289,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 38324,
+        "content": "Convert this second-order equation into two first-order equations that describe the angular motion of the pendulum.",
+        "markscheme": "1. Define $\\omega=\\frac{d \\theta}{d t}$, representing angular velocity.\n2. Rewrite the second-order differential equation as two first-order equations:\n\n$$ \\frac{d \\theta}{d t}=\\omega, \\quad \\frac{d \\omega}{d t}=-9.8 \\theta $$\n\n3. Write the system as:\n\n$$ \\left\\{\\begin{array}{l} \\frac{d \\theta}{d t}=\\omega \\\\ \\frac{d \\omega}{d t}=-9.8 \\theta \\end{array}\\right. $$\n\n4. Indicate initial conditions if specified, such as $\\theta(0)=0.1$ and $\\omega(0)=0$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 38326,
+        "content": "Use Euler's method with a step size of $h=0.2$ seconds to approximate the values of $\\theta(0.4)$ and $\\omega(0.4)$, given the initial conditions $\\theta(0)=0.1$ radians and $\\omega(0)=0$ rad/s.",
+        "markscheme": "1. Begin with initial values: $\\theta(0)=0.1$ rad and $\\omega(0)=0$ rad/s.\n2. Apply Euler's method with $h=0.2$ s:\n   - For $t=0.2$ s:\n     - Calculate $\\theta(0.2) \\approx \\theta(0)+h \\cdot \\omega(0)=0.1+0.2 \\cdot 0=0.1$ rad.\n     - Calculate $\\omega(0.2) \\approx \\omega(0)+h \\cdot(-9.8 \\cdot \\theta(0))=0+0.2 \\cdot(-9.8 \\cdot 0.1)=-0.196$ rad/s.\n3. Continue for $t=0.4$ s:\n   - Calculate $\\theta(0.4) \\approx \\theta(0.2)+h \\cdot \\omega(0.2)=0.1+0.2 \\cdot(-0.196)=0.0608$ rad.\n   - Calculate $\\omega(0.4) \\approx \\omega(0.2)+h \\cdot(-9.8 \\cdot \\theta(0.2))=-0.196+0.2 \\cdot(-9.8 \\cdot 0.1)=-0.392$ rad/s.\n4. Provide all calculations and approximate values for each step.\n5. State the final approximations:\n\n$$ \\theta(0.4) \\approx 0.0608\\text{ rad}, \\quad \\omega(0.4) \\approx -0.392\\text{ rad/s} $$",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 38325,
+        "content": "What does the result suggest about the motion of the pendulum?",
+        "markscheme": "1. The values suggest oscillatory motion due to alternating signs in $\\theta$ and $\\omega$.\n2. As time progresses, $\\theta$ and $\\omega$ indicate periodic behavior typical of a harmonic oscillator.\n3. Conclude that the pendulum swings back and forth with a periodic motion.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1316600,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "7372a03c-05bc-4bed-bc59-f976258f5550",
+    "specification": "A drone is programmed to maintain a stable altitude while hovering, and its vertical motion is described by the following differential equation:\n\n$$ \\frac{d^2 x}{d t^2}=-5 x $$",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068160,
+        "content": "Rewrite the second-order equation as a system of first-order equations.",
+        "markscheme": "- Define the vertical velocity: Let $v=\\frac{d x}{d t}$ <marks>M1</marks>\n- State the first equation: $\\frac{d x}{d t}=v$ <marks>A1</marks>\n- Rewrite the second-order differential equation using $v$: $\\frac{d v}{d t}=-5 x$ <marks>A1</marks>\n- State the system of equations:\n$$ \\begin{cases} \\frac{d x}{d t}=v \\\\ \\frac{d v}{d t}=-5 x \\end{cases} $$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068161,
+        "content": "Use Euler's method with step size $h=0.1$ to approximate $x(0.2)$ and $v(0.2)$, given that $x(0)=1$ and $v(0)=0$.",
+        "markscheme": "- Identify initial values: $x(0)=1$ and $v(0)=0$\n- Attempt to calculate $x(0.1)$ using Euler's formula: $1 + 0.1(0)$ <marks>M1</marks>\n- Correct value: $x(0.1) = 1$ <marks>A1</marks>\n- Attempt to calculate $v(0.1)$ using Euler's formula: $0 + 0.1(-5 \\cdot 1)$ <marks>M1</marks>\n- Correct value: $v(0.1) = -0.5$ <marks>A1</marks>\n- Attempt to calculate $x(0.2)$ using previous values: $1 + 0.1(-0.5)$ <marks>M1</marks>\n- Correct value: $x(0.2) = 0.95$ <marks>A1</marks>\n- Attempt to calculate $v(0.2)$ using previous values: $-0.5 + 0.1(-5 \\cdot 1)$ <marks>M1</marks>\n- Correct value: $v(0.2) = -1.0$ <marks>A1</marks>\n\n8 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456808,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "bcca5fd5-3e4c-4f97-af95-7e7a9d769c53",
+    "specification": "<p>Consider the second order differential equation</p><p>$$\\ddot{x} + 4(\\dot{x})^2 - 2t = 0$$</p><p>where $x$ is the displacement of a particle for $t \\geq 0$.</p>",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070280,
+        "content": "<p>Write the differential equation as a system of coupled first order differential equations.</p>",
+        "markscheme": "<ul><li>State the first equation: $\\dot{x} = y$ <marks>M1</marks></li><li>State the second equation: $\\dot{y} = 2t - 4y^2$ <marks>A1</marks></li></ul><p>2 marks total</p>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070281,
+        "content": "<p>When $t=0$, $x = \\dot{x} = 0$.</p><p>Use Euler’s method with a step length of $0.1$ to find an estimate for the value of the displacement and velocity of the particle when $t=1$.</p>",
+        "markscheme": "<ul><li>State the Euler's method formulas:<br>$$\\begin{aligned}t_{n+1} &= t_n + 0.1 \\\\ x_{n+1} &= x_n + 0.1y_n \\\\ y_{n+1} &= y_n + 0.1(2t_n - 4y_n^2)\\end{aligned}$$ <marks>M1 A1</marks></li><li>Calculate the displacement at $t=1$: $x = 0.202$ $(0.20201\\dots)$ <marks>A1</marks></li><li>Calculate the velocity at $t=1$: $\\dot{x} = 0.598$ $(0.59822\\dots)$ <marks>A1</marks></li></ul><p>4 marks total</p><note>Award <marks>M1</marks> for a correct attempt to substitute the functions in Part 1 into the formula for Euler’s method for coupled systems.</note><note>Accept $y = 0.598$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457596,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ed1ebb34-5024-48af-9d1b-8835485d5c22",
+    "specification": "An object is released at the top of a vertical tube filled with a thick viscous fluid. The initial differential equation models the displacement \\( x(t) \\) (in metres) of the object from the top of the tube:\n\n$$\n\\frac{d^2 x}{d t^2}=9.81-0.9 \\frac{d x}{d t}\n$$\n\nThis model is revised due to experimental observations, yielding:\n\n$$\n\\frac{d^2 x}{d t^2}=9.81-0.9\\left(\\frac{d x}{d t}\\right)^2\n$$",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071378,
+        "content": "Substitute \\( v=\\frac{d x}{d t} \\) into the revised equation and solve the resulting differential equation to express \\( v(t) \\) as a function of time.",
+        "markscheme": "- Substitute $v=\\frac{dx}{dt}$ into the revised equation:\n  $$\n  \\frac{dv}{dt}=9.81-0.9v^2\n  $$\n  <marks>A1</marks>\n\n- Rearrange to separate variables:\n  $$\n  \\int \\frac{dv}{9.81-0.9v^2} = \\int dt\n  $$\n  <marks>M1</marks>\n\n- Factor out constants or prepare for standard integral:\n  $$\n  \\frac{1}{0.9}\\int \\frac{dv}{10.9-v^2} = \\int dt\n  $$\n  <marks>A1</marks>\n\n- Integrate using standard form $\\int \\frac{dx}{a^2-x^2} = \\frac{1}{a}\\\text{artanh}\\left(\\frac{x}{a}\\\right)$ or equivalent log form:\n  $$\n  \\frac{1}{0.9\\sqrt{10.9}}\\\text{artanh}\\left(\\frac{v}{\\sqrt{10.9}}\\\right) = t + C\n  $$\n  <marks>A1</marks>\n\n- Apply initial condition $v(0)=0$ to show $C=0$:\n  $$\n  \\\text{artanh}(0) = 0 \\implies C=0\n  $$\n  <marks>M1</marks>\n\n- Rearrange to solve for $v(t)$:\n  $$\n  \\\text{artanh}\\left(\\frac{v}{\\sqrt{10.9}}\\\right) = 0.9\\sqrt{10.9}t\n  $$\n  $$\n  v(t) = \\sqrt{10.9}\\\tanh\\left(0.9\\sqrt{10.9}t\\\right)\n  $$\n  <marks>A1</marks>\n\n- State the final function (numerical coefficients approx):\n  $$\n  v(t) = \\sqrt{10.9}\\\tanh\\left(\\sqrt{8.829}t\\\right) \\approx 3.30\\\tanh(2.97t)\n  $$\n  <marks>A1</marks>\n\n7 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071379,
+        "content": "Use your answer from part 1 to find the terminal velocity of the object under the revised model.",
+        "markscheme": "- Identify terminal velocity as the limit as $t \\to \\infty$:\n  $$\n  v_t = \\lim_{t \\to \\infty} \\sqrt{10.9}\\tanh(0.9\\sqrt{10.9}t)\n  $$\n  <marks>M1</marks>\n\n- State the value (since $\\tanh(x) \\to 1$):\n  $$\n  v_t = \\sqrt{10.9} \\approx 3.30 \\text{ m/s}\n  $$\n  <marks>A1</marks>\n\n<note>Accept solution setting $\\frac{dv}{dt}=0 \\Rightarrow 9.81 - 0.9v^2 = 0$ yielding the same result.</note>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071380,
+        "content": "Rewrite the revised differential equation as a system of two first-order equations.",
+        "markscheme": "- Define the first equation relating $x$ and $v$:\n  $$\n  \\frac{dx}{dt} = v\n  $$\n  <marks>A1</marks>\n\n- Define the second equation for the derivative of $v$:\n  $$\n  \\frac{dv}{dt} = 9.81 - 0.9v^2\n  $$\n  <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071381,
+        "content": "Use Euler's method with a step size \\( h=0.2 \\) to estimate the object's displacement and velocity at \\( t=0.6 \\), starting with initial conditions \\( x(0)=0 \\) and \\( v(0)=0 \\).",
+        "markscheme": "- Initialize Euler's method with $x_0=0, v_0=0, h=0.2$:\n  Step 1 ($t=0.2$):\n  $$\n  x_{0.2} = 0 + 0.2(0) = 0\n  $$\n  $$\n  v_{0.2} = 0 + 0.2(9.81 - 0.9(0)^2) = 1.962\n  $$\n  <marks>M1</marks>\n\n- Step 2 ($t=0.4$):\n  $$\n  x_{0.4} = 0 + 0.2(1.962) = 0.3924\n  $$\n  $$\n  v_{0.4} = 1.962 + 0.2(9.81 - 0.9(1.962)^2) \\approx 3.231\n  $$\n  <marks>A1</marks>\n\n- Step 3 ($t=0.6$):\n  $$\n  x_{0.6} = 0.3924 + 0.2(3.231) \\approx 1.04\n  $$\n  $$\n  v_{0.6} = 3.231 + 0.2(9.81 - 0.9(3.231)^2) \\approx 3.31\n  $$\n  <marks>A1</marks>\n\n- State final approximations:\n  $x(0.6) \\approx 1.04$ m, $v(0.6) \\approx 3.31$ m/s\n  <marks>A1</marks>\n\n4 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071382,
+        "content": "Using further iterations of Euler's method, approximate the terminal velocity of the object to five significant figures.",
+        "markscheme": "- Continue iterations until convergence or recognize convergence value:\n  $$\n  v_t \\approx 3.3015\n  $$\n  <marks>A1</marks>\n\n1 mark total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071383,
+        "content": "Find the exact terminal velocity using the differential equation.",
+        "markscheme": "- Set $\\frac{dv}{dt} = 0$ for terminal velocity:\n  $$\n  0 = 9.81 - 0.9v^2\n  $$\n  <marks>M1</marks>\n\n- Solve for $v$:\n  $$\n  v^2 = \\frac{9.81}{0.9} = 10.9\n  $$\n  $$\n  v_t = \\sqrt{10.9} \\approx 3.3015\n  $$\n  <marks>A1</marks>\n\n2 marks total",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071384,
+        "content": "Compare the Euler method approximation with the exact value obtained in part 6. Comment on the accuracy of the approximation.",
+        "markscheme": "- State the comparison:\n  Exact: $v_t \\approx 3.3015$\n  Approximation (from part 5): $v \\approx 3.3015$\n  <marks>A1</marks>\n\n- Comment on accuracy:\n  The Euler method approximation converges to the exact value very accurately (to 5 significant figures).\n  <marks>R1</marks>\n\n2 marks total",
+        "order": 7,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458016,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

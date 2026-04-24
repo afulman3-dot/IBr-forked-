@@ -1,0 +1,2737 @@
+[
+  {
+    "id": "4450da09-0913-4740-9df2-771a4ecac108",
+    "specification": "Evaluate the expression, without using a calculator:",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999901,
+        "content": "$$2 \\log_3 6 - \\log_3 4 + \\log_3 \\left(\\frac{1}{9}\\right)$$",
+        "markscheme": "<marks> M1 </marks>: Applies the power rule of logarithms: $n \\log_b a = \\log_b a^n$.\n        \n$2 \\log_3 6 = \\log_3 6^2 = \\log_3 36$\n  \n<marks> M1 </marks>: Applies the quotient rule of logarithms: $\\log_b m - \\log_b n = \\log_b \\left(\\frac{m}{n}\\right)$.\n        \n$\\log_3 36 - \\log_3 4 = \\log_3 \\left(\\frac{36}{4}\\right) = \\log_3 9$\n\n<marks> M1 </marks>: Evaluates the remaining logarithms.\n        \n$\\log_3 9 = 2 \\quad (\\text{since } 3^2 = 9)$\n        \n$\\log_3 \\left(\\frac{1}{9}\\right) = -2 \\quad \\left(\\text{since } 3^{-2} = \\frac{1}{9}\\right)$\n\n<marks> A1 </marks>: Calculates the final numerical value of the expression correctly.\n        \nThe expression simplifies to: $\\log_3 9 + \\log_3 \\left(\\frac{1}{9}\\right) = 2 + (-2) = 0$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "log_combination",
+              "label": "Combining Logarithms",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Strategy: Combine logarithms",
+                  "content": "To solve this without a calculator, we will use the **Laws of Logarithms** to combine the entire expression into a single logarithm of the form $\\log_3(x)$.\n\nThis involves concepts from **SL 1.7—Laws of exponents and logs**.",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply the power rule",
+                  "content": "First, we handle the coefficient $2$ in the term $2 \\log_3 6$. Using the power rule $$n \\log_b a = \\log_b (a^n)$$, we can move the $2$ inside the logarithm as an exponent:\n\n$$2 \\log_3 6 = \\log_3 (6^2) = \\log_3 36$$\n\nNow our expression is:\n$$\\log_3 36 - \\log_3 4 + \\log_3 \\left(\\frac{1}{9}\\right)$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Combine using product and quotient rules",
+                  "content": "Next, we combine the terms into a single logarithm. \n\nWe use the quotient rule $$\\log_b m - \\log_b n = \\log_b \\left(\\frac{m}{n}\\right)$$ for the subtraction, and the product rule $$\\log_b p + \\log_b q = \\log_b (p \\cdot q)$$ for the addition.\n\n$$\\begin{aligned} \\log_3 36 - \\log_3 4 + \\log_3 \\left(\\frac{1}{9}\\right) &= \\log_3 \\left( \\frac{36}{4} \\times \\frac{1}{9} \\right) \\\\ &= \\log_3 \\left( 9 \\times \\frac{1}{9} \\right) \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify the argument",
+                  "content": "Simplify the expression inside the logarithm:\n\n$$9 \\times \\frac{1}{9} = 1$$\n\nSo the entire expression simplifies to:\n$$\\log_3 1$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Evaluate the final logarithm",
+                  "content": "Finally, we evaluate $\\log_3 1$. We ask ourselves: \"To what power must we raise $3$ to get $1$?\"\n\nSince any non-zero number raised to the power of $0$ is $1$ (i.e., $3^0 = 1$):\n\n$$\\log_3 1 = 0$$",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "term_decomposition",
+              "label": "Expanding and Simplifying",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the strategy",
+                  "content": "To evaluate the expression without a calculator using the **Expanding and Simplifying** approach, we will break down composite logarithms into simpler terms. We look for powers of the base (3) to evaluate immediately and expand other numbers into their prime factors.\n\nThis relates to **SL 1.7—Laws of exponents and logs** in the syllabus."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Evaluate the constant term",
+                  "content": "First, we evaluate the last term, $\\log_3 \\left(\\frac{1}{9}\\right)$. Recognizing that 9 is a power of 3 ($3^2$), we can write the fraction as a negative power.\n\nSince $3^{-2} = \\frac{1}{9}$, we have:\n\n$$\\log_3 \\left(\\frac{1}{9}\\right) = -2$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log(1/9, 3)",
+                        "instructions": "Calculate log(1/9, 3)"
+                      },
+                      "ti84": {
+                        "expression": "log(1/9)/log(3)",
+                        "instructions": "Calculate log(1/9) / log(3)"
+                      },
+                      "desmos": {
+                        "expression": "log_3(1/9)",
+                        "instructions": "Type log_3(1/9)"
+                      },
+                      "description": "Verify the value of the log term"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Expand the first term",
+                  "content": "Next, we expand the first term, $2 \\log_3 6$. We decompose 6 into its prime factors ($2 \\times 3$) and use the addition law for logarithms: $\\log_b (xy) = \\log_b x + \\log_b y$.\n\n$$\\begin{aligned} 2 \\log_3 6 &= 2 \\log_3 (2 \\times 3) \\\\ &= 2 (\\log_3 2 + \\log_3 3) \\\\ &= 2 (\\log_3 2 + 1) \\\\ &= 2 \\log_3 2 + 2 \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify the middle term",
+                  "content": "Now we simplify the middle term, $\\log_3 4$. We express 4 as a power of 2 ($2^2$) and apply the power rule: $\\log_b (a^n) = n \\log_b a$.\n\n$$\\log_3 4 = \\log_3 (2^2) = 2 \\log_3 2$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Combine and solve",
+                  "content": "Finally, we substitute these expanded forms back into the original expression. Notice that the terms involving $\\log_3 2$ will cancel out.\n\n$$\\begin{aligned} \\text{Expression} &= (2 \\log_3 6) - (\\log_3 4) + \\log_3 \\left(\\frac{1}{9}\\right) \\\\ &= (2 \\log_3 2 + 2) - (2 \\log_3 2) + (-2) \\\\ &= 2 \\log_3 2 - 2 \\log_3 2 + 2 - 2 \\\\ &= 0 \\end{aligned}$$\n\nAnswer: **0**",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2*log(6,3) - log(4,3) + log(1/9,3)",
+                        "instructions": "Enter the expression directly"
+                      },
+                      "ti84": {
+                        "expression": "2*log(6)/log(3) - log(4)/log(3) + log(1/9)/log(3)",
+                        "instructions": "Enter the full expression using change of base formula: log(x)/log(3)"
+                      },
+                      "desmos": {
+                        "expression": "2\\log_3(6) - \\log_3(4) + \\log_3(1/9)",
+                        "instructions": "Type the full expression"
+                      },
+                      "description": "Verify the full expression evaluates to 0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "exponentiation",
+              "label": "Exponentiation Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "To solve this using the exponentiation approach, we first assign the entire expression to a variable, say $x$. This allows us to work with the equation as a whole.\n\n$$x = 2 \\log_3 6 - \\log_3 4 + \\log_3 \\left(\\frac{1}{9}\\right)$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "2 \\log_3 6 - \\log_3 4 + \\log_3 \\left(\\frac{1}{9}\\right)",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Exponentiate with base 3",
+                  "content": "Since the logarithms are in base 3, we can eliminate them by raising 3 to the power of both sides of the equation.\n\n$$3^x = 3^{2 \\log_3 6 - \\log_3 4 + \\log_3 \\left(\\frac{1}{9}\\right)}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply index laws",
+                  "content": "We use the index laws $$a^{m-n+p} = \\frac{a^m \\cdot a^p}{a^n}$$ to separate the terms in the exponent. This helps us deal with each logarithmic part individually.\n\n$$3^x = \\frac{3^{2 \\log_3 6} \\cdot 3^{\\log_3 (1/9)}}{3^{\\log_3 4}}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify the exponent terms",
+                  "content": "Now we simplify each part using the fundamental identity $$a^{\\log_a b} = b$$ and the power of a power rule $$(a^m)^n = a^{mn}$$.\n\n1. For the first term: $$3^{2 \\log_3 6} = (3^{\\log_3 6})^2 = 6^2 = 36$$\n2. For the denominator: $$3^{\\log_3 4} = 4$$\n3. For the last term: $$3^{\\log_3 (1/9)} = \\frac{1}{9}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate the value of 3^x",
+                  "content": "Substitute these values back into our equation for $3^x$:\n\n$$\\begin{aligned} 3^x &= \\frac{36 \\cdot \\frac{1}{9}}{4} \\\\ 3^x &= \\frac{4}{4} \\\\ 3^x &= 1 \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Solve for x",
+                  "content": "Finally, we solve for $x$ by identifying the exponent. Since any non-zero number to the power of 0 is 1:\n\n$$\\begin{aligned} 3^x &= 3^0 \\\\ x &= 0 \\end{aligned}$$\n\nTherefore, the value of the original expression is **0**.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:42:35.803Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326338,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "77626bb7-684d-4360-b418-0a78000448d7",
+    "specification": "Convert the following to index form:",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 2,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999892,
+        "content": "$$4 = \\log_3 81$$",
+        "markscheme": "<marks> M1 </marks>: $4 = \\log_3 81$ \n        \n<marks> A1 </marks>: Correct conversion to index form: $3^4 = 81$",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999893,
+        "content": "$$3 = \\log_{10} 1000$$",
+        "markscheme": "<marks> M1 </marks>: $3 = \\log_{10} 1000$ \n        \n<marks> A1 </marks>: Correct conversion to index form: $10^3 = 1000$",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999894,
+        "content": "$$\\frac{1}{3} = \\log_8 2$$",
+        "markscheme": "<marks> M1 </marks>: $\\frac{1}{3} = \\log_8 2$\n        \n <marks> A1 </marks>: Correct conversion to index form: $8^{\\frac{1}{3}} = 2$",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326332,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "95f0c641-678c-4636-9d88-bb778d259b28",
+    "specification": "Solve the following equations:",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999890,
+        "content": "$$\\log_2 x = 3$$",
+        "markscheme": "$$\\log_2 x = 3$ \n       \n<marks> M1 </marks>: Converts the logarithmic equation to index form using the definition $\\log_b a = c \\iff b^c = a$.\n                \n$x = 2^3$\n            \n<marks> A1 </marks>: Calculates the value of $x$ correctly.\n                \n$x = 8$",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999891,
+        "content": "$$\\log_5 (2x - 1) = 2$$",
+        "markscheme": "$$\\log_5 (2x - 1) = 2$ \n\n<marks> M1 </marks>: Converts the logarithmic equation to index form using the definition $\\log_b a = c \\iff b^c = a$.\n                \n$2x - 1 = 5^2$\n        \n<marks> A1 </marks>: Solves the resulting linear equation for $x$ correctly.\n               \n$2x - 1 = 25$\n               \n$x = 13$",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326331,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "18c5f166-af6e-4ec5-9cbb-ded8d8df085d",
+    "specification": "Given that $\\log_2 p = m$ and $\\log_{\\sqrt{2}} q = n$, express $\\frac{p^2}{q}$ as a power of 2.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083617,
+        "content": "Express $\\frac{p^2}{q}$ as a power of 2.",
+        "markscheme": "- Convert the given logarithmic equations to index form <marks>M1</marks>\n- From $\\log_2 p = m$, we have $p = 2^m$\n- From $\\log_{\\sqrt{2}} q = n$, we have $q = (\\sqrt{2})^n = (2^{\\frac{1}{2}})^n = 2^{\\frac{n}{2}}$\n\n- Substitute the expressions for $p$ and $q$ in terms of base 2 into the expression $\\frac{p^2}{q}$ <marks>M1</marks>\n- $\\frac{p^2}{q} = \\frac{(2^m)^2}{2^{\\frac{n}{2}}}$\n\n- Apply the power of a power rule ($(a^b)^c = a^{bc}$): $(2^m)^2 = 2^{2m}$ <marks>M1</marks>\n- So, $\\frac{p^2}{q} = \\frac{2^{2m}}{2^{\\frac{n}{2}}}$\n\n- Apply the quotient of powers rule to obtain the final answer: $2^{2m - \\frac{n}{2}}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466466,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4e8f976d-d4c1-4946-b6f3-09c637645ef8",
+    "specification": "Determine whether the logarithm $\\log_3 (7 - 3x)$ is defined for each of the following:",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083430,
+        "content": "$$x = 1$$",
+        "markscheme": "- Substitute $x = 1$ into the argument: $7 - 3(1) = 4$\n\n- Since $4 > 0$, the logarithm is defined <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1083431,
+        "content": "$$x = 2$$",
+        "markscheme": "- Substitute $x = 2$ into the argument: $7 - 3(2) = 1$\n\n- Since $1 > 0$, the logarithm is defined <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466291,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "516ddf98-8df2-4616-9f0b-f69fc15b7a4a",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084001,
+        "content": "Given that $\\log_4 a = m$ and $\\log_8 (2a) = n$, show that $2m = 3n - 1$.",
+        "markscheme": "- **Express** $a$ in terms of $m$ using base 2: $a = 4^m = (2^2)^m = 2^{2m}$ <marks>M1</marks>\n\n- **Express** $2a$ in terms of $n$ using base 2: $2a = 8^n = (2^3)^n = 2^{3n}$ <marks>M1</marks>\n\n- **Substitute** the expression for $a$ into the second equation: $2(2^{2m}) = 2^{3n}$ <marks>M1</marks>\n\n- **Simplify** using exponent rules: $2^1 \\cdot 2^{2m} = 2^{3n} \\implies 2^{1 + 2m} = 2^{3n}$\n\n- **Equate** the exponents and rearrange to show the required relationship: $1 + 2m = 3n \\implies 2m = 3n - 1$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466843,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7325c697-d218-4189-b5cc-95f49a976450",
+    "specification": "Given the system of equations:\n\n$\\log_2 x - \\log_4 y = 1$\n\n$\\log_8 x + \\log_2 y = 2$",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1083734,
+        "content": "Solve for $x$ and $y$.",
+        "markscheme": "- Uses the change of base formula to express all logarithms in terms of a common base (e.g., base 2): $\\log_4 y = \\frac{\\log_2 y}{\\log_2 4} = \\frac{\\log_2 y}{2}$ and $\\log_8 x = \\frac{\\log_2 x}{\\log_2 8} = \\frac{\\log_2 x}{3}$ <marks>M1</marks>\n\n- Substitutes these expressions into the given equations to form a system of linear equations in terms of $\\log_2 x$ and $\\log_2 y$: $\\log_2 x - \\frac{1}{2} \\log_2 y = 1$ and $\\frac{1}{3} \\log_2 x + \\log_2 y = 2$ <marks>M1</marks>\n\n- Introduces a substitution to simplify the system of linear equations (e.g., let $u = \\log_2 x$ and $v = \\log_2 y$) to obtain $u - \\frac{1}{2} v = 1$ and $\\frac{1}{3} u + v = 2$ <marks>M1</marks>\n\n- Solves the system of linear equations for $u$ and $v$: $v = 2u - 2 \\implies \\frac{1}{3} u + (2u - 2) = 2 \\implies \\frac{7}{3} u = 4 \\implies u = \\frac{12}{7}$ and $v = \\frac{10}{7}$ <marks>M1 M1</marks>\n\n- Substitutes back to find $x$ and $y$: $\\log_2 x = \\frac{12}{7} \\implies x = 2^{\\frac{12}{7}}$ and $\\log_2 y = \\frac{10}{7} \\implies y = 2^{\\frac{10}{7}}$ <marks>A1</marks>\n\n- States the final solutions: $x = 2^{\\frac{12}{7}}$ and $y = 2^{\\frac{10}{7}}$ <marks>A1</marks>\n\n7 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466583,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "87bfee75-ba9c-4bb9-911b-976f8c4da3f3",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084568,
+        "content": "Prove that if $x, y, z$ are positive real numbers, where $x, y, z \\neq 1$, such that $x^a y^b z^c = 1$, then\n$$ \\frac{a}{\\log_x k} + \\frac{b}{\\log_y k} + \\frac{c}{\\log_z k} = 0 $$\nfor any positive real number $k \\ne 1$.",
+        "markscheme": "- Take the logarithm with base $k$ (or any other valid base) on both sides of the given equation $x^a y^b z^c = 1$:\n  $\\log_k (x^a y^b z^c) = \\log_k 1$ <marks>M1</marks>\n\n- Apply the product rule of logarithms ($\\log_B (MN) = \\log_B M + \\log_B N$) to expand the left side:\n  $\\log_k (x^a) + \\log_k (y^b) + \\log_k (z^c) = \\log_k 1$ <marks>M1</marks>\n\n- Apply the power rule of logarithms ($\\log_B M^p = p \\log_B M$) to each term on the left side:\n  $a \\log_k x + b \\log_k y + c \\log_k z = \\log_k 1$ <marks>M1</marks>\n\n- Evaluate $\\log_k 1 = 0$ and apply the change of base property in its reciprocal form ($\\log_B A = \\frac{1}{\\log_A B}$) to each logarithmic term on the left side:\n  $a \\left(\\frac{1}{\\log_x k}\\right) + b \\left(\\frac{1}{\\log_y k}\\right) + c \\left(\\frac{1}{\\log_z k}\\right) = 0$ <marks>M1</marks>\n\n- Simplify the expression to match the required identity:\n  $\\frac{a}{\\log_x k} + \\frac{b}{\\log_y k} + \\frac{c}{\\log_z k} = 0$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467320,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "90e46227-fdd8-43eb-a7ca-6cfb6a939872",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084306,
+        "content": "Solve the equation $\\log_2 (3x - 5) + \\frac{3}{\\log_2 (3x - 5)} = 4$, given that $3x - 5 > 0$.",
+        "markscheme": "- Substitute $y = \\log_2 (3x - 5)$ to form the equation $y + \\frac{3}{y} = 4$ <marks>M1</marks>\n\n- Multiply by $y$ to eliminate the fraction: $y^2 + 3 = 4y$ <marks>M1</marks>\n\n- Rearrange into standard quadratic form: $y^2 - 4y + 3 = 0$ <marks>M1</marks>\n\n- Solve for $y$: $(y - 3)(y - 1) = 0 \\implies y = 3$ or $y = 1$ <marks>A1</marks>\n\n- Substitute back and solve for $x$:\n  $\\log_2 (3x - 5) = 3 \\implies 3x - 5 = 8 \\implies x = \\frac{13}{3}$\n  $\\log_2 (3x - 5) = 1 \\implies 3x - 5 = 2 \\implies x = \\frac{7}{3}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467106,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "92abc48f-8e66-4e8c-9f19-bf196f7d2e5a",
+    "specification": "A local environmental organisation is studying the growth of a particular plant species in relation to its nutrient uptake. They have modelled the nutrient uptake function as $f(x) = \\log_2(x + 1) + \\log_2(x - 3)$, where $x$ represents the amount of water (in litres) supplied to the plants.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068944,
+        "content": "Show that $f(x)$ can be simplified to a single logarithmic expression.",
+        "markscheme": "- Apply the product law of logarithms: $f(x) = \\log_2((x + 1)(x - 3))$ <marks>M1</marks>\n\n- Expand the product: $(x + 1)(x - 3) = x^2 - 3x + x - 3 = x^2 - 2x - 3$ <marks>A1</marks>\n\n- State the final simplified function: $f(x) = \\log_2(x^2 - 2x - 3)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "log-laws",
+              "label": "Logarithm Product Rule",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the relevant log law",
+                  "content": "To simplify the sum of two logarithms with the same base, we use the **Product Law of Logarithms**. This is a fundamental concept from **Topic 1: Number and Algebra** (SL 1.7).\n\nThe law states:\n$$\\log_a(b) + \\log_a(c) = \\log_a(bc)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply the product law",
+                  "content": "We apply this law to the given function $f(x) = \\log_2(x + 1) + \\log_2(x - 3)$. By multiplying the arguments $(x+1)$ and $(x-3)$ together inside a single logarithm, we get:\n\n$$f(x) = \\log_2((x + 1)(x - 3))$$",
+                  "highlights": [
+                    {
+                      "text": "$$f(x) = \\log_2(x + 1) + \\log_2(x - 3)$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Expand the quadratic product",
+                  "content": "Next, we expand the brackets $(x + 1)(x - 3)$ using the distributive method (often called FOIL):\n\n$$\\begin{aligned} (x + 1)(x - 3) &= x(x) + x(-3) + 1(x) + 1(-3) \\\\ &= x^2 - 3x + x - 3 \\\\ &= x^2 - 2x - 3 \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final function",
+                  "content": "Finally, we substitute the expanded expression back into the logarithm to state the simplified function:\n\n$$f(x) = \\log_2(x^2 - 2x - 3)$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:42:05.486Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1068945,
+        "content": "Hence, or otherwise, solve $\\log_2(x + 1) + \\log_2(x - 3) = 5$.",
+        "markscheme": "- Substitute the simplified expression from Part 1: $\\log_2(x^2 - 2x - 3) = 5$ <marks>M1</marks>\n\n- Convert to exponential form: $x^2 - 2x - 3 = 2^5$\n\n- Rearrange to form a quadratic equation: $x^2 - 2x - 35 = 0$ <marks>M1</marks>\n\n- Solve for $x$: $(x - 7)(x + 5) = 0 \\implies x = 7$ or $x = -5$\n\n- State the valid solution considering the domain ($x > 3$): $x = 7$ <marks>A1</marks>\n\n3 marks total\n\n<note>Reject $x = -5$ as it is outside the domain of the logarithmic function.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_log_laws",
+              "label": "Algebraic Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "We need to solve the equation given in the question for the nutrient uptake function equaling 5.\n\n$$\\log_2(x + 1) + \\log_2(x - 3) = 5$$",
+                  "highlights": [
+                    {
+                      "text": "solve $\\log_2(x + 1) + \\log_2(x - 3) = 5$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Combine logarithmic terms",
+                  "content": "Using the **product law of logarithms**, $\\log_a(M) + \\log_a(N) = \\log_a(MN)$, we can combine the two logarithmic terms on the left side into a single logarithm.\n\n$$\\log_2((x + 1)(x - 3)) = 5$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Convert to exponential form",
+                  "content": "To remove the logarithm, convert the equation to exponential form using the definition $\\log_a(b) = c \\iff a^c = b$. Here, the base is 2 and the exponent is 5.\n\n$$(x + 1)(x - 3) = 2^5$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2^5",
+                        "instructions": "Calculate 2 raised to the power of 5"
+                      },
+                      "ti84": {
+                        "expression": "2^5",
+                        "instructions": "Calculate 2 raised to the power of 5"
+                      },
+                      "desmos": {
+                        "expression": "2^5",
+                        "instructions": "Calculate 2 raised to the power of 5"
+                      },
+                      "description": "Evaluate the power of 2"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Form the quadratic equation",
+                  "content": "First, evaluate $2^5 = 32$. Then, expand the brackets on the left side and rearrange the equation to set it to zero.\n\n$$\\begin{aligned} x^2 - 3x + x - 3 &= 32 \\\\ x^2 - 2x - 3 &= 32 \\\\ x^2 - 2x - 35 &= 0 \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve the quadratic equation",
+                  "content": "Factorize the quadratic expression. We need two numbers that multiply to $-35$ and add to $-2$. These numbers are $-7$ and $+5$.\n\n$$\\begin{aligned} (x - 7)(x + 5) &= 0 \\\\ x = 7 \\quad \\text{or} \\quad x &= -5 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "Go to Equation mode -> Polynomial -> Degree 2. Enter coefficients 1, -2, -35."
+                      },
+                      "ti84": {
+                        "instructions": "Press APPS, select PLYSMLT2, then ROOT FINDER. Enter degree 2 and coefficients 1, -2, -35."
+                      },
+                      "desmos": {
+                        "expression": "x^2 - 2x - 35 = 0",
+                        "instructions": "Type the equation to see the x-intercepts"
+                      },
+                      "description": "Find the roots of the quadratic equation"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the valid solution",
+                  "content": "Logarithms are undefined for zero or negative numbers. We must check our solutions against the original terms $\\log_2(x+1)$ and $\\log_2(x-3)$.\n\n*   For $x = -5$: $\\log_2(-5+1) = \\log_2(-4)$, which is undefined.\n*   For $x = 7$: Both $7+1=8$ and $7-3=4$ are positive.\n\nTherefore, we reject $x = -5$ and keep the valid solution.\n\n$$x = 7$$"
+                }
+              ]
+            },
+            {
+              "id": "graphical_method",
+              "label": "Graphical Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the functions to plot",
+                  "content": "To solve the equation using a graphical approach, we need to treat each side of the equation as a separate function. We will look for the point where their graphs intersect.\n\nDefine the two functions:\n$$\\begin{aligned} Y_1 &= \\log_2(x + 1) + \\log_2(x - 3) \\\\ Y_2 &= 5 \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "solve $\\log_2(x + 1) + \\log_2(x - 3) = 5$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Enter functions into calculator",
+                  "content": "Input these equations into your graphing calculator. \n\n**Note on Log Bases:** Most standard calculators use base 10 for the `log` button and base $e$ for `ln`. To graph base 2, you can use the `logBASE` function if available, or use the **Change of Base Formula**:\n\n$$ \\log_a(b) = \\frac{\\ln(b)}{\\ln(a)} $$\n\nSo, enter $Y_1$ as: \n$$ \\frac{\\ln(x+1)}{\\ln(2)} + \\frac{\\ln(x-3)}{\\ln(2)} $$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "Y1 = log_2(x+1) + log_2(x-3), Y2 = 5",
+                        "instructions": "1. Go to Graph menu\n2. Enter Y1 = log(x+1, 2) + log(x-3, 2)\n3. Enter Y2 = 5\n4. Draw the graph"
+                      },
+                      "ti84": {
+                        "expression": "Y1 = logBASE(x+1,2) + logBASE(x-3,2), Y2 = 5",
+                        "instructions": "1. Press [Y=]\n2. In Y1, input: math > A:logBASE(x+1, 2) + math > A:logBASE(x-3, 2)\n   (OR use: ln(x+1)/ln(2) + ln(x-3)/ln(2))\n3. In Y2, input: 5"
+                      },
+                      "desmos": {
+                        "expression": "y = \\log_2(x+1) + \\log_2(x-3); y=5",
+                        "instructions": "1. Type y = log_2(x+1) + log_2(x-3)\n2. Type y = 5"
+                      },
+                      "description": "Plotting the logarithmic equation and the constant line"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\log_a x = \\frac{\\log_b x}{\\log_b a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Prior Learning"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Adjust window and find intersection",
+                  "content": "The graph of $Y_1$ will only appear for $x > 3$ because the domain of $\\log_2(x-3)$ requires $x-3 > 0$. \n\nAdjust your window settings to ensure you can see the intersection:\n*   **X-min:** 0, **X-max:** 15\n*   **Y-min:** 0, **Y-max:** 10\n\nUse your calculator's **Intersect** tool to find the coordinate where the curve meets the line.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "x = 7",
+                        "instructions": "1. Select G-Solv (or Analysis)\n2. Select ISCT (Intersection)\n3. The calculator will display the intersection coordinates"
+                      },
+                      "ti84": {
+                        "expression": "Intersection X=7, Y=5",
+                        "instructions": "1. Press [GRAPH]\n2. Press [2nd] > [TRACE] (CALC)\n3. Select 5: intersect\n4. Move cursor near the intersection (approx x=7)\n5. Press [ENTER] for First curve, Second curve, and Guess"
+                      },
+                      "desmos": {
+                        "expression": "(7, 5)",
+                        "instructions": "Click on the point where the curve and the line cross."
+                      },
+                      "description": "Finding the intersection point"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the solution",
+                  "content": "The graphs intersect at exactly one point: $(7, 5)$. \n\nThe $x$-coordinate of this intersection is your solution.\n\n$$ x = 7 $$\n\nThis method inherently respects the domain constraints ($x > 3$), so we do not find the extraneous solution ($x = -5$) that would appear in an algebraic approach."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:43:42.572Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457115,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e684bf95-db7a-4e28-832d-a6debb0c9cd0",
+    "specification": "Evaluate the following:",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999895,
+        "content": "$$\\log_3 9 + \\log_2 8$$",
+        "markscheme": "<marks> M1 </marks>: Evaluates each logarithm separately.\n                \n$\\log_3 9 = 2$ (since $3^2 = 9$)\n                \n$\\log_2 8 = 3$ (since $2^3 = 8$)\n\n<marks> A1 </marks>: Calculates the final sum correctly.\n                $2 + 3 = 5$",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999896,
+        "content": "$$(\\log_5 25)^2 - \\log_{10} 100$$",
+        "markscheme": "<marks> M1 </marks>: Evaluates each logarithm separately.\n                \n$\\log_5 25 = 2$ (since $5^2 = 25$)\n                \n$\\log_{10} 100 = 2$ (since $10^2 = 100$)\n         \n<marks> A1 </marks>: Calculates the final result correctly.\n                \n$(2)^2 - 2 = 4 - 2 = 2$",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326333,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a0410c40-aac9-48e6-88ae-dfd3d2e8d09f",
+    "specification": "Convert the following to logarithmic form:",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1084106,
+        "content": "$$5^3 = 125$$",
+        "markscheme": "- Apply the definition $b^c = a \\iff \\log_b a = c$\n- $\\log_5 125 = 3$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084107,
+        "content": "$$7^{-2} = \\frac{1}{49}$$",
+        "markscheme": "- Apply the definition $b^c = a \\iff \\log_b a = c$\n- $\\log_7 \\frac{1}{49} = -2$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466938,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a1c2b0ae-6002-4a64-a72c-42a81ba78a1f",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083671,
+        "content": "If $\\log_2 (\\log_3 x) = 1$, find $x$.",
+        "markscheme": "- **Convert** the outer logarithmic equation to index form using $\\log_b a = c \\iff b^c = a$:\n  $\\log_3 x = 2^1 \\Rightarrow \\log_3 x = 2$ <marks>M1</marks>\n\n- **Convert** the resulting logarithmic equation to index form:\n  $x = 3^2$ <marks>M1</marks>\n\n- **Calculate** the value of $x$:\n  $x = 9$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466521,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a4818740-645c-47c2-8744-7728600949cc",
+    "specification": "A local environmental organization is studying the relationship between the amount of waste produced by a community and the effectiveness of their recycling program. They model the effectiveness of the program using the function $f(x) = 2 \\log_3(x) - \\log_3(x+1)$, where $x$ represents the total waste produced in tons.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069684,
+        "content": "Rewrite $f(x)$ as a single logarithmic expression.",
+        "markscheme": "- Apply the power rule for logarithms: $2 \\log_3(x) = \\log_3(x^2)$ <marks>M1</marks>\n\n- Apply the quotient rule for logarithms: $\\log_3(x^2) - \\log_3(x+1) = \\log_3\\left(\\frac{x^2}{x+1}\\right)$ <marks>M1</marks>\n\n- State the final expression: $f(x) = \\log_3\\left(\\frac{x^2}{x+1}\\right)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069685,
+        "content": "Solve $f(x) = 1$ to determine the waste production level at which the recycling program is deemed effective. Give your answer in exact form.",
+        "markscheme": "- Set the equation equal to 1 and remove logarithms: $\\frac{x^2}{x+1} = 3^1$ <marks>M1</marks>\n\n- Rearrange to form a quadratic equation: $x^2 - 3x - 3 = 0$ <marks>A1</marks>\n\n- Solve for $x$ and state the valid solution: $x = \\frac{3 + \\sqrt{21}}{2}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Reject the negative solution $x = \\frac{3 - \\sqrt{21}}{2}$ as $x > 0$.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457381,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "abba556e-7151-4dfd-a9d0-4419327287e9",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084556,
+        "content": "Solve the equation $\\log_x 9 + \\log_{x^2} 3 = 5$.",
+        "markscheme": "- **Express** all logarithms in terms of base 3 using the change of base formula:\n$$\\log_x 9 = \\frac{\\log_3 9}{\\log_3 x} = \\frac{2}{\\log_3 x}, \\quad \\log_{x^2} 3 = \\frac{\\log_3 3}{\\log_3 x^2} = \\frac{1}{2 \\log_3 x}$$ <marks>M1</marks>\n\n- **Substitute** these expressions back into the original equation:\n$$\\frac{2}{\\log_3 x} + \\frac{1}{2 \\log_3 x} = 5$$ <marks>M1</marks>\n\n- **Substitute** $y = \\log_3 x$ to simplify the equation:\n$$\\frac{2}{y} + \\frac{1}{2y} = 5$$ <marks>M1</marks>\n\n- **Combine** the fractions on the left side:\n$$\\frac{4}{2y} + \\frac{1}{2y} = 5 \\implies \\frac{5}{2y} = 5$$ <marks>M1</marks>\n\n- **Solve** the resulting equation for $y$:\n$$5 = 10y \\implies y = \\frac{5}{10} = \\frac{1}{2}$$ <marks>A1</marks>\n\n- **Solve** for $x$:\n$$\\log_3 x = \\frac{1}{2} \\implies x = 3^{\\frac{1}{2}} = \\sqrt{3}$$ <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467308,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "aee8a7c2-8074-45dd-9865-fbdb24568273",
+    "specification": "A researcher is analyzing the relationship between two variables in a study on urban development. The function $g(x) = \\log_a(x + 1) - \\log_a(2x - 3)$ is used to model the data. The researcher needs to find the values of $x$ for which $g(x) = 0$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069771,
+        "content": "Find the values of $x$ for which $g(x) = 0$",
+        "markscheme": "To find $x$ such that $g(x) = 0$, start with the equation:\n\n$$\\log_a(x + 1) - \\log_a(2x - 3) = 0$$\n\n- Combine logarithmic terms using the quotient rule $\\log_a A - \\log_a B = \\log_a\\left(\\frac{A}{B}\\right)$:\n\n  $$\\log_a\\left(\\frac{x + 1}{2x - 3}\\right) = 0$$ <marks>M1</marks>\n\n- Rewrite in exponential form:\n\n  $$\\frac{x + 1}{2x - 3} = a^0$$\n\n  $$\\frac{x + 1}{2x - 3} = 1$$ <marks>M1</marks>\n\n- Solve the resulting linear equation for $x$:\n\n  $$x + 1 = 1(2x - 3)$$\n\n  $$x + 1 = 2x - 3$$\n\n  $$4 = x$$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457409,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b2a7d26b-75ac-4f30-b891-8543fdb57884",
+    "specification": "A tech startup is developing a new application that uses logarithmic functions to analyze user data. The function $f(x) = \\log_2(x)$ represents the data processing efficiency based on the input size $x$ (in terabytes). The startup needs to find the input size $x$ such that the combined efficiency of the input and quadrupled input is equal to 5.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070026,
+        "content": "Find the value of $x$ if $f(x) + f(4x) = 5$.",
+        "markscheme": "- **Substitute** expressions for $f(x)$ and $f(4x)$:\n$$ \\log_2(x) + \\log_2(4x) = 5 $$ <marks>M1</marks>\n\n- **Expand** $\\log_2(4x)$ using properties of logarithms:\n$$ \\log_2(x) + (\\log_2(4) + \\log_2(x)) = 5 $$\n$$ 2\\log_2(x) + 2 = 5 $$ <marks>M1</marks>\n\n- **Solve** for $\\log_2(x)$:\n$$ 2\\log_2(x) = 3 \\implies \\log_2(x) = \\frac{3}{2} $$ <marks>M1</marks>\n\n- **Calculate** the final value of $x$:\n$$ x = 2^{3/2} = \\sqrt{2^3} = 2\\sqrt{2} $$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457503,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c11b0f10-63d1-4179-b8a6-448ba973fef2",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1083427,
+        "content": "Solve the simultaneous equations:\n\n$\\log_x 27 = 3$ and $\\log_3 y = x$",
+        "markscheme": "- Convert the first logarithmic equation to index form: $\\log_x 27 = 3 \\implies x^3 = 27$ <marks>M1</marks>\n\n- Solve for $x$: $x = \\sqrt[3]{27} = 3$ <marks>A1</marks>\n\n- Substitute the value of $x$ into the second logarithmic equation: $\\log_3 y = 3$ <marks>M1</marks>\n\n- Convert to index form and solve for $y$: $y = 3^3 = 27$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466289,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ca31efe2-792b-4682-b351-e6b836c92e5f",
+    "specification": "Solve the equation:",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084578,
+        "content": "$$\\log_2 (x + 2) + \\log_2 (x - 1) = 2$$",
+        "markscheme": "- **Apply** the logarithm property $\\log_b m + \\log_b n = \\log_b (mn)$ to combine the terms on the left side of the equation:\n  $\\log_2 ((x + 2)(x - 1)) = 2$ <marks>M1</marks>\n\n- **Expand** the product $(x + 2)(x - 1)$:\n  $(x + 2)(x - 1) = x^2 - x + 2x - 2 = x^2 + x - 2$.\n  So, $\\log_2 (x^2 + x - 2) = 2$ <marks>M1</marks>\n\n- **Convert** the logarithmic equation to index form using the definition $\\log_b a = c \\iff b^c = a$:\n  $x^2 + x - 2 = 2^2 \\implies x^2 + x - 2 = 4$ <marks>M1</marks>\n\n- **Solve** the resulting quadratic equation:\n  $x^2 + x - 6 = 0$\n  Factoring: $(x + 3)(x - 2) = 0$\n  Solutions: $x = -3$ or $x = 2$ <marks>A1</marks>\n\n- **Check** the validity of the solutions by substituting them back into the original logarithmic equation and discard any invalid solutions:\n  For $x = -3$: The terms $\\log_2 (-3 + 2) = \\log_2 (-1)$ and $\\log_2 (-3 - 1) = \\log_2 (-4)$ are undefined (logarithm of a negative number). Therefore, $x = -3$ is not a valid solution.\n  For $x = 2$: The terms $\\log_2 (2 + 2) = \\log_2 4$ and $\\log_2 (2 - 1) = \\log_2 1$ are defined (logarithm of positive numbers). Therefore, $x = 2$ is a valid solution.\n  The only valid solution is $x = 2$ <marks>R1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467330,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e43b3d7e-affe-4842-99f8-7226a8b1ae80",
+    "specification": "",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084390,
+        "content": "Prove that $\\log_{b^2} a + \\log_b a = \\frac{3}{2} \\log_b a$, where $a, b > 0$ and $b \\neq 1$.",
+        "markscheme": "- Apply the logarithm property $\\log_{B^n} A = \\frac{1}{n} \\log_B A$ (or change of base) to the first term: $\\log_{b^2} a = \\frac{1}{2} \\log_b a$ <marks>M1</marks>\n\n- Substitute this back into the left-hand side and factorize: $\\text{LHS} = \\frac{1}{2} \\log_b a + \\log_b a = \\left(\\frac{1}{2} + 1\\right) \\log_b a$ <marks>M1</marks>\n\n- Simplify the coefficients to obtain the right-hand side: $= \\frac{3}{2} \\log_b a$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467172,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "fb87653c-32d2-40fc-9885-310065bf3060",
+    "specification": "Given that $\\log_3 a = 4$ and $\\log_9 b = \\frac{3}{2}$, evaluate $\\log_a b$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999897,
+        "content": "Evaluate $\\log_a b$.",
+        "markscheme": "<marks> M1 </marks>: Converts the given logarithmic equations to index form.\n        \nFrom $\\log_3 a = 4$, we have $a = 3^4 = 81$.\n        \nFrom $\\log_9 b = \\frac{3}{2}$, we have $b = 9^{\\frac{3}{2}} = (3^2)^{\\frac{3}{2}} = 3^{2 \\times \\frac{3}{2}} = 3^3 = 27$.\n\n<marks> M1 </marks>: Uses the change of base formula for logarithms or the definition of logarithm to find $\\log_a b$.\n        \nUsing the definition: Let $\\log_a b = x$. Then $a^x = b$.\n        \nSubstituting the values of $a$ and $b$: $(3^4)^x = 3^3$.\n        \n$3^{4x} = 3^3$.\n\n<marks> A1 </marks>: Solves for $x$ correctly (which is $\\log_a b$).\n        \nEquating the exponents: $4x = 3$.\n        \n$x = \\frac{3}{4}$.\n\nTherefore, $\\log_a b = \\frac{3}{4}$.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326334,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "06876e6d-ba99-48fb-96d1-189943b232ed",
+    "specification": "An account credits a fixed annual interest rate $r>0$ compounded once per year.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049803,
+        "content": "A lump sum $P$ is invested today. Write the value after $n$ years.",
+        "markscheme": "- Recognize geometric growth with factor $(1+r)$ over $n$ years. <marks>M1</marks>  \n- $V(n)=P(1+r)^n$. <marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049804,
+        "content": "A target $k>1$ is set so that the balance must reach $kP$. Find the least integer $n$ required, using logarithms.",
+        "markscheme": "- Set $(1+r)^n\\ge k$. <marks>M1</marks>  \n- Take logs: $n\\log(1+r)\\ge \\log k$. <marks>M1</marks>  \n- $n_{\\min}=\\left\\lceil\\dfrac{\\log k}{\\log(1+r)}\\right\\rceil$. <marks>A1</marks>  ",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049805,
+        "content": "Two different rates $r_1,r_2>0$ are offered for the same horizon $n$. Prove using log/exponent laws that $P(1+r_1)^n>P(1+r_2)^n$ iff $r_1>r_2$.",
+        "markscheme": "- Divide both sides by $P>0$ and take $n$th roots: $(1+r_1)^n>(1+r_2)^n\\iff 1+r_1>1+r_2$. <marks>M1</marks>  \n- Equivalently $r_1>r_2$. <marks>M1</marks>  \n- Note monotonicity of $x\\mapsto x^n$ for $x>0$ and integer $n$. <marks>A1</marks>  ",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431691,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "0ae30d0c-c940-45b1-aaa4-ba35294c97d7",
+    "specification": "A company records annual revenue as $R_n=R_0(1+g)^n$ with growth rate $g$ (could be negative).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049791,
+        "content": "If $g>0$, find $n$ so that $R_n=2R_0$.",
+        "markscheme": "- Solve $(1+g)^n=2$. <marks>M1</marks>  \n- $n=\\dfrac{\\log 2}{\\log(1+g)}$. <marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049796,
+        "content": "If $g<0$ (decline), show that the half-life $H$ (time until $R_H=\\tfrac12 R_0$) equals $H=\\dfrac{\\log(\\tfrac12)}{\\log(1+g)}$. Explain why $H>0$.",
+        "markscheme": "- $(1+g)^H=\\tfrac12$. <marks>M1</marks>  \n- $H=\\dfrac{\\log(\\tfrac12)}{\\log(1+g)}$. <marks>M1</marks>  \n- Since $0<1+g<1\\Rightarrow \\log(1+g)<0$ while $\\log(\\tfrac12)<0$, their ratio is positive. <marks>A1</marks>  ",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049797,
+        "content": "Prove the law $\\log_a(xy)=\\log_a x+\\log_a y$ from the exponential identity $a^{u+v}=a^u a^v$ using part 1’s reasoning structure.",
+        "markscheme": "- Let $u=\\log_a x$, $v=\\log_a y$ so $a^u=x$, $a^v=y$. <marks>M1</marks>  \n- Multiply: $xy=a^u a^v=a^{u+v}$. <marks>M1</marks>  \n- Apply $\\log_a$ to both sides: $\\log_a(xy)=u+v=\\log_a x+\\log_a y$. <marks>A1</marks>  ",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431684,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "03a2c4a0-246d-42fc-bbeb-c3624254f68f",
+    "specification": "Two savings plans for the same horizon $n$ years with annual rate $r>0$:\n\n- Plan A: invest all \\$P today.  \n- Plan B: invest $\\frac{P}{n}$ at each year-end for $n$ years.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1072922,
+        "content": "Write the future values $V_A,V_B$ and simplify $V_B$.",
+        "markscheme": "- State $V_A$: $V_A=P(1+r)^n$ <marks>M1</marks>\n- State $V_B$ as a sum: $V_B=\\dfrac{P}{n}\\left((1+r)^{n-1}+\\cdots+1\\right)$ <marks>M1</marks>\n- Simplify $V_B$ using geometric series sum: $V_B=\\dfrac{P}{n}\\cdot\\dfrac{(1+r)^n-1}{r}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072923,
+        "content": "Prove that $V_A>V_B$ for $n\\ge2$.",
+        "markscheme": "- Attempt to compare $V_A$ and $V_B$ (e.g. comparing sums term-by-term or analyzing the ratio $V_A/V_B$) <marks>M1</marks>\n- Valid reasoning step, for example noting that $(1+r)^n > (1+r)^k$ for all $0 \\le k < n$ since $r > 0$ <marks>R1</marks>\n- Conclude $V_A>V_B$ <marks>A1</marks>\n\n3 marks total\n\n<note>Accept any valid proof, including those using Bernoulli's inequality correctly.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072924,
+        "content": "Show that the relative shortfall $\\dfrac{V_A-V_B}{V_A}$ equals $1-\\dfrac{(1+r)^n-1}{nr(1+r)^n}$ and decreases as $r$ decreases, and increases as $n$ increases.",
+        "markscheme": "- Formulate the ratio: $\\dfrac{P(1+r)^n - V_B}{P(1+r)^n} = 1 - \\dfrac{V_B}{V_A}$ <marks>M1</marks>\n- Substitute and simplify to obtain the given expression: $1-\\dfrac{\\frac{P}{n}\\frac{(1+r)^n-1}{r}}{P(1+r)^n} = 1-\\dfrac{(1+r)^n-1}{nr(1+r)^n}$ <marks>A1</marks>\n- State correct trends: decreases as $r$ decreases and increases as $n$ increases <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458731,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "15e3b668-9d6c-4bc1-96c4-9f238bd6d016",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084550,
+        "content": "The first term in an arithmetic sequence is $4$ and the fifth term is $\\log_2 625$.\n\nDetermine the common difference of the sequence, expressing your answer in the form $\\log_2 p$, where $p \\in \\mathbb{Q}$.",
+        "markscheme": "- State the equation for the fifth term: $u_5=4+4d=\\log_2 625$ <marks>A1</marks>\n\n- Rearrange the equation: $4d=\\log_2 625-4$\n\n- Attempt to write an integer (e.g. $4$ or $1$) in terms of $\\log_2$: $4d=\\log_2 625-\\log_2 16$ <marks>M1</marks>\n\n- Attempt to combine two logs into one: $4d=\\log_2 \\left(\\frac{625}{16}\\right)$ <marks>M1</marks>\n\n- Isolate $d$: $d=\\frac{1}{4}\\log_2 \\left(\\frac{625}{16}\\right)$\n\n- Attempt to use power rule for logs: $d=\\log_2 \\left(\\frac{625}{16}\\right)^{\\frac{1}{4}}$ <marks>M1</marks>\n\n- Calculate the final answer: $d=\\log_2 \\left(\\frac{5}{2}\\right)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1467301,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "31811f67-9a0f-4ba7-bc48-b4debd7558d4",
+    "specification": "A gadget’s value follows $V_n=V_0(1-d)^n$ with $0<d<1$. A warranty requires $V_n\\ge \\beta V_0$ for $n$ years with $\\beta\\in(0,1)$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1072966,
+        "content": "Find the largest integer $n$ satisfying the warranty.",
+        "markscheme": "- State the warranty condition: $(1-d)^n\\ge \\beta$ <marks>M1</marks>\n- Solve for $n$ by taking logs, noting $\\log(1-d)<0$: $n\\le \\dfrac{\\log \\beta}{\\log(1-d)}$ <marks>M1</marks>\n- State the largest integer: $n_{\\max}=\\left\\lfloor\\dfrac{\\log \\beta}{\\log(1-d)}\\right\\rfloor$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "inequality_algebra",
+              "label": "Solving Inequality Algebraically",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the inequality",
+                  "content": "First, we substitute the expression for the gadget's value $V_n$ into the given warranty condition.\n\nWe are given:\n$$V_n = V_0(1-d)^n$$\n\nThe warranty requires:\n$$V_n \\ge \\beta V_0$$",
+                  "highlights": [
+                    {
+                      "text": "$$$V_n=V_0(1-d)^n$$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "$$$V_n\\ge \\beta V_0$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Simplify the expression",
+                  "content": "Substitute $V_n$ into the inequality:\n\n$$V_0(1-d)^n \\ge \\beta V_0$$\n\nSince $V_0$ represents an initial value, we assume $V_0 > 0$. We can divide both sides by $V_0$ without changing the inequality sign:\n\n$$(1-d)^n \\ge \\beta$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply logarithms",
+                  "content": "To solve for the exponent $n$, we take the logarithm of both sides. You can use logarithms with any base (like $\\ln$ or $\\log_{10}$).\n\n$$\\log((1-d)^n) \\ge \\log(\\beta)$$\n\nUsing the power law of logarithms $\\log(a^n) = n\\log(a)$, we can bring $n$ down:\n\n$$n \\log(1-d) \\ge \\log(\\beta)$$",
+                  "highlights": [
+                    {
+                      "text": "$$f(x)=\\ln x \\Rightarrow f'(x)=\\frac{1}{x}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Isolate n and reverse inequality",
+                  "content": "Now we divide by $\\log(1-d)$ to isolate $n$. \n\n**Crucial Step:** We are given that $0 < d < 1$. This means the term $(1-d)$ is between 0 and 1. The logarithm of a number between 0 and 1 is **negative**.\n\nWhen dividing an inequality by a negative number, you **must reverse the inequality sign**.\n\n$$n \\le \\frac{\\log(\\beta)}{\\log(1-d)}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log(0.9)",
+                        "instructions": "In Run-Matrix mode, press [log], enter 0.9, and execute."
+                      },
+                      "ti84": {
+                        "expression": "log(0.9)",
+                        "instructions": "Press [LOG], enter 0.9 (since 1-0.1=0.9), and press [ENTER]"
+                      },
+                      "desmos": {
+                        "expression": "log(0.9)",
+                        "instructions": "Type log(0.9)"
+                      },
+                      "description": "Verify that log(1-d) is negative by checking an example value where d=0.1"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "0<d<1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final integer",
+                  "content": "The question asks for the largest **integer** $n$. \n\nSince $n$ must be less than or equal to the calculated value, the largest integer is found by rounding down (taking the floor of the value).\n\n$$n_{\\text{max}} = \\left\\lfloor \\frac{\\log \\beta}{\\log(1-d)} \\right\\rfloor$$",
+                  "highlights": [
+                    {
+                      "text": "largest integer",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "critical_value",
+              "label": "Boundary Value Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the boundary equation",
+                  "content": "Using the **Boundary Value Approach**, we first find the exact value of $n$ where the gadget's value $V_n$ equals the warranty limit. The warranty requires $V_n \\ge \\beta V_0$, so the boundary occurs when:\n\n$$V_n = \\beta V_0$$\n\nSubstituting the given formula $$V_n=V_0(1-d)^n$$:\n\n$$V_0(1-d)^n = \\beta V_0$$",
+                  "highlights": [
+                    {
+                      "text": "V_n=V_0(1-d)^n",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "V_n\\ge \\beta V_0",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Simplify the equation",
+                  "content": "We divide both sides by $V_0$ (since $V_0 \\neq 0$) to simplify the boundary equation:\n\n$$(1-d)^n = \\beta$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for n using logarithms",
+                  "content": "To solve for the exponent $n$, we take the logarithm of both sides. We can use the power rule for logarithms, which states $$\\log_a(x^b) = b\\log_a x$$.\n\nTaking $\\log$ (or $\\ln$) of both sides:\n\n$$\\log((1-d)^n) = \\log(\\beta)$$\n\n$$n \\log(1-d) = \\log(\\beta)$$\n\n$$n = \\frac{\\log \\beta}{\\log(1-d)}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\log_a(x^b) = b\\log_a x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Prior Learning - SL 1.7 Laws of exponents and logs"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine the inequality direction",
+                  "content": "Since $0 < d < 1$, the base $(1-d)$ is less than 1. This means $V_n$ is a decaying function (the value decreases as $n$ increases).\n\nFor the value to remain **above or equal** to the limit ($V_n \\ge \\beta V_0$), $n$ must be less than or equal to our boundary value. As $n$ gets larger, the value drops below the warranty limit.\n\nTherefore:\n\n$$n \\le \\frac{\\log \\beta}{\\log(1-d)}$$",
+                  "highlights": [
+                    {
+                      "text": "0<d<1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the largest integer",
+                  "content": "The question asks for the **largest integer** $n$. Since $n$ must be less than or equal to the calculated boundary, we take the integer part (floor) of the result.\n\n$$n_{\\max} = \\left\\lfloor \\frac{\\log \\beta}{\\log(1-d)} \\right\\rfloor$$",
+                  "highlights": [
+                    {
+                      "text": "largest integer",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:44:33.083Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1072967,
+        "content": "If the firm upgrades to a two-stage schedule: first $k$ years at rate $d_1$, then at $d_2$ ($0<d_1,d_2<1$). Show \n$$\nV_n=\\begin{cases}\nV_0(1-d_1)^n,& n\\le k,\\\\\nV_0(1-d_1)^k(1-d_2)^{\\,n-k},& n>k.\n\\end{cases}\n$$",
+        "markscheme": "- Recognize the value after $k$ years: $V_k = V_0(1-d_1)^k$ <marks>M1</marks>\n- Apply the second decay rate $d_2$ for the remaining $(n-k)$ years: $V_n = V_k(1-d_2)^{n-k}$ <marks>M1</marks>\n- Express the complete piecewise function as stated <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072968,
+        "content": "Prove $\\log_a\\!\\left(\\dfrac{x}{y}\\right)=\\log_a x-\\log_a y$ and use it to linearize the inequality for the warranty in the two-stage case.",
+        "markscheme": "- Prove the log law: $\\log_a(x/y)=\\log_a(x \\cdot y^{-1})=\\log_a x+\\log_a(y^{-1})=\\log_a x-\\log_a y$ <marks>M1</marks>\n- Apply logs to the warranty inequality $V_n \\ge \\beta V_0$ for $n>k$: $\\log\\!\\left(\\dfrac{V_n}{V_0}\\right)=k\\log(1-d_1)+(n-k)\\log(1-d_2) \\ge \\log \\beta$ <marks>M1</marks>\n- Rearrange to linear form in $n$: $(n-k)\\log(1-d_2) \\ge \\log \\beta - k\\log(1-d_1)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458763,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3591d7b3-375b-4007-b53c-43db301745d4",
+    "specification": "",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066479,
+        "content": "Solve $$\\log_4(x + 2) + \\log_4(x - 1) = 3$$",
+        "markscheme": "- Attempt to combine logarithmic terms using product rule:\n$$\\log_4((x + 2)(x - 1)) = 3$$ <marks>M1</marks>\n\n- Attempt to convert to exponential form:\n$$(x + 2)(x - 1) = 4^3 (= 64)$$ <marks>M1</marks>\n\n- Expand and rearrange into a quadratic equation:\n$$x^2 + x - 2 = 64 \\Rightarrow x^2 + x - 66 = 0$$ <marks>A1</marks>\n\n- Solve the quadratic equation:\n$$x = \\frac{-1 \\pm \\sqrt{1 - 4(1)(-66)}}{2} = \\frac{-1 \\pm \\sqrt{265}}{2}$$\n\n- State the valid solution (rejecting $x \\approx -8.64$ as $x > 1$):\n$$x = \\frac{-1 + \\sqrt{265}}{2} \\quad (\\text{or } x \\approx 7.64)$$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456195,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "509f0ffe-a264-43d1-bbef-04722485208e",
+    "specification": "A technology company is analyzing the performance of a new software application. They model the efficiency of the application using the function $h(x) = \\log_5\\left(x^2 - 4\\right)$, where $x$ represents the number of users.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067229,
+        "content": "Determine the domain of $h(x)$",
+        "markscheme": " - Solve the inequality by factoring the expression:\n$$ (x - 2)(x + 2) > 0 $$\n\n - Identify the solution using a sign chart or testing intervals, noting that $x$ cannot be negative:\n$$ x < -2 \\text{ or } x > 2 \\quad \\text{and} \\quad x \\ge 0 $$ <marks>A1</marks>\n\n - State the domain of $h(x)$:\n$$ x \\in (2, \\infty) $$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067230,
+        "content": "Find $x$ if $h(x) = 1$",
+        "markscheme": " - Substitute $h(x) = 1$ and rewrite in exponential form:\n$$ \\begin{aligned} x^2 - 4 &= 5^1 \\\\ x^2 - 4 &= 5 \\end{aligned} $$ <marks>M1</marks>\n\n - Solve for $x$:\n$$ \\begin{gathered} x^2 = 9 \\\\ x = \\pm 3 \\end{gathered} $$ <marks>A1</marks>\n\n - State the final answer, excluding values outside the domain:\n$$ x = 3 $$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456466,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "586192fa-fb3e-42cd-b826-e5d39dc4fc5f",
+    "specification": "A monthly rate of interest is $i>0$. All deposits, unless stated otherwise, are made at the end of each month, and compounding is monthly.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1063867,
+        "content": "An investor places a lump sum $P$ at the start of month 1. Find the value after $n$ months.",
+        "markscheme": "- Recognize geometric growth with factor $(1+i)$ applied $n$ times to a single principal <marks>M1</marks>\n\n- State $V_A(n)=P(1+i)^n$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1063868,
+        "content": "Another investor pays a fixed amount $M$ at the end of each month for $n$ months at the same rate $i$. Using the geometric-series sum, write the future value after $n$ months in closed form.",
+        "markscheme": "- Identify the term values as $M(1+i)^{n-1},\\,M(1+i)^{n-2},\\,\\dots,\\,M$ <marks>M1</marks>\n\n- Recognize a geometric series of $n$ terms with ratio $(1+i)$ <marks>M1</marks>\n\n- Write $V_B(n)=M\\frac{(1+i)^n-1}{i}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1063869,
+        "content": "Suppose the same total principal $P$ is contributed over the $n$ months by splitting it equally: $M=\\dfrac{P}{n}$ paid at the end of each month. Prove that for all integers $n\\ge 2$, the lump-sum strategy in Part 1 yields a strictly larger future value than this split-payment strategy in Part 2 (You may use Bernoulli’s inequality: for $x>0$ and integer $n\\ge 2$, $(1+x)^n>1+nx$.)",
+        "markscheme": "- Write the two values: $V_A=P(1+i)^n$ and $V_B=\\dfrac{P}{n}\\dfrac{(1+i)^n-1}{i}$ <marks>M1</marks>\n\n- Show $V_A>V_B$ is equivalent to $ni(1+i)^n>(1+i)^n-1$ or $(ni-1)(1+i)^n + 1 > 0$ <marks>M1</marks>\n\n- Use Bernoulli's inequality, binomial expansion, or calculus to prove the inequality holds for $i>0, n\\ge 2$ <marks>M1</marks>\n\n- Conclude $V_A>V_B$ for all $i>0$ and integers $n\\ge 2$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1063870,
+        "content": "A target multiplier $k>1$ is set so that the lump sum in Part 1 must reach at least $kP$. Find the least integer $n$ satisfying the requirement, expressing your answer using logarithms (no numerical evaluation needed).",
+        "markscheme": "- Set $P(1+i)^n\\ge kP \\Rightarrow (1+i)^n\\ge k$ <marks>M1</marks>\n\n- Take logarithms: $n\\log(1+i)\\ge \\log k$ <marks>M1</marks>\n\n- State least integer $n=\\left\\lceil \\dfrac{\\log k}{\\log(1+i)}\\right\\rceil$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455218,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "58c62f99-94a7-4b88-b24e-7cc72c91cbc1",
+    "specification": "A local environmental organization is studying the impact of urban development on green spaces. They model the ratio of urban area to green space using the function $g(x) = \\log_2(x + 3) - \\log_2(3 - x)$, where $x$ represents the amount of urban area in a specific region.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067397,
+        "content": "Show that $g(x)$ can be expressed as $\\log_2\\left(\\frac{x + 3}{3 - x}\\right)$",
+        "markscheme": "- Apply the difference of logarithms property $\\log_b A - \\log_b B = \\log_b\\left(\\frac{A}{B}\\right)$ <marks>M1</marks>\n\n- Substitute the terms into the property to obtain the result: $g(x) = \\log_2\\left(\\frac{x + 3}{3 - x}\\right)$ <marks>A1</marks> <marks>AG</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067398,
+        "content": "Solve for $x$ if $g(x) = 1$",
+        "markscheme": "- Substitute $g(x) = 1$ into the simplified form: $\\log_2\\left(\\frac{x + 3}{3 - x}\\right) = 1$ <marks>M1</marks>\n\n- Rewrite in exponential form: $\\frac{x + 3}{3 - x} = 2^1$ <marks>M1</marks>\n\n- Multiply both sides by $(3 - x)$ and solve: $x + 3 = 2(3 - x) \\implies x + 3 = 6 - 2x$ <marks>A1</marks>\n\n- Rearrange to find the value of $x$: $3x = 3 \\implies x = 1$ <marks>A1</marks>\n\n- Verify that $x=1$ is within the valid domain $(-3, 3)$.\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456526,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7a22454e-d583-404f-afe0-2e98e3f8eeda",
+    "specification": "An investment advertises “$p\\%$ per year compounded annually” and a competing one advertises an “effective annual multiplier $m>1$”.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049814,
+        "content": "Show that the nominal offer corresponds to multiplier $(1+\\tfrac{p}{100})$ and the effective offer corresponds to $(m)$.",
+        "markscheme": "- Annual compounding: factor $1+\\frac{p}{100}$. <marks>M1</marks>  \n- Effective annual rate is exactly the annual factor $m$. <marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049815,
+        "content": "For horizon $n$ years and principal $P$, write both future values and find the $n$ such that they are equal.",
+        "markscheme": "- Values: $P(1+\\tfrac{p}{100})^n$ and $Pm^n$. <marks>M1</marks>  \n- Equality $\\iff (1+\\tfrac{p}{100})^n=m^n$. <marks>M1</marks>  \n- For $m\\neq 1+\\tfrac{p}{100}$, equality holds only at $n=0$; otherwise they match for all $n$. <marks>A1</marks>  ",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049816,
+        "content": "Suppose instead the nominal is “$q\\%$ per month compounded monthly”. Show the effective annual multiplier is $(1+\\tfrac{q}{100})^{12}$; then solve for $q$ if this equals a given $m$ using logs.",
+        "markscheme": "- Monthly to annual: multiply 12 times $\\Rightarrow (1+\\tfrac{q}{100})^{12}$. <marks>M1</marks>  \n- Set $(1+\\tfrac{q}{100})^{12}=m$. <marks>M1</marks>  \n- Take logs: $12\\log(1+\\tfrac{q}{100})=\\log m$. <marks>M1</marks>  \n- $q=100\\left(10^{\\frac{\\log m}{12}}-1\\right)$ for base-10 logs, or $q=100\\left(e^{\\frac{\\ln m}{12}}-1\\right)$ for natural logs. <marks>A1</marks>  ",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431689,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "952ae7ea-ce09-4699-9c50-d0198d1b8407",
+    "specification": "A fund receives a single contribution $C$ at the end of each year for $n$ years. Interest rate is $r>0$, compounded annually.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049808,
+        "content": "Show that the accumulated value after the $n$th deposit is $C\\dfrac{(1+r)^n-1}{r}$.",
+        "markscheme": "- Terms at time $n$: $C(1+r)^{n-1},C(1+r)^{n-2},\\dots,C$. <marks>M1</marks>  \n- Recognize geometric series with ratio $(1+r)$. <marks>M1</marks>  \n- Sum to $C\\frac{(1+r)^n-1}{r}$. <marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049810,
+        "content": "If instead $C$ is paid at the start of each year (annuity-due), prove the value is $(1+r)$ times the value from part 1.",
+        "markscheme": "- Each payment earns one extra year: multiply by $(1+r)$. <marks>M1</marks>  \n- $V_{\\text{due}}=(1+r)\\,C\\dfrac{(1+r)^n-1}{r}$. <marks>A1</marks>  ",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049811,
+        "content": "A target $T$ must be reached with an annuity-due. Find the least integer $n$ required.",
+        "markscheme": "- Require $(1+r)\\,C\\dfrac{(1+r)^n-1}{r}\\ge T$. <marks>M1</marks>  \n- $(1+r)^n\\ge 1+\\dfrac{rT}{C(1+r)}$. <marks>M1</marks>  \n- $n_{\\min}=\\left\\lceil\\dfrac{\\log\\!\\left(1+\\frac{rT}{C(1+r)}\\right)}{\\log(1+r)}\\right\\rceil$. <marks>A1</marks>  ",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431686,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7c3d430e-42c3-4c9c-8d94-880a59365db6",
+    "specification": "A piece of equipment is leased with buyout price $B$ due after $n$ years. You save into a sinking fund at rate $r>0$ annually with contribution $S$ at each year-end.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1084094,
+        "content": "Show that to exactly meet $B$ at year $n$, $S$ must satisfy $S=\\frac{Br}{(1+r)^n-1}$.",
+        "markscheme": "- State the future value of the sinking fund: $S\\frac{(1+r)^n-1}{r}$ <marks>M1</marks>\n- Set the expression equal to the buyout price $B$: $S\\frac{(1+r)^n-1}{r} = B$ <marks>M1</marks>\n- Solve for $S$: $S = \\frac{Br}{(1+r)^n-1}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "geometric_series",
+              "label": "Geometric Series Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze future value of contributions",
+                  "content": "To find the total value of the sinking fund, we calculate the future value of each individual contribution at year $n$. Since contributions $S$ are made at the end of each year:\n\n- The last contribution at year $n$ earns no interest. Value: $S$\n- The contribution at year $n-1$ earns interest for 1 year. Value: $S(1+r)$\n- The contribution at year $n-2$ earns interest for 2 years. Value: $S(1+r)^2$\n- ...\n- The first contribution at year 1 earns interest for $n-1$ years. Value: $S(1+r)^{n-1}$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Formulate the geometric series",
+                  "content": "The total value of the fund is the sum of these accumulated contributions. We can write this sum as:\n\n$$ \\text{Total Value} = S + S(1+r) + S(1+r)^2 + \\dots + S(1+r)^{n-1} $$\n\nThis expression represents a geometric series with $n$ terms."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify series parameters",
+                  "content": "Comparing our series to the standard geometric series form, we identify the key parameters needed for the sum formula:\n- The first term is $$u_1 = S$$\n- The common ratio is $1+r$\n- The number of terms is $n$\n\nThis relates to **Topic 1.3: Geometric sequences and series**.",
+                  "highlights": [
+                    {
+                      "text": "$$$u_{n}=u_{1}r^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Sequences and Series"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply geometric sum formula",
+                  "content": "We use the sum of a geometric sequence formula from the data booklet:\n\n$$S_{n}=\\frac{u_{1}(r_{ratio}^{n}-1)}{r_{ratio}-1}$$\n\nSubstituted our values ($u_1 = S$ and common ratio $r_{ratio} = 1+r$):\n\n$$ \\text{Total Value} = \\frac{S((1+r)^n - 1)}{(1+r) - 1} $$\n\nSimplifying the denominator:\n\n$$ \\text{Total Value} = S\\frac{(1+r)^n - 1}{r} $$",
+                  "highlights": [
+                    {
+                      "text": "$$$S_{n}=\\frac{u_{1}(r^{n}-1)}{r-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Sequences and Series"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for S",
+                  "content": "The question states the fund must exactly meet the buyout price $B$ at year $n$. We equate the total value to $B$ and solve for $S$:\n\n$$ B = S\\frac{(1+r)^n - 1}{r} $$\n\nMultiply both sides by $r$:\n\n$$ Br = S((1+r)^n - 1) $$\n\nDivide by $((1+r)^n - 1)$:\n\n$$ S = \\frac{Br}{(1+r)^n - 1} $$",
+                  "highlights": [
+                    {
+                      "text": "buyout price $B$ due after $n$ years",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:43:34.535Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1084095,
+        "content": "Prove $S<\\frac{B}{n}$ for all $r>0$, $n\\ge 2$ by using $(1+r)^n>1+nr$.",
+        "markscheme": "- State the expression for $S$ derived in Part 1: $S=\\frac{Br}{(1+r)^n-1}$ <marks>M1</marks>\n- Show that the denominator satisfies $(1+r)^n - 1 > (1+nr) - 1 = nr$ using Bernoulli's inequality <marks>M1</marks>\n- Conclude that $S < \\frac{Br}{nr} = \\frac{B}{n}$ since the denominator is greater than $nr$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1084096,
+        "content": "If $S$ is fixed but $n$ can vary, show that $n$ is strictly increasing in $B$. Use logarithms to justify.",
+        "markscheme": "- Rearrange the equation from Part 1 to isolate the power term: $(1+r)^n = 1+\\frac{rB}{S}$ <marks>M1</marks>\n- Solve for $n$ using logarithms: $n = \\frac{\\ln\\left(1+\\frac{rB}{S}\\right)}{\\ln(1+r)}$ <marks>M1</marks>\n- State that $n$ increases as $B$ increases because the logarithmic function is strictly increasing and $r, S > 0$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466928,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9b92f605-a509-41a2-bf65-df31a9acf7b7",
+    "specification": "An investment account grows according to the model\n$$A_n = A_0(1+i)^n$$\nwhere $A_0>0$ is the initial deposit, $i>0$ is the annual interest rate, and $n$ is the number of years.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1072528,
+        "content": "By expanding $(1+i)^n$ using the Binomial Theorem up to the quadratic term, show that for small $i$,\n$$A_n \\approx A_0\\left(1+ni+\\tfrac{n(n-1)}{2}i^2\\right).$$\nExplain briefly why this approximation is valid only when $i$ is small.",
+        "markscheme": "- State Binomial Theorem: $(1+i)^n=1+\\binom{n}{1}i+\\binom{n}{2}i^2+\\dots$ <marks>M1</marks>\n- Multiply by $A_0$: $A_n=A_0\\left(1+ni+\\tfrac{n(n-1)}{2}i^2+\\dots\\right)$ <marks>M1</marks>\n- Approximate by truncating after quadratic term <marks>M1</marks>\n- Justify: higher powers of $i$ are negligible when $i\\ll 1$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072529,
+        "content": "A bank offers an annual compound rate $i$. Alternatively, continuous compounding at rate $k$ gives\n$$A(t)=A_0e^{kt}.$$\nShow that for $n > 0$,\n$$(1+i)^n < e^{in}.$$\nHence show that continuous compounding at rate $i$ yields a greater return than annual compounding at rate $i$.",
+        "markscheme": "- Recall inequality $1+x < e^x$ for all $x > 0$ <marks>M1</marks>\n- Apply with $x=i$: $(1+i)^n < (e^i)^n = e^{in}$ <marks>M1</marks>\n- Compare with continuous model $A(t) = A_0 e^{kt}$ where $k=i$ <marks>M1</marks>\n- Conclude that since $(1+i)^n < e^{in}$, the continuous model yields a greater return <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072530,
+        "content": "Depreciation of an asset is modeled by $V_n=V_0q^n$, with $0<q<1$. A company requires that after $N$ years, the value remains at least $10^{-m}V_0$.\n\nDetermine the largest possible integer $N$ in terms of logarithms, and discuss how $N$ depends on both $q$ and $m$.",
+        "markscheme": "- State requirement: $V_N \\ge 10^{-m}V_0$ <marks>M1</marks>\n- Substitute: $V_0q^N \\ge 10^{-m}V_0 \\Rightarrow q^N \\ge 10^{-m}$ <marks>M1</marks>\n- Take logs: $N\\log q \\ge -m\\log 10$ <marks>M1</marks>\n- Since $\\log q < 0$, inequality reverses: $N \\le \\frac{-m\\log 10}{\\log q}$ <marks>M1</marks>\n- Conclude $N$ is the greatest integer less than or equal to that bound; discuss: larger $m$ lengthens lifespan, larger $q$ (closer to 1) lengthens lifespan <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458498,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a275dc9b-deda-451f-9e4a-0262ddc936bd",
+    "specification": "A bond price grows with annual compound rate $r>0$. Coupons are ignored for this model.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073143,
+        "content": "Show that doubling time $T$ satisfies $(1+r)^T=2$. Express $T$ using logarithms.",
+        "markscheme": "- State the doubling condition: $P(1+r)^T = 2P \\Rightarrow (1+r)^T = 2$ <marks>M1</marks>\n- Attempt to solve for $T$ using logarithms: $T \\ln(1+r) = \\ln 2$ <marks>M1</marks>\n- State the final expression for $T$: $T = \\dfrac{\\ln 2}{\\ln(1+r)}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073144,
+        "content": "Prove that if $0<r<s$ then $T(r)>T(s)$.",
+        "markscheme": "- State that $\\ln(1+r)$ is an increasing function for $r > 0$, so the denominator increases as $r$ increases <marks>M1</marks>\n- Conclude that since the numerator is constant, $T$ decreases as the rate increases, so $T(r) > T(s)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073145,
+        "content": "Using Bernoulli’s inequality $(1+x)^n \\ge 1+nx$ for $x > -1$, show that $T < \\dfrac{1}{r}$ for $0 < r < 1$.",
+        "markscheme": "- Apply Bernoulli’s inequality with $n = \\frac{1}{r}$: $(1+r)^{1/r} > 1 + r\\left(\\frac{1}{r}\\right) = 2$ <marks>M1</marks>\n- Take logarithms: $\\frac{1}{r}\\ln(1+r) > \\ln 2 \\Rightarrow \\frac{\\ln(1+r)}{\\ln 2} > r \\Rightarrow \\frac{1}{T} > r$ <marks>M1</marks>\n- State the result: $T < \\dfrac{1}{r}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458846,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ac36a48e-2883-4140-9d74-b80e70a19348",
+    "specification": "A machine is purchased for a cost of $C$ and depreciates each year by a fixed rate $d$ (so value multiplies by $(1-d)$ each year), with $0<d<1$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1098065,
+        "content": "Show that the value after $n$ full years is $V_n=C(1-d)^n$.",
+        "markscheme": "- Identify geometric decay with ratio $(1-d)$. <marks>M1</marks>\n- State the formula for the $n$-th term: $V_n=C(1-d)^n$. <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098066,
+        "content": "The resale threshold is $\\alpha C$ with $0<\\alpha<1$. Find the least $n$ such that $V_n\\le \\alpha C$.",
+        "markscheme": "- Set up the inequality: $(1-d)^n\\le \\alpha$. <marks>M1</marks>\n- Solve for $n$ by taking logarithms (noting $\\log(1-d) < 0$): $n\\log(1-d)\\le \\log\\alpha \\implies n \\ge \\dfrac{\\log\\alpha}{\\log(1-d)}$. <marks>M1</marks>\n- State the least integer $n$: $n_{\\min}=\\left\\lceil\\dfrac{\\log\\alpha}{\\log(1-d)}\\right\\rceil$. <marks>A1</marks>\n\n3 marks total\n\n<note>Accept equivalent notation for the ceiling function.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098067,
+        "content": "Show that doubling the time to reach the resale threshold occurs when replacing $d$ by $1-\\sqrt{1-d}$. Justify via exponent laws.",
+        "markscheme": "- Identify the new yearly decay factor: $1 - d' = 1 - (1 - \\sqrt{1-d}) = \\sqrt{1-d}$. <marks>M1</marks>\n- Calculate the two-year decay factor for the new rate: $(\\sqrt{1-d})^2 = 1-d$. <marks>M1</marks>\n- Observe that the new rate takes two years to achieve the same depreciation as one year of the original rate ($1-d$). <marks>R1</marks>\n- Conclude that the time to reach the threshold doubles. <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1479168,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d123ba17-dcdd-480a-b94b-518229423db7",
+    "specification": "A start-up's subscriber base follows $N_t = N_0(1+g)^t$ annually for $t \\ge 0$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1073104,
+        "content": "If $g = 15\\%$, find $t$ when the base triples.",
+        "markscheme": "- Set up the equation: $(1.15)^t = 3 \\Rightarrow t = \\dfrac{\\log 3}{\\log 1.15}$ <marks>M1</marks>\n- State the value: $t \\approx 7.86$ years <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073105,
+        "content": "If a competitor halves each year ($g = -0.5$), compute the time $h$ to drop to $5\\%$ of original.",
+        "markscheme": "- Set up the equation: $(0.5)^h = 0.05$ <marks>M1</marks>\n- Solve for $h$ using logarithms: $h = \\dfrac{\\log 0.05}{\\log 0.5}$ <marks>M1</marks>\n- State the value: $h \\approx 4.32$ years <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "logarithms",
+              "label": "Logarithmic Solution",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "We are given that the competitor's base halves each year, meaning the growth rate is $g = -0.5$. We need to find the time $h$ when the number of subscribers $N_t$ drops to $5\\%$ of the original value $N_0$.\n\nSubstituting these values into the given formula $N_t = N_0(1+g)^t$:\n$$0.05 N_0 = N_0(1 - 0.5)^h$$\n\nDividing both sides by $N_0$ simplifies this to:\n$$0.05 = (0.5)^h$$",
+                  "highlights": [
+                    {
+                      "text": "competitor halves each year ($g = -0.5$)",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "drop to $5\\%$ of original",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply logarithms",
+                  "content": "To solve for the exponent $h$, we take the logarithm of both sides. You can use either the common logarithm ($\\log$) or natural logarithm ($\\ln$).\n\n$$\\log(0.05) = \\log((0.5)^h)$$\n\nUsing the power rule for logarithms, $\\log(a^n) = n \\log a$, we can bring the exponent down to solve for $h$:\n$$\\begin{aligned} \\log(0.05) &= h \\log(0.5) \\\\ h &= \\frac{\\log(0.05)}{\\log(0.5)} \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the value",
+                  "content": "Now, compute the value using your calculator.\n\n$$h = \\frac{\\log(0.05)}{\\log(0.5)} \\approx 4.3219...$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log(0.05)/log(0.5)",
+                        "instructions": "Enter the fraction log(0.05) divided by log(0.5)."
+                      },
+                      "ti84": {
+                        "expression": "log(0.05)/log(0.5)",
+                        "instructions": "Press LOG, enter 0.05, close parenthesis. Press divide. Press LOG, enter 0.5, close parenthesis. Press ENTER."
+                      },
+                      "desmos": {
+                        "expression": "\\frac{\\log(0.05)}{\\log(0.5)}",
+                        "instructions": "Type log(0.05)/log(0.5) into the input bar."
+                      },
+                      "description": "Calculate the ratio of the logarithms"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final answer",
+                  "content": "The question asks for the time $h$. Rounding to 3 significant figures:\n\n$$h \\approx 4.32 \\text{ years}$$"
+                }
+              ]
+            },
+            {
+              "id": "graphical",
+              "label": "Graphical Method",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "First, we substitute the given values into the growth formula $N_t = N_0(1+g)^t$.\n\nThe competitor halves each year, so the growth rate is $g = -0.5$. We want to find the time $h$ when the subscriber base drops to $5\\%$ of the original value, meaning $N_h = 0.05 N_0$.\n\n$$N_0(1 - 0.5)^h = 0.05 N_0$$\n\nDividing both sides by $N_0$, we get:\n\n$$(0.5)^h = 0.05$$",
+                  "highlights": [
+                    {
+                      "text": "halves each year",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "drop to 5%",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Define functions to graph",
+                  "content": "To solve this equation graphically, we will plot the left-hand side and the right-hand side as two separate functions of $x$ (representing time $h$).\n\n- **Function 1:** $Y_1 = (0.5)^x$\n- **Function 2:** $Y_2 = 0.05$\n\nWe are looking for the $x$-coordinate where these two graphs intersect."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find intersection using calculator",
+                  "content": "Use your graphing calculator to plot both functions and find their intersection point.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Go to Graph menu.\n2. Enter y1 = 0.5^x and y2 = 0.05.\n3. Set View Window to x: [0, 10] and y: [0, 1].\n4. Draw the graph.\n5. Select G-SOLV (F5) > ISCT (F5) to find the intersection."
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [Y=].\n2. Enter Y1 = 0.5^X.\n3. Enter Y2 = 0.05.\n4. Press [WINDOW] and set Xmin=0, Xmax=10, Ymin=0, Ymax=1 to see the intersection clearly.\n5. Press [GRAPH].\n6. Press [2nd] [TRACE] (CALC) and select 5: intersect.\n7. Press [ENTER] for 'First curve?', 'Second curve?', and 'Guess?'."
+                      },
+                      "desmos": {
+                        "instructions": "1. Type y = 0.5^x in the first line.\n2. Type y = 0.05 in the second line.\n3. Click on the point where the two lines cross to reveal the coordinates."
+                      },
+                      "description": "Finding the intersection of Y1 = 0.5^x and Y2 = 0.05"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the solution",
+                  "content": "The calculator shows the intersection point at approximately $(4.32, 0.05)$.\n\nThe $x$-coordinate represents the time $h$. Therefore:\n\n$$h \\approx 4.32$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log(0.05)/log(0.5)",
+                        "instructions": "Calculate log(0.05)/log(0.5) to verify the intersection value."
+                      },
+                      "ti84": {
+                        "expression": "log(0.05)/log(0.5)",
+                        "instructions": "Calculate log(0.05)/log(0.5) to verify the intersection value."
+                      },
+                      "desmos": {
+                        "expression": "\\frac{\\ln(0.05)}{\\ln(0.5)}",
+                        "instructions": "Calculate \\frac{\\ln(0.05)}{\\ln(0.5)} to verify."
+                      },
+                      "description": "Calculate exact value to verify graph reading"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Final answer",
+                  "content": "The time required to drop to $5\\%$ of the original subscriber base is approximately **4.32 years**."
+                }
+              ]
+            },
+            {
+              "id": "solver",
+              "label": "Numerical Solver",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the equation",
+                  "content": "First, we identify the parameters given in the question. The competitor's base **halves each year**, which means the growth rate is $g = -0.5$. We are looking for the time $h$ when the base drops to $5\\%$ of the original value ($0.05 N_0$).\n\nSubstitute these into the given formula $$N_t = N_0(1+g)^t$$:\n\n$$0.05 N_0 = N_0(1 - 0.5)^h$$\n\nDivide both sides by $N_0$ to simplify:\n\n$$0.05 = (0.5)^h$$\n\nTo use the **Numerical Solver** on your GDC, rearrange the equation so that one side is zero:\n\n$$(0.5)^h - 0.05 = 0$$",
+                  "highlights": [
+                    {
+                      "text": "halves each year",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "drop to 5%",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Use Numerical Solver",
+                  "content": "Enter the equation into the numerical solver of your calculator to find the root.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(0.5)^x - 0.05 = 0",
+                        "instructions": "1. Go to Equation/Solver mode\n2. Select Solver (F3)\n3. Enter Eq: (0.5)^x - 0.05 = 0\n4. Press SOLVE"
+                      },
+                      "ti84": {
+                        "expression": "(0.5)^X - 0.05 = 0",
+                        "instructions": "1. Press [MATH] > [C] (Numeric Solver)\n2. Enter E1: (0.5)^X - 0.05\n3. Enter E2: 0\n4. Press [OK] or [GRAPH]\n5. Press [ALPHA] [ENTER] (SOLVE)"
+                      },
+                      "desmos": {
+                        "expression": "(0.5)^x - 0.05 = 0",
+                        "instructions": "1. Type (0.5)^x - 0.05 = 0\n2. Click the vertical line on the graph to see the x-intercept value"
+                      },
+                      "description": "Solve (0.5)^x - 0.05 = 0 for x"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the final answer",
+                  "content": "The calculator provides the solution for $h$:\n\n$$h \\approx 4.32192...$$\n\nRounding to 3 significant figures as per IB standards:\n\n$$h \\approx 4.32 \\text{ years}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:47:44.492Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073106,
+        "content": "Prove $\\log_a(x^n) = n\\log_a x$ for $x > 0$, $a > 0$, $a \\neq 1$, from $a^{\\log_a x} = x$ using exponent laws.",
+        "markscheme": "- Start with the identity: $x = a^{\\log_a x}$\n- Raise both sides to the power of $n$: $x^n = (a^{\\log_a x})^n$ <marks>M1</marks>\n- Apply power of a power law $(b^m)^n = b^{mn}$: $x^n = a^{n\\log_a x}$ <marks>M1</marks>\n- Apply $\\log_a$ to both sides (or use definition of log): $\\log_a(x^n) = n\\log_a x$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458829,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d2738161-44fc-4ef0-8f9f-4dc45f0992e7",
+    "specification": "The pH level of a solution is given by the formula $\\text{pH} = -\\log_{10}[H^+]$, where $[H^+]$ is the concentration of hydrogen ions in $\\text{mol dm}^{-3}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1083906,
+        "content": "Calculate the pH of a solution with a hydrogen ion concentration of $[H^+] = 3.2 \\times 10^{-4} \\text{ mol dm}^{-3}$.",
+        "markscheme": "- Attempt to substitute $[H^+] = 3.2 \\times 10^{-4}$ into the pH formula <marks>M1</marks>\n\n- $\\text{pH} = 3.49$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to include 2 decimal places in pH calculations</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1083907,
+        "content": "If the pH of a solution is 5, find the hydrogen ion concentration $[H^+]$.",
+        "markscheme": "- Attempt to solve $-\\log_{10}[H^+] = 5$ for $[H^+]$ <marks>M1</marks>\n\n- $[H^+] = 1 \\times 10^{-5} \\text{ mol dm}^{-3}$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to include units ($\\text{mol dm}^{-3}$) in your final answer</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1466751,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f0d7b95c-95f8-4613-9172-8f86ef7f31f4",
+    "specification": "A car’s value depreciates by $12\\%$ per year for the first $t$ years, then by $8\\%$ per year afterwards.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1072973,
+        "content": "Express the value $V_n$ after $n$ years (for $n\\le t$ and for $n>t$) in terms of $V_0$.",
+        "markscheme": "- State the value for $n \\le t$: $V_n=V_0(0.88)^n$ <marks>M1</marks>\n- State the value for $n > t$: $V_n=V_0(0.88)^t(0.92)^{n-t}$ <marks>M1</marks>\n- Express both cases clearly as the final answer <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1072974,
+        "content": "If the car must be replaced when it reaches $30\\%$ of its initial value, find the least $n$ using logarithms (treat the correct case depending on $t$).",
+        "markscheme": "- Set up the inequality for Case 1 ($n \\le t$): $(0.88)^n \\le 0.30 \\Rightarrow n \\ge \\frac{\\log 0.30}{\\log 0.88}$ <marks>M1</marks>\n- Set up the inequality for Case 2 ($n > t$): $(0.88)^t(0.92)^{n-t} \\le 0.30$ <marks>M1</marks>\n- Rearrange the inequality for Case 2: $n-t \\ge \\frac{\\log(0.30/(0.88)^t)}{\\log 0.92}$ <marks>M1</marks>\n- Determine the minimum integer $n$ for the appropriate case <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "inequality",
+              "label": "Algebraic Inequality Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Determine depreciation multipliers",
+                  "content": "First, we convert the percentage depreciation into multipliers.\n\n*   For the first $t$ years: $12\\%$ depreciation means the car retains $88\\%$ of its value each year. Multiplier: $1 - 0.12 = 0.88$.\n*   For subsequent years: $8\\%$ depreciation means it retains $92\\%$ of its value. Multiplier: $1 - 0.08 = 0.92$.\n\nWe want to find the number of years $n$ until the value is at most $30\\%$ ($0.30$) of the initial value $V_0$.",
+                  "highlights": [
+                    {
+                      "text": "12\\%",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "8\\%",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Check Case 1: n ≤ t",
+                  "content": "First, we check if the car reaches $30\\%$ value within the first $t$ years. In this case, we only use the first depreciation rate.\n\nSet up the inequality for $n \\le t$:\n$$0.88^n \\le 0.30$$\n\nTo solve, take logarithms:\n$$n \\log(0.88) \\le \\log(0.30)$$\n$$n \\ge \\frac{\\log(0.30)}{\\log(0.88)}$$\n\nIf the calculated $n$ is less than or equal to your given $t$, this is your answer. If not, proceed to Case 2.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log(0.30)/log(0.88)",
+                        "instructions": "Calculate log(0.30)/log(0.88)"
+                      },
+                      "ti84": {
+                        "expression": "log(0.30)/log(0.88)",
+                        "instructions": "Calculate log(0.30)/log(0.88)"
+                      },
+                      "desmos": {
+                        "expression": "log(0.30)/log(0.88)",
+                        "instructions": "Type log(0.30)/log(0.88)"
+                      },
+                      "description": "Calculate the threshold for Case 1"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$(0.88)^n \\le 0.30 \\Rightarrow n \\ge \\frac{\\log 0.30}{\\log 0.88}$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Set up inequality for Case 2",
+                  "content": "If the car hasn't reached $30\\%$ by year $t$, we enter the second phase. This corresponds to the **Case 2** method where $n > t$.\n\nThe value depreciates by $0.88$ for the first $t$ years, and then by $0.92$ for the remaining $(n-t)$ years.\n\nSet up the inequality:\n$$0.88^t \\times 0.92^{n-t} \\le 0.30$$",
+                  "highlights": [
+                    {
+                      "text": "$$(0.88)^t(0.92)^{n-t} \\le 0.30$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply logarithms",
+                  "content": "To solve for the unknown exponent $n$, take the logarithm of both sides. Using the product rule $\\log(ab) = \\log a + \\log b$:\n\n$$\\log(0.88^t) + \\log(0.92^{n-t}) \\le \\log(0.30)$$\n\nBring the exponents down using the power rule $\\log(x^k) = k \\log x$:\n\n$$t \\log(0.88) + (n-t) \\log(0.92) \\le \\log(0.30)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Isolate the (n - t) term",
+                  "content": "Rearrange the inequality to isolate the term with $n$. Subtract $t \\log(0.88)$ from both sides:\n\n$$(n-t) \\log(0.92) \\le \\log(0.30) - t \\log(0.88)$$\n\nUsing log laws, the right side can be written as $\\log(\\frac{0.30}{0.88^t})$, which matches the markscheme form.",
+                  "highlights": [
+                    {
+                      "text": "n-t \\ge \\frac{\\log(0.30/(0.88)^t)}{\\log 0.92}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Solve for n (flipping the sign)",
+                  "content": "Divide by $\\log(0.92)$ to solve for $(n-t)$.\n\n**CRITICAL STEP:** Since $\\log(0.92) \\approx -0.036$ is a **negative number**, you must **flip the inequality sign** from $\\le$ to $\\ge$.\n\n$$n - t \\ge \\frac{\\log(0.30) - t \\log(0.88)}{\\log(0.92)}$$\n\nFinally, add $t$ to both sides:\n\n$$n \\ge t + \\frac{\\log(0.30) - t \\log(0.88)}{\\log(0.92)}$$\n\nCalculate the value and round up to the nearest whole integer to find the least $n$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4 + (log(0.30) - 4*log(0.88)) / log(0.92)",
+                        "instructions": "Enter: 4 + (log(0.30) - 4*log(0.88)) / log(0.92)"
+                      },
+                      "ti84": {
+                        "expression": "4 + (log(0.30) - 4*log(0.88)) / log(0.92)",
+                        "instructions": "Enter: 4 + (log(0.30) - 4*log(0.88)) / log(0.92)"
+                      },
+                      "desmos": {
+                        "expression": "4 + (\\ln(0.30) - 4\\ln(0.88)) / \\ln(0.92)",
+                        "instructions": "Type 4 + (\\ln(0.30) - 4\\ln(0.88)) / \\ln(0.92)"
+                      },
+                      "description": "Calculate n for a specific t (e.g., if t=4)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "equation",
+              "label": "Equation & Boundary Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define depreciation factors",
+                  "content": "First, we determine the depreciation multipliers for each phase:\n\n*   **Phase 1 (first $t$ years):** Depreciates by $12\\%$, so the multiplier is $1 - 0.12 = 0.88$.\n*   **Phase 2 (after $t$ years):** Depreciates by $8\\%$, so the multiplier is $1 - 0.08 = 0.92$.\n\nWe need to find the total time $n$ (in years) when the value reaches $30\\%$ ($0.30$) of the initial value.",
+                  "highlights": [
+                    {
+                      "text": "depreciates by $12\\%$ per year",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "then by $8\\%$ per year afterwards",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Check Phase 1 boundary",
+                  "content": "Using the **Equation & Boundary Approach**, we first check if the car reaches $30\\%$ value during the first phase (only $12\\%$ depreciation).\n\nSet the value exactly to $0.30$ using the first rate:\n$$0.88^n = 0.30$$\n\nSolving for $n$:\n$$n = \\frac{\\log 0.30}{\\log 0.88} \\approx 9.42 \\text{ years}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "log(0.30)/log(0.88)",
+                        "instructions": "Calculate log(0.30)/log(0.88)"
+                      },
+                      "ti84": {
+                        "expression": "log(0.30)/log(0.88)",
+                        "instructions": "Calculate log(0.30)/log(0.88)"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{\\log(0.30)}{\\log(0.88)}",
+                        "instructions": "Type log(0.30)/log(0.88)"
+                      },
+                      "description": "Calculate the critical time for Phase 1"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Determine the correct case",
+                  "content": "This boundary value of $9.42$ years tells us which case to use depending on the given switching time $t$:\n\n*   **Case 1 ($t \\ge 10$):** The car reaches $30\\%$ *before* the rate changes. The answer is simply the least integer $n \\ge 9.42$, which is $10$.\n*   **Case 2 ($t < 9.42$):** The rate changes to $8\\%$ *before* the car reaches $30\\%$. We must set up a two-stage equation.\n\nSince depreciation problems usually involve the second phase, we proceed to derive the solution for **Case 2**."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Set up Case 2 equation",
+                  "content": "For Case 2 (where $n > t$), the car depreciates for $t$ years at $12\\%$ and then for the remaining $(n-t)$ years at $8\\%$.\n\nSet the total depreciated value equal to $0.30$:\n$$(0.88)^t \\times (0.92)^{n-t} = 0.30$$",
+                  "highlights": [
+                    {
+                      "text": "$$(0.88)^t(0.92)^{n-t} \\le 0.30$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for n using logs",
+                  "content": "To find $n$, we take logarithms of both sides and use the property $\\log(ab) = \\log a + \\log b$:\n\n$$\\log((0.88)^t) + \\log((0.92)^{n-t}) = \\log(0.30)$$\n\nBring down the exponents using $\\log(x^k) = k \\log x$:\n$$t \\log 0.88 + (n-t) \\log 0.92 = \\log 0.30$$\n\nRearrange to isolate $(n-t)$:\n$$(n-t) \\log 0.92 = \\log 0.30 - t \\log 0.88$$",
+                  "highlights": [
+                    {
+                      "text": "Rearrange the inequality for Case 2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Final expression for n",
+                  "content": "Divide by $\\log 0.92$ and add $t$ to solve for $n$. Note that since $\\log 0.92$ is negative, if we were working with inequalities directly, the sign would flip.\n\n$$n - t = \\frac{\\log 0.30 - \\log(0.88^t)}{\\log 0.92}$$\n\n$$n = t + \\frac{\\log \\left( \\frac{0.30}{(0.88)^t} \\right)}{\\log 0.92}$$\n\nSubstitute the specific value of $t$ given in the question (e.g., if $t=4$) into this formula to find the exact non-integer time, then round **up** to the next integer to satisfy \"least $n$\".",
+                  "highlights": [
+                    {
+                      "text": "$$n-t \\ge \\frac{\\log(0.30/(0.88)^t)}{\\log 0.92}$$",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-13T23:43:19.207Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1072975,
+        "content": "Show that $(ab)^n=a^n b^n$ where $n$ is a positive integer.",
+        "markscheme": "- Expand using repeated multiplication: $(ab)^n = \\underbrace{(ab) \\cdot (ab) \\cdots (ab)}_{n \\text{ times}}$ <marks>M1</marks>\n- Regroup the terms to form $a^n b^n$: $\\underbrace{(a \\cdot a \\cdots a)}_{n \\text{ times}} \\cdot \\underbrace{(b \\cdot b \\cdots b)}_{n \\text{ times}} = a^n b^n$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458768,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

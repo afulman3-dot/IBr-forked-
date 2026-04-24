@@ -1,0 +1,272 @@
+[
+  {
+    "id": "02a9a134-42b4-4590-9d29-716ce162b36e",
+    "specification": "Consider two events $A$ and $B$ such that $P(A) = k$, $P(B) = 3k$, $P(A \\cap B) = k^2$ and $P(A \\cup B) = 0.5$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1065847,
+        "content": "Calculate $k$.",
+        "markscheme": "- Use the addition rule: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$ <marks>M1</marks>\n\n- Substitute values: $0.5 = k + 3k - k^2$ <marks>A1</marks>\n\n- Simplify to quadratic: $k^2 - 4k + 0.5 = 0$\n\n- Calculate value of $k$: $k = 0.129$ <marks>A1</marks>\n\n3 marks total\n\n<note>Do not award the final <marks>A1</marks> if two solutions are given.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1065848,
+        "content": "Find $P(A' \\cap B)$.",
+        "markscheme": "- Use formula for $P(A' \\cap B)$: $P(A' \\cap B) = P(B) - P(A \\cap B)$ OR alternative <marks>M1</marks>\n\n- Substitute values: $P(A' \\cap B) = 3k - k^2$ <marks>A1</marks>\n\n- Calculate final answer: $0.371$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455951,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2d0ca9f5-107a-47b1-8d8b-39f425a56c9a",
+    "specification": "<p>Events $A$ and $B$ are independent with $\\text{P}(A \\cap B) = 0.2$ and $\\text{P}(A' \\cap B) = 0.6$.</p>",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066260,
+        "content": "<p>Find $\\text{P}(B)$.</p>",
+        "markscheme": "<p>Valid interpretation (may be seen on a Venn diagram) <marks>M1</marks></p><p>e.g. $\\text{P}(A \\cap B) + \\text{P}(A' \\cap B)$, $0.2 + 0.6$</p><p>$\\text{P}(B) = 0.8$ <marks>A1</marks></p><p>2 marks total</p>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066261,
+        "content": "<p>Find $\\text{P}(A \\cup B)$.</p>",
+        "markscheme": "<p>Valid attempt to find $\\text{P}(A)$ <marks>M1</marks></p><p>e.g. $\\text{P}(A \\cap B) = \\text{P}(A) \\times \\text{P}(B)$, $0.8 \\times \\text{P}(A) = 0.2$</p><p>Correct working for $\\text{P}(A)$ <marks>A1</marks></p><p>e.g. $0.25$, $\\frac{0.2}{0.8}$</p><p>Correct working for $\\text{P}(A \\cup B)$ <marks>A1</marks></p><p>e.g. $0.25 + 0.8 - 0.2$, $0.6 + 0.2 + 0.05$</p><p>$\\text{P}(A \\cup B) = 0.85$ <marks>A1</marks></p><p>4 marks total</p>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456109,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "953122a4-3873-4658-9706-05d02721e7a8",
+    "specification": "At Mirabooka Primary School, a survey found that 68% of students have a dog and 36% of students have a cat. 14% of students have both a dog and a cat. This information can be represented in the following Venn diagram, where m, n, p and q represent the percentage of students within each region. ![](https://pub-images.revisiondojo.com/plots/ce4bf16b-5d04-45da-b830-891b33a843a7.png)",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069288,
+        "content": "Find the value of m.",
+        "markscheme": "- Calculate the percentage of students with a dog only: $68\\% - 14\\% = 54\\%$ <marks>M1</marks>\n\n- State the value: $m = 54(\\%)$ <marks>A1</marks>\n\n2 marks total\n\n<note>m represents the percentage of students who have only a dog (total dog owners minus those who have both dog and cat)</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069289,
+        "content": "Find the value of n.",
+        "markscheme": "- State the value for students with both pets: $n = 14(\\%)$ <marks>A1</marks>\n\n1 mark total\n\n<note>n is given directly in the question as the percentage of students who have both a dog and a cat</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069290,
+        "content": "Find the value of p.",
+        "markscheme": "- Calculate the percentage of students with a cat only: $36\\% - 14\\% = 22\\%$ <marks>M1</marks>\n\n- State the value: $p = 22(\\%)$ <marks>A1</marks>\n\n2 marks total\n\n<note>p represents the percentage of students who have only a cat (total cat owners minus those who have both dog and cat)</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069291,
+        "content": "Find the value of q.",
+        "markscheme": "- State the value: $q = 10(\\%)$ <marks>A1</marks>\n\n1 mark total\n\n<note>Follow through based on previous values, provided the total is $100\\%$.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069292,
+        "content": "Find the probability that a randomly chosen student has a dog but does not have a cat.",
+        "markscheme": "- Express the value of m as a probability: $P(\\text{dog and no cat}) = 54\\% = 0.54$ <marks>M1</marks>\n\n- State the final answer: $0.54$ (or $\\frac{54}{100}, \\frac{27}{50}, 54\\%$) <marks>A1</marks>\n\n2 marks total\n\n<note>Accept the answer in any valid probability format (decimal, fraction, or percentage).</note>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069293,
+        "content": "Find the probability that a randomly chosen student has a dog given that they do not have a cat.",
+        "markscheme": "- Use the conditional probability formula: $P(D|C') = \\frac{P(D \\cap C')}{P(C')} = \\frac{0.54}{0.64}$ <marks>M1</marks>\n\n- State the final answer: $\\frac{27}{32}$ (or $0.84375, 84.4\\%$) <marks>A1</marks>\n\n2 marks total\n\n<note>Award M1 for correct denominator (0.64 or 64 seen). Award A1 for the correct final answer.</note>",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069294,
+        "content": "Tim models the number of school captains appointed in the next 10 years who have a dog using a binomial distribution. Assume one school captain is appointed each year. Use Tim's model to find the probability that in the next 10 years 5 school captains have a dog.",
+        "markscheme": "- Recognize the binomial distribution with parameters $n=10, p=0.68$: $P(X=5)=\\binom{10}{5}(0.68)^5(0.32)^5$ <marks>M1</marks>\n\n- Calculate the probability: $0.123$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award M1 for correct formula substitution.</note>",
+        "order": 7,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069295,
+        "content": "Use Tim's model to find the probability that in the next 10 years more than 3 school captains have a dog.",
+        "markscheme": "- State the condition: $P(X>3) = 1 - P(X \\leq 3)$ <marks>M1</marks>\n\n- Expand the cumulative probability: $1 - (P(X=0) + P(X=1) + P(X=2) + P(X=3))$ <marks>M1</marks>\n\n- Calculate the final probability: $0.984$ <marks>A1</marks>\n\n3 marks total",
+        "order": 8,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069296,
+        "content": "Use Tim's model to find the probability that in the next 10 years exactly 9 school captains in succession have a dog.",
+        "markscheme": "- Recognize two mutually exclusive sequences (DDDDDDDDDN and NDDDDDDDDD): $2 \\times (0.68)^9 \\times 0.32$ <marks>M1</marks>\n\n- Calculate the probability: $0.0199$ <marks>A1</marks>\n\n2 marks total",
+        "order": 9,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069297,
+        "content": "State why Tim should not use the binomial distribution to find the probability that 5 school captains have a dog.",
+        "markscheme": "- State a valid reason regarding independence or constant probability: e.g., \"The trials may not be independent as one captain could influence the next\" OR \"The probability of having a dog may not remain constant over 10 years\". <marks>A1</marks>\n\n1 mark total",
+        "order": 10,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457241,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a5c72307-1f62-48c2-bfa1-3223d9ae791a",
+    "specification": "<p>Consider the following sets:</p><ul><li>The universal set $U$ consists of all positive integers less than 15;</li><li>$A$ is the set of all numbers which are multiples of 3;</li><li>$B$ is the set of all even numbers.</li></ul>",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069619,
+        "content": "<p>Write down the elements that belong to $A \\cap B$.</p>",
+        "markscheme": "<ul><li>List the elements of sets $A$ and $B$: $A = \\{3, 6, 9, 12\\}$ and $B = \\{2, 4, 6, 8, 10, 12, 14\\}$ <marks>M1</marks></li><li>State the intersection: $6, 12$ <marks>A1</marks><marks>A1</marks></li></ul><p>3 marks total</p><note>Award <marks>M1</marks> for listing all elements of sets $A$ and $B$. May be seen in Part 2. Condone the inclusion of 15 in set $A$ when awarding the <marks>M1</marks>.</note><note>Award <marks>A1</marks> for each correct element. Deduct 1 mark if one additional value is seen. Award no marks for the final answer if two or more additional values are seen.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069620,
+        "content": "<p>Write down the elements that belong to $A \\cap B'$.</p>",
+        "markscheme": "<ul><li>State the elements in the intersection: $3, 9$ <marks>A1</marks><marks>A1</marks></li></ul><p>2 marks total</p><note>Follow through from Part 1 but only if sets $A$ and $B$ are explicitly listed.</note><note>Award <marks>A1</marks> for each correct element. Deduct 1 mark if one additional value is seen. Award no marks if two or more additional values are seen.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069621,
+        "content": "<p>Write down $n(A \\cap B')$.</p>",
+        "markscheme": "<ul><li>State the number of elements: $2$ <marks>A1</marks></li></ul><p>1 mark total</p><note>Follow through from Part 2.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457361,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

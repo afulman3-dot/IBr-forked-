@@ -1,0 +1,3190 @@
+[
+  {
+    "id": "09b40008-452c-4596-98d0-a3cbc0b6fb21",
+    "specification": "Let $\\mathbf{u} = \\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}$ and $\\mathbf{v} = \\begin{pmatrix} 3 \\\\ -1 \\\\ 1 \\end{pmatrix}$. Let $\\mathbf{w}$ be a vector that is perpendicular to both $\\mathbf{u}$ and $\\mathbf{v}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1065890,
+        "content": "Find a vector $\\mathbf{w}$ that is perpendicular to both $\\mathbf{u}$ and $\\mathbf{v}$.",
+        "markscheme": "- **Attempt** to set up the cross product determinant: $\\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 0 & 2 \\\\ 3 & -1 & 1 \\end{vmatrix}$ <marks>M1</marks>\n\n- **Calculate** the expansion of the determinant: $\\mathbf{i}(0(1) - 2(-1)) - \\mathbf{j}(1(1) - 2(3)) + \\mathbf{k}(1(-1) - 0(3))$ <marks>A1</marks>\n\n- **Simplify** the components: $\\mathbf{i}(0 + 2) - \\mathbf{j}(1 - 6) + \\mathbf{k}(-1)$ <marks>A1</marks>\n\n- **State** the final vector: $\\mathbf{w} = \\begin{pmatrix} 2 \\\\ 5 \\\\ -1 \\end{pmatrix}$ <marks>A1</marks>\n\n4 marks total\n\n<note>This vector $\\mathbf{w}$ is perpendicular to both $\\mathbf{u}$ and $\\mathbf{v}$ by properties of the cross product.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455964,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "103d5a44-4472-437c-8d48-d92b0dcc54f2",
+    "specification": "Consider the plane $\\Pi_1$ given by the equation $x + 2y - z = 4$ and the plane $\\Pi_2$ given by the equation $3x - y + 4z = 10$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079969,
+        "content": "Find a vector equation of the line of intersection of the planes $\\Pi_1$ and $\\Pi_2$.",
+        "markscheme": "- Calculate the direction vector of the line of intersection:\n  $$\\vec{d} = \\vec{n}_1 \\times \\vec{n}_2 = \\begin{pmatrix} 1 \\\\ 2 \\\\ -1 \\end{pmatrix} \\times \\begin{pmatrix} 3 \\\\ -1 \\\\ 4 \\end{pmatrix} = \\begin{pmatrix} 7 \\\\ -7 \\\\ -7 \\end{pmatrix}$$ <marks>M1</marks> <marks>A1</marks>\n\n- Find a point on the line of intersection by setting $z = 0$:\n  From $\\Pi_1$, $x + 2y = 4 \\implies x = 4 - 2y$\n\n- Substitute $x$ into the equation for $\\Pi_2$:\n  $$3(4 - 2y) - y = 10 \\implies 12 - 7y = 10 \\implies y = \\frac{2}{7}$$ \n\n- Calculate the corresponding $x$-coordinate:\n  $$x = 4 - 2\\left(\\frac{2}{7}\\right) = \\frac{24}{7}$$\n\n- State the position vector of the point:\n  $$\\mathbf{a} = \\begin{pmatrix} \\frac{24}{7} \\\\ \\frac{2}{7} \\\\ 0 \\end{pmatrix}$$ <marks>M1</marks>\n\n- Write the vector equation of the line:\n  $$\\mathbf{r} = \\begin{pmatrix} \\frac{24}{7} \\\\ \\frac{2}{7} \\\\ 0 \\end{pmatrix} + \\lambda \\begin{pmatrix} 7 \\\\ -7 \\\\ -7 \\end{pmatrix}$$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079970,
+        "content": "Verify that the line of intersection found is perpendicular to the normal vectors of both planes.",
+        "markscheme": "- State the normal vectors:\n  $$\\vec{n}_1 = \\begin{pmatrix} 1 \\\\ 2 \\\\ -1 \\end{pmatrix}, \\quad \\vec{n}_2 = \\begin{pmatrix} 3 \\\\ -1 \\\\ 4 \\end{pmatrix}$$\n\n- Compute the dot product of $\\vec{d}$ and $\\vec{n}_1$:\n  $$\\vec{d} \\cdot \\vec{n}_1 = (7)(1) + (-7)(2) + (-7)(-1) = 7 - 14 + 7 = 0$$ <marks>A1</marks>\n  This shows that $\\vec{d}$ is perpendicular to $\\vec{n}_1$.\n\n- Compute the dot product of $\\vec{d}$ and $\\vec{n}_2$:\n  $$\\vec{d} \\cdot \\vec{n}_2 = (7)(3) + (-7)(-1) + (-7)(4) = 21 + 7 - 28 = 0$$ <marks>A1</marks>\n  This shows that $\\vec{d}$ is perpendicular to $\\vec{n}_2$.\n\n- Conclude that the direction vector $\\vec{d}$ is perpendicular to the normal vectors of both planes. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463890,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "51709455-eb66-49b4-acc0-f36703d2de64",
+    "specification": "**In this question, all lengths are in metres and time is in seconds.**\nConsider two particles, $A_1$ and $A_2$, which start to move at the same time.\nParticle $A_1$ moves in a straight line such that its displacement from a fixed point is given by $s(t) = 10 - \\frac{7}{4}t^2$, for $t \\geq 0$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067427,
+        "content": "Find an expression for the velocity of $A_1$ at time $t$.",
+        "markscheme": "- Recognizing velocity is the derivative of displacement <marks>M1</marks>\n  $v = \\frac{d}{dt}s$ or $\\frac{d}{dt}\\left(10-\\frac{7}{4}t^2\\right)$\n\n- Velocity $= -\\frac{14}{4}t$ or $-\\frac{7}{2}t$ <marks>A1</marks>\n\n2 marks total\n\n<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067428,
+        "content": "Particle $A_2$ also moves in a straight line. The position of $A_2$ is given by $\\mathbf{r} = t\\begin{pmatrix} 4 \\\\ -3 \\end{pmatrix}$.\nThe speed of $A_1$ is greater than the speed of $A_2$ when $t > q$.\nFind the value of $q$.",
+        "markscheme": "- Valid approach to find speed of $A_2$ <marks>M1</marks>\n  e.g., $|\\mathbf{v}|$, $\\sqrt{4^2 + (-3)^2}$\n\n- Correct speed of $A_2$: $5 \\, \\mathrm{m \\, s^{-1}}$ <marks>A1</marks>\n\n- Recognizing relationship between speed and velocity (may be seen in inequality/equation) <marks>R1</marks>\n  e.g., $|-\\frac{7}{2}t|$, speed $= |\\text{velocity}|$, graph of $A_1$ speed, $A_1$ speed $= \\frac{7}{2}t$\n\n- Correct inequality or equation that compares speed or velocity (accept any variable for $q$) <marks>A1</marks>\n  e.g., $|-\\frac{7}{2}t| > 5$, $-\\frac{7}{2}q < -5$, $\\frac{7}{2}q > 5$, $\\frac{7}{2}q = 5$\n\n- $q = \\frac{10}{7}$ (seconds) (accept $t > \\frac{10}{7}$, do not accept $t = \\frac{10}{7}$) <marks>A1</marks>\n\n5 marks total\n\n<note>Do not award the last two A1 marks without the R1.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456537,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "16578637-edba-4ef0-9b43-481b4ab5a6be",
+    "specification": "In 3D space, the points are  \n\\[\nA(3,1,-1),\\quad B(7,4,0),\\quad C(5,-2,6).\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062597,
+        "content": "Find the vectors \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\).",
+        "markscheme": "- \\(\\overrightarrow{AB}=(4,3,1)\\). <marks>M1A1</marks>  \n- \\(\\overrightarrow{AC}=(2,-3,7)\\). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062599,
+        "content": "Compute \\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}\\) and hence find \\(\\angle BAC\\) to 3 s.f.",
+        "markscheme": "- Dot product \\(=4(2)+3(-3)+1(7)=8-9+7=6.\\) <marks>M1A1</marks>  \n- \\(|AB|=\\sqrt{4^2+3^2+1^2}=\\sqrt{26}\\), \\(|AC|=\\sqrt{2^2+(-3)^2+7^2}=\\sqrt{62}\\). <marks>M1</marks>  \n- \\(\\cos\\theta=\\frac{6}{\\sqrt{26\\cdot 62}}\\Rightarrow \\theta\\approx 78.1^\\circ.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062600,
+        "content": "Find the unit vector in the direction of \\(\\overrightarrow{AB}+\\overrightarrow{AC}\\).",
+        "markscheme": "- Sum \\(=(6,0,8)\\). <marks>M1</marks>  \n- Magnitude \\(=\\sqrt{6^2+0^2+8^2}=\\sqrt{100}=10.\\) <marks>M1</marks>  \n- Unit vector \\(=\\frac{1}{10}(6,0,8).\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062601,
+        "content": "Find the perpendicular distance from \\(A\\) to the line \\(BC\\).",
+        "markscheme": "- \\(BC=(-2,-6,6)\\), \\(BA=(-4,-3,1)\\). <marks>M1</marks>  \n- \\(BA\\times BC=( -15, 14, 18 )\\), magnitude \\(\\sqrt{15^2+14^2+18^2}=\\sqrt{845}.\\) <marks>M1</marks>  \n- Distance \\(=\\frac{\\sqrt{845}}{\\sqrt{(-2)^2+(-6)^2+6^2}}=\\frac{\\sqrt{845}}{\\sqrt{76}}\\approx3.33.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454732,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "16c3d43e-9851-48bb-9c45-dc968823a8e1",
+    "specification": "In the following diagram OBCA is a square of side 5 cm while ACDE is a rectangle of length 10 cm and width 5 cm . Let $a=\\overrightarrow{O A}$ and $b=\\overrightarrow{O B}$\n![](https://cdn.mathpix.com/cropped/2025_08_30_2d6a99a7614d7aca6beeg-01.jpg?height=700&width=1360&top_left_y=1145&top_left_x=325)\n\nExpress the following vectors in terms of $a$ and $b$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049161,
+        "content": "$$\\overrightarrow{O C}$$",
+        "markscheme": "Vector $\\overrightarrow{O C}$ is $a+b$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049162,
+        "content": "$$\\overrightarrow{O D}$$",
+        "markscheme": "Vector $\\overrightarrow{O D}$ is $3 a+b$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049163,
+        "content": "$$\\overrightarrow{A D}$$",
+        "markscheme": "Vector $\\overrightarrow{A D}$ is $2 a+b$ \n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049164,
+        "content": "$$\\overrightarrow{B A}$$",
+        "markscheme": "Vector $\\overrightarrow{B A}$ is $a-b$ \n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431437,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "172ab5c4-74cd-41c2-9d68-cd3243c25f0b",
+    "specification": "Let $\\quad a=\\left(\\begin{array}{l}2 \\\\ 1 \\\\ 2\\end{array}\\right)_{\\text {and }} \\quad b=\\left(\\begin{array}{l}1 \\\\ 1 \\\\ 1\\end{array}\\right)_{\\text {Find : }}$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049173,
+        "content": "Magnitude of $a$",
+        "markscheme": "Magnitude of $a$ is $|a|=\\sqrt{2^{2}+1^{2}+2^{2}}$\n<marks>M1</marks>\n\n$|a|=3$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049174,
+        "content": "Magnitude of $b$",
+        "markscheme": "Magnitude of $b$ is $|b|=\\sqrt{1^{2}+1^{2}+1^{2}}$\n<marks>M1</marks>\n\n$|b|=\\sqrt{3}$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049175,
+        "content": "Unit vector corresponding to $a$",
+        "markscheme": "Unit vector corresponding to $a$ is\n\n$$\n\\hat{a}=\\frac{1}{3}\\left(\\begin{array}{l}\n2 \\\\\n1 \\\\\n2\n\\end{array}\\right)\n$$\n<marks>M1</marks>\n\nThat is $\\left(\\begin{array}{l}\\frac{2}{3} \\\\ \\frac{1}{3} \\\\ \\frac{2}{3}\\end{array}\\right)$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049176,
+        "content": "Unit vector corresponding to $b$",
+        "markscheme": "Unit vector corresponding to $b$ is $\\hat{b}=\\frac{1}{\\sqrt{3}}\\left(\\begin{array}{l}1 \\\\ 1 \\\\ 1\\end{array}\\right)$\n<marks>M1</marks>\n\nThat is $\\left(\\begin{array}{l}\\frac{1}{\\sqrt{3}} \\\\ \\frac{1}{\\sqrt{3}} \\\\ \\frac{1}{\\sqrt{3}}\\end{array}\\right)$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431440,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "1f463803-7646-4704-9e79-e6bade7251c6",
+    "specification": "Consider two vectors $\\vec{a} = \\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}$ and $\\vec{b} = \\begin{pmatrix} 4 \\\\ 2 \\\\ -1 \\end{pmatrix}$",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079760,
+        "content": "Calculate $\\vec{a} \\times \\vec{b}$",
+        "markscheme": "- **Attempt** to use cross product formula <marks>M1</marks>\n$$ \\vec{a} \\times \\vec{b} = \\begin{pmatrix} (-1)(-1) - (3)(2) \\\\ (3)(4) - (2)(-1) \\\\ (2)(2) - (-1)(4) \\end{pmatrix} $$\n\n- **Calculate** components <marks>A1</marks>\nFirst component: $1 - 6 = -5$\nSecond component: $12 - (-2) = 14$\nThird component: $4 - (-4) = 8$\n\n- **State** final answer: $\\vec{a} \\times \\vec{b} = \\begin{pmatrix} -5 \\\\ 14 \\\\ 8 \\end{pmatrix}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463730,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2558ee06-481b-4307-80b4-401e6794cd83",
+    "specification": "A construction company is analyzing the forces acting on a beam supported by two cables. The forces exerted by the cables are represented by vectors. The company needs to ensure that the angle between the two force vectors is within a safe range to prevent structural failure.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 629669,
+        "content": "Given the force vectors $\\mathbf{F_1} = \\begin{pmatrix} 3 \\\\ 4 \\\\ 0 \\end{pmatrix}$ and $\\mathbf{F_2} = \\begin{pmatrix} 5 \\\\ 0 \\\\ 12 \\end{pmatrix}$, calculate the dot product $\\mathbf{F_1} \\cdot \\mathbf{F_2}$.",
+        "markscheme": "- Identify components of vectors $\\mathbf{F_1} = \\begin{pmatrix} 3 \\\\ 4 \\\\ 0 \\end{pmatrix}$ and $\\mathbf{F_2} = \\begin{pmatrix} 5 \\\\ 0 \\\\ 12 \\end{pmatrix}$ <marks>1 mark</marks>\n\n- Apply dot product formula: multiply corresponding components and add\n$\\mathbf{F_1} \\cdot \\mathbf{F_2} = (3 \\times 5) + (4 \\times 0) + (0 \\times 12)$ <marks>1 mark</marks>\n\n- Calculate: $\\mathbf{F_1} \\cdot \\mathbf{F_2} = 15 + 0 + 0 = 15$ <marks>1 mark</marks>\n\n<marks>3 marks total</marks>\n\n<examTip>Remember to include all terms in the dot product calculation, even when some terms equal zero</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 629670,
+        "content": "Using the dot product calculated, determine the cosine of the angle $\\theta$ between the two vectors $\\mathbf{F_1}$ and $\\mathbf{F_2}$.",
+        "markscheme": "Since the markscheme appears incomplete for the question, I'll generate an appropriate markscheme for finding the angle between two vectors using the dot product:\n\n- Identify that $\\cos \\theta = \\frac{15}{65} = \\frac{3}{13}$ from the given equation <marks>1 mark</marks>\n\n- Use inverse cosine (arccos) to find $\\theta$ <marks>1 mark</marks>\n\n- $\\theta = \\arccos(\\frac{3}{13})$ <marks>1 mark</marks>\n\n- $\\theta \\approx 76.7°$ (3 significant figures) <marks>1 mark</marks>\n\n<examTip>Remember to give your answer in degrees and not radians</examTip>\n\n<marks>4 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 629671,
+        "content": "Determine if the angle between the two vectors is within the safe range of $30^\\circ$ to $60^\\circ$.",
+        "markscheme": "- Calculate $\\theta$ using $\\cos^{-1} \\left(\\frac{3}{13}\\right)$ <marks>1 mark</marks>\n\n- $\\theta \\approx 76.7^\\circ$ <marks>1 mark</marks>\n\n- Compare $76.7^\\circ$ with range $[30^\\circ, 60^\\circ]$ <marks>1 mark</marks>\n\n- Conclude angle is not within safe range <marks>1 mark</marks>\n\n<note>Award full marks for correct reasoning and conclusion even if intermediate steps are not shown explicitly</note>\n\n<marks>4 marks total</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 834943,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "2ae8d3a7-a3d1-4b96-85aa-ae7d16528bbc",
+    "specification": "Consider a circle with a diameter $XY$, where $X$ has coordinates $(1, 4, 0)$ and $Y$ has coordinates $(-3, 2, -4)$. The circle forms the base of a right cone whose vertex $Z$ has coordinates $(-1, -1, 0)$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079416,
+        "content": "Find the coordinates of the centre of the circle.",
+        "markscheme": "- Attempt to find midpoint of $X$ and $Y$: $\\left(\\frac{1-3}{2}, \\frac{4+2}{2}, \\frac{0-4}{2}\\right)$ <marks>M1</marks>\n\n- State the coordinates of the centre: $(-1, 3, -2)$ <marks>A1</marks>\n\n2 marks total\n\n<note>Accept vector notation and/or missing brackets.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079417,
+        "content": "Find the radius of the circle.",
+        "markscheme": "- Attempt to find the vector (or distance) from the centre to $X$ (or $Y$): $\\overrightarrow{CX} = (2, 1, 2)$ <marks>M1</marks>\n\n- Calculate the radius: $r = \\sqrt{2^2 + 1^2 + 2^2} = \\sqrt{9} = 3$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079418,
+        "content": "Find the exact volume of the cone.",
+        "markscheme": "- Attempt to find the vector (or distance) from the centre $C$ to the vertex $Z$ <marks>M1</marks>\n\n- State the vector $\\overrightarrow{CZ} = (0, -4, 2)$ <marks>A1</marks>\n\n- Calculate the height (magnitude of $\\overrightarrow{CZ}$): $h = \\sqrt{0^2 + (-4)^2 + 2^2} = \\sqrt{20}$ (or $2\\sqrt{5}$) <marks>M1</marks>\n\n- Calculate the volume using $V = \\frac{1}{3}\\pi r^2 h$: $V = \\frac{1}{3}\\pi (3^2)(2\\sqrt{5}) = 6\\pi\\sqrt{5}$ (or $\\frac{18\\sqrt{5}}{3}\\pi$) <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463472,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "31286d92-04bb-4029-ab18-93a36eb2bcb0",
+    "specification": "The points $A(5, -2, 5)$, $B(5, 4, -1)$, $C(-1, -2, -1)$ and $D(7, -4, -3)$ are the vertices of a right pyramid. The line $L$ passes through the point $D$ and is perpendicular to plane $\\Phi$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079497,
+        "content": "Find the vectors $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$.",
+        "markscheme": "- Finds the vector $\\overrightarrow{AB} = \\begin{pmatrix} 0 \\\\ 6 \\\\ -6 \\end{pmatrix} = 6\\begin{pmatrix} 0 \\\\ 1 \\\\ -1 \\end{pmatrix}$ <marks>A1</marks>\n- Finds the vector $\\overrightarrow{AC} = \\begin{pmatrix} -6 \\\\ 0 \\\\ -6 \\end{pmatrix} = 6\\begin{pmatrix} -1 \\\\ 0 \\\\ -1 \\end{pmatrix}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079498,
+        "content": "Show that the Cartesian equation of the plane $\\Phi$ that contains the triangle $ABC$ is $-x+y+z=-2$.",
+        "markscheme": "- Attempts to find a vector normal to $\\Phi$ <marks>M1</marks>\n- For example, $\\overrightarrow{AB} \\times \\overrightarrow{AC} = \\begin{pmatrix}-36\\\\ 36\\\\ 36\\end{pmatrix} = 36\\begin{pmatrix}-1\\\\ 1\\\\ 1\\end{pmatrix}$ leading to a vector normal to $\\Phi$ is $\\mathbf{n} = \\begin{pmatrix}-1\\\\ 1\\\\ 1\\end{pmatrix}$ <marks>A1</marks>\n\n**EITHER**\n- Substitutes $\\begin{pmatrix}5\\\\ -2\\\\ 5\\end{pmatrix}$ (or $\\begin{pmatrix}5\\\\ 4\\\\ -1\\end{pmatrix}$ or $\\begin{pmatrix}-1\\\\ -2\\\\ -1\\end{pmatrix}$) into $-x+y+z=d$ and attempts to find the value of $d$ <marks>M1</marks>\n- For example, $d=-5-2+5 = -2$\n\n**OR**\n- Attempts to use $\\mathbf{r} \\cdot \\mathbf{n} = \\mathbf{a} \\cdot \\mathbf{n}$ <marks>M1</marks>\n- For example, $\\begin{pmatrix}x\\\\ y\\\\ z\\end{pmatrix} \\cdot \\begin{pmatrix}-1\\\\ 1\\\\ 1\\end{pmatrix} = \\begin{pmatrix}5\\\\ -2\\\\ 5\\end{pmatrix} \\cdot \\begin{pmatrix}-1\\\\ 1\\\\ 1\\end{pmatrix}$\n\n**THEN**\n- Leading to the Cartesian equation of $\\Phi$ as $-x+y+z=-2$ <marks>AG</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079499,
+        "content": "Find a vector equation of the line $L$.",
+        "markscheme": "- States the equation $\\mathbf{r} = \\begin{pmatrix} 7 \\\\ -4 \\\\ -3 \\end{pmatrix} + \\lambda \\begin{pmatrix} -1 \\\\ 1 \\\\ 1 \\end{pmatrix}$, $\\lambda \\in \\mathbb{R}$ <marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079500,
+        "content": "Hence determine the minimum distance, $d_{\\text{min}}$, from $D$ to $\\Phi$.",
+        "markscheme": "- The normal to the plane is $\\mathbf{n}=\\begin{pmatrix} -1 \\\\ 1 \\\\ 1 \\end{pmatrix}$\n- Substitutes $x=7-\\lambda, y=-4+\\lambda, z=-3+\\lambda$ into $-x+y+z=-2$ <marks>M1</marks>\n- $-(7-\\lambda)+(-4+\\lambda)+(-3+\\lambda)=-2$\n- $3\\lambda=12$ <marks>A1</marks>\n- Shows a correct calculation for finding $\\left|4\\begin{pmatrix}-1\\\\1\\\\1\\end{pmatrix}\\right|$ <marks>M1</marks>\n- $d_{\\text{min}}=4\\sqrt{3}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079501,
+        "content": "Use a vector method to show that $B\\hat{A}C = 60^\\circ$.",
+        "markscheme": "- Attempts to use $\\cos B\\hat{A}C = \\frac{\\overrightarrow{AB} \\cdot \\overrightarrow{AC}}{|\\overrightarrow{AB}| \\cdot |\\overrightarrow{AC}|}$ <marks>M1</marks>\n- Substitutes correct values: $\\cos B\\hat{A}C = \\frac{\\begin{pmatrix} 0 \\\\ 6 \\\\ -6 \\end{pmatrix} \\cdot \\begin{pmatrix} -6 \\\\ 0 \\\\ -6 \\end{pmatrix}}{\\sqrt{72} \\times \\sqrt{72}}$ <marks>A1</marks>\n- $\\cos B\\hat{A}C = \\frac{36}{72} = \\frac{1}{2}$ <marks>A1</marks>\n- So $B\\hat{A}C = 60^\\circ$ <marks>AG</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079502,
+        "content": "Find the volume of right pyramid $ABCD$.",
+        "markscheme": "- Let the area of triangle $ABC$ be $A$\n\n**EITHER**\n- Attempts to find $A = \\frac{1}{2}\\left|\\overrightarrow{AB} \\times \\overrightarrow{AC}\\right|$, for example <marks>M1</marks>\n- $A = \\frac{1}{2} \\left|\\begin{pmatrix} -36 \\\\ 36 \\\\ 36 \\end{pmatrix}\\right|$\n\n**OR**\n- Attempts to find $\\frac{1}{2}\\left|\\overrightarrow{AB}\\right|\\left|\\overrightarrow{AC}\\right| \\sin \\theta$, for example <marks>M1</marks>\n- $A = \\frac{1}{2} \\times 6 \\sqrt{2} \\times 6 \\sqrt{2} \\times \\frac{\\sqrt{3}}{2}$ (where $\\sin \\frac{\\pi}{3} = \\frac{\\sqrt{3}}{2}$)\n\n**THEN**\n- $A = 18 \\sqrt{3}$ <marks>A1</marks>\n- Uses $V = \\frac{1}{3}A h$ where $A$ is the area of triangle $ABC$ and $h = d_{\\text{min}}$ <marks>M1</marks>\n- $V = \\frac{1}{3} \\times 18 \\sqrt{3} \\times 4 \\sqrt{3}$\n- $V = 72$ <marks>A1</marks>\n\n4 marks total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463535,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3d2233cf-3617-4d3b-bd15-8b2b652653e1",
+    "specification": "Points:\n\\[\nA(1,1,1),\\ B(4,-2,3),\\ C(2,5,-1).\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062616,
+        "content": "Compute \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AC}\\).",
+        "markscheme": "- \\(\\overrightarrow{AB}=(3,-3,2)\\).  \n- \\(\\overrightarrow{AC}=(1,4,-2)\\). <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062617,
+        "content": "Compute \\(\\angle BAC\\).",
+        "markscheme": "- Dot \\(=3(1)+(-3)(4)+2(-2)=3-12-4=-13.\\)  \n- Magnitudes: \\(\\sqrt{22}\\), \\(\\sqrt{21}\\). <marks>M1</marks>  \n- \\(\\theta\\approx123.3^\\circ.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062618,
+        "content": "Unit vector of \\(\\overrightarrow{AC}-\\overrightarrow{AB}\\).",
+        "markscheme": "- Difference \\(=(-2,7,-4)\\), magnitude \\(\\sqrt{69}\\). <marks>M1M1</marks>  \n- Unit \\(=\\frac{1}{\\sqrt{69}}(-2,7,-4).\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062619,
+        "content": "Distance from \\(B\\) to line \\(AC\\).",
+        "markscheme": "- \\(AB=(3,-3,2)\\), \\(AC=(1,4,-2)\\).  \n- Cross \\(=(2,4,15)\\). <marks>M1</marks>  \n- Distance \\(=\\frac{\\sqrt{4+16+225}}{\\sqrt{21}}\\approx3.48.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454737,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "3ef69f73-bab3-4e7f-a08a-bca4ebc776a8",
+    "specification": "Points:\n\\[\nA(5,-2,0),\\ B(1,4,-3),\\ C(-2,1,5).\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062608,
+        "content": "Find \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\).",
+        "markscheme": "- \\(\\overrightarrow{AB}=(-4,6,-3)\\).  \n- \\(\\overrightarrow{AC}=(-7,3,5)\\). <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062613,
+        "content": "Compute angle \\(BAC\\).",
+        "markscheme": "- Dot \\(=(-4)(-7)+6(3)+(-3)(5)=28+18-15=31.\\)  \n- Magnitudes \\(\\sqrt{61}\\), \\(\\sqrt{83}\\). <marks>M1</marks>  \n- \\(\\theta\\approx48.4^\\circ.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062614,
+        "content": "Unit vector in direction \\(\\overrightarrow{AC}-\\overrightarrow{AB}\\).",
+        "markscheme": "- Difference \\(=(-3,-3,8)\\).  \n- Magnitude \\(\\sqrt{82}\\). <marks>M1M1</marks>  \n- Unit \\(=\\frac{1}{\\sqrt{82}}(-3,-3,8).\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062615,
+        "content": "Distance from \\(A\\) to line \\(BC\\).",
+        "markscheme": "- \\(BC=(-3,-3,8)\\), \\(BA=(-4,6,-3)\\).  \n- Cross \\(=( -33, -1, -30 )\\). <marks>M1</marks>  \n- Distance \\(=\\frac{\\sqrt{33^2+1^2+30^2}}{\\sqrt{82}}\\approx5.02.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454735,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "4609cab9-8ebd-4025-abbe-cf1b91d21e04",
+    "specification": "In the  triangle OAB , let $a=\\overrightarrow{O A}$ and $b=\\overrightarrow{O B}$.\n\nIt is also given that M is the midpoint of AB , while N divides OA in ratio $\\mathrm{ON}: \\mathrm{NA}=2: 1$. Express the following vectors in terms of $a$ and $b$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049194,
+        "content": "$$\\overrightarrow{A B}$$",
+        "markscheme": "$$\\overrightarrow{A B}$ is $\\overrightarrow{A O}+\\overrightarrow{O B}$\n\nThat is $-a+b$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049195,
+        "content": "$$\\overrightarrow{O M}$$",
+        "markscheme": "$$\\overrightarrow{O M}$ is $\\overrightarrow{O A}+\\frac{1}{2} \\overrightarrow{A B}$\n\nThat is $a+\\frac{1}{2}(b-a)$ Or $\\frac{1}{2}(a+b)$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049196,
+        "content": "$$\\overrightarrow{N B}$$",
+        "markscheme": "$$\\overrightarrow{N B}$ is $\\overrightarrow{N O}+\\overrightarrow{O B}$\n\nThat is $-\\frac{2}{3} a+b$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049197,
+        "content": "$$\\overrightarrow{M N}$$",
+        "markscheme": "$$\\overrightarrow{M N}$ is $\\overrightarrow{M O}+\\overrightarrow{O N}$\n\nThat is $-\\frac{1}{2}(a+b)+\\frac{2}{3} a$ Or $\\frac{1}{6} a-\\frac{1}{2} b$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431448,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "4a348765-da59-4028-9c56-4ce97ad16df8",
+    "specification": "Let\n\\[\n\\mathbf{a}=(2,-1,3),\\qquad \\mathbf{b}=(k,4,-2),\\qquad \\mathbf{c}=(1,2,1),\n\\]\nwhere \\(k\\in\\mathbb{R}\\).",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1060888,
+        "content": "Find the value of \\(k\\) for which \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) are perpendicular.",
+        "markscheme": "- For perpendicularity, \\(\\mathbf{a}\\cdot\\mathbf{b}=0.\\) <marks>M1</marks>  \n- \\(2k+(-1)(4)+3(-2)=0\\Rightarrow2k-4-6=0\\Rightarrow k=5.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "scalar_product",
+              "label": "Scalar Product Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify perpendicularity condition",
+                  "content": "To find the value of $k$ for which vectors $\\mathbf{a}$ and $\\mathbf{b}$ are perpendicular, we use the property that the scalar (dot) product of perpendicular vectors is zero.\n\nFrom the **Vectors** section of the data booklet, we have the definition involving the angle $\\theta$:\n\n$$\\mathbf{v}\\cdot\\mathbf{w}=|\\mathbf{v}||\\mathbf{w}|\\cos\\theta$$\n\nSince the vectors are perpendicular, $\\theta = 90^\\circ$ and $\\cos 90^\\circ = 0$, so the condition becomes:\n\n$$\\mathbf{a} \\cdot \\mathbf{b} = 0$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathbf{v}\\cdot\\mathbf{w}=|\\mathbf{v}||\\mathbf{w}|\\cos\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Vectors"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate scalar product",
+                  "content": "We calculate the scalar product using the algebraic component method, where $\\mathbf{a} \\cdot \\mathbf{b} = a_1b_1 + a_2b_2 + a_3b_3$. \n\nSubstituting the given components $\\mathbf{a}=(2,-1,3)$ and $\\mathbf{b}=(k,4,-2)$:\n\n$$\\begin{aligned} \\mathbf{a} \\cdot \\mathbf{b} &= (2)(k) + (-1)(4) + (3)(-2) \\\\ &= 2k - 4 - 6 \\\\ &= 2k - 10 \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "\\mathbf{a}=(2,-1,3)",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "\\mathbf{b}=(k,4,-2)",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for k",
+                  "content": "Set the scalar product equal to zero and solve for $k$:\n\n$$\\begin{aligned} 2k - 10 &= 0 \\\\ 2k &= 10 \\\\ k &= 5 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "2*5 + (-1)*4 + 3*(-2)",
+                        "instructions": "Calculate 2*5 + (-1)*4 + 3*(-2)"
+                      },
+                      "ti84": {
+                        "expression": "2*5 + (-1)*4 + 3*(-2)",
+                        "instructions": "Calculate 2*5 + (-1)*4 + 3*(-2)"
+                      },
+                      "desmos": {
+                        "expression": "2*5 + (-1)*4 + 3*(-2)",
+                        "instructions": "Calculate 2*5 + (-1)*4 + 3*(-2)"
+                      },
+                      "description": "Verify the scalar product is zero when k=5"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State final answer",
+                  "content": "The value of $k$ is **5**.\n\nThis method follows the markscheme requirement where finding $\\mathbf{a}\\cdot\\mathbf{b}=0$ earns the first mark (M1) and the correct value earns the second mark (A1)."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:34:30.520Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1060889,
+        "content": "For this value of \\(k\\), find the exact value of the angle between \\(\\mathbf{b}\\) and \\(\\mathbf{c}\\).",
+        "markscheme": "- With \\(k=5\\), \\(\\mathbf{b}=(5,4,-2).\\)  \n\\(\\mathbf{b}\\cdot\\mathbf{c}=5(1)+4(2)+(-2)(1)=5+8-2=11.\\) <marks>M1</marks>  \n- \\(|\\mathbf{b}|=\\sqrt{5^2+4^2+(-2)^2}=\\sqrt{45}=3\\sqrt{5},\\;\n  |\\mathbf{c}|=\\sqrt{1^2+2^2+1^2}=\\sqrt{6}.\\) <marks>M1</marks>  \n- \\(\\cos\\theta=\\dfrac{11}{3\\sqrt{30}}\\Rightarrow \\theta=\\cos^{-1}\\!\\Big(\\dfrac{11}{3\\sqrt{30}}\\Big).\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1060890,
+        "content": "Show that the three vectors \\(\\mathbf{a},\\mathbf{b},\\mathbf{c}\\) are not coplanar.",
+        "markscheme": "- Compute scalar triple product \\([\\mathbf{a},\\mathbf{b},\\mathbf{c}]\n   =\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c}).\\) <marks>M1</marks>  \n\\[\n\\mathbf{b}\\times\\mathbf{c}\n=\\begin{vmatrix}\n\\mathbf{i}&\\mathbf{j}&\\mathbf{k}\\\\\n5&4&-2\\\\\n1&2&1\n\\end{vmatrix}\n=(4-(-4))\\mathbf{i}-(5-(-2))\\mathbf{j}+(10-4)\\mathbf{k}\n=(8,-7,6).\n\\]\n<marks>M1</marks>  \n\\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})\n=(2)(8)+(-1)(-7)+(3)(6)=16+7+18=41\\ne0.\\)  \nHence not coplanar. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1060891,
+        "content": "Find a unit vector perpendicular to both \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) (for \\(k=5\\)), giving exact surd form.",
+        "markscheme": "- \\(\\mathbf{a}\\times\\mathbf{b}=\n\\begin{vmatrix}\n\\mathbf{i}&\\mathbf{j}&\\mathbf{k}\\\\\n2&-1&3\\\\\n5&4&-2\n\\end{vmatrix}\n=( (-1)(-2)-3(4) )\\mathbf{i}\n-(2(-2)-3(5))\\mathbf{j}\n+(2(4)-(-1)(5))\\mathbf{k}\n=(-10,19,13).\n\\) <marks>M1</marks>  \n- Magnitude \\(=\\sqrt{(-10)^2+19^2+13^2}=\\sqrt{630}=3\\sqrt{70}.\\) <marks>M1</marks>  \n- Unit vector \\(=\\dfrac{1}{3\\sqrt{70}}(-10,19,13).\\) <marks>A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1060892,
+        "content": "Prove that the angle between \\(\\mathbf{a}\\times\\mathbf{b}\\) and \\(\\mathbf{c}\\) satisfies  \n\\[\n\\cos\\phi=\\frac{[\\mathbf{a},\\mathbf{b},\\mathbf{c}]}{|\\mathbf{a}\\times\\mathbf{b}|\\,|\\mathbf{c}|}.\n\\]",
+        "markscheme": "- From definition, \\(\\cos\\phi=\\dfrac{(\\mathbf{a}\\times\\mathbf{b})\\cdot\\mathbf{c}}\n{|\\mathbf{a}\\times\\mathbf{b}||\\mathbf{c}|}.\\) <marks>M1</marks>  \n- Recognize numerator as scalar triple product \\([\\mathbf{a},\\mathbf{b},\\mathbf{c}].\\) <marks>M1</marks>  \n- Substitute to obtain required identity. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "dot-product-definition",
+              "label": "Using Dot Product Definition",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the relevant vectors",
+                  "content": "We need to find the relationship for the angle $\\phi$ between two specific vector quantities:\n1. The cross product vector $\\mathbf{a}\\times\\mathbf{b}$\n2. The vector $\\mathbf{c}$\n\nLet's treat $\\mathbf{a}\\times\\mathbf{b}$ as a single vector for this proof."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply dot product formula",
+                  "content": "We use the geometric definition of the scalar (dot) product found in the data booklet. For any two vectors $\\mathbf{v}$ and $\\mathbf{w}$ with an angle $\\theta$ between them:\n\n$$ \\mathbf{v}\\cdot\\mathbf{w}=|\\mathbf{v}||\\mathbf{w}|\\cos\\theta $$\n\nSubstitute $\\mathbf{v} = \\mathbf{a}\\times\\mathbf{b}$, $\\mathbf{w} = \\mathbf{c}$, and $\\theta = \\phi$:\n\n$$ (\\mathbf{a}\\times\\mathbf{b})\\cdot\\mathbf{c} = |\\mathbf{a}\\times\\mathbf{b}||\\mathbf{c}|\\cos\\phi $$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathbf{v}\\cdot\\mathbf{w}=|\\mathbf{v}||\\mathbf{w}|\\cos\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Vectors"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Isolate the cosine term",
+                  "content": "To solve for $\\cos\\phi$, we divide both sides by the magnitudes $|\\mathbf{a}\\times\\mathbf{b}|$ and $|\\mathbf{c}|$:\n\n$$ \\cos\\phi = \\frac{(\\mathbf{a}\\times\\mathbf{b})\\cdot\\mathbf{c}}{|\\mathbf{a}\\times\\mathbf{b}||\\mathbf{c}|} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Use scalar triple product",
+                  "content": "The numerator $(\\mathbf{a}\\times\\mathbf{b})\\cdot\\mathbf{c}$ is the definition of the **scalar triple product**. In vector algebra, this is denoted as $[\\mathbf{a},\\mathbf{b},\\mathbf{c}]$.\n\nTherefore, we can write:\n$$ (\\mathbf{a}\\times\\mathbf{b})\\cdot\\mathbf{c} = [\\mathbf{a},\\mathbf{b},\\mathbf{c}] $$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Conclude the proof",
+                  "content": "Substitute $[\\mathbf{a},\\mathbf{b},\\mathbf{c}]$ back into the equation from Step 2 to obtain the required result:\n\n$$ \\cos\\phi = \\frac{[\\mathbf{a},\\mathbf{b},\\mathbf{c}]}{|\\mathbf{a}\\times\\mathbf{b}||\\mathbf{c}|} $$\n\nThis completes the proof."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:36:00.559Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451208,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "517a78c2-032d-403f-87c5-9b6b4d5309e3",
+    "specification": "Let  \n\\[\nA(4,-1,2),\\; B(7,3,-4),\\; C(1,6,0).\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062624,
+        "content": "Compute \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\).",
+        "markscheme": "- \\(\\overrightarrow{AB}=(3,4,-6)\\). <marks>M1A1</marks>  \n- \\(\\overrightarrow{AC}=(-3,7,-2)\\). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062625,
+        "content": "Compute \\(\\angle BAC\\) to 3 s.f.",
+        "markscheme": "- Dot \\(=3(-3)+4(7)+(-6)(-2)=-9+28+12=31.\\) <marks>M1A1</marks>  \n- Magnitudes \\(=\\sqrt{61}\\) and \\(\\sqrt{62}\\). <marks>M1</marks>  \n- \\(\\theta=\\cos^{-1}(31/\\sqrt{3782})\\approx47.5^\\circ.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062626,
+        "content": "Find unit vector in direction \\(\\overrightarrow{AB}+\\overrightarrow{AC}\\).",
+        "markscheme": "- Sum \\(=(0,11,-8)\\). <marks>M1</marks>  \n- Magnitude \\(=\\sqrt{185}.\\) <marks>M1</marks>  \n- Unit \\(=\\frac{1}{\\sqrt{185}}(0,11,-8).\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062627,
+        "content": "Distance from \\(A\\) to line \\(BC\\).",
+        "markscheme": "- \\(BC=(-6,3,4)\\), \\(BA=(-3,-4,6)\\). <marks>M1</marks>  \n- Cross \\(=( -34,-12,-33 )\\), magnitude \\(\\sqrt{2317}.\\) <marks>M1</marks>  \n- Distance \\(=\\frac{\\sqrt{2317}}{\\sqrt{61}}\\approx6.15.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454739,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "525c20c4-8224-4570-8fa7-00f48788a019",
+    "specification": "In the following diagram OBCA is a square of side 5 cm while ACDE is a rectangle of length 10 cm and width 5 cm . Let $a=\\overrightarrow{O A}$ and $b=\\overrightarrow{O B}$\n![](https://cdn.mathpix.com/cropped/2025_08_30_2d6a99a7614d7aca6beeg-03.jpg?height=715&width=1370&top_left_y=779&top_left_x=319)\n\nExpress the following vectors in terms of $a$ and $b$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049165,
+        "content": "$$\\overrightarrow{A B}$$",
+        "markscheme": "Vector $\\overrightarrow{A B}$ is $b-a$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049166,
+        "content": "$$\\overrightarrow{C E}$$",
+        "markscheme": "Vector $\\overrightarrow{C E}$ is $2 a-b$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049167,
+        "content": "$$\\overrightarrow{B E}$$",
+        "markscheme": "Vector $\\overrightarrow{B E}$ is $3 a-b$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049168,
+        "content": "$$\\overrightarrow{E C}$$",
+        "markscheme": "Vector $\\overrightarrow{E C}$ is $-2 a+b$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431438,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "32f94182-5584-48dd-9c0c-fe88f224855e",
+    "specification": "Consider two planes $\\Pi_1$ and $\\Pi_2$ with equations:\n$$\n\\Pi_1: 2x + 3y - z = 4\n$$\n$$\n\\Pi_2: -x + 2y + 2z = 6\n$$",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1080006,
+        "content": "Find the angle between the two planes.",
+        "markscheme": "- Identify normal vectors from plane equations:\n$\\vec{n_1} = \\begin{pmatrix}2\\\\3\\\\-1\\end{pmatrix}$ and $\\vec{n_2} = \\begin{pmatrix}-1\\\\2\\\\2\\end{pmatrix}$\n\n- Attempt to use the dot product formula:\n$\\cos \\theta = \\frac{\\vec{n_1} \\cdot \\vec{n_2}}{|\\vec{n_1}||\\vec{n_2}|}$ <marks>M1</marks>\n\n- Calculate dot product and magnitudes:\n$\\vec{n_1} \\cdot \\vec{n_2} = 2(-1) + 3(2) + (-1)(2) = 2$\n$|\\vec{n_1}| = \\sqrt{2^2 + 3^2 + (-1)^2} = \\sqrt{14}$\n$|\\vec{n_2}| = \\sqrt{(-1)^2 + 2^2 + 2^2} = \\sqrt{9} = 3$ <marks>A1</marks>\n\n- Calculate final answer:\n$\\theta = \\arccos\\left(\\frac{2}{3\\sqrt{14}}\\right) \\approx 79.7^\\circ$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080007,
+        "content": "Find a point that lies on both planes.",
+        "markscheme": "- Multiply Equation (1) by 2:\n$4x + 6y - 2z = 8 \\quad (1')$\n\n- Add Equation (2) and (1') to eliminate $z$:\n$-x + 2y + 2z + 4x + 6y - 2z = 6 + 8$\n$3x + 8y = 14 \\quad (3)$\n\n- Let $x = 0$ and solve for $y$:\nSubstitute $x = 0$ into $(3)$:\n$8y = 14 \\quad \\Rightarrow \\quad y = \\frac{7}{4}$ <marks>A1</marks>\n\n- Substitute $x = 0$ and $y = \\frac{7}{4}$ into $\\Pi_2$:\n$-0 + 2\\left(\\frac{7}{4}\\right) + 2z = 6$\n$2z = 6 - \\frac{7}{2} = \\frac{5}{2} \\quad \\Rightarrow \\quad z = \\frac{5}{4}$ <marks>A1</marks>\n\n- Verify the point satisfies both original equations:\nFor $\\Pi_1$: $2(0) + 3\\left(\\frac{7}{4}\\right) - \\frac{5}{4} = \\frac{21-5}{4} = 4$\nFor $\\Pi_2$: $-0 + 2\\left(\\frac{7}{4}\\right) + 2\\left(\\frac{5}{4}\\right) = \\frac{14+10}{4} = 6$\nBoth equations are satisfied. <marks>A1</marks>\n\n- State final answer:\nThe point $\\left(0, \\frac{7}{4}, \\frac{5}{4}\\right)$ lies on both planes.\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080008,
+        "content": "Find a direction vector of the line of intersection of these planes.",
+        "markscheme": "- Recognize direction vector is the cross product of normal vectors:\n$\\vec{d} = \\vec{n}_1 \\times \\vec{n}_2$\n\n- Set up the determinant to compute the cross product:\n$\\vec{d} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 2 & 3 & -1 \\\\ -1 & 2 & 2 \\end{vmatrix}$ <marks>M1</marks>\n\n- Expand the determinant:\n$\\vec{d} = \\begin{pmatrix} 3(2) - (-1)(2) \\\\ (-1)(-1) - 2(2) \\\\ 2(2) - 3(-1) \\end{pmatrix} = \\begin{pmatrix} 6 - (-2) \\\\ 1 - 4 \\\\ 4 - (-3) \\end{pmatrix}$ <marks>M1</marks>\n\n- State final answer:\n$\\vec{d} = \\begin{pmatrix} 8 \\\\ -3 \\\\ 7 \\end{pmatrix}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463921,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3581b1a1-4d65-45b0-a65e-f68c07032607",
+    "specification": "Consider the line $L_1$ given by the vector equation $\\mathbf{r} = \\begin{pmatrix} 8 \\\\ 4 \\\\ 9 \\end{pmatrix} + \\lambda \\begin{pmatrix} 2 \\\\ 3 \\\\ 9 \\end{pmatrix}$ and the plane $\\pi$ given by the equation $2x - y + 3z = 12$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079961,
+        "content": "Find the point of intersection between the line $L_1$ and the plane $\\pi$.",
+        "markscheme": "- Substitute line equation into plane equation: $2(8 + 2\\lambda) - (4 + 3\\lambda) + 3(9 + 9\\lambda) = 12$\n- Expand and simplify: $16 + 4\\lambda - 4 - 3\\lambda + 27 + 27\\lambda = 12$\n- Collect terms: $28\\lambda + 39 = 12$\n- Solve for $\\lambda$: $\\lambda = -\\frac{27}{28}$ <marks>A1</marks>\n- Substitute $\\lambda$ into line equation: $x = 8 + 2\\left(-\\frac{27}{28}\\right)$, $y = 4 + 3\\left(-\\frac{27}{28}\\right)$, $z = 9 + 9\\left(-\\frac{27}{28}\\right)$ <marks>M1</marks>\n- State point of intersection: $P\\left(\\frac{85}{14}, \\frac{31}{28}, \\frac{9}{28}\\right)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079962,
+        "content": "Determine if the line $L_1$ is parallel, perpendicular, or neither to the plane $\\pi$.",
+        "markscheme": "- Identify direction vector $\\mathbf{d}$ and normal vector $\\mathbf{n}$: $\\mathbf{d} = \\begin{pmatrix} 2 \\\\ 3 \\\\ 9 \\end{pmatrix}$, $\\mathbf{n} = \\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}$ <marks>A1</marks>\n- Calculate scalar product $\\mathbf{d} \\cdot \\mathbf{n}$: $(2)(2) + (3)(-1) + (9)(3) = 28$ <marks>M1</marks>\n- Check for parallel/perpendicular: $\\mathbf{d} \\cdot \\mathbf{n} \\neq 0$ (not parallel) and $\\mathbf{d} \\neq k\\mathbf{n}$ (not perpendicular) <marks>A1</marks>\n- Conclude line is neither parallel nor perpendicular to the plane <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463884,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "37d874ce-0f85-483f-ab25-ef3dd230f090",
+    "specification": "Consider the line $L_1$ given by the equation $\\mathbf{r} = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix} + \\lambda \\begin{pmatrix} 4 \\\\ -1 \\\\ 2 \\end{pmatrix}$ and the plane $\\pi$ given by the equation $2x - y + z = 5$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066516,
+        "content": "Find the point of intersection of the line $L_1$ and the plane $\\pi$.",
+        "markscheme": "- Substitute the line components into the plane equation: $2(1 + 4\\lambda) - (2 - \\lambda) + (3 + 2\\lambda) = 5$ <marks>M1</marks>\n\n- Simplify the equation: $3 + 11\\lambda = 5 \\Rightarrow 11\\lambda = 2$ <marks>A1</marks>\n\n- Solve for $\\lambda$: $\\lambda = \\frac{2}{11}$ <marks>A1</marks>\n\n- Substitute $\\lambda$ to find the point of intersection: $\\mathbf{P} = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix} + \\frac{2}{11}\\begin{pmatrix} 4 \\\\ -1 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} \\frac{19}{11} \\\\ \\frac{20}{11} \\\\ \\frac{37}{11} \\end{pmatrix}$ <marks>A1</marks>\n\n4 marks total\n\n<note>Accept decimal approximation $\\mathbf{P} \\approx \\begin{pmatrix} 1.73 \\\\ 1.82 \\\\ 3.36 \\end{pmatrix}$</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066517,
+        "content": "Determine if the line $L_1$ is parallel, perpendicular, or neither to the normal of the plane $\\pi$.",
+        "markscheme": "- Identify the direction vector $\\mathbf{d} = \\begin{pmatrix} 4 \\\\ -1 \\\\ 2 \\end{pmatrix}$ and normal vector $\\mathbf{n} = \\begin{pmatrix} 2 \\\\ -1 \\\\ 1 \\end{pmatrix}$ <marks>A1</marks>\n\n- Attempt the scalar product $\\mathbf{d} \\cdot \\mathbf{n}$: $(4)(2) + (-1)(-1) + (2)(1)$ <marks>M1</marks>\n\n- Calculate the scalar product: $8 + 1 + 2 = 11$ <marks>A1</marks>\n\n- State valid reasoning ($\\mathbf{d} \\cdot \\mathbf{n} \\neq 0$ and $\\mathbf{d} \\neq k\\mathbf{n}$) and conclude **neither** <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456209,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "4d78c59a-9b7f-4b18-adc6-3a9fc232e865",
+    "specification": "The vectors $\\mathbf{u}$ and $\\mathbf{v}$ are given by $\\mathbf{u}=3\\mathbf{i}+5\\mathbf{j}$ and $\\mathbf{v}=\\mathbf{i}-2\\mathbf{j}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079276,
+        "content": "Find scalars $a$ and $b$ such that $a(\\mathbf{u}+\\mathbf{v})=8\\mathbf{i}+(b-2)\\mathbf{j}$.",
+        "markscheme": "- **State** the vectors in column form:\n  $$\\mathbf{u} = \\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix}, \\quad \\mathbf{v} = \\begin{pmatrix} 1 \\\\ -2 \\end{pmatrix}$$\n\n- **Substitute** the vectors into the equation:\n  $$a\\left[\\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix} + \\begin{pmatrix} 1 \\\\ -2 \\end{pmatrix}\\right] = \\begin{pmatrix} 8 \\\\ b-2 \\end{pmatrix}$$ <marks>M1</marks>\n\n- **Simplify** the vector sum:\n  $$a\\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} 8 \\\\ b-2 \\end{pmatrix}$$ <marks>A1</marks>\n\n- **Equate** the components to form a system of equations:\n  $$4a = 8 \\quad \\text{and} \\quad 3a = b - 2$$\n\n- **Calculate** the value of $a$:\n  $$a = 2$$ <marks>A1</marks>\n\n- **Calculate** the value of $b$:\n  $$3(2) = b - 2 \\implies b = 8$$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463361,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5ef96507-494d-4b3d-aad9-5cf5dccc7051",
+    "specification": "The vectors $\\vec{i}, \\vec{j}$ are unit vectors along $x$ - axis and $y$ - axis respectively. The vectors $\\vec{u}=-\\vec{i}+2 \\vec{j}, \\vec{v}=3 \\vec{i}+5 \\vec{j}$ are given.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049192,
+        "content": "Find $\\vec{u}+2 \\vec{v}$ in terms of $\\vec{i}$ and $\\vec{j}$.",
+        "markscheme": "$$\\vec{u}+2 \\vec{v}$ is $5 \\vec{i}+12 \\vec{j}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049193,
+        "content": "Find $\\vec{w}$ in terms of $\\vec{i}$ and $\\vec{j}$, where $\\vec{w}$ has the same direction as $\\vec{u}+2 \\vec{v}$, and has a magnitude of 26 .",
+        "markscheme": "Magnitude of $\\vec{u}+2 \\vec{v}$ is $\\sqrt{5^{2}+12^{2}}$, that is $13 \\quad$ <marks>M1</marks>\n\nVector $\\vec{w}$ is $\\frac{26}{13}(\\vec{u}+2 \\vec{v})$\n<marks>A1</marks>\n\nThat is $2(5 \\vec{i}+12 \\vec{j})$\n\n$10 \\vec{i}+24 \\vec{j}$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431447,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6e1ed232-4d3a-49c0-810b-f51dd154044c",
+    "specification": "Points:  \n\\[\nA(2,4,-1),\\ B(5,-1,3),\\ C(9,2,0).\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062598,
+        "content": "Compute \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AC}\\).",
+        "markscheme": "- \\(\\overrightarrow{AB}=(3,-5,4)\\).  \n- \\(\\overrightarrow{AC}=(7,-2,1)\\). <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062602,
+        "content": "Angle at \\(A\\).",
+        "markscheme": "- Dot: \\(3(7)+(-5)(-2)+4(1)=21+10+4=35.\\)  \n- Magnitudes: \\(\\sqrt{50}\\), \\(\\sqrt{54}\\). <marks>M1</marks>  \n- \\(\\theta=\\cos^{-1}(35/\\sqrt{2700})\\approx40.2^\\circ.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062603,
+        "content": "Unit vector along \\(\\overrightarrow{AC}-\\overrightarrow{AB}\\).",
+        "markscheme": "- Difference \\(=(4,3,-3)\\). <marks>M1</marks>  \n- Magnitude \\(\\sqrt{34}\\). <marks>M1</marks>  \n- Unit \\(=\\frac{1}{\\sqrt{34}}(4,3,-3).\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062604,
+        "content": "Distance from \\(B\\) to line \\(AC\\).",
+        "markscheme": "- \\(AC=(7,-2,1)\\), \\(AB=(3,-5,4)\\).  \n- Cross \\(=( -3,25,-31 )\\). <marks>M1</marks>  \n- \\(\\frac{\\sqrt{3^2+25^2+31^2}}{\\sqrt{54}}\\approx6.20.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454734,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8ae51ca0-4e99-45c2-adfa-1be0033e22eb",
+    "specification": "Points:  \n\\[\nA(3,-3,2),\\ B(6,-1,5),\\ C(1,4,-2).\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062628,
+        "content": "Find \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AC}\\).",
+        "markscheme": "- \\(\\overrightarrow{AB}=(3,2,3)\\).  \n- \\(\\overrightarrow{AC}=(-2,7,-4)\\). <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062630,
+        "content": "Angle \\(BAC\\).",
+        "markscheme": "- Dot \\(=3(-2)+2(7)+3(-4)=-6+14-12=-4.\\)  \n- Magnitudes: \\(\\sqrt{22}\\), \\(\\sqrt{69}\\). <marks>M1</marks>  \n- \\(\\theta\\approx98.1^\\circ.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062631,
+        "content": "Unit vector in direction of \\(\\overrightarrow{AB}+\\overrightarrow{AC}\\).",
+        "markscheme": "- Sum \\(=(1,9,-1)\\).  \n- Magnitude \\(\\sqrt{83}\\). <marks>M1M1</marks>  \n- Unit \\(=\\frac{1}{\\sqrt{83}}(1,9,-1).\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062632,
+        "content": "Distance from \\(C\\) to line \\(AB\\).",
+        "markscheme": "- \\(AB=(3,2,3)\\), \\(AC=(-2,7,-4)\\).  \n- Cross \\(=( -29, -2, 23 )\\). <marks>M1</marks>  \n- Distance \\(\\approx\\frac{\\sqrt{29^2+2^2+23^2}}{\\sqrt{22}}=6.48.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454740,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "5ff1d23b-b0b6-4eb7-92c7-349d2ce1feb4",
+    "specification": "Consider a line $L$ and a plane $P$ in a three-dimensional space.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079946,
+        "content": "The line $L$ is given by the parametric equations $x = 2 + t$, $y = 3 - 2t$, $z = 1 + 4t$. The plane $P$ is given by the equation $2x - y + z = 5$. Find the point of intersection of the line $L$ and the plane $P$.",
+        "markscheme": "- **Substitute parametric equations into plane equation**:\n  $$2(2 + t) - (3 - 2t) + (1 + 4t) = 5$$ <marks>M1</marks>\n\n- **Simplify and solve for $t$**:\n  $$4 + 2t - 3 + 2t + 1 + 4t = 5 \\implies 8t + 2 = 5 \\implies 8t = 3 \\implies t = \\frac{3}{8}$$ <marks>A1</marks>\n\n- **Substitute $t = \\frac{3}{8}$ into the parametric equations**:\n  $$x = 2 + \\frac{3}{8} = \\frac{19}{8}, \\quad y = 3 - 2\\left(\\frac{3}{8}\\right) = \\frac{9}{4}, \\quad z = 1 + 4\\left(\\frac{3}{8}\\right) = \\frac{5}{2}$$\n\n- **State the point of intersection**:\n  $$\\left(\\frac{19}{8}, \\frac{9}{4}, \\frac{5}{2}\\right)$$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079947,
+        "content": "Determine whether the line $L$ is parallel, perpendicular, or neither to the normal vector of the plane $P$.",
+        "markscheme": "- **Calculate scalar product** of direction vector $\\mathbf{d}$ and normal vector $\\mathbf{n}$:\n  $$\\mathbf{d} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 4 \\end{pmatrix}, \\quad \\mathbf{n} = \\begin{pmatrix} 2 \\\\ -1 \\\\ 1 \\end{pmatrix}$$\n  $$\\mathbf{d} \\cdot \\mathbf{n} = 1(2) + (-2)(-1) + 4(1) = 8$$ <marks>M1</marks>\n\n- **Conclusion for perpendicular**:\n  Since $\\mathbf{d} \\cdot \\mathbf{n} \\neq 0$, the line is not perpendicular to the normal vector. <marks>A1</marks>\n\n- **Conclusion for parallel**:\n  The vector $\\mathbf{d}$ is not a scalar multiple of $\\mathbf{n}$, so the line is not parallel to the normal vector.\n  **Conclusion**: Neither parallel nor perpendicular. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463873,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "61088f35-5332-4324-b484-02becaa953d1",
+    "specification": "The points $P$, $Q$, $R$ and $S$ have position vectors $\\mathbf{p}$, $\\mathbf{q}$, $\\mathbf{r}$ and $\\mathbf{s}$, relative to the origin $O$.\n\nIt is given that $\\vec{PQ} = \\vec{SR}$.\n\nThe position vectors $\\vec{OP}$, $\\vec{OQ}$, $\\vec{OR}$ and $\\vec{OS}$ are given by\n$$\n\\begin{aligned}\n\\mathbf{p} &= \\mathbf{i} + 2\\mathbf{j} - 3\\mathbf{k} \\\\\n\\mathbf{q} &= 3\\mathbf{i} - \\mathbf{j} + p\\mathbf{k} \\\\\n\\mathbf{r} &= q\\mathbf{i} + \\mathbf{j} + 2\\mathbf{k} \\\\\n\\mathbf{s} &= -\\mathbf{i} + r\\mathbf{j} - 2\\mathbf{k}\n\\end{aligned}\n$$\nwhere $p$, $q$ and $r$ are constants.\n\nThe point where the diagonals of $PQRS$ intersect is denoted by $T$.\n\nThe plane $\\Pi$ cuts the $x$, $y$ and $z$ axes at $U$, $V$ and $W$ respectively.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067778,
+        "content": "Explain why $PQRS$ is a parallelogram.",
+        "markscheme": "- State that a pair of opposite sides have equal length and are parallel <marks>R1</marks>\n- Conclude hence $PQRS$ is a parallelogram <marks>AG</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "vector_properties_sides",
+              "label": "Equal and Parallel Sides",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the vector equation",
+                  "content": "The question states that the vector connecting $P$ to $Q$ is equal to the vector connecting $S$ to $R$. \n\n$$\\vec{PQ} = \\vec{SR}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$\\vec{PQ} = \\vec{SR}$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Interpret vector equality",
+                  "content": "By definition, if two vectors are equal, they must have the **same magnitude** and the **same direction**.\n\nThis implies two geometric properties for the quadrilateral $PQRS$:\n1. The length of side $PQ$ is equal to the length of side $SR$ ($|\\vec{PQ}| = |\\vec{SR}|$).\n2. The side $PQ$ is parallel to the side $SR$ ($PQ \\parallel SR$).",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the conclusion",
+                  "content": "A quadrilateral with one pair of opposite sides that are both **equal in length** and **parallel** is a parallelogram.\n\nTherefore, $PQRS$ is a parallelogram.",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "vector_properties_diagonals",
+              "label": "Diagonals Bisecting",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Express vectors in terms of position vectors",
+                  "content": "To show that $PQRS$ is a parallelogram using the diagonals method, we first express the given vector equality in terms of position vectors relative to the origin $O$. Recall that $\\vec{AB} = \\mathbf{b} - \\mathbf{a}$.\n\nGiven $\\vec{PQ} = \\vec{SR}$, we write:\n$$\\mathbf{q} - \\mathbf{p} = \\mathbf{r} - \\mathbf{s}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "\\vec{PQ} = \\vec{SR}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Rearrange the vector equation",
+                  "content": "We rearrange the equation to group the position vectors of opposite vertices ($P$ and $R$, $Q$ and $S$) together. By adding $\\mathbf{p}$ and $\\mathbf{s}$ to both sides, we get:\n$$\\mathbf{p} + \\mathbf{r} = \\mathbf{q} + \\mathbf{s}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify the common midpoint",
+                  "content": "Dividing the entire equation by 2 gives the formula for the midpoints of the diagonals:\n$$\\frac{\\mathbf{p} + \\mathbf{r}}{2} = \\frac{\\mathbf{q} + \\mathbf{s}}{2}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Conclusion",
+                  "content": "The equation shows that the midpoint of the diagonal $PR$ is the same as the midpoint of the diagonal $QS$. Since the diagonals bisect each other (intersect at their midpoints), $PQRS$ is a parallelogram.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:37:34.755Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1067779,
+        "content": "Using vector algebra, show that $\\vec{PS} = \\vec{QR}$.",
+        "markscheme": "- Attempt to rewrite the given information in vector form <marks>M1</marks>\n- $\\mathbf{q} - \\mathbf{p} = \\mathbf{r} - \\mathbf{s}$ <marks>A1</marks>\n- Rearrange to obtain $\\mathbf{s} - \\mathbf{p} = \\mathbf{r} - \\mathbf{q}$ <marks>M1</marks>\n- Conclude hence $\\vec{PS} = \\vec{QR}$ <marks>AG</marks>\n\n3 marks total\n\n<note>Candidates may correctly answer Part 1 by answering Part 2 correctly and then deducing there are two pairs of parallel sides.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067780,
+        "content": "Show that $p = 1$, $q = 1$ and $r = 4$.",
+        "markscheme": "**EITHER**\n- Use of $\\vec{PQ} = \\vec{SR}$ <marks>M1</marks>\n- $\\begin{pmatrix} 2 \\\\ -3 \\\\ p+3 \\end{pmatrix} = \\begin{pmatrix} q+1 \\\\ 1-r \\\\ 4 \\end{pmatrix}$ <marks>A1A1</marks>\n\n**OR**\n- Use of $\\vec{PS} = \\vec{QR}$ <marks>M1</marks>\n- $\\begin{pmatrix} -2 \\\\ r-2 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} q-3 \\\\ 2 \\\\ 2-p \\end{pmatrix}$ <marks>A1A1</marks>\n\n**THEN**\n- Attempt to compare coefficients of $\\mathbf{i}$, $\\mathbf{j}$, and $\\mathbf{k}$ in their equation (or statement to that effect) <marks>M1</marks>\n- Clear demonstration that the given values satisfy their equation <marks>A1</marks>\n- State $p=1, q=1, r=4$ <marks>AG</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067781,
+        "content": "Find the area of the parallelogram $PQRS$.",
+        "markscheme": "- Attempt at computing $\\vec{PQ} \\times \\vec{PS}$ (or equivalent) <marks>M1</marks>\n- $\\begin{pmatrix} -11 \\\\ -10 \\\\ -2 \\end{pmatrix}$ <marks>A1</marks>\n- Calculate area magnitude: Area $= |\\vec{PQ} \\times \\vec{PS}| (= \\sqrt{225})$ <marks>M1</marks>\n- State area: $15$ <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067782,
+        "content": "Find the vector equation of the straight line passing through $T$ and normal to the plane $\\Pi$ containing $PQRS$.",
+        "markscheme": "- Valid attempt to find $OT = (\\frac{1}{2}(\\mathbf{p} + \\mathbf{r}))$ <marks>M1</marks>\n- Obtain $\\begin{pmatrix} 1 \\\\ \\frac{3}{2} \\\\ -\\frac{1}{2} \\end{pmatrix}$ <marks>A1</marks>\n- State the equation: $\\mathbf{r} = \\begin{pmatrix} 1 \\\\ \\frac{3}{2} \\\\ -\\frac{1}{2} \\end{pmatrix} + t\\begin{pmatrix} 11 \\\\ 10 \\\\ 2 \\end{pmatrix}$ (or equivalent) <marks>M1 A1</marks>\n\n4 marks total\n\n<note>Award maximum M1A0 if 'r = ...' (or equivalent) is not seen.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067783,
+        "content": "Find the Cartesian equation of $\\Pi$.",
+        "markscheme": "- Attempt to obtain the equation of the plane in the form $ax + by + cz = d$ <marks>M1</marks>\n- State equation: $11x + 10y + 2z = 25$ <marks>A1 A1</marks>\n\n3 marks total\n\n<note>First A1 for right hand side, second A1 for left hand side.</note>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067784,
+        "content": "Find the coordinates of $U$, $V$ and $W$.",
+        "markscheme": "- Set two coordinates equal to zero <marks>M1</marks>\n- State coordinates: $U(\\frac{25}{11}, 0, 0), V(0, \\frac{5}{2}, 0), W(0, 0, \\frac{25}{2})$ <marks>A1</marks>\n\n2 marks total",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067785,
+        "content": "Find $VW$.",
+        "markscheme": "- Calculate distance: $VW = \\sqrt{\\left(\\frac{5}{2}\\right)^2 + \\left(\\frac{25}{2}\\right)^2}$ <marks>M1</marks>\n- State final answer: $= \\sqrt{\\frac{325}{2}} \\left(= \\frac{5\\sqrt{104}}{4} = \\frac{5\\sqrt{26}}{2} \\right)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 7,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "distance-formula",
+              "label": "Distance Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify coordinates of V and W",
+                  "content": "To find the distance $VW$, we first need the coordinates of the points where the plane $\\Pi$ intersects the axes. Based on previous parts of the question, the equation of the plane $\\Pi$ containing the parallelogram $PQRS$ is:\n\n$$11x + 10y + 2z = 25$$\n\nWe determine the coordinates of $V$ (on the $y$-axis) and $W$ (on the $z$-axis) by setting the other variables to zero:\n\n*   **For $V$ ($y$-intercept):** Set $x=0$ and $z=0$.\n    $$10y = 25 \\implies y = \\frac{25}{10} = \\frac{5}{2}$$\n    So, $V\\left(0, \\frac{5}{2}, 0\\right)$.\n\n*   **For $W$ ($z$-intercept):** Set $x=0$ and $y=0$.\n    $$2z = 25 \\implies z = \\frac{25}{2}$$\n    So, $W\\left(0, 0, \\frac{25}{2}\\right)$.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "The plane $\\Pi$ cuts the $x$, $y$ and $z$ axes at $U$, $V$ and $W$ respectively",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply the distance formula",
+                  "content": "The distance between two points in 3D space is given by the magnitude of the vector joining them, or the distance formula:\n\n$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$$\n\nSubstitute the coordinates of $V\\left(0, \\frac{5}{2}, 0\\right)$ and $W\\left(0, 0, \\frac{25}{2}\\right)$:\n\n$$VW = \\sqrt{(0 - 0)^2 + \\left(0 - \\frac{5}{2}\\right)^2 + \\left(\\frac{25}{2} - 0\\right)^2}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$|\\mathbf{v}|=\\sqrt{v_{1}^{2}+v_{2}^{2}+v_{3}^{2}}$$ref",
+                      "location": "data_booklet",
+                      "sectionName": "Vectors"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the squares",
+                  "content": "Compute the squares inside the square root:\n\n$$VW = \\sqrt{0 + \\left(-\\frac{5}{2}\\right)^2 + \\left(\\frac{25}{2}\\right)^2}$$\n\n$$VW = \\sqrt{\\frac{25}{4} + \\frac{625}{4}}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(5/2)^2 + (25/2)^2",
+                        "instructions": "Enter the expression:"
+                      },
+                      "ti84": {
+                        "expression": "(5/2)^2 + (25/2)^2",
+                        "instructions": "Enter the expression:"
+                      },
+                      "desmos": {
+                        "expression": "(5/2)^2 + (25/2)^2",
+                        "instructions": "Type:"
+                      },
+                      "description": "Calculate sum of squares"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify final answer",
+                  "content": "Combine the fractions and simplify the radical:\n\n$$VW = \\sqrt{\\frac{650}{4}} = \\sqrt{\\frac{325}{2}}$$\n\nThis can be further simplified by recognizing that $325 = 25 \\times 13$:\n\n$$VW = \\sqrt{\\frac{25 \\times 13}{2}} = 5\\sqrt{\\frac{13}{2}}$$\n\nRationalizing the denominator gives the final form:\n\n$$VW = 5\\frac{\\sqrt{13} \\cdot \\sqrt{2}}{2} = \\frac{5\\sqrt{26}}{2}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(325/2)",
+                        "instructions": "Check the decimal value matches:"
+                      },
+                      "ti84": {
+                        "expression": "sqrt(325/2)",
+                        "instructions": "Check the decimal value matches:"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{\\frac{325}{2}}",
+                        "instructions": "Check the decimal value matches:"
+                      },
+                      "description": "Verify simplification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:43:22.794Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456662,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "68414c83-09b2-4613-bdc6-209ed8197e9c",
+    "specification": "Consider a line $L$ and a plane $P$ in three-dimensional space.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067898,
+        "content": "The line $L$ is represented by the vector equation $\\mathbf{r} = \\begin{pmatrix} 7 \\\\ -5 \\\\ 2 \\end{pmatrix} + t \\begin{pmatrix} 3 \\\\ 4 \\\\ -6 \\end{pmatrix}$. The plane $P$ is given by the equation $3x - y + 2z = 10$. Find the coordinates of the point where the line $L$ intersects the plane $P$.",
+        "markscheme": "### Method 1\n\n- **Substitute parametric equations into plane equation**:\n$$\n3(7 + 3t) - (-5 + 4t) + 2(2 - 6t) = 10\n$$\n<marks>M1</marks>\n\n- **Simplify the left side**:\n$$\n21 + 9t + 5 - 4t + 4 - 12t = 10\n$$\n$$\n-7t + 30 = 10\n$$\n<marks>A1</marks>\n\n- **Solve for $t$**:\n$$\n-7t = -20 \\implies t = \\frac{20}{7}\n$$\n<marks>A1</marks>\n\n- **Substitute $t = \\frac{20}{7}$ into parametric equations**:\n$$\n\\begin{aligned}\nx &= 7 + 3\\left(\\frac{20}{7}\\right) = \\frac{109}{7} \\\\\ny &= -5 + 4\\left(\\frac{20}{7}\\right) = \\frac{45}{7} \\\\\nz &= 2 - 6\\left(\\frac{20}{7}\\right) = -\\frac{106}{7}\n\\end{aligned}\n$$\n<marks>M1</marks>\n\n- **State point of intersection**:\n$$\n\\left(\\frac{109}{7}, \\frac{45}{7}, -\\frac{106}{7}\\right)\n$$\n<marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456707,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "773170d9-9221-42bd-9969-82f6b2ebd0c7",
+    "specification": "Consider a line $L$ and a plane $P$ in three-dimensional space.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068214,
+        "content": "The line $L$ is represented by the vector equation $\\mathbf{r} = \\begin{pmatrix} 5 \\\\ -3 \\\\ 7 \\end{pmatrix} + t \\begin{pmatrix} 6 \\\\ 2 \\\\ -4 \\end{pmatrix}$. The plane $P$ is given by the equation $2x + 3y - z = 14$. Find the coordinates of the point where the line $L$ intersects the plane $P$.",
+        "markscheme": "- **Substitute parametric equations into plane equation**:\n$$\n2(5 + 6t) + 3(-3 + 2t) - (7 - 4t) = 14\n$$\n\n- **Simplify the equation**:\n$$\n10 + 12t - 9 + 6t - 7 + 4t = 14\n$$\n$$\n22t - 6 = 14\n$$\n\n- **Solve for** $t$:\n$$\n22t = 20\n$$\n$$\nt = \\frac{10}{11}\n$$\n<marks>A1</marks>\n\n- **Substitute** $t = \\frac{10}{11}$ **into parametric equations**:\n$$\nx = 5 + 6\\left(\\frac{10}{11}\\right) = \\frac{115}{11}\n$$\n$$\ny = -3 + 2\\left(\\frac{10}{11}\\right) = -\\frac{13}{11}\n$$\n$$\nz = 7 - 4\\left(\\frac{10}{11}\\right) = \\frac{37}{11}\n$$\n<marks>M1</marks>\n\n- **State the point of intersection**:\n$$\n\\left(\\frac{115}{11}, -\\frac{13}{11}, \\frac{37}{11}\\right)\n$$\n<marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068215,
+        "content": "Verify if the line $L$ is parallel to the plane $P$.",
+        "markscheme": "- **Attempt to calculate scalar product** of normal vector $\\mathbf{n}$ and direction vector $\\mathbf{d}$:\n$$\n\\mathbf{n} \\cdot \\mathbf{d} = 2(6) + 3(2) + (-1)(-4)\n$$\n<marks>M1</marks>\n\n- **Calculate the value**:\n$$\n\\mathbf{n} \\cdot \\mathbf{d} = 12 + 6 + 4 = 22\n$$\n<marks>A1</marks>\n\n- **State conclusion with reason**:\nSince $\\mathbf{n} \\cdot \\mathbf{d} \\neq 0$, the normal vector is not perpendicular to the direction vector, so line $L$ is not parallel to plane $P$ <marks>R1</marks>\n\n3 marks total\n\n<note>Award full marks for correct calculation and conclusion.</note>\n\n<examTip>Remember that a line is parallel to a plane if and only if the normal vector is perpendicular to the direction vector (dot product = 0).</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456828,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "7f188102-4927-4481-83d0-1bb89639f6a6",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068496,
+        "content": "Determine the relationship between the vectors $\\vec{w} = \\vec{i} + 4\\vec{j} - 2\\vec{k}$ and $\\vec{v} = -3\\vec{i} - 12\\vec{j} + 6\\vec{k}$.",
+        "markscheme": "- Identify that $\\vec{v} = -3\\vec{w}$ by comparing components:\n  $$\n  \\begin{aligned}\n  \\vec{w} &= \\vec{i} + 4\\vec{j} - 2\\vec{k} \\\\\n  \\vec{v} &= -3\\vec{i} - 12\\vec{j} + 6\\vec{k}\n  \\end{aligned}\n  $$\n\n- Since $\\vec{v}$ is a scalar multiple of $\\vec{w}$, the vectors are parallel <marks>A1</marks>\n\n1 mark total\n\n<note>Accept valid alternative explanations that show understanding of parallel vectors being scalar multiples of each other</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068497,
+        "content": "Find the angle between the vectors $\\vec{w}$ and $\\vec{v}$.",
+        "markscheme": "**Method 1**\n- Recognize from Part 1 that $\\vec{v} = -3\\vec{w}$ implies vectors are parallel and in opposite directions <marks>M1</marks>\n- Conclude that the angle is $180^\\circ$ (or $\\pi$ radians) <marks>A2</marks>\n\n**Method 2**\n- Calculate dot product and magnitudes: $\\vec{w} \\cdot \\vec{v} = -63$, $\\|\\vec{w}\\| = \\sqrt{21}$, $\\|\\vec{v}\\| = 3\\sqrt{21}$ <marks>M1</marks>\n- Substitute into formula: $\\cos \\theta = \\frac{-63}{(\\sqrt{21})(3\\sqrt{21})} = -1$ <marks>M1</marks>\n- $\\theta = 180^\\circ$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct answer in degrees or radians.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456936,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "909a77a3-f84e-4937-87d3-aeefa0d0ac59",
+    "specification": "Consider the points $A(1,5,4)$, $B(3,1,2)$ and $D(3, k, 2)$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079366,
+        "content": "Find $\\overrightarrow{AB}$.",
+        "markscheme": "- $\\overrightarrow{AB} = \\begin{pmatrix} 2 \\\\ -4 \\\\ -2 \\end{pmatrix}$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079367,
+        "content": "Find $\\overrightarrow{AD}$, giving your answer in terms of $k$.",
+        "markscheme": "- $\\overrightarrow{AD} = \\begin{pmatrix} 2 \\\\ k-5 \\\\ -2 \\end{pmatrix}$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079368,
+        "content": "Given that $\\overrightarrow{BC}=\\frac{1}{2} \\overrightarrow{AD}$, find the position vector of $C$, giving your answer in terms of $k$.",
+        "markscheme": "- State the expression for $\\overrightarrow{BC}$: $\\overrightarrow{BC} = \\frac{1}{2} \\begin{pmatrix} 2 \\\\ k-5 \\\\ -2 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ \\frac{k-5}{2} \\\\ -1 \\end{pmatrix}$ <marks>M1</marks>\n\n- Use $\\overrightarrow{OC} - \\overrightarrow{OB} = \\overrightarrow{BC}$ or equivalent: $\\overrightarrow{OC} - \\begin{pmatrix} 3 \\\\ 1 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ \\frac{k-5}{2} \\\\ -1 \\end{pmatrix}$ <marks>A1</marks>\n\n- $\\overrightarrow{OC} = \\begin{pmatrix} 4 \\\\ \\frac{k-3}{2} \\\\ 1 \\end{pmatrix}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463435,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "93c0c7e2-5c76-402b-8688-bfddb684fc8b",
+    "specification": "Consider two vectors $\\vec{u} = \\begin{pmatrix} 5 \\\\ 0 \\\\ -2 \\end{pmatrix}$ and $\\vec{v} = \\begin{pmatrix} -3 \\\\ 4 \\\\ 1 \\end{pmatrix}$",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068974,
+        "content": "Calculate $\\vec{u} \\times \\vec{v}$ using the determinant method.",
+        "markscheme": "- Correct setup of determinant:\n$$\n\\vec{u} \\times \\vec{v} = \\begin{vmatrix} \n\\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\\n5 & 0 & -2 \\\\\n-3 & 4 & 1\n\\end{vmatrix}\n$$\n<marks>M1</marks>\n\n- Correct expansion of determinant components:\n$$\n\\begin{pmatrix}\n(0)(1) - (-2)(4) \\\\\n(-2)(-3) - (5)(1) \\\\\n5(4) - (0)(-3)\n\\end{pmatrix} = \\begin{pmatrix}\n0 - (-8) \\\\\n6 - 5 \\\\\n20 - 0\n\\end{pmatrix}\n$$\n<marks>A2</marks>\n\n- Correct final answer:\n$$\n\\vec{u} \\times \\vec{v} = \\begin{pmatrix}\n8 \\\\\n1 \\\\\n20\n\\end{pmatrix}\n$$\n<marks>A1</marks>\n\n4 marks total\n\n<note>Award partial marks for correct method with arithmetic errors</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068975,
+        "content": "Find the area of the parallelogram formed by vectors $\\vec{u}$ and $\\vec{v}$.",
+        "markscheme": "- Recognition that area of parallelogram = $|\\vec{u} \\times \\vec{v}|$\n\n- Calculate magnitude: $|\\vec{u} \\times \\vec{v}| = \\sqrt{8^2 + 1^2 + 20^2}$ <marks>M1</marks>\n\n- Simplify: $|\\vec{u} \\times \\vec{v}| = \\sqrt{64 + 1 + 400} = \\sqrt{465}$ square units <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068976,
+        "content": "Determine if the vectors $\\vec{u}$ and $\\vec{v}$ are orthogonal.",
+        "markscheme": "- State that vectors are orthogonal if dot product equals zero: $\\vec{u} \\cdot \\vec{v} = 0$\n\n- Calculate dot product: $\\vec{u} \\cdot \\vec{v} = 5(-3) + 0(4) + (-2)(1) = -15 + 0 - 2 = -17$\n\n- Conclude vectors are not orthogonal since $\\vec{u} \\cdot \\vec{v} \\neq 0$ <marks>A1</marks>\n\n1 mark total\n\n<note>Exam Tip: Always state the condition for orthogonality before calculating the dot product</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457124,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "949d75cb-30af-4e1b-bd32-8843e634f4bc",
+    "specification": "Points:  \n\\[\nA(-2,3,1),\\ B(0,7,-1),\\ C(4,4,2).\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062609,
+        "content": "Compute \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AC}\\).",
+        "markscheme": "- \\(\\overrightarrow{AB}=(2,4,-2)\\).  \n- \\(\\overrightarrow{AC}=(6,1,1)\\). <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062610,
+        "content": "Find \\(\\angle BAC\\).",
+        "markscheme": "- Dot \\(=2(6)+4(1)+(-2)(1)=12+4-2=14.\\)  \n- Magnitudes: \\(\\sqrt{24}\\), \\(\\sqrt{38}\\). <marks>M1</marks>  \n- \\(\\theta\\approx63.3^\\circ.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062611,
+        "content": "Unit vector in direction \\(\\overrightarrow{AB}+\\overrightarrow{AC}\\).",
+        "markscheme": "- Sum \\(=(8,5,-1)\\), magnitude \\(\\sqrt{90}.\\) <marks>M1M1</marks>  \n- Unit \\(=\\frac{1}{\\sqrt{90}}(8,5,-1).\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062612,
+        "content": "Distance from \\(A\\) to line \\(BC\\).",
+        "markscheme": "- \\(BC=(4,-3,3)\\), \\(BA=(-2,-4,2)\\). <marks>M1</marks>  \n- Cross magnitude \\(\\sqrt{( -6, -2, -10 )^2 }=\\sqrt{140}.\\) <marks>M1</marks>  \n- Distance \\(\\approx \\frac{\\sqrt{140}}{\\sqrt{34}}=2.03.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454736,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "9ef28c15-913b-4296-aa32-b37038a24b70",
+    "specification": "$$A B C D$ is a rectangle and $O$ is the midpoint of $[A B]$.\n\nExpress each of the following vectors in terms of $\\overrightarrow{O C}$ and $\\overrightarrow{O D}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049185,
+        "content": "$$\\overrightarrow{C D}$$",
+        "markscheme": "$$\\overrightarrow{C D}$ is $\\overrightarrow{O D}-\\overrightarrow{O C}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "vector-path",
+              "label": "Vector Path Method",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Choose a vector path",
+                  "content": "To find $\\overrightarrow{CD}$, we need to construct a path from point $C$ to point $D$. Since the question asks for the answer in terms of vectors involving the point $O$, we will travel from $C$ to $O$ and then from $O$ to $D$.\n\nAccording to the **triangle law of vector addition**, we can write:",
+                  "highlights": [
+                    {
+                      "text": "Express each of the following vectors in terms of $\\overrightarrow{O C}$ and $\\overrightarrow{O D}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply triangle law",
+                  "content": "Using the path through $O$, we sum the vectors:\n\n$$ \\overrightarrow{CD} = \\overrightarrow{CO} + \\overrightarrow{OD} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Relate CO to OC",
+                  "content": "The question requires the answer in terms of $\\overrightarrow{OC}$, but we currently have $\\overrightarrow{CO}$.\n\nRecall that reversing the direction of a vector is equivalent to multiplying it by $-1$:\n\n$$ \\overrightarrow{CO} = -\\overrightarrow{OC} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Substitute and finalize",
+                  "content": "Now we substitute $-\\overrightarrow{OC}$ back into our equation for $\\overrightarrow{CD}$:\n\n$$ \\overrightarrow{CD} = -\\overrightarrow{OC} + \\overrightarrow{OD} $$\n\nWe can rearrange this to match the standard format shown in the markscheme:\n\n$$ \\overrightarrow{CD} = \\overrightarrow{OD} - \\overrightarrow{OC} $$",
+                  "highlights": [
+                    {
+                      "text": "$$\\overrightarrow{C D}$ is $\\overrightarrow{O D}-\\overrightarrow{O C}$$",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "position-vector-rule",
+              "label": "Difference of Vectors Rule",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the target vector",
+                  "content": "We need to find the vector $\\overrightarrow{CD}$ in terms of the position vectors $\\overrightarrow{OC}$ and $\\overrightarrow{OD}$.\n\nThis vector represents the displacement starting at point $C$ and ending at point $D$."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply Difference of Vectors Rule",
+                  "content": "The **Difference of Vectors Rule** (or Position Vector Rule) states that to find the vector connecting two points, we subtract the position vector of the starting point (tail) from the position vector of the ending point (head).\n\nFor any two points $C$ and $D$ relative to an origin $O$:\n\n$$ \\overrightarrow{CD} = \\text{Position of Head} - \\text{Position of Tail} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Substitute the vectors",
+                  "content": "Applying the rule directly to points $C$ and $D$:\n\n$$ \\overrightarrow{CD} = \\overrightarrow{OD} - \\overrightarrow{OC} $$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Final Answer",
+                  "content": "Therefore, the vector $\\overrightarrow{CD}$ expressed in terms of $\\overrightarrow{OC}$ and $\\overrightarrow{OD}$ is:\n\n$$ \\overrightarrow{CD} = \\overrightarrow{OD} - \\overrightarrow{OC} $$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:34:28.666Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1049186,
+        "content": "$$\\overrightarrow{O A}$$",
+        "markscheme": "$$\\overrightarrow{O A}$ is $\\frac{1}{2} \\overrightarrow{C D}$\n<marks>A1</marks>\n\n$\\frac{1}{2}(\\overrightarrow{O D}-\\overrightarrow{O C})$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049187,
+        "content": "$$\\overrightarrow{A D}$$",
+        "markscheme": "$$\\overrightarrow{A D}$ is $\\overrightarrow{O D}-\\overrightarrow{O A}$\n\n$\\overrightarrow{O D}-\\frac{1}{2}(\\overrightarrow{O D}-\\overrightarrow{O C})$\n<marks>A1</marks>\n\n$\\frac{1}{2}(\\overrightarrow{O D}+\\overrightarrow{O C})$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431444,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9f55f399-4451-476c-976b-bbacf2a51454",
+    "specification": "The diagram shows a cube OABCDEFG where the length of each edge is 10 cm . Express the following vectors in terms of $i, j$ and $k$.\n![](https://cdn.mathpix.com/cropped/2025_08_30_2d6a99a7614d7aca6beeg-14.jpg?height=975&width=892&top_left_y=699&top_left_x=302)",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049188,
+        "content": "$$\\overrightarrow{O G}$$",
+        "markscheme": "$$\\overrightarrow{O G}$ is $10 i+10 j+10 k$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049189,
+        "content": "$$\\overrightarrow{B D}$$",
+        "markscheme": "$$\\overrightarrow{B D}$ is $-10 i+10 k$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049190,
+        "content": "$$\\overrightarrow{E B}$$",
+        "markscheme": "$$\\overrightarrow{E B}$ is $10 i+10 j-10 k$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431445,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a1ab357e-f04c-41da-a1a7-30a2c34efb4a",
+    "specification": "The diagram shows a parallelogram ABCD\n![](https://cdn.mathpix.com/cropped/2025_08_30_2d6a99a7614d7aca6beeg-22.jpg?height=632&width=1463&top_left_y=708&top_left_x=322)",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049201,
+        "content": "Find $\\overrightarrow{A B}$",
+        "markscheme": "$$$\n\\overrightarrow{A B}=\\left(\\begin{array}{l}\n6 \\\\\n4 \\\\\n4\n\\end{array}\\right)-\\left(\\begin{array}{l}\n1 \\\\\n2 \\\\\n3\n\\end{array}\\right)\n$$\n<marks>M1</marks>\n\n$\\overrightarrow{A B}=\\left(\\begin{array}{l}5 \\\\ 2 \\\\ 1\\end{array}\\right)$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049202,
+        "content": "Find $\\overrightarrow{A D}$",
+        "markscheme": "$$\\overrightarrow{A D}=\\left(\\begin{array}{l}1 \\\\ 3 \\\\ 2\\end{array}\\right)$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049203,
+        "content": "Hence find $\\overrightarrow{A C}$.",
+        "markscheme": "$$\\overrightarrow{A C}=\\overrightarrow{A B}+\\overrightarrow{A D}$\n\n$\\overrightarrow{A C}=\\left(\\begin{array}{l}5 \\\\ 2 \\\\ 1\\end{array}\\right)+\\left(\\begin{array}{l}1 \\\\ 3 \\\\ 2\\end{array}\\right)$\n<marks>A1</marks>\n\n$\\overrightarrow{A C}=\\left(\\begin{array}{l}6 \\\\ 5 \\\\ 3\\end{array}\\right)$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049204,
+        "content": "Find the coordinates of point C",
+        "markscheme": "Since $\\overrightarrow{O C}=\\overrightarrow{O A}+\\overrightarrow{A C}$\n<marks>M1</marks>\n\nThe coordinates of point C are ( $7,7,6$ )\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431450,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a38edddc-689f-4e1c-844a-eb770c2fab67",
+    "specification": "Consider the point D with coordinates ( 4,5 ), and the point E , with coordinates $(12,11)$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049205,
+        "content": "Find $\\overrightarrow{D E}$",
+        "markscheme": "$$\\overrightarrow{D E}=\\binom{12}{11}-\\binom{4}{5}$\n<marks>M1</marks>\n\n$\\overrightarrow{D E}=\\binom{8}{6}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049206,
+        "content": "Find $|\\overrightarrow{D E}|$",
+        "markscheme": "$$|\\overrightarrow{D E}|=\\sqrt{8^{2}+6^{2}}$\n<marks>M1</marks>\n\n$|\\overrightarrow{D E}|=\\sqrt{100}=10$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049207,
+        "content": "The point $D$ is the centre of a circle and $E$ is on the circumference as shown in the following diagram.\n![](https://cdn.mathpix.com/cropped/2025_08_30_2d6a99a7614d7aca6beeg-24.jpg?height=1234&width=1092&top_left_y=1182&top_left_x=242)\n\nThe point G is also on the circumference. $\\overrightarrow{D E}$ is perpendicular to $\\overrightarrow{D G}$.\nFind the possible coordinates of G .",
+        "markscheme": "DG is a perpendicular vector to DE of the same length, so it is either $\\binom{-6}{8}$ or $-\\binom{-6}{8}$\n<marks>M1</marks>\n\nSince $D(4,5)$, then $O G=O D+D G=\\binom{4}{5} \\pm\\binom{ 6}{-8} \\quad$\n<marks>A1</marks>\n\nThat is $G(-2,13), D(10,-3)$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431451,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b799fc3d-edc1-4153-aa56-18c4f326fa40",
+    "specification": "Let $a=\\binom{5}{12}$ and $b=\\binom{1}{2}$. Find :",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049169,
+        "content": "$$a+b$$",
+        "markscheme": "$$a+b$ is $\\binom{5+1}{12+2}$\n<marks>M1</marks>\n\nThat is $\\binom{6}{14}$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049170,
+        "content": "$$a-b$$",
+        "markscheme": "$$a-b$ is $\\binom{5-1}{12-2}$\n<marks>M1</marks>\n\nThat is $\\binom{4}{10}$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049171,
+        "content": "$$2 a$$",
+        "markscheme": "$$2 a$ is $\\binom{2 \\times 5}{2 \\times 12}$\n<marks>M1</marks>\n\nThat is $\\binom{10}{24}$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049172,
+        "content": "a vector $c$ parallel to $a$ of magnitude 39",
+        "markscheme": "$$c=3 a$ so $c=\\binom{3 \\times 5}{3 \\times 12}$\n<marks>M1</marks>\n\nThat is $\\binom{15}{36}$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431439,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "94a4e8cf-658a-48b7-ba48-7f71d9a0562c",
+    "specification": "Two ships X and Y have their routes planned so that their positions at time $t$ hours, $0 \\le t < 20$, would be defined by the position vectors $\\mathbf{r}_X = \\begin{pmatrix} 2 \\\\ 4 \\\\ -1 \\end{pmatrix} + t\\begin{pmatrix} -1 \\\\ 1 \\\\ -0.15 \\end{pmatrix}$ and $\\mathbf{r}_Y = \\begin{pmatrix} 0 \\\\ 3.2 \\\\ -2 \\end{pmatrix} + t\\begin{pmatrix} -0.5 \\\\ 1.2 \\\\ 0.1 \\end{pmatrix}$ relative to a fixed point on the surface of the ocean (all lengths are in kilometres).\n\nTo avoid the collision ship Y adjusts its velocity so that its position vector is now given by\n$\\mathbf{r}_Y = \\begin{pmatrix} 0 \\\\ 3.2 \\\\ -2 \\end{pmatrix} + t\\begin{pmatrix} -0.45 \\\\ 1.08 \\\\ 0.09 \\end{pmatrix}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1068987,
+        "content": "Show that the two ships would collide at a point $P$ and write down the coordinates of $P$.",
+        "markscheme": "<ul>\n<li>Equate the position vectors: $\\mathbf{r}_X = \\mathbf{r}_Y$ <marks>M1</marks></li>\n<li>Solve for $t$: $2 - t = -0.5t \\Rightarrow 0.5t = 2 \\Rightarrow t = 4$ <marks>A1</marks></li>\n<li>Check validity for other components:\n<br>For $y$: $4 + 4 = 8$ and $3.2 + 1.2(4) = 8$\n<br>For $z$: $-1 - 0.15(4) = -1.6$ and $-2 + 0.1(4) = -1.6$ <marks>R1</marks></li>\n<li>State the coordinates of $P$: $P(-2, 8, -1.6)$ <marks>A1</marks></li>\n</ul>\n\n4 marks total\n\n<note>Do not award final <marks>A1</marks> if answer given as column vector.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068988,
+        "content": "Show that ship Y travels in the same direction as originally planned.",
+        "markscheme": "<ul>\n<li>Show that the new velocity vector is a scalar multiple of the original velocity vector:\n$$0.9 \\times \\begin{pmatrix} -0.5 \\\\ 1.2 \\\\ 0.1 \\end{pmatrix} = \\begin{pmatrix} -0.45 \\\\ 1.08 \\\\ 0.09 \\end{pmatrix}$$ <marks>A1</marks></li>\n<li>Conclude that they are in the same direction. <marks>AG</marks></li>\n</ul>\n\n1 mark total\n\n<note>Accept use of cross product equalling zero.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068989,
+        "content": "Find the value of $t$ when ship Y passes through P.",
+        "markscheme": "<ul>\n<li>Set the new position vector equal to $P$:\n$$ \\begin{pmatrix} -0.45t \\\\ 3.2 + 1.08t \\\\ -2 + 0.09t \\end{pmatrix} = \\begin{pmatrix} -2 \\\\ 8 \\\\ -1.6 \\end{pmatrix} $$ <marks>M1</marks></li>\n<li>Solve for $t$: $t = \\frac{40}{9} = 4.44\\dots$ <marks>A1</marks></li>\n</ul>\n\n2 marks total\n\n<note>The <marks>M1</marks> can be awarded for any one of the resultant equations.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068990,
+        "content": "Find an expression for the distance between the two ships in terms of $t$.",
+        "markscheme": "<ul>\n<li>Find the difference vector $\\mathbf{r}_X - \\mathbf{r}_Y$:\n$$\\mathbf{r}_X - \\mathbf{r}_Y = \\begin{pmatrix} 2 - t \\\\ 4 + t \\\\ -1 - 0.15t \\end{pmatrix} - \\begin{pmatrix} -0.45t \\\\ 3.2 + 1.08t \\\\ -2 + 0.09t \\end{pmatrix}$$ <marks>M1 A1</marks></li>\n<li>Simplify the vector:\n$$= \\begin{pmatrix} 2 - 0.55t \\\\ 0.8 - 0.08t \\\\ 1 - 0.24t \\end{pmatrix}$$ <marks>A1</marks></li>\n<li>Use the distance formula:\n$$D = \\sqrt{(2 - 0.55t)^2 + (0.8 - 0.08t)^2 + (1 - 0.24t)^2}$$ <marks>M1 A1</marks>\n$$\\left( = \\sqrt{5.64 - 2.808t + 0.3665t^2} \\right)$$</li>\n</ul>\n\n5 marks total\n\n<note>Accept $\\mathbf{r}_Y - \\mathbf{r}_X$.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068991,
+        "content": "Find the value of $t$ when the two ships are closest together.",
+        "markscheme": "<ul>\n<li>Identify condition for minimum distance (derivative equals zero):\n$$\\frac{dD}{dt} = 0$$ <marks>M1</marks></li>\n<li>Calculate $t$: $t = 3.83$ <marks>A1</marks></li>\n</ul>\n\n2 marks total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068992,
+        "content": "Find the distance between the two ships at this time.",
+        "markscheme": "<ul>\n<li>Calculate the distance:\n$0.511$ km <marks>A1</marks></li>\n</ul>\n\n1 mark total",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457129,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a7229790-130f-46fa-8410-0664d040e544",
+    "specification": "Let $\\mathbf{a}=\\begin{pmatrix}5 \\\\ 12\\end{pmatrix}$ and $\\mathbf{b}=\\begin{pmatrix}1 \\\\ 2\\end{pmatrix}$. Find:",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079372,
+        "content": "The value of $|\\mathbf{a}|^{2}$",
+        "markscheme": "- Attempt to calculate the magnitude squared: $|\\mathbf{a}|^{2} = 5^2 + 12^2$ <marks>M1</marks>\n- Calculate the final value: $25+144=169$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079373,
+        "content": "The value of $|\\mathbf{b}|^{2}$",
+        "markscheme": "- Attempt to calculate the magnitude squared: $|\\mathbf{b}|^{2} = 1^2 + 2^2$ <marks>M1</marks>\n- Calculate the final value: $1+4=5$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463438,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "add7d231-f188-4c98-a929-d7b6219a51be",
+    "specification": "Two boats, X and Y, are observed from a point P. Relative to P, their position vectors at time $t$ hours after noon are given by\n\n$$\\mathbf{r}_X = \\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix} + t \\begin{pmatrix} 5 \\\\ 8 \\end{pmatrix}$$\n\n$$\\mathbf{r}_Y = \\begin{pmatrix} 7 \\\\ -3 \\end{pmatrix} + t \\begin{pmatrix} 0 \\\\ 12 \\end{pmatrix}$$\n\nwhere distances are measured in kilometres.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079546,
+        "content": "Find the minimum distance between the two boats.",
+        "markscheme": "- Attempt to find $\\mathbf{r}_Y - \\mathbf{r}_X$ <marks>M1</marks>\n\n- $\\mathbf{r}_Y - \\mathbf{r}_X = \\begin{pmatrix} 3 \\\\ -6 \\end{pmatrix} + t \\begin{pmatrix} -5 \\\\ 4 \\end{pmatrix}$\n\n- Attempt to find $|\\mathbf{r}_Y - \\mathbf{r}_X|$ <marks>M1</marks>\n\n- Correct expression for distance: $d(t) = \\sqrt{(3 - 5t)^2 + (4t - 6)^2} = \\sqrt{41t^2 - 78t + 45}$ <marks>A1</marks>\n\n- Using a graph to find the minimum of $d(t)$ <marks>M1</marks>\n\n- Minimum distance $= 2.81 \\text{ km}$ $\\left( = \\frac{18\\sqrt{41}}{41} \\text{ km} \\right)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463567,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b097ded2-33f1-4f06-a14f-083f574dfab9",
+    "specification": "The points X and Y have position vectors $\\mathbf{X} = \\begin{pmatrix} -2 \\\\ 4 \\\\ -4 \\end{pmatrix}$ and $\\mathbf{Y} = \\begin{pmatrix} 6 \\\\ 8 \\\\ 0 \\end{pmatrix}$ respectively.\n\nPoint Z has position vector $\\mathbf{Z} = \\begin{pmatrix} -1 \\\\ k \\\\ 0 \\end{pmatrix}$. Let P be the origin.\n\nFind, in terms of $k$,",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069855,
+        "content": "$$\\overrightarrow{\\text{PX}} \\cdot \\overrightarrow{\\text{PZ}}$$",
+        "markscheme": "- Attempt to substitute components into the scalar product formula <marks>M1</marks>\n  *eg* $-2(-1) + 4(k)$\n\n- Correct expression: $2 + 4k$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069856,
+        "content": "Given that $X\\hat{P}Z = Y\\hat{P}Z$, show that $k = 7$.",
+        "markscheme": "- Calculate the magnitudes of $\\overrightarrow{\\\text{PX}}$ and $\\overrightarrow{\\\text{PY}}$ (seen anywhere) <marks>A1 A1</marks>\n  *eg* $|\\overrightarrow{\\\text{PX}}| = \\sqrt{(-2)^2 + 4^2 + (-4)^2} = 6$, $|\\overrightarrow{\\\text{PY}}| = \\sqrt{6^2 + 8^2 + 0^2} = 10$\n\n- Correct substitution of values into the formula for $\\cos X\\hat{P}Z$ <marks>A1</marks>\n  *eg* $\\cos \\\theta = \\frac{2 + 4k}{6 |\\overrightarrow{\\\text{PZ}}|}$\n\n- Correct substitution of values into the formula for $\\cos Y\\hat{P}Z$ <marks>A1</marks>\n  *eg* $\\cos \\\theta = \\frac{8k - 6}{10 |\\overrightarrow{\\\text{PZ}}|}$\n\n- Recognize that $\\cos X\\hat{P}Z = \\cos Y\\hat{P}Z$ <marks>M1</marks>\n  *eg* $\\frac{2 + 4k}{6 |\\overrightarrow{\\\text{PZ}}|} = \\frac{8k - 6}{10 |\\overrightarrow{\\\text{PZ}}|}$\n\n- Correct working (simplifying) <marks>A2</marks>\n  *eg* $10(2 + 4k) = 6(8k - 6)$, $11k^2 - 79k + 14 = 0$\n\n- Correct working clearly leading to the required answer <marks>A1</marks>\n  *eg* $20 + 40k = 48k - 36 \\implies 56 = 8k$, $(k - 7)(11k - 2) = 0$\n\n- $k = 7$ <marks>AG</marks>\n\n8 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069857,
+        "content": "Given that $k=7$, find the area of triangle XPZ.",
+        "markscheme": "- Calculate the magnitude of $\\overrightarrow{\\text{PZ}}$ (seen anywhere) <marks>A1</marks>\n  *eg* $|\\overrightarrow{\\text{PZ}}| = \\sqrt{(-1)^2 + 7^2 + 0^2} = \\sqrt{50}$\n\n- Valid attempt to find $\\cos \\theta$ <marks>M1</marks>\n  *eg* $\\cos \\theta = \\frac{2 + 28}{6\\sqrt{50}}$\n\n- Calculate $\\cos \\theta$ <marks>A1</marks>\n  *eg* $\\cos \\theta = \\frac{5}{\\sqrt{50}} = \\frac{1}{\\sqrt{2}}$\n\n- Valid approach to find $\\sin \\theta$ (seen anywhere) <marks>M1</marks>\n  *eg* $\\theta = \\frac{\\pi}{4}$, $\\sin \\theta = \\sqrt{1 - \\cos^2 \\theta}$\n\n- Correct substitution of values into the area formula $\\frac{1}{2}ab \\sin C$ <marks>A1</marks>\n  *eg* $\\frac{1}{2} \\times 6 \\times \\sqrt{50} \\times \\frac{1}{\\sqrt{2}}$\n\n- Area is 15 <marks>A1</marks>\n\n6 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457446,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c74976fc-92e8-4b33-8ce2-e40fb0d8b918",
+    "specification": "The circle has a centre O and radius 6. $\\overrightarrow{O A}=\\binom{0}{6}, \\overrightarrow{O B}=\\binom{-6}{0}$ and $\\overrightarrow{O C}=\\binom{5}{\\sqrt{11}}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049210,
+        "content": "Verify that $A, B$ and $C$ lie on the circle.",
+        "markscheme": "$$|\\overrightarrow{O A}|=\\sqrt{0^{2}+6^{2}}=6$\n<marks>A1</marks>\n\n$|\\overrightarrow{O B}|=\\sqrt{(-6)^{2}+0^{2}}=6$\n<marks>A1</marks>\n\n$|\\overrightarrow{O C}|=\\sqrt{5^{2}+(\\sqrt{11})^{2}}=6$\n<marks>A1</marks>\n\nSince the radius of the circle is 6 , hence verified that $A, B$ and $C$ lie on the circle.\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049211,
+        "content": "Find the vector $\\overrightarrow{A C}$",
+        "markscheme": "$$\\overrightarrow{A C}=\\overrightarrow{O C}-\\overrightarrow{O A}$\n\n$\\overrightarrow{A C}=\\binom{5}{\\sqrt{11}}-\\binom{6}{0}$\n<marks>A1</marks>\n\n$\\overrightarrow{A C}=\\binom{-1}{\\sqrt{11}}$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431453,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e3b921a3-e593-45f1-9d66-73e714a16e5e",
+    "specification": "Let $\\quad u=\\left(\\begin{array}{l}3 \\\\ 1 \\\\ b\\end{array}\\right)$ and $\\quad v=\\left(\\begin{array}{l}a \\\\ 4 \\\\ 8\\end{array}\\right)$. Find the values of $a$ and $b$ for each case below.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1049182,
+        "content": "If $2 u-3 v=\\left(\\begin{array}{c}3 \\\\ -10 \\\\ -4\\end{array}\\right)$",
+        "markscheme": "$$2 u-3 v$ is $\\left(\\begin{array}{c}6-3 a \\\\ -10 \\\\ 2 b-24\\end{array}\\right)$\n\nEqualing it gives, $\\left(\\begin{array}{c}6-3 a \\\\ -10 \\\\ 2 b-24\\end{array}\\right)=\\left(\\begin{array}{c}3 \\\\ -10 \\\\ -4\\end{array}\\right)$\n<marks>M1</marks>\n\nThat is $a=1, b=10$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049183,
+        "content": "If $u$ is parallel to $v$.",
+        "markscheme": "If $u$ is parallel to $v$, then $\\frac{a}{3}=\\frac{4}{1}=\\frac{8}{b}$\n<marks>M1</marks>\n\nThat is $a=12, b=2$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1049184,
+        "content": "If $a=-2 b$ and $u$ is perpendicular to $v$.",
+        "markscheme": "As $u$ is perpendicular to $v$, then $3 a+4+8 b=0 \\quad$ \n<marks>M1</marks>\n\nThat is $-6 b+4+8 b=0$ \n\n$b=-2 $\n<marks>A1</marks>\n\nAnd $a=4$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431443,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "e7620890-f0da-4fc2-84af-c2682e531eab",
+    "specification": "Points:\n\\[\nA(-1,1,4),\\ B(3,2,-1),\\ C(0,-2,3).\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062620,
+        "content": "Compute \\(\\overrightarrow{AB},\\overrightarrow{AC}\\).",
+        "markscheme": "- \\(\\overrightarrow{AB}=(4,1,-5)\\).  \n- \\(\\overrightarrow{AC}=(1,-3,-1)\\). <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062621,
+        "content": "Find \\(\\angle BAC\\).",
+        "markscheme": "- Dot \\(=4(1)+1(-3)+(-5)(-1)=4-3+5=6.\\)  \n- Magnitudes \\(\\sqrt{42}\\), \\(\\sqrt{11}\\). <marks>M1</marks>  \n- \\(\\theta\\approx43.2^\\circ.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062622,
+        "content": "Unit vector along \\(\\overrightarrow{AB}+\\overrightarrow{AC}\\).",
+        "markscheme": "- Sum \\(=(5,-2,-6)\\).  \n- Magnitude \\(\\sqrt{65}\\). <marks>M1M1</marks>  \n- Unit \\(=\\frac{1}{\\sqrt{65}}(5,-2,-6).\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062623,
+        "content": "Distance from \\(B\\) to line \\(AC\\).",
+        "markscheme": "- \\(AB=(4,1,-5)\\), \\(AC=(1,-3,-1)\\).  \n- Cross \\(=( -16, 1, -13 )\\). <marks>M1</marks>  \n- Distance \\(=\\frac{\\sqrt{16^2+1^2+13^2}}{\\sqrt{11}}\\approx6.12.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454738,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "bc16c3d2-b98c-4b72-8fc9-afbb11122222",
+    "specification": "Consider two vectors $\\mathbf{a} =\n\\begin{pmatrix} 23 \\\\ 6 \\\\ -12 \\end{pmatrix}$ and $\\mathbf{b} = \\begin{pmatrix} -13 \\\\ 7 \\\\ 18 \\end{pmatrix}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1080003,
+        "content": "Calculate the vector product $\\mathbf{a} \\times \\mathbf{b}$.",
+        "markscheme": "### Method #1\n\n- Correct setup of determinant:\n$$\n\\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 23 & 6 & -12 \\\\ -13 & 7 & 18 \\end{vmatrix}\n$$\n\n- Correct expansion of i-component:\n$\\mathbf{i}(6 \\cdot 18 - (-12) \\cdot 7) = \\mathbf{i}(108 + 84) = 192\\mathbf{i}$\n<marks>A1</marks>\n\n- Correct expansion of j-component:\n$-\\mathbf{j}(23 \\cdot 18 - (-12) \\cdot (-13)) = -\\mathbf{j}(414 - 156) = -\\mathbf{j}(258) = -258\\mathbf{j}$\n<marks>A1</marks>\n\n- Correct expansion of k-component:\n$\\mathbf{k}(23 \\cdot 7 - 6 \\cdot (-13)) = \\mathbf{k}(161 + 78) = \\mathbf{k}(239)$\n<marks>A1</marks>\n\n- Final answer:\n$\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix} 192 \\\\ -258 \\\\ 239 \\end{pmatrix}$\n<marks>A1</marks>\n\n<note>Award full marks for correct final answer with clear working shown</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080004,
+        "content": "Find the magnitude of the vector product $\\mathbf{a} \\times \\mathbf{b}$.",
+        "markscheme": "### Method #1\n\n$$\n\\mathbf{a} \\times \\mathbf{b} = \\begin{pmatrix}\n192 \\\\\n-258 \\\\\n239\n\\end{pmatrix}\n$$\n<marks>M1</marks>\n\n- Calculate magnitude using Pythagoras theorem:\n$$\n|\\mathbf{a} \\times \\mathbf{b}| = \\sqrt{192^2 + (-258)^2 + 239^2}\n$$\n<marks>M1</marks>\n\n- Final answer:\n$$\n\\begin{align*}\n|\\mathbf{a} \\times \\mathbf{b}| &= \\sqrt{36864 + 66564 + 57121} \\\\\n&= \\sqrt{160549} \\\\\n&\\approx 400.69\n\\end{align*}\n$$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463919,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "bcba62b9-cb57-45dd-9f97-5c562daf4db6",
+    "specification": "Let $\\overrightarrow{XY} = \\begin{pmatrix} 4 \\\\ 1 \\\\ 2 \\end{pmatrix}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079268,
+        "content": "Find $|\\overrightarrow{XY}|$.",
+        "markscheme": "- Attempt to substitute values into magnitude formula: $\\sqrt{4^2 + 1^2 + 2^2}$ <marks>M1</marks>\n- $|\\overrightarrow{XY}| = \\sqrt{21}$ (exact), $4.58$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079269,
+        "content": "Let $\\overrightarrow{XZ} = \\begin{pmatrix} 3 \\\\ 0 \\\\ 0 \\end{pmatrix}$. Find $Y\\hat{X}Z$.",
+        "markscheme": "- Calculate scalar product: $(4 \\times 3) + (1 \\times 0) + (2 \\times 0) = 12$ <marks>A1</marks>\n- Calculate magnitude: $|\\overrightarrow{XZ}| = \\sqrt{3^2 + 0 + 0} = 3$ <marks>A1</marks>\n- Substitute values into cosine formula: $\\cos Y\\hat{X}Z = \\frac{12}{3\\sqrt{21}}$ <marks>M1</marks>\n- $\\cos Y\\hat{X}Z = 0.873$\n- $0.509739\\dots (29.2059\\dots^\\circ)$\n- $Y\\hat{X}Z = 0.510$ ($29.2^\\circ$) <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463354,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "cf166fcd-7064-484a-95a6-c5cf91214a69",
+    "specification": "Points:\n\\[\nA(2,0,5),\\ B(7,3,1),\\ C(4,-1,9).\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079447,
+        "content": "Find \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\).",
+        "markscheme": "Attempt to find vectors by subtracting coordinates. <marks>M1</marks>\n\\(\\overrightarrow{AB}=(5,3,-4)\\) <marks>A1</marks>\n\\(\\overrightarrow{AC}=(2,-1,4)\\) <marks>A1</marks>\n\nTotal [3 marks]",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079448,
+        "content": "Find the size of angle \\(BAC\\).",
+        "markscheme": "Attempt scalar product of \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\). <marks>M1</marks>\nScalar product \\(= 5(2)+3(-1)+(-4)(4) = 10-3-16=-9\\). <marks>A1</marks>\nCalculate magnitudes: \\(|\\overrightarrow{AB}|=\\sqrt{50},\\ |\\overrightarrow{AC}|=\\sqrt{21}\\). <marks>A1</marks>\nSubstitute into formula: \\(\\cos \\theta = \\frac{-9}{\\sqrt{50}\\sqrt{21}}\\)\n\\(\\theta \\approx 106^\\circ\\) (1.85 rad). <marks>A1</marks>\n\nTotal [4 marks]",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079449,
+        "content": "Find a unit vector in the direction \\(\\overrightarrow{AC}-\\overrightarrow{AB}\\).",
+        "markscheme": "Find difference vector: \\(\\overrightarrow{AC}-\\overrightarrow{AB} = \\overrightarrow{BC} = (-3,-4,8)\\). <marks>A1</marks>\nCalculate magnitude: \\(\\sqrt{(-3)^2+(-4)^2+8^2} = \\sqrt{89}\\). <marks>M1</marks>\nState unit vector: \\(\\frac{1}{\\sqrt{89}}(-3,-4,8)\\). <marks>A1</marks>\n\nTotal [3 marks]",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079450,
+        "content": "Calculate the distance from point \\(A\\) to the line \\(BC\\).",
+        "markscheme": "Attempt to use vector product formula for distance. <marks>M1</marks>\n\\(\\overrightarrow{BA} = (-5, -3, 4),\\ \\overrightarrow{BC} = (-3, -4, 8)\\)\nCalculate vector product: \\(\\overrightarrow{BA} \\times \\overrightarrow{BC} = (-8, 28, 11)\\) <marks>A1</marks>\nCalculate distance: \\(\\frac{|\\overrightarrow{BA} \\times \\overrightarrow{BC}|}{|\\overrightarrow{BC}|} = \\frac{\\sqrt{969}}{\\sqrt{89}} \\approx 3.30\\). <marks>A1</marks>\n\nTotal [3 marks]",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463496,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "eeaa9e57-e357-4563-b3b6-4a4147439b0a",
+    "specification": "Calculate the dot product of two vectors using the correct matrix notation.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071350,
+        "content": "Given two vectors $\\mathbf{a} = \\begin{pmatrix} 362 \\\\ 432 \\\\ 167 \\end{pmatrix}$ and $\\mathbf{b} = \\begin{pmatrix} 132 \\\\ -287 \\\\ 536 \\end{pmatrix}$, find the dot product $\\mathbf{a} \\cdot \\mathbf{b}$.",
+        "markscheme": "- Correct identification of dot product formula: $\\mathbf{a} \\cdot \\mathbf{b} = a_1b_1 + a_2b_2 + a_3b_3$ <marks>M1</marks>\n\n- Substitution of values: $\\mathbf{a} \\cdot \\mathbf{b} = 362 \\times 132 + 432 \\times (-287) + 167 \\times 536$ <marks>A1</marks>\n\n- Correct multiplication: $= 47784 - 123984 + 89512$ <marks>A1</marks>\n\n- Final answer: $= 13312$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458005,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f2b67922-0e8a-46bf-8575-5e522caaa0b4",
+    "specification": "Points are \n\\[\nA(0,2,3),\\quad B(-4,5,1),\\quad C(2,8,-2).\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079436,
+        "content": "Find \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\).",
+        "markscheme": "- Attempt to find \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\) by subtracting coordinates <marks>M1</marks>\n- \\(\\overrightarrow{AB}=(-4,3,-2)\\) <marks>A1</marks>\n- \\(\\overrightarrow{AC}=(2,6,-5)\\) <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079437,
+        "content": "Compute \\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}\\) and hence find \\(\\angle BAC\\).",
+        "markscheme": "- Attempt to calculate scalar product <marks>M1</marks>\n- \\(\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=(-4)(2)+3(6)+(-2)(-5)=20\\) <marks>A1</marks>\n- Calculate magnitudes \\(|AB|=\\sqrt{29}\\), \\(|AC|=\\sqrt{65}\\) <marks>M1</marks>\n- \\(\\theta=\\cos^{-1}\\!\\left(\\frac{20}{\\sqrt{29\\cdot65}}\\right)\\approx62.6^\\circ\\) <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079438,
+        "content": "Find the unit vector in direction of \\(\\overrightarrow{AC}-\\overrightarrow{AB}\\).",
+        "markscheme": "- Calculate vector difference \\(\\overrightarrow{AC}-\\overrightarrow{AB}=(6,3,-3)\\) <marks>M1</marks>\n- Calculate magnitude \\(\\sqrt{6^2+3^2+(-3)^2}=\\sqrt{54}=3\\sqrt6\\) <marks>M1</marks>\n- State unit vector \\(\\frac{1}{3\\sqrt6}(6,3,-3)\\) <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079439,
+        "content": "Find the distance from \\(C\\) to the line \\(AB\\).",
+        "markscheme": "- Attempt to use distance formula \\(d = \\frac{|\\overrightarrow{AC} \\times \\overrightarrow{AB}|}{|\\overrightarrow{AB}|}\\) (or equivalent method) <marks>M1</marks>\n- Calculate \\(\\overrightarrow{AC}\\times \\overrightarrow{AB}=(3, 24, 30)\\) and magnitude \\(\\sqrt{1485}\\) <marks>A1</marks>\n- Distance \\(=\\frac{\\sqrt{1485}}{\\sqrt{29}}\\approx7.16\\) <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463488,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f6e6f9f5-d05d-44eb-bd2e-c19e34fe6a47",
+    "specification": "Three locations in three-dimensional space have coordinates $X(0, 0, 2)$, $Y(0, 2, 0)$, and $Z(3, 1, 0)$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079397,
+        "content": "Find the vector $\\overrightarrow{XY}$.",
+        "markscheme": "- $\\overrightarrow{XY} = \\begin{pmatrix} 0 \\\\ 2 \\\\ -2 \\end{pmatrix}$ <marks>A1</marks>\n\n<note>Accept row vectors or equivalent.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079398,
+        "content": "Find the vector $\\overrightarrow{XZ}$.",
+        "markscheme": "- $\\overrightarrow{XZ} = \\begin{pmatrix} 3 \\\\ 1 \\\\ -2 \\end{pmatrix}$ <marks>A1</marks>\n\n<note>Accept row vectors or equivalent.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079399,
+        "content": "Hence or otherwise, find the area of the triangle $XYZ$.",
+        "markscheme": "**METHOD 1**\n\n- Attempt at vector product using $\\overrightarrow{XY}$ and $\\overrightarrow{XZ}$ <marks>M1</marks>\n- $\\pm(2\\mathbf{i} + 6\\mathbf{j} + 6\\mathbf{k})$ <marks>A1</marks>\n- Attempt to use area $= \\frac{1}{2}\\left| \\overrightarrow{XY} \\\times \\overrightarrow{XZ} \\\right|$ <marks>M1</marks>\n- $= \\frac{\\sqrt{76}}{2} \\, ( = \\sqrt{19} )$ <marks>A1 A1</marks>\n\n**METHOD 2**\n\n- Attempt to use $\\overrightarrow{XY} \\cdot \\overrightarrow{XZ} = \\left| \\overrightarrow{XY} \\\right| \\left| \\overrightarrow{XZ} \\\right| \\cos \\\theta$ <marks>M1</marks>\n- $$\\begin{pmatrix} 0 \\\\ 2 \\\\ -2 \\end{pmatrix} \\cdot \\begin{pmatrix} 3 \\\\ 1 \\\\ -2 \\end{pmatrix} = \\sqrt{0^2 + 2^2 + (-2)^2} \\sqrt{3^2 + 1^2 + (-2)^2} \\cos \\\theta$$\n- $6 = \\sqrt{8} \\sqrt{14} \\cos \\\theta$ <marks>A1</marks>\n- $\\cos \\\theta = \\frac{6}{\\sqrt{8} \\sqrt{14}} = \\frac{6}{\\sqrt{112}}$\n- Attempt to use area $= \\frac{1}{2} \\left| \\overrightarrow{XY} \\\right| \\left| \\overrightarrow{XZ} \\\right| \\sin \\\theta$ <marks>M1</marks>\n- $= \\frac{1}{2} \\sqrt{8} \\sqrt{14} \\sqrt{1 - \\frac{36}{112}} \\left( = \\frac{1}{2} \\sqrt{8} \\sqrt{14} \\sqrt{\\frac{76}{112}} \\\right)$\n- $= \\frac{\\sqrt{76}}{2} \\, ( = \\sqrt{19} )$ <marks>A1 A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463460,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f726bd3c-7c79-4ab4-b323-72a8db89793d",
+    "specification": "Given any two non-zero vectors, $\\mathbf{x}$ and $\\mathbf{y}$,",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071620,
+        "content": "Show that $|\\mathbf{x} \\times \\mathbf{y}|^2 = |\\mathbf{x}|^2|\\mathbf{y}|^2 - (\\mathbf{x} \\cdot \\mathbf{y})^2$.",
+        "markscheme": "- State definition of vector product magnitude: $|\\mathbf{x} \\times \\mathbf{y}|^2 = |\\mathbf{x}|^2 |\\mathbf{y}|^2 \\sin^2\\theta$ <marks>A1</marks>\n\n- Substitute trigonometric identity $\\sin^2\\theta = 1 - \\cos^2\\theta$: $|\\mathbf{x}|^2 |\\mathbf{y}|^2 (1 - \\cos^2\\theta) = |\\mathbf{x}|^2 |\\mathbf{y}|^2 - |\\mathbf{x}|^2 |\\mathbf{y}|^2 \\cos^2\\theta$ <marks>M1</marks>\n\n- Use definition of scalar product: $= |\\mathbf{x}|^2 |\\mathbf{y}|^2 - (\\mathbf{x} \\cdot \\mathbf{y})^2$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458103,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f9a3547b-f845-455c-af28-039402f3176e",
+    "specification": "Given a line $L$ and a plane $P$ in three-dimensional space.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079356,
+        "content": "The line $L$ is represented by the vector equation $\\mathbf{r} = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix} + t \\begin{pmatrix} 4 \\\\ -1 \\\\ 2 \\end{pmatrix}$. The plane $P$ is given by the equation $x - 2y + 3z = 7$. Find the coordinates of the point where the line $L$ intersects the plane $P$.",
+        "markscheme": "- State parametric equations: $x = 1 + 4t, \\quad y = 2 - t, \\quad z = 3 + 2t$\n- Substitute into plane equation: $(1 + 4t) - 2(2 - t) + 3(3 + 2t) = 7$ <marks>M1</marks>\n- Simplify and solve for $t$: $6 + 12t = 7 \\implies t = \\frac{1}{12}$ <marks>A1</marks>\n- Calculate coordinates: $x = 1 + \\frac{4}{12} = \\frac{4}{3}, \\quad y = 2 - \\frac{1}{12} = \\frac{23}{12}, \\quad z = 3 + \\frac{2}{12} = \\frac{19}{6}$\n- State point of intersection: $\\left( \\frac{4}{3}, \\frac{23}{12}, \\frac{19}{6} \\right)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079357,
+        "content": "Use the scalar product to determine whether the line $L$ is parallel to the plane $P$.",
+        "markscheme": "- Identify normal vector $\\mathbf{n} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 3 \\end{pmatrix}$ and direction vector $\\mathbf{d} = \\begin{pmatrix} 4 \\\\ -1 \\\\ 2 \\end{pmatrix}$\n- Calculate scalar product: $\\mathbf{n} \\cdot \\mathbf{d} = 1(4) + (-2)(-1) + 3(2)$ <marks>M1</marks>\n- Correct value: $\\mathbf{n} \\cdot \\mathbf{d} = 12$ <marks>A1</marks>\n- Conclude that since $\\mathbf{n} \\cdot \\mathbf{d} \\neq 0$, the line is not parallel to the plane <marks>R1</marks>\n\n3 marks total\n\n<note>Award full marks for correct calculation and conclusion.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463426,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  }
+]

@@ -1,0 +1,2308 @@
+[
+  {
+    "id": "504f5e5f-e94b-4931-ad19-2dcff693eb9a",
+    "specification": "The time taken for a train to travel from station P to station Q is normally distributed with a mean of 120 minutes and a standard deviation of 10 minutes.\n\nA train is considered delayed if it takes longer than 130 minutes.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038857,
+        "content": "Calculate the probability that a train is delayed.",
+        "markscheme": "valid approach \n<marks>M1</marks>\n\neg $\\mathrm{P}(X>130), \\frac{130-120}{10}$\n\ncorrect working \n<marks>A1</marks>\n\neg $1-\\mathrm{P}(Z<1)=1-0.8413$\n0.1587 A1 N2",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038858,
+        "content": "The train is considered early if it takes less than $k$ minutes, where the probability of being early is 0.1587 . Find the value of $k$.",
+        "markscheme": "valid approach \n<marks>M1</marks>\n\neg $\\mathrm{P}(X<k)=0.1587, \\mathrm{P}\\left(Z<\\frac{k-120}{10}\\right)=0.1587$\n\ncorrect working\n<marks>A1</marks>\n\neg $\\frac{k-120}{10}=-1, k=120-10$\n$k=110$ (minutes) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038859,
+        "content": "During a month, there are 60 trains traveling from P to Q , and their travel times are independent. Calculate the probability that exactly 50 trains are not delayed.",
+        "markscheme": "recognizing binomial distribution \n<marks>M1</marks>\n\neg $\\mathrm{B}(60,0.8413),{ }^{60} \\mathrm{C}_{50} \\times p^{50} \\times(1-p)^{10}$\n\n\ncorrect working with $p=0.8413$ \n<marks>A1</marks>\n\neg $\\mathrm{P}(X=50)$\n$0.0852$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420547,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "791fdd37-e076-4bc0-a057-82510975938f",
+    "specification": "Two machines, A and B, produce bolts. The diameters of bolts from Machine A are normally distributed with a mean of 10 mm and a standard deviation of 0.5 mm . The diameters of bolts from Machine B are normally distributed with a mean of 10.8 mm and the same standard deviation.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1024728,
+        "content": "Find the diameter $d \\mathrm{~mm}$ such that $\\mathrm{P}(X>d)$ for Machine A equals $\\mathrm{P}(X<d)$ for Machine B.",
+        "markscheme": "valid approach \n<marks>M1</marks>\n\neg $\\frac{d-10}{0.5}=-\\frac{d-10.8}{0.5}, d-10=-(d-10.8)$\n\ncorrect working \n<marks>A1</marks>\n\neg $d=\\frac{10+10.8}{2}$\n$d=10.4(\\mathrm{~mm}) \\quad$ \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024729,
+        "content": "Given that $\\mathrm{P}(X>11)$ for Machine A is 0.0228 , find $\\mathrm{P}(10<X<11.6)$ for Machine B.",
+        "markscheme": "valid approach using translation \n<marks>M1</marks>\n\neg $\\mathrm{P}(10<X<11.6)$ for $\\mathrm{B}=\\mathrm{P}(9.2<X<10.8)$ for A \n\ncorrect working for $\\mathrm{P}(9.2<X<10.8)$ for A \n<marks>A1</marks>\n\neg $\\mathrm{P}\\left(\\frac{9.2-10}{0.5}<Z<\\frac{10.8-10}{0.5}\\right)=\\mathrm{P}(-1.6<Z<1.6)$ \n\ncorrect calculation \n<marks>A1</marks>\n\neg $\\mathrm{P}(Z<1.6)-\\mathrm{P}(Z<-1.6) \\approx 0.9452-0.0548$ 0.890 \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1409681,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "12d38382-c6a9-49a2-9fc3-b5aee796ffa5",
+    "specification": "A manufacturer produces packets of flour whose weights, in grams, can be modelled by a normal distribution with mean $1000$ and standard deviation $3.5$. A packet of flour is rejected for sale if its weight is less than $995$ grams.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066072,
+        "content": "Find the probability that a packet selected at random is rejected.",
+        "markscheme": "- Let $X =$ weight of a packet of flour\n- Evidence of identifying the correct area <marks>M1</marks>\n- $P(X < 995) = 0.0765637\\dots$\n- $= 0.0766$ <marks>A1</marks>\n\n2 marks total\n\n<note>In this question, do not penalise incorrect use of strict inequality signs.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066073,
+        "content": "Estimate the number of packets which will be rejected from a random sample of $100$ packets.",
+        "markscheme": "- Let $X =$ weight of a packet of flour\n- Multiply probability by sample size: $0.0766 \\times 100$\n- $\\approx 8$ <marks>A1</marks>\n\n1 mark total\n\n<note>In this question, do not penalise incorrect use of strict inequality signs.</note>\n<note>Accept 7.66.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066074,
+        "content": "Given that a packet is not rejected, find the probability that it has a weight greater than $1005$ grams.",
+        "markscheme": "- Let $X =$ weight of a packet of flour\n- Recognition that $P(X > 1005) \\cap (X \\geq 995)$ is required <marks>M1</marks>\n- $\\frac{P(X \\geq 995) \\cap (X > 1005)}{P(X \\geq 995)}$\n- $\\frac{P(X > 1005)}{P(X \\geq 995)}$ <marks>A1</marks>\n- $\\frac{0.0765637\\dots}{1 - 0.0765637\\dots}$\n- $= \\frac{0.0765637\\dots}{0.923436\\dots}$\n- $= 0.0829$ <marks>A1</marks>\n\n3 marks total\n\n<note>In this question, do not penalise incorrect use of strict inequality signs.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456039,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "37024291-2e04-4094-a0c3-c97674d1dddd",
+    "specification": "Consider a normal distribution with mean $\\mu = 50$ and standard deviation $\\sigma = 10$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066529,
+        "content": "Find the probability that a randomly selected value from this distribution is less than 40.",
+        "markscheme": "- Attempt to calculate z-score: $z = \\frac{40-50}{10}$ <marks>M1</marks>\n\n- Calculate correct z-score: $z = -1$ <marks>A1</marks>\n\n- Calculate probability: $P(Z < -1) = 0.1587$ <marks>A1</marks>\n\n3 marks total\n\n<examTip>Remember to show your z-score calculation clearly, even when using a calculator</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066530,
+        "content": "Find the probability that a randomly selected value from this distribution is between 45 and 55.",
+        "markscheme": "- Attempt to calculate z-scores for limits: $z = \\frac{45-50}{10}$ and $z = \\frac{55-50}{10}$ <marks>M1</marks>\n\n- Calculate correct z-scores: $z_{45} = -0.5$ and $z_{55} = 0.5$ <marks>A1</marks>\n\n- Calculate probability: $P(-0.5 < Z < 0.5) = 0.3829$ <marks>A1</marks>\n\n3 marks total\n\n<note>Full marks require correct z-score calculations and accurate probability value</note>\n\n<examTip>Remember to identify the mean and standard deviation from the question before calculating z-scores</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066531,
+        "content": "Determine the value of $x$ such that 90% of the distribution is below $x$.",
+        "markscheme": "- Identify cumulative probability: $P(X < x) = 0.9$ <marks>M1</marks>\n\n- Determine correct z-score: $z \\approx 1.282$ (accept 1.28 or 1.2816) <marks>A1</marks>\n\n- Substitute into formula: $x = 50 + 1.282(10)$ <marks>M1</marks>\n\n- Calculate final value: $x = 62.8$ <marks>A1</marks>\n\n4 marks total\n\n<examTip>Remember to use the correct z-value from tables that corresponds to the required probability</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456214,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3ec686a8-0862-41c7-a42d-52e47a0cbeec",
+    "specification": "The lengths of fish caught in a lake are normally distributed with a mean of 45 cm and a standard deviation of 6 cm. A fish is considered large if its length exceeds 50 cm.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077469,
+        "content": "Calculate the probability that a randomly caught fish is large.",
+        "markscheme": "valid approach <marks>M1</marks>\neg $\\mathrm{P}(X>50)$, $\\frac{50-45}{6}$\ncorrect working <marks>A1</marks>\neg $1-\\mathrm{P}(Z<0.833) \\approx 1-0.7977$\n0.2023 <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077470,
+        "content": "A fish is selected at random from those that are large. Find the probability that its length is more than 55 cm.",
+        "markscheme": "recognizing conditional probability <marks>M1</marks>\neg $\\mathrm{P}(X>55 \\mid X>50)$, $\\frac{\\mathrm{P}(X>55)}{\\mathrm{P}(X>50)}$\ncorrect working for $\\mathrm{P}(X>55)$ <marks>A1</marks>\neg $\\mathrm{P}\\left(Z>\\frac{55-45}{6}\\right) \\approx 1-\\mathrm{P}(Z<1.667) \\approx 0.0478$\ncorrect substitution <marks>A1</marks>\neg $\\frac{0.0478}{0.2023}$\n0.236 <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077471,
+        "content": "Estimate the interquartile range of the fish lengths.",
+        "markscheme": "valid approach <marks>M1</marks>\neg $\\mathrm{Q}_{3}-\\mathrm{Q}_{1}$, $\\mathrm{P}\\left(X<\\mathrm{Q}_{3}\\right)=0.75$, $\\mathrm{P}\\left(X<\\mathrm{Q}_{1}\\right)=0.25$\ncorrect working <marks>A1</marks>\neg $\\mathrm{Q}_{1} \\approx 45-6 \\times 0.6745 \\approx 40.95$, $\\mathrm{Q}_{3} \\approx 45+6 \\times 0.6745 \\approx 49.05$\n$49.05-40.95 \\approx 8.1$ (cm) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462064,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "56de5e7a-304d-47da-aecf-8bba1ea7553f",
+    "specification": "The time it takes Suzi to drive from home to work each morning is normally distributed with a mean of 35 minutes and a standard deviation of $\\sigma$ minutes. On 25% of days, it takes Suzi longer than 40 minutes to drive to work.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067481,
+        "content": "Find the value of $\\sigma$.",
+        "markscheme": "**METHOD 1**\n\n- State the distribution: $T \\sim \\mathrm{N}\\left(35, \\sigma^{2}\\\right)$ <marks>M1",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067482,
+        "content": "On a randomly selected day, find the probability that Suzi's drive to work will take longer than 45 minutes.",
+        "markscheme": "- Identify the probability to find: $\\mathrm{P}(T>45)$ <marks>M1</marks>\n\n- Calculate the probability: $0.0886718 \\ldots$\n\n- State the final answer: $0.0887$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067483,
+        "content": "Suzi is considered late if her drive takes longer than 45 minutes. Suzi will work five days next week. Find the probability that she will be late to work at least one day next week.",
+        "markscheme": "- Recognize binomial probability <marks>M1</marks>\n\n- State distribution: $L \\sim \\mathrm{B}(5,0.0886718 \\ldots)$\n\n- Setup calculation: $\\mathrm{P}(L \\geq 1)=1-\\mathrm{P}(L=0)$ OR $\\mathrm{P}(L \\geq 1)=\\mathrm{P}(L=1)+\\mathrm{P}(L=2)+\\mathrm{P}(L=3)+\\mathrm{P}(L=4)+\\mathrm{P}(L=5)$ <marks>M1</marks>\n\n- Calculate result: $0.371400 \\ldots$\n\n- State final answer: $\\mathrm{P}(L \\geq 1)=0.371$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067484,
+        "content": "Given that Suzi will be late to work at least one day next week, find the probability that she will be late less than three times.",
+        "markscheme": "- Recognize conditional probability in context <marks>M1</marks>\n\n- Calculate numerator: $\\mathrm{P}(L=1)+\\mathrm{P}(L=2)=0.36532 \\ldots$ (may be seen in conditional probability) <marks>A1</marks>\n\n- Setup conditional probability: $\\mathrm{P}(L<3 \\mid L \\geq 1)=\\frac{0.36532 \\ldots}{0.37140 \\ldots}$ <marks>M1</marks>\n\n- Calculate result: $0.983636 \\ldots$\n\n- State final answer: $0.984$ <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067485,
+        "content": "Suzi will work 22 days this month. She will receive a bonus if she is on time at least 20 of those days. So far this month, she has worked 16 days and been on time 15 of those days. Find the probability that Suzi will receive a bonus.",
+        "markscheme": "$5a",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456557,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "652b6c0f-3f01-4845-9afe-9a4f0d2e385d",
+    "specification": "A random variable $Y$ is normally distributed with mean $\\alpha$ and standard deviation $\\beta$, such that $P(Y < 30.31) = 0.1180$ and $P(Y > 42.52) = 0.3060$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077458,
+        "content": "Find $\\alpha$ and $\\beta$.",
+        "markscheme": "- Find the probability $P(Y < 42.52)$:\n  $P(Y < 42.52) = 1 - 0.3060 = 0.6940$ <marks>M1</marks>\n\n- Attempt to standardize one of the values:\n  Either $P\\left(Z < \\frac{30.31 - \\alpha}{\\beta}\\right) = 0.1180$ or $P\\left(Z < \\frac{42.52 - \\alpha}{\\beta}\\right) = 0.6940$ <marks>M1</marks>\n\n- Set up the equation for the first z-score:\n  $\\frac{30.31 - \\alpha}{\\beta} = \\Phi^{-1}(0.1180) \\approx -1.1850$ <marks>A1</marks>\n\n- Set up the equation for the second z-score:\n  $\\frac{42.52 - \\alpha}{\\beta} = \\Phi^{-1}(0.6940) \\approx 0.5072$ <marks>A1</marks>\n\n- Attempt to solve the simultaneous equations: <marks>M1</marks>\n\n- Calculate the values of $\\alpha$ and $\\beta$:\n  $\\alpha = 38.9$ and $\\beta = 7.22$ <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077459,
+        "content": "Find $P(|Y - \\alpha| < 1.2\\beta)$.",
+        "markscheme": "- Recognize the equivalent probability or standardize:\n  $P(\\alpha - 1.2\\beta < Y < \\alpha + 1.2\\beta)$ (or equivalent e.g., $2P(\\alpha < Y < \\alpha + 1.2\\beta)$) <marks>M1</marks>\n\n- Calculate the probability:\n  $0.770$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>M1A1</marks> for $P(-1.2 < Z < 1.2) = 0.770$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462056,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "6f6f9318-a90f-48de-a0bb-4e0e80b7a9c4",
+    "specification": "The time worked, $T$, in hours per week by staff members of a large corporation is normally distributed with a mean of 42 and standard deviation 10.7.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068242,
+        "content": "Find the probability that a staff member selected at random works more than 40 hours per week.",
+        "markscheme": "- Recognizing to find $P(T>40)$ <marks>M1</marks>\n- $P(T>40)=0.574$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068243,
+        "content": "A group of four staff members is selected at random. Each staff member is asked in turn whether they work more than 40 hours per week. Find the probability that the fourth staff member is the only one in the group who works more than 40 hours per week.",
+        "markscheme": "- Attempt to multiply four independent probabilities <marks>M1</marks>\n- Using their $P(T>40)$ and $P(T<40)$ (e.g. $(1-p)^{3} \\cdot p$) <marks>M1</marks>\n- $0.0443$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068244,
+        "content": "Given that a staff member works more than 40 hours per week, find the probability that this staff member works less than 55 hours per week.",
+        "markscheme": "- Recognizing conditional probability $P(T<55 \\mid T>40)$ <marks>M1</marks>\n- $\\frac{P(40<T<55)}{P(T>40)}$\n- $\\frac{0.461944\\ldots}{0.574136\\ldots}$\n- $0.805$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>M1</marks> for an expression or description in context. Accept correct calculation even if conditional notation is reversed.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068245,
+        "content": "Ten staff members who work more than 40 hours per week are selected at random. Find the probability that exactly five of them work less than 55 hours per week.",
+        "markscheme": "- Recognizing binomial probability <marks>M1</marks>\n- $X \\sim B(n, p)$ with $n=10$ and $p=0.804589\\ldots$ <marks>A1</marks>\n- Attempt to calculate $P(X=5)$ <marks>M1</marks>\n- $0.0242$ <marks>A2</marks>\n\n5 marks total\n\n<note>Accept $0.0240$ from using rounded probability $p=0.805$.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456838,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "71331928-c722-4fb5-8cbe-f804d369441c",
+    "specification": "A company produces two types of light bulbs, Type A and Type B. The lifetimes of Type A bulbs are normally distributed with a mean of 1200 hours and a standard deviation of 150 hours. The lifetimes of Type B bulbs are normally distributed with a mean of 1300 hours and a standard deviation of $\\sigma$ hours. The company sells a batch of 1000 bulbs, with $60 \\%$ being Type A and $40 \\%$ Type B. A bulb is considered premium if its lifetime exceeds 1400 hours.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077476,
+        "content": "Calculate the probability that a randomly selected Type A bulb is premium.",
+        "markscheme": "- Valid approach <marks>M1</marks>\n  eg $\\mathrm{P}(X>1400)$, $\\frac{1400-1200}{150}$\n- Correct working <marks>A1</marks>\n  eg $1-\\mathrm{P}(Z<1.333) \\approx 1-0.9088$\n- $0.0912$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077477,
+        "content": "Given that $\\mathrm{P}(X>1400)$ for Type B is 0.3085, find $\\sigma$.",
+        "markscheme": "- Valid approach <marks>M1</marks>\n  eg $\\mathrm{P}\\left(Z>\\frac{1400-1300}{\\sigma}\\right)=0.3085$\n- Correct z-value <marks>A1</marks>\n  eg $\\frac{100}{\\sigma} \\approx 0.5$\n- Correct working <marks>A1</marks>\n  eg $\\sigma=\\frac{100}{0.5}$\n- $\\sigma=200$ (hours) <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077478,
+        "content": "A bulb is selected at random from the batch and is found to be premium. Find the probability that it is a Type A bulb.",
+        "markscheme": "- Recognizing conditional probability <marks>M1</marks>\n  eg $\\mathrm{P}(\\text{Type A} \\mid \\text{premium})$, $\\frac{\\mathrm{P}(\\text{Type A} \\cap \\text{premium})}{\\mathrm{P}(\\text{premium})}$\n- Correct probabilities <marks>A1</marks>\n  eg $\\mathrm{P}(\\text{Type A} \\cap \\text{premium}) = 0.6 \\times 0.0912 \\approx 0.0547$, $\\mathrm{P}(\\text{Type B} \\cap \\text{premium}) = 0.4 \\times 0.3085 = 0.1234$\n- Correct total probability <marks>A1</marks>\n  eg $\\mathrm{P}(\\text{premium}) = 0.0547 + 0.1234 \\approx 0.1781$\n- Correct substitution <marks>A1</marks>\n  eg $\\frac{0.0547}{0.1781}$\n- $0.307$ <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462067,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "742e231f-a86f-4e7c-9cb6-a3345ffa22b7",
+    "specification": "A factory produces light bulbs with lifetimes that are normally distributed with a mean of 800 hours and a standard deviation of 100 hours.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077472,
+        "content": "Calculate the probability that a randomly selected light bulb lasts more than 950 hours.",
+        "markscheme": "- Attempt to use z-score formula: $z = \\frac{x - \\mu}{\\sigma}$ <marks>M1</marks>\n\n- Substitute values: $z = \\frac{950 - 800}{100} = 1.5$ <marks>A1</marks>\n\n- Identify correct probability statement: $P(X > 950) = P(Z > 1.5)$ <marks>M1</marks>\n\n- Obtain probability: $P(Z > 1.5) = 0.0668$ <marks>A1</marks>\n\n<examTip>Remember to identify whether you need P(Z > z) or P(Z < z) based on the inequality in the question</examTip>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077473,
+        "content": "Find the probability that a randomly selected light bulb lasts between 700 and 900 hours.",
+        "markscheme": "- Calculate z-scores: $z_{700} = \\frac{700-800}{100} = -1$ and $z_{900} = \\frac{900-800}{100} = 1$ <marks>M1</marks>\n\n- Find probability $P(-1 < Z < 1)$ from table <marks>M1</marks>\n\n- State final answer: $0.6826$ <marks>A1</marks>\n\n<note>Accept answers between 0.682 and 0.683</note>\n\n<examTip>Remember to use the standardization formula $z = \\frac{x-\\mu}{\\sigma}$ for each boundary value</examTip>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077474,
+        "content": "Determine the lifetime that only 5% of the light bulbs exceed.",
+        "markscheme": "- Recognize that $P(X > x) = 0.05$ is equivalent to $P(X < x) = 0.95$ <marks>M1</marks>\n\n- Identify z-score from standard normal distribution: $z_{0.95} \\approx 1.6449$ <marks>A1</marks>\n\n- Use standardization formula $x = \\mu + z\\sigma$ <marks>M1</marks>\n\n- Substitute values: $x = 800 + 1.6449 \\cdot 100$ <marks>M1</marks>\n\n- Calculate final answer: $x = 964.49$ hours <marks>A1</marks>\n\n<note>Accept answers between 964 and 965 hours if rounded</note>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462065,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "94c5d3cc-3654-48f0-8f16-636e8099e9b4",
+    "specification": "A standardized test score \\(X\\) is modelled by a normal distribution \\(N(\\mu,\\sigma)\\). Last year’s results indicate that:\n- \\(20\\%\\) of students scored above 72;\n- \\(10\\%\\) of students scored below 40.\n\nAssume the normal model is appropriate and use technology for normal CDF and inverse-normal values where needed.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061345,
+        "content": "Find the values of \\(\\mu\\) and \\(\\sigma\\) (to 3 significant figures).",
+        "markscheme": "- We convert the two percentile statements to \\(z\\)-equations:\n$$\nP(X>72)=0.20\\Rightarrow (72-\\mu)/\\sigma=0.8416\n$$\n$$\nP(X<40)=0.10\\Rightarrow (40-\\mu)/\\sigma=-1.2816.\n$$\n- Subtracting gives \\(\\dfrac{32}{\\sigma}=2.1232\\Rightarrow \\sigma\\approx 15.1\\); then \\(\\mu\\approx 72-0.8416(15.1)\\approx 59.3\\).  \n\n(Allow \\(\\mu\\in[59.2,59.4]\\), \\(\\sigma\\in[15.0,15.2]\\) with consistent working.) <marks>M1M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061346,
+        "content": "The pass mark this year will be set so that the top 35% of candidates pass. Find the pass mark \\(c\\) (to the nearest integer).",
+        "markscheme": "- \\(P(X\\ge c)=0.35\\Rightarrow P(X\\le c)=0.65,\\ z_{0.65}\\approx 0.385\\).  \n- Hence \\(c=\\mu+0.385\\sigma\\approx 59.3+0.385(15.1)\\approx 65.1\\Rightarrow 65.\\) <marks>M1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061347,
+        "content": "A school enters \\(n=80\\) candidates. Using your model, estimate the probability that at least 35 of them pass. State any distribution you use and any approximation.",
+        "markscheme": "- With \\(p=0.35\\), \\(W\\sim\\mathrm{Bin}(80,0.35)\\). Technology: \\(P(W\\ge 35)=1-P(W\\le 34)\\approx 0.118\\) (accept \\(0.11\\)–\\(0.12\\)). <marks>M1A1</marks>  \n- Normal check (continuity): \\(\\mu_W=28,\\ \\sigma_W\\approx 4.27\\), \\(z=\\dfrac{34.5-28}{4.27}\\approx 1.52\\Rightarrow 1-\\Phi(z)\\approx 0.065\\) (acknowledge underestimation). <marks>A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061348,
+        "content": "The Head of Department claims that *“a student who scores 15 points above the mean is about 2 standard deviations above average.”* Decide whether this claim is reasonable, justifying quantitatively.",
+        "markscheme": "\\(z=15/\\sigma\\approx 15/15.1\\approx 0.994\\approx 1\\), not 2 \\(\\Rightarrow\\) claim not reasonable. <marks>M1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061349,
+        "content": "Next year the exam will be rescaled to \\(Y=aX+b\\) so that \\(\\operatorname{mean}(Y)=70\\) and \\(\\operatorname{sd}(Y)=12\\). Find \\(a\\) and \\(b\\) (to 3 s.f.). Under this rescaling, what is the pass mark on the \\(Y\\)-scale corresponding to part 2?",
+        "markscheme": "- \\(a=12/\\sigma\\approx 0.795,\\quad b=70-a\\mu\\approx 70-0.795(59.3)\\approx 23.9.\\) <marks>M1A1</marks>  \n- \\(c_Y=a\\,c+b\\approx 0.795(65.1)+23.9\\approx 75.6.\\) <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451395,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "9d92d98c-4ba8-4c08-ae5e-9e0762736d52",
+    "specification": "Exam scores \\(X\\sim N(\\mu,\\sigma)\\). From last year: \\(P(X>75)=0.32\\), the 60th percentile is \\(68\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061329,
+        "content": "Find \\(\\mu,\\sigma\\).",
+        "markscheme": "- \\(P(X>75)=0.32\\Rightarrow (75-\\mu)/\\sigma=z_{0.68}\\approx 0.468.\\) <marks>M1</marks>\n- \\(P(X\\le 68)=0.60\\Rightarrow (68-\\mu)/\\sigma=z_{0.60}\\approx 0.253.\\) <marks>M1</marks>\n- \\(\\sigma=7/(0.468-0.253)\\approx 32.56.\\) <marks>A1</marks>\n- \\(\\mu=68-0.253\\,\\sigma\\approx 59.8.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061330,
+        "content": "With \\(n=120\\), compute \\(p=P(X\\ge 80)\\) and the expected number with \\(X\\ge 80\\).",
+        "markscheme": "- \\(p=1-\\Phi\\!\\big((80-\\mu)/\\sigma\\big)\\approx 1-\\Phi(0.622)\\approx 0.267.\\) <marks>M1A1</marks>\n- Expected \\(=120p\\approx 32.0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061331,
+        "content": "Estimate \\(P(\\text{at least }25\\text{ score }\\ge 80)\\) using \\(W\\sim\\mathrm{Bin}(120,p)\\) and a normal approximation with continuity correction.",
+        "markscheme": "- \\(\\mu_W=np\\approx 32.0,\\ \\sigma_W\\approx \\sqrt{np(1-p)}\\approx 4.85.\\) <marks>M1</marks>\n- \\(P(W\\ge 25)\\approx P\\!\\left(Z\\ge \\frac{24.5-32.0}{4.85}\\right)\\approx P(Z\\ge -1.55)\\approx 0.939.\\) <marks>A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061332,
+        "content": "Find the “distinction” cutoff \\(c\\) with \\(P(X\\ge c)=0.10.\\)",
+        "markscheme": "- \\(c=\\mu+z_{0.90}\\sigma\\approx 59.8+1.282(32.56)\\approx 101.5.\\) <marks>M1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061333,
+        "content": "Rescale \\(Y=aX+b\\) with \\(\\text{mean}(Y)=70,\\ \\text{sd}(Y)=15\\). Find \\(a,b\\) and the distinction cutoff on the \\(Y\\)-scale.",
+        "markscheme": "- \\(a=15/\\sigma\\approx 0.461,\\quad b=70-a\\mu\\approx 42.4.\\) <marks>M1A1</marks>\n- \\(c_Y=a\\,c+b\\approx 89.2.\\) <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451392,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "b252cc24-c203-4395-8c4f-73287fe18d56",
+    "specification": "The time taken to complete a puzzle is normally distributed with a mean of 30 minutes and a standard deviation of 5 minutes. A participant is considered quick if they complete the puzzle in less than 25 minutes.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1024722,
+        "content": "Find the probability that a randomly selected participant is quick.",
+        "markscheme": "valid approach \n<marks>M1</marks>\n\neg $\\mathrm{P}(X<25), \\frac{25-30}{5}$\ncorrect working \n<marks>A1</marks>\n\neg $\\mathrm{P}(Z<-1) \\approx 0.1587$\n0.1587 \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024723,
+        "content": "Find the time $t$ minutes such that $95 \\%$ of participants take longer than $t$ minutes.",
+        "markscheme": "valid approach \n<marks>M1</marks>\n\neg $\\mathrm{P}(X>t)=0.95, \\mathrm{P}\\left(Z<\\frac{t-30}{5}\\right)=0.05$\n\ncorrect working \n<marks>A1</marks>\n\neg $\\frac{t-30}{5} \\approx-1.645, t=30-5 \\times 1.645$\n$t \\approx 21.8$ (minutes) \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024724,
+        "content": "A group of 20 participants is selected, and their completion times are independent. Estimate the expected number of quick participants.",
+        "markscheme": "recognizing expected value for binomial \n<marks>M1</marks>\n\neg $\\mathrm{E}(X)=n \\cdot p, \\mathrm{~B}(20,0.1587)$\n\ncorrect working \n<marks>A1</marks>\n\neg $20 \\times 0.1587$\n3.17 \n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1409679,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "80a28a51-306a-4439-8d4e-cf938f0e91db",
+    "specification": "The time customers spend in a coffee shop is normally distributed with a mean of 45 minutes and a standard deviation of 8 minutes.\n\nA customer is considered to stay long if they spend more than 50 minutes.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077489,
+        "content": "Calculate the probability that a customer stays long.",
+        "markscheme": "- Valid approach <marks>M1</marks>\n  eg $\\mathrm{P}(X>50)$, $Z = \\frac{50-45}{8}$\n- Correct working <marks>A1</marks>\n  eg $1-\\mathrm{P}(Z<0.625) \\approx 1-0.734$\n- $0.266$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077490,
+        "content": "Find the time $t$ such that $90\\%$ of customers spend less than $t$ minutes.",
+        "markscheme": "- Valid approach <marks>M1</marks>\n  eg $\\mathrm{P}(X<t)=0.9$, $\\mathrm{P}\\left(Z<\\frac{t-45}{8}\\right)=0.9$\n- Correct working <marks>A1</marks>\n  eg $\\frac{t-45}{8} \\approx 1.282$, $t=45+8 \\times 1.282$\n- $t=55.26 \\approx 55.3$ (minutes) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077491,
+        "content": "On a given day, 40 customers visit the shop, and their times are independent. Calculate the probability that fewer than 10 customers stay long.",
+        "markscheme": "- Recognizing binomial distribution <marks>M1</marks>\n  eg $X \\sim \\mathrm{B}(40, 0.266)$, $\\mathrm{P}(X<10)$\n- Correct working <marks>A1</marks>\n  eg $\\mathrm{P}(X \\leq 9)$\n- $0.351$ <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462073,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "896dde39-ef20-4d77-afe2-72a1dd41590e",
+    "specification": "The diameters of oranges from a farm are normally distributed with a mean of 8 cm and a standard deviation of 1.2 cm. An orange is considered premium if its diameter is greater than 9 cm.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1097672,
+        "content": "Calculate the probability that a randomly selected orange is premium.",
+        "markscheme": "- Attempt to find the probability: $P(X > 9)$ or $\\frac{9-8}{1.2}$ <marks>M1</marks>\n\n- Correct working: $1 - P(Z < 0.833) = 1 - 0.7977$ <marks>A1</marks>\n\n- Calculate the result: $0.2023$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1097673,
+        "content": "A premium orange is selected at random. Find the probability that its diameter is greater than 10 cm.",
+        "markscheme": "- Recognizing conditional probability: $P(X > 10 \\mid X > 9)$ or $\\frac{P(X > 10)}{P(X > 9)}$ <marks>M1</marks>\n\n- Correct working for $P(X > 10)$: $P\\left(Z > \\frac{10-8}{1.2}\\right) \\approx 0.0478$ <marks>A1</marks>\n\n- Correct substitution: $\\frac{0.0478}{0.2023}$ <marks>A1</marks>\n\n- Calculate the result: $0.236$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1097674,
+        "content": "The farm sells 100 oranges, and their diameters are independent. Estimate the number of premium oranges.",
+        "markscheme": "- Recognizing expected value for binomial: $E(X) = n \\times p$ or $X \\sim B(100, 0.2023)$ <marks>M1</marks>\n\n- Correct working: $100 \\times 0.2023$ <marks>A1</marks>\n\n- Calculate the result: $20.2$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1478892,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "96387598-8321-4812-b7b3-b14bfc5c868b",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077623,
+        "content": "The heights of adult males in a region are normally distributed with a mean of $180 \\text{ cm}$ and a standard deviation of $\\sigma \\text{ cm}$.\n\n$17\\%$ of these men are shorter than $168 \\text{ cm}$.\n\n$80\\%$ of them have heights between $(192 - h) \\text{ cm}$ and $192 \\text{ cm}$.\n\nFind the value of $h$.",
+        "markscheme": "- Find the $z$-value for $0.17$: $z = -0.954$ ($-0.95416\\dots$) <marks>A1</marks>\n\n- Set up equation to find $\\sigma$: $-0.954 = \\frac{168 - 180}{\\sigma}$ <marks>M1</marks>\n\n- Calculate value of $\\sigma$: $\\sigma = 12.6$ ($12.576\\dots$) <marks>A1</marks>\n\n**Method 1: Properties of the Normal curve**\n\n- State correct probability value (seen anywhere): $P(X < 192) = 0.83$ <marks>A1</marks>\n\n- Show correct working: $P(X < 192 - h) = 0.83 - 0.80 = 0.03$ <marks>A1</marks>\n\n- State correct equation in $h$: $\\frac{(192 - h) - 180}{12.576} = -1.881$ OR $192 - h = 156.346$ <marks>A1</marks>\n\n- Calculate final answer: $h = 35.7$ <marks>A1</marks>\n\n**Method 2: Trial and error using different values of $h$**\n\n- State two correct probabilities whose 2 sf will round up and down, respectively, to $0.8$: <marks>A2</marks>\n  e.g. $P(192 - 35.6 < X < 192) = 0.7997\\dots$\n\n  $P(192 - 36 < X < 192) = 0.8018\\dots$\n\n- Calculate final answer: $h = 35.7$ <marks>A2</marks>\n\n7 marks total\n\n<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "sequential_inverse_normal",
+              "label": "Sequential Inverse Normal",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the standard deviation",
+                  "content": "First, we need to find the standard deviation $\\sigma$. We are given that the mean $\\mu = 180$ and that $17\\%$ of men are shorter than $168 \\text{ cm}$.\n\n$$P(X < 168) = 0.17$$\n\nUsing the inverse normal function on your calculator, we find the $z$-score corresponding to a probability of $0.17$:\n\n$$z \\approx -0.954165\\dots$$\n\nNow, use the standardization formula $$z = \\frac{x - \\mu}{\\sigma}$$ to solve for $\\sigma$:\n\n$$\\begin{aligned} -0.954165\\dots &= \\frac{168 - 180}{\\sigma} \\\\ -0.954165\\dots &= \\frac{-12}{\\sigma} \\\\ \\sigma &= \\frac{-12}{-0.954165\\dots} \\\\ \\sigma &\\approx 12.5764\\dots \\end{aligned}$$\n\n*Tip: Store this exact value of $\\sigma$ in your calculator memory (e.g., as variable S or A) to avoid rounding errors in later steps.*",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-12 / normInv(0.17, 0, 1)",
+                        "instructions": "Menu > Probability > Distributions > Inverse Normal\nArea: 0.17, μ: 0, σ: 1 -> -0.954...\nCalculate -12 / Ans -> 12.576..."
+                      },
+                      "ti84": {
+                        "expression": "-12 / invNorm(0.17, 0, 1)",
+                        "instructions": "2nd > VARS > invNorm(0.17, 0, 1) -> -0.954...\nThen calculate -12 / Ans -> 12.576...\nStore this value: STO> ALPHA > S"
+                      },
+                      "desmos": {
+                        "expression": "-12 / inversecdf(normaldist(0,1), 0.17)",
+                        "instructions": "inversecdf(normaldist(0,1), 0.17) -> -0.954...\n-12 / Ans -> 12.576..."
+                      },
+                      "description": "Calculate z-score and sigma"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "mean of $180 \\text{ cm}$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "$$17\\%$ of these men are shorter than $168 \\text{ cm}$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find upper bound probability",
+                  "content": "The question asks about the interval between $(192 - h)$ and $192$. Let's determine the cumulative probability for the upper bound, $P(X < 192)$.\n\nNotice the symmetry about the mean ($180$):\n- The lower value from Part 1 ($168$) is $12 \\text{ cm}$ below the mean ($180 - 168 = 12$).\n- The upper bound ($192$) is $12 \\text{ cm}$ above the mean ($192 - 180 = 12$).\n\nDue to the symmetry of the normal curve:\n$$P(X > 192) = P(X < 168) = 0.17$$\n\nTherefore, the cumulative probability is:\n$$P(X < 192) = 1 - 0.17 = 0.83$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "mean of $180 \\text{ cm}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find lower bound probability",
+                  "content": "We are given that $80\\%$ of heights are in the interval $(192 - h) < X < 192$.\n\n$$P(192 - h < X < 192) = 0.80$$\n\nUsing the property that the probability of an interval is the difference of their cumulative probabilities:\n$$P(X < 192) - P(X < 192 - h) = 0.80$$\n\nSubstitute the value $0.83$ we found in the previous step:\n$$\\begin{aligned} 0.83 - P(X < 192 - h) &= 0.80 \\\\ P(X < 192 - h) &= 0.83 - 0.80 \\\\ P(X < 192 - h) &= 0.03 \\end{aligned}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$80\\%$ of them have heights between $(192 - h) \\text{ cm}$ and $192 \\text{ cm}$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the value of h",
+                  "content": "We now need to find the value of $h$. We know the cumulative probability for the lower bound is $0.03$.\n\nLet $x_{lower} = 192 - h$. We need to find $x_{lower}$ such that $P(X < x_{lower}) = 0.03$.\n\nUsing the inverse normal function with $\\mu = 180$ and the stored $\\sigma \\approx 12.576\\dots$:\n$$x_{lower} = \\text{invNorm}(0.03, 180, 12.576\\dots)$$\n$$x_{lower} \\approx 156.345\\dots$$\n\nFinally, solve for $h$:\n$$\\begin{aligned} 192 - h &= 156.345\\dots \\\\ h &= 192 - 156.345\\dots \\\\ h &= 35.654\\dots \\end{aligned}$$\n\nRounding to 3 significant figures:\n$$h = 35.7$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "192 - normInv(0.03, 180, 12.576)",
+                        "instructions": "Menu > Probability > Distributions > Inverse Normal\nArea: 0.03, μ: 180, σ: 12.576... (paste stored val)\nResult: 156.345...\nCalculate 192 - Ans"
+                      },
+                      "ti84": {
+                        "expression": "192 - invNorm(0.03, 180, 12.576)",
+                        "instructions": "2nd > VARS > invNorm(0.03, 180, S)\n(Use the stored sigma value)\nResult: 156.345...\nCalculate 192 - Ans"
+                      },
+                      "desmos": {
+                        "expression": "192 - inversecdf(normaldist(180, 12.576), 0.03)",
+                        "instructions": "inversecdf(normaldist(180, 12.576), 0.03) -> 156.345...\n192 - Ans -> 35.65..."
+                      },
+                      "description": "Find h using inverse normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "gdc_numerical_solver",
+              "label": "GDC Numerical Solver",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the z-score for the first condition",
+                  "content": "First, we need to find the standard deviation, $\\sigma$. We are given that $17\\%$ of the men are shorter than $168 \\text{ cm}$. This can be written as:\n\n$$P(X < 168) = 0.17$$\n\nUsing the inverse normal function on your calculator (Inverse Normal), find the $z$-score that corresponds to a left-tail area of $0.17$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "InvNorm(0.17)",
+                        "instructions": "Go to Statistics/Distribution mode > Inverse Normal\nSet Area = 0.17, Mean = 0, SD = 1"
+                      },
+                      "ti84": {
+                        "expression": "invNorm(0.17, 0, 1)",
+                        "instructions": "2nd > VARS (DISTR) > 3:invNorm\narea: 0.17\nμ: 0\nσ: 1\nPaste"
+                      },
+                      "desmos": {
+                        "expression": "inversecdf(normaldist(0,1), 0.17)",
+                        "instructions": "Type inversecdf(normaldist(0,1), 0.17)"
+                      },
+                      "description": "Calculate the z-score for an area of 0.17"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$17\\%$ of these men are shorter than $168 \\text{ cm}$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate the standard deviation σ",
+                  "content": "The calculator gives a $z$-score of approximately $-0.954$. We use the standardization formula to solve for $\\sigma$:\n\n$$z = \\frac{x - \\mu}{\\sigma}$$\n\nSubstituting our known values ($x=168$, $\\mu=180$, $z \\approx -0.95416$):\n\n$$-0.95416 = \\frac{168 - 180}{\\sigma}$$\n\n$$-0.95416 = \\frac{-12}{\\sigma}$$\n\n$$\\sigma = \\frac{-12}{-0.95416} \\approx 12.576$$\n\nStore this exact value of $\\sigma$ in your calculator to avoid rounding errors in the next step.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "mean of $180 \text{ cm}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Set up the probability equation for h",
+                  "content": "We are given a second probability condition involving the variable $h$:\n\n$$P(192 - h < X < 192) = 0.80$$\n\nThis represents the area under the normal curve between the lower bound $(192-h)$ and the upper bound $192$. Instead of solving this algebraically, we will define this equation directly in the calculator's numerical solver using the normal CDF function.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$80\\%$ of them have heights between $(192 - h) \\text{ cm}$ and $192 \\text{ cm}$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Use GDC Numerical Solver to find h",
+                  "content": "Enter the equation into your GDC's numerical equation solver. We use the `normalcdf` function for the probability side of the equation.\n\n**Equation:** $\\text{normalcdf}(\\text{lower}, \\text{upper}, \\mu, \\sigma) = 0.8$\n\n- Lower bound: $192 - H$\n- Upper bound: $192$\n- Mean ($\\mu$): $180$\n- Standard Deviation ($\\sigma$): $12.576$\n\nSolve for the variable $H$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "NormCD(192-x, 192, 12.576, 180) = 0.8",
+                        "instructions": "Go to Equation/Solver mode\nType: NormCD(192-x, 192, 12.576, 180) = 0.8\nPress SOLVE"
+                      },
+                      "ti84": {
+                        "expression": "normalcdf(192-H, 192, 180, 12.576) = 0.8",
+                        "instructions": "MATH > C:Numeric Solver (or B:Solver)\nEq1: normalcdf(192-H, 192, 180, 12.576)\nEq2: 0.8\nPress OK/GRAPH\nPlace cursor on H= line and press ALPHA > ENTER (SOLVE)"
+                      },
+                      "desmos": {
+                        "instructions": "This specific solver method is unique to handheld GDCs. In Desmos, graph y = normaldist(180, 12.576).integral(192-h, 192) and y=0.8, then find intersection."
+                      },
+                      "description": "Solve for h using the Equation Solver"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "The solver should return a value of approximately $35.654$. Rounding to 3 significant figures:\n\n$$h = 35.7$$\n\nTherefore, the value of $h$ is $35.7$.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:47:07.611Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462182,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9c60db5f-ecb1-4ee8-a0af-e60165440a99",
+    "specification": "A corporation manufactures packets of flour whose weights, in grams, can be represented by a normal distribution with mean 1000 and standard deviation 3.5. A packet of flour is discarded for sale if its weight is less than 995 grams.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069191,
+        "content": "Find the probability that a packet selected at random is discarded.",
+        "markscheme": "- Let $X =$ weight of a packet of flour\n\n- Evidence of identifying the correct area <marks>M1</marks>\n  $P(X<995)=0.0765637 \\ldots$\n\n- State the probability: $0.0766$ <marks>A1</marks>\n\n2 marks total\n\n<note>In this question, do not penalise incorrect use of strict inequality signs.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069192,
+        "content": "Estimate the number of packets which will be discarded from a random sample of 100 packets.",
+        "markscheme": "- Attempt to calculate the expected number <marks>M1</marks>\n  $0.0766 \\times 100$\n\n- Estimate the number of packets: $\\approx 8$ <marks>A1</marks>\n\n2 marks total\n\n<note>Accept 7.66.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069193,
+        "content": "Given that a packet is not discarded, find the probability that it has a weight greater than 1005 grams.",
+        "markscheme": "- Recognition that $P(X>1005 | X \\geq 995)$ is required <marks>M1</marks>\n  $\\frac{P(X \\geq 995 \\cap X>1005)}{P(X \\geq 995)}$\n  $\\frac{P(X>1005)}{P(X \\geq 995)}$\n  $\\frac{0.0765637 \\ldots}{1-0.0765637 \\ldots} \\left(=\\frac{0.0765637 \\ldots}{0.923436 \\ldots}\\right)$\n\n- Calculate the probability: $0.0829$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457202,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a3d3b993-63bf-4299-8099-a4971a3de969",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077743,
+        "content": "It is given that one in five cups of tea contains more than 120 mg of caffeine.\n\nIt is also known that three in five cups contain more than 110 mg of caffeine.\n\nAssume that the caffeine content of tea is modelled by a normal distribution.\n\nFind the mean and standard deviation of the caffeine content of tea.",
+        "markscheme": "- Let $X$ be the random variable \"amount of caffeine content in tea\"\n\n- State probability statements: $P(X > 120) = 0.2$, $P(X > 110) = 0.6$ <marks>M1</marks>\n\n- $\\Rightarrow P(X < 120) = 0.8$, $P(X < 110) = 0.4$\n\n- State standardized equations: $\\frac{120 - \\mu}{\\sigma} = 0.84162\\dots$, $\\frac{110 - \\mu}{\\sigma} = -0.253347\\dots$ <marks>M1 A1 A1</marks>\n\n- Attempt to solve simultaneous equations: $120 - \\mu = 0.84162 \\sigma$, $110 - \\mu = -0.253347 \\sigma$ <marks>M1</marks>\n\n- Calculate mean and standard deviation: $\\mu = 112 \\text{ mg}$, $\\sigma = 9.13 \\text{ mg}$ <marks>A1</marks>\n\n6 marks total\n\n<note>Award first M1 for at least one correct probability statement.</note>\n<note>Award second M1 for attempt to find at least one appropriate z-value.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "standardization_simultaneous_equations",
+              "label": "Standardization & Simultaneous Equations",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify probability statements",
+                  "content": "Let $X$ be the random variable representing the caffeine content in tea. We are given two probabilities based on the problem description.\n\nSince \"one in five cups\" has more than $120 \\text{ mg}$:\n$$P(X > 120) = \\frac{1}{5} = 0.2$$\n\nSince \"three in five cups\" has more than $110 \\text{ mg}$:\n$$P(X > 110) = \\frac{3}{5} = 0.6$$",
+                  "highlights": [
+                    {
+                      "text": "one in five cups of tea contains more than 120 mg",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "three in five cups contain more than 110 mg",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Convert to cumulative probabilities",
+                  "content": "To use the inverse normal function on your calculator (which typically works with area to the left), we convert these \"greater than\" probabilities into \"less than\" probabilities.\n\n$$P(X < 120) = 1 - P(X > 120) = 1 - 0.2 = 0.8$$\n$$P(X < 110) = 1 - P(X > 110) = 1 - 0.6 = 0.4$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find z-scores",
+                  "content": "We use the inverse normal function to find the standardized $z$-scores corresponding to these cumulative probabilities. We are looking for values on the standard normal distribution $Z \\sim N(0, 1)$.\n\nFor $P(Z < z_1) = 0.8$:\n$$z_1 \\approx 0.84162$$\n\nFor $P(Z < z_2) = 0.4$:\n$$z_2 \\approx -0.25335$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "InvNorm(0.8, 0, 1)",
+                        "instructions": "Go to Statistics/Distribution mode. Select Inverse Normal. Set Tail: Left, Area: 0.8, μ: 0, σ: 1. Repeat for 0.4."
+                      },
+                      "ti84": {
+                        "expression": "invNorm(0.8, 0, 1)",
+                        "instructions": "Press [2nd] [VARS] (DISTR), select 3:invNorm. Enter area: 0.8, μ: 0, σ: 1. Repeat for area: 0.4."
+                      },
+                      "desmos": {
+                        "expression": "inversecdf(normaldist(0,1), 0.8)",
+                        "instructions": "Type inversecdf(normaldist(0,1), 0.8) and inversecdf(normaldist(0,1), 0.4)."
+                      },
+                      "description": "Find the z-score for the cumulative probabilities 0.8 and 0.4."
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Set up simultaneous equations",
+                  "content": "We use the standardization formula $$z = \\frac{x - \\mu}{\\sigma}$$ to set up a system of two linear equations.\n\nFor $x = 120$ and $z = 0.84162$:\n$$0.84162 = \\frac{120 - \\mu}{\\sigma} \\Rightarrow 120 - \\mu = 0.84162\\sigma$$\n\nFor $x = 110$ and $z = -0.25335$:\n$$-0.25335 = \\frac{110 - \\mu}{\\sigma} \\Rightarrow 110 - \\mu = -0.25335\\sigma$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for standard deviation",
+                  "content": "We can solve this system by subtracting the second equation from the first to eliminate $\\mu$.\n\n$$(120 - \\mu) - (110 - \\mu) = 0.84162\\sigma - (-0.25335\\sigma)$$\n$$10 = (0.84162 + 0.25335)\\sigma$$\n$$10 = 1.09497\\sigma$$\n\nNow, solve for $\\sigma$:\n$$\\sigma = \\frac{10}{1.09497} \\approx 9.1327$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "10 / (0.84162 - -0.25335)",
+                        "instructions": "Calculate the difference in z-scores and divide the difference in x-values by it."
+                      },
+                      "ti84": {
+                        "expression": "10 / (0.84162 - -0.25335)",
+                        "instructions": "Calculate the difference in z-scores and divide the difference in x-values by it."
+                      },
+                      "desmos": {
+                        "expression": "10 / (0.84162 - -0.25335)",
+                        "instructions": "Calculate the quotient."
+                      },
+                      "description": "Calculate the standard deviation."
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Solve for mean",
+                  "content": "Substitute the value of $\\sigma$ back into the first equation to find $\\mu$.\n\n$$\\begin{aligned} 120 - \\mu &= 0.84162(9.1327) \\\\ 120 - \\mu &\\approx 7.686 \\\\ \\mu &\\approx 120 - 7.686 \\\\ \\mu &\\approx 112.314 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "120 - 0.84162 * 9.1327",
+                        "instructions": "Substitute sigma back into the first equation."
+                      },
+                      "ti84": {
+                        "expression": "120 - 0.84162 * 9.1327",
+                        "instructions": "Substitute sigma back into the first equation."
+                      },
+                      "desmos": {
+                        "expression": "120 - 0.84162 * 9.1327",
+                        "instructions": "Substitute sigma back into the first equation."
+                      },
+                      "description": "Calculate the mean."
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Final answer",
+                  "content": "We round our answers to 3 significant figures.\n\nMean: $$\\mu = 112 \\text{ mg}$$\n\nStandard Deviation: $$\\sigma = 9.13 \\text{ mg}$$"
+                }
+              ]
+            },
+            {
+              "id": "linear_gradient_method",
+              "label": "Linear Gradient Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the random variable",
+                  "content": "Let $X$ be the random variable representing the caffeine content in tea. We are given two probability conditions. \n\nFirst, one in five cups contains more than $120$ mg:\n$$P(X > 120) = \\frac{1}{5} = 0.2$$\n\nSecond, three in five cups contain more than $110$ mg:\n$$P(X > 110) = \\frac{3}{5} = 0.6$$",
+                  "highlights": [
+                    {
+                      "text": "one in five cups of tea contains more than 120 mg",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "three in five cups contain more than 110 mg",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Convert to cumulative probabilities",
+                  "content": "To use the inverse normal function on your calculator (or standard z-tables), we need the area to the left of the value (cumulative probability, $P(X < x)$).\n\nSince the total probability is $1$:\n$$P(X < 120) = 1 - 0.2 = 0.8$$\n$$P(X < 110) = 1 - 0.6 = 0.4$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find the z-scores",
+                  "content": "We use the **inverse normal** function to find the standardized z-scores corresponding to these cumulative probabilities.\n\nFor an area of $0.8$, let $z_1$ be the z-score:\n$$P(Z < z_1) = 0.8 \\Rightarrow z_1 \\approx 0.8416$$\n\nFor an area of $0.4$, let $z_2$ be the z-score:\n$$P(Z < z_2) = 0.4 \\Rightarrow z_2 \\approx -0.2533$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "invNorm(0.8)",
+                        "instructions": "Go to Statistics > Distributions > Normal > Inverse Normal. Set Area=0.8, μ=0, σ=1. Repeat for Area=0.4."
+                      },
+                      "ti84": {
+                        "expression": "invNorm(0.8, 0, 1)",
+                        "instructions": "Press [2nd] [VARS] (DISTR), select 3:invNorm. Enter area 0.8, μ=0, σ=1. Repeat for area 0.4."
+                      },
+                      "desmos": {
+                        "expression": "inversecdf(normaldist(0,1), 0.8)",
+                        "instructions": "Type inversecdf(normaldist(0,1), 0.8). Repeat for 0.4."
+                      },
+                      "description": "Calculate inverse normal for areas 0.8 and 0.4"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply the linear gradient method",
+                  "content": "Using the standardization formula $$z = \\frac{x - \\mu}{\\sigma}$$, we can rearrange this into the linear form $$x = \\mu + \\sigma z$$. This represents a straight line where:\n- The y-axis represents the x-values ($120$ and $110$)\n- The x-axis represents the z-scores ($0.8416$ and $-0.2533$)\n- The **gradient (slope)** is the standard deviation $\\sigma$\n- The **y-intercept** is the mean $\\mu$\n\nWe have two points $(z, x)$:\nPoint 1: $(0.8416, 120)$\nPoint 2: $(-0.2533, 110)$",
+                  "highlights": [
+                    {
+                      "text": "$$$z=\\frac{x-\\mu}{\\sigma}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Topic 4: Statistics and probability"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate the standard deviation (slope)",
+                  "content": "The standard deviation $\\sigma$ is the slope of the line connecting these two points:\n\n$$\\sigma = \\frac{\\Delta x}{\\Delta z} = \\frac{120 - 110}{0.8416 - (-0.2533)}$$\n\n$$\\sigma = \\frac{10}{1.0949} \\approx 9.133$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "10 / (0.84162 + 0.25335)",
+                        "instructions": "Calculate the difference in x divided by the difference in z."
+                      },
+                      "ti84": {
+                        "expression": "10 / (0.84162 + 0.25335)",
+                        "instructions": "Calculate the difference in x divided by the difference in z."
+                      },
+                      "desmos": {
+                        "expression": "10 / (0.84162 + 0.25335)",
+                        "instructions": "Type 10 / (0.84162 + 0.25335)"
+                      },
+                      "description": "Calculate the slope"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Calculate the mean (intercept)",
+                  "content": "Now we find the mean $\\mu$ by substituting the slope back into the linear equation $x = \\mu + \\sigma z$ for either point. Using the first point $(120, 0.8416)$:\n\n$$\\begin{aligned} 120 &= \\mu + (9.133)(0.8416) \\\\ \\mu &= 120 - (9.133)(0.8416) \\\\ \\mu &= 120 - 7.686 \\\\ \\mu &\\approx 112.3 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "120 - (0.84162 * 9.1327)",
+                        "instructions": "Substitute the calculated sigma back into the equation."
+                      },
+                      "ti84": {
+                        "expression": "120 - (0.84162 * 9.1327)",
+                        "instructions": "Substitute the calculated sigma back into the equation."
+                      },
+                      "desmos": {
+                        "expression": "120 - (0.84162 * 9.1327)",
+                        "instructions": "Type 120 - (0.84162 * 9.1327)"
+                      },
+                      "description": "Calculate the intercept"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "State final answers",
+                  "content": "Rounding to 3 significant figures:\n\nMean $\\mu = 112$ mg\nStandard deviation $\\sigma = 9.13$ mg"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:45:05.269Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462276,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a94a7c74-76f0-4538-82fc-664d1843a154",
+    "specification": "The time, $T$ minutes, taken to complete a crossword puzzle can be modelled by a normal distribution with mean $\\mu$ and standard deviation $8.6$.\n\nIt is found that $30\\%$ of times taken to complete the crossword puzzle are longer than $36.8$ minutes.\n\nUse $\\mu=32.29$ in the remainder of the question.\n\nSix randomly chosen individuals complete the crossword puzzle.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069544,
+        "content": "Find the probability that a randomly chosen individual will take more than $30$ minutes to complete the crossword puzzle.",
+        "markscheme": "- Evidence of identifying the correct area under the normal curve <marks>M1</marks>\n\n- Calculate the probability: $P(T>30)=0.605$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>M1</marks> for a clearly labelled sketch.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069545,
+        "content": "By stating and solving an appropriate equation, show, correct to two decimal places, that $\\mu=32.29$.",
+        "markscheme": "- State the probability equation: $P(T \\leq 36.8) = 0.7$ <marks>A1</marks>\n\n- State a correct standardized equation: $\\frac{36.8-\\mu}{8.6} = 0.5244...$ <marks>A1</marks>\n\n- Attempt to solve the equation for $\\mu$ <marks>M1</marks>\n\n- Calculate the value: $\\mu = 36.8 - 0.5244... \\times 8.6 = 32.2902...$ <marks>A1</marks>\n\n- State the final answer: $\\mu = 32.29$ <marks>AG</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "standardization",
+              "label": "Standardization Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the probability",
+                  "content": "We are given that $T$ follows a normal distribution with mean $\\mu$ and standard deviation $8.6$. The problem states that $30\\%$ of the times are *longer* than $36.8$ minutes.\n\nFirst, let's express this as a probability statement:\n$$P(T > 36.8) = 0.30$$\n\nSince the standard normal distribution table and calculator functions typically work with the area to the left (cumulative probability), we convert this to the probability of being *less than or equal to* $36.8$:\n$$P(T \\leq 36.8) = 1 - 0.30 = 0.70$$",
+                  "highlights": [
+                    {
+                      "text": "30% of times taken to complete the crossword puzzle are longer than 36.8 minutes",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "standard deviation 8.6",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the standardized Z-score",
+                  "content": "Next, we find the standardized $Z$-score that corresponds to a cumulative probability of $0.70$. This is the value $z$ on a standard normal curve ($mean=0$, $SD=1$) such that $P(Z \\leq z) = 0.70$.\n\nUsing the inverse normal function on your calculator:",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "InvNorm(0.7)",
+                        "instructions": "Go to Statistics/Distribution mode. Select Inverse Normal. Set Area = 0.7, μ = 0, σ = 1."
+                      },
+                      "ti84": {
+                        "expression": "invNorm(0.7, 0, 1)",
+                        "instructions": "Press [2nd] [VARS] (DISTR), select 3:invNorm. Enter area: 0.7, μ: 0, σ: 1."
+                      },
+                      "desmos": {
+                        "expression": "inversecdf(normaldist(0,1), 0.7)",
+                        "instructions": "Type inversecdf(normaldist(0,1), 0.7)"
+                      },
+                      "description": "Calculate the inverse normal for an area of 0.7"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the Z-score value",
+                  "content": "The calculator gives a $Z$-score of approximately:\n$$z \\approx 0.5244$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Set up the standardization equation",
+                  "content": "We use the standardization formula, which relates the $Z$-score to the actual value $x$, the mean $\\mu$, and the standard deviation $\\sigma$:\n\n$$Z = \\frac{x - \\mu}{\\sigma}$$\n\nSubstitute the known values ($z \\approx 0.5244$, $x = 36.8$, and $\\sigma = 8.6$):\n\n$$0.5244 = \\frac{36.8 - \\mu}{8.6}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for the mean",
+                  "content": "Now, we solve this algebraic equation for $\\mu$. Multiply both sides by $8.6$:\n\n$$\\begin{aligned} 0.5244 \\times 8.6 &= 36.8 - \\mu \\\\ 4.5098 &= 36.8 - \\mu \\end{aligned}$$\n\nRearrange to find $\\mu$:\n\n$$\\begin{aligned} \\mu &= 36.8 - 4.5098 \\\\ \\mu &\\approx 32.2902 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "36.8 - (0.5244 * 8.6)",
+                        "instructions": "Calculate the final value"
+                      },
+                      "ti84": {
+                        "expression": "36.8 - (0.5244 * 8.6)",
+                        "instructions": "Calculate the final value"
+                      },
+                      "desmos": {
+                        "expression": "36.8 - (0.5244 * 8.6)",
+                        "instructions": "Calculate the final value"
+                      },
+                      "description": "Calculate the mean"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final answer",
+                  "content": "Rounding to two decimal places as required by the question:\n\n$$\\mu = 32.29$$\n\nThis matches the value we were asked to show."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:43:04.810Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1069546,
+        "content": "Having spent $25$ minutes attempting the crossword puzzle, a randomly chosen individual had not yet completed the puzzle.\nFind the probability that this individual will take more than $30$ minutes to complete the crossword puzzle.",
+        "markscheme": "- Recognize conditional probability: $P(T>30 \\mid T \\geq 25)$ <marks>M1</marks>\n\n- State the correct expression: $\\frac{P(T>30 \\cap T \\geq 25)}{P(T \\geq 25)}$ <marks>A1</marks>\n\n- Substitute values: $\\frac{P(T>30)}{P(T \\geq 25)}=\\frac{0.6049...}{0.8016...}$ <marks>M1</marks>\n\n- Calculate the probability: $0.755$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069547,
+        "content": "Find the probability that at least five of them will take more than $30$ minutes to complete the crossword puzzle.",
+        "markscheme": "- Let $X$ represent the number of individuals out of the six who take more than $30$ minutes to complete the crossword puzzle\n\n- Recognize binomial distribution: $X \\sim B(6, 0.6049...)$ <marks>M1</marks>\n\n- Setup calculation: $P(X=5) + P(X=6)$ OR $1 - P(X\\leq 4)$ <marks>A1</marks>\n\n- Calculate the probability: $P(X\\geq 5) = 0.241$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069548,
+        "content": "Find the 86th percentile time to complete the crossword puzzle.",
+        "markscheme": "- Let $t_{0.86}$ be the 86th percentile\n\n- Attempt to use the inverse normal feature of a GDC to find $t_{0.86}$ <marks>M1</marks>\n\n- Calculate the percentile: $t_{0.86}=41.6$ minutes <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457335,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ae089258-f542-4a84-9459-8eb605027307",
+    "specification": "The daily rainfall in a town during the rainy season is normally distributed with a mean of 12 mm and a standard deviation of 3 mm. A day is classified as dry if the rainfall is less than 8 mm.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077599,
+        "content": "Find the probability that a randomly selected day is dry.",
+        "markscheme": "- **Valid approach** <marks>M1</marks>\n  eg $P(X<8)$, $\\frac{8-12}{3}$\n\n- **Correct working** <marks>A1</marks>\n  eg $P(Z<-1.333)$\n\n- $0.0912$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077600,
+        "content": "Find the rainfall amount $r \\text{ mm}$ such that the probability of rainfall being between 12 mm and $r \\text{ mm}$ is 0.35.",
+        "markscheme": "- **Valid approach** <marks>M1</marks>\n  eg $P(12<X<r)=0.35$, $P\\left(0<Z<\\frac{r-12}{3}\\right)=0.35$\n\n- **Correct working** <marks>A1</marks>\n  eg $P\\left(Z<\\frac{r-12}{3}\\right)=0.5+0.35=0.85$, $\\frac{r-12}{3} \\approx 1.036$\n\n- $r \\approx 15.1$ (mm) <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462164,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c4dcaad6-3a7f-4cf7-ba05-8b08c9158e3f",
+    "specification": "The weights of apples produced by a farm are normally distributed with a mean of 150 grams and a standard deviation of 20 grams.\n\nAn apple is considered large if its weight exceeds 170 grams.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1038860,
+        "content": "Find the probability that a randomly chosen apple is large.",
+        "markscheme": "valid approach \n<marks>M1</marks>\n\neg $\\mathrm{P}(X>170), \\frac{170-150}{20}$\ncorrect working \n<marks>A1</marks>\n\neg $1-\\mathrm{P}(Z<1)=1-0.8413$\n0.1587 \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038861,
+        "content": "The farm packs apples in boxes of 25, and the weights are independent. Calculate the probability that at least 5 apples in a box are large.",
+        "markscheme": "recognizing binomial distribution \n<marks>M1</marks>\n\neg $\\mathrm{B}(25,0.1587), 1-\\mathrm{P}(X \\leq 4)$\n\ncorrect working \n<marks>A1</marks>\n\neg $\\sum_{k=5}^{25}{ }^{25} \\mathrm{C}_{k} \\times 0.1587^{k} \\times 0.8413^{25-k}$\n0.404 \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1038862,
+        "content": "The farm wants to classify apples as medium if their weights are between $m$ grams and 170 grams, such that $80 \\%$ of apples are medium. Find $m$. \n![](https://cdn.mathpix.com/cropped/2025_07_14_1b911a9515682b517dfbg-02.jpg?height=249&width=453&top_left_y=849&top_left_x=239)\n\n130150170",
+        "markscheme": "valid approach \n<marks>M1</marks>\n\neg $\\mathrm{P}(m<X<170)=0.8, \\mathrm{P}\\left(\\frac{m-150}{20}<Z<1\\right)=0.8$\n\ncorrect working \n<marks>A1</marks>\n\neg $\\mathrm{P}\\left(Z<\\frac{m-150}{20}\\right)=0.8413-0.8=0.0413, \\frac{m-150}{20} \\approx-1.737$\n\ncorrect calculation <marks>A1</marks>\n\neg $m=150-20 \\times 1.737$\n$m=115.26 \\approx 115$ (grams)\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1420548,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d5455750-c0a0-4481-8fcc-26bbeec5258b",
+    "specification": "The heights of students in a school are normally distributed with a mean of 165 cm and a standard deviation of 12 cm .\n\nA student is considered tall if their height exceeds 180 cm .",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1024710,
+        "content": "Calculate the probability that a randomly chosen student is tall.",
+        "markscheme": "valid approach\n<marks>M1</marks>\n\neg $\\mathrm{P}(X>180), \\frac{180-165}{12}$\n\ncorrect working \n<marks>A1</marks>\n\neg $1-\\mathrm{P}(Z<1.25) \\approx 0.8944$\n0.1056 \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024711,
+        "content": "Find the height $h$ such that the probability of a student being between 165 cm and $h \\mathrm{~cm}$ is 0.4.",
+        "markscheme": "valid approach \n<marks>M1</marks>\n\neg $\\mathrm{P}(165<X<h)=0.4, \\mathrm{P}\\left(0<Z<\\frac{h-165}{12}\\right)=0.4$\n\ncorrect working \n<marks>A1</marks>\n\neg $\\mathrm{P}\\left(Z<\\frac{h-165}{12}\\right)=0.5+0.4=0.9, \\frac{h-165}{12} \\approx 1.282$\n\n$h=165+12 \\times 1.282 \\approx 180.4(\\mathrm{~cm}) \\quad$ \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024712,
+        "content": "The school selects 30 students at random, and their heights are independent. Calculate the probability that exactly 5 students are tall.",
+        "markscheme": "recognizing binomial distribution \n<marks>M1</marks>\n\neg $\\mathrm{B}(30,0.1056),{ }^{30} \\mathrm{C}_{5} \\times 0.1056^{5} \\times 0.8944^{25}$\n\ncorrect working \n<marks>A1</marks>\n\neg $\\mathrm{P}(X=5)$\n0.207 \n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1024713,
+        "content": "Given that at least 5 students are tall, calculate the probability that exactly 5 are tall.",
+        "markscheme": "finding $\\mathrm{P}(X=5)$ (seen anywhere) \n<marks>A1</marks>\n\neg 0.207\n\nrecognizing conditional probability \n<marks>M1</marks>\n\neg $\\mathrm{P}(X=5 \\mid X \\geq 5), \\frac{\\mathrm{P}(X=5)}{\\mathrm{P}(X \\geq 5)}$\n\ncorrect working \n<marks>A1</marks>\n\neg $\\mathrm{P}(X \\geq 5) \\approx 0.394, \\frac{0.207}{0.394}$\n0.525 \n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1409675,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "c3fd3527-1217-4b52-b72e-2a142b33c8ab",
+    "specification": "The flight durations, $T$ minutes, between two towns can be modelled by a normal distribution with a mean of 75 minutes and a standard deviation of $\\sigma$ minutes.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070388,
+        "content": "Given that 2% of the flight durations are longer than 82 minutes, find the value of $\\sigma$.",
+        "markscheme": "- Use of inverse normal to find z-score: $z = 2.0537...$ <marks>A1</marks>\n- Set up equation: $2.0537... = \\frac{82 - 75}{\\sigma}$ <marks>M1</marks>\n- $\\sigma = 3.408401...$\n- $\\sigma = 3.41$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070389,
+        "content": "Find the probability that a randomly selected flight will have a duration of more than 80 minutes.",
+        "markscheme": "- Evidence of identifying the correct area under the normal curve <marks>M1</marks>\n- $P(T > 80) = 0.071193...$\n- $P(T > 80) = 0.0712$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070390,
+        "content": "Given that a flight between the two towns takes longer than 80 minutes, find the probability that it takes less than 82 minutes.",
+        "markscheme": "- Recognition that $P(80 < T < 82)$ is required <marks>M1</marks>\n- Use of conditional probability formula: $P(T < 82 \\mid T > 80) = \\frac{P(80 < T < 82)}{P(T > 80)}$ <marks>M1</marks>\n- Substitution: $\\left(\\frac{0.051193...}{0.071193...}\\right)$ <marks>A1</marks>\n- $= 0.719075...$\n- $= 0.719$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070391,
+        "content": "On a particular day, there are 64 flights scheduled between these two towns. Find the expected number of flights that will have a duration of more than 80 minutes.",
+        "markscheme": "- Recognition of binomial probability: $X \\sim B(64, 0.071193...)$ <marks>M1</marks>\n- Attempt to find expected value: $E(X) = 64 \\times 0.071193...$ <marks>M1</marks>\n- $E(X) = 4.556353...$\n- $E(X) = 4.56$ (flights) <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "binomial_expectation",
+              "label": "Binomial Expectation Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the distribution type",
+                  "content": "We need to find the expected number of flights out of a total of 64 that meet a specific condition (duration > 80 minutes).\n\nSince there is a fixed number of trials ($n=64$) and each flight either meets the condition or not with a constant probability $p$, the number of flights $X$ follows a **Binomial Distribution**:\n$$X \\sim B(n, p)$$",
+                  "highlights": [
+                    {
+                      "text": "64 flights scheduled",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Determine the parameters",
+                  "content": "From the question, we have the number of trials:\n$$n = 64$$\n\nThe probability of success $p$ is the probability that a single flight duration is greater than 80 minutes, $P(T > 80)$. Using the normal distribution parameters from the problem context (as indicated in the markscheme), this probability is:\n$$p \\approx 0.071193...$$",
+                  "highlights": [
+                    {
+                      "text": "duration of more than 80 minutes",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Select the expectation formula",
+                  "content": "To find the **expected number** of flights, we use the expectation formula for a binomial distribution found in the **Statistics** section of the data booklet:\n\n$$\\mathrm{E}(X)=np$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{E}(X)=np$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the expected value",
+                  "content": "Substitute the values of $n$ and $p$ into the formula:\n\n$$\\begin{aligned} \\mathrm{E}(X) &= 64 \\times 0.071193... \\\\ \\mathrm{E}(X) &\\approx 4.55635... \n\\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "64 * 0.071193",
+                        "instructions": "Type 64 * 0.071193 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "64 * 0.071193",
+                        "instructions": "Type 64 * 0.071193 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "64 * 0.071193",
+                        "instructions": "Type 64 * 0.071193 in a new line"
+                      },
+                      "description": "Calculate the expected number of flights"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "Finally, we round the answer to 3 significant figures:\n\n$$\\mathrm{E}(X) = 4.56 \\text{ flights}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:45:15.608Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1070392,
+        "content": "Find the probability that more than 6 of the flights on this particular day will have a duration of more than 80 minutes.",
+        "markscheme": "- Recognition that $P(X > 6) = P(X \\geq 7) = 1 - P(X \\leq 6)$ <marks>M1</marks>\n- $= 1 - 0.83088...$ <marks>A1</marks>\n- $= 0.1691196...$\n- $= 0.169$ <marks>A1</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457640,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c65aa6d2-dd67-43bb-9d24-14fcadd9acd8",
+    "specification": "The battery life of a certain brand of smartphone is normally distributed with a mean of 18 hours and a standard deviation of 2.5 hours. A battery is considered reliable if it lasts more than 20 hours.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077691,
+        "content": "Calculate the probability that a randomly selected smartphone has a reliable battery.",
+        "markscheme": "- valid approach <marks>M1</marks>\n  eg $\\mathrm{P}(X>20), \\frac{20-18}{2.5}$\n- correct working <marks>A1</marks>\n  eg $1-\\mathrm{P}(Z<0.8) \\approx 1-0.7881$\n- $0.2119$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077692,
+        "content": "Find the battery life $b$ hours such that 10\\% of smartphones have a battery life less than $b$ hours.",
+        "markscheme": "- valid approach <marks>M1</marks>\n  eg $\\mathrm{P}(X<b)=0.1, \\mathrm{P}\\left(Z<\\frac{b-18}{2.5}\\right)=0.1$\n- correct working <marks>A1</marks>\n  eg $\\frac{b-18}{2.5} \\approx-1.2816, b=18-2.5 \\times 1.2816$\n- $b \\approx 14.8$ (hours) <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077694,
+        "content": "A company tests 50 smartphones, and their battery lives are independent. Calculate the probability that at least 10 of them have reliable batteries.",
+        "markscheme": "- recognizing binomial distribution <marks>M1</marks>\n  eg $\\mathrm{B}(50,0.2119), 1-\\mathrm{P}(X \\leq 9)$\n- correct working <marks>A1</marks>\n  eg $\\sum_{k=10}^{50} \\binom{50}{k} \\times 0.2119^{k} \\times 0.7881^{50-k}$\n- $0.636$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462236,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ca66dccd-7bce-438a-b69f-2a5814279be9",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070511,
+        "content": "Athletes in a sports club have season's best times for the 100 m, which can be modelled by a normal distribution with mean $\\mu = 11.6$ seconds and standard deviation $\\sigma = 0.8$ seconds. To qualify for a particular event, an athlete must have a season's best time of under 11 seconds. An athlete from this club who has qualified for the event is selected at random. Find the probability that they have a season's best time of under 10.7 seconds.",
+        "markscheme": "- State the distribution: $T \\sim \\text{N}(11.6, 0.8^2)$ <marks>A1</marks>\n\n- Recognize conditional probability: $P(T < 10.7 \\mid T < 11)$ <marks>M1</marks>\n\n- Use conditional probability formula: $\\frac{P(T < 10.7 \\cap T < 11)}{P(T < 11)} = \\frac{P(T < 10.7)}{P(T < 11)}$ <marks>M1</marks>\n\n- Calculate probabilities: $P(T < 10.7) = 0.1302\\dots$ and $P(T < 11) = 0.2266\\dots$ <marks>A1A1</marks>\n\n- Calculate final answer: $0.575$ <marks>A1</marks>\n\n6 marks total\n\n<note>Accept only 0.575.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457686,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "df037e99-b49a-4d84-a9d9-6d8b6cdd1428",
+    "specification": "A global survey on response time is conducted on volunteers in two age brackets. The volunteers in Group A are younger than 40 years. Their response times are normally distributed with mean $0.489$ seconds and standard deviation $0.07$ seconds.\n\nThe volunteers in Group B are 40 years or older. Their response times are normally distributed with mean $0.592$ seconds and standard deviation $\\sigma$ seconds.\n\nIn the survey, $38\\%$ of the volunteers are in Group A.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071121,
+        "content": "An individual is chosen at random from Group A. Find the probability that their response time is greater than $0.65$ seconds.",
+        "markscheme": "- Calculate the probability: $P(T > 0.65) = 0.010724\\ldots$ <marks>A2</marks>\n- $0.0107$\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071122,
+        "content": "The probability that the response time of a person in Group B is greater than $0.65$ seconds is $0.396$. Find the value of $\\sigma$.",
+        "markscheme": "- Find the z-score corresponding to the upper tail probability of $0.396$: $z = 0.263714\\ldots$ <marks>A1</marks>\n- Attempt to set up the standardization equation: *eg* $\\frac{0.65 - 0.592}{\\sigma} = z$ <marks>M1</marks>\n- Substitute values: $0.263714\\ldots = \\frac{0.65 - 0.592}{\\sigma}$ <marks>A1</marks>\n- Solve for $\\sigma$: $\\sigma = \\frac{0.058}{0.263714\\ldots}$\n- $\\sigma = 0.219934\\ldots$\n- $\\sigma = 0.220$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071123,
+        "content": "A randomly selected volunteer has a response time greater than $0.65$ seconds. Find the probability that the volunteer is in Group A.",
+        "markscheme": "- Correct work for numerator $P(A \\cap T > 0.65)$ or $P(B \\cap T > 0.65)$ <marks>A1</marks>\n  *eg* $P(A) \\times P(T > 0.65|A)$, $0.0107\\ldots \\times 0.38$ (= $0.004075\\ldots$)\n  $P(B \\cap T > 0.65) = 0.396 \\times 0.62$\n- Recognize conditional probability: *eg* $P(A|T > 0.65)$, $P(A|B) = \\frac{P(A \\cap B)}{P(B)}$ <marks>M1</marks>\n- Valid approach to find $P(T > 0.65)$: *eg* $P(A \\cap T > 0.65) + P(B \\cap T > 0.65)$ <marks>M1</marks>\n- Correct work for $P(T > 0.65)$: *eg* $0.0107\\ldots \\times 0.38 + 0.396 \\times 0.62$, $0.249595\\ldots$ <marks>A1</marks>\n- Correct substitution into conditional probability formula: *eg* $\\frac{0.0107\\ldots \\times 0.38}{0.0107\\ldots \\times 0.38 + 0.396 \\times 0.62}$, $\\frac{0.004075\\ldots}{0.249595\\ldots}$ <marks>A1</marks>\n- Calculate final probability: $0.016327\\ldots$ <marks>A1</marks>\n\n6 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457914,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e147cc0d-d754-4a33-9392-70fb351b7442",
+    "specification": "The durations taken for male participants to finish a marathon can be represented by a normal distribution with a mean of 196 minutes and a standard deviation of 24 minutes.\n\nIt is observed that 5% of the male participants finish the marathon in less than $T_1$ minutes.\n\nThe durations taken for female participants to finish the marathon can be represented by a normal distribution with a mean of 210 minutes. It is observed that 58% of female participants finish the marathon between 185 and 235 minutes.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071049,
+        "content": "Find the probability that a male participant selected at random will finish the marathon in less than 3 hours.",
+        "markscheme": "- Recognize the distribution for male participants: $T \\sim N(196,{24^2})$\n- Calculate probability (using 3 hours = 180 minutes): $P(T < 180) = 0.252$ <marks>M1 A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071050,
+        "content": "Calculate $T_1$.",
+        "markscheme": "- State the probability statement: $P(T < T_1) = 0.05$ <marks>M1</marks>\n- Calculate the value: $T_1 = 157$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071051,
+        "content": "Find the standard deviation of the durations taken by female participants.",
+        "markscheme": "- Define the female distribution: $F \\sim N(210,{\\sigma ^2})$\n- Use symmetry or interval to find tail probability: $P(F < 235) = 0.79$ <marks>M1</marks>\n- Set up standardized equation using z-score: $\\frac{235 - 210}{\\sigma} = 0.806421$ <marks>M1 A1</marks>\n- Solve for standard deviation: $\\sigma = 31.0$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457887,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e52c075a-9118-481a-b5f2-ece0c9d46fd2",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077505,
+        "content": "Emily and Olivia are competing in a javelin-throwing competition.\n\nThe distances, $E$ metres, thrown by Emily can be modelled by a normal distribution with mean $56.5$ and standard deviation $3$.\n\nThe distances, $O$ metres, thrown by Olivia can be modelled by a normal distribution with mean $57.5$ and standard deviation $1.8$.\n\nIn the first round of competition, each competitor must have five throws. To qualify for the next round of competition, a competitor must record at least one throw of $60$ metres or greater in the first round.\n\nFind the probability that only one of Emily or Olivia qualifies for the next round of competition.",
+        "markscheme": "- **State** distribution for Emily: $E \\sim N(56.5, 3^2)$\n- **Calculate** probability for Emily: $P(E \\geq 60) = 0.1216\\dots$ <marks>A1</marks>\n- **State** distribution for Olivia: $O \\sim N(57.5, 1.8^2)$\n- **Calculate** probability for Olivia: $P(O \\geq 60) = 0.0824\\dots$ <marks>A1</marks>\n- **Recognise** binomial distribution with $n=5$ <marks>M1</marks>\n- Let $N_E$ represent the number of Emily’s throws that are $60$ metres or greater, so $N_E \\sim B(5, 0.1216\\dots)$\n- **Calculate** probability Emily qualifies: either $P(N_E \\geq 1) = 0.4772\\dots$ or $P(N_E = 0) = 0.5227\\dots$ <marks>A1</marks>\n- Let $N_O$ represent the number of Olivia’s throws that are $60$ metres or greater, so $N_O \\sim B(5, 0.0824\\dots)$\n- **Calculate** probability Olivia qualifies: either $P(N_O \\geq 1) = 0.3495\\dots$ or $P(N_O = 0) = 0.6504\\dots$ <marks>A1</marks>\n\n**EITHER**\n- Uses $P(N_E \\geq 1)P(N_O = 0) + P(N_O \\geq 1)P(N_E = 0)$ <marks>M1</marks>\n- $P(\\\text{one of Emily or Olivia qualify}) = 0.4772\\dots \\\times 0.6504\\dots + 0.3495\\dots \\\times 0.5227\\dots$\n\n**OR**\n- Uses $P(N_E \\geq 1) + P(N_O \\geq 1) - 2 \\\times P(N_E \\geq 1) \\\times P(N_O \\geq 1)$ <marks>M1</marks>\n- $P(\\\text{one of Emily or Olivia qualify}) = 0.4772\\dots + 0.3495\\dots - 2 \\\times 0.4772\\dots \\\times 0.3495\\dots$\n\n**THEN**\n- **Calculate** final result: $0.4931\\dots$\n- $=0.493$ <marks>A1</marks>\n\n<note>M marks are not dependent on the previous A marks.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462084,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e6b04666-e4e8-4d98-ba16-0e70432cd564",
+    "specification": "Let $Y$ be a random variable which follows a normal distribution with mean $\\mu$. Given that $P(Y < \\mu - 5) = 0.2$, find",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071219,
+        "content": "$$P(Y > \\mu + 5)$.",
+        "markscheme": "Note: This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.\n\n- Use of symmetry (e.g., diagram) <marks>M1</marks>\n\n- State probability: $$ P(Y > \\mu + 5) = 0.2 $$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071220,
+        "content": "$$$ P(Y < \\mu + 5 \\mid Y > \\mu - 5) $$",
+        "markscheme": "**EITHER**\n\n- Use conditional probability formula: $$ P(Y < \\mu + 5 \\mid Y > \\mu - 5) = \\frac{P(Y > \\mu - 5 \\cap Y < \\mu + 5)}{P(Y > \\mu - 5)} $$ <marks>M1</marks>\n\n- Identify the intersection region: $$ = \\frac{P(\\mu - 5 < Y < \\mu + 5)}{P(Y > \\mu - 5)} $$ <marks>A1</marks>\n\n- Substitute probabilities: $$ = \\frac{0.6}{0.8} $$ <marks>A1 A1</marks>\n\n<note>Award <marks>A1</marks> for numerator and <marks>A1</marks> for denominator. The mark for denominator is independent of the previous <marks>A</marks> marks.</note>\n\n**OR**\n\n- Use of diagram to identify regions <marks>M1</marks>\n<note>Only award <marks>M1</marks> if the region $\\mu - 5 < Y < \\mu + 5$ is indicated and used.</note>\n\n- State probabilities: $$ P(Y > \\mu - 5) = 0.8 $$ and $$ P(\\mu - 5 < Y < \\mu + 5) = 0.6 $$ <marks>A1</marks>\n<note>Probabilities can be shown on the diagram.</note>\n\n- Substitute into fraction: $$ = \\frac{0.6}{0.8} $$ <marks>M1 A1</marks>\n\n**THEN**\n\n- Calculate final answer: $$ = \\frac{3}{4} = 0.75 $$ <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457955,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e88eaf5c-b297-4973-bdcb-88fcd08f4ec6",
+    "specification": "Packets of cookies are produced by a device. The weights $X$, in grams, of packets of cookies can be modelled by a normal distribution where $X \\sim \\mathcal{N}(\\mu ,\\sigma ^2)$. A packet of cookies is considered to be underweight if it weighs less than 250 grams.\n\nThe producer makes the decision that the probability that a packet is underweight should be 0.002. To do this $\\mu$ is increased and $\\sigma$ remains unchanged.\n\nThe producer is happy with the decision that the probability that a packet is underweight should be 0.002, but is unhappy with the way in which this was achieved. The device is now adjusted to reduce $\\sigma$ and return $\\mu$ to 253.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071208,
+        "content": "Given that $\\mu = 253$ and $\\sigma = 1.5$ find the probability that a randomly chosen packet of cookies is underweight.",
+        "markscheme": "- Attempt to calculate probability: $P(X < 250)$ <marks>M1</marks>\n- $0.0228$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071209,
+        "content": "Calculate the new value of $\\mu$ giving your answer correct to two decimal places.",
+        "markscheme": "- Attempt to standardize and equate to z-score: $\\frac{250 - \\mu}{1.5} = -2.878\\ldots$ <marks>M1 A1</marks>\n- $\\mu = 254.32$ <marks>A1</marks>\n\n3 marks total\n\n<note>Only award <marks>A1</marks> here if the correct 2dp answer is seen. Award <marks>M0</marks> for use of $1.5^2$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071210,
+        "content": "Calculate the new value of $\\sigma$.",
+        "markscheme": "- Attempt to standardize with new parameters: $\\frac{250 - 253}{\\sigma} = -2.878\\ldots$ <marks>M1</marks>\n- $\\sigma = 1.04$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457949,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ead3689c-8887-4c86-abaa-b1fc1297362a",
+    "specification": "Consider two independent events $E$ and $F$ where $P(E) = 0.5$ and $P(F) = 0.3$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077536,
+        "content": "Calculate the probability of the intersection of events $E$ and $F$.",
+        "markscheme": "- State formula for independent events: $P(E \\cap F) = P(E) \\times P(F)$ <marks>M1</marks>\n- Substitute values: $P(E \\cap F) = 0.5 \\times 0.3= 0.15$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077537,
+        "content": "Let $C$ be the number of chocolate chips on a cookie that is normally distributed with mean $\\mu =25$ and standard deviation of $\\sigma$. The probability that a cookie has less than $22$ chocolate chips is equal to $P(E\\cap F)$. Find the value of $\\sigma$.",
+        "markscheme": "- Calculate z-score using inverse normal distribution: $z \\approx -1.0364$ <marks>A1</marks>\n- Substitute values into standardization formula: $-1.0364 \\approx z = \\frac{22-25}{\\sigma} = \\frac{-3}{\\sigma}$ <marks>M1</marks>\n- Calculate $\\sigma$: $\\sigma \\approx 2.89$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077538,
+        "content": "There are 10 cookies. What is the probability that none of them have less than 22 chocolate chips?",
+        "markscheme": "- Recognize binomial distribution: $X \\sim B(n=10, p=0.15)$ <marks>M1</marks>\n- Calculate probability: $P(X=0) \\approx 0.197$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077539,
+        "content": "Find the standard deviation of the number of cookies that have less than 22 chocolate chips.",
+        "markscheme": "- Calculate variance: $V(X) = np(1-p) = 10 \\times 0.15 \\times 0.85 = 1.275$ <marks>M1 A1</marks>\n- Calculate standard deviation: $\\sqrt{V(X)} = \\sqrt{1.275} \\approx 1.129$ <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462111,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

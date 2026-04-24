@@ -1,0 +1,2553 @@
+[
+  {
+    "id": "100d2760-a14e-47b5-befa-007b966ef9cf",
+    "specification": "Consider the functions $f(x) = x^3$ and $g(x) = x^2$ over the interval $[0, 1]$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073890,
+        "content": "Find the area between the curves $f(x) = x^3$ and $g(x) = x^2$ from $x = 0$ to $x = 1$.",
+        "markscheme": "- Recognize that area between curves requires integral of difference: $\\int_{0}^{1} (x^2 - x^3) \\, dx$\n\n- Split integral correctly: $\\int_{0}^{1} x^2 \\, dx - \\int_{0}^{1} x^3 \\, dx$ <marks>M1</marks>\n\n- Integrate $x^2$ term: $\\left[ \\frac{x^3}{3} \\right]_{0}^{1}$\n\n- Integrate $x^3$ term: $\\left[ \\frac{x^4}{4} \\right]_{0}^{1}$\n\n- Evaluate at limits: $\\left( \\frac{1}{3} - 0 \\right) - \\left( \\frac{1}{4} - 0 \\right)$\n\n- Simplify to common denominator: $\\frac{4}{12} - \\frac{3}{12}$\n\n- State the area: $\\frac{1}{12}$ <marks>A1</marks>\n\n2 marks total\n\n<examTip>Remember to include both upper and lower limits when evaluating definite integrals</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459330,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "35d63ac8-70a2-4c7f-b688-ef5e1052c62d",
+    "specification": "Consider the function $g(x)=\\frac{\\sin(2x)}{2}\\left(\\frac{1}{\\tan(x)}+2\\right)-\\sin^2(x)$",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074042,
+        "content": "Show that $g(x)=\\sin(2x)+\\cos(2x)$",
+        "markscheme": "- Substitute double angle identity $\\sin(2x)=2\\sin(x)\\cos(x)$ and definition $\\tan(x)=\\frac{\\sin(x)}{\\cos(x)}$ <marks>M1</marks>\n- Obtain expression:\n$$g(x)=\\sin(x)\\cos(x)\\left(\\frac{\\cos(x)}{\\sin(x)}+2\\right)-\\sin^2(x)$$ <marks>A1</marks>\n- Expand and rearrange terms: $g(x)=\\cos^2(x)+2\\sin(x)\\cos(x)-\\sin^2(x)$ <marks>A1</marks>\n- Apply double angle identities: $\\cos^2(x)-\\sin^2(x)=\\cos(2x)$ and $2\\sin(x)\\cos(x)=\\sin(2x)$ <marks>M1</marks>\n- State final result: $g(x)=\\cos(2x)+\\sin(2x)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074043,
+        "content": "Show that $g''(x)=-4g(x)$",
+        "markscheme": "- Find first derivative: $g'(x)=2\\cos(2x)-2\\sin(2x)$ <marks>A1</marks>\n- Find second derivative: $g''(x)=-4\\sin(2x)-4\\cos(2x)$ <marks>A1</marks>\n- Factorize to show result: $g''(x)=-4(\\sin(2x)+\\cos(2x))=-4g(x)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074044,
+        "content": "Hence, using your answer from Part 2, find $\\int\\!g(x)\\,dx$ in terms of $g'(x)$",
+        "markscheme": "- Substitute relationship from Part 2: $\\int\\!g(x)\\,dx=\\int\\frac{-4g(x)}{-4}\\,dx=\\int\\frac{g''(x)}{-4}\\,dx$ <marks>M1</marks>\n- Extract constant: $\\int\\!g(x)\\,dx=-\\frac{1}{4}\\int g''(x)\\,dx$ <marks>A1</marks>\n- Integrate $g''(x)$ to find: $-\\frac{1}{4}g'(x)+C$ <marks>A1</marks>\n- State final answer: $\\int\\!g(x)\\,dx=-\\frac{1}{4}g'(x)+C$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459419,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "61ee6c3a-79f4-497a-8513-1ea6529cc3cc",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079191,
+        "content": "Evaluate: $\\int_0^{\\pi} \\cos(\\pi - x) \\, dx$.",
+        "markscheme": "**Method 1**\n\n- Use the trigonometric identity $\\cos(a - b) = \\cos(a)\\cos(b) + \\sin(a)\\sin(b)$:\n  $$ \\int_0^{\\pi} \\cos(\\pi - x) \\, dx = \\int_0^{\\pi} (\\cos(\\pi)\\cos(x) + \\sin(\\pi)\\sin(x)) \\, dx $$\n  <marks>M1</marks>\n\n- Substitute known values $\\cos(\\pi) = -1$ and $\\sin(\\pi) = 0$ to simplify:\n  $$ \\int_0^{\\pi} -\\cos(x) \\, dx $$\n  <marks>A1</marks>\n\n- Evaluate the definite integral:\n  $$ [-\\sin(x)]_0^{\\pi} = -\\sin(\\pi) - (-\\sin(0)) = 0 $$\n  <marks>A1</marks>\n\n**Method 2**\n\n- Use the substitution $u = \\pi - x$, which implies $du = -dx$. Change limits: when $x = 0$, $u = \\pi$, and when $x = \\pi$, $u = 0$:\n  $$ \\int_0^{\\pi} \\cos(\\pi - x) \\, dx = -\\int_{\\pi}^{0} \\cos(u) \\, du $$\n  <marks>M1</marks>\n\n- Rewrite the integral with flipped limits:\n  $$ \\int_0^{\\pi} \\cos(u) \\, du $$\n  <marks>A1</marks>\n\n- Evaluate the integral:\n  $$ [\\sin(u)]_0^{\\pi} = \\sin(\\pi) - \\sin(0) = 0 $$\n  <marks>A1</marks>\n\n3 marks total\n\n<note>Award at most M1A1 if limits are not substituted correctly during the evaluation.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463313,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "698db90a-9e46-40de-be7d-2f7a7d553758",
+    "specification": "Consider the function $g(x) = x^2 - 4x + 3$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073912,
+        "content": "Calculate the area between the curve and the x-axis from $x = 1$ to $x = 3$.",
+        "markscheme": "- Identify that area requires finding zeros of $g(x)$ to determine if curve crosses x-axis\n\n- Solve for roots: $x^2 - 4x + 3 = 0 \\Rightarrow (x-1)(x-3) = 0 \\Rightarrow x = 1$ or $x = 3$\n\n- Test point $x = 2$ shows $g(2) < 0$, so curve is below x-axis\n\n- Set up the integral for area: $\\text{Area} = -\\int_{1}^{3} (x^2 - 4x + 3) \\, dx$ <marks>M1</marks>\n\n- Integrate the function: $-\\left[\\frac{x^3}{3} - 2x^2 + 3x\\right]_{1}^{3}$ <marks>A1</marks>\n\n- Calculate the final value: $-\\left(9 - 18 + 9 - \\frac{1}{3} + 2 - 3\\right) = \\frac{4}{3}$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459342,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "0684c71e-3f5e-4177-997b-5cfb6a2bc775",
+    "specification": "The graph of $y=f^{\\prime}(x), 0 \\leq x \\leq 4$, is shown below. The curve intercepts the x -axis at $(1,0)$ and $(3,0)$ and has a local maximum at $(2,2)$. The area enclosed by the curve and the x -axis between $x=0$ and $x=1$ is 1 . Given $f(0)=2$,\n![](https://cdn.mathpix.com/cropped/2025_07_11_e8e62c7e198d4c630c11g-03.jpg?height=461&width=655&top_left_y=238&top_left_x=238)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009656,
+        "content": "Find the x -coordinate of the local minimum on the graph of $y=f(x)$.",
+        "markscheme": "- $x=2$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009657,
+        "content": "Find the value of $f(1)$.",
+        "markscheme": "- Attempt to use definite integral of $f^{\\prime}(x)$ <marks>M1</marks>\n-  $\\int_{0}^{1} f^{\\prime}(x) d x=1$ <marks>A1</marks>\n- $f(1)-f(0)=1 \\Longrightarrow f(1)=1+2=3$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009658,
+        "content": "Find the value of $f(3)$.",
+        "markscheme": "- $\\int_{1}^{3} f^{\\prime}(x) d x=0$ (since areas above and below x -axis cancel) <marks>A1</marks>\n- $f(3)-f(1)=0 \\Longrightarrow f(3)=3$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1343527,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "1a925f72-e1e8-4125-a082-935ab5940820",
+    "specification": "Consider the function $f(x)=\\ln \\left(\\frac{x^{2}+1}{x^{2}-4}\\right)$, defined for $x \\in \\mathbb{R} \\backslash\\{-2,2\\}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1011199,
+        "content": "Find the equations of all vertical and horizontal asymptotes of the graph of $y=f(x)$.",
+        "markscheme": "- Vertical asymptotes: $x^{2}-4=0$, so $x= \\pm 2$  <marks>A1</marks>\n\n- Horizontal asymptote: as $x \\rightarrow \\pm \\infty, \\frac{x^{2}+1}{x^{2}-4} \\rightarrow 1$, so $y=\\ln 1=0 \\quad$ <marks> A1 </marks><marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011200,
+        "content": "Determine the coordinates of the points where the graph of $f$ intersects the coordinate axes.",
+        "markscheme": "- $y$-intercept: $f(0)=\\ln \\left(\\frac{0+1}{0-4}\\right)=\\ln \\left(\\frac{1}{4}\\right)$, so $\\left(0, \\ln \\frac{1}{4}\\right)$ <marks>A1</marks>\n- $x$-intercepts: $f(x)=0 \\Longrightarrow \\frac{x^{2}+1}{x^{2}-4}=1 \\Longrightarrow x^{2}+1=x^{2}-4$, no solutions <marks> A1 </marks><marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011201,
+        "content": "Show that $f$ is an odd function, and hence deduce the symmetry of its graph.",
+        "markscheme": "- $f(-x)=\\ln \\left(\\frac{(-x)^{2}+1}{(-x)^{2}-4}\\right)=\\ln \\left(\\frac{x^{2}+1}{x^{2}-4}\\right)=f(x)$, so $f(-x)=-f(x)($ odd $)$ <marks>M1 A1</marks>\n\n- Graph is symmetric about the origin <marks>R1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011202,
+        "content": "Sketch the graph of $y=f(x)$, clearly indicating the asymptotes, intercepts, and the behavior near $x= \\pm 2$.",
+        "markscheme": "- Three branches, vertical asymptotes at $x= \\pm 2$ <marks>M1</marks>\n\n- Horizontal asymptote at $y=0, y$-intercept at $\\left(0, \\ln \\frac{1}{4}\\right)$ <marks>A1</marks>\n- Behavior: as $x \\rightarrow 2^{+}, y \\rightarrow \\infty$; as $x \\rightarrow 2^{-}, y \\rightarrow-\\infty$ (and vice versa at $x=-2$ ) <marks> A1 </marks><marks> A1 </marks>\n\n\n![](https://cdn.mathpix.com/cropped/2025_07_11_e8e62c7e198d4c630c11g-09.jpg?height=449&width=646&top_left_y=969&top_left_x=345)",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011203,
+        "content": "The region bounded by the curve $y=f(x)$, the $x$-axis, and the lines $x=\\sqrt{2}$ and $x=\\sqrt{3}$ is rotated through $2 \\pi$ about the $y$-axis. Find the exact volume of the solid generated.",
+        "markscheme": "- Volume: $\\pi \\int\\left[f^{-1}(y)\\right]^{2} d y$, where $y=\\ln \\left(\\frac{x^{2}+1}{x^{2}-4}\\right) \\Longrightarrow e^{y}=\\frac{x^{2}+1}{x^{2}-4} \\Longrightarrow x^{2}=\\frac{4 e^{y}+1}{e^{y}-1}$ <marks> M1 </marks><marks> A1 </marks>\n- Limits: $x=\\sqrt{2} \\Longrightarrow y=\\ln \\left(\\frac{3}{-2}\\right)=-\\ln \\frac{3}{2}, x=\\sqrt{3} \\Longrightarrow y=\\ln \\left(\\frac{4}{-1}\\right)=-\\ln 4 \\quad$ <marks> A1 </marks>\n- Volume $=\\pi \\int_{-\\ln 4}^{-\\ln \\frac{3}{2}} \\frac{4 e^{y}+1}{e^{y}-1} d y$, let $u=e^{y}-1, d u=e^{y} d y$ <marks>M1</marks>\n\nIntegral: $\\pi \\int\\left(4+\\frac{5}{u}\\right) d u=\\pi[4 u+5 \\ln |u|]$, evaluate to get $\\pi\\left(4+5 \\ln \\frac{5}{3}\\right)$ <marks> A1 </marks><marks> A1 </marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1346852,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "10d83ece-1705-43fb-afec-5742680f9de6",
+    "specification": "",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073990,
+        "content": "Express $\\frac{4x^2+5x+3}{(x+1)(x^2+2x+2)}$ in partial fractions.",
+        "markscheme": "- Set up the partial fraction decomposition correctly.\n  Let $\\frac{4x^2+5x+3}{(x+1)(x^2+2x+2)} = \\frac{A}{x+1} + \\frac{Bx+C}{x^2+2x+2}$. <marks>M1",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073991,
+        "content": "Hence, evaluate $\\int_0^1 \\frac{4x^2+5x+3}{(x+1)(x^2+2x+2)} \\, dx$.",
+        "markscheme": "$5d",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459395,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "12992b5c-168a-439c-9dce-8853142da23d",
+    "specification": "Define $g(x)=\\sin ^{-1}\\left(\\frac{x}{3}\\right)+\\cos ^{-1}\\left(\\frac{x}{3}\\right)$ for $x \\in[-3,3]$, and $h(x)=e^{g(x)}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074037,
+        "content": "Show that $g(x)=\\frac{\\pi}{2}$ for all $x \\in[-3,3]$.",
+        "markscheme": "- $\\sin ^{-1} u+\\cos ^{-1} u=\\frac{\\pi}{2}$ for $u \\in[-1,1]$, and $\\frac{x}{3} \\in[-1,1]$ <marks>M1</marks>\n- Therefore $g(x)=\\frac{\\pi}{2}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074038,
+        "content": "Find the exact coordinates of the intersection of $h$ and the line $y=2 x+1$.",
+        "markscheme": "- $h(x)=e^{\\pi / 2}$, solve $e^{\\pi / 2}=2 x+1 \\Longrightarrow x=\\frac{e^{\\pi / 2}-1}{2}$ <marks>M1</marks>\n- Coordinates: $\\left(\\frac{e^{\\pi / 2}-1}{2}, e^{\\pi / 2}\\right)$ <marks>A1 A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074039,
+        "content": "Find the exact coordinates of the point where the normal to $h$ at $x=1$ intersects the $x$-axis.",
+        "markscheme": "- $h(x)=e^{\\pi / 2}$, so $h^{\\prime}(x)=0$ <marks>M1</marks>\n- Normal is a vertical line with equation $x=1$ <marks>A1 A1</marks>\n- Intersection with $x$-axis: $(1,0)$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074040,
+        "content": "Sketch the graph of $y=h(x)$ and $y=2 x+1$, showing the intersection and normal at $x=1$.",
+        "markscheme": "- Horizontal line at $y=e^{\\pi / 2}$ and line $y=2 x+1$ <marks>M1</marks>\n- Intersection at $\\left(\\frac{e^{\\pi / 2}-1}{2}, e^{\\pi / 2}\\right)$ <marks>A1</marks>\n- Vertical normal at $x=1$ <marks>A1</marks>\n\n![](https://pub-images.revisiondojo.com/plots/a42f0620-ccc1-48d9-8f44-b2168e03dfcb.png)\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "trigonometric-identity",
+              "label": "Trigonometric Identity Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Simplify using identity",
+                  "content": "First, we simplify $g(x)$ using the trigonometric identity that states the sum of inverse sine and inverse cosine of the same argument is always $\\frac{\\pi}{2}$:\n\n$$\\sin^{-1}(u) + \\cos^{-1}(u) = \\frac{\\pi}{2}$$\n\nSubstituting $u = \\frac{x}{3}$, we get $g(x) = \\frac{\\pi}{2}$.\n\nTherefore, the function $h(x)$ simplifies to a constant:\n$$h(x) = e^{g(x)} = e^{\\pi/2}$$\n\nThis means the graph of $h(x)$ is a horizontal line.",
+                  "highlights": [
+                    {
+                      "text": "sin^{-1}\\left(\\frac{x}{3}\\right)+\\cos^{-1}\\left(\\frac{x}{3}\\right)",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the intersection",
+                  "content": "To find the intersection of the horizontal line $h(x) = e^{\\pi/2}$ and the line $y = 2x + 1$, we set them equal to each other:\n\n$$\\begin{aligned} 2x + 1 &= e^{\\pi/2} \\\\ 2x &= e^{\\pi/2} - 1 \\\\ x &= \\frac{e^{\\pi/2} - 1}{2} \\end{aligned}$$\n\nThe y-coordinate is simply the constant value $e^{\\pi/2}$.\n\nSo, the intersection point is $\\left(\\frac{e^{\\pi/2}-1}{2}, e^{\\pi/2}\\right)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "e^(π/2)",
+                        "instructions": "Calculate the value of e^(π/2) and the x-coordinate to know where to plot the intersection."
+                      },
+                      "ti84": {
+                        "expression": "e^(π/2)",
+                        "instructions": "Calculate the value of e^(π/2) and the x-coordinate to know where to plot the intersection."
+                      },
+                      "desmos": {
+                        "expression": "e^(π/2)",
+                        "instructions": "Calculate the value of e^(π/2) and the x-coordinate to know where to plot the intersection."
+                      },
+                      "description": "Calculate the approximate coordinate values for sketching"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Determine the normal",
+                  "content": "We need the normal to $h(x)$ at $x=1$. Since $h(x) = e^{\\pi/2}$ is a horizontal line, its derivative (slope) is always 0.\n\n$$h'(x) = 0$$\n\nA line with slope 0 is horizontal. The normal line is perpendicular to the tangent. The perpendicular to a horizontal line is a **vertical line**.\n\nTherefore, the normal at $x=1$ is the vertical line:\n$$x = 1$$",
+                  "highlights": [
+                    {
+                      "text": "normal at x=1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Construct the sketch",
+                  "content": "Now we sketch the features on the graph:\n\n1.  **$y = h(x)$**: Draw a horizontal line at $y \\approx 4.81$.\n2.  **$y = 2x + 1$**: Draw a straight line with y-intercept 1 and slope 2.\n3.  **Intersection**: Mark the point where they cross at $x \\approx 1.91$.\n4.  **Normal**: Draw a vertical line passing through $x=1$.\n\nThe sketch should clearly show the horizontal function, the sloped line intersecting it, and the vertical normal."
+                }
+              ]
+            },
+            {
+              "id": "calculus-differentiation",
+              "label": "Calculus Differentiation Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Differentiate g(x)",
+                  "content": "To understand the behavior of $h(x)$, we first differentiate the exponent function $g(x) = \\sin^{-1}\\left(\\frac{x}{3}\\right) + \\cos^{-1}\\left(\\frac{x}{3}\\right)$.\n\nUsing the standard derivatives for inverse trigonometric functions:\n$$\\frac{d}{dx}(\\sin^{-1} u) = \\frac{1}{\\sqrt{1-u^2}} \\frac{du}{dx} \\quad \\text{and} \\quad \\frac{d}{dx}(\\cos^{-1} u) = -\\frac{1}{\\sqrt{1-u^2}} \\frac{du}{dx}$$\n\nWith $u = \\frac{x}{3}$, we have $\\frac{du}{dx} = \\frac{1}{3}$. Thus:\n$$\\begin{aligned} g'(x) &= \\frac{1}{\\sqrt{1-(x/3)^2}} \\cdot \\frac{1}{3} + \\left( -\\frac{1}{\\sqrt{1-(x/3)^2}} \\cdot \\frac{1}{3} \\right) \\\\ &= 0 \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Analyze h(x) behavior",
+                  "content": "Now we differentiate $h(x) = e^{g(x)}$ using the chain rule:\n$$h'(x) = e^{g(x)} \\cdot g'(x) = e^{g(x)} \\cdot 0 = 0$$\n\nSince the derivative is zero for all $x$, $h(x)$ must be a constant function (a horizontal line). To find this constant value, we substitute a convenient value like $x=0$:\n$$\\begin{aligned} h(0) &= e^{\\sin^{-1}(0) + \\cos^{-1}(0)} \\\\ &= e^{0 + \\frac{\\pi}{2}} \\\\ &= e^{\\pi/2} \\end{aligned}$$\n\nSo, the graph of $h(x)$ is the horizontal line $y = e^{\\pi/2}$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "e^(π/2)",
+                        "instructions": "Type e^(pi/2) and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "e^(π/2)",
+                        "instructions": "Press [2nd] [LN] (e^x), then [2nd] [^] (pi), [/], [2], [ENTER]"
+                      },
+                      "desmos": {
+                        "expression": "e^{\\frac{\\pi}{2}}",
+                        "instructions": "Type e^(pi/2)"
+                      },
+                      "description": "Calculate the value of e^(pi/2) to visualize the horizontal line height"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find intersection point",
+                  "content": "We need to find where the curve $y=h(x)$ intersects the line $y=2x+1$. We set the equations equal to each other:\n$$\\begin{aligned} 2x + 1 &= e^{\\pi/2} \\\\ 2x &= e^{\\pi/2} - 1 \\\\ x &= \\frac{e^{\\pi/2}-1}{2} \\end{aligned}$$\n\nThe intersection point is $\\left(\\frac{e^{\\pi/2}-1}{2}, e^{\\pi/2}\\right)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(e^(π/2)-1)/2",
+                        "instructions": "Enter (e^(π/2)-1)/2"
+                      },
+                      "ti84": {
+                        "expression": "(e^(π/2)-1)/2",
+                        "instructions": "Enter (e^(π/2)-1)/2"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{e^{\\frac{\\pi}{2}}-1}{2}",
+                        "instructions": "Type (e^(pi/2)-1)/2"
+                      },
+                      "description": "Calculate the x-coordinate of the intersection"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "y=2 x+1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine normal at x=1",
+                  "content": "The question asks for the normal at $x=1$.\n\nSince $h(x)$ is a horizontal line, its tangent at any point is horizontal (slope $m_T = 0$).\n\nThe normal is perpendicular to the tangent. The slope of the normal is the negative reciprocal of the tangent slope ($m_N = -1/m_T$), which is undefined for a horizontal tangent.\n\nThis means the normal is a **vertical line**. At $x=1$, the normal is simply the line:\n$$x = 1$$",
+                  "highlights": [
+                    {
+                      "text": "normal at x=1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Sketch the graph",
+                  "content": "To get full marks for the sketch, ensure you show:\n1.  **Horizontal line**: $y = e^{\\pi/2}$ (approx $4.81$).\n2.  **Sloped line**: $y = 2x+1$ passing through $(0,1)$.\n3.  **Intersection**: Label the point $\\left(\\frac{e^{\\pi/2}-1}{2}, e^{\\pi/2}\\right)$.\n4.  **Normal**: Draw a vertical line at $x=1$ perpendicular to $h(x)$."
+                }
+              ]
+            },
+            {
+              "id": "graphical-calculator",
+              "label": "Graphical Calculator Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Enter functions into GDC",
+                  "content": "First, enter the functions $h(x)$ and the line $y=2x+1$ into your graphing calculator to visualize them. \n\nDefine $Y_1$ as the complex function $h(x)$ involving the inverse trigonometric functions, and $Y_2$ as the linear function.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "y1=exp(asin(x/3)+acos(x/3))",
+                        "instructions": "1. Go to Graph mode\n2. Enter \\(y1(x) = e^{\\arcsin(x/3) + \\arccos(x/3)}\\)\n3. Enter \\(y2(x) = 2x + 1\\)\n4. Set View Window to x: [-3, 3]"
+                      },
+                      "ti84": {
+                        "expression": "Y1=e^(sin^-1(X/3)+cos^-1(X/3))",
+                        "instructions": "1. Press [Y=]\n2. Set \\(Y_1 = e^{\\sin^{-1}(x/3) + \\cos^{-1}(x/3)}\\)\n3. Set \\(Y_2 = 2x + 1\\)\n4. Press [WINDOW] and set Xmin = -3, Xmax = 3"
+                      },
+                      "desmos": {
+                        "expression": "h(x)=e^{arcsin(x/3)+arccos(x/3)}",
+                        "instructions": "1. Type \\(h(x) = e^{\\arcsin(x/3) + \\arccos(x/3)}\\)\n2. Type \\(y = 2x + 1\\)"
+                      },
+                      "description": "Plot the functions"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$h(x)=e^{g(x)}$$",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "$$y=2 x+1$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Analyze the graph of h(x)",
+                  "content": "When you plot the graph, observe that $Y_1$ (which represents $h(x)$) appears as a perfectly **horizontal line**. \n\nUsing the trace function or inspecting the table, you will see the $y$-value is constant at approximately **4.81**.\n\nThis occurs because of the trigonometric identity $\\sin^{-1}(u) + \\cos^{-1}(u) = \\frac{\\pi}{2}$. Therefore, the function is effectively the constant:\n$$h(x) = e^{\\pi/2} \\approx 4.81$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Use Trace function on y1\n2. Note the constant y-value approx 4.81"
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [TRACE]\n2. Move cursor along Y1\n3. Observe Y is constant approx 4.8105"
+                      },
+                      "desmos": {
+                        "instructions": "Click on the line h(x) to see it is a horizontal line at y ≈ 4.81"
+                      },
+                      "description": "Find the constant value of h(x)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "horizontal line at $y=e^{\\pi / 2}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find the intersection",
+                  "content": "Use your calculator's intersection tool to find where the horizontal line $h(x)$ meets the line $y=2x+1$. \n\nThe calculator will give coordinates approximately $(1.91, 4.81)$. To express this exactly for the markscheme:\n\n$$\\begin{aligned} 2x + 1 &= e^{\\pi/2} \\\\ 2x &= e^{\\pi/2} - 1 \\\\ x &= \\frac{e^{\\pi/2}-1}{2} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "1. Select G-Solv (or equivalent)\n2. Select ISCT (Intersection)\n3. Read values: x ≈ 1.905, y ≈ 4.81"
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [2nd] [TRACE] (CALC)\n2. Select 5: intersect\n3. Press [ENTER] on First curve, Second curve, and Guess\n4. Read values: X ≈ 1.905, Y ≈ 4.81"
+                      },
+                      "desmos": {
+                        "instructions": "Click the point where the two lines cross to see coordinates (1.905, 4.81)"
+                      },
+                      "description": "Calculate intersection point"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "showing the intersection",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine the normal at x=1",
+                  "content": "Since $h(x)$ is a horizontal line, its gradient (slope) is $0$ everywhere, including at $x=1$.\n\nThe **normal** is perpendicular to the tangent. A line perpendicular to a horizontal line is a **vertical line**.\n\nTherefore, the normal at $x=1$ is simply the vertical line passing through $x=1$.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "normal at $x=1$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Sketch the final graph",
+                  "content": "Combine these elements into your sketch:\n\n1.  **Horizontal Line**: Draw $y \\approx 4.81$ across the domain $[-3, 3]$. Label it $y=e^{\\pi/2}$.\n2.  **Slanted Line**: Draw $y=2x+1$ passing through $(0,1)$ and intersecting the horizontal line.\n3.  **Intersection**: Mark the point $\\left(\\frac{e^{\\pi/2}-1}{2}, e^{\\pi/2}\\right)$.\n4.  **Normal**: Draw a vertical line at $x=1$ starting from the curve $y=h(x)$ downwards or upwards.\n\nThis matches the markscheme requirements for the 3 marks.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:57:28.519Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1074041,
+        "content": "Find the exact area of the region bounded by $h, y=2 x+1$, and the $y$-axis.",
+        "markscheme": "- Area: $\\int_0^{\\frac{e^{\\pi / 2} - 1}{2}} \\left(e^{\\pi / 2} - (2x + 1)\\right) \\, dx$ <marks>M1</marks>\n- $= \\left[ (e^{\\pi / 2}-1)x - x^2 \\right]_0^{\\frac{e^{\\pi / 2} - 1}{2}}$ <marks>A1</marks>\n- Substituting upper limit: $(e^{\\pi / 2}-1)\\left(\\frac{e^{\\pi / 2}-1}{2}\\right) - \\left(\\frac{e^{\\pi / 2}-1}{2}\\right)^2$ <marks>A1</marks>\n- $= \\frac{(e^{\\pi / 2}-1)^2}{2} - \\frac{(e^{\\pi / 2}-1)^2}{4}$ <marks>A1</marks>\n- $= \\frac{(e^{\\pi / 2} - 1)^2}{4}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459418,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "26491edb-4ac3-4c02-9c96-15ade1b61630",
+    "specification": "Let $f(x) = \\frac{2x^3 + x^2 - 11x - 12}{(x-2)(x+1)^2}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074096,
+        "content": "Express $f(x)$ in partial fractions.",
+        "markscheme": "$5e",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074097,
+        "content": "Hence, find the exact value of $ \\int_3^4 f(x) \\, dx $.",
+        "markscheme": " - Integrate the terms involving $D$, $A$, and $B$:\n $$ \\int \\left(2 - \\frac{14}{9(x-2)} + \\frac{23}{9(x+1)}\\\right) \\, dx = 2x - \\frac{14}{9}\\ln|x-2| + \\frac{23}{9}\\ln|x+1| $$ <marks>M1</marks>\n\n - Integrate the term involving $C$:\n $$ \\int \\frac{2}{3(x+1)^2} \\, dx = \\frac{2}{3} \\int (x+1)^{-2} \\, dx = -\\frac{2}{3(x+1)} $$ <marks>A1</marks>\n\n - Combine and apply the limits of integration:\n $$ \\left[2x - \\frac{14}{9}\\ln|x-2| + \\frac{23}{9}\\ln|x+1| - \\frac{2}{3(x+1)}\\\right]_3^4 $$ <marks>M1</marks>\n\n - Evaluate at the upper limit ($x=4$):\n $$ 8 - \\frac{14}{9}\\ln(2) + \\frac{23}{9}\\ln(5) - \\frac{2}{15} $$\n\n - Evaluate at the lower limit ($x=3$):\n $$ 6 - \\frac{14}{9}\\ln(1) + \\frac{23}{9}\\ln(4) - \\frac{1}{6} = 6 + \\frac{23}{9}\\ln(4) - \\frac{1}{6} $$\n\n - Calculate the exact final answer:\n $$ \\left(8 - 6\\\right) + \\frac{23}{9}(\\ln 5 - \\ln 4) - \\frac{14}{9}\\ln 2 + \\left(-\\frac{2}{15} + \\frac{1}{6}\\\right) $$\n $$ = 2 + \\frac{23}{9}\\ln\\left(\\frac{5}{4}\\\right) - \\frac{14}{9}\\ln 2 + \\frac{1}{30} $$\n $$ = \\frac{61}{30} + \\frac{23}{9}\\ln 5 - \\frac{46}{9}\\ln 2 - \\frac{14}{9}\\ln 2 $$\n $$ = \\frac{61}{30} + \\frac{23}{9}\\ln 5 - \\frac{20}{3}\\ln 2 $$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459451,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "28083218-cdcc-449d-88c3-d831167bed67",
+    "specification": "",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073929,
+        "content": "Find $\\int\\left(4 x^{2}-3 x+2\\right) d x$.",
+        "markscheme": "- Correct integration: $\\frac{4}{3} x^{3}-\\frac{3}{2} x^{2}+2 x+c$ <marks>A1 A1 A1</marks>\n\n3 marks total\n\n<note>Award <marks>A1</marks> for $\\frac{4}{3} x^{3}$, <marks>A1</marks> for $-\\frac{3}{2} x^{2}$, and <marks>A1</marks> for $2 x+c$</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073930,
+        "content": "Given $f^{\\prime}(x)=4 x^{2}-3 x+2$ and $f(2)=5$, find $f(x)$.",
+        "markscheme": "- Recognition that $f(x)=\\int f^{\\prime}(x) d x$ <marks>M1</marks>\n- Substitute $x=2$: $\\frac{4}{3}(2)^{3}-\\frac{3}{2}(2)^{2}+2(2)+c=5$ <marks>A1</marks>\n- Calculate constant: $c=-\\frac{11}{3}$\n- State function: $f(x)=\\frac{4}{3} x^{3}-\\frac{3}{2} x^{2}+2 x-\\frac{11}{3}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073931,
+        "content": "Calculate the area under the curve $y=4 x^{2}-3 x+2$ from $x=0$ to $x=1$.\n\n![](https://pub-images.revisiondojo.com/plots/8a71fc2d-d108-4731-8a49-0b658c5d76a6.png)",
+        "markscheme": "- Setup definite integral: $\\int_{0}^{1}\\left(4 x^{2}-3 x+2\\right) d x$ <marks>M1</marks>\n- Substitute limits: $\\left[\\frac{4}{3} x^{3}-\\frac{3}{2} x^{2}+2 x\\right]_{0}^{1}$ <marks>A1</marks>\n- Evaluate: $\\left(\\frac{4}{3}-\\frac{3}{2}+2\\right)-0$ <marks>A1</marks>\n- Calculate final answer: $\\frac{11}{6}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459350,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "518b8d93-2d10-451e-9125-64d18f2b8317",
+    "specification": "A particle moves along a straight line with velocity $v(t) \\mathrm{cm} / \\mathrm{s}$ given by:\n\n$$\nv(t)= \\begin{cases}4 t-3, & \\text { for } 0 \\leq t \\leq 1 \\\\ 5-2 t, & \\text { for } 1 \\leq t \\leq 3\\end{cases}\n$$\n\nThe graph of $v(t)$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_e8e62c7e198d4c630c11g-08.jpg?height=452&width=650&top_left_y=242&top_left_x=246)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009732,
+        "content": "Find the initial velocity of the particle.",
+        "markscheme": "- Substitute $t=0$ into $v(t)=4 t-3$ <marks>M1</marks>\n- $v(0)=4(0)-3=-3 \\mathrm{~cm} / \\mathrm{s}$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009733,
+        "content": "Find the times when the particle is at rest.",
+        "markscheme": "- Recognize $v(t)=0$ when particle is at rest <marks>M1</marks>\n\n- For $0 \\leq t \\leq 1: 4 t-3=0 \\Longrightarrow t=\\frac{3}{4}$ <marks>A1</marks>\n- For $1 \\leq t \\leq 3: 5-2 t=0 \\Longrightarrow t=\\frac{5}{2}$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009734,
+        "content": "Calculate the total distance traveled by the particle from $t=0$ to $t=3$.",
+        "markscheme": "- Distance $=\\int_{0}^{1}|4 t-3| d t+\\int_{1}^{3}|5-2 t| d t$ <marks>M1</marks>\n\n- For $0 \\leq t \\leq \\frac{3}{4}, 4 t-3 \\leq 0$, so $|4 t-3|=-(4 t-3)$; for $\\frac{3}{4} \\leq t \\leq 1,4 t-3 \\geq 0$ <marks>A1</marks>\n- $\\int_{0}^{\\frac{3}{4}}(3-4 t) d t+\\int_{\\frac{3}{4}}^{1}(4 t-3) d t=\\left[3 t-2 t^{2}\\right]_{0}^{\\frac{3}{4}}+\\left[2 t^{2}-3 t\\right]_{\\frac{3}{4}}^{1}=\\frac{9}{8}+\\frac{1}{8}=\\frac{5}{4}$ <marks>A1</marks>\n- For $1 \\leq t \\leq \\frac{5}{2}, 5-2 t \\geq 0$; for $\\frac{5}{2} \\leq t \\leq 3,5-2 t \\leq 0$ <marks>A1</marks>\n- $\\int_{1}^{\\frac{5}{2}}(5-2 t) d t+\\int_{\\frac{5}{2}}^{3}(2 t-5) d t=\\left[5 t-t^{2}\\right]_{1}^{\\frac{5}{2}}+\\left[t^{2}-5 t\\right]_{\\frac{5}{2}}^{3}=\\frac{9}{4}+\\frac{1}{4}=\\frac{5}{2}$\n- Total distance $=\\frac{5}{4}+\\frac{5}{2}=\\frac{15}{4}=3.75 \\mathrm{~cm}$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1344009,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "52e4031c-331e-4e8f-a0ec-c01680aad834",
+    "specification": "Let $f(x)=2 e^{2 x}-4$. The graph of $f$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_e8e62c7e198d4c630c11g-06.jpg?height=449&width=641&top_left_y=1352&top_left_x=245)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009719,
+        "content": "Find the $x$-intercept of the graph of $f$.",
+        "markscheme": "- Valid approach to find $x$-intercept, e.g., $2 e^{2 x}-4=0$ <marks>M1</marks>\n- $x=\\frac{1}{2} \\ln 2$ (exact), 0.347\n<marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009720,
+        "content": "Find the area of the region enclosed by the graph of $f$, the $x$-axis, and the line $x=\\ln \\sqrt{2}$.",
+        "markscheme": "- Attempt to set up definite integral, e.g., $\\int_{0}^{\\frac{1}{2} \\ln 2}\\left(2 e^{2 x}-4\\right) d x$ <marks>M1</marks>\n\n- Correct antiderivative: $e^{2 x}-4 x$ <marks>A1</marks>\n- Substitute limits: $\\left[e^{\\ln 2}-4\\left(\\frac{1}{2} \\ln 2\\right)\\right]-\\left[e^{0}-4(0)\\right]=(2-2 \\ln 2)-1=1-2 \\ln 2$ <marks> A1 </marks> \n- Area $\\approx 0.614$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009721,
+        "content": "The region in part (b) is rotated $360^{\\circ}$ about the $y$-axis. Write down an expression for the volume of the solid formed and find its value.",
+        "markscheme": "- Expression for volume: $\\pi \\int_{-2}^{0}\\left(\\frac{1}{2} \\ln \\left(\\frac{y+4}{2}\\right)\\right)^{2} d y$ <marks>A1</marks>\n\n- Attempt to integrate, substitution $u=\\frac{y+4}{2}, d u=\\frac{1}{2} d y$ <marks>M1</marks>\n- Volume $=\\pi \\int_{2}^{0}(\\ln u)^{2} \\cdot 2 d u=2 \\pi \\int_{0}^{2}(\\ln u)^{2} d u$ <marks>A1</marks>\n- Use integration by parts: $\\int(\\ln u)^{2} d u=u(\\ln u)^{2}-2 u \\ln u+2 u$, evaluate: $2 \\pi[0-$ $\\left.\\left(2(\\ln 2)^{2}-4 \\ln 2+4\\right)\\right]=2 \\pi\\left(4-4 \\ln 2+2(\\ln 2)^{2}\\right) \\approx 6.07 \\quad$ <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1344002,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5d0371b0-c8c5-4657-8899-864cfca97662",
+    "specification": "A particle moves along a straight line with velocity $v(t) \\mathrm{cm} / \\mathrm{s}$ given by:\n\n$$\nv(t)= \\begin{cases}3 t-2, & \\text { for } 0 \\leq t \\leq 2 \\\\ 6-t^{2}, & \\text { for } 2 \\leq t \\leq 4\\end{cases}\n$$\n\nThe graph of $v(t)$ is shown below.\n![](https://cdn.mathpix.com/cropped/2025_07_11_e8e62c7e198d4c630c11g-05.jpg?height=449&width=638&top_left_y=2060&top_left_x=252)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009711,
+        "content": "Find the initial velocity of the particle.",
+        "markscheme": "- Substitute $t=0$ into $v(t)=3 t-2$ <marks>M1</marks>\n- $v(0)=3(0)-2=-2 \\mathrm{~cm} / \\mathrm{s}$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009712,
+        "content": "Find the time $p$ when the particle is at rest.",
+        "markscheme": "- Recognize $v(t)=0$ when particle is at rest <marks>M1</marks>\n\n- For $0 \\leq t \\leq 2: 3 t-2=0 \\Longrightarrow t=\\frac{2}{3}($ discarded as $v(2)=4)$ \n- For $2 \\leq t \\leq 4: 6-t^{2}=0 \\Longrightarrow t=\\sqrt{6} \\approx 2.449$ <marks>A1</marks>\n- $p=\\sqrt{6}$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009713,
+        "content": "Calculate the total distance traveled by the particle from $t=0$ to $t=p$.",
+        "markscheme": "- Distance $=\\int_{0}^{2}|3 t-2| d t+\\int_{2}^{\\sqrt{6}}\\left|6-t^{2}\\right| d t$ <marks>M1</marks>\n\n- For $0 \\leq t \\leq \\frac{2}{3}, 3 t-2 \\leq 0$, so $|3 t-2|=-(3 t-2)$; for $\\frac{2}{3} \\leq t \\leq 2,3 t-2 \\geq 0$ <marks>A1</marks>\n- $\\int_{0}^{\\frac{2}{3}}(2-3 t) d t+\\int_{\\frac{2}{3}}^{2}(3 t-2) d t=\\left[2 t-\\frac{3}{2} t^{2}\\right]_{0}^{\\frac{2}{3}}+\\left[\\frac{3}{2} t^{2}-2 t\\right]_{\\frac{2}{3}}^{2}=\\frac{2}{3}+\\frac{8}{3}=\\frac{10}{3}$ <marks>A1</marks>\n- For $2 \\leq t \\leq \\sqrt{6}, 6-t^{2} \\geq 0$, so $\\int_{2}^{\\sqrt{6}}\\left(6-t^{2}\\right) d t=\\left[6 t-\\frac{1}{3} t^{3}\\right]_{2}^{\\sqrt{6}}=\\frac{2 \\sqrt{6}}{3} \\approx 1.633$ <marks>A1</marks>\n- Total distance $=\\frac{10}{3}+\\frac{2 \\sqrt{6}}{3} \\approx 4.966 \\mathrm{~cm}$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1343999,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6450f9dd-d2ad-4dc9-9c84-31a60cc55b24",
+    "specification": "Let $g(x) = \\int_0^x f(t) \\, dt$ for $0 \\le x \\le 6$.\nThe graph of $f$ consists of a semi-circle above the $x$-axis for $0 \\le x \\le 4$ and a straight line segment for $4 \\le x \\le 6$, where $f(6) = -2$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062031,
+        "content": "Find the value of $g(4)$.",
+        "markscheme": "- $g(4)$ represents the area under $f$ from $0$ to $4$. <marks>M1</marks>\n- The region is a semi-circle of radius $2$.\n  Area $= \\frac{1}{2} \\pi r^2 = \\frac{1}{2} \\pi (2)^2 = 2\\pi$. <marks>A1</marks>\n- $g(4) = 2\\pi$ ($\\approx 6.28$). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062032,
+        "content": "Find the value of $g(6)$.",
+        "markscheme": "- $g(6) = g(4) + \\int_4^6 f(t) \\, dt$.\n- The region from $4$ to $6$ is a triangle below the axis.\n  Base $= 2$, Height $= -2$.\n  Area $= \\frac{1}{2}(2)(-2) = -2$. <marks>A1</marks>\n- $g(6) = 2\\pi - 2$. <marks>A1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062033,
+        "content": "Find the value of $x$ for which $g(x)$ is a maximum. Justify your answer.",
+        "markscheme": "- $g'(x) = f(x)$ by the Fundamental Theorem of Calculus. <marks>M1</marks>\n- $g(x)$ increases when $f(x) > 0$ and decreases when $f(x) < 0$.\n- $f(x)$ changes from positive to negative at $x=4$.\n- Therefore, the maximum occurs at $x=4$. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062034,
+        "content": "Find the coordinates of the point of inflection on the graph of $g$.",
+        "markscheme": "- An inflection point on $g$ occurs where $g''(x)$ changes sign, or $g'(x)$ (which is $f(x)$) changes from increasing to decreasing (or vice versa). <marks>M1</marks>\n- This corresponds to a local extremum on the graph of $f$.\n- The graph of $f$ (the semi-circle) has a maximum at $x=2$.\n  So $f'(2) = 0$ and $f'$ changes sign. <marks>A1</marks>\n- We need the $y$-coordinate: $g(2)$.\n  $g(2)$ is the area of the quarter circle from $0$ to $2$.\n  Area $= \\frac{1}{4}\\pi(2)^2 = \\pi$.\n  Point is $(2, \\pi)$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454609,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "2ba63f2a-b276-4eec-9046-453db408d468",
+    "specification": "",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073938,
+        "content": "The expression $2 \\sqrt{x}+\\frac{3}{\\sqrt{x}}$ can be written as $2 x^{p}+3 x^{q}$. Write down the values of $p$ and $q$.",
+        "markscheme": "- Write expression in index form: $2 \\sqrt{x}+\\frac{3}{\\sqrt{x}}=2 x^{\\frac{1}{2}}+3 x^{-\\frac{1}{2}}$ <marks>A1</marks>\n- State values: $p=\\frac{1}{2}, q=-\\frac{1}{2}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073939,
+        "content": "Find $\\int\\left(2 \\sqrt{x}+\\frac{3}{\\sqrt{x}}\\right) d x$.",
+        "markscheme": "- Rewrite integral: $\\int\\left(2 x^{\\frac{1}{2}}+3 x^{-\\frac{1}{2}}\\right) d x$\n- Attempt integration using power rule: $\\frac{2}{\\frac{3}{2}} x^{\\frac{3}{2}}+\\frac{3}{-\\frac{1}{2}+1} x^{\\frac{1}{2}}+c$ <marks>M1</marks>\n- Simplify to final answer: $\\frac{4}{3} x^{\\frac{3}{2}}+6 x^{\\frac{1}{2}}+c$ <marks>A1</marks><marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073940,
+        "content": "Sketch the curve $y=2 \\sqrt{x}+\\frac{3}{\\sqrt{x}}$ for $0.5 \\leq x \\leq 2$, indicating the approximate shape and the coordinates of at least one point on the curve.",
+        "markscheme": "- Correct shape of curve over domain $0.5 \\leq x \\leq 2$ <marks>A1</marks>\n- At least one correct point, e.g., $(1,5)$ where $y=2 \\sqrt{1}+\\frac{3}{\\sqrt{1}}=5$ <marks>A1</marks>\n- Smooth curve with positive values <marks>A1</marks>\n\n3 marks total\n\n![](https://pub-images.revisiondojo.com/plots/581ab9f8-1782-42a0-a369-b667847c7629.png)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459357,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "64deba2f-eafd-42ef-b142-41740ca4d5d3",
+    "specification": "Consider the function $f(x) = \\sin^2(4x)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073924,
+        "content": "Find $\\int\\!f(x)\\,dx$",
+        "markscheme": "- Recognize and apply double angle formula: $\\sin^2(4x) = \\frac{1 - \\cos(8x)}{2}$ <marks>M1</marks>\n\n- Set up integral: $\\int \\sin^2(4x) \\, dx = \\int \\frac{1 - \\cos(8x)}{2} \\, dx=\\int\\frac{1}{2}\\,dx-\\int\\frac{\\cos(8x)}{2}\\,dx$ <marks>A1</marks>\n\n- Integrate each term: $\\frac{1}{2}x - \\frac{1}{2} \\cdot \\frac{1}{8}\\sin(8x)$ <marks>M1</marks> <marks>A1</marks>\n\n- Final answer with constant of integration: $\\frac{x}{2} - \\frac{\\sin(8x)}{16} + C$ <marks>A1</marks>\n\n5 marks total\n\n<examTip>Remember to include the constant of integration C in indefinite integrals</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "double-angle-identity",
+              "label": "Double Angle Identity",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the solution strategy",
+                  "content": "To integrate $\\sin^2(4x)$, we cannot use the power rule directly on the sine function. Instead, we use a **Double Angle Identity** to rewrite the squared term into a linear cosine term, which is much easier to integrate. This concept is covered in **Topic 3.6: Pythagorean identity, double angles**."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Select the double angle formula",
+                  "content": "We need the formula from the **Trigonometry** section of the data booklet that relates $\\sin^2\\theta$ to $\\cos 2\\theta$. \n\nThe booklet gives:\n$$\\cos 2\\theta=\\cos^{2}\\theta-\\sin^{2}\\theta$$\n\nUsing the identity $\\cos^2\\theta = 1 - \\sin^2\\theta$, we can rewrite this as:\n$$\\cos 2\\theta = (1 - \\sin^2\\theta) - \\sin^2\\theta = 1 - 2\\sin^2\\theta$$\n\nRearranging for $\\sin^2\\theta$:\n$$\\sin^2\\theta = \\frac{1 - \\cos 2\\theta}{2}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\cos 2\\theta=\\cos^{2}\\theta-\\sin^{2}\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply formula to the function",
+                  "content": "Our function is $f(x) = \\sin^2(4x)$, so our angle is $\\theta = 4x$. We substitute this into our rearranged formula. Note that the angle doubles from $4x$ to $8x$:\n\n$$\\sin^2(4x) = \\frac{1 - \\cos(2 \\cdot 4x)}{2} = \\frac{1 - \\cos(8x)}{2}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Rewrite the integral",
+                  "content": "Now we can rewrite the original integral using this linear expression. We can split the fraction into two separate terms to make integration clearer:\n\n$$\\int \\sin^2(4x) \\, dx = \\int \\frac{1 - \\cos(8x)}{2} \\, dx = \\int \\left( \\frac{1}{2} - \\frac{1}{2}\\cos(8x) \\right) \\, dx$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Integrate term by term",
+                  "content": "We integrate each term with respect to $x$:\n\n1.  The integral of the constant $\\frac{1}{2}$ is $\\frac{1}{2}x$.\n2.  For the cosine term, we use the rule that the integral of $\\cos(kx)$ is $\\frac{1}{k}\\sin(kx)$. Since $k=8$, we divide by 8:\n\n$$\\int -\\frac{1}{2}\\cos(8x) \\, dx = -\\frac{1}{2} \\cdot \\left[ \\frac{\\sin(8x)}{8} \\right] = -\\frac{\\sin(8x)}{16}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\sin x \\Rightarrow f'(x)=\\cos x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final answer",
+                  "content": "Combine the results and include the constant of integration $C$. This is essential for indefinite integrals.\n\n$$\\frac{x}{2} - \\frac{\\sin(8x)}{16} + C$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:01:00.459Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1073925,
+        "content": "Given the constant of integration $C = 0$, draw the graph of $\\int\\! f(x)\\,dx-\\frac{x}{2}$ for the domain $x\\in[0,\\frac{\\pi}{4}]$",
+        "markscheme": "- Given $C=0$ we have: $\\int f(x)\\,dx-\\frac{x}{2} = \\frac{x}{2} - \\frac{\\sin(8x)}{16}-\\frac{x}{2} = -\\frac{1}{16}\\sin(8x)$ <marks>A1</marks>\n\n- Show correct shape and curve <marks>A1</marks>\n\n- Show correct amplitude and period <marks>A1</marks>\n\n- Indicate correct intercepts and maxima <marks>A1</marks>\n\n4 marks total\n\n![Image](https://pub-images.revisiondojo.com/plots/4d6dfc88-30ec-4fa4-830e-6a6b2484c0c0.png)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "trigonometric_integration",
+              "label": "Integration via Double Angle Identity",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Apply the double angle identity",
+                  "content": "To integrate $f(x) = \\sin^2(4x)$, we first linearize the function using the double angle identity from the **Trigonometry** section of the data booklet.\n\nThe formula is $\\cos 2\\theta = 1 - 2\\sin^2\\theta$, which rearranges to:\n$$\\sin^2\\theta = \\frac{1 - \\cos 2\\theta}{2}$$\n\nSubstitute $\\theta = 4x$ to get the expression for $f(x)$:\n$$\\begin{aligned}f(x) &= \\frac{1 - \\cos(2(4x))}{2} \\\\ &= \\frac{1}{2} - \\frac{1}{2}\\cos(8x)\\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\cos 2\\theta=\\cos^{2}\\theta-\\sin^{2}\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Integrate the function",
+                  "content": "Now we find the indefinite integral $\\int f(x) \\,dx$. We integrate each term separately using standard integration rules:\n\n1. The integral of the constant $\\frac{1}{2}$ is $\\frac{1}{2}x$.\n2. The integral of $\\cos(8x)$ is $\\frac{1}{8}\\sin(8x)$ (using the reverse chain rule).\n\nSo:\n$$\\begin{aligned}\\int f(x) \\,dx &= \\int \\left( \\frac{1}{2} - \\frac{1}{2}\\cos(8x) \\right) dx \\\\ &= \\frac{1}{2}x - \\frac{1}{2}\\left( \\frac{1}{8}\\sin(8x) \\right) + C \\\\ &= \\frac{x}{2} - \\frac{1}{16}\\sin(8x) + C\\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\cos x \\Rightarrow f'(x)=-\\sin x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify the expression to graph",
+                  "content": "The question asks for the graph of $\\int f(x)\\,dx - \\frac{x}{2}$ with $C=0$. Let's substitute our result and simplify:\n\n$$\\begin{aligned} y &= \\left( \\frac{x}{2} - \\frac{1}{16}\\sin(8x) \\right) - \\frac{x}{2} \\\\ &= -\\frac{1}{16}\\sin(8x) \n\\end{aligned}$$\n\nThis is the function we need to sketch: a negative sine wave.",
+                  "highlights": [
+                    {
+                      "text": "Given the constant of integration $C = 0$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Analyze graph properties",
+                  "content": "We need to sketch $y = -\\frac{1}{16}\\sin(8x)$ on the domain $x \\in [0, \\frac{\\pi}{4}]$. Let's identify the key features:\n\n*   **Amplitude**: The coefficient is $\\frac{1}{16}$. The graph oscillates between $-\\frac{1}{16}$ and $\\frac{1}{16}$.\n*   **Period**: The period is $\\frac{2\\pi}{b} = \\frac{2\\pi}{8} = \\frac{\\pi}{4}$. This means exactly one full cycle fits in the given domain.\n*   **Shape**: The negative sign in front of the sine function means it is a reflection of the standard sine wave. It will start at the origin and go **down** first.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1/16",
+                        "instructions": "Calculate 1/16"
+                      },
+                      "ti84": {
+                        "expression": "1/16",
+                        "instructions": "Calculate 1/16"
+                      },
+                      "desmos": {
+                        "expression": "1/16",
+                        "instructions": "Type 1/16 to see decimal value"
+                      },
+                      "description": "Calculate the amplitude value to verify scale"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Identify key points",
+                  "content": "Calculate the coordinates for the key points (intercepts, minimum, maximum) by dividing the period into four quarters (step size = $\\frac{\\pi/4}{4} = \\frac{\\pi}{16}$):\n\n*   **Start ($x=0$):** $y = -\\frac{1}{16}\\sin(0) = 0$\n*   **First Quarter ($x=\\frac{\\pi}{16}$):** $y = -\\frac{1}{16}\\sin(\\frac{8\\pi}{16}) = -\\frac{1}{16}\\sin(\\frac{\\pi}{2}) = -\\frac{1}{16}$ **(Minimum)**\n*   **Middle ($x=\\frac{2\\pi}{16} = \\frac{\\pi}{8}$):** $y = -\\frac{1}{16}\\sin(\\pi) = 0$ **(Intercept)**\n*   **Third Quarter ($x=\\frac{3\\pi}{16}$):** $y = -\\frac{1}{16}\\sin(\\frac{3\\pi}{2}) = -\\frac{1}{16}(-1) = \\frac{1}{16}$ **(Maximum)**\n*   **End ($x=\\frac{\\pi}{4}$):** $y = -\\frac{1}{16}\\sin(2\\pi) = 0$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-1/16 * sin(8 * pi/16)",
+                        "instructions": "Ensure radian mode, then calculate"
+                      },
+                      "ti84": {
+                        "expression": "-1/16 * sin(8 * pi/16)",
+                        "instructions": "Ensure radian mode, then calculate"
+                      },
+                      "desmos": {
+                        "expression": "-1/16 \\sin(8 \\cdot \\pi/16)",
+                        "instructions": "Type expression"
+                      },
+                      "description": "Verify the minimum point"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Sketch the graph",
+                  "content": "To get full marks, draw a smooth curve with these features:\n\n1.  **Starts at $(0,0)$**.\n2.  Curves **down** to a minimum at $(\\frac{\\pi}{16}, -\\frac{1}{16})$.\n3.  Crosses the x-axis at $(\\frac{\\pi}{8}, 0)$.\n4.  Curves **up** to a maximum at $(\\frac{3\\pi}{16}, \\frac{1}{16})$.\n5.  Ends at $(\\frac{\\pi}{4}, 0)$.\n\nEnsure you label the axes with the amplitude values and the key x-coordinates.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-1/16*sin(8x)",
+                        "instructions": "In Graph mode, enter y = -1/16*sin(8x). Set View Window to x: [0, pi/4], y: [-0.1, 0.1]. Draw."
+                      },
+                      "ti84": {
+                        "expression": "-1/16*sin(8X)",
+                        "instructions": "Press Y=, enter \\Y1 = -1/16*sin(8X)\\. Set WINDOW: Xmin=0, Xmax=pi/4, Ymin=-0.1, Ymax=0.1. Press GRAPH."
+                      },
+                      "desmos": {
+                        "expression": "y = -\\frac{1}{16}\\sin(8x) \\{0 \\le x \\le \\frac{\\pi}{4}\\}",
+                        "instructions": "Type equation and adjust window settings"
+                      },
+                      "description": "Plot the graph to visualize the final result"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "derivative_analysis",
+              "label": "Derivative Analysis Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Define the target function",
+                  "content": "Let the function we need to graph be $y$. We are asked to graph the expression:\n\n$$y = \\int \\sin^2(4x)\\,dx - \\frac{x}{2}$$\n\nUsing the **Derivative Analysis Approach**, we will first differentiate this expression to find its rate of change (gradient), simplify it using identities, and then integrate back to find the simplest form of the function."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate the expression",
+                  "content": "First, we find the derivative $\\frac{dy}{dx}$. The derivative of an integral is simply the integrand (Fundamental Theorem of Calculus), and the derivative of $-\\frac{x}{2}$ is $-\\frac{1}{2}$.\n\n$$\\frac{dy}{dx} = \\sin^2(4x) - \\frac{1}{2}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Simplify using double angle identity",
+                  "content": "We can simplify $\\sin^2(4x)$ using the double angle identity from the data booklet. Rearranging $\\cos 2\\theta = 1 - 2\\sin^2\\theta$ gives:\n\n$$\\sin^2\\theta = \\frac{1 - \\cos 2\\theta}{2}$$\n\nSubstituting $\\theta = 4x$ (so $2\\theta = 8x$):\n\n$$\\sin^2(4x) = \\frac{1 - \\cos(8x)}{2} = \\frac{1}{2} - \\frac{1}{2}\\cos(8x)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\cos 2\\theta=\\cos^{2}\\theta-\\sin^{2}\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Find the simplified gradient",
+                  "content": "Now substitute this back into our expression for the derivative $\\frac{dy}{dx}$:\n\n$$\\begin{aligned} \\frac{dy}{dx} &= \\left( \\frac{1}{2} - \\frac{1}{2}\\cos(8x) \\right) - \\frac{1}{2} \\\\ \\frac{dy}{dx} &= -\\frac{1}{2}\\cos(8x) \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Integrate to find the function",
+                  "content": "Now we integrate the simplified gradient function to find $y$. Using the rule $\\int \\cos(kx)\\,dx = \\frac{1}{k}\\sin(kx)$:\n\n$$y = \\int -\\frac{1}{2}\\cos(8x)\\,dx$$\n$$y = -\\frac{1}{2} \\cdot \\frac{1}{8}\\sin(8x) + C$$\n$$y = -\\frac{1}{16}\\sin(8x) + C$$\n\nThe question states that the constant of integration $C=0$, so our final function is:\n\n$$y = -\\frac{1}{16}\\sin(8x)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\cos x \\Rightarrow f'(x)=-\\sin x$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Analyze graph properties",
+                  "content": "We need to sketch $y = -\\frac{1}{16}\\sin(8x)$ for $x \\in [0, \\frac{\\pi}{4}]$. Let's identify the key features:\n\n*   **Amplitude:** The coefficient is $|-\\frac{1}{16}| = \\frac{1}{16}$ (or $0.0625$).\n*   **Period:** The period is $\\frac{2\\pi}{b} = \\frac{2\\pi}{8} = \\frac{\\pi}{4}$. This means the domain covers exactly one full wave.\n*   **Shape:** It is a **negative** sine curve. Instead of going up initially, it will go **down** from the origin.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1/16",
+                        "instructions": "Calculate 1/16"
+                      },
+                      "ti84": {
+                        "expression": "1/16",
+                        "instructions": "Calculate 1/16 to find the decimal amplitude"
+                      },
+                      "desmos": {
+                        "expression": "1/16",
+                        "instructions": "Calculate 1/16"
+                      },
+                      "description": "Calculate the amplitude value"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 6,
+                  "title": "Identify key points",
+                  "content": "Calculate the coordinates for the key points within the period $[0, \\frac{\\pi}{4}]$:\n\n*   **Start (Intercept):** $x=0, y=0$\n*   **Minimum:** At $\\frac{1}{4}$ of the period ($x = \\frac{\\pi}{16}$):\n    $$y = -\\frac{1}{16}\\sin(8 \\cdot \\frac{\\pi}{16}) = -\\frac{1}{16}\\sin(\\frac{\\pi}{2}) = -\\frac{1}{16}$$\n*   **Mid-point (Intercept):** At $\\frac{1}{2}$ of the period ($x = \\frac{\\pi}{8}$):\n    $$y = 0$$\n*   **Maximum:** At $\\frac{3}{4}$ of the period ($x = \\frac{3\\pi}{16}$):\n    $$y = -\\frac{1}{16}\\sin(8 \\cdot \\frac{3\\pi}{16}) = -\\frac{1}{16}\\sin(\\frac{3\\pi}{2}) = -\\frac{1}{16}(-1) = \\frac{1}{16}$$\n*   **End (Intercept):** $x = \\frac{\\pi}{4}, y=0$"
+                },
+                {
+                  "type": "text",
+                  "order": 7,
+                  "title": "Sketch the graph",
+                  "content": "Draw the function $y = -\\frac{1}{16}\\sin(8x)$ using the points calculated:\n\n1.  Start at the origin $(0,0)$.\n2.  Draw a curve dipping down to the minimum at $(\\frac{\\pi}{16}, -\\frac{1}{16})$.\n3.  Cross the x-axis at $(\\frac{\\pi}{8}, 0)$.\n4.  Rise to the maximum at $(\\frac{3\\pi}{16}, \\frac{1}{16})$.\n5.  Return to the x-axis at $(\\frac{\\pi}{4}, 0)$.\n\nEnsure the curve is smooth and sinusoidal.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-1/16 * sin(8x)",
+                        "instructions": "Graph y = -1/16 * sin(8x) on the domain [0, pi/4]"
+                      },
+                      "ti84": {
+                        "expression": "-1/16 * sin(8X)",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = -1/16 * sin(8X)\n3. Press [WINDOW]\n4. Set Xmin=0, Xmax=pi/4, Ymin=-0.1, Ymax=0.1\n5. Press [GRAPH]"
+                      },
+                      "desmos": {
+                        "expression": "y = -\\frac{1}{16}\\sin(8x) \\left\\{0<x<\\frac{\\pi}{4}\\right\\}",
+                        "instructions": "Graph y = -1/16 * sin(8x) {0 < x < pi/4}"
+                      },
+                      "description": "Visualize the graph"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "graphing_calculator",
+              "label": "Using Graphing Calculator",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the function",
+                  "content": "The question asks us to draw the graph of $\\int f(x)\\,dx - \\frac{x}{2}$ with $C=0$. We can enter this directly into the graphing calculator as a definite integral function starting from 0. \n\nWe use the lower limit of 0 because the integration constant $C=0$ implies that when $x=0$, the value of the integral function should be 0 (since $\\int_0^0 f(t)dt = 0$).\n\nThe function to plot is:\n$$y = \\int_{0}^{x} \\sin^2(4t)\\,dt - \\frac{x}{2}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Given the constant of integration C = 0",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Plot on Graphing Calculator",
+                  "content": "Enter the function into your GDC. Ensure your calculator is in **Radian** mode. Set the window to match the given domain $x \\in [0, \\frac{\\pi}{4}]$.\n\nFor the Y-axis, since the function involves sine terms, a small range like $[-0.1, 0.1]$ is a good starting point to see the curve clearly.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "∫(sin(4t)^2, 0, x) - x/2",
+                        "instructions": "1. Go to Graph menu\n2. Enter y1 = ∫(sin(4t)^2, 0, x) - x/2\n3. Set View Window: x from 0 to π/4\n4. Draw"
+                      },
+                      "ti84": {
+                        "expression": "fnInt(sin(4T)^2, T, 0, X) - X/2",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = fnInt(sin(4T)^2, T, 0, X) - X/2\n   (Find fnInt under [MATH] > 9)\n3. Press [WINDOW]\n4. Set Xmin = 0, Xmax = π/4\n5. Set Ymin = -0.1, Ymax = 0.1\n6. Press [GRAPH]"
+                      },
+                      "desmos": {
+                        "expression": "y = \\int_0^x (\\sin(4t))^2 dt - x/2",
+                        "instructions": "Type the expression directly using the 'int' command"
+                      },
+                      "description": "Plot the integral function"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "domain x\\in[0,\\frac{\\pi}{4}]",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Analyze graph features",
+                  "content": "Looking at the graph, we can observe the following key features:\n\n*   **Shape:** It is a sine wave that starts by going downwards (negative sine shape).\n*   **Intercepts:** The graph starts at $(0,0)$, crosses the x-axis in the middle, and ends at $(\\frac{\\pi}{4}, 0)$.\n*   **Extrema:** Use the calculator's Trace or Minimum/Maximum tools to find the peaks.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "instructions": "Use G-Solve > Max/Min/Root to find coordinates"
+                      },
+                      "ti84": {
+                        "instructions": "1. Press [2nd] [TRACE] (CALC)\n2. Select 3:minimum to find the valley\n3. Select 4:maximum to find the peak\n4. Select 2:zero to find the x-intercept"
+                      },
+                      "desmos": {
+                        "instructions": "Click on the curve's peaks and intercepts to see coordinates"
+                      },
+                      "description": "Find key points"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Identify amplitude and period",
+                  "content": "From the calculator trace, we find:\n\n*   **Minimum:** $(0.196, -0.0625)$ which corresponds to $(\\frac{\\pi}{16}, -\\frac{1}{16})$\n*   **Maximum:** $(0.589, 0.0625)$ which corresponds to $(\\frac{3\\pi}{16}, \\frac{1}{16})$\n*   **Middle Intercept:** $x \\approx 0.393$ which corresponds to $\\frac{\\pi}{8}$\n\nFrom these values, we can identify:\n*   **Amplitude:** $\\frac{1}{16}$ (or $0.0625$)\n*   **Period:** The wave completes one full cycle from $0$ to $\\frac{\\pi}{4}$, so the period is $\\frac{\\pi}{4}$.",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Draw the sketch",
+                  "content": "Now, draw the curve using the points we found. The graph corresponds to the function $y = -\\frac{1}{16}\\sin(8x)$.\n\n**Sketching Checklist:**\n1.  **Domain:** Mark the x-axis from $0$ to $\\frac{\\pi}{4}$.\n2.  **Shape:** Draw a negative sine wave (starts at origin, goes down first).\n3.  **Amplitude:** Label the y-axis limits as $\\frac{1}{16}$ and $-\\frac{1}{16}$.\n4.  **Key Points:** \n    *   Pass through $(0,0)$, $(\\frac{\\pi}{8}, 0)$, and $(\\frac{\\pi}{4}, 0)$.\n    *   Minimum at $x=\\frac{\\pi}{16}$.\n    *   Maximum at $x=\\frac{3\\pi}{16}$.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:05:00.947Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459348,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "661760f2-7432-43fd-9b48-7f4e8953e1e0",
+    "specification": "A car travels along a straight road with its velocity at time $t$ given by the function $v(t) = 3t^2 - 12t + 9$, where $v$ is in meters per second and $t$ is in seconds.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067844,
+        "content": "Find the displacement of the car from $t = 0$ to $t = 4$.",
+        "markscheme": "- Recognize that displacement = $\\int v(t) \\, dt$\n\n- Integrate velocity function:\n  - $\\int (3t^2 - 12t + 9) \\, dt$\n  - $= t^3 - 6t^2 + 9t + C$ <marks>A1</marks>\n\n- Evaluate displacement from $t=0$ to $t=4$:\n  - $s(4) = 4^3 - 6(4^2) + 9(4)$\n  - $= 64 - 96 + 36$\n  - $= 4$ <marks>A1</marks>\n\n- $s(0) = 0^3 - 6(0^2) + 9(0) = 0$\n\n- Total displacement = $s(4) - s(0) = 4$ meters <marks>A1</marks>\n\n<note>All integration steps must be shown for full marks</note>\n\n<marks>3 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "analytical_integration",
+              "label": "Analytical Integration",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the relationship",
+                  "content": "To find the displacement, we must integrate the velocity function over the given time interval. This concept connects kinematics with calculus, specifically covered in **SL 5.9—Kinematics problems**.\n\n$$s = \\int_{t_1}^{t_2} v(t) \\, dt$$"
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Set up the definite integral",
+                  "content": "We need to integrate $v(t) = 3t^2 - 12t + 9$ from $t = 0$ to $t = 4$.\n\n$$\\text{Displacement} = \\int_{0}^{4} (3t^2 - 12t + 9) \\, dt$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "∫(3x^2 - 12x + 9, 0, 4)",
+                        "instructions": "In Run-Matrix mode, press OPTN > CALC > ∫dx. Enter ∫(3x^2 - 12x + 9, 0, 4)."
+                      },
+                      "ti84": {
+                        "expression": "fnInt(3X^2-12X+9, X, 0, 4)",
+                        "instructions": "Press MATH > 9:fnInt. Enter fnInt(3X^2 - 12X + 9, X, 0, 4)."
+                      },
+                      "desmos": {
+                        "expression": "\\int_{0}^{4} (3t^2 - 12t + 9) dt",
+                        "instructions": "Type int(0, 4, 3t^2 - 12t + 9 dt)."
+                      },
+                      "description": "Evaluate the integral to check the expected result."
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "v(t) = 3t^2 - 12t + 9",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Find the antiderivative",
+                  "content": "We find the indefinite integral using the power rule formula from the **Calculus** section of the data booklet.\n\n$$\\int x^{n}dx=\\frac{x^{n+1}}{n+1}+C$$\n\nApplying this to each term of our function:\n- $\\int 3t^2 \\, dt = 3\\left(\\frac{t^3}{3}\\right) = t^3$\n- $\\int -12t \\, dt = -12\\left(\\frac{t^2}{2}\\right) = -6t^2$\n- $\\int 9 \\, dt = 9t$\n\nSo, the antiderivative is:\n$$[t^3 - 6t^2 + 9t]_{0}^{4}$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\int x^{n}dx=\\frac{x^{n+1}}{n+1}+C$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply Fundamental Theorem of Calculus",
+                  "content": "Now we substitute the upper limit ($t=4$) and lower limit ($t=0$) into our expression $s(t) = t^3 - 6t^2 + 9t$ and subtract.\n\n$$\\begin{aligned} s(4) &= (4)^3 - 6(4)^2 + 9(4) \\\\ &= 64 - 6(16) + 36 \\\\ &= 64 - 96 + 36 \\\\ &= 4 \\end{aligned}$$\n\n$$\\begin{aligned} s(0) &= (0)^3 - 6(0)^2 + 9(0) \\\\ &= 0 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "4^3 - 6*4^2 + 9*4",
+                        "instructions": "Calculate 4^3 - 6*4^2 + 9*4"
+                      },
+                      "ti84": {
+                        "expression": "4^3 - 6*4^2 + 9*4",
+                        "instructions": "Calculate 4^3 - 6*4^2 + 9*4"
+                      },
+                      "desmos": {
+                        "expression": "4^3 - 6(4^2) + 9(4)",
+                        "instructions": "Type 4^3 - 6*4^2 + 9*4"
+                      },
+                      "description": "Calculate the value at the upper limit t=4"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Calculate final displacement",
+                  "content": "Subtracting the lower limit value from the upper limit value gives the total displacement.\n\n$$\\begin{aligned} \\text{Displacement} &= s(4) - s(0) \\\\ &= 4 - 0 \\\\ &= 4 \\text{ meters} \\end{aligned}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:02:40.333Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1067845,
+        "content": "Determine the total distance traveled by the car from $t = 0$ to $t = 4$.",
+        "markscheme": "- Find points where $v(t) = 0$:\n$$\n\\begin{aligned}\n3t^2 - 12t + 9 &= 0 \\\\\n(3t - 3)(t - 3) &= 0 \\\\\nt = 1 \\text{ or } t &= 3\n\\end{aligned}\n$$\n\n- Calculate positions at key times:\n  - $s(0) = 0$\n  - $s(1) = 1^3 - 6(1)^2 + 9(1) = 4$\n  - $s(3) = 3^3 - 6(3)^2 + 9(3) = 0$\n  - $s(4) = 4^3 - 6(4)^2 + 9(4) = 4$ <marks>A1</marks>\n\n- Total distance = sum of absolute position changes:\n  $|s(1) - s(0)| + |s(3) - s(1)| + |s(4) - s(3)|$ <marks>M1</marks>\n\n- Substitute values:\n  $|4 - 0| + |0 - 4| + |4 - 0| = 4 + 4 + 4 = 12$ meters <marks>A1</marks>\n\n<note>All working must be shown to receive full marks</note>\n\n<marks>3 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456685,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "72c49bf4-5934-47aa-b49c-dc72561e283c",
+    "specification": "Consider the function $f(x) = x^2 + 2x + 1$ on the interval $[0, 2]$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068152,
+        "content": "Calculate the volume of the solid formed by revolving the curve $f(x)$ around the $x$-axis from $x = 0$ to $x = 2$.",
+        "markscheme": "- Recognize the volume formula $V = \\pi \\int_{a}^{b} [f(x)]^2 \\, dx$ <marks>M1</marks>\n\n- Expand the integrand $(x^2 + 2x + 1)^2$ to obtain $x^4 + 4x^3 + 6x^2 + 4x + 1$ <marks>A1</marks>\n\n- Set up the definite integral $\\pi \\int_{0}^{2} (x^4 + 4x^3 + 6x^2 + 4x + 1) \\, dx$ <marks>A1</marks>\n\n- Integrate to obtain the antiderivative $\\pi \\left[ \\frac{x^5}{5} + x^4 + 2x^3 + 2x^2 + x \\right]_{0}^{2}$ <marks>A1</marks>\n\n- Substitute limits into the expression $\\pi \\left( \\frac{32}{5} + 16 + 16 + 8 + 2 \\right)$ <marks>M1</marks>\n\n- Calculate the final answer $V = \\frac{242\\pi}{5}$ <marks>A1</marks>\n\n6 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456804,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "7fa7b40d-cc0d-4d22-8a5b-ec817baa9a73",
+    "specification": "Consider the function $f(x) = \\sqrt{1 + x^3}$ for $x \\ge 0$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074004,
+        "content": "Use the trapezoidal rule with 4 intervals of equal width to estimate the value of the integral $I = \\int_0^2 \\sqrt{1 + x^3} \\, dx$.\nGive your answer correct to four decimal places.",
+        "markscheme": "- Determine step size $h = \\frac{b-a}{n} = \\frac{2-0}{4} = 0.5$ <marks>M1</marks>\n- Calculate function values:\n  $x_0=0, f(0)=1$\n  $x_1=0.5, f(0.5)=\\sqrt{1.125} \\approx 1.06066$\n  $x_2=1.0, f(1)=\\sqrt{2} \\approx 1.41421$\n  $x_3=1.5, f(1.5)=\\sqrt{4.375} \\approx 2.09165$\n  $x_4=2.0, f(2)=\\sqrt{9} = 3$ <marks>A1</marks>\n- Apply formula: $T = \\frac{0.5}{2} \\left( f(0) + 2(f(0.5) + f(1) + f(1.5)) + f(2) \\right)$ <marks>M1</marks>\n- Calculate final estimate: $T = 0.25 (1 + 9.13304 + 3) = 0.25(13.13304) \\approx 3.2833$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074005,
+        "content": "Find $f'(x)$ and $f''(x)$.",
+        "markscheme": "- State first derivative: $f'(x) = \\frac{1}{2}(1+x^3)^{-1/2} \\cdot 3x^2 = \\frac{3x^2}{2\\sqrt{1+x^3}}$ <marks>A1</marks>\n- Differentiate again using quotient rule on $f'(x) = \\frac{3x^2}{2(1+x^3)^{1/2}}$\n- Let $u = 3x^2$ and $v = 2(1+x^3)^{1/2}$\n- $\\frac{du}{dx} = 6x$ and $\\frac{dv}{dx} = 3x^2(1+x^3)^{-1/2}$\n- Apply quotient rule: $f''(x) = \\frac{6x \\cdot 2(1+x^3)^{1/2} - 3x^2 \\cdot 3x^2(1+x^3)^{-1/2}}{4(1+x^3)}$ <marks>M1</marks>\n- Simplify numerator by multiplying by $(1+x^3)^{1/2}$:\n  Numerator $= 12x(1+x^3) - 9x^4 = 12x + 12x^4 - 9x^4 = 12x + 3x^4$\n- State final second derivative: $f''(x) = \\frac{3x(4+x^3)}{4(1+x^3)^{3/2}}$ <marks>A1 A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074006,
+        "content": "Hence, determine whether the estimate in Part 1 is an overestimate or an underestimate of the exact value of $I$. Justify your answer.",
+        "markscheme": "- Analyze the sign of $f''(x)$ on interval $[0, 2]$:\n  Since $x \\ge 0$, $3x \\ge 0$, $(4+x^3) > 0$ and denominator $> 0$, so $f''(x) > 0$ for $x > 0$ <marks>M1</marks>\n- Conclude that since the graph is concave up ($f''(x) > 0$), the trapezoids lie above the curve, so the approximation is an **overestimate** <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459406,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "91f64bc0-ec40-446e-9f16-2606231ac12d",
+    "specification": "Let $f(x)=3 e^{x}-6$. The graph of $f$ is shown below.\n![](https://pub-images.revisiondojo.com/plots/66ea8a8f-c403-4d57-bc59-0ead8b166217.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074011,
+        "content": "Find the $x$-intercept of the graph of $f$.",
+        "markscheme": "- Valid approach to find $x$-intercept, e.g., $3 e^{x}-6=0$ <marks>M1</marks>\n- $x=\\ln 2$ (exact), 0.693 <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074012,
+        "content": "Find the area of the region enclosed by the graph of $f$, the $x$-axis, and the $y$-axis.",
+        "markscheme": "- Valid approach to find area, e.g., $\\int_{0}^{\\ln 2}\\left(6 - 3 e^{x}\\right) d x$ or $\\left|\\int_{0}^{\\ln 2}\\left(3 e^{x}-6\\right) d x\\right|$ <marks>M1</marks>\n- Correct antiderivative: $6 x - 3 e^{x}$ or $3 e^{x}-6 x$ <marks>A1</marks>\n- Correct substitution of limits: $\\left(6 \\ln 2 - 3 e^{\\ln 2}\\right) - \\left(0 - 3 e^{0}\\right)$ or equivalent <marks>A1</marks>\n- Area $= 6 \\ln 2 - 3 \\approx 1.16$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074013,
+        "content": "The region in part 2 is rotated $360^{\\circ}$ about the $x$-axis. Write down an expression for the volume of the solid formed and find its value.",
+        "markscheme": "- Correct expression for volume: $\\pi \\int_{0}^{\\ln 2}\\left(3 e^{x}-6\\right)^{2} d x$ <marks>A1</marks>\n- Attempt to expand and integrate: $\\left(3 e^{x}-6\\right)^{2}=9 e^{2 x}-36 e^{x}+36$ <marks>M1</marks>\n- Correct antiderivative: $\\frac{9}{2} e^{2 x}-36 e^{x}+36 x$ <marks>A1</marks>\n- Substitute limits: $\\pi\\left[\\left(\\frac{9}{2}(4)-36(2)+36 \\ln 2\\right)-\\left(\\frac{9}{2}-36+0\\right)\\right]$ or equivalent\n- Volume $=\\pi\\left(36 \\ln 2 - 22.5\\right) \\approx 7.71$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459409,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "aafe67a1-1113-4adb-885d-111974a72a18",
+    "specification": "Consider the functions $f(x)=x \\sqrt{x^{2}+1}$ and $g(x)=5-2 x \\sqrt{x^{2}+1}$ for $x \\geq 0$. The region $R$ is enclosed by the graphs of $f, g$, and the lines $x=0$ and $x=2$.\n![](https://cdn.mathpix.com/cropped/2025_07_11_e8e62c7e198d4c630c11g-07.jpg?height=458&width=658&top_left_y=782&top_left_x=239)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1009728,
+        "content": "Express $f(x)$ and $g(x)$ in the form $k x^{p}\\left(x^{2}+1\\right)^{q}$.",
+        "markscheme": "- $f(x)=x\\left(x^{2}+1\\right)^{\\frac{1}{2}}, g(x)=5-2 x\\left(x^{2}+1\\right)^{\\frac{1}{2}}$ <marks>A1 A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009729,
+        "content": "Find $\\int\\left(2 x^{2}+1\\right) \\sqrt{x^{2}+1} d x$.",
+        "markscheme": "- Recognize $\\left(2 x^{2}+1\\right) \\sqrt{x^{2}+1}=\\left(2 x^{2}+1\\right)\\left(x^{2}+1\\right)^{\\frac{1}{2}}$, attempt substitution <marks>M1</marks>\n\n- Let $u=x^{2}+1, \\frac{d u}{d x}=2 x, \\int\\left(2 x^{2}+1\\right)\\left(x^{2}+1\\right)^{\\frac{1}{2}} d x=\\int(u-1+1) u^{\\frac{1}{2}} d u=\\int u^{\\frac{3}{2}} d u=$ $\\frac{2}{5} u^{\\frac{5}{2}}=\\frac{2}{5}\\left(x^{2}+1\\right)^{\\frac{5}{2}}+C$ <marks>A1 A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1009730,
+        "content": "Find the exact area of region $R$.",
+        "markscheme": "- Area $=\\int_{0}^{2}[g(x)-f(x)] d x=\\int_{0}^{2}\\left(5-3 x \\sqrt{x^{2}+1}\\right) d x$ <marks>M1</marks>\n\n- Antiderivative: $5 x-\\frac{3}{2}\\left(x^{2}+1\\right)^{\\frac{3}{2}}$ <marks>A1 A1</marks>\n- Substitute limits: $\\left[5(2)-\\frac{3}{2}(4+1)^{\\frac{3}{2}}\\right]-\\left[0-\\frac{3}{2}(0+1)^{\\frac{3}{2}}\\right]=\\left(10-\\frac{3}{2} \\cdot 5 \\sqrt{5}\\right)-\\left(-\\frac{3}{2}\\right)=$ $\\frac{23}{2}-\\frac{15 \\sqrt{5}}{2}$ <marks>A1</marks>\n- Area $=\\frac{23-15 \\sqrt{5}}{2} \\approx 4.234$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1344007,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "b93a8f21-6b89-438d-b4a5-9e0a5b521784",
+    "specification": "A tank initially contains 100 liters of pure water. A solution containing salt flows into the tank at a rate of $5 e^{-t / 5}$ grams per minute, and the well-mixed solution exits at a rate of $\\frac{x}{2 t+1}$ grams per minute, where $x(t)$ grams is the amount of salt in the tank at time $t$ minutes $(t \\geq 0)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1011217,
+        "content": "Write down the differential equation modeling the rate of change of salt in the tank, $\\frac{d x}{d t}$.",
+        "markscheme": "- Rate in: $5 e^{-t / 5}$, rate out: $\\frac{x}{2 t+1}$, so $\\frac{d x}{d t}=5 e^{-t / 5}-\\frac{x}{2 t+1}$ <marks>A1 A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011218,
+        "content": "- Show that $2 t+1$ is an integrating factor for this differential equation.",
+        "markscheme": "- Rewrite: $\\frac{d x}{d t}+\\frac{x}{2 t+1}=5 e^{-t / 5}$, integrating factor   $I(t)=e^{\\int \\frac{1}{2 t+1} d t}$ <marks>M1</marks>\n-  $\\int \\frac{1}{2 t+1} d t=\\frac{1}{2} \\ln (2 t+1)$, so $I(t)=e^{\\frac{1}{2} \\ln (2 t+1)}=\\sqrt{2 t+1}$, but test $2 t+1: \\frac{d}{d t}[x(2 t+1)]=$ $(2 t+1) \\frac{d x}{d t}+2 x=(2 t+1)\\left(5 e^{-t / 5}-\\frac{x}{2 t+1}\\right)+2 x=5(2 t+1) e^{-t / 5} \\quad$ <marks> A1 </marks><marks> A1 </marks> $\\quad$",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011219,
+        "content": "Solve the differential equation to find $x(t)$, given $x(0)=0$, and express the solution in the form $x(t)=\\frac{k\\left(2 t+1-e^{-t / 5}(a t+b)\\right)}{2 t+1}$.",
+        "markscheme": "- Multiply by $2 t+1:(2 t+1) \\frac{d x}{d t}+x=5(2 t+1) e^{-t / 5} \\Longrightarrow \\frac{d}{d t}[x(2 t+1)]=5(2 t+1) e^{-t / 5}$ <marks> M1 </marks><marks> A1 </marks>\n- Integrate: $x(2 t+1)=\\int 5(2 t+1) e^{-t / 5} d t$, use integration by parts with $u=2 t+1$, $d v=5 e^{-t / 5} d t$, so $d u=2 d t, v=-25 e^{-t / 5}$ <marks>M1</marks>\n-  $\\int(2 t+1) 5 e^{-t / 5} d t=-25(2 t+1) e^{-t / 5}+\\int 25 e^{-t / 5} \\cdot 2 d t=-25(2 t+1) e^{-t / 5}-250 e^{-t / 5}+C$ <marks> A1 </marks><marks> A1 </marks>\n- Initial condition $x(0)=0: 0 \\cdot 1=-25(1) e^{0}-250 e^{0}+C \\quad \\Longrightarrow \\quad C=275$, so $x(2 t+1)=-25(2 t+1) e^{-t / 5}-250 e^{-t / 5}+275$ <marks>M1</marks>\n- Simplify: $x=\\frac{-25(2 t+1) e^{-t / 5}-250 e^{-t / 5}+275}{2 t+1}=\\frac{275-25 e^{-t / 5}(2 t+6)}{2 t+1}=\\frac{25\\left(11-e^{-t / 5}(2 t+6)\\right)}{2 t+1}$, where $k=25, a=2, b=6$ <marks>A1 A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011220,
+        "content": "Sketch the graph of $x(t)$ versus $t$ for $0 \\leq t \\leq 50$, indicating the maximum amount of salt and the time at which it occurs.\n![](https://cdn.mathpix.com/cropped/2025_07_11_e8e62c7e198d4c630c11g-12.jpg?height=452&width=692&top_left_y=999&top_left_x=354)",
+        "markscheme": "- Graph starts at origin, rises to maximum, then decreases <marks>A1</marks>\n\n- Domain $0 \\leq t \\leq 50$, correct concavity <marks>A1 A1</marks>\n- Maximum at $t \\approx 7.93, x \\approx 6.08$ grams (from solving $\\frac{d x}{d t}=0$ ) <marks>A1 A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011221,
+        "content": "Find the exact time when the rate of decrease of salt is greatest.",
+        "markscheme": "- Rate of decrease: maximize $-\\frac{d x}{d t}=\\frac{x}{2 t+1}-5 e^{-t / 5}$, derivative of $\\frac{x}{2 t+1}$ complex, solve $\\frac{d}{d t}\\left(\\frac{x}{2 t+1}\\right)=0$ numerically, $t \\approx 14.2$ <marks>M1 A1 A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011222,
+        "content": "Calculate the total amount of salt that has left the tank from $t=0$ to $t=50$.",
+        "markscheme": "- Salt leaving: $\\int_{0}^{50} \\frac{x}{2 t+1} d t=\\int_{0}^{50} \\frac{25\\left(11-e^{-t / 5}(2 t+6)\\right)}{(2 t+1)^{2}} d t$, or use $\\int_{0}^{50} 5 e^{-t / 5} d t-x(50)$ <marks> M1 </marks><marks> A1 </marks>\n-  $\\int_{0}^{50} 5 e^{-t / 5} d t=\\left[-25 e^{-t / 5}\\right]_{0}^{50} \\approx 25-25 e^{-10}, x(50) \\approx 2.75$, total $\\approx 22.25$ grams <marks> A1 </marks><marks> A1 </marks><marks> A1 </marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011223,
+        "content": "Determine the limiting amount of salt in the tank as $t \\rightarrow \\infty$.",
+        "markscheme": "- As $t \\rightarrow \\infty, x(t) \\approx \\frac{25 \\cdot 11}{2 t+1} \\rightarrow 0$ <marks> M1 </marks><marks> A1 </marks>",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1346856,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "b95e37ac-21ce-4df1-8167-9bcf3f8a794c",
+    "specification": "Let $f(x)=\\ln x$ and $g(x)=2+2 \\ln \\left(\\frac{x}{2}\\right)$ for $x>0$. Define $h(x)=g(x) \\sin (0.2 x)$ for $0<x<5$. The graph of $h$ intersects its inverse $h^{-1}$ at points with $x$-coordinates approximately 0.215 and 4.12.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1011231,
+        "content": "Express $g(x)$ in terms of $f(x)$ and identify the transformations mapping $f$ to $g$.",
+        "markscheme": "- $g(x)=2+2 \\ln x-2 \\ln 2=2 f(x)+2-2 \\ln 2$, transformations: vertical stretch by 2 , translation by $(0,2-2 \\ln 2)$\n<marks> A1 </marks><marks> A1 </marks><marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011232,
+        "content": "Find the exact value of $\\int \\ln x \\sin (0.2 x) d x$.",
+        "markscheme": "- Integration by parts: let $u=\\ln x, d v=\\sin (0.2 x) d x$, so $d u=\\frac{1}{x} d x, v=-5 \\cos (0.2 x)$ <marks> M1 </marks> \n- $\\int \\ln x \\sin (0.2 x) d x=-5 \\ln x \\cos (0.2 x)+5 \\int \\frac{\\cos (0.2 x)}{x} d x$, second integral requires parts again or special functions,\n-  final form: $-5 \\ln x \\cos (0.2 x)-\\cos (0.2 x)+c$ <marks> A1 </marks><marks> A1 </marks><marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011233,
+        "content": "Calculate $\\int_{0.215}^{4.12}(h(x)-x) d x$, giving your answer to three significant figures.",
+        "markscheme": "- $\\int_{0.215}^{4.12}[(2+2 \\ln (x / 2)) \\sin (0.2 x)-x] d x$, numerical integration yields $\\approx 3.45$ <marks> M1 </marks><marks> A1 </marks><marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011234,
+        "content": "Sketch the graphs of $y=h(x)$ and $y=h^{-1}(x)$, indicating the points of intersection and the line $y=x$.",
+        "markscheme": "- Oscillating curve for $h(x)$, line $y=x$, intersections at ( $0.215,0.215$ ), (4.12, 4.12), approximate $h^{-1}$ as reflection over $y=x \\quad$ <marks> M1 </marks><marks> A1 </marks><marks> A1 </marks><marks> A1 </marks>\n\n![](https://cdn.mathpix.com/cropped/2025_07_11_e8e62c7e198d4c630c11g-13.jpg?height=464&width=655&top_left_y=1487&top_left_x=341)",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011235,
+        "content": "Find the exact area of the region enclosed by the graphs of $h$ and $h^{-1}$.",
+        "markscheme": "- Area $=2 \\int_{0.215}^{4.12}(h(x)-x) d x=2 \\cdot 3.45 \\approx 6.90$ due to symmetry over $y=x$ <marks> M1 </marks><marks> A1 </marks><marks> A1 </marks><marks> A1 </marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011236,
+        "content": "Let $d(x)=|h(x)-x|$ represent the vertical distance between $h(x)$ and $y=x$. Find the exact coordinates of the point on $h(x)$ where $d(x)$ is maximized for $0.215<x<$ 4.12.",
+        "markscheme": "- Maximize $d(x)=(2+2 \\ln (x / 2)) \\sin (0.2 x)-x$, derivative: $d^{\\prime}(x)=(2+2 \\ln (x / 2))$. \n- $0.2 \\cos (0.2 x)+2 \\cdot \\frac{1}{x} \\cdot \\sin (0.2 x)-1$, solve $d^{\\prime}(x)=0$, numerically $x \\approx 1.87, h(1.87) \\approx$ 3.21, coordinates: $(1.87,3.21)$ <marks>M1A1A1A1A1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1011237,
+        "content": "Determine the volume of the solid formed by rotating the region between $h(x)$ and $y=x$ from $x=0.215$ to $x=4.12$ about the $x$-axis.",
+        "markscheme": "- Volume: $\\pi \\int_{0.215}^{4.12}\\left[h(x)^{2}-x^{2}\\right] d x$, numerical integration yields $\\approx 28.7$ <marks> M1 </marks><marks> A1 </marks><marks> A1 </marks><marks> A1 </marks><marks> A1 </marks>",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1346858,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a3b60d32-bb07-4c5f-9b57-97fb7d12ad31",
+    "specification": "Consider the function $f(x) = x^2 - 4x + 3$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073910,
+        "content": "Find the area between the curve $y = f(x)$ and the $x$-axis from $x = 1$ to $x = 3$.",
+        "markscheme": "- **Recognize** that $x = 1$ and $x = 3$ are the roots of the quadratic <marks>M1</marks>\n\n- **Find** antiderivative: $F(x) = \\frac{x^3}{3} - 2x^2 + 3x$ <marks>A1</marks>\n\n- **Set up** definite integral: $\\int_{1}^{3} (x^2 - 4x + 3) \\, dx = F(3) - F(1)$ <marks>M1</marks>\n\n- **Substitute** limits: $F(3) = 0$ and $F(1) = \\frac{1}{3} - 2 + 3 = \\frac{4}{3}$ <marks>M1</marks>\n\n- **Calculate** value of integral: $F(3) - F(1) = 0 - \\frac{4}{3} = -\\frac{4}{3}$ <marks>A1</marks>\n\n- **State** area: $\\int_{1}^{3} |f(x)| \\, dx = \\left| -\\frac{4}{3} \\right| = \\frac{4}{3}$ square units <marks>A1</marks>\n\n6 marks total\n\n<note>Must take absolute value of integral for final area. The graph stays on one side of the $x$-axis in the interval.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459340,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ba43c812-f368-4e7b-ab46-0700127877a5",
+    "specification": "",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073913,
+        "content": "Find $\\int\\left(5-2 x^{2}\\right) \\,\\mathrm{d}x$.",
+        "markscheme": "- Correct integration: $5 x-\\frac{2}{3} x^{3}+c$ <marks>A1 A1 A1</marks>\n\n3 marks total\n\n<note>Award A1 for $5 x$, A1 for $-\\frac{2}{3} x^{3}$, A1 for $+c$.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1073914,
+        "content": "The function $f^{\\prime}(x)=5-2 x^{2}$ and $f(0)=4$. Find $f(x)$.",
+        "markscheme": "- Recognition that $f(x)=\\int f^{\\prime}(x) \\,\\mathrm{d}x$ <marks>M1</marks>\n- Substitute coordinates: $5(0)-\\frac{2}{3}(0)^{3}+c=4$ <marks>A1</marks>\n- $c=4$\n- State the function: $f(x)=5 x-\\frac{2}{3} x^{3}+4$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459343,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "bc650b34-775a-40ea-b6c9-20418a06b09d",
+    "specification": "Consider the functions $f(x)=x^2 \\sqrt{x}$ and $g(x)=4-2 x^2 \\sqrt{x}$ for $x \\geq 0$. The region $R$ is enclosed by the graphs of $f$, $g$, the $y$-axis, and $x=1$.\n\n![](https://pub-images.revisiondojo.com/plots/eb2ee013-e129-43f9-822a-5703c7465c07.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074204,
+        "content": "Write $f(x)$ in the form $x^p$ and express $g(x)$ in the form $A+Bx^p$, where $A, B, p \\in \\mathbb{Q}$.",
+        "markscheme": "- Express $f(x)$ as a power: $f(x)=x^2 \\cdot x^{\\frac{1}{2}} = x^{\\frac{5}{2}}$ <marks>A1</marks>\n- Express $g(x)$ using fractional power: $g(x)=4-2 x^{\\frac{5}{2}}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074205,
+        "content": "Find $\\int\\left(2 x^2+1\\right) \\sqrt{x} \\, dx$.",
+        "markscheme": "- Expand the integrand: $(2x^2+1)\\sqrt{x} = 2x^{\\frac{5}{2}} + x^{\\frac{1}{2}}$ <marks>M1</marks>\n- Integrate term by term: $\\int (2x^{\\frac{5}{2}} + x^{\\frac{1}{2}}) \\, dx = 2 \\cdot \\frac{x^{\\frac{7}{2}}}{\\frac{7}{2}} + \\frac{x^{\\frac{3}{2}}}{\\frac{3}{2}}$ <marks>A1</marks>\n- Simplify the expression: $\\frac{4}{7}x^{\\frac{7}{2}} + \\frac{2}{3}x^{\\frac{3}{2}} + C$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074206,
+        "content": "Find the area of region $R$.",
+        "markscheme": "- Formulate the area integral: Area $= \\int_{0}^{1} [g(x)-f(x)] \\, dx$ <marks>M1</marks>\n- Substitute and simplify integrand: $\\int_{0}^{1} (4-2x^{\\frac{5}{2}} - x^{\\frac{5}{2}}) \\, dx = \\int_{0}^{1} (4-3x^{\\frac{5}{2}}) \\, dx$ <marks>A1</marks>\n- Integrate: $\\left[ 4x - 3 \\cdot \\frac{2}{7}x^{\\frac{7}{2}} \\right]_{0}^{1} = \\left[ 4x - \\frac{6}{7}x^{\\frac{7}{2}} \\right]_{0}^{1}$ <marks>A1</marks>\n- Substitute limits: $\\left(4(1)-\\frac{6}{7}(1)^{\\frac{7}{2}}\\right) - 0$ <marks>M1</marks>\n- Calculate final answer: $4-\\frac{6}{7}=\\frac{22}{7}$ (or $\\approx 3.14$) <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459530,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c1a35881-7d9e-41c9-b70d-090736013866",
+    "specification": "Consider the functions $a(x) = 11.5x^2$ and $b(x) = 13.2x^2 + 12.6$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075613,
+        "content": "Determine the area between the curves $a(x)$ and $b(x)$ from $x = -1$ to $x = 1$.",
+        "markscheme": "- Set up area formula: $\\int_{-1}^1 [b(x) - a(x)] \\, dx$ <marks>M1</marks>\n\n- Substitute functions: $\\int_{-1}^1 [(13.2x^2 + 12.6) - (11.5x^2)] \\, dx$\n\n- Simplify integrand: $\\int_{-1}^1 (1.7x^2 + 12.6) \\, dx$ <marks>A1</marks>\n\n- State that the integrand is always positive (no roots), so there is no need to split the integral <marks>R1</marks>\n\n- Integrate: $\\left[\\frac{1.7}{3}x^3 + 12.6x\\right]_{-1}^1$ <marks>M1</marks>\n\n- Calculate final answer: $A = 26\\frac{1}{3}$ square units <marks>A1</marks>\n\n5 marks total\n\n<note>Full marks require clear working at each step</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460613,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c221f21f-f8ab-42f7-b014-b8e8b2345fcd",
+    "specification": "Consider the function $f(x) = x^3 - 3x^2 + 4$ on the interval $[0, 2]$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076119,
+        "content": "Calculate the volume of the solid formed by revolving the region under the curve $f(x)$ from $x = 0$ to $x = 2$ about the $x$-axis.",
+        "markscheme": "- Attempt to use volume formula: $V = \\pi \\int_{0}^{2} [f(x)]^2 \\, dx$ <marks>M1</marks>\n- Expand the expression $(x^3 - 3x^2 + 4)^2$: $x^6 - 6x^5 + 9x^4 + 8x^3 - 24x^2 + 16$ <marks>A1</marks>\n- Integrate the expression: $V = \\pi \\left[ \\frac{x^7}{7} - x^6 + \\frac{9x^5}{5} + 2x^4 - 8x^3 + 16x \\right]_{0}^{2}$ <marks>A1</marks>\n- Substitute limits and calculate the final answer: $V = \\pi \\left( \\frac{128}{7} - 64 + \\frac{288}{5} + 32 - 64 + 32 \\right) = \\frac{416\\pi}{35}$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct answer obtained using a valid alternative method.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461041,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d3556bc8-f650-46c9-84c4-e5bcac0a5b83",
+    "specification": "Consider the function $f(x) = 3x^2 - 2x + 1$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070669,
+        "content": "Find the indefinite integral of $f(x)$ with respect to $x$.",
+        "markscheme": "- Integrate term by term: <marks>M1</marks>\n  - $\\int 3x^2 \\, dx = x^3$\n  - $\\int -2x \\, dx = -x^2$\n  - $\\int 1 \\, dx = x$\n\n- Add constant of integration $C$ <marks>A1</marks>\n\n- Final answer: $\\int (3x^2 - 2x + 1) \\, dx = x^3 - x^2 + x + C$ <marks>A1</marks>\n\n3 marks total\n\n<examTip>Remember to include the constant of integration C when finding indefinite integrals</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070670,
+        "content": "Evaluate the definite integral of $f(x)$ from $x = 1$ to $x = 3$.",
+        "markscheme": "- Correct antiderivative: $F(x) = x^3 - x^2 + x$ <marks>A1</marks>\n\n- Correct substitution of limits: $\\left[ x^3 - x^2 + x \\right]_{1}^{3} = (27 - 9 + 3) - (1 - 1 + 1)$ <marks>M1</marks>\n\n- Correct evaluation: $(21) - (1) = 20$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>\n\n<commonMistake>Forgetting to subtract the lower bound evaluation</commonMistake>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457750,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d595b643-8256-42d8-b618-379dce713da6",
+    "specification": "Find the integral and the specific function satisfying the given conditions.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075481,
+        "content": "Find $\\int (6y+7) \\, \\mathrm{d}y$.",
+        "markscheme": "- Correct integration: $3y^2+7y+c$ <marks>A1</marks> <marks>A1</marks> <marks>A1</marks>\n\n3 marks total\n\n<note>Award <marks>A1</marks> for $3y^2$, <marks>A1</marks> for $7y$ and <marks>A1</marks> for $+c$.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "power_rule",
+              "label": "Power Rule Integration",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the integration rule",
+                  "content": "To find the integral $\\int (6y+7) \\, \\mathrm{d}y$, we can integrate each term separately using the power rule for integration found in the data booklet.\n\nThe power rule states that for any term $y^n$ (where $n \\neq -1$):\n\n$$ \\int y^{n} \\, \\mathrm{d}y = \\frac{y^{n+1}}{n+1} $$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\int x^{n}dx=\\frac{x^{n+1}}{n+1}+C$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Integrate the first term",
+                  "content": "First, we integrate the term $6y$. Recall that $6y$ is the same as $6y^1$.\n\nUsing the power rule with $n=1$:\n\n$$\\begin{aligned} \\int 6y^1 \\, \\mathrm{d}y &= 6 \\cdot \\frac{y^{1+1}}{1+1} \\\\ &= 6 \\cdot \\frac{y^2}{2} \\\\ &= 3y^2 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "6/2",
+                        "instructions": "Calculate 6 divided by 2"
+                      },
+                      "ti84": {
+                        "expression": "6/2",
+                        "instructions": "Calculate 6 divided by 2"
+                      },
+                      "desmos": {
+                        "expression": "6/2",
+                        "instructions": "Calculate 6 divided by 2"
+                      },
+                      "description": "Calculate the coefficient for the first term"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Integrate the second term",
+                  "content": "Next, we integrate the constant term $7$. A constant can be written as $7y^0$.\n\nUsing the power rule with $n=0$:\n\n$$\\begin{aligned} \\int 7y^0 \\, \\mathrm{d}y &= 7 \\cdot \\frac{y^{0+1}}{0+1} \\\\ &= 7 \\cdot \\frac{y^1}{1} \\\\ &= 7y \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Combine terms",
+                  "content": "Now we combine the integrated terms and add the constant of integration, $C$, which is required for indefinite integrals.\n\n$$\\int (6y+7) \\, \\mathrm{d}y = 3y^2 + 7y + c$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:01:25.368Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1075482,
+        "content": "Given $g'(y) = 6y+7$ and $g(1.2) = 7.32$, find $g(y)$.",
+        "markscheme": "- Recognition that $g(y)=\\int g'(y) \\, \\mathrm{d}y$ <marks>M1</marks>\n- Substitute coordinates: $3(1.2)^2+7(1.2)+c=7.32$ <marks>M1</marks>\n- $c=-5.4$\n- State function: $g(y)=3y^2+7y-5.4$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460506,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "dff63253-ccc8-426a-962e-b1558e06dad7",
+    "specification": "Consider the function $f(x) = x e^x$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071053,
+        "content": "Use integration by parts to find $\\int x e^x \\, dx$.",
+        "markscheme": "- Let $u = x$ and $dv = e^x \\, dx$\n\n- Then $du = dx$ and $v = e^x$\n\n- Apply the integration by parts formula: $\\int u \\, dv = uv - \\int v \\, du$ <marks>M1</marks>\n\n- Substitute: $\\int x e^x \\, dx = x e^x - \\int e^x \\, dx$\n\n- Obtain the final result: $x e^x - e^x + C$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct solution with clear working shown</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457889,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e650a1d3-c47f-42af-b830-e87ecf4fb5c4",
+    "specification": "Consider the function $h(x) = x^2 \\sin(x)$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1073971,
+        "content": "Use integration by parts to find $\\int x^2 \\sin(x) \\, dx$.",
+        "markscheme": "- Let $u = x^2$ and $dv = \\sin(x) \\, dx$\n\n- Then $du = 2x \\, dx$ and $v = -\\cos(x)$\n\n- Apply integration by parts:\n$$ \\int x^2 \\sin(x) \\, dx = -x^2 \\cos(x) + \\int 2x \\cos(x) \\, dx $$ <marks>M1 A1</marks>\n\n- For the second integral, let $u = 2x$ and $dv = \\cos(x) \\, dx$\n\n- Then $du = 2 \\, dx$ and $v = \\sin(x)$\n\n- Apply integration by parts again and evaluate:\n$$ \\int 2x \\cos(x) \\, dx = 2x \\sin(x) - \\int 2 \\sin(x) \\, dx = 2x \\sin(x) + 2 \\cos(x) $$ <marks>A1</marks>\n\n- State the complete solution:\n$$ \\int x^2 \\sin(x) \\, dx = -x^2 \\cos(x) + 2x \\sin(x) + 2 \\cos(x) + C $$ <marks>A1</marks>\n\n4 marks total\n\n<note>Award full marks for correct solution with clear working shown.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "repeated_parts",
+              "label": "Repeated Integration by Parts",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the method",
+                  "content": "To integrate the product of a polynomial ($x^2$) and a trigonometric function ($\\sin(x)$), we use **Integration by Parts**. The formula for integration by parts is:\n\n$$ \\int u \\frac{dv}{dx} dx = uv - \\int v \\frac{du}{dx} dx $$\n\nWe will need to apply this method **twice** to fully reduce the $x^2$ term to a constant."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "First integration by parts",
+                  "content": "We choose $u$ to be the polynomial $x^2$ so that its derivative reduces the power. \n\nLet:\n$$\\begin{aligned} u &= x^2 & \\frac{dv}{dx} &= \\sin(x) \\\\ \\frac{du}{dx} &= 2x & v &= -\\cos(x) \\end{aligned}$$\n\nApplying the formula:\n$$\\begin{aligned} \\int x^2 \\sin(x) \\, dx &= x^2(-\\cos(x)) - \\int (-\\cos(x))(2x) \\, dx \\\\ &= -x^2 \\cos(x) + \\int 2x \\cos(x) \\, dx \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "f(x)=\\cos x \\Rightarrow f'(x)=-\\sin x",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Second integration by parts",
+                  "content": "Now we need to solve the remaining integral $\\int 2x \\cos(x) \\, dx$. We apply integration by parts a second time. \n\nLet:\n$$\\begin{aligned} u &= 2x & \\frac{dv}{dx} &= \\cos(x) \\\\ \\frac{du}{dx} &= 2 & v &= \\sin(x) \\end{aligned}$$\n\nApplying the formula again:\n$$\\begin{aligned} \\int 2x \\cos(x) \\, dx &= (2x)(\\sin(x)) - \\int (\\sin(x))(2) \\, dx \\\\ &= 2x \\sin(x) - 2 \\int \\sin(x) \\, dx \\end{aligned}$$",
+                  "highlights": [
+                    {
+                      "text": "f(x)=\\sin x \\Rightarrow f'(x)=\\cos x",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Resolve the final integral",
+                  "content": "The final integral is straightforward. Since the derivative of $\\cos(x)$ is $-\\sin(x)$, the integral of $\\sin(x)$ is $-\\cos(x)$.\n\n$$\\begin{aligned} \\int 2x \\cos(x) \\, dx &= 2x \\sin(x) - 2(-\\cos(x)) \\\\ &= 2x \\sin(x) + 2 \\cos(x) \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Combine and state the solution",
+                  "content": "Substitute the result from Step 3 back into our equation from Step 1. Don't forget to add the constant of integration, $C$.\n\n$$\\begin{aligned} \\int x^2 \\sin(x) \\, dx &= -x^2 \\cos(x) + [2x \\sin(x) + 2 \\cos(x)] + C \\\\ &= -x^2 \\cos(x) + 2x \\sin(x) + 2 \\cos(x) + C \\end{aligned}$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:56:33.167Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459379,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f5eade1f-38dd-4a89-84e3-50d649474e69",
+    "specification": "Consider the function $f(x)=x^{2} \\ln x$ for $x>0$. The graph of $y=f(x)$ is shown below.\n![](https://pub-images.revisiondojo.com/plots/bade613d-2d62-4b30-830f-2d4bd7d694db.png)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1074125,
+        "content": "Find the exact coordinates of the minimum point of the graph of $y=f(x)$.",
+        "markscheme": "- Attempt to find derivative: $f'(x) = 2x \\ln x + x$ <marks>A1</marks>\n- Set derivative equal to zero: $x(2 \\ln x + 1) = 0 \\implies \\ln x = -\\frac{1}{2}$ <marks>M1</marks>\n- Solve for $x$: $x = e^{-1/2}$ and substitute into $f(x)$: $y = (e^{-1/2})^2 \\ln(e^{-1/2}) = e^{-1} \\cdot (-\\frac{1}{2}) = -\\frac{1}{2e}$ <marks>A1</marks>\n- State coordinates: $(e^{-1/2}, -\\frac{1}{2e})$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074126,
+        "content": "Show that $\\int x^{2} \\ln x d x=\\frac{x^{3}}{3} \\ln x-\\frac{x^{3}}{9}+c$.",
+        "markscheme": "- Use integration by parts with $u=\\ln x$ and $dv=x^{2} dx$ <marks>M1</marks>\n- State derivatives: $du=\\frac{1}{x} dx$ and $v=\\frac{x^{3}}{3}$ <marks>A1</marks>\n- Apply formula: $\\int x^{2} \\ln x dx=\\frac{x^{3}}{3} \\ln x-\\int \\frac{x^{3}}{3} \\cdot \\frac{1}{x} dx$ <marks>A1</marks>\n- Evaluate remaining integral: $= \\frac{x^{3}}{3} \\ln x-\\frac{1}{3} \\int x^{2} dx = \\frac{x^{3}}{3} \\ln x-\\frac{x^{3}}{9}+c$ <marks>AG</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074127,
+        "content": "Find the exact area of the region bounded by the graph of $y=f(x)$, the $x$-axis, and the lines $x=e^{-1 / 2}$ and $x=e^{1 / 2}$.",
+        "markscheme": "- Recognize that the curve crosses the $x$-axis at $x=1$ and split the integral <marks>M1</marks>\n- Area $= \\int_{e^{-1 / 2}}^{1} -f(x) dx + \\int_{1}^{e^{1 / 2}} f(x) dx$ <marks>M1</marks>\n- Use antiderivative from part (b): $F(x) = \\frac{x^3}{3}\\ln x - \\frac{x^3}{9}$\n- Evaluate limits: Area $= |F(1) - F(e^{-1/2})| + |F(e^{1/2}) - F(1)|$\n- $F(1) = -\\frac{1}{9}$; $F(e^{-1/2}) = -\\frac{5e^{-3/2}}{18}$; $F(e^{1/2}) = \\frac{e^{3/2}}{18}$ <marks>A1</marks>\n- Substitute and simplify: Area $= (-\\frac{1}{9} - (-\\frac{5e^{-3/2}}{18})) \\times (-1) + (\\frac{e^{3/2}}{18} - (-\\frac{1}{9}))$\n- Area $= \\frac{1}{9} - \\frac{5e^{-3/2}}{18} + \\frac{e^{3/2}}{18} + \\frac{1}{9} = \\frac{2}{9} + \\frac{e^{3/2} - 5e^{-3/2}}{18}$ (or equivalent $\\frac{4 + e^{3/2} - 5e^{-3/2}}{18}$) <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1074128,
+        "content": "The region described in part 3 is rotated through $2 \\pi$ about the $x$-axis. Find the exact volume of the solid generated.",
+        "markscheme": "- State volume formula: $V = \\pi \\int_{e^{-1/2}}^{e^{1/2}} (x^2 \\ln x)^2 dx = \\pi \\int_{e^{-1/2}}^{e^{1/2}} x^4 (\\ln x)^2 dx$ <marks>M1</marks>\n- Use integration by parts with $u=(\\ln x)^2, dv=x^4 dx$ to get $\\frac{x^5}{5}(\\ln x)^2 - \\frac{2}{5} \\int x^4 \\ln x dx$ <marks>M1</marks>\n- Use result $\\int x^4 \\ln x dx = \\frac{x^5}{5}\\ln x - \\frac{x^5}{25}$ to find antiderivative:\n- $G(x) = \\frac{x^5}{5}(\\ln x)^2 - \\frac{2x^5}{25}\\ln x + \\frac{2x^5}{125}$ <marks>A1</marks>\n- Evaluate at limits: $V = \\pi [G(e^{1/2}) - G(e^{-1/2})]$\n- Correct substitution of limits leading to values proportional to $e^{5/2}$ and $e^{-5/2}$ <marks>A1</marks>\n- Final exact answer: $V = \\frac{\\pi}{500} (13e^{5/2} - 53e^{-5/2})$ <marks>A1</marks>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1459472,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

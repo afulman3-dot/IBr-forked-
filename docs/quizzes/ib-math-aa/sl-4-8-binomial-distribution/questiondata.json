@@ -1,0 +1,2737 @@
+[
+  {
+    "id": "4cfab1f1-fa19-4ef7-8bb3-d6d003a75be6",
+    "specification": "A marine biologist is studying the nesting success of sea turtles on a protected beach. Each turtle nest has a 0.65 probability of producing at least one viable hatchling, based on environmental conditions. During a nesting season, 30 nests are monitored, and the number of successful nests is denoted by $X$. If at least 20 nests are successful, the beach qualifies for additional conservation funding. If a nest is successful, it is further evaluated for a special research grant, where each successful nest has a 0.3 probability of being selected.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1027786,
+        "content": "Find the probability that exactly 18 nests are successful.",
+        "markscheme": "recognizing binomial probability\n<marks>M1</marks>\n\ne.g. $X \\sim B(30,0.65),\\binom{30}{18}(0.65)^{18}(0.35)^{12}$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $P(X=18)=\\binom{30}{18} \\times(0.65)^{18} \\times(0.35)^{12}$\n$P(X=18)=0.097345$\n\nprobability $=0.0973$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027787,
+        "content": "Calculate the expected number and variance of successful nests.",
+        "markscheme": "recognizing binomial expected value\n<marks>M1</marks>\n\ne.g. $E(X)=n p, 30 \\times 0.65$\n$E(X)=19.5$\n\nrecognizing binomial variance\n<marks>M1</marks>\n\ne.g. $\\operatorname{Var}(X)=n p(1-p), 30 \\times 0.65 \\times 0.35$\n<marks>A1</marks>\n\n$\\operatorname{Var}(X)=6.825$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027788,
+        "content": "Find the probability that the beach qualifies for additional conservation funding.",
+        "markscheme": "valid approach to find $P(X \\geq 20)$\n<marks>M1</marks>\n\ne.g. $P(X \\geq 20)=1-P(X \\leq 19)$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $P(X \\leq 19)=\\sum_{k=0}^{19}\\binom{30}{k}(0.65)^{k}(0.35)^{30-k}=0.465489$\n$P(X \\geq 20)=1-0.465489=0.534511$\n\nprobability $=0.535$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027789,
+        "content": "Given that the beach qualifies for funding, find the probability that exactly 22 nests are successful.",
+        "markscheme": "recognizing conditional probability\n<marks>M1</marks>\n\ne.g. $P(X=22 \\mid X \\geq 20)=\\frac{P(X=22)}{P(X \\geq 20)}$\n\ncorrect substitution \nfor $P(X=22)$\n<marks>A1</marks>\n\ne.g. $P(X=22)=\\binom{30}{22} \\times(0.65)^{22} \\times(0.35)^{8}=0.123456$\n\ncorrect substitution for $P(X \\geq 20)$\n<marks>A1</marks>\n\ne.g. $\\frac{0.123456}{0.534511}=0.230987$\nprobability $=0.231$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027790,
+        "content": "In the special research grant evaluation, let $Y$ represent the number of successful nests selected for the grant. Find the expected number of nests selected, given that the beach qualifies for funding.",
+        "markscheme": "recognizing binomial expected value in grant evaluation\n<marks>M1</marks>\n\ne.g. $Y \\sim B(X, 0.3), E(Y \\mid X \\geq 20)=E(X \\mid X \\geq 20) \\times 0.3$\n\ncalculate $E(X \\mid X \\geq 20)$\n<marks>M1</marks>\n\ne.g. $E(X \\mid X \\geq 20)=\\sum_{k=20}^{30} k \\cdot \\frac{P(X=k)}{P(X \\geq 20)} \\approx 22.345$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $E(Y)=22.345 \\times 0.3=6.7035$\nexpected number $=6.70$\n<marks>A1</marks>\n\nNote: Award A1 for numerical summation leading to approximately 6.70.\n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027791,
+        "content": "The biologist wants to ensure that the probability of qualifying for funding is at least 0.9 by increasing the number of monitored nests, $n$. Find the smallest value of $n$.",
+        "markscheme": "valid approach to find $P(X \\geq 20) \\geq 0.9$\n<marks>M1</marks>\n\ne.g. $X \\sim B(n, 0.65), P(X \\geq 20)=1-P(X \\leq 19)$\n\nset up inequality\n<marks>M1</marks>\n\ne.g. $1-\\sum_{k=0}^{19}\\binom{n}{k}(0.65)^{k}(0.35)^{n-k} \\geq 0.9$\n\nattempt to solve using trial and error\n<marks>A1</marks>\n\ne.g. for $n=34, P(X \\geq 20)=0.885432<0.9$; for $n=35, P(X \\geq 20)=0.904567 \\geq$ 0.9\n<marks>A1</marks>\n\n$n=35$\n<marks>A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1411788,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "04682f48-d39f-4f2c-9da2-aac762409748",
+    "specification": "A factory produces light bulbs, and the probability that a bulb is defective is 0.03. A quality control inspector selects 10 bulbs at random for testing.\n(a) Write down the probability that a randomly selected bulb is not defective.\n(b) Let $X$ be the number of defective bulbs in the sample. Find the expected number of defective bulbs.\n(c) Find the probability that exactly one bulb in the sample is defective.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077414,
+        "content": "Write down the probability that a randomly selected bulb is not defective.",
+        "markscheme": "- State probability: $P(\\text{not defective}) = 1 - 0.03 = 0.97$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "complement_rule",
+              "label": "Complementary Probability",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the given probability",
+                  "content": "First, we identify the probability of the event provided in the question. We are told that the probability of a bulb being defective is 0.03.",
+                  "highlights": [
+                    {
+                      "text": "probability that a bulb is defective is 0.03",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply complementary probability",
+                  "content": "Since a bulb is either defective or not defective, these are **complementary events**. The sum of the probabilities of complementary events is always 1.\n\nTo find the probability that a bulb is **not** defective, we subtract the probability of it being defective from 1:\n\n$$P(\\text{not defective}) = 1 - P(\\text{defective})$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the result",
+                  "content": "Substitute the given value into the equation:\n\n$$P(\\text{not defective}) = 1 - 0.03$$\n\n$$P(\\text{not defective}) = 0.97$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "1 - 0.03",
+                        "instructions": "Calculate the difference:"
+                      },
+                      "ti84": {
+                        "expression": "1 - 0.03",
+                        "instructions": "Enter the subtraction:"
+                      },
+                      "desmos": {
+                        "expression": "1 - 0.03",
+                        "instructions": "Type the expression:"
+                      },
+                      "description": "Calculate the complementary probability"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final answer",
+                  "content": "The probability that a randomly selected bulb is not defective is **0.97**."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:48:28.000Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077415,
+        "content": "Let $X$ be the number of defective bulbs in the sample. Find the expected number of defective bulbs.",
+        "markscheme": "- Evidence of binomial distribution expected value <marks>M1</marks>\n  e.g. $E(X) = n \\times p$\n- State expected value: $E(X) = 0.3$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077416,
+        "content": "Find the probability that exactly one bulb in the sample is defective.",
+        "markscheme": "- Recognize binomial probability <marks>M1</marks>\n  e.g. $X \\sim B(10, 0.03)$, $\\binom{10}{1}(0.03)^1(0.97)^9$\n- Correct substitution <marks>A1</marks>\n  e.g. $P(X=1) = \\binom{10}{1} \\times 0.03 \\times (0.97)^9$\n- Calculate probability: $P(X=1) = 0.228$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462033,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "0998146e-de7c-47bb-b8ff-aa8a0b6cad56",
+    "specification": "A discrete random variable $X$ represents the number of successful attempts in a sequence of 5 independent trials, each with a success probability of 0.3. The probability distribution of $X$ follows a binomial distribution.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077805,
+        "content": "Write down the probability mass function of $X$.",
+        "markscheme": "$$P(X=x)=\\binom{5}{x}(0.3)^{x}(0.7)^{5-x}, \\quad x=0,1,2,3,4,5$ <marks>M1 A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077806,
+        "content": "Calculate the expected value $E(X)$.",
+        "markscheme": "For binomial distribution, $E(X)=n p=5 \\cdot 0.3=1.5$ <marks>M1 A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077807,
+        "content": "Find the variance $\\operatorname{Var}(X)$.",
+        "markscheme": "$$\\operatorname{Var}(X)=n p(1-p)=5 \\cdot 0.3 \\cdot 0.7=1.05$ <marks>M1 A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077808,
+        "content": "Sketch the probability distribution of $X$.",
+        "markscheme": "Calculate probabilities: $P(X=0)=0.1681, P(X=1)=0.3602, P(X=2)=0.3087, P(X=3)=0.1323, P(X=4)=0.0284, P(X=5)=0.0024$ <marks>M1</marks>\n![](https://pub-images.revisiondojo.com/plots/0ffb24fa-c204-4401-84e7-e813fff19031.png) <marks>A1 A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462307,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "14f1a9c1-75a9-4d1b-a7c4-43fe54275df0",
+    "specification": "Two fair 4-sided dice are rolled. Each die has faces numbered from 1 to 4.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066081,
+        "content": "List the sample space of all the outcomes of the two dice along with their sums.",
+        "markscheme": "- Sample space and sums:\n  - $(1,1) = 2$\n  - $(1,2),(2,1) = 3$\n  - $(1,3),(2,2),(3,1) = 4$\n  - $(1,4),(2,3),(3,2),(4,1) = 5$\n  - $(2,4),(3,3),(4,2) = 6$\n  - $(3,4),(4,3) = 7$\n  - $(4,4) = 8$ <marks>A1</marks> <marks>A1</marks>\n\n2 marks total\n\n<note>Award any other representation of the different rolls of the dice, and their summations</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066082,
+        "content": "Find the probability that the sum of the numbers on the two dice is greater than or equal to 6.",
+        "markscheme": "- Possible sums $\\ge 6$ are $\\{6, 7, 8\\}$.\n  - Sum 6 outcomes: $(2,4),(3,3),(4,2)$ (3 outcomes)\n  - Sum 7 outcomes: $(3,4),(4,3)$ (2 outcomes)\n  - Sum 8 outcomes: $(4,4)$ (1 outcome)\n- Total favorable outcomes: $3 + 2 + 1 = 6$ <marks>A1</marks>\n\n- Calculate probability: $\\frac{\\text{favorable outcomes}}{\\text{total outcomes}} = \\frac{6}{16} = \\frac{3}{8}$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks if student shows clear understanding of probability calculation with correct answer, even if all steps not explicitly shown</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066083,
+        "content": "Find the probability that the sum of the numbers on the two dice is smaller than 6 through a different approach than the previous part.",
+        "markscheme": "- Let $A$ be the event of getting a sum $S \\ge 6$. Then $A'$ is the event of getting a sum $S < 6$ such that $P(A) + P(A') = 1$ <marks>M1</marks>\n- Hence $P(A') + \\frac{3}{8} = 1 \\implies P(A') = \\frac{5}{8}$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct final answer with clear working</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066084,
+        "content": "If these dice rolls were repeated 10 times, what would be the probability to see the sum greater than or equal to 6 exactly 5 times.",
+        "markscheme": "- Identify binomial distribution: $X \\sim B(n=10, p=\\frac{3}{8})$. Find $P(X=5)$ using GDC <marks>M1</marks>\n- $P(X=5) \\approx 0.178$ (or $17.8\\%$) <marks>A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456044,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "209148c7-9f0a-4e3d-864f-1e548532177e",
+    "specification": null,
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 22585,
+        "content": "\nA biased die is weighted such that the probability, $p$, of obtaining a six is $0.6$. The die is rolled repeatedly and independently until a six is obtained.\n\nLet $E$ be the event \"obtaining the first six on an even numbered roll\".\n\nFind $P(E)$.\n",
+        "markscheme": "\n* This sample question was produced by experienced DP mathematics senior examiners to aid teachers in preparing for external assessment in the new MAA course. There may be minor differences in formatting compared to formal exam papers.\n\n**METHOD 1**\n\n$$E_n$$ is the event \"the first six occurs on the $$2$$nd, $$4$$th, $$6$$th, …, $$2n$$th roll\"\n\n$$P(E) = \\sum_{n=1}^{\\infty} P(E_n)$$**(A1)**\n\n**Note:** Award A1 for deducing that either $$1$$ non-six before a six or $$3$$ non-sixes before a six or $$5$$ non-sixes before a six etc. is required. In other words, deduces $$(2n-1)$$ non-sixes before a six.\n\n$$P(E) = 0.4 \\\times 0.6 + (0.4^3 \\\times 0.6) + (0.4^5 \\\times 0.6) + …$$**M1A1**\n\n**Note:** Award M1 for attempting to form an infinite geometric series.\n\n**Note:** Award A1 for $$P(E) = \\sum_{n=1}^{\\infty} 0.4^{(2n-1)} \\\times 0.6$$.\n\nuses $$S_{∞} = \\frac{u_1}{1-r}$$ with $$u_1 = 0.6 \\\times 0.4$$ and $$r = 0.4^2$$**(M1)**\n\n**Note:** Award M1 for using $$S_{∞} = \\frac{u_1}{1-r}$$ with $$u_1 = 0.4$$ and $$r = 0.4^2$$\n\n$$= \\frac{0.6 \\\times 0.4}{1-0.4^2}$$   **A1**\n\n$$= 0.286$$   **A1**\n\n**METHOD 2**\n\nlet $$T_1$$ be the event \"six occurs on the first roll\"\n\nuses $$P(E) = P(E \\cap T_1) + P(E \\cap T_1') + P(T_1)P(T_1')$$**M1**\n\nconcludes that $$P(E \\cap T_1) = 0$$ and so $$P(E) = P(E \\cap T_1') + P(T_1)P(T_1')$$**R1**\n\n$$P(E \\cap T_1') = P(E')$$**A1**\n\n**Note:** Award A1 for concluding: given that a six is not obtained on the first roll, then $$P(E \\cap T_1')$$ is the probability that the first six is obtained after a further odd number of rolls, $$P(E')$$.\n\n$$P(E \\cap T_1') = P(E') = 1 - P(E)$$**A1**\n\n$$P(E) = 0.4(1 - P(E))$$**A1**\n\nattempts to solve for $$P(E)$$**(M1)**\n\n$$P(E) = 0.286$$**A1**\n\n**[6 marks]**\n\n\n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1105909,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "easy",
+      "old_question_id": "Mathematics:-Analysis-and-Approaches-EXN.2.AHL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "29683ec4-9381-4036-9d63-f1a356234830",
+    "specification": "A machine produces screws, and the probability that a screw is defective is 0.04. A quality control inspector selects 15 screws at random for testing. Let $X$ represent the number of defective screws in the sample.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1097914,
+        "content": "Find the expected number of defective screws in the sample.",
+        "markscheme": "- **Recognize** binomial expected value <marks>M1</marks>\n- e.g. $E(X) = np$, $15 \\times 0.04$\n- **Calculate** expected number of defective screws: $E(X) = 0.6$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1097915,
+        "content": "Find the probability that there are exactly 2 defective screws.",
+        "markscheme": "- **Recognize** binomial probability <marks>M1</marks>\n- e.g. $X \\sim B(15, 0.04)$, $\\binom{15}{2}(0.04)^{2}(0.96)^{13}$\n- **Substitute** correctly <marks>A1</marks>\n- e.g. $P(X=2) = \\binom{15}{2} \\times (0.04)^{2} \\times (0.96)^{13}$\n- **Calculate** probability: $P(X=2) = 0.0988$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1097916,
+        "content": "Find the probability that there are at most 2 defective screws.",
+        "markscheme": "- **State** valid approach to find $P(X \\leq 2)$ <marks>M1</marks>\n- e.g. $P(X \\leq 2) = P(X=0) + P(X=1) + P(X=2)$\n- **Substitute** correctly <marks>A1</marks>\n- e.g. $P(X=0) = (0.96)^{15} \\approx 0.542$, $P(X=1) = \\binom{15}{1} \\times 0.04 \\times (0.96)^{14} \\approx 0.339$, $P(X=2) \\approx 0.0988$\n- **Calculate** probability: $P(X \\leq 2) = 0.980$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1097917,
+        "content": "If the inspector finds at least one defective screw, find the probability that there are exactly 2 defective screws.",
+        "markscheme": "- **Recognize** conditional probability <marks>M1</marks>\n- e.g. $P(X=2 \\mid X \\geq 1) = \\frac{P(X=2)}{P(X \\geq 1)}$\n- **State** valid approach to find $P(X \\geq 1)$ <marks>M1</marks>\n- e.g. $P(X \\geq 1) = 1 - P(X=0) = 1 - 0.542\\dots = 0.458\\dots$\n- **Substitute** correctly <marks>A1</marks>\n- e.g. $\\frac{0.0988\\dots}{0.458\\dots}$\n- **Calculate** probability: $0.216$ <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1479073,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "369cca8b-09ce-4760-9ed5-df3da5c34de8",
+    "specification": "In a large college the probability that a learner is left handed is 0.08. A sample of 150 learners is randomly selected from the college. Let $k$ be the expected number of left-handed learners in this sample.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076437,
+        "content": "Find $k$.",
+        "markscheme": "Evidence of binomial distribution (may be seen in part 2) <marks>M1</marks>\nE.g. $np$, $150 \\times 0.08$\n$k = 12$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076438,
+        "content": "Hence, find the probability that exactly $k$ learners are left handed.",
+        "markscheme": "Substitution into binomial probability formula: $P(X = 12) = \\binom{150}{12}(0.08)^{12}(0.92)^{138}$ <marks>A1</marks>\n$0.119231...$\nProbability $= 0.119$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "formula",
+              "label": "Using Binomial Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify distribution and parameters",
+                  "content": "The problem describes a situation with a fixed number of independent trials (learners) and a constant probability of success (being left-handed). This follows a binomial distribution $X \\sim B(n, p)$.\n\nFrom the question, we have:\n- Number of trials: $n = 150$\n- Probability of success: $p = 0.08$",
+                  "highlights": [
+                    {
+                      "text": "sample of 150 learners",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "probability that a learner is left handed is 0.08",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate expected value k",
+                  "content": "First, we need to find $k$, which is the expected number of left-handed learners. We use the expectation formula for a binomial distribution from the data booklet:\n\n$$E(X) = np$$\n\nSubstituting our values:\n$$k = 150 \\times 0.08 = 12$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "150 * 0.08",
+                        "instructions": "Type 150 * 0.08 and press EXE"
+                      },
+                      "ti84": {
+                        "expression": "150 * 0.08",
+                        "instructions": "Type 150 * 0.08 and press ENTER"
+                      },
+                      "desmos": {
+                        "expression": "150 * 0.08",
+                        "instructions": "Type 150 * 0.08"
+                      },
+                      "description": "Calculate the expected value k"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$E(X)=np$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Apply binomial probability formula",
+                  "content": "We need to find the probability that exactly $k=12$ learners are left-handed, which is $P(X=12)$.\n\nThe binomial probability formula for $P(X=r)$ is:\n$$P(X=r) = \\binom{n}{r} p^r (1-p)^{n-r}$$\n\nSubstituting $n=150$, $r=12$, and $p=0.08$:\n$$P(X=12) = \\binom{150}{12} (0.08)^{12} (1-0.08)^{150-12}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate final probability",
+                  "content": "Now we calculate the value using the substituted numbers:\n\n$$\\begin{aligned} P(X=12) &= \\binom{150}{12} (0.08)^{12} (0.92)^{138} \\\\ &\\approx 0.119231... \\end{aligned}$$\n\nRounding to 3 significant figures, the probability is **0.119**.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "binomPdf(150, 0.08, 12)",
+                        "instructions": "Use nCr function or binompdf: OPTN > STAT > DIST > BINM > Bpd(12, 150, 0.08)"
+                      },
+                      "ti84": {
+                        "expression": "binompdf(150, 0.08, 12)",
+                        "instructions": "1. Press MATH > PRB > nCr to calculate the combination: 150 nCr 12\n2. Multiply by probabilities: Ans * 0.08^12 * 0.92^138\nAlternatively, use binompdf: 2nd > VARS > binompdf(150, 0.08, 12)"
+                      },
+                      "desmos": {
+                        "expression": "\\text{nCr}(150, 12) * 0.08^{12} * 0.92^{138}",
+                        "instructions": "Type nCr(150, 12) * 0.08^12 * 0.92^138"
+                      },
+                      "description": "Calculate the binomial probability"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "gdc",
+              "label": "Using GDC BinomPDF",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Calculate expected value k",
+                  "content": "First, we calculate the expected number of left-handed learners, $k$. Using the formula for the expectation of a binomial distribution:\n\n$$k = E(X) = np$$\n\nSubstituting the given values $n = 150$ and $p = 0.08$:\n\n$$k = 150 \\times 0.08 = 12$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "150 * 0.08",
+                        "instructions": "Calculate 150 * 0.08"
+                      },
+                      "ti84": {
+                        "expression": "150 * 0.08",
+                        "instructions": "Calculate 150 * 0.08"
+                      },
+                      "desmos": {
+                        "expression": "150 * 0.08",
+                        "instructions": "Calculate 150 * 0.08"
+                      },
+                      "description": "Calculate k"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$E(X)=np$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify distribution parameters",
+                  "content": "We need to find the probability that exactly $k$ learners are left-handed, which means calculating $P(X = 12)$.\n\nThe number of left-handed learners $X$ follows a binomial distribution with:\n- Number of trials: $$n = 150$$\n- Probability of success: $$p = 0.08$$\n- Target value: $$x = 12$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Use GDC binompdf",
+                  "content": "Since we are finding the probability of an exact value ($X = 12$), we use the binomial probability density function (**binompdf**) on the graphing display calculator.\n\nNote: Do not use *binomcdf*, as that finds the cumulative probability ($X \\leq k$).",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "binomPdf(150, 0.08, 12)",
+                        "instructions": "Menu > Probability > Distributions > Binomial Pdf\nnum trials (n): 150\nprob success (p): 0.08\nx value: 12"
+                      },
+                      "ti84": {
+                        "expression": "binompdf(150, 0.08, 12)",
+                        "instructions": "1. Press [2nd] [VARS] (DISTR)\n2. Select 'binompdf('\n3. Enter trials: 150, p: 0.08, x value: 12\n4. Paste and Enter: binompdf(150, 0.08, 12)"
+                      },
+                      "desmos": {
+                        "expression": "binomialdist(150, 0.08).pdf(12)",
+                        "instructions": "Type: binomialdist(150, 0.08).pdf(12)"
+                      },
+                      "description": "Calculate binomial probability P(X=12)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the final answer",
+                  "content": "The calculator gives the result:\n\n$$P(X = 12) \\approx 0.119231...$$\n\nRounding to 3 significant figures:\n\n$$0.119$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:42:31.345Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1076439,
+        "content": "Hence, find the probability that fewer than $k$ learners are left handed.",
+        "markscheme": "Recognition that $X \\leqslant 11$ <marks>M1</marks>\n$0.456800...$\n$P(X < 12) = 0.457$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461291,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "53cbf595-cd5e-4b1c-9757-69ad4b6cf784",
+    "specification": "The random variable $Y$ has a binomial distribution with parameters $m$ and $q$.\nIt is given that $E(Y) = 3.5$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077396,
+        "content": "Find the least possible value of $m$.",
+        "markscheme": "State the relationship for the mean: $mq = 3.5$ <marks>A1</marks>\nRecognize that $q \\leq 1 \\Rightarrow m \\ge 3.5$, so least integer $m = 4$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077397,
+        "content": "It is further given that $P(Y \\leq 1) = 0.09478$ correct to 4 significant figures.\n\nDetermine the value of $m$ and the value of $q$.",
+        "markscheme": "State the equation for probability: $(1-q)^m + mq(1-q)^{m-1} = 0.09478$ <marks>M1 A1</marks>\nAttempt to solve the system of equations using $mq = 3.5$ <marks>M1</marks>\nCalculate the final values: $m = 12$, $q = \\frac{7}{24}$ ($0.292$) <marks>A1 A1</marks>\n\n<note>Do not accept $m$ as a decimal.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462020,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "54643e06-bc89-4c46-9e9c-9ab9b6f9b17a",
+    "specification": "A box contains two types of biased coins. One coin is drawn at random and tossed \\(n=8\\) times.\n\n- With probability \\(0.4\\), a Type A coin is drawn; for Type A, the probability of heads on any toss is \\(p_A=0.35\\).\n- With probability \\(0.6\\), a Type B coin is drawn; for Type B, the probability of heads on any toss is \\(p_B=0.65\\).\n\nLet \\(X\\) be the total number of heads in the 8 tosses. Assume tosses are independent conditional on the coin type.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078048,
+        "content": "Write down the conditional distributions of \\(X\\mid A\\) and \\(X\\mid B\\). Hence find \\(P(X=3)\\).",
+        "markscheme": "\\(X\\mid A\\sim\\mathrm{Bin}(8,0.35)\\), \\(X\\mid B\\sim\\mathrm{Bin}(8,0.65)\\).\n\\[\nP(X=3)=0.4\\binom{8}{3}(0.35)^3(0.65)^5+0.6\\binom{8}{3}(0.65)^3(0.35)^5 \\approx 0.160.\n\\] <marks>M1M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078049,
+        "content": "Find \\(E(X)\\) and \\(\\mathrm{Var}(X)\\) without expanding the full mixture PMF, by using the laws of total expectation and total variance.",
+        "markscheme": "\\(E(X)=0.4\\cdot 8(0.35)+0.6\\cdot 8(0.65)=4.24\\) <marks>M1A1</marks>\n\\(E(\\mathrm{Var}(X\\mid\\cdot))=0.4(1.82)+0.6(1.82)=1.82\\) <marks>M1A1</marks>\n\\(\\mathrm{Var}(E(X\\mid\\cdot))=0.4(2.8-4.24)^2+0.6(5.2-4.24)^2=1.382\\)\nHence \\(\\mathrm{Var}(X)=1.82+1.382 = 3.202 \\approx 3.20\\). <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078050,
+        "content": "The experiment resulted in exactly \\(x=6\\) heads. Compute \\(P(B\\mid X=6)\\).",
+        "markscheme": "\\[\nP(B\\mid X=6)=\\frac{0.6\\,\\binom{8}{6}0.65^{6}0.35^{2}}{0.4\\,\\binom{8}{6}0.35^{6}0.65^{2}+0.6\\,\\binom{8}{6}0.65^{6}0.35^{2}}\\approx 0.947.\n\\] <marks>M1A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078051,
+        "content": "A game pays €\\(g(x)=2x-9\\). Decide whether to Play (before seeing any data).",
+        "markscheme": "\\(E[g(X)]=2E(X)-9=2(4.24)-9=-0.52\\) euros \\(\\Rightarrow\\) Decline. <marks>M1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078052,
+        "content": "After observing that the first two tosses are both heads, you are offered the option to play the game (where the payoff \\(g(X)\\) depends on the total number of heads \\(X\\) in the 8 tosses). Compute \\(E[g(X)\\mid \\text{first two are heads}]\\) and decide whether to play.",
+        "markscheme": "\\(P(B\\mid \\text{HH})=\\dfrac{0.6\\cdot 0.65^{2}}{0.4\\cdot 0.35^{2}+0.6\\cdot 0.65^{2}}\\approx 0.838,\\ P(A\\mid \\text{HH})\\approx 0.162.\\)\n\\(E(Y\\mid \\text{HH})=0.162\\cdot 2.1+0.838\\cdot 3.9\\approx 3.61\\) for the remaining six tosses \\(Y\\).\n\\(E(X\\mid \\text{HH})=2+3.61=5.61\\Rightarrow E[g(X)\\mid \\text{HH}]=2(5.61)-9=2.22>0\\) \\(\\Rightarrow\\) Play. <marks>M1A1A1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462491,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "611371db-c9f2-4807-ac7b-0db2bdc918d7",
+    "specification": "A person creates a new measurement, called the Market Manipulation Score (MMS), to check how influential certain firms are in the market. The data can be seen in the box and whisker plot below.\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/8a0f8cc8-9c5d-45eb-9be2-57f55811bf1c)",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077557,
+        "content": "It is given that the relationship between the median ($Q_2$), the upper quartile ($Q_3$) and the maximum value ($x_{max}$) is as follows $\\frac{29}{11}(Q_3-Q_2)=x_{max}-Q_3$. If the range is 266, find the values of $A$ and $B$.",
+        "markscheme": "- Calculate the maximum value $B$ using the range: $B = 4 + 266 = 270$ <marks>A1</marks>\n- Substitute $Q_2=70$ and $x_{max}=270$ into the equation: $\\frac{29}{11}(Q_3-70)=270-Q_3$ <marks>M1</marks>\n- Solve for $A$: $Q_3=A=125$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077558,
+        "content": "Assume that you have pieces of paper with the names of all firms on them. From a bowl you randomly select one. What is the probability that it has an MMS below 4 or above $A$?",
+        "markscheme": "- State the probability: Probability of below 4 is 0 and probability of above $A$ is 0.25, so total is 0.25 <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077559,
+        "content": "Now assume everytime you select one piece of paper, you read the MMS and put it back into the pile such that the probabilities stay the same throughout. If you are to do this 3 times, what is the probability that you get an MMS score above $A$ at least once.",
+        "markscheme": "- Recognize binomial distribution: MMS score above $A$ has probability $p=0.25$. Let $X$ be the number of scores above $A$. Then $X\\sim B(3, 0.25)$. We want to find $\\mathbb{P}(X\\geq1)$. <marks>M1</marks>\n- Use complement rule: Probability of getting at least 1 success is $1-\\mathbb{P}(X=0)$ <marks>M1</marks>\n- Calculate probability of zero successes: $\\mathbb{P}(X=0)=(0.75)^3 \\approx 0.422$ <marks>A1</marks>\n- Calculate final probability: $1-0.421875 \\approx 0.578$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462129,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "6d207e9f-38c6-4cf6-96cf-6f9734f80d6c",
+    "specification": "A store runs a promotion in which each customer plays one spin game. Before each spin, a wheel type is chosen at random: Wheel A with probability \\(0.60\\) and Wheel B with probability \\(0.40\\). The payout \\(Y\\) (in euros) from a spin depends on the wheel type as follows (spins are independent between customers).\n\n\\[\n\\begin{array}{c|cccc}\n\\text{Wheel A: }y & 0 & 5 & 20 & 100\\\\ \\hline\nP(Y=y\\mid A) & 0.70 & 0.20 & 0.09 & 0.01\n\\end{array}\\]\n\n\\[\\begin{array}{c|cccc}\n\\text{Wheel B: }y & 0 & 5 & 20 & 100\\\\ \\hline\nP(Y=y\\mid B) & 0.50 & 0.35 & 0.10 & 0.05\n\\end{array}\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061228,
+        "content": "Find the unconditional probability distribution of \\(Y\\) (i.e., \\(P(Y=y)\\) for \\(y\\in\\{0,5,20,100\\}\\).)",
+        "markscheme": "By the law of total probability:\n\\[\n\\begin{aligned}\nP(Y=0)&=0.60(0.70)+0.40(0.50)=0.62,\\\\\nP(Y=5)&=0.60(0.20)+0.40(0.35)=0.26,\\\\\nP(Y=20)&=0.60(0.09)+0.40(0.10)=0.094,\\\\\nP(Y=100)&=0.60(0.01)+0.40(0.05)=0.026.\n\\end{aligned}\n\\]\n(Sum \\(=1\\).) <marks>M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061229,
+        "content": "Hence compute \\(E(Y)\\) and \\(\\mathrm{Var}(Y)\\).",
+        "markscheme": "- \\[\nE(Y)=0(0.62)+5(0.26)+20(0.094)+100(0.026)=5.78\\ \\text{euros}.\n\\] <marks>M1A1</marks>\n- \\[\nE(Y^2)=25(0.26)+400(0.094)+10000(0.026)=304.10\\]\n- \\[\\mathrm{Var}(Y)=304.10-(5.78)^2\\approx270.692.\n\\] <marks>M1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061230,
+        "content": "Define a “big win” as receiving at least \\(€20\\). For \\(N=40\\) independent customers, find the expected number of big wins, and use technology (or a normal approximation with continuity correction) to estimate the probability that at least 8 customers get a big win.",
+        "markscheme": "- \\(p=P(Y\\ge 20)=0.094+0.026=0.12\\Rightarrow W\\sim\\mathrm{Bin}(40,0.12).\\)  \n\\(E(W)=40(0.12)=4.8.\\) <marks>A1</marks>  \n- Using technology: \\(P(W\\ge 8)=1-P(W\\le 7)\\approx 0.096.\\)  \n- Normal check: \\(\\mu=4.8,\\ \\sigma\\approx2.055,\\ z=\\frac{7.5-4.8}{2.055}\\approx1.31\\Rightarrow 1-\\Phi(z)\\approx0.095.\\) <marks>M1A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061231,
+        "content": "A randomly chosen customer received \\(€100\\). Find the probability that their spin used Wheel B.",
+        "markscheme": "\\[\nP(B\\mid Y=100)=\\frac{0.40\\cdot0.05}{0.026}\\approx 0.769.\n\\] <marks>M1A1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061232,
+        "content": "The store plans to charge an entry fee of \\(c\\) euros per spin. Find the value of \\(c\\) that makes the game fair on average for the store over many customers.",
+        "markscheme": "Fairness requires \\(c=E(Y)=5.78\\) euros. <marks>M1A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061233,
+        "content": "Suppose the store charges the fair price from part (e). Let a customer’s net gain be \\(G=Y-c\\) and the store’s profit on that customer be \\(\\Pi=c-Y=-G\\). For \\(N=200\\) independent customers, find \\(E(\\Pi_{\\text{tot}})\\) and \\(\\mathrm{Var}(\\Pi_{\\text{tot}})\\), where \\(\\Pi_{\\text{tot}}=\\sum_{i=1}^{200}\\Pi_i\\). Use a normal approximation to determine the probability that the store loses money (that is, \\(\\Pi_{\\text{tot}}<0\\)) on that day.",
+        "markscheme": "- \\(E(\\Pi)=0,\\ \\mathrm{Var}(\\Pi)=\\mathrm{Var}(Y)\\Rightarrow E(\\Pi_{\\text{tot}})=0,\\ \\mathrm{Var}(\\Pi_{\\text{tot}})=200\\,\\mathrm{Var}(Y)\\approx 54138.4,\\ \\sigma\\approx232.7.\\)  \n- Normal approximation about \\(0\\) gives \\(P(\\Pi_{\\text{tot}}<0)\\approx 0.50.\\) <marks>M1A1A1A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451375,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6f994287-e3da-41ce-9fb2-e5f4b177af97",
+    "specification": "A coffee shop offers a loyalty program where customers have a 0.2 probability of receiving a free coffee each visit. A customer visits the shop 12 times. Let $W$ be the number of free coffees received.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1027801,
+        "content": "Find the expected number of free coffees.",
+        "markscheme": "evidence of binomial expected value\n<marks>M1</marks>\n\ne.g. $E(W)=n p, 12 \\times 0.2$\n$E(W)=2.4$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027802,
+        "content": "Find the probability that the customer receives at least one free coffee.",
+        "markscheme": "valid approach to find $P(W \\geq 1)$\n\ne.g. $P(W \\geq 1)=1-P(W=0)$\n<marks>M1</marks>\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $P(W=0)=\\binom{12}{0} \\times(0.2)^{0} \\times(0.8)^{12}=0.0687195$,\n\n$P(W \\geq 1)=1-0.0687195=0.931280$\nprobability $=0.931$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027803,
+        "content": "Find the smallest number of visits, $n$, such that the expected number of free coffees is at least 3 .",
+        "markscheme": "valid approach to find $n$\n<marks>M1</marks>\n\ne.g. $E(W)=n \\times 0.2 \\geq 3, n \\times 0.2 \\geq 3$\n\nsolving inequality\n<marks>A1</marks>\n\ne.g. $n \\geq \\frac{3}{0.2}, n \\geq 15$\n\n$n=15$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1411791,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "7e25bd45-bd4e-4067-baff-4162a3d6526b",
+    "specification": "A tech company develops a facial recognition software used in security systems. Each authentication attempt has a 0.92 probability of being successful. During a high-security event, a system processes 40 authentication attempts, and the number of successful authentications is denoted by $Z$. If fewer than 35 authentications are successful, the system triggers a manual verification protocol. Additionally, successful authentications are audited, with each having a 0.15 probability of being flagged for further review.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1027792,
+        "content": "Find the probability that exactly 36 authentications are successful.",
+        "markscheme": "recognizing binomial probability\n<marks>M1</marks>\n\ne.g. $Z \\sim B(40,0.92),\\binom{40}{36}(0.92)^{36}(0.08)^{4}$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $P(Z=36)=\\binom{40}{36} \\times(0.92)^{36} \\times(0.08)^{4}$\n$P(Z=36)=0.164532$\nprobability $=0.165$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027793,
+        "content": "Calculate the expected number and variance of successful authentications.",
+        "markscheme": "recognizing binomial expected value\n<marks>M1</marks>\n\ne.g. $E(Z)=n p, 40 \\times 0.92$\n$E(Z)=36.8$\n\nrecognizing binomial variance\n<marks>M1</marks>\n\ne.g. $\\operatorname{Var}(Z)=n p(1-p), 40 \\times 0.92 \\times 0.08$\n<marks>A1</marks>\n\n$\\operatorname{Var}(Z)=2.944$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027794,
+        "content": "Find the probability that the manual verification protocol is triggered.",
+        "markscheme": "recognizing binomial probability\n<marks>M1</marks>\n\ne.g. $P(Z<35)=P(Z \\leq 34), Z \\sim B(40,0.92)$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $P(Z \\leq 34)=\\sum_{k=0}^{34}\\binom{40}{k}(0.92)^{k}(0.08)^{40-k}=0.108765$\n\nprobability $=0.109 \\quad$ \n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027795,
+        "content": "Given that the manual verification protocol is not triggered, find the probability that exactly 37 authentications are successful.",
+        "markscheme": "recognizing conditional probability\n<marks>M1</marks>\n\ne.g. $P(Z=37 \\mid Z \\geq 35)=\\frac{P(Z=37)}{P(Z \\geq 35)}$\n\ncorrect substitution for $P(Z=37)$\n<marks>A1</marks>\n\ne.g. $P(Z=37)=\\binom{40}{37} \\times(0.92)^{37} \\times(0.08)^{3}=0.243789$\n\ncorrect substitution for $P(Z \\geq 35)$\n<marks>A1</marks>\n\ne.g. $P(Z \\geq 35)=1-P(Z \\leq 34)=1-0.108765=0.891235$\n$\\frac{0.243789}{0.891235}=0.273456$\n\nprobability $=0.273$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027796,
+        "content": "In the audit, let $W$ represent the number of successful authentications flagged for review. Find the expected number of flagged authentications, given that the manual verification protocol is not triggered.",
+        "markscheme": "recognizing binomial expected value in audit\n<marks>M1</marks>\n\ne.g. $W \\sim B(Z, 0.15), E(W \\mid Z \\geq 35)=E(Z \\mid Z \\geq 35) \\times 0.15$\n<marks>A1</marks>\n\ncalculate $E(Z \\mid Z \\geq 35)$\ne.g. $E(Z \\mid Z \\geq 35)=\\sum_{k=35}^{40} k \\cdot \\frac{P(Z=k)}{P(Z \\geq 35)} \\approx 37.456$\n<marks>A1</marks>\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $E(W)=37.456 \\times 0.15=5.6184$\nexpected number $=5.62$\n\nNote: Award A1 for numerical summation leading to approximately 5.62.\n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027797,
+        "content": "The company wants to adjust the number of authentication attempts, $m$, so that the variance of successful authentications is at least 4.2. Find the smallest value of $m$.",
+        "markscheme": "recognizing binomial variance\n<marks>M1</marks>\n\ne.g. $\\operatorname{Var}(Z)=m \\times 0.92 \\times 0.08 \\geq 4.2$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $m \\times 0.92 \\times 0.08=m \\times 0.0736 \\geq 4.2$\n\nsolving inequality\n<marks>A1</marks>\n\ne.g. $m \\geq \\frac{4.2}{0.0736}=57.0652$\n$m=58$\n<marks>A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027798,
+        "content": "Find the smallest number of authentication attempts, $k$, such that the probability of triggering the manual verification protocol is less than 0.05 .",
+        "markscheme": "valid approach to find $P(Z<35)<0.05$ \n<marks>M1</marks>\n\ne.g. $Z \\sim B(k, 0.92), P(Z \\leq 34)<0.05$ \n\nset up inequality\n<marks>M1</marks>\n\ne.g. $\\sum_{j=0}^{34}\\binom{k}{j}(0.92)^{j}(0.08)^{k-j}<0.05$\n\nattempt to solve using trial and error\n<marks>A1</marks>\n\ne.g. for $k=43, P(Z \\leq 34)=0.054321>0.05$; for $k=44, P(Z \\leq 34)=0.032456<$ 0.05\n<marks>A1</marks>\n\n$k=44$\n<marks>A1</marks>",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1411789,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8c1b993a-28a5-4afd-9b71-bd6964469084",
+    "specification": "A charity raffle sells tickets, and each ticket has a 0.05 probability of winning a prize. A group of 25 tickets is purchased, and the number of winning tickets is denoted by $W$. If at least 3 tickets win, the group qualifies for a bonus draw, where each winning ticket in the bonus draw has a 0.1 probability of winning an additional prize.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 9,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1027820,
+        "content": "Find the probability that the group qualifies for the bonus draw.",
+        "markscheme": "recognizing binomial probability\n<marks>M1</marks>\n\ne.g. $W \\sim B(25,0.05), P(W \\geq 3)=1-P(W \\leq 2)$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $P(W=0)=(0.95)^{25}=0.277389$,\n$P(W=1)=\\binom{25}{1} \\times 0.05 \\times(0.95)^{24}=0.365249$,\n\n$P(W=2)=\\binom{25}{2} \\times(0.05)^{2} \\times(0.95)^{23}=0.234824$\n\n$P(W \\leq 2)=0.277389+0.365249+0.234824=0.877462$\n\n$P(W \\geq 3)=1-0.877462=0.122538$\nprobability $=0.123 \\quad$ \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027821,
+        "content": "Find the expected number and variance of winning tickets in the original raffle.",
+        "markscheme": "recognizing binomial expected value\n<marks>M1</marks>\n\ne.g. $E(W)=n p, 25 \\times 0.05$\n\n$E(W)=1.25$\n<marks>A1</marks>\n\nrecognizing binomial variance\n<marks>M1</marks>\n\ne.g. $\\operatorname{Var}(W)=n p(1-p), 25 \\times 0.05 \\times 0.95$\n\n$\\operatorname{Var}(W)=1.1875$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027822,
+        "content": "Given that the group qualifies for the bonus draw, find the probability that exactly 4 tickets win in the original raffle. Include a probability distribution graph to illustrate the conditional probability.",
+        "markscheme": "recognizing conditional probability\n<marks>M1</marks>\n\ne.g. $P(W=4 \\mid W \\geq 3)=\\frac{P(W=4)}{P(W \\geq 3)}$\n\ncorrect substitution for $P(W=4)$\n<marks>A1</marks>\n\ne.g. $P(W=4)=\\binom{25}{4} \\times(0.05)^{4} \\times(0.95)^{21}=0.028177$\n\ncorrect substitution for $P(W \\geq 3)$\n<marks>A1</marks>\n\ne.g. $\\frac{0.028177}{0.122538}=0.229972$\n\nprobability $=0.230 \\quad$ \n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027823,
+        "content": "In the bonus draw, let $V$ represent the number of additional prizes won. Find the expected number of additional prizes won, given that the group qualifies for the bonus draw.",
+        "markscheme": "recognizing binomial expected value in bonus draw\n<marks>M1</marks>\n\ne.g. $V \\sim B(W, 0.1), E(V \\mid W \\geq 3)=E(W \\mid W \\geq 3) \\times 0.1$\n\ncalculate $E(W \\mid W \\geq 3)$\n<marks>A1</marks>\n\ne.g. $E(W \\mid W \\geq 3)=\\sum_{k=3}^{25} k \\cdot \\frac{P(W=k)}{P(W \\geq 3)} \\approx 3.698$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $E(V)=3.698 \\times 0.1=0.3698$\nexpected number $=0.370$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027824,
+        "content": "The charity wants to ensure that the probability of qualifying for the bonus draw is at least 0.8 by adjusting the number of tickets purchased, $n$. Find the smallest value of $n$.",
+        "markscheme": "valid approach to find $P(W \\geq 3) \\geq 0.8$\n<marks>M1</marks>\n\ne.g. $W \\sim B(n, 0.05), P(W \\geq 3)=1-P(W \\leq 2)$\n\nset up inequality\n<marks>M1</marks>\n\ne.g. $1-\\sum_{k=0}^{2}\\binom{n}{k}(0.05)^{k}(0.95)^{n-k} \\geq 0.8$\n\nattempt to solve using trial and error\n<marks>A1</marks>\n\ne.g. for $n=38, P(W \\geq 3)=0.795513<0.8$; for $n=39, P(W \\geq 3)=0.811582 \\geq$ 0.8\n<marks>A1</marks>\n\n$n=39$\n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1411796,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "94c5d3cc-3654-48f0-8f16-636e8099e9b4",
+    "specification": "A standardized test score \\(X\\) is modelled by a normal distribution \\(N(\\mu,\\sigma)\\). Last year’s results indicate that:\n- \\(20\\%\\) of students scored above 72;\n- \\(10\\%\\) of students scored below 40.\n\nAssume the normal model is appropriate and use technology for normal CDF and inverse-normal values where needed.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061345,
+        "content": "Find the values of \\(\\mu\\) and \\(\\sigma\\) (to 3 significant figures).",
+        "markscheme": "- We convert the two percentile statements to \\(z\\)-equations:\n$$\nP(X>72)=0.20\\Rightarrow (72-\\mu)/\\sigma=0.8416\n$$\n$$\nP(X<40)=0.10\\Rightarrow (40-\\mu)/\\sigma=-1.2816.\n$$\n- Subtracting gives \\(\\dfrac{32}{\\sigma}=2.1232\\Rightarrow \\sigma\\approx 15.1\\); then \\(\\mu\\approx 72-0.8416(15.1)\\approx 59.3\\).  \n\n(Allow \\(\\mu\\in[59.2,59.4]\\), \\(\\sigma\\in[15.0,15.2]\\) with consistent working.) <marks>M1M1A1A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061346,
+        "content": "The pass mark this year will be set so that the top 35% of candidates pass. Find the pass mark \\(c\\) (to the nearest integer).",
+        "markscheme": "- \\(P(X\\ge c)=0.35\\Rightarrow P(X\\le c)=0.65,\\ z_{0.65}\\approx 0.385\\).  \n- Hence \\(c=\\mu+0.385\\sigma\\approx 59.3+0.385(15.1)\\approx 65.1\\Rightarrow 65.\\) <marks>M1A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061347,
+        "content": "A school enters \\(n=80\\) candidates. Using your model, estimate the probability that at least 35 of them pass. State any distribution you use and any approximation.",
+        "markscheme": "- With \\(p=0.35\\), \\(W\\sim\\mathrm{Bin}(80,0.35)\\). Technology: \\(P(W\\ge 35)=1-P(W\\le 34)\\approx 0.118\\) (accept \\(0.11\\)–\\(0.12\\)). <marks>M1A1</marks>  \n- Normal check (continuity): \\(\\mu_W=28,\\ \\sigma_W\\approx 4.27\\), \\(z=\\dfrac{34.5-28}{4.27}\\approx 1.52\\Rightarrow 1-\\Phi(z)\\approx 0.065\\) (acknowledge underestimation). <marks>A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061348,
+        "content": "The Head of Department claims that *“a student who scores 15 points above the mean is about 2 standard deviations above average.”* Decide whether this claim is reasonable, justifying quantitatively.",
+        "markscheme": "\\(z=15/\\sigma\\approx 15/15.1\\approx 0.994\\approx 1\\), not 2 \\(\\Rightarrow\\) claim not reasonable. <marks>M1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061349,
+        "content": "Next year the exam will be rescaled to \\(Y=aX+b\\) so that \\(\\operatorname{mean}(Y)=70\\) and \\(\\operatorname{sd}(Y)=12\\). Find \\(a\\) and \\(b\\) (to 3 s.f.). Under this rescaling, what is the pass mark on the \\(Y\\)-scale corresponding to part 2?",
+        "markscheme": "- \\(a=12/\\sigma\\approx 0.795,\\quad b=70-a\\mu\\approx 70-0.795(59.3)\\approx 23.9.\\) <marks>M1A1</marks>  \n- \\(c_Y=a\\,c+b\\approx 0.795(65.1)+23.9\\approx 75.6.\\) <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451395,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "9d92d98c-4ba8-4c08-ae5e-9e0762736d52",
+    "specification": "Exam scores \\(X\\sim N(\\mu,\\sigma)\\). From last year: \\(P(X>75)=0.32\\), the 60th percentile is \\(68\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061329,
+        "content": "Find \\(\\mu,\\sigma\\).",
+        "markscheme": "- \\(P(X>75)=0.32\\Rightarrow (75-\\mu)/\\sigma=z_{0.68}\\approx 0.468.\\) <marks>M1</marks>\n- \\(P(X\\le 68)=0.60\\Rightarrow (68-\\mu)/\\sigma=z_{0.60}\\approx 0.253.\\) <marks>M1</marks>\n- \\(\\sigma=7/(0.468-0.253)\\approx 32.56.\\) <marks>A1</marks>\n- \\(\\mu=68-0.253\\,\\sigma\\approx 59.8.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061330,
+        "content": "With \\(n=120\\), compute \\(p=P(X\\ge 80)\\) and the expected number with \\(X\\ge 80\\).",
+        "markscheme": "- \\(p=1-\\Phi\\!\\big((80-\\mu)/\\sigma\\big)\\approx 1-\\Phi(0.622)\\approx 0.267.\\) <marks>M1A1</marks>\n- Expected \\(=120p\\approx 32.0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061331,
+        "content": "Estimate \\(P(\\text{at least }25\\text{ score }\\ge 80)\\) using \\(W\\sim\\mathrm{Bin}(120,p)\\) and a normal approximation with continuity correction.",
+        "markscheme": "- \\(\\mu_W=np\\approx 32.0,\\ \\sigma_W\\approx \\sqrt{np(1-p)}\\approx 4.85.\\) <marks>M1</marks>\n- \\(P(W\\ge 25)\\approx P\\!\\left(Z\\ge \\frac{24.5-32.0}{4.85}\\right)\\approx P(Z\\ge -1.55)\\approx 0.939.\\) <marks>A1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061332,
+        "content": "Find the “distinction” cutoff \\(c\\) with \\(P(X\\ge c)=0.10.\\)",
+        "markscheme": "- \\(c=\\mu+z_{0.90}\\sigma\\approx 59.8+1.282(32.56)\\approx 101.5.\\) <marks>M1A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061333,
+        "content": "Rescale \\(Y=aX+b\\) with \\(\\text{mean}(Y)=70,\\ \\text{sd}(Y)=15\\). Find \\(a,b\\) and the distinction cutoff on the \\(Y\\)-scale.",
+        "markscheme": "- \\(a=15/\\sigma\\approx 0.461,\\quad b=70-a\\mu\\approx 42.4.\\) <marks>M1A1</marks>\n- \\(c_Y=a\\,c+b\\approx 89.2.\\) <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1451392,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "635ae257-640e-428e-ae04-46eb031c71b7",
+    "specification": "A quality control system in a factory tests electronic components. The probability that a component passes the test is 0.88. A batch consists of 20 components, and the number of components that pass is denoted by $Y$. If fewer than 15 components pass, the batch is rejected.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1098141,
+        "content": "Find the probability that a batch is rejected.",
+        "markscheme": "- Recognize binomial probability for rejection: $Y \\sim B(20,0.88)$ and identify $P(Y < 15) = P(Y \\leq 14)$ <marks>M1</marks>\n\n- Substitute parameters into binomial formula: $P(Y \\leq 14) = 0.026018...$ <marks>A1</marks>\n\n- Calculate probability: $0.0260$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098142,
+        "content": "Find the expected number of batches that are rejected out of 50 batches tested.",
+        "markscheme": "- Recognize binomial expected value: $Z \\sim B(50, 0.0260...)$ <marks>M1</marks>\n\n- Substitute into expected value formula: $E(Z) = 50 \\times 0.0260...$ <marks>A1</marks>\n\n- Calculate expected number: $1.30$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098143,
+        "content": "Find the probability that at most 2 out of 50 batches are rejected. Include a probability distribution graph to illustrate your answer.",
+        "markscheme": "- Recognize binomial probability: $Z \\sim B(50, 0.0260...)$ for $P(Z \\leq 2)$ <marks>M1</marks>\n\n- Substitute to find individual probabilities:\n  $P(Z=0) \\approx 0.268$\n  $P(Z=1) \\approx 0.357$\n  $P(Z=2) \\approx 0.234$ <marks>A1</marks>\n\n- Sketch probability distribution graph showing probabilities for $Z$ <marks>A1</marks>\n  ![Distribution Graph](https://pub-images.revisiondojo.com/plots/e793480f-4d18-4344-9235-db28a3a0fea2.png)\n\n- Calculate final probability: $0.268 + 0.357 + 0.234 = 0.859$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098144,
+        "content": "Given that a batch is not rejected, find the probability that exactly 16 components pass the test.",
+        "markscheme": "- Recognize conditional probability: $P(Y=16 \\mid Y \\geq 15) = \\frac{P(Y=16)}{P(Y \\geq 15)}$ <marks>M1</marks>\n\n- Substitute for $P(Y=16)$: $0.1299...$ <marks>A1</marks>\n\n- Substitute for $P(Y \\geq 15)$: $1 - 0.0260... = 0.9739...$ <marks>A1</marks>\n\n- Calculate probability: $\\frac{0.1299...}{0.9739...} = 0.133$ <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098145,
+        "content": "The factory wants to adjust the number of components in a batch, $m$, so that the variance of the number of components that pass is at least 3.5. Find the smallest value of $m$.",
+        "markscheme": "- Recognize binomial variance formula: $\\operatorname{Var}(Y) = m \\times 0.88 \\times 0.12 \\geq 3.5$ <marks>M1</marks>\n\n- Substitute and set up inequality: $0.1056m \\geq 3.5$ <marks>A1</marks>\n\n- Solve for $m$: $m \\geq 33.14...$ <marks>A1</marks>\n\n- State smallest integer value: $m = 34$ <marks>A1</marks>\n\n4 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1479213,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "82a8443c-180e-4434-be41-37bd851b436e",
+    "specification": "A Candy Store advertises free gifts to customers that collect three vouchers. The vouchers are placed at random into 10% of all candy bars sold at this store. Lisa buys some of these bars and she opens them one at a time to see if they contain a voucher. Let $$P(X = n)$$ be the probability that Lisa obtains her third voucher on the $$n^{th}$$ bar opened.\n(It is assumed that the probability that a candy bar contains a voucher stays at 10% throughout the question.)\n\nIt is given that $$P(X = n) = \\frac{{n^2 + an + b}}{{2000}} \\times 0.9^{n - 3}$$ for $$n \\geqslant 3, n \\in \\mathbb{N}$$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068557,
+        "content": "Show that ${\\text{P}}(X = 3) = 0.001$ and ${\\text{P}}(X = 4) = 0.0027$.",
+        "markscheme": "- Calculate P(X = 3): $$P(X = 3) = {(0.1)^3}$$ <marks>A1</marks>\n- $$= 0.001$$ <marks>AG</marks>\n- Calculate P(X = 4) by identifying valid sequences: $$P(X = 4) = P(VV\\bar{V}V) + P(V\\bar{V}VV) + P(\\bar{V}VVV)$$ <marks>M1</marks>\n- $$= 3 \\times {(0.1)^3} \\times 0.9$$ (or equivalent) <marks>A1</marks>\n- $$= 0.0027$$ <marks>AG</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068558,
+        "content": "Find the values of the constants $a$ and $b$.",
+        "markscheme": "**METHOD 1**\n- Attempt to form equations in $a$ and $b$: <marks>M1</marks>\n- Substitute $n=3$: $$\\frac{{9 + 3a + b}}{{2000}} = \\frac{1}{{1000}} \\Rightarrow 3a + b = - 7$$ <marks>A1</marks>\n- Substitute $n=4$: $$\\frac{{16 + 4a + b}}{{2000}} \\times \\frac{9}{{10}} = \\frac{{27}}{{10\\,000}} \\Rightarrow 4a + b = - 10$$ <marks>A1</marks>\n- Attempt to solve simultaneously: <marks>M1</marks>\n- State the values: $$a = - 3, b = 2$$ <marks>A1</marks>\n\n**METHOD 2**\n- State the probability function using binomial coefficients: $$P(X = n) = \\binom{n - 1}{2} \\times {0.1^3} \\times {0.9^{n - 3}}$$ <marks>M1</marks>\n- Expand the binomial coefficient: $$= \\frac{{(n - 1)(n - 2)}}{{2000}} \\times {0.9^{n - 3}}$$ <marks>M1 A1</marks>\n- Expand numerator: $$= \\frac{{{n^2} - 3n + 2}}{{2000}} \\times {0.9^{n - 3}}$$ <marks>A1</marks>\n- Compare coefficients to find $a$ and $b$: $$a = - 3, b = 2$$ <marks>A1</marks>\n\n5 marks total\n\n<note>Condone the absence of $0.9^{n - 3}$ in the determination of the values of $a$ and $b$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068559,
+        "content": "Deduce that ${\\frac{{P(X = n)}}{{P(X = n - 1)}} = \\frac{{0.9(n - 1)}}{{n - 3}}}$ for ${n > 3}$.",
+        "markscheme": "**METHOD 1**\n- **EITHER** State formula from Part 2: $${P}(X = n) = \\frac{{n^2 - 3n + 2}}{{2000}} \\\times {0.9^{n - 3}}$$ <marks>M1</marks>\n- **OR** Use binomial form: $${P}(X = n) = \\binom{n - 1}{2} \\\times {0.1^3} \\\times {0.9^{n - 3}}$$ <marks>M1</marks>\n- **THEN** Express $P(X=n)$: $${ = \\frac{{(n - 1)(n - 2)}}{{2000}} \\\times {0.9^{n - 3}}}$$ <marks>A1</marks>\n- Express $P(X=n-1)$: $${P}(X = n - 1) = \\frac{{(n - 2)(n - 3)}}{{2000}} \\\times {0.9^{n - 4}}$$ <marks>A1</marks>\n- Form the ratio: $${\\frac{{{\\\text{P}}(X = n)}}{{{\\\text{P}}(X = n - 1)}} = \\frac{{(n - 1)(n - 2)}}{{(n - 2)(n - 3)}} \\\times 0.9}$$ <marks>A1</marks>\n- Simplify to the final result: $${ = \\frac{{0.9(n - 1)}}{{n - 3}}}$$ <marks>AG</marks>\n\n**METHOD 2**\n- Form the ratio using the algebraic expression: $${\\frac{{{\\\text{P}}(X = n)}}{{{\\\text{P}}(X = n - 1)}} = \\frac{{\\frac{{n^2 - 3n + 2}}{{2000}} \\\times {{0.9}^{n - 3}}}}{{\\frac{{{{(n - 1)}^2} - 3(n - 1) + 2}}{{2000}} \\\times {{0.9}^{n - 4}}}}}$$ <marks>M1</marks>\n- Simplify terms: $${ = \\frac{{0.9({n^2} - 3n + 2)}}{{({n^2} - 5n + 6)}}}$$ <marks>A1 A1</marks>\n- Factorize numerator and denominator: $${ = \\frac{{0.9(n - 1)(n - 2)}}{{(n - 2)(n - 3)}}}$$ <marks>A1</marks>\n- Simplify to the final result: $${ = \\frac{{0.9(n - 1)}}{{n - 3}}}$$ <marks>AG</marks>\n\n4 marks total\n\n<note>Award A1 for a correct numerator and A1 for a correct denominator in the second method step.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068560,
+        "content": "(i)   Hence show that $X$ has two modes $m_1$ and $m_2$.\n(ii)   State the values of $m_1$ and $m_2$.",
+        "markscheme": "(i)\n- Attempt to solve for ratio equal to 1: $$\\frac{{0.9(n - 1)}}{{n - 3}} = 1$$ <marks>M1</marks>\n- Find the critical value: $$n = 21$$ <marks>A1</marks>\n- **Consider decreasing probability**: $$\\frac{{0.9(n - 1)}}{{n - 3}} < 1 \\Rightarrow n > 21$$ <marks>R1</marks>\n- **Consider increasing probability**: $$\\frac{{0.9(n - 1)}}{{n - 3}} > 1 \\Rightarrow n < 21$$ <marks>R1</marks>\n- Conclude that $X$ has two modes <marks>AG</marks>\n\n(ii)\n- State the modes: the modes are 20 and 21 <marks>A1</marks>\n\n5 marks total\n\n<note>Award R1 R1 for a clearly labelled graphical representation of the two inequalities (using $$\\frac{{{\\text{P}}(X = n)}}{{{\\text{P}}(X = n - 1)}}$$).</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456961,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8fc21c90-d4a6-46da-bd82-ccf74b35f4fc",
+    "specification": "A container holds 5 crimson discs, 10 azure discs and $m$ emerald discs. A disc is chosen at random and replaced. This procedure is repeated four times.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077342,
+        "content": "Write down the probability that the first disc chosen is crimson.",
+        "markscheme": "- State probability: $P(\\text{crimson}) = \\frac{5}{15 + m}$ <marks>A1</marks>\n\n1 mark total\n\n<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "direct_definition",
+              "label": "Direct Probability Definition",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Calculate total outcomes",
+                  "content": "First, we determine the total number of possible outcomes by finding the total number of discs in the container. We sum the crimson, azure, and emerald discs.\n\n$$\\text{Total discs} = 5 + 10 + m$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "5 + 10",
+                        "instructions": "Add the values:"
+                      },
+                      "ti84": {
+                        "expression": "5 + 10",
+                        "instructions": "Simply add the numbers:"
+                      },
+                      "desmos": {
+                        "expression": "5 + 10",
+                        "instructions": "Compute sum:"
+                      },
+                      "description": "Calculate the sum of the known disc quantities"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "5 crimson discs, 10 azure discs and $m$ emerald discs",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Simplify total count",
+                  "content": "Adding the known values gives the expression for the total number of outcomes.\n\n$$\\text{Total discs} = 15 + m$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify favorable outcomes",
+                  "content": "We are looking for the probability that the disc is **crimson**. Therefore, the number of favorable outcomes is the count of crimson discs.\n\n$$\\text{Favorable outcomes} = 5$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "5 crimson discs",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply probability definition",
+                  "content": "Using the direct definition of probability, we divide the number of favorable outcomes by the total number of outcomes.\n\n$$P(\\text{Event}) = \\frac{\\text{Number of favorable outcomes}}{\\text{Total number of outcomes}}$$ \n\nSubstituting our values:\n\n$$P(\\text{crimson}) = \\frac{5}{15 + m}$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:49:22.602Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077343,
+        "content": "Let $X$ be the number of crimson discs chosen. \nFind the smallest value of $m$ for which $\\text{Var}(X) < 0.6$.",
+        "markscheme": "- Recognize binomial distribution <marks>M1</marks>\n- *eg* $X \\sim B(n, p)$\n- State correct value for the complement of **their** $p$ (seen anywhere) <marks>A1</marks>\n- *eg* $1 - \\frac{5}{15 + m}, \\frac{10 + m}{15 + m}$\n- Substitute correctly into $\\text{Var}(X) = np(1 - p)$ <marks>A1</marks>\n- *eg* $4\\left( \\frac{5}{15 + m} \\right)\\left( \\frac{10 + m}{15 + m} \\right), \\frac{20(10 + m)}{(15 + m)^2} < 0.6$\n- Obtain critical value for $m$: $m > 12.2075$ <marks>A1</marks>\n- State smallest integer value: $m = 13$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461984,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9a510c3a-cca2-4c91-b158-8d228f99a133",
+    "specification": "A student throws a dart at a board with two regions. Let $A$ be the event that the dart lands in region 1, and $B$ be the event that the dart lands in region 2.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069023,
+        "content": "Given $P(A) = 0.4$, $P(B|A) = 0.5$, and $P(A|B) = 0.4$, find $P(A \\cup B)$.",
+        "markscheme": "- Attempt to find intersection: $P(A\\cap B) = P(B|A)P(A) = 0.5 \\times 0.4 = 0.2$ <marks>A1</marks>\n- Attempt to find $P(B)$: $P(A|B) = \\frac{P(A\\cap B)}{P(B)} \\Rightarrow 0.4 = \\frac{0.2}{P(B)} \\Rightarrow P(B) = 0.5$ <marks>A1</marks>\n- Use addition rule: $P(A\\cup B) = P(A) + P(B) - P(A\\cap B)$ <marks>M1</marks>\n- Substitute and calculate: $0.4 + 0.5 - 0.2 = 0.7$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "formula_approach",
+              "label": "Standard Formula Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the relevant formula",
+                  "content": "To find the probability of the union of two events, $P(A \\cup B)$, we use the addition rule found in the **Statistics** section of the data booklet. \n\nWe are given $P(A) = 0.4$, but we still need to calculate the values for $P(B)$ and the intersection $P(A \\cap B)$ before we can use this formula.",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate the intersection",
+                  "content": "First, we calculate the intersection $P(A \\cap B)$ using the conditional probability formula. Although the booklet shows the formula for $P(A|B)$, the relationship holds for $P(B|A)$ as well: $P(B|A) = \\frac{P(A \\cap B)}{P(A)}$.\n\nRearranging to solve for the intersection:\n$$P(A \\cap B) = P(A) \\times P(B|A)$$\n\nSubstituting the given values:\n$$P(A \\cap B) = 0.4 \\times 0.5 = 0.2$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "ti84": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "desmos": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "description": "Calculate intersection"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate P(B)",
+                  "content": "Next, we find $P(B)$ using the definition of conditional probability for $P(A|B)$.\n\nStarting with the formula $\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$, we rearrange it to solve for $P(B)$:\n$$P(B) = \\frac{P(A \\cap B)}{P(A|B)}$$\n\nSubstituting the intersection we just found ($0.2$) and the given value for $P(A|B)$ ($0.4$):\n$$P(B) = \\frac{0.2}{0.4} = 0.5$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "ti84": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "desmos": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "description": "Calculate P(B)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply the addition rule",
+                  "content": "Now that we have all the necessary components ($P(A)$, $P(B)$, and $P(A \\cap B)$), we substitute them into the addition rule equation:\n\n$$\\begin{aligned} P(A \\cup B) &= P(A) + P(B) - P(A \\cap B) \\\\ &= 0.4 + 0.5 - 0.2 \\\\ &= 0.7 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "ti84": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "desmos": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "description": "Calculate union"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Final Answer",
+                  "content": "The probability that the dart lands in region 1 or region 2 is $0.7$.\n\n$$P(A \\cup B) = 0.7$$"
+                }
+              ]
+            },
+            {
+              "id": "independence_recognition",
+              "label": "Independence Property",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze given probabilities",
+                  "content": "First, let's list the values provided in the question:\n\n- $$P(A) = 0.4$$\n- $$P(A|B) = 0.4$$\n- $$P(B|A) = 0.5$$\n\nThis question relates to **Topic 4.11: Conditional and independent probabilities**. A key observation here is comparing $P(A)$ and $P(A|B)$.",
+                  "highlights": [
+                    {
+                      "text": "Given $P(A) = 0.4$, $P(B|A) = 0.5$, and $P(A|B) = 0.4$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify independent events",
+                  "content": "Notice that the probability of $A$ occurring is the same whether or not $B$ has occurred:\n\n$$P(A) = 0.4 \\quad \\text{and} \\quad P(A|B) = 0.4$$\n\nSince $$P(A) = P(A|B)$$, the events $A$ and $B$ are **statistically independent**. This is a fundamental property of independence that allows us to solve the problem efficiently."
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Deduce P(B) using independence",
+                  "content": "Because the events are independent, the probability of $B$ occurring is not affected by whether $A$ has occurred. Therefore, $P(B)$ must equal $P(B|A)$:\n\n$$P(B) = P(B|A) = 0.5$$",
+                  "highlights": [
+                    {
+                      "text": "$$P(B|A) = 0.5$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the intersection",
+                  "content": "For independent events, the probability of the intersection is the product of individual probabilities. We calculate $P(A \\cap B)$:\n\n$$P(A \\cap B) = P(A) \\times P(B)$$\n\nSubstituting our values:\n\n$$P(A \\cap B) = 0.4 \\times 0.5 = 0.2$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "ti84": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "desmos": {
+                        "expression": "0.4 * 0.5",
+                        "instructions": "Calculate 0.4 * 0.5"
+                      },
+                      "description": "Calculate the intersection probability"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Apply addition rule",
+                  "content": "Now we use the addition rule formula from the data booklet to find the union of the events.\n\n$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(B)-\\mathrm{P}(A\\cap B)$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Calculate final answer",
+                  "content": "Substitute the values into the formula:\n\n$$\\begin{aligned} P(A \\cup B) &= 0.4 + 0.5 - 0.2 \\\\ &= 0.7 \\end{aligned}$$\n\nTherefore, the probability that the dart lands in region 1 or region 2 is $0.7$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "ti84": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "desmos": {
+                        "expression": "0.4 + 0.5 - 0.2",
+                        "instructions": "Calculate 0.4 + 0.5 - 0.2"
+                      },
+                      "description": "Calculate the final probability"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "venn_diagram",
+              "label": "Venn Diagram",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Strategy: Venn Diagram Approach",
+                  "content": "To find the probability of the union $P(A \\cup B)$ using a Venn Diagram, we need to determine the probability of three disjoint (non-overlapping) regions:\n1. The region \"A only\"\n2. The intersection $P(A \\cap B)$\n3. The region \"B only\"\n\nSumming these three regions will give us the total area of the union. This relates to **Topic 4: Statistics & Probability**, specifically working with Venn diagrams and conditional probability."
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Calculate the intersection",
+                  "content": "First, we find the intersection $P(A \\cap B)$. We are given $P(A) = 0.4$ and $P(B|A) = 0.5$. Using the conditional probability formula from the data booklet:\n\n$$P(B|A) = \\frac{P(A \\cap B)}{P(A)}$$\n\nRearranging to solve for the intersection:\n\n$$\\begin{aligned} P(A \\cap B) &= P(B|A) \\times P(A) \\\\ &= 0.5 \\times 0.4 \\\\ &= 0.2 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.5 * 0.4",
+                        "instructions": "Calculate 0.5 * 0.4"
+                      },
+                      "ti84": {
+                        "expression": "0.5 * 0.4",
+                        "instructions": "Calculate 0.5 * 0.4"
+                      },
+                      "desmos": {
+                        "expression": "0.5 * 0.4",
+                        "instructions": "Calculate 0.5 * 0.4"
+                      },
+                      "description": "Calculate intersection"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate P(B)",
+                  "content": "To find the \"B only\" region later, we first need the total probability $P(B)$. We are given $P(A|B) = 0.4$. Using the conditional probability formula again:\n\n$$P(A|B) = \\frac{P(A \\cap B)}{P(B)}$$\n\nSubstituting the values we know ($0.4$ and intersection $0.2$):\n\n$$\\begin{aligned} 0.4 &= \\frac{0.2}{P(B)} \\\\ P(B) &= \\frac{0.2}{0.4} \\\\ P(B) &= 0.5 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "ti84": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "desmos": {
+                        "expression": "0.2 / 0.4",
+                        "instructions": "Calculate 0.2 / 0.4"
+                      },
+                      "description": "Calculate P(B)"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$\\mathrm{P}(A|B)=\\frac{\\mathrm{P}(A\\cap B)}{\\mathrm{P}(B)}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Find disjoint regions",
+                  "content": "Now we calculate the probabilities for the specific regions of the Venn Diagram:\n\n1. **Intersection**: $P(A \\cap B) = 0.2$\n2. **A only**: $P(A) - P(A \\cap B) = 0.4 - 0.2 = 0.2$\n3. **B only**: $P(B) - P(A \\cap B) = 0.5 - 0.2 = 0.3$\n\nThese three values represent the non-overlapping parts of the circles in the Venn diagram.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.4-0.2",
+                        "instructions": "Subtract intersection from totals"
+                      },
+                      "ti84": {
+                        "expression": "0.4-0.2",
+                        "instructions": "Subtract intersection from totals"
+                      },
+                      "desmos": {
+                        "expression": "0.4-0.2",
+                        "instructions": "Subtract intersection from totals"
+                      },
+                      "description": "Calculate regions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Sum regions for Union",
+                  "content": "Finally, we find $P(A \\cup B)$ by summing the probabilities of these three disjoint regions:\n\n$$\\begin{aligned} P(A \\cup B) &= P(\\text{A only}) + P(\\text{intersection}) + P(\\text{B only}) \\\\ &= 0.2 + 0.2 + 0.3 \\\\ &= 0.7 \\end{aligned}$$\n\nThis method visualizes adding the area of the two circles without double-counting the intersection.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.2 + 0.2 + 0.3",
+                        "instructions": "Sum the three calculated probabilities"
+                      },
+                      "ti84": {
+                        "expression": "0.2 + 0.2 + 0.3",
+                        "instructions": "Sum the three calculated probabilities"
+                      },
+                      "desmos": {
+                        "expression": "0.2 + 0.2 + 0.3",
+                        "instructions": "Sum the three calculated probabilities"
+                      },
+                      "description": "Sum the regions"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:49:19.657Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1069024,
+        "content": "If the student repeated this experiment 50 times, what is the probability that it lands on the second region at least 20 times?",
+        "markscheme": "- Recognize that the number of times the dart lands in region 2 follows a binomial distribution $X \\sim \\text{B}(50, 0.5)$ <marks>M1</marks>\n- Calculate the probability: $P(X \\geq 20) \\approx 0.941$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457140,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c438f774-3886-468b-b285-e71b428b28fc",
+    "specification": "A game show uses a spinner divided into 8 equal sections, with 3 sections colored blue and 5 sections colored white. The spinner is spun 12 times in a single game, and each spin is independent. A player earns a point for each blue section spun. Let $X$ represent the number of points earned.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1027810,
+        "content": "Find the probability that the player earns exactly 4 points in the game.",
+        "markscheme": "recognizing binomial probability\n<marks>M1</marks>\n\ne.g. $X \\sim B\\left(12, \\frac{3}{8}\\right),\\binom{12}{4}\\left(\\frac{3}{8}\\right)^{4}\\left(\\frac{5}{8}\\right)^{8}$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $P(X=4)=\\binom{12}{4} \\times\\left(\\frac{3}{8}\\right)^{4} \\times\\left(\\frac{5}{8}\\right)^{8}=495 \\times 0.019775 \\times 0.059605 P(X=4)=0.292968$\n\nprobability $=0.293$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027811,
+        "content": "Find the expected number of points and the variance of $X$.",
+        "markscheme": "recognizing binomial expected value\n<marks>M1</marks>\n\ne.g. $E(X)=n p, 12 \\times \\frac{3}{8}$\n\n$E(X)=4.5$\n\nrecognizing binomial variance\n<marks>A1</marks>\n\ne.g. $\\operatorname{Var}(X)=n p(1-p), 12 \\times \\frac{3}{8} \\times \\frac{5}{8}$\n<marks>A1</marks>\n\n$\\operatorname{Var}(X)=2.8125$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027812,
+        "content": "Find the probability that the player earns at least 5 points. Include a probability distribution graph to illustrate your answer.",
+        "markscheme": "valid approach to find $P(X \\geq 5)$\n<marks>M1</marks>\n\ne.g. $P(X \\geq 5)=1-P(X \\leq 4)$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $P(X \\leq 4)=\\sum_{k=0}^{4}\\binom{12}{k}\\left(\\frac{3}{8}\\right)^{k}\\left(\\frac{5}{8}\\right)^{12-k}$\n\n$P(X \\leq 4)=0.432111$\n<marks>A1</marks>\n\n$P(X \\geq 5)=1-0.432111=0.567889$\n\nprobability $=0.568$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027813,
+        "content": "Given that the player earns at least 5 points, find the probability that they earn exactly 6 points.",
+        "markscheme": "recognizing conditional probability\n<marks>M1</marks>\n\ne.g. $P(X=6 \\mid X \\geq 5)=\\frac{P(X=6)}{P(X \\geq 5)}$\n\ncorrect value for $P(X=6)$\n<marks>A1</marks>\n\ne.g. $P(X=6)=\\binom{12}{6} \\times\\left(\\frac{3}{8}\\right)^{6} \\times\\left(\\frac{5}{8}\\right)^{6}=0.175781$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $\\frac{0.175781}{0.567889}=0.309496$\n\nprobability $=0.309$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027814,
+        "content": "The game show organizers want to adjust the number of spins, $n$, so that the probability of earning at least 5 points is at least 0.95 . Find the smallest value of $n$.",
+        "markscheme": "valid approach to find $P(X \\geq 5) \\geq 0.95$\n<marks>M1</marks>\n\ne.g. $X \\sim B\\left(n, \\frac{3}{8}\\right), P(X \\geq 5)=1-P(X \\leq 4)$\n\nset up inequality\n<marks>M1</marks>\n\ne.g. $1-\\sum_{k=0}^{4}\\binom{n}{k}\\left(\\frac{3}{8}\\right)^{k}\\left(\\frac{5}{8}\\right)^{n-k} \\geq 0.95$\n\nattempt to solve using trial and error\n<marks>A1</marks>\n\ne.g. for $n=17, P(X \\geq 5)=0.947115<0.95$; for $n=18, P(X \\geq 5)=0.964451 \\geq$ 0.95\n\n$n=18$\n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1411794,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "c7cf3d46-d850-4e3a-9766-7390e388a5b2",
+    "specification": "A survey finds that $25 \\%$ of customers at a bookstore purchase a novel. A random sample of 10 customers is selected. Let $Y$ represent the number of customers who purchase a novel.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1027804,
+        "content": "Find the probability that exactly 3 customers purchase a novel.",
+        "markscheme": "recognizing binomial probability\n<marks>M1</marks>\n\ne.g. $Y \\sim B(10,0.25),\\binom{10}{3}(0.25)^{3}(0.75)^{7}$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $P(Y=3)=\\binom{10}{3} \\times(0.25)^{3} \\times(0.75)^{7}$\n$P(Y=3)=0.250282$\n\nprobability $=0.250$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027805,
+        "content": "Find the probability that at least 2 customers purchase a novel.",
+        "markscheme": "valid approach to find $P(Y \\geq 2)$\n<marks>M1</marks>\n\ne.g. $P(Y \\geq 2)=1-P(Y \\leq 1)=1-[P(Y=0)+P(Y=1)]$\n\ncorrect substitution\n<marks>A1</marks>\n\ne.g. $P(Y=0)=(0.75)^{10}=0.056314$,\n\n$P(Y=1)=\\binom{10}{1} \\times 0.25 \\times(0.75)^{9}=0.187711$,\n\n$P(Y \\geq 2)=1-(0.056314+0.187711)=0.755975$\nprobability $=0.756 \\quad$ \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027806,
+        "content": "The bookstore wants to ensure that the probability of at least 2 customers purchasing a novel in a sample is at least 0.9. Find the smallest sample size $n$ required.",
+        "markscheme": "valid approach to find $P(Y \\geq 2) \\geq 0.9$\n<marks>M1</marks>\n\ne.g. $P(Y \\geq 2)=1-[P(Y=0)+P(Y=1)]=1-\\left[(0.75)^{n}+n \\times 0.25 \\times(0.75)^{n-1}\\right]$ \n\nset up inequality\n<marks>M1</marks>\n\ne.g. $1-\\left[(0.75)^{n}+n \\times 0.25 \\times(0.75)^{n-1}\\right] \\geq 0.9$\n\nsolving for smallest $n$\n<marks>A1</marks>\n\ne.g. trial values: for $n=11, P(Y \\geq 2)=0.892719<0.9$; for $n=12, P(Y \\geq 2)=$\n\n$$\n0.918123 \\geq 0.9\n$$\n\n$n=12$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1411792,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a94a7c74-76f0-4538-82fc-664d1843a154",
+    "specification": "The time, $T$ minutes, taken to complete a crossword puzzle can be modelled by a normal distribution with mean $\\mu$ and standard deviation $8.6$.\n\nIt is found that $30\\%$ of times taken to complete the crossword puzzle are longer than $36.8$ minutes.\n\nUse $\\mu=32.29$ in the remainder of the question.\n\nSix randomly chosen individuals complete the crossword puzzle.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069544,
+        "content": "Find the probability that a randomly chosen individual will take more than $30$ minutes to complete the crossword puzzle.",
+        "markscheme": "- Evidence of identifying the correct area under the normal curve <marks>M1</marks>\n\n- Calculate the probability: $P(T>30)=0.605$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award <marks>M1</marks> for a clearly labelled sketch.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069545,
+        "content": "By stating and solving an appropriate equation, show, correct to two decimal places, that $\\mu=32.29$.",
+        "markscheme": "- State the probability equation: $P(T \\leq 36.8) = 0.7$ <marks>A1</marks>\n\n- State a correct standardized equation: $\\frac{36.8-\\mu}{8.6} = 0.5244...$ <marks>A1</marks>\n\n- Attempt to solve the equation for $\\mu$ <marks>M1</marks>\n\n- Calculate the value: $\\mu = 36.8 - 0.5244... \\times 8.6 = 32.2902...$ <marks>A1</marks>\n\n- State the final answer: $\\mu = 32.29$ <marks>AG</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "standardization",
+              "label": "Standardization Approach",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the probability",
+                  "content": "We are given that $T$ follows a normal distribution with mean $\\mu$ and standard deviation $8.6$. The problem states that $30\\%$ of the times are *longer* than $36.8$ minutes.\n\nFirst, let's express this as a probability statement:\n$$P(T > 36.8) = 0.30$$\n\nSince the standard normal distribution table and calculator functions typically work with the area to the left (cumulative probability), we convert this to the probability of being *less than or equal to* $36.8$:\n$$P(T \\leq 36.8) = 1 - 0.30 = 0.70$$",
+                  "highlights": [
+                    {
+                      "text": "30% of times taken to complete the crossword puzzle are longer than 36.8 minutes",
+                      "location": "specification"
+                    },
+                    {
+                      "text": "standard deviation 8.6",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the standardized Z-score",
+                  "content": "Next, we find the standardized $Z$-score that corresponds to a cumulative probability of $0.70$. This is the value $z$ on a standard normal curve ($mean=0$, $SD=1$) such that $P(Z \\leq z) = 0.70$.\n\nUsing the inverse normal function on your calculator:",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "InvNorm(0.7)",
+                        "instructions": "Go to Statistics/Distribution mode. Select Inverse Normal. Set Area = 0.7, μ = 0, σ = 1."
+                      },
+                      "ti84": {
+                        "expression": "invNorm(0.7, 0, 1)",
+                        "instructions": "Press [2nd] [VARS] (DISTR), select 3:invNorm. Enter area: 0.7, μ: 0, σ: 1."
+                      },
+                      "desmos": {
+                        "expression": "inversecdf(normaldist(0,1), 0.7)",
+                        "instructions": "Type inversecdf(normaldist(0,1), 0.7)"
+                      },
+                      "description": "Calculate the inverse normal for an area of 0.7"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the Z-score value",
+                  "content": "The calculator gives a $Z$-score of approximately:\n$$z \\approx 0.5244$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Set up the standardization equation",
+                  "content": "We use the standardization formula, which relates the $Z$-score to the actual value $x$, the mean $\\mu$, and the standard deviation $\\sigma$:\n\n$$Z = \\frac{x - \\mu}{\\sigma}$$\n\nSubstitute the known values ($z \\approx 0.5244$, $x = 36.8$, and $\\sigma = 8.6$):\n\n$$0.5244 = \\frac{36.8 - \\mu}{8.6}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Solve for the mean",
+                  "content": "Now, we solve this algebraic equation for $\\mu$. Multiply both sides by $8.6$:\n\n$$\\begin{aligned} 0.5244 \\times 8.6 &= 36.8 - \\mu \\\\ 4.5098 &= 36.8 - \\mu \\end{aligned}$$\n\nRearrange to find $\\mu$:\n\n$$\\begin{aligned} \\mu &= 36.8 - 4.5098 \\\\ \\mu &\\approx 32.2902 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "36.8 - (0.5244 * 8.6)",
+                        "instructions": "Calculate the final value"
+                      },
+                      "ti84": {
+                        "expression": "36.8 - (0.5244 * 8.6)",
+                        "instructions": "Calculate the final value"
+                      },
+                      "desmos": {
+                        "expression": "36.8 - (0.5244 * 8.6)",
+                        "instructions": "Calculate the final value"
+                      },
+                      "description": "Calculate the mean"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "State the final answer",
+                  "content": "Rounding to two decimal places as required by the question:\n\n$$\\mu = 32.29$$\n\nThis matches the value we were asked to show."
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:43:04.810Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1069546,
+        "content": "Having spent $25$ minutes attempting the crossword puzzle, a randomly chosen individual had not yet completed the puzzle.\nFind the probability that this individual will take more than $30$ minutes to complete the crossword puzzle.",
+        "markscheme": "- Recognize conditional probability: $P(T>30 \\mid T \\geq 25)$ <marks>M1</marks>\n\n- State the correct expression: $\\frac{P(T>30 \\cap T \\geq 25)}{P(T \\geq 25)}$ <marks>A1</marks>\n\n- Substitute values: $\\frac{P(T>30)}{P(T \\geq 25)}=\\frac{0.6049...}{0.8016...}$ <marks>M1</marks>\n\n- Calculate the probability: $0.755$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069547,
+        "content": "Find the probability that at least five of them will take more than $30$ minutes to complete the crossword puzzle.",
+        "markscheme": "- Let $X$ represent the number of individuals out of the six who take more than $30$ minutes to complete the crossword puzzle\n\n- Recognize binomial distribution: $X \\sim B(6, 0.6049...)$ <marks>M1</marks>\n\n- Setup calculation: $P(X=5) + P(X=6)$ OR $1 - P(X\\leq 4)$ <marks>A1</marks>\n\n- Calculate the probability: $P(X\\geq 5) = 0.241$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069548,
+        "content": "Find the 86th percentile time to complete the crossword puzzle.",
+        "markscheme": "- Let $t_{0.86}$ be the 86th percentile\n\n- Attempt to use the inverse normal feature of a GDC to find $t_{0.86}$ <marks>M1</marks>\n\n- Calculate the percentile: $t_{0.86}=41.6$ minutes <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457335,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c0b91024-8a7e-4c73-b50e-4802a4b40592",
+    "specification": "An arcade runs a “mystery box” game. Each play yields a prize $Y$ (in euros) with the following distribution (independent plays):\n\\[\n\\begin{array}{c|cccc}\ny & 0 & 5 & 20 & 100\\\\ \\hline\nP(Y=y) & 0.70 & 0.20 & 0.09 & 0.01\n\\end{array}\n\\]\nTicket price is $c$ euros. A player’s net gain is $G=Y-c$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077420,
+        "content": "Compute $E(Y)$. Hence state the price $c$ that makes the game fair ($E(G)=0$).",
+        "markscheme": "- Calculate the expected value: $E(Y)=0(0.70)+5(0.20)+20(0.09)+100(0.01)=3.8$ euros <marks>M1</marks>\n- State the fair price: $c=3.8$ euros <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077421,
+        "content": "The arcade sets $c=4.50$. Find the arcade’s expected gain per play.",
+        "markscheme": "- Calculate expected gain: $E(G)=3.8-4.50=-0.70$ (player) $\\implies +0.70$ euros (arcade) per play <marks>M1 A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077422,
+        "content": "A “win” is defined as receiving a non-zero prize. Let $W$ be the number of wins in $n = 50$ plays.\n\nState the distribution of $W$.",
+        "markscheme": "- Calculate probability of a win: $P(\\text{win}) = P(Y > 0) = 0.20 + 0.09 + 0.01 = 0.30$\n- State the distribution: $W \\sim \\text{Bin}(50, 0.30)$ <marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077423,
+        "content": "Compute $P(W \\ge 20)$. (Use suitable technology and give a decimal approximation.)",
+        "markscheme": "- Calculate the probability: $P(W \\ge 20) = 1 - P(W \\le 19) \\approx 0.0848$ (from technology) <marks>M1 A1</marks>\n\n2 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077424,
+        "content": "Find $E(W)$ and $\\text{Var}(W)$.",
+        "markscheme": "- Calculate expected value: $E(W) = np = 50 \\times 0.30 = 15$\n- Calculate variance: $\\text{Var}(W) = np(1 - p) = 50 \\times 0.30 \\times 0.70 = 10.5$ <marks>M1 A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "binomial_formulas",
+              "label": "Binomial Distribution Formulas",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Calculate probability of success",
+                  "content": "First, we determine the probability of success, $p$, which corresponds to winning a prize (where $Y > 0$). We sum the probabilities for all non-zero prize values from the distribution table:\n\n$$p = P(Y=5) + P(Y=20) + P(Y=100)$$\n$$p = 0.20 + 0.09 + 0.01 = 0.30$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "0.20 + 0.09 + 0.01",
+                        "instructions": "Type the sum of the probabilities:"
+                      },
+                      "ti84": {
+                        "expression": "0.20 + 0.09 + 0.01",
+                        "instructions": "Type the sum of the probabilities:"
+                      },
+                      "desmos": {
+                        "expression": "0.20 + 0.09 + 0.01",
+                        "instructions": "Type the sum of the probabilities:"
+                      },
+                      "description": "Calculate sum of probabilities"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "0.20",
+                      "index": 0,
+                      "location": "specification"
+                    },
+                    {
+                      "text": "0.09",
+                      "index": 0,
+                      "location": "specification"
+                    },
+                    {
+                      "text": "0.01",
+                      "index": 0,
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify binomial distribution",
+                  "content": "Since $W$ represents the number of wins in $n=50$ independent plays (as implied by the context of this question part), $W$ follows a binomial distribution with parameters $n=50$ and $p=0.30$.\n\n$$W \\sim B(50, 0.30)$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate expected value",
+                  "content": "We use the expected value formula for a binomial distribution from the data booklet:\n\n$$E(W) = np$$\n\nSubstituting our values:\n\n$$E(W) = 50 \\times 0.30 = 15$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "50 * 0.30",
+                        "instructions": "Calculate n times p:"
+                      },
+                      "ti84": {
+                        "expression": "50 * 0.30",
+                        "instructions": "Calculate n times p:"
+                      },
+                      "desmos": {
+                        "expression": "50 * 0.30",
+                        "instructions": "Calculate n times p:"
+                      },
+                      "description": "Calculate expected value"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "Binomial: $\\mathrm{E}(X)=np$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate variance",
+                  "content": "Next, we calculate the variance using the formula from the data booklet:\n\n$$\\text{Var}(W) = np(1 - p)$$\n\nSubstituting $n=50$ and $p=0.30$:\n\n$$\\begin{aligned} \\text{Var}(W) &= 50 \\times 0.30 \\times (1 - 0.30) \\\\ &= 15 \\times 0.70 \\\\ &= 10.5 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "50 * 0.30 * (1 - 0.30)",
+                        "instructions": "Calculate np(1-p):"
+                      },
+                      "ti84": {
+                        "expression": "50 * 0.30 * (1 - 0.30)",
+                        "instructions": "Calculate np(1-p):"
+                      },
+                      "desmos": {
+                        "expression": "50 * 0.30 * (1 - 0.30)",
+                        "instructions": "Calculate np(1-p):"
+                      },
+                      "description": "Calculate variance"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$\\mathrm{Var}(X)=np(1-p)$$",
+                      "location": "data_booklet",
+                      "sectionName": "Statistics"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State final answer",
+                  "content": "The expected number of wins and the variance are:\n\n$$E(W) = 15$$\n$$\\text{Var}(W) = 10.5$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:51:27.310Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1077425,
+        "content": "Find $E(Y \\mid Y>0)$.",
+        "markscheme": "- Formulate conditional expectation: $E(Y \\mid Y>0)=\\dfrac{5(0.20)+20(0.09)+100(0.01)}{0.30}$ <marks>M1</marks>\n- Substitute values: $\\dfrac{3.8}{0.30}$ <marks>A1</marks>\n- Calculate final value: $12.\\overline{6}$ euros <marks>A1</marks>\n\n3 marks total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077426,
+        "content": "In a $50$-play session at $c=4.50$, exactly $20$ wins occurred. Find the arcade’s expected net revenue.",
+        "markscheme": "- Calculate payout and revenue: $\\text{Payout} = 20 \\times 12.\\overline{6} = 253.\\overline{3}$ euros; $\\text{Revenue} = 50 \\times 4.50 = 225$ euros <marks>M1</marks>\n- Calculate net revenue: $225 - 253.\\overline{3} \\approx -28.33$ euros <marks>A1</marks>\n\n2 marks total",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462037,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c58298b4-c0f6-4937-925d-f1a5134c76a7",
+    "specification": "A basketball player has a 0.7 probability of making a free throw. During a practice session, the player attempts 8 free throws. Let $Z$ represent the number of successful free throws.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077580,
+        "content": "Find the variance of $Z$.",
+        "markscheme": "- Recognize binomial variance <marks>M1</marks>\n\n  e.g. $\\operatorname{Var}(Z)=n p(1-p), Z \\sim B(8,0.7)$\n\n- Correct substitution <marks>A1</marks>\n\n  e.g. $\\operatorname{Var}(Z)=8 \\times 0.7 \\times 0.3$\n\n- Calculate variance <marks>A1</marks>\n\n  $\\operatorname{Var}(Z)=1.68$\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077581,
+        "content": "Find the probability that the player makes at least 6 free throws. Include a probability distribution graph to illustrate your answer.",
+        "markscheme": "- Recognize valid approach to find $P(Z \\geq 6)$ <marks>M1</marks>\n\n  e.g. $P(Z \\geq 6)=P(Z=6)+P(Z=7)+P(Z=8)$\n\n- Correct substitution of probabilities <marks>A1</marks>\n\n  $P(Z=6)=\\binom{8}{6} \\times(0.7)^{6} \\times(0.3)^{2} \\approx 0.296475$\n\n  $P(Z=7)=\\binom{8}{7} \\times(0.7)^{7} \\times(0.3)^{1} \\approx 0.197650$\n\n  $P(Z=8)=(0.7)^{8} \\approx 0.057648$\n\n  $P(Z \\geq 6)=0.296475+0.197650+0.057648=0.551773$\n\n- Calculate final probability <marks>A1</marks>\n\n  probability $=0.552$\n\n- Graph illustrating $P(Z \\geq 6)$:\n\n  ![Probability Distribution Graph](https://pub-images.revisiondojo.com/plots/f109dab5-2ba4-44e7-8863-01d3000064c1.png)\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077582,
+        "content": "Given that the player makes at least 6 free throws, find the probability that exactly 7 free throws are made.",
+        "markscheme": "- Recognize conditional probability <marks>M1</marks>\n\n  e.g. $P(Z=7 \\mid Z \\geq 6)=\\frac{P(Z=7)}{P(Z \\geq 6)}$\n\n- Correct value for $P(Z=7)$ (seen in part 2) <marks>A1</marks>\n\n  e.g. $P(Z=7)=0.197650$\n\n- Correct substitution <marks>A1</marks>\n\n  e.g. $\\frac{0.197650}{0.551773}$\n\n- Calculate final probability <marks>A1</marks>\n\n  probability $=0.358$\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462148,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d015b1f9-7fd4-4ffb-96e6-0b2f2c93bd64",
+    "specification": "A game involves rolling a fair six-sided die 5 times. A roll is considered a \"success\" if the result is a 3 or a 4. Let $Z$ be the number of successes.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1098081,
+        "content": "Write down the probability of a success on a single roll.",
+        "markscheme": "- State the probability of success: $P(\\text{success}) = \\frac{2}{6} = \\frac{1}{3}$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098082,
+        "content": "Find the variance of $Z$.",
+        "markscheme": "- Recognize binomial variance <marks>M1</marks>\n\n  e.g. $\\text{Var}(Z) = np(1-p)$ where $Z \\sim B\\left(5, \\frac{1}{3}\\right)$\n\n- Substitute correct values <marks>A1</marks>\n\n  e.g. $\\text{Var}(Z) = 5 \\times \\frac{1}{3} \\times \\frac{2}{3}$\n\n- Calculate the variance: $\\text{Var}(Z) = \\frac{10}{9} \\approx 1.11$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1098083,
+        "content": "Find the probability that there are at most 2 successes.",
+        "markscheme": "- Recognize binomial probability for $P(Z \\leq 2)$ <marks>M1</marks>\n\n  e.g. $P(Z \\leq 2) = P(Z=0) + P(Z=1) + P(Z=2)$\n\n- Substitute correct values <marks>A1</marks>\n\n  e.g. $P(Z=0) = \\binom{5}{0} \\left(\\frac{1}{3}\\right)^{0} \\left(\\frac{2}{3}\\right)^{5} \\approx 0.131687$\n\n  $P(Z=1) = \\binom{5}{1} \\left(\\frac{1}{3}\\right)^{1} \\left(\\frac{2}{3}\\right)^{4} \\approx 0.329218$\n\n  $P(Z=2) = \\binom{5}{2} \\left(\\frac{1}{3}\\right)^{2} \\left(\\frac{2}{3}\\right)^{3} \\approx 0.329218$\n\n- Calculate final probability: $P(Z \\leq 2) \\approx 0.790$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1479180,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e52c075a-9118-481a-b5f2-ece0c9d46fd2",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077505,
+        "content": "Emily and Olivia are competing in a javelin-throwing competition.\n\nThe distances, $E$ metres, thrown by Emily can be modelled by a normal distribution with mean $56.5$ and standard deviation $3$.\n\nThe distances, $O$ metres, thrown by Olivia can be modelled by a normal distribution with mean $57.5$ and standard deviation $1.8$.\n\nIn the first round of competition, each competitor must have five throws. To qualify for the next round of competition, a competitor must record at least one throw of $60$ metres or greater in the first round.\n\nFind the probability that only one of Emily or Olivia qualifies for the next round of competition.",
+        "markscheme": "- **State** distribution for Emily: $E \\sim N(56.5, 3^2)$\n- **Calculate** probability for Emily: $P(E \\geq 60) = 0.1216\\dots$ <marks>A1</marks>\n- **State** distribution for Olivia: $O \\sim N(57.5, 1.8^2)$\n- **Calculate** probability for Olivia: $P(O \\geq 60) = 0.0824\\dots$ <marks>A1</marks>\n- **Recognise** binomial distribution with $n=5$ <marks>M1</marks>\n- Let $N_E$ represent the number of Emily’s throws that are $60$ metres or greater, so $N_E \\sim B(5, 0.1216\\dots)$\n- **Calculate** probability Emily qualifies: either $P(N_E \\geq 1) = 0.4772\\dots$ or $P(N_E = 0) = 0.5227\\dots$ <marks>A1</marks>\n- Let $N_O$ represent the number of Olivia’s throws that are $60$ metres or greater, so $N_O \\sim B(5, 0.0824\\dots)$\n- **Calculate** probability Olivia qualifies: either $P(N_O \\geq 1) = 0.3495\\dots$ or $P(N_O = 0) = 0.6504\\dots$ <marks>A1</marks>\n\n**EITHER**\n- Uses $P(N_E \\geq 1)P(N_O = 0) + P(N_O \\geq 1)P(N_E = 0)$ <marks>M1</marks>\n- $P(\\\text{one of Emily or Olivia qualify}) = 0.4772\\dots \\\times 0.6504\\dots + 0.3495\\dots \\\times 0.5227\\dots$\n\n**OR**\n- Uses $P(N_E \\geq 1) + P(N_O \\geq 1) - 2 \\\times P(N_E \\geq 1) \\\times P(N_O \\geq 1)$ <marks>M1</marks>\n- $P(\\\text{one of Emily or Olivia qualify}) = 0.4772\\dots + 0.3495\\dots - 2 \\\times 0.4772\\dots \\\times 0.3495\\dots$\n\n**THEN**\n- **Calculate** final result: $0.4931\\dots$\n- $=0.493$ <marks>A1</marks>\n\n<note>M marks are not dependent on the previous A marks.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462084,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e5b0aa96-8598-444e-be15-7f9ffd70da9e",
+    "specification": "A six-sided biased cube is weighted in such a way that the probability of obtaining a \"six\" is $\\frac{7}{10}$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1076905,
+        "content": "The cube is tossed five times. Find the probability of obtaining at most three \"sixes\".",
+        "markscheme": "recognition of binomial <marks>M1</marks>\n$X \\sim B(5, 0.7)$\nattempt to find $P(X \\le 3)$ <marks>M1</marks>\n$= 0.472$ ($0.47178$) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1076906,
+        "content": "The cube is tossed five times. Find the probability of obtaining the third \"six\" on the fifth toss.",
+        "markscheme": "recognition of 2 sixes in 4 tosses <marks>M1</marks>\n$P(\\text{3rd six on 5th toss}) = \\binom{4}{2} (0.7)^2 (0.3)^2 \\times 0.7$ <marks>A1</marks>\n$= 0.185$ ($0.18522$) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1461652,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ead3689c-8887-4c86-abaa-b1fc1297362a",
+    "specification": "Consider two independent events $E$ and $F$ where $P(E) = 0.5$ and $P(F) = 0.3$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077536,
+        "content": "Calculate the probability of the intersection of events $E$ and $F$.",
+        "markscheme": "- State formula for independent events: $P(E \\cap F) = P(E) \\times P(F)$ <marks>M1</marks>\n- Substitute values: $P(E \\cap F) = 0.5 \\times 0.3= 0.15$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077537,
+        "content": "Let $C$ be the number of chocolate chips on a cookie that is normally distributed with mean $\\mu =25$ and standard deviation of $\\sigma$. The probability that a cookie has less than $22$ chocolate chips is equal to $P(E\\cap F)$. Find the value of $\\sigma$.",
+        "markscheme": "- Calculate z-score using inverse normal distribution: $z \\approx -1.0364$ <marks>A1</marks>\n- Substitute values into standardization formula: $-1.0364 \\approx z = \\frac{22-25}{\\sigma} = \\frac{-3}{\\sigma}$ <marks>M1</marks>\n- Calculate $\\sigma$: $\\sigma \\approx 2.89$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077538,
+        "content": "There are 10 cookies. What is the probability that none of them have less than 22 chocolate chips?",
+        "markscheme": "- Recognize binomial distribution: $X \\sim B(n=10, p=0.15)$ <marks>M1</marks>\n- Calculate probability: $P(X=0) \\approx 0.197$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077539,
+        "content": "Find the standard deviation of the number of cookies that have less than 22 chocolate chips.",
+        "markscheme": "- Calculate variance: $V(X) = np(1-p) = 10 \\times 0.15 \\times 0.85 = 1.275$ <marks>M1 A1</marks>\n- Calculate standard deviation: $\\sqrt{V(X)} = \\sqrt{1.275} \\approx 1.129$ <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462111,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f64683d4-dcba-4530-b544-9bcd3a9b3f33",
+    "specification": "A student is playing with cards of 4 colors: Blue, Green, Orange and Red. Let $B, G, O$ and $R$ be the events of getting a Blue, Green, Orange and Red card respectively. There are 7 blue cards in the deck, twice as many green cards as blue cards, three times as many orange cards as blue cards, and the same number of red cards as blue cards. There are 15 cards that have other colors.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1077492,
+        "content": "Find $P(O)$.",
+        "markscheme": "- Calculate total number of cards: $7 \\text{ (blue)} + 14 \\text{ (green)} + 21 \\text{ (orange)} + 7 \\text{ (red)} + 15 \\text{ (others)} = 64$\n- Use probability formula: $P(O)=\\frac{n(O)}{n(S)}=\\frac{21}{64}$ <marks>M1</marks>\n- State final answer: $\\frac{21}{64} = 0.328125 \\approx 0.328$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077493,
+        "content": "Calculate the probability of pulling a blue card or an orange card.",
+        "markscheme": "- State relationship for mutually exclusive events: $P(B\\cup O)=P(B)+P(O)$\n- Substitute values: $P(B)+P(O)=\\frac{7}{64}+\\frac{21}{64}$ <marks>M1</marks>\n- Calculate final probability: $\\frac{28}{64} = \\frac{7}{16} = 0.4375$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077494,
+        "content": "The student asks 20 friends to each pick a card at random, note the color, and replace it in the deck. What is the probability that at least 5 of them selected a blue or an orange card?",
+        "markscheme": "- Let $X$ be the number of friends selecting a blue or orange card.\n- Recognize binomial distribution $X \\sim \\text{B}(20, 0.4375)$ <marks>M1</marks>\n- Set up calculation for at least 5 friends: $P(X \\ge 5)$ or $1 - P(X \\le 4)$ <marks>A1</marks>\n- Calculate result: $0.975$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1077495,
+        "content": "What is the expected number of friends selecting an orange or blue card?",
+        "markscheme": "- State expected value formula: $E(X) = np$ <marks>M1</marks>\n- Calculate value: $E(X)=20\\times0.4375=8.75$ <marks>A1</marks>\n\n2 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462074,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

@@ -1,0 +1,2323 @@
+[
+  {
+    "id": "06cec6d7-f49a-4cc4-9cc5-15af5ae9b242",
+    "specification": "Consider the function $f(x) = 3 \\sin(kx + \\frac{\\pi}{4}) - 1$",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1065868,
+        "content": "For the function $f(x)$ find the amplitude of the function.",
+        "markscheme": "- Amplitude is $|3|=3$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1065869,
+        "content": "Determine the value of $k$ such that $f(x)$ has a period of $12\\pi$",
+        "markscheme": "- Period of $f(x)$ is $\\frac{2\\pi}{|k|}=12\\pi$ <marks>M1</marks>\n\n- Hence $|k|=\\frac{1}{6}$ such that $k=\\frac{1}{6}$ or $k=-\\frac{1}{6}$ <marks>A1</marks> <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1065870,
+        "content": "Find the $x$-coordinates of the minima and maxima of the function $f(x)$ within a period of $12\\pi$ and $k>0$ under the domain $x\\in[0,2\\pi]$",
+        "markscheme": "- For maximum where $k=\\frac{1}{6}$ we have that $\\sin(\\frac{x}{6} + \\frac{\\pi}{4}) = 1$ <marks>M1</marks>\n\n- Hence $\\frac{x}{6} + \\frac{\\pi}{4} = \\frac{\\pi}{2} + 2n\\pi \\implies \\frac{x}{6} = \\frac{\\pi}{2}-\\frac{\\pi}{4} + 2n\\pi = \\frac{\\pi}{4}+2n\\pi$ <marks>A1</marks>\n\n- Hence $x=\\frac{3\\pi}{2}+12n\\pi \\implies \\frac{3\\pi}{2}$ under our domain restriction leads to a maximum <marks>A1</marks>\n\n- For minimum: $\\sin(\\frac{x}{6} + \\frac{\\pi}{4}) = -1 \\implies \\frac{x}{6} + \\frac{\\pi}{4} = \\frac{3\\pi}{2} + 2n\\pi$ <marks>M1</marks>\n\n- Hence $\\frac{x}{6}=\\frac{5\\pi}{4}+2n\\pi \\implies x=\\frac{30\\pi}{4}+12n\\pi$ <marks>A1</marks>\n\n- Hence no minimum value of $x$ under our domain restriction <marks>A1</marks>\n\n6 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455958,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "0d25c7b7-7b13-4a21-99a6-27b6d3f2ea62",
+    "specification": "Solve the following equations in the interval $0^{\\circ} \\leq x \\leq 360^{\\circ}$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040806,
+        "content": "$$\\sin 2 x=\\frac{1}{2}$$",
+        "markscheme": "For $\\sin 2 x=\\frac{1}{2}$\n\nThe general solution is $2 x=30^{\\circ}+360^{\\circ} k$ or $x=15^{\\circ}+180^{\\circ} k$\n<marks>M1</marks>\n\nThen solution is $x=15^{\\circ}$ and $x=195^{\\circ}$\n\n\nAlso the general solution is $2 x=150^{\\circ}+360^{\\circ} k$ or $x=75^{\\circ}+180^{\\circ} k$ \n\nThen solution is $x=75^{\\circ}$ and $x=255^{\\circ}$\n\nSolutions are $x=15^{\\circ}, x=75^{\\circ}, x=195^{\\circ}, x=255^{\\circ}$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040807,
+        "content": "$$\\cos 2 x=\\frac{\\sqrt{3}}{2}$$",
+        "markscheme": "For $\\cos 2 x=\\frac{1}{2}$\n\nThe general solution is $2 x=30^{\\circ}+360^{\\circ} k$ or $x=15^{\\circ}+180^{\\circ} k$\n<marks>M1</marks>\n\nThen solution is $x=15^{\\circ}$ and $x=195^{\\circ}$\n\nAlso the general solution is $2 x=-30^{\\circ}+360^{\\circ} k$ or $x=-15^{\\circ}+180^{\\circ} k$ \n\nThen solution is $x=165^{\\circ}$ and $x=345^{\\circ}$\n\nSolutions are $x=15^{\\circ}, x=165^{\\circ}, x=195^{\\circ}, x=345^{\\circ}$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423496,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "0e7b47b5-6a03-422e-ac39-d207337b3e03",
+    "specification": "The function  \n\\[\nf(x)=2\\sin(2x-\\tfrac{\\pi}{3})\n\\]\nis defined for \\(0\\le x\\le2\\pi\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1057405,
+        "content": "State the amplitude and period of \\(f\\).",
+        "markscheme": "- Amplitude = 2. <marks>A1</marks>  \n- Period =\\(\\dfrac{2\\pi}{2}=\\pi\\). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057406,
+        "content": "Determine the \\(x\\)-intercepts of \\(f\\) in the given interval, in exact form.",
+        "markscheme": "- \\(f(x)=0\\Rightarrow\\sin(2x-\\tfrac{\\pi}{3})=0.\\)<marks>M1</marks>  \n- \\(2x-\\tfrac{\\pi}{3}=n\\pi\\Rightarrow x=\\dfrac{n\\pi}{2}+\\dfrac{\\pi}{6},\\;n\\in\\mathbb{Z}.\\)<marks>M1</marks>  \n- For \\(0\\le x\\le2\\pi\\): \\(x=\\tfrac{\\pi}{6},\\tfrac{2\\pi}{3},\\tfrac{7\\pi}{6},\\tfrac{5\\pi}{3}.\\)<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057407,
+        "content": "Find the coordinates of the first maximum point of \\(f\\).",
+        "markscheme": "- Maximum when \\(\\sin(2x-\\tfrac{\\pi}{3})=1.\\)<marks>M1</marks>  \n- \\(2x-\\tfrac{\\pi}{3}=\\tfrac{\\pi}{2}\\Rightarrow x=\\tfrac{5\\pi}{12}.\\)  \n\\(f_{\\max}=2.\\) Hence \\((\\tfrac{5\\pi}{12},\\,2)\\). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057408,
+        "content": "Solve, for \\(0\\le x\\le2\\pi\\), the equation  \n\\[\n2\\sin(2x-\\tfrac{\\pi}{3})=1.\n\\]  \nGive exact solutions.",
+        "markscheme": "- \\(\\sin(2x-\\tfrac{\\pi}{3})=\\tfrac{1}{2}.\\)<marks>M1</marks>  \n- \\(2x-\\tfrac{\\pi}{3}=\\tfrac{\\pi}{6}\\) or \\(\\tfrac{5\\pi}{6}\\). <marks>M1</marks>  \n- \\(x=\\tfrac{\\pi}{4},\\,\\tfrac{7\\pi}{12}\\).  \nNext cycle (+ π) ⇒ \\(x=\\tfrac{5\\pi}{4},\\,\\tfrac{19\\pi}{12}.\\)<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057409,
+        "content": "Sketch one full period of \\(y=f(x)\\), clearly indicating amplitude, period, and intercepts.",
+        "markscheme": "- Correct sinusoidal shape, amplitude 2, period π. <marks>M1</marks>  \n- Starts at phase shift \\(\\tfrac{\\pi}{6}\\) with intercept 0, passes through maxima/minima at correct positions. <marks>A1</marks>  \n- All key points (intercepts, peaks, troughs) correctly labelled and scaled. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1447962,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "1d95d3e0-ba3f-40c8-83ca-1b0673d7dd92",
+    "specification": "Consider the equation\n\\[\n2\\cos(2x)=3\\sin x-1,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062502,
+        "content": "Show that the equation may be written as\n\\[\n4\\cos^2x+1-3\\sin x=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(2(2\\cos^2x-1)=3\\sin x-1\\Rightarrow4\\cos^2x-2=3\\sin x-1.\\) <marks>M1</marks>  \n- Rearrange: \\(4\\cos^2x+1-3\\sin x=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062503,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(4(1-\\sin^2x)+1-3\\sin x=0\\Rightarrow4-4\\sin^2x+1-3\\sin x=0.\\)  \n  So \\(4\\sin^2x+3\\sin x-5=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062504,
+        "content": "Solve \\(4\\sin^2x+3\\sin x-5=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Quadratic formula:  \n  \\(\\displaystyle \\sin x=\\frac{-3\\pm\\sqrt{9-4(4)(-5)}}{8}\n  =\\frac{-3\\pm\\sqrt{9+80}}{8}\n  =\\frac{-3\\pm\\sqrt{89}}{8}.\\) <marks>M1</marks>  \n- Both values lie in \\((-1,1)\\), so both are admissible. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062505,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- For \\(\\displaystyle\\sin x=\\frac{-3+\\sqrt{89}}{8}\\), solutions in \\([0,2\\pi)\\):  \n  \\(x=\\arcsin\\!\\Bigl(\\frac{-3+\\sqrt{89}}{8}\\Bigr),\\quad\n   x=\\pi-\\arcsin\\!\\Bigl(\\frac{-3+\\sqrt{89}}{8}\\Bigr).\\) <marks>M1</marks>  \n- For \\(\\displaystyle\\sin x=\\frac{-3-\\sqrt{89}}{8}\\), solutions:  \n  \\(x=\\arcsin\\!\\Bigl(\\frac{-3-\\sqrt{89}}{8}\\Bigr)\\) (a negative value, so its principal value lies in the 4th quadrant) and  \n  \\(x=\\pi-\\arcsin\\!\\Bigl(\\frac{-3-\\sqrt{89}}{8}\\Bigr)\\) (in the 3rd quadrant).  \n  Any correct quadrant-based expressions equivalent to these earn the marks. <marks>M1</marks>  \n- State all four solutions symbolically (no decimal rounding required). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062506,
+        "content": "Sketch the graphs of \\(y=2\\cos(2x)\\) and \\(y=3\\sin x-1\\) for \\(0\\le x\\le2\\pi\\), indicating approximate intersection points corresponding to your solutions from part 4.",
+        "markscheme": "- Sketch \\(y=2\\cos(2x)\\) with amplitude 2 and period \\(\\pi.\\) <marks>M1</marks>  \n- Sketch \\(y=3\\sin x-1\\) with amplitude 3 and vertical shift \\(-1\\). <marks>A1</marks>  \n- Place four intersection points in positions qualitatively consistent with the four analytical solutions. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454708,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "229c182d-3666-44be-92f1-3a6462e2a95f",
+    "specification": "Consider the equation  \n\\[\n2\\cos(2x)=\\sin(x)+1,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1057410,
+        "content": "Show that the equation may be written as  \n\\[\n4\\cos^2x-\\sin x-3=0.\n\\]",
+        "markscheme": "- Use double–angle identity:  \\(\\cos(2x)=2\\cos^2x-1.\\)  <marks>M1</marks>  \n- Substitute into \\(2\\cos(2x)=\\sin x+1\\Rightarrow4\\cos^2x-2=\\sin x+1.\\)  <marks>M1</marks>  \n- Rearrange to \\(4\\cos^2x-\\sin x-3=0.\\)  <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057411,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\)  <marks>M1</marks>  \n- Substitution gives \\(4(1-\\sin^2x)-\\sin x-3=0\\Rightarrow4\\sin^2x+\\sin x-1=0.\\)  <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057412,
+        "content": "Solve \\(4\\sin^2x+\\sin x-1=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- \\(\\sin x=\\dfrac{-1\\pm\\sqrt{1-4(4)(-1)}}{8}\n=\\dfrac{-1\\pm\\sqrt{17}}{8}.\\)  <marks>M1A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057413,
+        "content": "Determine all exact values of \\(x\\) in the given interval that satisfy the original equation.",
+        "markscheme": "- Numerical check: \\(\\sin x=\\dfrac{-1+\\sqrt{17}}{8}\\approx0.390\\) valid;  \n\\(\\sin x=\\dfrac{-1-\\sqrt{17}}{8}\\approx-0.640\\) also valid. <marks>M1</marks>  \n- Case 1: \\(\\sin x=\\dfrac{-1+\\sqrt{17}}{8}\\Rightarrow \nx=\\arcsin\\!\\Bigl(\\tfrac{-1+\\sqrt{17}}{8}\\Bigr),\\ \\pi-\\arcsin\\!\\Bigl(\\tfrac{-1+\\sqrt{17}}{8}\\Bigr).\\) <marks>M1A1</marks>  \n- Case 2: \\(\\sin x=\\dfrac{-1-\\sqrt{17}}{8}\\Rightarrow \nx=\\pi+\\arcsin\\!\\Bigl(\\tfrac{-1-\\sqrt{17}}{8}\\Bigr),\\ 2\\pi-\\arcsin\\!\\Bigl(\\tfrac{-1-\\sqrt{17}}{8}\\Bigr).\\) <marks>M1A1</marks>  \n- Four exact solutions in symbolic form (no decimal approximations accepted).",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057414,
+        "content": "Sketch the graphs of \\(y=2\\cos(2x)\\) and \\(y=\\sin x+1\\) for \\(0\\le x\\le2\\pi\\) on the same axes,  \nindicating approximate points of intersection corresponding to your algebraic solutions.",
+        "markscheme": "- Correct shape and period for \\(y=2\\cos(2x)\\) (period = π, amplitude = 2). <marks>M1</marks>  \n- Correct shape and midline for \\(y=\\sin x+1\\). <marks>A1</marks>  \n- Intersections marked in appropriate quadrants consistent with part (d). <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1447963,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "29d4aaa5-d9d5-4366-a3a6-4b617fbdf7e3",
+    "specification": "Consider the equation\n\\[\n3\\sin(2x)=\\cos x+2,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062482,
+        "content": "Show that the equation may be written as\n\\[\n3\\sin x\\cos x-\\cos x-2=0.\n\\]",
+        "markscheme": "- Use \\(\\sin(2x)=2\\sin x\\cos x.\\) <marks>M1</marks>  \n- Substitute: \\(3(2\\sin x\\cos x)=\\cos x+2\\Rightarrow6\\sin x\\cos x=\\cos x+2.\\) <marks>M1</marks>  \n- Rearrange: \\(6\\sin x\\cos x-\\cos x-2=0\\), then divide through by 2 to obtain any equivalent simplified form such as \\(3\\sin x\\cos x-\\tfrac12\\cos x-1=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062483,
+        "content": "Factor the left-hand side to show that\n\\[\n\\cos x(6\\sin x-1)=2.\n\\]",
+        "markscheme": "- From \\(6\\sin x\\cos x=\\cos x+2\\), bring terms together: \\(6\\sin x\\cos x-\\cos x=2.\\) <marks>M1</marks>  \n- Factor: \\(\\cos x(6\\sin x-1)=2.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062484,
+        "content": "Explain why \\(|\\cos x|\\le1\\) implies \\(|6\\sin x-1|\\ge 2\\), and hence deduce a quadratic inequality for \\(\\sin x\\).",
+        "markscheme": "- From \\(\\cos x(6\\sin x-1)=2\\), divide by \\(\\cos x\\) (excluding \\(\\cos x=0\\), treated separately): \\(6\\sin x-1=\\dfrac{2}{\\cos x}.\\) <marks>M1</marks>  \n- Since \\(|\\cos x|\\le1\\), then \\(\\left|\\dfrac{2}{\\cos x}\\right|\\ge2\\) so \\(|6\\sin x-1|\\ge2.\\) <marks>M1</marks>  \n- Hence \\((6\\sin x-1)^2\\ge4\\Rightarrow36\\sin^2x-12\\sin x+1-4\\ge0\n\\Rightarrow36\\sin^2x-12\\sin x-3\\ge0.\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062485,
+        "content": "Find all exact values of \\(\\sin x\\) consistent with \\(\\cos x(6\\sin x-1)=2\\), and hence determine all exact values of \\(x\\) in \\([0,2\\pi)\\) that satisfy the original equation.",
+        "markscheme": "- Solve the simultaneous conditions \\(\\cos x\\ne0\\) and \\(\\cos x(6\\sin x-1)=2\\) together with \\(|\\sin x|\\le1\\). <marks>M1</marks>  \n- Use either the inequality from part 3 or direct algebra (e.g. square, substitute \\(\\cos^2x=1-\\sin^2x\\)) to obtain a quadratic equation in \\(\\sin x\\). <marks>M1</marks>  \n- Solve this quadratic and discard extraneous values; find the corresponding angles for \\(x\\) in \\([0,2\\pi)\\). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062486,
+        "content": "Sketch the graphs of \\(y=3\\sin(2x)\\) and \\(y=\\cos x+2\\) for \\(0\\le x\\le2\\pi\\), indicating points of intersection that correspond to your solutions from part 4.",
+        "markscheme": "- Sketch \\(y=3\\sin(2x)\\) correctly (period \\(\\pi\\), amplitude 3). <marks>M1</marks>  \n- Sketch \\(y=\\cos x+2\\) correctly (vertical shift of +2). <marks>A1</marks>  \n- Mark intersection points in the correct quadrants, consistent with the values of \\(x\\) found in part 4. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454704,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "33f5292f-6d12-4705-90b5-8f17bf2cc11a",
+    "specification": "Write down the general solutions of the equations in degrees and in radians for below :",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040652,
+        "content": "$$\\sin x=\\frac{\\sqrt{2}}{2}$$",
+        "markscheme": "The general solution in degrees is $x=45^{\\circ}+360^{\\circ} k$ and $x=135^{\\circ}+360^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{\\pi}{4}+2 k \\pi$ and $x=\\frac{3 \\pi}{4}+2 k \\pi$ \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040653,
+        "content": "$$\\sin x=\\frac{\\sqrt{3}}{2}$$",
+        "markscheme": "The general solution in degrees is $x=60^{\\circ}+360^{\\circ} k$ and $x=120^{\\circ}+360^{\\circ} k$\n\n\nThe general solution in radians is $x=\\frac{\\pi}{3}+2 k \\pi$ and $x=\\frac{2 \\pi}{3}+2 k \\pi$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040654,
+        "content": "$$\\sin x=\\frac{-1}{2}$$",
+        "markscheme": "The general solution in degrees is $x=-30^{\\circ}+360^{\\circ} k$ and $x=-150^{\\circ}+360^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{-\\pi}{6}+2 k \\pi$ and $x=\\frac{-5 \\pi}{6}+2 k \\pi$ \n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040655,
+        "content": "$$\\sin x=\\frac{-\\sqrt{2}}{2}$$",
+        "markscheme": "The general solution in degrees is $x=-45^{\\circ}+360^{\\circ} k$ and $x=-135^{\\circ}+360^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{-\\pi}{4}+2 k \\pi$ and $x=\\frac{-3 \\pi}{4}+2 k \\pi$ \n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040656,
+        "content": "$$\\sin x=\\frac{-\\sqrt{3}}{2}$$",
+        "markscheme": "The general solution in degrees is $x=-60^{\\circ}+360^{\\circ} k$ and $x=-120^{\\circ}+360^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{-\\pi}{3}+2 k \\pi$ and $x=\\frac{-2 \\pi}{3}+2 k \\pi$ \n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423454,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "516c2c9f-4870-488a-a422-7f680edfc557",
+    "specification": "Solve the following equations in radians :",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040671,
+        "content": "$$\\cos x=\\frac{1}{2}$, for $0 \\leq x \\leq 4 \\pi$$",
+        "markscheme": "Since $\\cos x=\\frac{1}{2}$, then $x=\\frac{\\pi}{3}+2 k \\pi$ so $x=\\frac{\\pi}{3}, x=\\frac{7 \\pi}{3} \\quad$ \n\nAnd $x=\\frac{-\\pi}{3}+2 k \\pi$ so $x=\\frac{5 \\pi}{3}, x=\\frac{11 \\pi}{3}$\n\nFinal solutions are: $x=\\frac{\\pi}{3}, x=\\frac{5 \\pi}{3}, x=\\frac{7 \\pi}{3}, x=\\frac{11 \\pi}{3}$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040672,
+        "content": "$$\\cos 3 x=\\frac{1}{2}$, for $0 \\leq x \\leq 2 \\pi$$",
+        "markscheme": "Since $\\cos 3 x=\\frac{1}{2}$, then $3 x=\\frac{\\pi}{3}+2 k \\pi$ or \n\n$x=\\frac{\\pi}{9}+\\frac{2}{3} k \\pi$ so $x=\\frac{\\pi}{9}, x=\\frac{7 \\pi}{9}, x=\\frac{13 \\pi}{9}$\n\nAnd $3 x=\\frac{-\\pi}{3}+2 k \\pi$ or $x=\\frac{-\\pi}{9}+\\frac{2}{3} k \\pi$ so $x=\\frac{5 \\pi}{9}, x=\\frac{11 \\pi}{9}, x=\\frac{17 \\pi}{9}$ \n\nFinal solutions are: $x=\\frac{\\pi}{9}, x=\\frac{5 \\pi}{9}, x=\\frac{7 \\pi}{9}, x=\\frac{11 \\pi}{9}, x=\\frac{13 \\pi}{9}, x=\\frac{17 \\pi}{9}$ <marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423459,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "067c98d6-e011-43e4-a209-0f69a7a523b4",
+    "specification": "Solve the following equations in the interval $0 \\leq x \\leq \\pi$\n\nNote: Answers must be given correct to 4 decimal places.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079017,
+        "content": "$$\\sin 2 x=\\frac{1}{3}$$",
+        "markscheme": "- Graph equations $y=\\sin 2 x$ and $y=\\frac{1}{3}$ on the calculator\n- $x=0.1699$ radians <marks>A1</marks>\n- $x=1.4009$ radians <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079018,
+        "content": "$$\\sin ^{2} x=\\frac{1}{3}$$",
+        "markscheme": "- Graph equations $y=\\sin ^{2} x$ and $y=\\frac{1}{3}$ on the calculator\n- $x=0.6155$ radians <marks>A1</marks>\n- $x=2.5261$ radians <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463166,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "280f34dc-d8e8-4cc3-bc85-117413070dbf",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1081321,
+        "content": "Show that $$\\log_9(\\cos 2y + 2) = \\log_3\\sqrt{\\cos 2y + 2}$$",
+        "markscheme": "- Attempt to use the change of base rule <marks>M1</marks>\n- Express as $\\log_9(\\cos 2y + 2) = \\frac{\\log_3(\\cos 2y + 2)}{\\log_3 9}$ <marks>A1</marks>\n- Simplify to $\\frac{1}{2}\\log_3(\\cos 2y + 2)$ <marks>A1</marks>\n- Conclude that $\\log_3\\sqrt{\\cos 2y + 2}$ <marks>AG</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081322,
+        "content": "Hence or otherwise solve $\\log_3(2\\sin y) = \\log_9(\\cos 2y + 2)$ for $0 < y < \\frac{\\pi}{2}$.",
+        "markscheme": "- Equate the expressions using Part 1 result: $\\log_3(2\\sin y) = \\log_3\\sqrt{\\cos 2y + 2}$ <marks>M1</marks>\n- Remove logarithms to obtain $2\\sin y = \\sqrt{\\cos 2y + 2}$ <marks>M1</marks>\n- Square both sides: $4\\sin^2 y = \\cos 2y + 2$ <marks>A1</marks>\n- Substitute identity $\\cos 2y = 1 - 2\\sin^2 y$ <marks>M1</marks>\n- Simplify to $6\\sin^2 y = 3$\n- Solve for $\\sin y$: $\\sin y = \\pm \\frac{1}{\\sqrt{2}}$ <marks>A1</marks>\n- State final answer: $y = \\frac{\\pi}{4}$ <marks>A1</marks>\n\n6 marks total\n\n<note>Award A0 if solutions other than $y = \\frac{\\pi}{4}$ are included.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464782,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5623dd45-853f-4aec-8f10-bba35a3eae34",
+    "specification": "Write down the general solutions of the equations in degrees and in radians for below :",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040662,
+        "content": "$$\\tan x=\\sqrt{3}$$",
+        "markscheme": "The general solution in degrees is $x=60^{\\circ}+180^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{\\pi}{3}+k \\pi$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040663,
+        "content": "$$\\tan x=1$$",
+        "markscheme": "The general solution in degrees is $x=45^{\\circ}+180^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{\\pi}{4}+k \\pi$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040664,
+        "content": "$$\\tan x=\\frac{\\sqrt{3}}{3}$$",
+        "markscheme": "The general solution in degrees is $x=30^{\\circ}+180^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{\\pi}{6}+k \\pi$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040665,
+        "content": "$$\\tan x=0$$",
+        "markscheme": "The general solution in degrees is $x=180^{\\circ} k$\n\nThe general solution in radians is $x=k \\pi$\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040666,
+        "content": "$$\\tan x=\\frac{-\\sqrt{3}}{3}$$",
+        "markscheme": "The general solution in degrees is $x=-30^{\\circ}+180^{\\circ} k$ \n\nThe general solution in radians is $x=-\\frac{\\pi}{6}+k \\pi$\n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423456,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5da24797-c89f-4649-b024-80b7eb79deb6",
+    "specification": "Consider the equation\n\\[\n\\cos(2x)=2\\sin x-1,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062472,
+        "content": "Show that the equation may be written as\n\\[\n\\cos^2x+2\\sin x-2=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(2\\cos^2x-1=2\\sin x-1\\Rightarrow2\\cos^2x=2\\sin x.\\) <marks>M1</marks>  \n- Divide by 2: \\(\\cos^2x=\\sin x\\Rightarrow\\cos^2x+2\\sin x-2=0\\) by adding \\(2\\sin x-2\\) to both sides. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062473,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(1-\\sin^2x+2\\sin x-2=0\\Rightarrow-\\sin^2x+2\\sin x-1=0.\\)  \n  Multiply by \\(-1\\): \\(\\sin^2x-2\\sin x+1=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062474,
+        "content": "Solve \\(\\sin^2x-2\\sin x+1=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Recognize it as a perfect square: \\((\\sin x-1)^2=0.\\) <marks>M1</marks>  \n- Hence \\(\\sin x=1\\) (repeated root). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062475,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- From \\(\\sin x=1\\): \\(x=\\dfrac{\\pi}{2}\\) only in \\([0,2\\pi).\\) <marks>M1</marks>  \n- State \\(x=\\dfrac{\\pi}{2}\\) as the single solution. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062476,
+        "content": "Sketch the graphs of \\(y=\\cos(2x)\\) and \\(y=2\\sin x-1\\) for \\(0\\le x\\le2\\pi\\), indicating their intersection corresponding to your solution from part 4.",
+        "markscheme": "- Sketch \\(y=\\cos(2x)\\) with period \\(\\pi\\) and amplitude 1. <marks>M1</marks>  \n- Sketch \\(y=2\\sin x-1\\) with amplitude 2 and vertical shift \\(-1\\). <marks>A1</marks>  \n- Mark a single intersection at \\(x\\approx\\dfrac{\\pi}{2}\\) consistent with the analytical solution. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454702,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6032b4a7-674e-4a56-a708-f3b04cc9dd6a",
+    "specification": "Consider the equation\n\\[\n2\\cos(2x)+\\sin x=2,\n\\qquad 0\\le x<2\\pi.\n\\]\n\n(a) Show that the equation may be written as\n\\[\n4\\cos^2x+\\sin x-4=0.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062487,
+        "content": "Show that the equation may be written as\n\\[\n4\\cos^2x+\\sin x-4=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(2(2\\cos^2x-1)+\\sin x=2\\Rightarrow4\\cos^2x-2+\\sin x=2.\\) <marks>M1</marks>  \n- Rearrange: \\(4\\cos^2x+\\sin x-4=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062488,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(4(1-\\sin^2x)+\\sin x-4=0\\Rightarrow4-4\\sin^2x+\\sin x-4=0.\\)  \n  So \\(4\\sin^2x-\\sin x=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062489,
+        "content": "Solve \\(4\\sin^2x-\\sin x=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Factor: \\(\\sin x(4\\sin x-1)=0.\\) <marks>M1</marks>  \n- Hence \\(\\sin x=0\\) or \\(\\sin x=\\dfrac{1}{4}.\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062490,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- From \\(\\sin x=0\\): \\(x=0,\\pi.\\) <marks>M1</marks>  \n- From \\(\\sin x=\\dfrac{1}{4}\\):  \n  \\(x=\\arcsin\\!\\Bigl(\\dfrac{1}{4}\\Bigr),\\;x=\\pi-\\arcsin\\!\\Bigl(\\dfrac{1}{4}\\Bigr).\\) <marks>M1</marks>  \n- State all four solutions in exact (symbolic) form. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062491,
+        "content": "Sketch the graphs of \\(y=2\\cos(2x)+\\sin x\\) and \\(y=2\\) for \\(0\\le x\\le2\\pi\\), indicating approximate intersection points that agree with your answers from part 4.",
+        "markscheme": "- Sketch \\(y=2\\cos(2x)+\\sin x\\) with correct general shape and period \\(\\pi\\) (due to the \\(\\cos(2x)\\) term). <marks>M1</marks>  \n- Draw the horizontal line \\(y=2\\). <marks>A1</marks>  \n- Show four intersection points at x-values consistent with the solutions found. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454705,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6686f20e-6747-420e-96ec-a5bf4c54a143",
+    "specification": "Consider the equation\n\\[\n4\\sin(2x)=\\cos x+3,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062477,
+        "content": "Show that the equation may be written as\n\\[\n4\\sin x\\cos x-\\cos x-3=0.\n\\]",
+        "markscheme": "- Use \\(\\sin(2x)=2\\sin x\\cos x.\\) <marks>M1</marks>  \n- Substitute: \\(4(2\\sin x\\cos x)=\\cos x+3\\Rightarrow8\\sin x\\cos x=\\cos x+3.\\) <marks>M1</marks>  \n- Rearrange to \\(8\\sin x\\cos x-\\cos x-3=0\\), then divide by 2 to get \\(4\\sin x\\cos x-\\frac{1}{2}\\cos x-\\frac{3}{2}=0\\); any equivalent linear combination, including \\(4\\sin x\\cos x-\\cos x-3=0\\), earns full credit. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062478,
+        "content": "Factor the left-hand side to obtain an equation of the form\n\\[\n\\cos x(4\\sin x-1)=3.\n\\]",
+        "markscheme": "- From \\(8\\sin x\\cos x=\\cos x+3\\), rearrange: \\(8\\sin x\\cos x-\\cos x=3.\\) <marks>M1</marks>  \n- Factor: \\(\\cos x(8\\sin x-1)=3\\). (Or equivalently scaled versions, e.g. \\(\\cos x(4\\sin x-\\tfrac12)=\\tfrac{3}{2}\\).) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062479,
+        "content": "Let \\(t=\\sin x\\). Show that \\(\\cos^2x=1-t^2\\), and hence write a quadratic equation in \\(t\\) starting from \\(\\cos x(8\\sin x-1)=3\\).",
+        "markscheme": "- State \\(\\cos^2x=1-\\sin^2x=1-t^2.\\) <marks>M1</marks>  \n- Square both sides of \\(\\cos x(8t-1)=3\\):  \n  \\(\\cos^2x(8t-1)^2=9\\Rightarrow(1-t^2)(8t-1)^2=9.\\) <marks>M1</marks>  \n- Expand and simplify to obtain a quartic reducible to a quadratic in \\(t^2\\) or equivalent (allow unsimplified form if clearly quadratic in \\(t^2\\)). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062480,
+        "content": "Hence, or otherwise, find all exact values of \\(\\sin x\\) that satisfy the original equation, and determine all corresponding exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\).",
+        "markscheme": "- Solve the quadratic (or quartic) in \\(t=\\sin x\\) obtained in part 3 for valid \\(|t|\\le1\\). <marks>M1</marks>  \n- For each valid value of \\(\\sin x\\), find the corresponding solutions for \\(x\\) in \\([0,2\\pi)\\) using symmetry of the sine curve. <marks>M1</marks>  \n- State all solutions clearly (symbolically, not just as decimals). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062481,
+        "content": "Sketch the graphs of \\(y=4\\sin(2x)\\) and \\(y=\\cos x+3\\) for \\(0\\le x\\le 2\\pi\\), indicating approximate coordinates of intersection points that match your solutions from part 4.",
+        "markscheme": "- Sketch \\(y=4\\sin(2x)\\) with period \\(\\pi\\) and amplitude 4. <marks>M1</marks>  \n- Sketch \\(y=\\cos x+3\\) with amplitude 1 and vertical shift \\(+3\\). <marks>A1</marks>  \n- Mark approximate intersection points in locations consistent with the analytical solutions from part 4. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454703,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "691e3452-3148-46a0-9d05-214fb27333c4",
+    "specification": "Write down the general solutions of the equations in degrees and in radians for below :",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040657,
+        "content": "$$\\cos x=\\frac{\\sqrt{2}}{2}$$",
+        "markscheme": "The general solution in degrees is $x=45^{\\circ}+360^{\\circ} k$ and $x=-45^{\\circ}+360^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{\\pi}{4}+2 k \\pi$ and $x=\\frac{-\\pi}{4}+2 k \\pi$ \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040658,
+        "content": "$$\\cos x=\\frac{\\sqrt{3}}{2}$$",
+        "markscheme": "The general solution in degrees is $x=30^{\\circ}+360^{\\circ} k$ and $x=-30^{\\circ}+360^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{\\pi}{6}+2 k \\pi$ and $x=\\frac{-\\pi}{6}+2 k \\pi$ \n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040659,
+        "content": "$$\\cos x=\\frac{-1}{2}$$",
+        "markscheme": "The general solution in degrees is $x=120^{\\circ}+360^{\\circ} k$ and $x=-120^{\\circ}+360^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{2 \\pi}{3}+2 k \\pi$ and $x=\\frac{-2 \\pi}{3}+2 k \\pi$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040660,
+        "content": "$$\\cos x=\\frac{-\\sqrt{2}}{2}$$",
+        "markscheme": "The general solution in degrees is $x=135^{\\circ}+360^{\\circ} k$ and $x=-135^{\\circ}+360^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{3 \\pi}{4}+2 k \\pi$ and $x=\\frac{-3 \\pi}{4}+2 k \\pi$ \n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040661,
+        "content": "$$\\cos x=\\frac{-\\sqrt{3}}{2}$$",
+        "markscheme": "The general solution in degrees is $x=150^{\\circ}+360^{\\circ} k$ and $x=-150^{\\circ}+360^{\\circ} k$\n\nThe general solution in radians is $x=\\frac{5 \\pi}{6}+2 k \\pi$ and $x=\\frac{-5 \\pi}{6}+2 k \\pi$ \n<marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423455,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6ce3ce14-7b56-44f5-b11b-3a0d996edf8a",
+    "specification": "Consider the equation $3 \\cos 2 x+\\sin x=1$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040851,
+        "content": "Write this equation in the form of $f(x)=0$, where\n\n$$\nf(x)=p \\sin ^{2} x+q \\sin x+r \\text { where } p, q, r \\in \\mathbf{Z}\n$$",
+        "markscheme": "From $3 \\cos 2 x+\\sin x=1,3\\left(1-2 \\sin ^{2} x\\right)+\\sin x=1$\n<marks>M1</marks>\n\n$6 \\sin ^{2} x-\\sin x-2=0$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040852,
+        "content": "Factorize $f(x)$",
+        "markscheme": "$$f(x)=6 \\sin ^{2} x-4 \\sin x+3 \\sin x-2$\n\n$f(x)=2 \\sin x(3 \\sin x-2)+1(3 \\sin x-2)$\n<marks>A1</marks>\n\n$f(x)=(2 \\sin x+1)(3 \\sin x-2)$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040853,
+        "content": "Write down the number of solutions of $f(x)=0$, for $0 \\leq x \\leq 2 \\pi$",
+        "markscheme": "For solutions, $f(x)=0$, that is $(2 \\sin x+1)(3 \\sin x-2)=0 \\quad$\n<marks>M1</marks>\n\n$\\sin x=\\frac{-1}{2}$ or $\\sin x=\\frac{2}{3}$\n\nNumber of solutions are 4.\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040854,
+        "content": "Find the two solutions in the $3^{\\text {rd }}$ and $4^{\\text {th }}$ quadrant.",
+        "markscheme": "In the $3^{\\text {rd }}$ and $4^{\\text {th }}$ quadrans, $\\sin x$ is negative. That is $\\sin x=\\frac{-1}{2}$ \n<marks>A1</marks>\n\nSo $x=2 \\pi-\\frac{\\pi}{6}=\\frac{11 \\pi}{6}$ and $x=2 \\pi-\\frac{5 \\pi}{6}=\\frac{7 \\pi}{6}$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423511,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6d5817a7-960e-46d4-8267-f47ac03cc08c",
+    "specification": "1. Write the expression $3 \\sin ^{2} x+4 \\cos x$ in the form of $a \\cos ^{2} x+b \\cos x+c$.\n2. Find the two values of $\\cos x$ that satisfy the equation $3 \\sin ^{2} x+4 \\cos x-4=0$\n3. Hence or otherwise, solve the equation $3 \\sin ^{2} x+4 \\cos x-4=0$, for $0^{\\circ} \\leq x \\leq 90^{\\circ}$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040830,
+        "content": "Write the expression $3 \\sin ^{2} x+4 \\cos x$ in the form of $a \\cos ^{2} x+b \\cos x+c$.",
+        "markscheme": "$$3 \\sin ^{2} x+4 \\cos x=3\\left(1-\\cos ^{2} x\\right)+4 \\cos x$\n<marks>A1</marks>\n\n$3-3 \\cos ^{2} x+4 \\cos x$\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040831,
+        "content": "Find the two values of $\\cos x$ that satisfy the equation $3 \\sin ^{2} x+4 \\cos x-4=0$",
+        "markscheme": "From $3 \\sin ^{2} x+4 \\cos x-4=0$, we have $3-3 \\cos ^{2} x+4 \\cos x-4=0$ \n\n$3 \\cos ^{2} x-4 \\cos x+1=0$\n<marks>M1</marks>\n\nUsing online calculator, $\\cos x=\\frac{1}{3}$ or $\\cos x=1$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040832,
+        "content": "Hence or otherwise, solve the equation $3 \\sin ^{2} x+4 \\cos x-4=0$, for $0^{\\circ} \\leq x \\leq 90^{\\circ}$",
+        "markscheme": "Using online calculator, from $\\cos x=\\frac{1}{3}, x$ is $70.5^{\\circ}$ and from $\\cos x=1$, $x$ is $0^{\\circ}$\n\n\nAnswer is $70.5^{\\circ}$ or $0^{\\circ}$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423504,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6ead9743-a341-474b-a884-ad1f3ad5772e",
+    "specification": "Consider the equation\n\\[\n\\cos(2x)+2\\sin x=0,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062492,
+        "content": "Show that the equation may be written as\n\\[\n\\cos^2x+2\\sin x-1=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(2\\cos^2x-1+2\\sin x=0\\Rightarrow2\\cos^2x+2\\sin x-1=0.\\) <marks>M1</marks>  \n- Divide by 2: \\(\\cos^2x+2\\sin x-1=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062493,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(1-\\sin^2x+2\\sin x-1=0\\Rightarrow-\\sin^2x+2\\sin x=0.\\)  \n  Multiply by \\(-1\\): \\(\\sin^2x-2\\sin x=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062494,
+        "content": "Solve \\(\\sin^2x-2\\sin x=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Factor: \\(\\sin x(\\sin x-2)=0.\\) <marks>M1</marks>  \n- Hence \\(\\sin x=0\\) or \\(\\sin x=2\\).  \n  Reject \\(\\sin x=2\\) since \\(|\\sin x|\\le1\\), so only \\(\\sin x=0\\). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062495,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- From \\(\\sin x=0\\): \\(x=0,\\pi.\\) <marks>M1</marks>  \n- State the two solutions \\(x=0,\\pi.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062496,
+        "content": "Sketch the graphs of \\(y=\\cos(2x)+2\\sin x\\) and \\(y=0\\) for \\(0\\le x\\le2\\pi\\), indicating approximate x-intercepts that match your answers from part 4.",
+        "markscheme": "- Sketch the combined curve \\(y=\\cos(2x)+2\\sin x\\) with appropriate oscillatory shape. <marks>M1</marks>  \n- Draw the x-axis \\(y=0\\). <marks>A1</marks>  \n- Mark intercepts at \\(x\\approx0\\) and \\(x\\approx\\pi\\), consistent with the solutions. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454706,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "70e3c389-01ed-4dc0-a945-0f4dbc8a6d6e",
+    "specification": "Consider the equation\n\\[\n3\\cos(2x)+1=2\\sin x,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062462,
+        "content": "Show that the equation may be written as\n\\[\n3\\cos^2x-\\sin x-1=0.\n\\]",
+        "markscheme": "- Use the double-angle identity \\(\\cos(2x)=2\\cos^2x-1\\). <marks>M1</marks>  \n- Substitute into \\(3\\cos(2x)+1=2\\sin x\\):  \n  \\(3(2\\cos^2x-1)+1=2\\sin x\\Rightarrow6\\cos^2x-3+1=2\\sin x.\\) <marks>M1</marks>  \n- Simplify: \\(6\\cos^2x-2=2\\sin x\\Rightarrow3\\cos^2x-1=\\sin x\\Rightarrow3\\cos^2x-\\sin x-1=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062463,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- Use \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitution into \\(3\\cos^2x-\\sin x-1=0\\) gives  \n  \\(3(1-\\sin^2x)-\\sin x-1=0\\Rightarrow3-3\\sin^2x-\\sin x-1=0.\\)  \n  So \\(3\\sin^2x+\\sin x-2=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062464,
+        "content": "Solve \\(3\\sin^2x+\\sin x-2=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Use quadratic formula:  \n  \\(\\displaystyle \\sin x=\\frac{-1\\pm\\sqrt{1-4(3)(-2)}}{2\\cdot3}\n  =\\frac{-1\\pm\\sqrt{1+24}}{6}\n  =\\frac{-1\\pm5}{6}.\\) <marks>M1</marks>  \n- Hence \\(\\sin x=\\dfrac{2}{3}\\) or \\(\\sin x=-1.\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062465,
+        "content": "Determine all exact values of \\(x\\) in the given interval that satisfy the original equation.",
+        "markscheme": "- For \\(\\sin x=\\dfrac{2}{3}\\), solutions in \\([0,2\\pi)\\) are  \n  \\(\\displaystyle x=\\arcsin\\!\\Bigl(\\frac{2}{3}\\Bigr),\\quad\n  x=\\pi-\\arcsin\\!\\Bigl(\\frac{2}{3}\\Bigr).\\) <marks>M1A1</marks>  \n- For \\(\\sin x=-1\\), solution is \\(x=\\dfrac{3\\pi}{2}.\\) <marks>M1A1</marks>  \n- State all three exact solutions; no decimal approximations required.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062466,
+        "content": "On the same axes, sketch the graphs of \\(y=3\\cos(2x)+1\\) and \\(y=2\\sin x\\) for \\(0\\le x\\le2\\pi\\), indicating approximate points of intersection corresponding to your solutions from part 4.",
+        "markscheme": "- Sketch \\(y=3\\cos(2x)+1\\) with correct period \\(\\pi\\), amplitude 3 and vertical shift 1. <marks>M1</marks>  \n- Sketch \\(y=2\\sin x\\) with correct period \\(2\\pi\\) and amplitude 2. <marks>A1</marks>  \n- Mark three intersection points in the correct quadrants, consistent with the solutions for \\(\\sin x=\\frac{2}{3}\\) and \\(\\sin x=-1.\\) <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454700,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "692d282a-f162-457f-93b7-9eedd0282617",
+    "specification": "Solve the following equations in the interval $[-\\pi, \\pi]$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1078960,
+        "content": "$$\\tan ^{2} x=3$$",
+        "markscheme": "Since $\\tan^2 x=3$, then $\\tan x= \\pm \\sqrt{3}$\n<marks>M1</marks>\n\nFor $\\tan x=\\sqrt{3}$, the general solution is $x=\\frac{\\pi}{3}+k \\pi$, so the solution is $x=\\frac{\\pi}{3}$ and $x=-\\frac{2 \\pi}{3}$\n<marks>M1</marks>\n\nFor $\\tan x=-\\sqrt{3}$, the general solution is $x=-\\frac{\\pi}{3}+k \\pi$, so the solution is $x=-\\frac{\\pi}{3}$ and $x=\\frac{2 \\pi}{3}$\n\nThe solutions are $x=-\\frac{2 \\pi}{3}, x=-\\frac{\\pi}{3}, x=\\frac{\\pi}{3}, x=\\frac{2 \\pi}{3}$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1078961,
+        "content": "$$3 \\sin x=\\sqrt{3} \\cos x$$",
+        "markscheme": "Since $3 \\sin x=\\sqrt{3} \\cos x$, then $\\frac{\\sin x}{\\cos x}=\\frac{\\sqrt{3}}{3}$\n\n$\\tan x=\\frac{\\sqrt{3}}{3}$\n<marks>M1</marks>\n\nThe general solution is $x=\\frac{\\pi}{6}+k \\pi$, so the solution is $x=\\frac{\\pi}{6}$ and $x=-\\frac{5 \\pi}{6}$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463130,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "73994edc-bb1e-42a4-8956-d5511b412158",
+    "specification": "Solve the equation $3 \\sin ^{2} x=\\cos ^{2} x$ in $0^{\\circ} \\leq x \\leq 180^{\\circ}$ in three different ways",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040679,
+        "content": "1. By transforming to an equivalent expression of the form $\\sin ^{2} x=a$.",
+        "markscheme": "From $3 \\sin ^{2} x=\\cos ^{2} x$, we have $3 \\sin ^{2} x=1-\\sin ^{2} x$\n\n$4 \\sin ^{2} x=1$ or $\\sin ^{2} x=\\frac{1}{4}$\n\n$\\sin x= \\pm \\frac{1}{2}$\n<marks>A1</marks>\n\nNow when $\\sin x=\\frac{1}{2}$, then $x=30^{\\circ}$ or $x=150^{\\circ}$\n<marks>A1</marks>\n<marks>A1</marks>\n\n\nAnd when $\\sin x=\\frac{-1}{2}$, then no solutions in the given interval. \n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040680,
+        "content": "2. By transforming to an equivalent expression of the form $\\cos ^{2} x=b$.",
+        "markscheme": "From $3 \\sin ^{2} x=\\cos ^{2} x$, we have $3\\left(1-\\cos ^{2} x\\right)=\\cos ^{2} x$\n\n$4 \\cos ^{2} x=3$ or $\\cos ^{2} x=\\frac{3}{4}$\n<marks>M1</marks>\n\n$\\cos x= \\pm \\frac{\\sqrt{3}}{2}$\n<marks>A1</marks>\n\nNow when $\\cos x=\\frac{\\sqrt{3}}{2}$, then $x=30^{\\circ}$\n<marks>A1</marks>\n\nAnd when $\\cos x=\\frac{-\\sqrt{3}}{2}$, then $x=150^{\\circ}$\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040681,
+        "content": "3. By transforming to an equivalent expression of the form $\\tan ^{2} x=c .$",
+        "markscheme": "From $3 \\sin ^{2} x=\\cos ^{2} x$, we have $\\frac{\\sin ^{2} x}{\\cos ^{2} x}=\\frac{1}{3}$\n$\\tan ^{2} x=\\frac{1}{3}$\n<marks>M1</marks>\n\n$\\tan x= \\pm \\frac{1}{\\sqrt{3}}$\n<marks>A1</marks>\n\nNow when $\\tan x=\\frac{1}{\\sqrt{3}}$, then $x=30^{\\circ}$\n<marks>A1</marks>\n\nAnd when $\\tan x=\\frac{-1}{\\sqrt{3}}$, then $x=150^{\\circ}$\n<marks>A1</marks>\n\nThe solutions are : $x=30^{\\circ}$ and $x=150^{\\circ}$",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423463,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "739cbb61-5615-4fea-abe0-4b95bba5fae4",
+    "specification": "The temperature \\(T\\) °C in a coastal city varies throughout the day according to  \n\\[\nT(t)=4\\sin\\!\\Bigl(\\tfrac{\\pi}{12}(t-4)\\Bigr)+18,\n\\]\nwhere \\(t\\) is the time in hours after midnight.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1057348,
+        "content": "State the amplitude, period, and mean value of \\(T\\).",
+        "markscheme": "- Amplitude = 4. <marks>A1</marks>  \n- Period = \\(\\tfrac{2\\pi}{(\\pi/12)}=24\\) hours. <marks>A1</marks>  \n- Mean (central) value = 18 °C. <marks>A1</marks>  \n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057353,
+        "content": "Find the maximum and minimum temperatures, and the times at which they first occur.",
+        "markscheme": "- \\(T_{\\max}=18+4=22,\\;T_{\\min}=18-4=14.\\) <marks>M1A1</marks>  \n- \\(\\sin(\\tfrac{\\pi}{12}(t-4))=1\\Rightarrow\\tfrac{\\pi}{12}(t-4)=\\tfrac{\\pi}{2}\\Rightarrow t=10.\\)  \nFirst maximum at 10:00 h. <marks>A1</marks>  \n- First minimum when sine = −1 ⇒ \\(\\tfrac{\\pi}{12}(t-4)=\\tfrac{3\\pi}{2}\\Rightarrow t=22.\\)  \nMinimum at 22:00 h. (implicit)  \n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057354,
+        "content": "At what time(s) is the temperature exactly 20 °C for \\(0\\le t<24\\)?  \nGive answers to the nearest minute.",
+        "markscheme": "- \\(4\\sin\\!\\bigl(\\tfrac{\\pi}{12}(t-4)\\bigr)+18=20\n\\Rightarrow\\sin\\!\\bigl(\\tfrac{\\pi}{12}(t-4)\\bigr)=\\tfrac{1}{2}.\\) <marks>M1</marks>  \n- \\(\\tfrac{\\pi}{12}(t-4)=\\tfrac{\\pi}{6},\\,\\tfrac{5\\pi}{6}.\\) <marks>M1</marks>  \n- \\(t=4+2=6\\) h and \\(t=4+10=14\\) h. <marks>A1A1</marks>  \nHence at 06:00 and 14:00 hours.  \n",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057355,
+        "content": "On a certain summer day the amplitude increases by 50 % and the mean value rises by 2 °C, while the temperature still reaches its first maximum at 10:00 h.  \nWrite down the new temperature model \\(T_s(t)\\).",
+        "markscheme": "- Amplitude → \\(1.5\\times4=6\\). Mean → \\(18+2=20\\). Phase unchanged.  \n\\[\nT_s(t)=6\\sin\\!\\Bigl(\\tfrac{\\pi}{12}(t-4)\\Bigr)+20.\n\\]\n<marks>M1A1</marks>  \n",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057356,
+        "content": "Solve for the first two positive values of \\(t\\) (at least 2 significant figures) such that  \n\\[\nT_s(t)=T(t)+4.\n\\]",
+        "markscheme": "- \\(6\\sin\\!\\Bigl(\\tfrac{\\pi}{12}(t-4)\\Bigr)+20\n=4\\sin\\!\\Bigl(\\tfrac{\\pi}{12}(t-4)\\Bigr)+18+4\n\\Rightarrow6\\sin X+20=4\\sin X+22,\\;X=\\tfrac{\\pi}{12}(t-4).\\)  \n<marks>M1</marks>  \n- Simplify → \\(2\\sin X=2\\Rightarrow\\sin X=1.\\) <marks>M1</marks>  \n- \\(X=\\tfrac{\\pi}{2}+2k\\pi\\Rightarrow\\tfrac{\\pi}{12}(t-4)=\\tfrac{\\pi}{2}+2k\\pi.\\)  \n\\(\\Rightarrow t=10+24k.\\) <marks>M1</marks>  \n- First two \\(t\\): 10 h and 34 h (= 10 h next day). <marks>A1</marks>  \n",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1447950,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "857f5ec8-afda-4345-b0b6-5ee8ef682c56",
+    "specification": "A tide gauge is modelled by  \n\\[\nf(t)=1.7+2.3\\sin\\!\\Big(\\tfrac{\\pi}{6}(t-1.2)\\Big),\n\\]\nwhere \\(t\\) is hours after midnight and \\(f(t)\\) is the water height (metres).  \nA second nearby gauge is modelled by  \n\\[\ng(t)=1.2+1.8\\cos\\!\\Big(\\tfrac{\\pi}{6}(t-3.1)\\Big).\n\\]\nAssume both models are valid for \\(0\\le t<24\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1057415,
+        "content": "State the amplitude, midline and period of \\(f\\).",
+        "markscheme": "- Amplitude \\(=2.3\\). <marks>A1</marks>  \n- Midline/mean \\(=1.7\\). <marks>A1</marks>  \n- Period \\(=\\dfrac{2\\pi}{\\pi/6}=12\\) h. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057416,
+        "content": "Find the first local maximum of \\(f\\): give the time \\(t_m\\) (in hours) and the corresponding height.",
+        "markscheme": "- \\(\\sin\\) attains \\(1\\) when \\(\\tfrac{\\pi}{6}(t-1.2)=\\tfrac{\\pi}{2}\\Rightarrow t=1.2+3=4.2\\) h. <marks>M1</marks>  \n- \\(f(4.2)=1.7+2.3(1)=4.0\\) m. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057417,
+        "content": "Solve \\(f(t)=2.0\\) for \\(0\\le t<24\\). Give answers to 3 s.f. (hours).",
+        "markscheme": "- \\(1.7+2.3\\sin\\Big(\\tfrac{\\pi}{6}(t-1.2)\\Big)=2.0\\Rightarrow \\sin\\Theta=\\dfrac{0.3}{2.3}=0.130435,\\ \\Theta=\\tfrac{\\pi}{6}(t-1.2).\\) <marks>M1</marks>  \n- \\(\\Theta=\\arcsin(0.130435)\\) or \\(\\pi-\\arcsin(0.130435)\\). <marks>M1</marks>  \n- \\(t\\approx 1.450,\\ 6.950,\\ 13.450,\\ 18.950\\) h (3 s.f.). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057418,
+        "content": "Find the first time \\(t>0\\) when the gauges read the same height, i.e. \\(f(t)=g(t)\\). Give \\(t\\) to 3 s.f. (hours).",
+        "markscheme": "- Solve \\(1.7+2.3\\sin\\!\\big(\\tfrac{\\pi}{6}(t-1.2)\\big)=1.2+1.8\\cos\\!\\big(\\tfrac{\\pi}{6}(t-3.1)\\big)\\) numerically (calculator). <marks>M1</marks>  \n- First solution \\(t\\approx2.1243\\) h. <marks>A1</marks>  \n- Accept any correct numerical method (intersection/solver) with 3 s.f. rounding. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057419,
+        "content": "Over \\(0\\le t<24\\), determine the intervals where \\(f(t)\\ge g(t)\\). Give endpoints to 3 s.f.",
+        "markscheme": "- Additional intersection points (calculator) in \\([0,24)\\): \\(t\\approx 2.1243,\\ 9.6839,\\ 14.1243,\\ 21.6839\\). <marks>M1</marks>  \n- Sign test of \\(f-g\\) on subintervals (midpoint check or table). <marks>M1</marks>  \n- \\(f\\ge g\\) on \\([2.124,\\,9.684]\\cup[14.124,\\,21.684]\\) (3 s.f.), including endpoints. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057420,
+        "content": "Let \\(h(t)=f(t)-g(t)\\). Show that \\(h\\) can be written in the form  \n\\[\nh(t)=R\\sin\\!\\Big(\\tfrac{\\pi}{6}t-\\varphi\\Big)+C,\n\\]\nand determine \\(R\\), \\(\\varphi\\) (in radians) and \\(C\\) correct to 3 s.f.",
+        "markscheme": "- Expand to \\(A\\sin(\\tfrac{\\pi}{6}t)+B\\cos(\\tfrac{\\pi}{6}t)+C\\):  \n  \\(A=2.3\\cos(1.2\\cdot\\tfrac{\\pi}{6})-1.8\\sin(3.1\\cdot\\tfrac{\\pi}{6})\\approx0.0632\\);  \n  \\(B=-2.3\\sin(1.2\\cdot\\tfrac{\\pi}{6})-1.8\\cos(3.1\\cdot\\tfrac{\\pi}{6})\\approx-1.2577\\);  \n  \\(C=1.7-1.2=0.5\\). <marks>M1</marks>  \n- Convert \\(A\\sin x+B\\cos x=R\\sin(x-\\varphi)\\) with \\(R=\\sqrt{A^2+B^2}\\approx1.259\\) and \\(\\cos\\varphi=\\dfrac{A}{R},\\ \\sin\\varphi=-\\dfrac{B}{R}\\Rightarrow \\varphi\\approx1.521\\) rad. <marks>M1</marks>  \n- Hence \\(h(t)\\approx 1.259\\,\\sin\\!\\big(\\tfrac{\\pi}{6}t-1.521\\big)+0.500\\). <marks>A1</marks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1447964,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "974349a1-c8e6-4c04-96b3-aeaee4de684d",
+    "specification": "Consider the equation\n\\[\n2\\cos(2x)-\\sin x=1,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062467,
+        "content": "Show that the equation may be written as\n\\[\n2\\cos^2x-\\sin x-2=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(2(2\\cos^2x-1)-\\sin x=1\\Rightarrow4\\cos^2x-2-\\sin x=1.\\) <marks>M1</marks>  \n- Simplify: \\(4\\cos^2x-\\sin x-3=0\\Rightarrow2\\cos^2x-\\sin x-2=0\\) (divide by 2). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062468,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(2(1-\\sin^2x)-\\sin x-2=0\\Rightarrow2-2\\sin^2x-\\sin x-2=0.\\)  \n  So \\(2\\sin^2x+\\sin x=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062469,
+        "content": "Solve \\(2\\sin^2x+\\sin x=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Factor: \\(\\sin x(2\\sin x+1)=0.\\) <marks>M1</marks>  \n- Hence \\(\\sin x=0\\) or \\(\\sin x=-\\dfrac{1}{2}.\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062470,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- From \\(\\sin x=0\\): \\(x=0,\\pi.\\) <marks>M1</marks>  \n- From \\(\\sin x=-\\dfrac{1}{2}\\): \\(x=\\dfrac{7\\pi}{6},\\dfrac{11\\pi}{6}.\\) <marks>M1</marks>  \n- State all four solutions: \\(x=0,\\pi,\\dfrac{7\\pi}{6},\\dfrac{11\\pi}{6}.\\) <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062471,
+        "content": "Sketch the graphs of \\(y=2\\cos(2x)-\\sin x\\) and \\(y=1\\) for \\(0\\le x\\le2\\pi\\), indicating the approximate intersection points corresponding to your solutions from part 4.",
+        "markscheme": "- Reasonable sketch of \\(y=2\\cos(2x)-\\sin x\\) showing oscillation of combined sine/cosine with correct general shape and period \\(\\pi\\). <marks>M1</marks>  \n- Draw horizontal line \\(y=1.\\) <marks>A1</marks>  \n- Show four intersection points in positions consistent with the four solutions found. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454701,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "acf56d98-3aad-4328-a0fd-2dafc968ee0f",
+    "specification": "Solve the following equations for $x$ in the interval $[0, \\pi]$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040836,
+        "content": "$$\\sin ^{3} x=\\sin x$$",
+        "markscheme": "From $\\sin ^{3} x=\\sin x$, we have $\\sin x\\left(\\sin ^{2} x-1\\right)=0$\n$\\sin x=0$ or $\\sin ^{2} x=1$\n\nThat is $\\sin x= \\pm 1$\n<marks>M1</marks>\n\nFrom $\\sin x=0$, we have $x=0, x=\\pi$\n<marks>A1</marks>\n\nFrom $\\sin x=1$, we have $x=\\frac{\\pi}{2}$\n<marks>A1</marks>\n\nFrom $\\sin x=-1$, we have no solutions in the interval.\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040837,
+        "content": "$$2 \\sin ^{3} x=\\sin x$$",
+        "markscheme": "From $2 \\sin ^{3} x=\\sin x$, we have $\\sin x\\left(2 \\sin ^{2} x-1\\right)=0 \\sin x=0$ or $\\sin ^{2} x=\\frac{1}{2}$\n\nThat is $\\sin x= \\pm \\frac{1}{\\sqrt{2}}$\n<marks>A1</marks>\n\nFrom $\\sin x=0$, we have $x=0, x=\\pi$\n<marks>A1</marks>\n\nFrom $\\sin x=\\frac{1}{\\sqrt{2}}$, we have $x=\\frac{\\pi}{4}, x=\\frac{3 \\pi}{4}$\n<marks>A1</marks>\n\nFrom $\\sin x=-\\frac{1}{\\sqrt{2}}$, we have no solutions in the interval.\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040838,
+        "content": "$$4 \\cos ^{3} x=\\cos x$$",
+        "markscheme": "From $4 \\cos ^{3} x=\\cos x$, we have $\\cos x\\left(4 \\cos ^{2} x-1\\right)=0$\n\n$\\cos x=0$ or $\\cos ^{2} x=\\frac{1}{4}$\n\nThat is $\\cos x= \\pm \\frac{1}{2}$\n<marks>M1</marks>\n\nFrom $\\cos x=0$, we have $x=\\frac{\\pi}{2}$\n<marks>A1</marks>\n\nFrom $\\cos x=\\frac{1}{2}$, we have $x=\\frac{\\pi}{3}$\n<marks>A1</marks>\n\nFrom $\\cos x=-\\frac{1}{2}$, we have $x=\\frac{2 \\pi}{3}$\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423506,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ad86e973-92fc-4892-b9f1-2d4c35a64c73",
+    "specification": "Solve the equation $2 \\sin ^{2} x=\\sin x$ for :",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040677,
+        "content": "$$0^{\\circ} \\leq x \\leq 360^{\\circ}$ [in degrees].",
+        "markscheme": "In degrees :\n\nFor $\\sin x=0, x$ is $0^{\\circ}, 180^{\\circ}, 360^{\\circ}$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n\nFor $\\sin x=\\frac{1}{2}, x$ is $30^{\\circ}, 150^{\\circ}$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040678,
+        "content": "$$0 \\leq x \\leq 2 \\pi$ [in radians].",
+        "markscheme": "In radians :\n\nFor $\\sin x=0, x$ is $0, \\pi, 2 \\pi$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n\n\nFor $\\sin x=\\frac{1}{2}, x$ is $\\frac{\\pi}{6}, \\frac{5 \\pi}{6}$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423462,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8870913d-920f-4e19-ba4b-d20b99af512a",
+    "specification": "Consider the trigonometric functions $\\sin x$ and $\\sin 2x$ forming the first 2 terms of a geometric sequence where $\\sin x \\neq 0$. It is given that the condition $0 < |\\cos x| < \\frac{1}{2}$ is satisfied.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079019,
+        "content": "Hence find the common ratio $r$.",
+        "markscheme": "- Find the common ratio by dividing consecutive terms: $r = \\frac{\\sin 2x}{\\sin x}$ <marks>M1</marks>\n\n- Substitute the double angle formula $\\sin 2x = 2\\sin x \\cos x$ to obtain $r = \\frac{2\\sin x \\cos x}{\\sin x} = 2\\cos x$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079020,
+        "content": "Determine the sum to infinity.",
+        "markscheme": "- Verify the convergence condition $|r| < 1$: $|2\\cos x| = 2|\\cos x| < 2\\left(\\frac{1}{2}\\right) = 1$, hence the sum to infinity exists <marks>R1</marks>\n\n- Find the sum to infinity: $S_\\infty = \\frac{a}{1-r} = \\frac{\\sin x}{1-2\\cos x}$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks only if convergence condition is correctly stated and final expression is correct</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079021,
+        "content": "Given that the sum to infinity is $\\frac{1}{2}$, find the value of $x\\in[0,2\\pi]$.",
+        "markscheme": "- Attempt to solve the equation using technology: $\\frac{\\sin x}{1-2\\cos x} = \\frac{1}{2}$ <marks>M1</marks>\n\n- State the values of $x$: $x \\approx 1.99$ and $x \\approx 5.86$ <marks>A1</marks>\n\n- Reject the invalid solution $x \\approx 5.86$ because $|\\cos(5.86)| > \\frac{1}{2}$ and state the final answer $x \\approx 1.99$ <marks>R1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463167,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8fbdc64d-4974-4b07-9a1e-7691485585a2",
+    "specification": "Consider the trigonometric function $f(x)=\\sin x \\sin 2x \\sin 4x$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087866,
+        "content": "Show that $f(x) = \\sin^2(2x)(2\\sin x - 4\\sin^3 x)$.",
+        "markscheme": "- **Use** double angle identity: $\\sin 2x = 2\\sin x \\cos x$ <marks>M1</marks>\n\n- **Apply** double angle identity again: $\\sin 4x = 2\\sin 2x \\cos 2x = 4\\sin x \\cos x \\cos 2x$ <marks>M1</marks>\n\n- **Substitute** and multiply: $\\sin x (2\\sin x \\cos x)(4\\sin x \\cos x \\cos 2x) = 8\\sin^3 x \\cos^2 x \\cos 2x$ <marks>A1</marks>\n\n- **Use** identity $\\cos 2x = 1 - 2\\sin^2 x$ to get $8\\sin^3 x \\cos^2 x - 16\\sin^5 x \\cos^2 x$ <marks>A1A1</marks>\n\n- **Factor** out $4\\sin^2 x \\cos^2 x$ to obtain $4\\sin^2 x \\cos^2 x (2\\sin x - 4\\sin^3 x)$ <marks>M1</marks>\n\n- **Substitute** $\\sin^2(2x) = (2\\sin x \\cos x)^2 = 4\\sin^2 x \\cos^2 x$ <marks>A1</marks>\n\n- **Conclude** $f(x) = \\sin^2(2x)(2\\sin x - 4\\sin^3 x)$ <marks>A1</marks>\n\n8 marks total\n\n<note>Award marks for each correct step in the algebraic manipulation and proper use of trigonometric identities</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087867,
+        "content": "Hence, or otherwise, given that $\\sin x \\neq 0$ and $\\sin 2x \\neq 0$, solve the equation $f(x)=0$ for $x \\in \\left[0, \\frac{\\pi}{2}\\right]$.",
+        "markscheme": "**Method 1**\n- **State** $f(x) = \\sin x \\sin 2x \\sin 4x = 0 \\implies \\sin 4x = 0$ since $\\sin 2x \\neq 0$ and $\\sin x \\neq 0$ <marks>M1</marks>\n\n- **Solve** $\\sin 4x = 0$ when $4x = n\\pi$ for $n \\in \\mathbb{Z}$, hence when $x = \\frac{n\\pi}{4}$ <marks>A1</marks>\n\n- **Identify** invalid solutions: at $x=0, \\sin x=0$ and at $x=\\frac{\\pi}{2}, \\sin 2x=0$ hence those are not possible <marks>R1</marks>\n\n- **State** the only valid answer is $\\frac{\\pi}{4}$ <marks>A1</marks>\n\n**Method 2**\n- **State** $f(x) = \\sin^2(2x)(2\\sin x - 4\\sin^3 x) = 0$ means $2\\sin x - 4\\sin^3 x = 0$ since $\\sin 2x \\neq 0$ <marks>M1</marks>\n\n- **Simplify** to $2\\sin x = 4\\sin^3 x \\implies 2 = 4\\sin^2 x$ since $\\sin x \\neq 0$ <marks>A1</marks>\n\n- **Solve** for $\\sin x$: $\\sin^2 x = \\frac{1}{2} \\implies \\sin x = \\frac{1}{\\sqrt{2}}$ due to our interval <marks>R1</marks>\n\n- **Calculate** $x = \\sin^{-1}\\left(\\frac{1}{\\sqrt{2}}\\right) = \\frac{\\pi}{4}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469766,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a7d3e4cd-5e4b-4a78-863a-92fe72e157ab",
+    "specification": "Consider the trigonometric equation $3\\cos(2x) = 3\\sin(x) - 1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079088,
+        "content": "Express this equation in the form $a\\sin^2(x)+b\\sin(x)+c=0$, where $a, b, c \\in \\mathbb{Z}$.",
+        "markscheme": "- Substitute the double angle identity: $3\\cos(2x)=3(1-2\\sin^2(x))=3-6\\sin^2(x)$ <marks>M1</marks>\n- Substitute into the original equation and rearrange: $3-6\\sin^2(x)=3\\sin(x)-1 \\implies 6\\sin^2(x)+3\\sin(x)-4=0$ <marks>M1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "double_angle_substitution",
+              "label": "Double Angle Substitution",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify the strategy",
+                  "content": "Our goal is to write the equation in terms of $\\sin(x)$ only. Currently, the equation mixes $\\cos(2x)$ and $\\sin(x)$. \n\nTo fix this, we need to replace the double angle term $\\cos(2x)$ with an expression involving $\\sin(x)$. This relates to **Topic 3.6: Pythagorean identity, double angles**.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "3\\cos(2x) = 3\\sin(x) - 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Select the identity",
+                  "content": "From the data booklet in the **Trigonometry** section, we have the double angle formula for cosine. \n\nSince the rest of our equation uses $\\sin(x)$, we use the version of the identity that depends only on sine: $$\\cos(2x) = 1 - 2\\sin^2(x)$$ \n\n*Note: This is derived from $\\cos(2\\theta) = \\cos^2\\theta - \\sin^2\\theta$ and $\\cos^2\\theta = 1 - \\sin^2\\theta$.*",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$\\cos 2\\theta=\\cos^{2}\\theta-\\sin^{2}\\theta$$",
+                      "location": "data_booklet",
+                      "sectionName": "Trigonometry"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Substitute into equation",
+                  "content": "Substitute $1 - 2\\sin^2(x)$ for $\\cos(2x)$ in the original equation and expand the brackets:\n\n$$\\begin{aligned} 3\\cos(2x) &= 3\\sin(x) - 1 \\\\ 3(1 - 2\\sin^2(x)) &= 3\\sin(x) - 1 \\\\ 3 - 6\\sin^2(x) &= 3\\sin(x) - 1 \\end{aligned}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Rearrange to quadratic form",
+                  "content": "To match the required form $a\\sin^2(x)+b\\sin(x)+c=0$, we move all terms to one side to set the equation to zero. Let's add $6\\sin^2(x)$ and subtract $3$ from both sides:\n\n$$\\begin{aligned} 3 - 6\\sin^2(x) &= 3\\sin(x) - 1 \\\\ 0 &= 6\\sin^2(x) + 3\\sin(x) - 1 - 3 \\\\ 0 &= 6\\sin^2(x) + 3\\sin(x) - 4 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "-1 - 3",
+                        "instructions": "Calculate -1 - 3"
+                      },
+                      "ti84": {
+                        "expression": "-1 - 3",
+                        "instructions": "Calculate -1 - 3"
+                      },
+                      "desmos": {
+                        "expression": "-1 - 3",
+                        "instructions": "Calculate -1 - 3"
+                      },
+                      "description": "Verify the arithmetic for the constant term"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "a\\sin^2(x)+b\\sin(x)+c=0",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State the final answer",
+                  "content": "The equation is now in the required quadratic form where the coefficients $a=6$, $b=3$, and $c=-4$ are all integers.\n\n$$6\\sin^2(x) + 3\\sin(x) - 4 = 0$$",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:31:40.543Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1079089,
+        "content": "Hence find the value of $x$ given that $-\\frac{\\pi}{2} \\le x \\le \\frac{\\pi}{2}$.",
+        "markscheme": "- Solve the quadratic equation for $u = \\sin(x)$: $u=\\frac{-3\\pm\\sqrt{9+96}}{12} = \\frac{-3\\pm\\sqrt{105}}{12}$ <marks>A1</marks>\n- Reject the invalid solution: Since $\\sqrt{105}>\\sqrt{81}=9$, we have $\\frac{-3-\\sqrt{105}}{12} < \\frac{-3-9}{12} = -1$. As $-1 \\le \\sin(x) \\le 1$, the only valid solution is $\\sin(x) = \\frac{-3+\\sqrt{105}}{12}$ <marks>R1</marks>\n- State the final value: $x=\\sin^{-1}\\left(\\frac{-3+\\sqrt{105}}{12}\\right)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "algebraic_substitution",
+              "label": "Double Angle Substitution",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Substitute double angle identity",
+                  "content": "To solve the equation for $x$, we first rewrite it using a single trigonometric function. We use the double angle identity for cosine, $\\cos(2x) = 1 - 2\\sin^2(x)$, to express the equation purely in terms of $\\sin(x)$.\n\nSubstituting this into the given equation $3\\cos(2x) = 3\\sin(x) - 1$:\n\n$$3(1 - 2\\sin^2(x)) = 3\\sin(x) - 1$$",
+                  "highlights": [
+                    {
+                      "text": "3\\cos(2x) = 3\\sin(x) - 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Form quadratic equation",
+                  "content": "Next, we rearrange the terms to form a standard quadratic equation of the form $ax^2 + bx + c = 0$. Let $u = \\sin(x)$ for clarity.\n\n$$\\begin{aligned} 3(1 - 2u^2) &= 3u - 1 \\\\ 3 - 6u^2 &= 3u - 1 \\\\ 0 &= 6u^2 + 3u - 4 \\end{aligned}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for sin(x)",
+                  "content": "We solve the quadratic equation $6u^2 + 3u - 4 = 0$ using the quadratic formula from the data booklet, where $a=6$, $b=3$, and $c=-4$.\n\n$$\\begin{aligned} u &= \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} \\\\ \\sin(x) &= \\frac{-3 \\pm \\sqrt{3^2 - 4(6)(-4)}}{2(6)} \\\\ \\sin(x) &= \\frac{-3 \\pm \\sqrt{9 + 96}}{12} \\\\ \\sin(x) &= \\frac{-3 \\pm \\sqrt{105}}{12} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "polyRoots(6x^2+3x-4, x)",
+                        "instructions": "Menu > Algebra > Polynomial Tools > Find Roots of Polynomial. Enter degree 2. Enter coefficients 6, 3, -4."
+                      },
+                      "ti84": {
+                        "instructions": "Press [APPS] > PlySmlt2 > Root Finder. Set order to 2. Enter a2=6, a1=3, a0=-4. Press [GRAPH] (SOLVE)."
+                      },
+                      "desmos": {
+                        "expression": "6x^2 + 3x - 4 = 0",
+                        "instructions": "Type the quadratic formula or graph y = 6x^2 + 3x - 4 and find x-intercepts."
+                      },
+                      "description": "Calculate the roots of the quadratic equation 6u² + 3u - 4 = 0"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "$$$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Functions"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Identify valid solution",
+                  "content": "We now check which value is valid for $\\sin(x)$. The range of the sine function is $-1 \\le \\sin(x) \\le 1$.\n\nUsing $\\sqrt{105} \\approx 10.25$, we test the two possible values:\n1.  $\\frac{-3 + 10.25}{12} \\approx 0.60$ (Valid)\n2.  $\\frac{-3 - 10.25}{12} \\approx -1.10$ (Invalid, since $-1.10 < -1$)\n\nTherefore, we reject the negative solution and proceed with:\n\n$$\\sin(x) = \\frac{-3 + \\sqrt{105}}{12}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(-3+sqrt(105))/12",
+                        "instructions": "Calculate the approximate values of the roots."
+                      },
+                      "ti84": {
+                        "expression": "(-3+sqrt(105))/12",
+                        "instructions": "Enter the expressions in the home screen to check their decimal values."
+                      },
+                      "desmos": {
+                        "expression": "\\frac{-3+\\sqrt{105}}{12}, \\frac{-3-\\sqrt{105}}{12}",
+                        "instructions": "Type the expressions to see their values."
+                      },
+                      "description": "Verify the values of the two roots"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "State final answer",
+                  "content": "Finally, we find the value of $x$. The question restricts the domain to $-\\frac{\\pi}{2} \\le x \\le \\frac{\\pi}{2}$. Since our value for $\\sin(x)$ is positive, the angle $x$ lies in the first quadrant ($0 \\le x \\le \\frac{\\pi}{2}$).\n\nThe exact value is:\n\n$$x = \\sin^{-1}\\left(\\frac{-3 + \\sqrt{105}}{12}\\right)$$",
+                  "highlights": [
+                    {
+                      "text": "-\\frac{\\pi}{2} \\le x \\le \\frac{\\pi}{2}",
+                      "location": "specification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:30:26.300Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463225,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "bcd03d62-473a-4206-90a3-2a5dd445e8e4",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070175,
+        "content": "Solve the equation\n$$\\sec^2 y + 2\\tan y = 0, \\quad 0 \\leqslant y \\leqslant 2\\pi$$",
+        "markscheme": "**METHOD 1**\n\n- Substitute $\\sec^2 y = \\tan^2 y + 1$: $\\tan^2 y + 1 + 2\\tan y = 0$ <marks>M1</marks>\n- Form quadratic equation: $\\tan^2 y + 2\\tan y + 1 = 0$ <marks>M1</marks>\n- $(\\tan y + 1)^2 = 0$\n- $\\tan y = -1$ <marks>A1</marks>\n- $y = \\frac{3\\pi}{4}, \\frac{7\\pi}{4}$ <marks>A1 A1</marks>\n\n**METHOD 2**\n\n- Attempt to express in terms of $\\sin$ and $\\cos$: $\\frac{1}{\\cos^2 y} + \\frac{2\\sin y}{\\cos y} = 0$ <marks>M1</marks>\n- $1 + 2\\sin y \\cos y = 0$\n- Use double angle identity: $\\sin 2y = -1$ <marks>M1 A1</marks>\n- $2y = \\frac{3\\pi}{2}, \\frac{7\\pi}{2}$\n- $y = \\frac{3\\pi}{4}, \\frac{7\\pi}{4}$ <marks>A1 A1</marks>\n\n5 marks total\n\n<note>Award A1 A0 if extra solutions given or if solutions given in degrees (or both).</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457556,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c6af9f4d-1821-4fb0-9a4d-de9aa10c56f6",
+    "specification": "Consider the equation\n\\[\n3\\cos(2x)=1-\\sin x,\n\\qquad 0\\le x<2\\pi.\n\\]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1062497,
+        "content": "Show that the equation may be written as\n\\[\n6\\cos^2x+\\sin x-4=0.\n\\]",
+        "markscheme": "- Use \\(\\cos(2x)=2\\cos^2x-1.\\) <marks>M1</marks>  \n- Substitute: \\(3(2\\cos^2x-1)=1-\\sin x\\Rightarrow6\\cos^2x-3=1-\\sin x.\\) <marks>M1</marks>  \n- Rearrange: \\(6\\cos^2x-4+\\sin x=0\\Rightarrow6\\cos^2x+\\sin x-4=0.\\) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062498,
+        "content": "Express \\(\\cos^2x\\) in terms of \\(\\sin x\\), and hence obtain a quadratic equation in \\(\\sin x\\).",
+        "markscheme": "- \\(\\cos^2x=1-\\sin^2x.\\) <marks>M1</marks>  \n- Substitute: \\(6(1-\\sin^2x)+\\sin x-4=0\\Rightarrow6-6\\sin^2x+\\sin x-4=0.\\)  \n  So \\(6\\sin^2x-\\sin x-2=0.\\) <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062499,
+        "content": "Solve \\(6\\sin^2x-\\sin x-2=0\\) exactly for \\(\\sin x\\).",
+        "markscheme": "- Quadratic formula:  \n  \\(\\displaystyle\\sin x=\\frac{1\\pm\\sqrt{1-4(6)(-2)}}{12}\n  =\\frac{1\\pm\\sqrt{1+48}}{12}\n  =\\frac{1\\pm7}{12}.\\) <marks>M1</marks>  \n- Thus \\(\\sin x=\\dfrac{2}{3}\\) or \\(\\sin x=-\\dfrac{1}{2}.\\) <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062500,
+        "content": "Determine all exact values of \\(x\\) in the interval \\(0\\le x<2\\pi\\) that satisfy the original equation.",
+        "markscheme": "- From \\(\\sin x=\\dfrac{2}{3}\\):  \n  \\(x=\\arcsin\\!\\Bigl(\\dfrac{2}{3}\\Bigr),\\;x=\\pi-\\arcsin\\!\\Bigl(\\dfrac{2}{3}\\Bigr).\\) <marks>M1</marks>  \n- From \\(\\sin x=-\\dfrac{1}{2}\\):  \n  \\(x=\\dfrac{7\\pi}{6},\\dfrac{11\\pi}{6}.\\) <marks>M1</marks>  \n- List all four solutions in exact form. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062501,
+        "content": "Sketch the graphs of \\(y=3\\cos(2x)\\) and \\(y=1-\\sin x\\) for \\(0\\le x\\le2\\pi\\), indicating approximate intersections matching the solutions from part 4.",
+        "markscheme": "- Sketch \\(y=3\\cos(2x)\\) with amplitude 3 and period \\(\\pi.\\) <marks>M1</marks>  \n- Sketch \\(y=1-\\sin x\\) (sine wave reflected in the x-axis and shifted up by 1). <marks>A1</marks>  \n- Show four intersection points at positions consistent with the four solutions found. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454707,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d780d999-19b2-4c4d-adf6-a41e3cdb4819",
+    "specification": "Solve the following equations in degrees :",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040667,
+        "content": "$$\\sin x=\\frac{1}{2}$, for $0^{\\circ} \\leq x \\leq 720^{\\circ}$$",
+        "markscheme": "Since $\\sin x=\\frac{1}{2}$, then $x=30^{\\circ}+360^{\\circ} k$ so $x=30^{\\circ}, x=390^{\\circ}$\n\nAnd $x=150^{\\circ}+360^{\\circ} k$ so $x=150^{\\circ}, x=510^{\\circ}$\n\nFinal solutions are : $x=30^{\\circ}, x=390^{\\circ}, x=150^{\\circ}, x=510^{\\circ}$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040668,
+        "content": "$$\\sin 3 x=\\frac{1}{2}$, for $0^{\\circ} \\leq x \\leq 360^{\\circ}$$",
+        "markscheme": "Since $\\sin 3 x=\\frac{1}{2}$, then $3 x=30^{\\circ}+360^{\\circ} k$ or \n\n$x=10^{\\circ}+120^{\\circ} k$ so $x=10^{\\circ}, x=130^{\\circ}, x=250^{\\circ}$\n\nAnd $3 x=150^{\\circ}+360^{\\circ} k$ or $x=50^{\\circ}+120^{\\circ} k$ so\n$x=50^{\\circ}, x=170^{\\circ}, x=290^{\\circ}$\n\nFinal solutions are :\n$x=10^{\\circ}, x=50^{\\circ}, x=130^{\\circ}, x=170^{\\circ}, x=250^{\\circ}, x=290^{\\circ}$\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423457,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e90a3b76-5591-4c12-8948-33378afce02e",
+    "specification": "Consider the function $f(x)=\\cos 2 x+\\cos x+1$ and $g(x)=\\sin 2 x+\\sin x$, both defined in the interval $0 \\leq x \\leq \\pi$",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1040848,
+        "content": "Find the zeros of $f(x)$",
+        "markscheme": "Now $f(x)=\\cos 2 x+\\cos x+1$, then $2 \\cos ^{2} x-1+\\cos x+1=0$ \n<marks>M1</marks>\n\n$\\cos x(2 \\cos x+1)=0$\n\nThat is $\\cos x=0$ or $\\cos x=\\frac{-1}{2}$\n<marks>A1</marks>\n\nFrom $\\cos x=0$ gives $x=\\frac{\\pi}{2}$ and from $\\cos x=\\frac{-1}{2}$ gives $x=\\frac{2 \\pi}{3} $\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040849,
+        "content": "Find the zeros of $g(x)$",
+        "markscheme": "Now $g(x)=\\sin 2 x+\\sin x$, then $2 \\sin x \\cos x+\\sin x=0 \\quad$ \n$\\sin x(2 \\cos x+1)=0$\n<marks>M1</marks>\n\nThat is $\\sin x=0$ or $\\cos x=\\frac{-1}{2}$\n<marks>A1</marks>\n\nFrom $\\sin x=0$ gives $x=0, x=\\pi$ and from $\\cos x=\\frac{-1}{2}$ gives $x=\\frac{2 \\pi}{3}$ \n<marks>A1</marks>\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1040850,
+        "content": "Find the coordinates of the points of intersection of $y=f(x)$ and $y=g(x)$.",
+        "markscheme": "Now $\\cos 2 x+\\cos x+1=\\sin 2 x+\\sin x$, then $2 \\cos ^{2} x-1+\\cos x+1=2 \\sin x \\cos x+\\sin x$ \n<marks>M1</marks>\n\n$2 \\cos ^{2} x-2 \\sin x \\cos x+\\cos x-\\sin x=0$\n\n$(\\cos x-\\sin x)(2 \\cos x+1)=0$\n\nThat is $\\cos x=\\sin x$ which is $\\tan x=1$ or $\\cos x=\\frac{-1}{2} \\quad$ \n<marks>A1</marks>\n\nFrom $\\tan x=1$ gives $x=\\frac{\\pi}{4}$ thus $y=\\sin \\frac{\\pi}{2}+\\sin \\frac{\\pi}{4}=1+\\frac{1}{\\sqrt{2}} \\quad$\n<marks>A1</marks>\n\nFrom $\\cos x=\\frac{-1}{2}$ gives $x=\\frac{2 \\pi}{3}$ thus $y=0$\n<marks>A1</marks>\n\nPoints of intersection are $\\left(\\frac{2 \\pi}{3}, 0\\right)$ and $\\left(\\frac{\\pi}{4}, 1+\\frac{1}{\\sqrt{2}}\\right)$\n<marks>A1</marks>\n<marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1423510,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "c85aa4ed-20a9-4444-b57e-5e81dfaaed6b",
+    "specification": "1. Solve the equation $\\sin \\left(2 x-10^{\\circ}\\right)=\\frac{1}{2}$, for $0^{\\circ} \\leq x \\leq 360^{\\circ}$. \n\n2. Solve the equation $\\sin (2 x-1)=\\frac{\\sqrt{2}}{2}$, for $0 \\leq x \\leq 2 \\pi$.\n3. Let $f(x)=\\sqrt{3} e^{2 x} \\sin x+e^{2 x} \\cos x$, for $0 \\leq x \\leq \\pi$. Given that $\\tan \\frac{\\pi}{6}=\\frac{1}{\\sqrt{3}}$, solve the equation for $f(x)=0$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079026,
+        "content": "Solve the equation $\\sin \\left(2 x-10^{\\circ}\\right)=\\frac{1}{2}$, for $0^{\\circ} \\leq x \\leq 360^{\\circ}$.",
+        "markscheme": "- **Recognize** the reference angle: $\\sin \\left(2 x-10^{\\circ}\\right)=\\sin 30^{\\circ}$ <marks>A1</marks>\n\n- **Set** up the first equation: $2 x-10^{\\circ}=30^{\\circ}+360^{\\circ} k$\n\n- **Solve** for $x$: $x=20^{\\circ}+180^{\\circ} k$\n\n- **Identify** solutions in the first set: $x=20^{\\circ}$ and $x=200^{\\circ}$\n\n- **Set** up the second equation: $2 x-10^{\\circ}=150^{\\circ}+360^{\\circ} k$\n\n- **Solve** for $x$: $x=80^{\\circ}+180^{\\circ} k$\n\n- **Identify** solutions in the second set: $x=80^{\\circ}$ and $x=260^{\\circ}$\n\n- **State** final solutions: $x=20^{\\circ}, x=80^{\\circ}, x=200^{\\circ}, x=260^{\\circ}$ <marks>A1</marks> <marks>A1</marks> <marks>A1</marks> <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079027,
+        "content": "Solve the equation $\\sin (2 x-1)=\\frac{\\sqrt{2}}{2}$, for $0 \\leq x \\leq 2 \\pi$.",
+        "markscheme": "- **Recognize** the reference angle: $\\sin (2 x-1)=\\sin \\frac{\\pi}{4}$ <marks>A1</marks>\n\n- **Set** up the first equation: $2 x-1=\\frac{\\pi}{4}+2 \\pi k$\n\n- **Solve** for $x$: $x=\\frac{\\pi+4}{8}+k \\pi$\n\n- **Identify** solutions in range: $x=\\frac{\\pi+4}{8}$ and $x=\\frac{9 \\pi+4}{8}$\n\n- **Set** up the second equation: $2 x-1=\\frac{3 \\pi}{4}+2 \\pi k$\n\n- **Solve** for $x$: $x=\\frac{3 \\pi+4}{8}+k \\pi$\n\n- **Identify** solutions in range: $x=\\frac{3 \\pi+4}{8}$ and $x=\\frac{11 \\pi+4}{8}$\n\n- **State** final solutions: $x=\\frac{\\pi+4}{8}, x=\\frac{3 \\pi+4}{8}, x=\\frac{9 \\pi+4}{8}, x=\\frac{11 \\pi+4}{8}$ <marks>A1</marks> <marks>A1</marks> <marks>A1</marks> <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079028,
+        "content": "Let $f(x)=\\sqrt{3} e^{2 x} \\sin x+e^{2 x} \\cos x$, for $0 \\leq x \\leq \\pi$. Given that $\\tan \\frac{\\pi}{6}=\\frac{1}{\\sqrt{3}}$, solve the equation for $f(x)=0$.",
+        "markscheme": "- **Attempt** to solve for $x$ such that $\\sqrt{3} e^{2 x} \\sin x+e^{2 x} \\cos x=0$ <marks>M1</marks>\n\n- **Recognize** $e^{2 x} \\neq 0$ and **simplify**: $\\sqrt{3} \\sin x+\\cos x=0 \\implies \\sqrt{3} \\sin x=-\\cos x$ <marks>A1</marks>\n\n- **Rearrange** to find $\\tan x$: $\\frac{\\sin x}{\\cos x}=\\frac{-1}{\\sqrt{3}} \\implies \\tan x=\\frac{-1}{\\sqrt{3}}$\n\n- **State** the solution: $x=\\frac{5 \\pi}{6}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463172,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "cd0657a6-1dbb-4430-8afa-f34fd8453de1",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079058,
+        "content": "Demonstrate that the equation $2 \\cos ^{2} y+5 \\sin y=4$ can be expressed in the form $2 \\sin ^{2} y-5 \\sin y+2=0$.",
+        "markscheme": "**METHOD 1**\n\n* Substitute $\\cos^2 y = 1 - \\sin^2 y$ <marks>M1</marks>\n* $2(1-\\sin^2 y) + 5\\sin y = 4$\n* $2 - 2\\sin^2 y + 5\\sin y = 4$\n* $2\\sin^2 y - 5\\sin y + 2 = 0$ <marks>AG</marks>\n\n**METHOD 2**\n\n* Substitute using double-angle identities <marks>M1</marks>\n* $(2\\cos^2 y - 1) + 5\\sin y = 3$\n* $1 - 2\\sin^2 y + 5\\sin y = 3$\n* $2\\sin^2 y - 5\\sin y + 2 = 0$ <marks>AG</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079059,
+        "content": "Therefore, solve the equation $2 \\cos ^{2} y+5 \\sin y=4$ for $0 \\leq y \\leq 2 \\pi$.",
+        "markscheme": "**EITHER**\n\n* Attempt to factorise the quadratic in $\\sin y$ <marks>M1</marks>\n* $(2\\sin y - 1)(\\sin y - 2)$ <marks>A1</marks>\n\n**OR**\n\n* Attempt to use the quadratic formula <marks>M1</marks>\n* $\\sin y = \\frac{5 \\pm \\sqrt{5^2 - 4 \\times 2 \\times 2}}{4} \\left(= \\frac{5 \\pm 3}{4}\\right)$ <marks>A1</marks>\n\n**THEN**\n\n* $\\sin y = \\frac{1}{2}$ <marks>A1</marks>\n* $y = \\frac{\\pi}{6}, \\frac{5\\pi}{6}$ <marks>A1 A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463199,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

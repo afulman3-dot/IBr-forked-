@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "0c15000e-845c-451f-9ef1-3a7488200260",
+    "specification": "A health organization, MedData, has created a database of patient information accessible through its web portal. MedData uses a secure connection and strict protocols to protect sensitive information.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459162,
+        "content": "The MedData portal is accessible at https://meddata.org. (i) State the protocol used in this URL.",
+        "markscheme": "- HTTPS <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459163,
+        "content": "Explain why MedData would use HTTPS rather than HTTP for its portal.",
+        "markscheme": "- HTTPS encrypts data transmitted between users and MedData's server, protecting sensitive patient information from unauthorized access <marks>1 mark</marks>\n\n- Ensures authentication, so users know they are connecting to MedData's legitimate server <marks>1 mark</marks>\n\n- Helps maintain compliance with data protection regulations <marks>1 mark</marks>\n\n<note>Award marks for any valid points related to security and data protection benefits of HTTPS over HTTP</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459164,
+        "content": "Outline how a URL like https://meddata.org/login helps users access specific resources on a web server.",
+        "markscheme": "- Protocol (HTTPS) is specified in the URL to establish secure communication between client and server <marks>1 mark</marks>\n\n- Domain name (meddata.org) identifies the specific web server hosting the resource <marks>1 mark</marks>\n\n- Path (/login) directs users to the specific resource/page within the website's structure <marks>1 mark</marks>\n\n<note>Accept other valid explanations that demonstrate understanding of URL components and their purpose</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459165,
+        "content": "MedData’s web application connects to a backend database for patient information. Describe two benefits and one challenge of integrating a web page with a database for this application.",
+        "markscheme": "- Benefit 1: Direct access to real-time patient data for healthcare providers\n  - Improves efficiency of patient care\n  - Enables immediate access to up-to-date information <marks>2 marks</marks>\n\n- Benefit 2: Automated data entry and processing\n  - Reduces manual errors\n  - Minimizes time delays in data processing <marks>2 marks</marks>\n\n- Challenge: Increased system complexity and security requirements\n  - Requires robust security measures to protect patient data\n  - May experience performance issues with large data volumes <marks>2 marks</marks>\n\n<note>Award full marks only if both aspects of each point (benefit/challenge) are clearly explained</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 829887,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "0cc133b6-1d9e-4284-b0bf-8e21b5839fdf",
+    "specification": "A public transportation system, CityTransit, uses an online portal to provide schedules, updates, and service alerts to users.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459169,
+        "content": "The website is accessible at http://citytransit.org. (i) Identify the protocol in this URL.",
+        "markscheme": "- HTTP <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459170,
+        "content": "The website is accessible at http://citytransit.org. (ii) Explain why CityTransit might consider upgrading to HTTPS.",
+        "markscheme": "- HTTPS provides encrypted connections, making data (e.g., login info) secure <marks>1 mark</marks>\n\n- Enhances trust, as users know they are on a verified, safe site <marks>1 mark</marks>\n\n- Improves CityTransit's compliance with modern web security standards <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459171,
+        "content": "Describe two ways that CSS contributes to improving the user experience on the CityTransit website.",
+        "markscheme": "- CSS enables consistent design and branding across all pages, creating a cohesive look and feel <marks>1 mark</marks>\n\n- Makes navigation more intuitive and easier for users through consistent styling of menus and links <marks>1 mark</marks>\n\n- Enables responsive design that adapts layout to different screen sizes and devices <marks>1 mark</marks>\n\n- Improves accessibility through controlled color contrast and text readability <marks>1 mark</marks>\n\n<note>Award marks for any two valid points from above, maximum 2 marks total</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459172,
+        "content": "CityTransit allows users to search for routes using a search function that relies on JavaScript. Explain how JavaScript enhances the functionality of the search feature on the website.",
+        "markscheme": "- JavaScript enables instant search result updates without reloading the page <marks>1 mark</marks>\n\n- Allows real-time feedback for user queries, making the search faster and more interactive <marks>1 mark</marks>\n\n- Enhances user experience by providing suggestions as they type, speeding up route searches <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 830023,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1194f359-8793-431c-a5d7-7c688486fb0c",
+    "specification": "The internet and World Wide Web are often considered to be the same, or the terms are used in the wrong context.\n\nMany organizations produce computer-based solutions that implement open standards.\n\nA search engine is software that allows a user to search for information. The most commonly used search algorithms are the PageRank and HITS algorithms.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853755,
+        "content": "Outline why a search engine using the HITS algorithm might produce different page ranking from one using the PageRank algorithm.",
+        "markscheme": "### Method #1\n\nThe HITS algorithm ranks pages based on a combination of their importance as a hub and an authority:\n- A \"hub\" is a page that links to many other relevant pages <marks>1 mark</marks>\n- An \"authority\" is a page that many other relevant pages link to <marks>1 mark</marks>\n\n### Method #2\n\nThe PageRank algorithm ranks pages by counting the number and quality of links to a page to determine its relative importance. <marks>2 marks</marks>\n\nThe HITS algorithm considers both the hub and authority scores of a page, while PageRank only considers the number and quality of inbound links. Therefore, a search engine using HITS may produce different rankings compared to one using PageRank, as HITS takes into account the hub score (how good a page is at linking to relevant authorities) in addition to the authority score (how many good hubs link to the page).\n\n<note>Maximum 2 marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853756,
+        "content": "Outline **two** advantages of using open standards.",
+        "markscheme": "### Advantage 1\nOpen standards provide a publicly available specification for a specified task; <marks>2 marks</marks>\n\nThis is an agreed set of parameters that enable interoperability and/or compatibility to occur;\n\n### Advantage 2\nUsing Open standards means that you are not subject to a governing body with its own agenda/self-interest; <marks>2 marks</marks>\n\nThus, you can be confident that you won't be subject to fees/bias;\n\n<note>Mark as [2] + [2]</note>\n\n<examTip>Ensure to outline two distinct advantages of using open standards.</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853757,
+        "content": "Web crawlers browse the World Wide Web.\n\nExplain how data stored in a meta-tag is used by a web crawler.",
+        "markscheme": "### Explaining how data stored in a meta-tag is used by a web crawler\n\nMeta tags are included in the header of a web-page which are available to a web-crawler and give information about the page that it could make use of; <marks>1 mark</marks>\n\nWhen the web-page is crawled, a copy of the HTML is replicated in the search engine database; <marks>1 mark</marks>\n\nWhen a user enters text into a search the search engine retrieves the data indexed from the web-page; <marks>1 mark</marks>\n\nAnd the search engine ranks and displays the content (in order of relevance);",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853758,
+        "content": "Distinguish between the internet and the World Wide Web.",
+        "markscheme": "### Distinguish between the internet and the World Wide Web\n\n- The internet is a global network of interconnected computers / a network of networks; <marks>1 mark</marks>\n\n- The World Wide Web is software / a service that runs on the hardware of the internet and provides access to content / a collection of pages that can be accessed through hyperlinks / a way of accessing and sharing the information that is held on the internet in webpages; <marks>1 mark</marks>\n\n$$\n\\text{The World Wide Web uses the http protocol. This is only one of the many protocols used by the internet;}\n$$\n\n$$\n\\text{E-mail, File Transfer Protocol (FTP), and instant messaging services are part of the internet but not of the web;}\n$$\n\n<totalMarks>2</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149165,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1a6d85d7-edce-4e58-922d-b77b4674d4a1",
+    "specification": "Here's the formatted question in markdown:\n\nPugh University has a website that allows computer science students to enter their name and customize the web pages.\n\nConsider the section of HTML and CSS code shown below.\n\nFile name: index.html\n```html\n<!DOCTYPE html>  \n<html>  \n<body>  \n<script>  \n    function setVar(){  \n    var subject=document.getElementById('kippers').value;  \n    document.getElementById('subj').innerHTML = subject;  \n    }  \n</script>  \n<h2>My First Page</h2>  \n<p>Welcome to the <span id='subj'></span> Faculty</p>  \n  \n<input type='text' id='kippers'/>  \n<button onclick='setVar();'/>clickme</button>  \n</body>  \n</html>\n```\n\nWhen a student enrolls, they must enter their name on a web page. Before being added to the database, the system should check that the name typed is not blank and that it has not already been added to the database.\n\nConsider the following URL:\n\nhttps://www.revisiondojo.com\n\nThe common gateway interface (CGI) offers a standard protocol for web servers.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853868,
+        "content": "Pugh University uses cloud computing services, such as Google Docs or Office 365.\n\nDescribe how cloud computing is different to a client–server architecture.",
+        "markscheme": "### Cloud computing vs client-server architecture\n\n- Cloud computing is based on sharing computing resources over the internet <marks>1 mark</marks>\n- Cloud computing can be offered as a service (SaaS) which means users do not have to maintain the infrastructure <marks>1 mark</marks>\n- Cloud computing and applications are more scalable than client-server architectures <marks>1 mark</marks>\n- Client-server architecture does not need to operate over the internet, but can be limited to a local network <marks>1 mark</marks>\n- Client-server architectures may require more maintenance of infrastructure by the organization using it <marks>1 mark</marks>\n- Cloud computing is typically more resilient as services are widely distributed, rather than concentrated on one server <marks>1 mark</marks>\n\n<note>Award \\[4 max\\]</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853869,
+        "content": "Describe the working of the common gateway interface (CGI).",
+        "markscheme": "### Method #1\n\nThe Common Gateway Interface (CGI) is used to provide interactivity to web applications/enable forms to be submitted; <marks>1 mark</marks>\n\nIt uses a standard protocol that acts as an intermediary between the CGI program and the web server; <marks>1 mark</marks>\n\nThe CGI allows the web server to pass a user's request to an application program; <marks>1 mark</marks>\n\nAnd then the forwarded data is received to the user's browser; <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853870,
+        "content": "Explain why these **two** validation checks occur on different computer systems.",
+        "markscheme": "### Presence check\n\n- It happens in JavaScript in the web page on the **client**; <marks>1 mark</marks>\n- Because this will save the server handling many transactions/to avoid sending a null value that will need to be handled by the server; <marks>1 mark</marks>\n\n### Lookup check\n\n- It happens on the **server**; <marks>1 mark</marks>\n- Because the database is stored on the server rather than on the client's computer; <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853871,
+        "content": "Describe the processing that takes place when the user inputs “Pugh” into the text box and then uses the `clickme`button.",
+        "markscheme": "<markscheme>\n### Method #1\n\n1. When the user inputs \"Pugh\" into the text box, no processing occurs yet <marks>1 mark</marks>\n2. When the user clicks the `clickme` button, the `onclick` event handler is triggered, which calls the `setVar()` function <marks>1 mark</marks>\n3. Inside `setVar()`, the value of the text box (with id `kippers`) is retrieved and stored in the `subject` variable <marks>1 mark</marks>\n4. The `innerHTML` of the span element (with id `subj`) is set to the value of `subject`, which is \"Pugh\" <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>\n</markscheme>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853872,
+        "content": "Explain how website certificates are used to authenticate a user’s browser through secure protocol communications like HTTPS.",
+        "markscheme": "### Explain how website certificates are used to authenticate a user's browser through secure protocol communications like HTTPS.\n\n1. The website certificate is used to initiate sessions between the user's browser and the server. <marks>1 mark</marks>\n\n2. The web server sends the browser a copy of its SSL certificate. <marks>1 mark</marks>\n\n3. If the browser trusts the certificate, it sends a message to the web server. <marks>1 mark</marks>\n\n4. The web server sends back a digitally signed acknowledgement to start an SSL encrypted session.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853873,
+        "content": "State the output of the `index.html`file in the web browser.",
+        "markscheme": "### Output of `index.html` in the web browser\n\n<marks>1 mark</marks>\n- My First Page (in large font)\n- Welcome to the Faculty (in smaller font)\n- A text box and a button labeled \"clickme\"\n\n<marks>1 mark</marks>\nIf text is entered in the text box and the \"clickme\" button is clicked, the text between \"Welcome to the\" and \"Faculty\" is updated to the entered text.\n\nFor example, if \"Pugh\" is entered and the button is clicked, it will display:\n\"Welcome to the Pugh Faculty\"\n\n<note>Students can either show the output on the web browser or describe what would be displayed.</note>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166852,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1c5427d7-1818-45bb-9e17-6208d103f224",
+    "specification": "Here's the properly formatted question in markdown:\n\n_BesTea_ is a company that sells tea and tea-related accessories online. Users browsing the website encounter the following URL:\n\n`https://www.BesTea.com/customer/pages/delivery`\n\nA person enters the URL for _BesTea_ into their browser.\n\nThe logos of the credit and debit cards accepted by _BesTea_ are displayed as images in the footer of all of its web pages.\n\nThe _BesTea_ website includes a shopping basket facility that enables users to make purchases.\n\nThe following fragment of PHP code is present in the script that allows users to place a completed order:\n\n```php\n<?php\n  ...\n$_SESSION['sessionUserID'] = new_random_number();\n$query = $db -> query ('SELECT * FROM users_db WHERE id = ' \n.$_SESSION['sessionUserID']);\n$userRecord = $query -> fetch_record();\n...\n>\n```\n\nNote: The question appears to be properly formatted already. I've maintained all the existing formatting including:\n- Italics for company name using underscores\n- Code blocks for URL and PHP code\n- Proper spacing between paragraphs\n- No unnecessary changes to ",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853837,
+        "content": "Users may perform several actions on their shopping baskets. These actions require interaction with a central database of products. Each record in this database includes the identifier, the name and the price of one of these products.\n\nConsider the following fragment of code:\n\n<  \n$basket = new Basket  \n  …  \n  \nIf $\\_REQUEST\\['action'\\] == 'removeBasketItem' && !empty($\\_REQUEST\\['id'\\]){  \nremove($basket, $\\_REQUEST\\['id'\\]);  \nheader('view\\_basket.php');  \n}  \n\\>\n\nFrom the code, identify the information that the user has provided.",
+        "markscheme": "### Method #1\n\nThe user has provided the following information:\n\n1. The action to be performed: <marks>1 mark</marks>\n$$\n\\text{action} = \\text{'removeBasketItem'}\n$$\n\n2. The identifier (id) of the item to be removed from the basket: <marks>1 mark</marks>\n$$\n\\text{id} = \\$\\_\\text{REQUEST}[\\text{'id'}]\n$$",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853838,
+        "content": "Outline how the footer of a web page can be made identical across all pages of a website.",
+        "markscheme": "$60",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853839,
+        "content": "Describe how this URL provides security in communication over the Internet.",
+        "markscheme": "### Method #1\n\n- <marks>1 mark</marks>\n$$\n\\text{HTTPS authenticates the identity of the website}\n$$\n\n- <marks>1 mark</marks>\n$$\n\\text{And encrypts data that are transmitted between web browser and web server/between two parties}\n$$\n\n<totalMarks>2</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853840,
+        "content": "Suggest the function of this fragment of code.",
+        "markscheme": "### Method #1\n\nThe user has provided the following information:\n\n1. The action to be performed: <marks>1 mark</marks>\n$$\n\\\text{action} = \\\text{'removeBasketItem'}\n$$\n\n2. The identifier (id) of the item to be removed from the basket: <marks>1 mark</marks>\n$$\n\\\text{id} = \\$\\_\\\text{REQUEST}[\\\text{'id'}]\n$$\n\n### Method #1\n\nThe footer of a web page can be made identical across all pages of a website by:\n\n1. Creating a separate file (e.g., `footer.php`) that contains the HTML code for the footer.\n2. Including this file at the bottom of each web page using a server-side script, such as PHP's `include` or `require` statement.\n\nFor example, in each web page, you can include the footer file like this:\n\n```php\n<?php include 'footer.php'; ?>\n```\n\nThis way, the same footer code is included and rendered on every page, ensuring consistency.\n\n### Method #2\n\nAlternatively, you can use a CSS file to style the footer consistently across all pages:\n\n1. Create a separate CSS file (e.g., `styles.css`) that contains the styles for the footer.\n2. Link this CSS file in the `<head>` section of each web page using the `<link>` element:\n\n```html\n<link rel=\"stylesheet\" href=\"styles.css\">\n```\n\n3. In the CSS file, define the styles for the footer element(s) using appropriate selectors.\n\nFor example:\n\n```css\nfooter {\n  background-color: #333;\n  color: #fff;\n  padding: 20px;\n  text-align: center;\n}\n```\n\nThis approach ensures that the footer has the same visual appearance on all pages, while the content can be dynamically generated or included using server-side scripts.\n\n<note>Both methods achieve the same goal of maintaining a consistent footer across all pages, but the first method is more suitable for dynamic content, while the second method is better for static content.</note>\n\n### Method #1\n\nThe URL provides security in communication over the Internet in the following ways:\n\n- <marks>1 mark</marks> HTTPS authenticates the identity of the website\n$$ \n\\\text{HTTPS authenticates the identity of the website}\n$$\n\n- <marks>1 mark</marks> And encrypts data that are transmitted between web browser and web server/between two parties\n$$\n\\\text{And encrypts data that are transmitted between web browser and web server/between two parties}\n$$\n\n<totalMarks>2</totalMarks>\n\n<markscheme>\n$${latex}\n\\begin{align*}\n\\u0026\\\text{The shopping basket is modelled centered on the \"session\";}\\\\\n\\u0026\\\text{A global array }\\$\\_\\\text{SESSION} \\\text{ exists, holding a session identifier associated with any user;}\\\\\n\\u0026\\\text{And a new }\\\texttt{sessionUserID} \\\text{ is added to the array and instantiated by a unique value for identifier;}\\\\\n\\u0026\\\text{That is generated by the function }\\\texttt{new\\_random\\_number()};\\\\\n\\u0026\\\text{This element of the array }\\$\\_\\\text{SESSION}[\\\text{sessionUserID}] \\\text{ is used to retrieve in the user db (users database) the entire record for the user;}\\\\\n\\u0026\\\text{Relative to the user and specific to that particular session;}\\\\\n\\u0026\\\text{And used to instantiate the variable }\\$\\\text{userRecord} \\\text{ for further processing;}\\\\\n\\u0026\\\text{For example the final billing or confirmation of payment/dispatch.}\n\\end{align*}\n$$\n</markscheme>\n\n<marks>4 marks</marks>\n\n<note>Award [1] for each comment that indicates the function of the code up to [4 max].</note>\n<note>Award [1] realising the modelling centered on a session (intuition of what `$_SESSION[]` is)</note>\n<note>Award [1] realising that session user identifier shall be unique.</note>\n<note>Award [1] realising the existence of users_db.</note>\n<note>Award [1] realising that this database is interrogated with this session identifier to retrieve all fields of the record;</note>\n<note>Award [1] to instantiate a variable `$userRecord`.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853841,
+        "content": "Identify the steps that the Domain Name System (DNS) server will take in order to locate the correct IP address for this request from the browser.",
+        "markscheme": "### Steps for DNS server to locate IP address\n\n1. <marks>1 mark</marks> The DNS server configured to the browser's computer / the ISP (Internet Service Provider) checks through its own database to see if the (domain) name is there.\n\n2. <marks>1 mark</marks> If it is, it will return the corresponding IP address to the browser.\n\n3. <marks>1 mark</marks> If it isn't the request is passed onto the next DNS server (in the hierarchy).\n\n4. <marks>1 mark</marks> This continues until the (domain) name is found, or the top level / authoritative DNS server if reached.\n\n5. <marks>1 mark</marks> When IP address is found, it is sent back to the original DNS server.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162064,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "236907cb-9440-4eab-963a-db7a795afc46",
+    "specification": "Domain Name Systems (DNS)  fundamental components of communication.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459150,
+        "content": "Describe the function of DNS in web communication.",
+        "markscheme": "- DNS translates domain names (e.g., example.com) into IP addresses <marks>1 mark</marks>\n\n- Enables browsers to locate the server hosting a website <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459151,
+        "content": "Explain why DNS is necessary for users to access websites by name instead of by IP address.",
+        "markscheme": "- Domain names are easier for users to remember than numeric IP addresses <marks>1 mark</marks>\n\n- DNS allows IP addresses to be updated without changing domain names, maintaining user-friendly URLs <marks>1 mark</marks>\n\n- Facilitates the scalability of the Web, as DNS can manage millions of domain names efficiently <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 770589,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "26401269-26b2-4a63-9437-7630cace45ff",
+    "specification": "Open source code is made available by a community of developers and is frequently updated. The code can be downloaded for free, but users must register with the website and have their access authenticated.\n\nAuthentication is based on signing in to an established third-party company, for example a user’s existing email or a social network account. The third-party company then verifies the user, granting them access to the open source code website.\n\nThe URL of this website is www.OpenSourceDev.org. Any new pieces of code that the developers make available become new resources on the website. A script generates weekly automatic notifications of new code available on the site, and sends this notification to users as an email.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852492,
+        "content": "Explain how the user’s privacy can be maintained whilst using this method of authentication.",
+        "markscheme": "### Method #1\n\n- Your email address and associated password are private: <marks>1 mark</marks>\n- Both are needed to register with the initial website, but at most only the email address is stored there: <marks>1 mark</marks>\n- They are forwarded to the third-party website for identification: <marks>1 mark</marks>\n- The third-party identifies/confirms whether or not the person is who they say they are, based on their email/social network services that the third party provides: <marks>1 mark</marks>\n- This yes–no answer/confirmation provides the authentication for the open-source developers: <marks>1 mark</marks>\n\n<note>Award up to \\[4 max\\]</note>\n\n<totalMarks>4</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852493,
+        "content": "Outline the steps that the script could perform for sending out these notifications.",
+        "markscheme": "### Method #1\n\n1. The script accesses the file of new URLs (in a file) <marks>1 mark</marks>\n2. And adds the URLs to an email template <marks>1 mark</marks>  \n3. Then accesses the file of email addresses of subscribers (and sends email) <marks>1 mark</marks>\n\n<totalMarks>3</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852494,
+        "content": "Outline, with an example, how the URL for these new pieces of code will be generated.",
+        "markscheme": "### Method #1\n\n- The URL is generated by combining the base URL of the website with the specific path for the new code: <marks>1 mark</marks>\n\n$$\n\\text{URL} = \\text{Base URL} + \\text{Path for new code}\n$$\n\n- Example: If the base URL is www.OpenSourceDev.org and the new code is located at /newcode/json/fakecode007, then the full URL would be: <marks>1 mark</marks>\n\n$$\n\\text{www.OpenSourceDev.org/newcode/json/fakecode007}\n$$\n\n<totalMarks>2</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852495,
+        "content": "$62",
+        "markscheme": "### Method #1\n\n- Award <marks>1 mark</marks> for the value passing from the form to php via `POST`.\n- Award <marks>1 mark</marks> for the operation of the code to generate the short URL with final `$v`.\n- Award <marks>1 mark</marks> for access to update database.\n- Award <marks>1 mark</marks> for a new correct triple in database.\n- Award <marks>1 mark</marks> for remote access operated by server through the database to retrieve the URL.\n\n<note>Award marks as follows, up to <marks>3 max</marks>. (Note: there are <marks>5</marks> marking points)</note>\n\n<note>Competent use of terminology is needed to award full marks. Generic answers that show general good understanding of the process, but lack use of competent language should not be awarded full marks.</note>\n\n<examTip>Example:\nThe value of the URL that is inputted (and submitted) via the form is stored in the variable URL which Interacts with the php code, because the method `POST` is specified in the form, therefore starting a communication process;\n\nThe process generates a different value for the name for the URL that is used to update a database of URLs together with the IP address;\n\nThe IP address is retrieved by the server through a remote call requested from the insertion in database;\n\nThe new value for the URL that is generated, given the one in input, is `thenhpid.td` and is stored in `$v`;  \n(detail of intermediate operations:  \n$x = thendorgbinphpid  \n$y = thenhpid  \n$z = td  \n$v = thenhpid.td)\n\nThe new record inserted in the database url_db will be the following triple www.the2nd.org/bin.php?id=70, thenhpid.td, 172.16.254.1;\n</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852496,
+        "content": "Evaluate the use of server-side scripting to provide the mechanism for registration.",
+        "markscheme": "<markscheme>\n### Method #1\n\n- Server-side scripting allows for secure authentication and registration by keeping sensitive information like email addresses and passwords private on the server: <marks>1 mark</marks>\n- The user's email and password are required for initial registration on the website, but only the email address is stored on the website's server: <marks>1 mark</marks>\n- The user's credentials are forwarded to a third-party authentication service for verification: <marks>1 mark</marks>\n- The third-party service confirms the user's identity based on their email or social network accounts: <marks>1 mark</marks>\n- This confirmation from the third-party provides the necessary authentication for the open-source developers: <marks>1 mark</marks>\n\n### Advantages of Server-Side Scripting for Registration\n\n- No need to install additional resources or plugins on the user's computer: <marks>1 mark</marks>\n- Independent of the user's browser version, as the user only interacts with the HTML interface: <marks>1 mark</marks>\n- More secure than client-side scripting, as it is harder to hack into the server: <marks>1 mark</marks>\n- Can be linked to data storage for faster login for regular visitors: <marks>1 mark</marks>\n\n### Disadvantages of Server-Side Scripting for Registration\n\n- The login process may be slower due to the round-trip communication with the server: <marks>1 mark</marks>\n- Potential performance degradation if too many users are running scripts simultaneously on the server: <marks>1 mark</marks>\n- A security breach on the server could compromise all user logins and registrations: <marks>1 mark</marks>\n\n<note>Award up to \\[4 max\\] for the evaluation of server-side scripting for registration.</note>\n\n<totalMarks>4</totalMarks>\n</markscheme>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149051,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3b92e393-28bf-43a4-9000-9af0c7ad1f7a",
+    "specification": "Here's the formatted question in markdown:\n\nA web application (app) runs on mobile devices such as smartphones and tablets. It allows users to locate their position in real time on a map, as they walk around a city, as well as the surrounding attractions. The app uses icons to represent tourist attractions such as art galleries and museums. When the user clicks on the icon, further details are shown, such as opening times. The app includes some use of client-side scripting.\n\nMany art galleries have websites that can be found by search engines. White hat techniques and practices allow website developers to optimize the search process. It is good practice to maintain the source code of websites up-to-date with actual information.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853881,
+        "content": "Explain why maintaining a clean HTML source code of a website by removing old information optimizes the search process.",
+        "markscheme": "### Explain why maintaining a clean HTML source code of a website by removing old information optimizes the search process.\n\n- Old information is more likely to be retrieved by web crawlers <marks>1 mark</marks>\n- But this requires time to crawl <marks>1 mark</marks>\n- But this interferes with the response time for the current search <marks>1 mark</marks>\n- And it may even be penalized by policies in search engines <marks>1 mark</marks>\n- Without returning currently relevant information <marks>1 mark</marks>\n- Examples of old information are old or broken links/orphan pages/old text masked by comments in the HTML code, and it can be revised from time to time <marks>1 mark</marks>\n- Cleanly written code allows for a more efficient search process <marks>1 mark</marks>\n- Which facilitates correct indexing <marks>1 mark</marks>\n\n<note>Award [2 max] for a generic response.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853882,
+        "content": "State **two** metrics used by search engines.",
+        "markscheme": "### Part 1\n\nExplain why maintaining a clean HTML source code of a website by removing old information optimizes the search process.\n\n- Old information is more likely to be retrieved by web crawlers <marks>1 mark</marks>\n- But this requires time to crawl <marks>1 mark</marks>\n- But this interferes with the response time for the current search <marks>1 mark</marks>\n- And it may even be penalised by policies in search engines <marks>1 mark</marks>\n- Without returning currently relevant information <marks>1 mark</marks>\n- Example of old information are old or broken links/orphan pages/old text masked by comments in the HTML code, and it can be revised from time to time\n- Cleanly written code allows for a more efficient search process\n- Which facilitates correct indexing\n\n<note>Award [2 max] for a generic response.</note>\n\n### Part 2\n\nState **two** metrics used by search engines.\n\n- Number of hits <marks>1 mark</marks>\n- Popularity of linking pages <marks>1 mark</marks>\n- Amount of links to the same page departing from the source page\n- Trustworthiness of the linking domain\n- Relevance of content between source and target page\n- Time to download\n\n<totalMarks>2</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853883,
+        "content": "With reference to the use on mobile devices, outline a feature of this application that may rely on client-side scripting.",
+        "markscheme": "### Feature relying on client-side scripting\n\n- Responsive design/layout for mobile devices <marks>1 mark</marks>\n  - Adjusting the user interface and layout based on the device's screen size and capabilities using client-side JavaScript <marks>1 mark</marks>\n\n- Client-side data caching <marks>1 mark</marks>\n  - Storing frequently accessed data on the client-side to reduce server requests and improve performance <marks>1 mark</marks>\n\n- Form validation <marks>1 mark</marks>\n  - Validating user input in forms before submitting to the server using client-side JavaScript <marks>1 mark</marks>\n\n- Interactive UI elements <marks>1 mark</marks>\n  - Providing interactive UI elements like drop-down menus, sliders, and pop-ups using client-side scripting <marks>1 mark</marks>\n\n<note>Award up to [2 max]</note>\n<note>Award [1] for identifying a feature and [1] for reasonable expansion of the feature up to [2 max]</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853884,
+        "content": "The evolution of the web, architectures, protocols and their uses has led to increasingly sophisticated services that run on peer-2-peer (P2P) architectures.\n\nExplain how a P2P network can provide more reliability than a client-server model.",
+        "markscheme": "### Method #1\n\nIn a peer-to-peer (P2P) network, all machines can interchangeably act as both clients and servers <marks>1 mark</marks>\n\nData and services are replicated across multiple nodes in the network <marks>1 mark</marks>\n\n$$\n\\text{Therefore, if one node becomes unavailable, the service can still be provided by other nodes} \\\\\n\\text{This provides more reliability compared to a client-server model where failure of the server} \\\\ \\text{results in complete service disruption}\n<marks>2 marks</marks>\n$$\n\n<examTip>Clearly explain how the decentralized nature of P2P networks leads to increased reliability by allowing other nodes to take over if one node fails.</examTip>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853885,
+        "content": "Outline the functioning of this app. Include specific references to the technology and software involved.",
+        "markscheme": "### Method #1\n\nThe GPS of the device gives its current location (coordinates): <marks>1 mark</marks>\n\nCoordinates sent out through the Internet (with 3G/4G/5G/Wifi/using the specific features of the mobile device OS):\n\nCoordinates are linked to map software (e.g. Googlemaps) to retrieve current's device position and neighbourhood information (using thematic databases): <marks>1 mark</marks>\n\nAnd integrated with further annotations (relative to museums) that can be provided by third-party services; <marks>1 mark</marks>\n$$ \\\\text{OR} $$\nby information incrementally gathered from users;\n$$ \\\\text{OR} $$  \nby further databases (GIS services);\n$$ \\\\text{OR} $$\nby interrogating an (incremental) database accessible from the server where the app has been downloaded from, for its first installation;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162066,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3eb22492-e896-4aa4-b9e7-bc42c8d58643",
+    "specification": "The following snippet shows a simplified HTML document with embedded CSS.\n\n```<!DOCTYPE html>\n<html>\n<head>\n<style>\n    .header {\n        color: blue;\n        font-size: 24px;\n    }\n</style>\n</head>\n<body>\n    <h1 class=\"header\">Welcome to Web Science</h1>\n</body>\n</html>\n```",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459129,
+        "content": "State the purpose of the class attribute in this HTML code.",
+        "markscheme": "- The class attribute allows elements to be styled consistently by applying CSS to multiple HTML elements with the same class name <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459130,
+        "content": "Describe the effect of the CSS code on the ````<h1>```` element in the browser.",
+        "markscheme": "- Sets the color of the `<h1>` text to blue <marks>1 mark</marks>\n\n- Increases the font size to 24 pixels <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459131,
+        "content": "Outline one benefit of separating CSS from HTML.",
+        "markscheme": "- Separating CSS from HTML improves code readability and organization; makes it easier to locate style-related changes <marks>1 mark</marks>\n\n- Enables reusability of styles across multiple pages, simplifying site-wide updates <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 839843,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "66075fa5-a949-451c-a734-3342df7423cc",
+    "specification": "Home banking allows individuals to perform operations over the Internet on their own bank accounts.\n\nAccess to a bank's home banking services requires, as a first step, identification and authentication of the user. Individuals log on the bank web site, and enter their own personal space by providing their full account number and a personal code that the bank gave them. The processing of this information takes place on the server side.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853852,
+        "content": "State **two** features that make HTTPS more suitable than HTTP in the context of home banking.",
+        "markscheme": "### Method #1\n\n- HTTPS authenticates the web site <marks>1 mark</marks>\n- HTTPS encrypts the data that need to be transferred <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853853,
+        "content": "Explain why server-side processing is used in this case.",
+        "markscheme": "### Explanation\n\nServer-side processing is used in this case for the following reasons:\n\n- The bank needs to store all passwords in its server, including the credentials given to users <marks>1 mark</marks>\n- So that the comparison with the individual's entry happens in the bank with the local database <marks>1 mark</marks>\n- To guarantee security <marks>1 mark</marks>\n\n<note>Do not award marks between clusters.</note>\n\n<commonMistake>\n- The bank cannot send out passwords to be processed on the client's side\n- This will not guarantee security for the bank/it may introduce vulnerabilities/sensitive data cannot be sent out in the public domain\n- Hence the comparison with the individual's entry must happen in the bank with the local database\n</commonMistake>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853854,
+        "content": "The 20 most recent account transactions can be displayed on screen in a webpage that uses XML. A print-out of **all** transactions of the past three months may be obtained by clicking an onscreen button on the webpage. The print-out is landscape oriented and shows many more columns than are displayed on the screen.\n\nDescribe how this processing takes place with reference to the use of XML and XSLT.",
+        "markscheme": "### Method #1\n\nXML is used to create/organize the data on the internal database; <marks>1 mark</marks>  \nBy clicking the virtual button a script is run that transforms the information on the database into the print-out form; <marks>1 mark</marks>  \nStylesheet in XSLT transforms XML into an output form; <marks>1 mark</marks>  \n\n### Method #2\n\nBy clicking the virtual button a script is run; <marks>1 mark</marks>  \nWhich uses XML to retrieve/select the required data from the internal database/server; <marks>1 mark</marks>  \nWhich is displayed using XSLT into an appropriate output form (on the screen); <marks>1 mark</marks>  \n\n<note>Do not award marks between clusters.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853855,
+        "content": "Outline the relationship between the Internet and the world wide web (WWW).",
+        "markscheme": "### Internet\n- <marks>1 mark</marks>\n- Internet is a network of (networks of) computers that can communicate one with each other\n- To exchange/access information through the WWW\n\n### World Wide Web (WWW)\n- <marks>1 mark</marks>\n- The WWW is a way to access/share/exchange information using software applications\n- Using the Internet as a physical medium\n- The WWW provides, through hyperlinks, a level of connectivity of resources (logical connectivity)\n- Which can be physically sparse, but connected in a network in the Internet\n\n<totalMarks>2</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853856,
+        "content": "Explain why the choice of browser should not affect a customer’s ability to access their bank account details.",
+        "markscheme": "### Explain why the choice of browser should not affect a customer's ability to access their bank account details.\n\nThe choice of browser should not affect a customer's ability to access their bank account details because:\n\n- Standards are applied by the browser for interpreting HTML (XML), so that all information will appear, and also (more or less) as expected. <marks>1 mark</marks>\n\n- Protocols are used to build up the communication at different levels of the architecture. All browsers will rely upon the same internet protocols (TCP/IP), which is essential for interoperability in transmission/communication. <marks>1 mark</marks>\n\n- So that the IP address is retrieved (via the DNS server). <marks>1 mark</marks>\n\n$$\n\\text{Generic response: } \\boxed{\\text{Award }\\langle\\text{2 max}\\rangle\\text{ for a generic response.}}\n$$",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149175,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "699e9c5a-b649-48cf-a53a-6e8b16343d17",
+    "specification": "URIs and URLs are fundamental components of web addressing.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459132,
+        "content": "Define the term URL.",
+        "markscheme": "- URL (Uniform Resource Locator) is a reference that specifies the address and access method for a resource on the Web <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459133,
+        "content": "Outline one difference between a URI and a URL.",
+        "markscheme": "- A URI (Uniform Resource Identifier) is a broader term that includes URLs and URNs, while a URL specifically locates resources on the Web using HTTP/HTTPS <marks>1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459134,
+        "content": "Explain why URLs are important for accessing resources on the Web.",
+        "markscheme": "- URLs provide a standardized method to locate resources, allowing easy access to web content <marks>1 mark</marks>\n\n- Enables sharing of specific resources across the Web, making content universally accessible <marks>1 mark</marks>\n\n- Essential for linking, as URLs allow resources to be interconnected through hyperlinks <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 784203,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "713d6e06-0658-4e74-b5a4-08f23c72b5a0",
+    "specification": "The Large Hadron Collider at CERN in Switzerland produces an average of 15 petabytes (15 million gigabytes) of experimental data every year. This data must be accessed and analysed by scientists around the world.\n\nCERN has established the _Worldwide LHC_ _Computing Grid_.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853742,
+        "content": "With reference to the URL https://home.cern/topics/large-hadron-collider\n\nState the protocol used.",
+        "markscheme": "<marks>1 mark</marks>\n\nHTTPS / hypertext transport protocol secure;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853743,
+        "content": "With reference to the URL https://home.cern/topics/large-hadron-collider\n\nIdentify the steps taken by the domain name server when the scientist enters a URL such as https://home.cern into their web browser.",
+        "markscheme": "### Steps taken by the domain name server\n\n1. The DNS looks up the domain name \"home.cern\" in its database <marks>1 mark</marks>\n2. If it doesn't have this string, it passes the query to another DNS according to defined rules <marks>1 mark</marks>\n3. This process continues until either an IP address is passed back to the starting DNS or an error message is returned <marks>1 mark</marks>\n4. The IP address (or error message) is sent back to the client that initiated the call to the DNS",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853744,
+        "content": "Instead of copyrighting its experimental results, CERN has decided to publish its experimental results using Creative Commons licensing.\n\nExplain **two** reasons why CERN would publish its experimental results using Creative Commons licensing.",
+        "markscheme": "### Reason 1\nCERN wants their experimental results to be freely accessible (within specified limits), allowing for the more rapid dissemination of data/information while preventing people from repackaging them and selling them as a commercial product. <marks>3 marks</marks>\n\n### Reason 2\nIt may further the advance of scientific knowledge and be seen as an altruistic gesture. Additionally, there is no need to contact CERN about using the work, allowing CERN to focus on their primary function of scientific research. <marks>3 marks</marks>\n\n<note>Candidates are not required to make comparisons with copyright, however credit should be given where valid limitations of copyright are explained.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853745,
+        "content": "Explain **two** reasons why CERN would use grid computing to support its research.",
+        "markscheme": "### Reason 1\nMultiple copies of all or part of the data can be kept at different sites; <marks>3 marks</marks>\nThis ensures that there is no single point of failure;\nand the redundant data helps to ensure against data loss;\n\n### Reason 2\nDifferent computers on the grid can use different analysis and data visualization tools; <marks>3 marks</marks>\nThis allows scientists to run whatever analysis tools best suit their own specialism/area of interest;\nRather than being limited to the tools provided by CERN;\n\n<note>Candidates can also receive marks for the following valid reasons:</note>\n\n- Analysis can be performed using distributed processing time/capacity;\nThis reduces load and/or reliance on a centralized system;\nAllowing a greater number of processes to be run concurrently;\n\n- Computers on the grid can be in multiple time zones; \nThis gives scientists more equitable access to data;\nAnd facilitates round-the-clock monitoring and the availability of expert support;\n\n- Resources can be distributed across the world rather than being held in one country;\nThis may attract funding from governments for their own locally-based research;\nAs they may see the benefits of international cooperation;\n\n<totalMarks>\n6\n</totalMarks>5c:T410,### Method #1\n\nAward <marks>1 mark</marks> for identifying a technology that is needed.\n\nAward up to <marks>3 marks</marks> for an extension describing how the technology is used and interacts with other components.\n\nAn interactive web page that has an auto-refresh/automatic update extension:\n- So that every N seconds a script is executed to reload the page\n- The web page is linked to an underlying database/data source\n- OR interrogates specific databases/news databanks\n- That are distributed and collectively provide regular updates\n- And they can be displayed back using the script\n\n### Method #2\n\nA dynamic web page equipped with an RSS feed:\n- That collects/aggregates news from sources that cover that live event\n- The feed is in the form of an update in XML\n- Therefore, it can be used to feed an underlying (distributed) database or the web page/uses syndication/can be immediately interpreted by the browser\n- And it can then be processed by some script to be displayed back in the original web page\n\n<totalMarks>4</totalMarks>5d:T410,### Describing how a wiki supports ongoing collaboration\n\nA wiki provides the following features to support ongoing collaboration in producing the triathletes' resource:\n\n- Collaborative editing and sharing of information directly from the browser, allowing multiple users to contribute and edit content simultaneously.\n- Tracking of updates, with the ability to view the history of changes made by different authors. <marks>1 mark</marks>\n- Permissions layer and ownership controls, allowing administrators to manage who can edit or modify content. <marks>1 mark</marks>\n- Open-source nature and interoperability, enabling integration with other tools and platforms. <marks>1 mark</marks>\n\n<note>An expansion from the technical/computational perspective only (not sociological one) is expected about aspects of the chosen method of online interaction.</note>\n\n<commonMistake>The wiki can be vandalized with incorrect or unauthorized information, but it can also be quickly amended or corrected if this is realized promptly.</commonMistake>5e:T4ff,### Advantages of Social Media, Blogs and Forums\n\n- **Blog**\n  - Allows the head librarian to post articles/entries providing background context and issues affecting decisions <marks>1 mark</marks>\n  - Readers can provide informed and focused comments <marks>1 mark</marks>\n  - Fosters a sense of participation and community <marks>1 mark</marks>\n  - Ability to moderate posts and filter out unhelpful/offensive comments <marks>1 mark</marks>\n  - <commonMistake>However, moderation can also censor legitimate criticism</commonMistake>\n\n- **Forum**\n  - Users can raise issues they find important, beyond what the head librarian posts <marks>1 mark</marks>\n  - Lack of moderation all",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162065,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "81b3d0ff-6c62-4ac9-97b2-97a385c8f8ca",
+    "specification": "Here's the formatted question in markdown:\n\n_RunAndBeyond_ is a sports knowledge website, offering expert knowledge and technical tips on sport disciplines. Official teams and associations are invited to include some of their own multimedia digital resources to _RunAndBeyond_.\n\nA team of triathletes, finding their sport discipline under-represented in the website, wants to contribute content for _RunAndBeyond_. The team intends to use a wiki in collaborating online with other similar interested groups in triathlon when creating and updating their own resource.\n\nThe triathlete's online resource provides a variety of references through external links, and one of them points to:\n\nftp://files.tri-events.cc/site/index.php/en/general-info\n\nThere are also external links on the website to videos and some of these are transferred using lossy compression. When these videos are transferred, they can either be streamed or downloaded for future viewing.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853825,
+        "content": "The _RunAndBeyond_ website continually automatically updates its content regarding a live sporting event.\n\nSuggest how a dynamic web page would function in providing this service to the user.",
+        "markscheme": "$5c",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853826,
+        "content": "Suggest why lossy compression should be the compression technique used.",
+        "markscheme": "### Method #1\n\nLossy compression results in files of smaller size; <marks>1 mark</marks>\nIt may be needed for video streaming because the server provides execution through scripting; <marks>1 mark</marks>\nAnd guaranteeing streaming without interruptions is a priority; <marks>1 mark</marks>\nIt may be a choice for downloading video for local execution to manage outgoing traffic on popular servers/increases the speed (using smaller files); <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853827,
+        "content": "Describe how a wiki can support the ongoing collaboration in producing the triathletes’ resource.",
+        "markscheme": "$5d",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853828,
+        "content": "Outline the processing that takes place when the line of code above is executed.",
+        "markscheme": "### Method #1\n\n- It sends a GET/PHP request to the server tri-events.cc; <marks>1 mark</marks>\n- To execute en/general-info (index.php); <marks>1 mark</marks>\n- And the result of this execution is made available to the client/browser (with ftp); <marks>1 mark</marks>\n\n<note>Do not accept DNS.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853829,
+        "content": "State the reason why the above link is a URL.",
+        "markscheme": "<markscheme>\nIt specifies how to access the resource/show the path/contains domain name, with the ftp protocol; <marks>1 mark</marks>\n</markscheme>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1162088,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.SL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "872b8128-ea05-4ec4-8809-f5d7afaf6c62",
+    "specification": "A search engine uses metadata to improve search results.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459152,
+        "content": "Define the term meta-tag.",
+        "markscheme": "- Meta-tag is an HTML tag providing metadata about a web page, such as keywords or descriptions <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459153,
+        "content": "Outline how a meta-tag can be used to improve a web page’s visibility in search engines.",
+        "markscheme": "- Meta-tags allow webmasters to add keywords relevant to the page content, which improves search engine indexing <marks>1 mark</marks>\n\n- Descriptions in meta-tags can attract clicks by providing a preview in search results <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459154,
+        "content": "Explain one advantage and one disadvantage of using meta-tags for search optimization.",
+        "markscheme": "- Advantage: Increases search visibility and draws more traffic to website <marks>1 mark</marks>\n\n- Advantage: Helps convey page content to users in search previews <marks>1 mark</marks>\n\n- Disadvantage: Overuse or irrelevant keywords (keyword stuffing) can result in search engine penalties <marks>1 mark</marks>\n\n- Disadvantage: May not reflect current page content if left outdated <marks>1 mark</marks>\n\n<note>Award up to 2 marks for advantages and up to 2 marks for disadvantages</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 853568,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8a3fd8ed-6689-4628-965a-ffb76278aca3",
+    "specification": "A university’s research department hosts its projects and publications on an internal website to make data accessible to students and staff.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853865,
+        "content": "When users access the website at https://research.univ.edu, the URL is processed by a DNS. Describe the role of the DNS in connecting users to the website.",
+        "markscheme": "- DNS resolves domain name (research.univ.edu) into an IP address, enabling browser to locate server <marks>1 mark</marks>\n\n- Checks local or cached IP addresses to speed up resolution process <marks>1 mark</marks>\n\n- If IP not in cache, queries other DNS servers until correct IP is found <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853866,
+        "content": "Explain how separating HTML, CSS, and JavaScript enhances the functionality and maintainability of the website.",
+        "markscheme": "- HTML defines content and structure, making the page accessible to all browsers <marks>1 mark</marks>\n\n- CSS is separated to control style, enabling easy updates to design without changing HTML <marks>1 mark</marks>\n\n- JavaScript provides interactivity, such as dynamic content loading, keeping functionality modular <marks>1 mark</marks>\n\n- Separation improves code readability, reusability, and easier debugging <marks>1 mark</marks>\n\n<note>Award marks for each valid point explaining separation benefits</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853867,
+        "content": "The website includes a database of publications accessible through various URLs. Outline two benefits and one potential challenge of allowing public access to the university’s research through URLs.",
+        "markscheme": "### Benefits\n\n- Increases visibility and accessibility of university research, facilitating academic collaboration <marks>1 mark</marks>\n\n- Helps attract external funding and support by showcasing ongoing projects <marks>1 mark</marks>\n\n- Allows students and academic community to access up-to-date information easily <marks>1 mark</marks>\n\n### Challenges\n\n- Ensuring security for unpublished or sensitive data is essential to prevent data misuse <marks>1 mark</marks>\n\n- May require additional resources for managing and updating public data access policies <marks>1 mark</marks>\n\n<note>Award maximum 3 marks for benefits and 2 marks for challenges</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 764788,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9a5da5bc-213b-42eb-9f93-44970754c1c8",
+    "specification": "_Brownsville Council_ run several public libraries in different areas of the city. The libraries use an Integrated Library Management System (ILMS) to manage all items (for example books, DVDs, etc.) held by the libraries. Details of the items are stored in a database on a central server.\n\nBelow is part of the extensible markup language (XML) code used to describe an item.\n\n```xml\n<item id = '97812'>  \n  <category>Book</category>  \n  <author>Stark, Elizabeth</author>  \n  <title>Handheld Device Usability</title>  \n  <genre>Computer Science</genre>  \n  <publisher>Taylor & Orams Inc.</publisher>  \n</item>\n```\n\nXML is based on open standards.\n\nLibrary users interact with the ILMS through a web page that includes a form to search for items stored on the database.\n\nThe library managers have decided to extend their web pages to include a blog and a forum, maintained by the head librarian, in order to increase engagement with library users.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853893,
+        "content": "Define the term _extensibility_.",
+        "markscheme": "### Definition\n\nThe ability of something to be extended or expanded from its initial state, e.g. software / file formats / programming languages; <marks>1 mark</marks>\n\nThe ability to add custom / user-defined elements (e.g. XML tags, plug-ins, add-ons); <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853894,
+        "content": "Outline **one** advantage of XML for sharing data on the web.",
+        "markscheme": "### Outline one advantage of XML for sharing data on the web\n\n- In the real world, computer systems and databases contain data in incompatible formats <marks>1 mark</marks>\n- XML data is stored in plain text format. This provides a software- and hardware-independent way of storing data / makes it much easier to create data that can be shared by different applications <marks>1 mark</marks>\n- XML makes it easier to expand or upgrade to new operating systems / applications / browsers <marks>1 mark</marks>\n\n<note>Award \\[2 max\\]</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853895,
+        "content": "Distinguish between open standards and interoperability.",
+        "markscheme": "### Open Standards\n- Open standards are standards that are publicly available and (normally) free to use\n\n### Interoperability\n- Interoperability is the ability of different computer systems (including operating systems and applications) to work cooperatively / share data\n- Open standards are one factor aiding interoperability\n\n<marks>2 marks</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853896,
+        "content": "Describe the role of the common gateway interface (CGI) in processing search requests made via the web form.",
+        "markscheme": "### Describe the role of the common gateway interface (CGI) in processing search requests made via the web form.\n\n- The Common Gateway Interface (CGI) is part of the Web's Hypertext Transfer Protocol (HTTP)\n- CGI is a method or convention for passing data back and forth between the server and the application\n- A programmer can write a CGI application in a number of different languages. CGI provides a more efficient mechanism for data to be passed from the user's request to the application program (and back to the user)\n- CGI is not dependent on the operating system used by the server. The methods / conventions remain the same\n\n<marks>2 max</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853897,
+        "content": "Distinguish between a blog and a forum.",
+        "markscheme": "### Distinguishing between a blog and a forum\n\n- In a blog, only the owner can post an article / open a thread of discussion / start a theme; <marks>1 mark</marks>\n- In a forum, all registered participants can post an article / open a thread; <marks>1 mark</marks>\n\n- In a blog, registered visitors may be allowed to comment but the blog owner may moderate the comments before displaying them;\n- In a forum, all registered users are allowed to comment (without moderation);\n\n- In a blog, users cannot edit or delete posts;\n- In a forum, there may be moderators who can edit or delete posts after they have been made;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853898,
+        "content": "To what extent has the use of social media, blogs and forums enabled the head librarian to be a more effective decision maker?",
+        "markscheme": "$5e",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179225,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9b14c52e-46a6-472c-a417-b348720121ff",
+    "specification": "$5f",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 26275,
+        "content": "Identify **two** ways that a cascading style sheet (CSS) can be used to ensure web pages are compatible with different screen sizes and formats.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \nChange/re-flow the layout of the page to suit different screen sizes/formats;  \nadjust font sizes;  \nadjust image sizes;  \nprovide alternative menus / link options;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26276,
+        "content": "Explain the processing this code enables on the server before`search.php` is sent to the client.",
+        "markscheme": "_Award **\\[3 max\\]**_.  \nThe code:\n\n*   uses SQL to query the `CATEGORY`table in a database, selecting all pairs of`<category_id, category_name>`ordered by category\\_name;\n*   stores the results of the query in a variable / array `$categoryqueryresult`;\n*   prepares HTML for a drop-down menu which consists of a list of option tags derived from iterating through each pair in $categoryqueryresult;\n*   sets the `“value”`attribute of each menu item to `category_id`;\n*   sets the `“text”`attribute of each menu item to `category_name`.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26277,
+        "content": "Describe **two** ways in which the site developers could use white hat optimization to improve the site’s search engine ranking.",
+        "markscheme": "_Award **\\[4 max\\]**_.  \n_Mark as **\\[2\\]** and **\\[2\\]**_.\n\nInclude authoritative / high quality website content;  \nTo attract other reputable sites to link to it / promote it in the search engine ranking;\n\nUse appropriate use meta tags (e.g. keywords/descriptions);  \nTo provide clear data for web-crawlers/robots to use when categorising the page;\n\nSeparate content from formatting (e.g. use of CSS etc.);  \nTo allow search engines to index the content of the site more effectively;\n\nUse site maps / site diagrams;  \nTo aid indexing by web-crawlers/robots;\n\nInclude a robots.txt file in the page header;  \nTo give instructions to web-crawlers/robots as to how to index and describe the various pages on the site;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26278,
+        "content": "Distinguish between lossy and lossless compression.",
+        "markscheme": "_Award **\\[2 max\\]**_.  \n**Lossy compression**  \nReduces the file-size by removing some of the data in the file;  \nOnce removed, the data cannot be recovered;  \nThis generally results in a loss of quality (e.g. picture resolution, audio frequency range);  \nFiles compressed using lossy compression are used in their compressed form (e.g. images, video, audio);\n\n**Lossless compression**  \nReduces file size by looking for repeated patterns of data / redundant data and replacing those with a single shorter 'token';  \nThe tokens are associated with the data they represent by using a dictionary added to the file;  \nFlies must be decompressed before they can be used;  \nDecompression software reads the dictionary and replaces all the tokens with the original data They represent;  \nFiles do not lose any of the data they contain when compressed / decompressed;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 26279,
+        "content": "Explain why the developers at Sestra.com would use lossless compression for the pdf documents.",
+        "markscheme": "_Award **\\[3 max\\]**_.  \nLossless compression reduces file size while preserving all the data;  \nOnce decompressed, the pdf document will contain all the data in the original document;  \nSome pdf software allows for the automatic lossless compression of the document / the developers would not have to apply compression retrospectively;  \nIt would be hard for a lossy compression algorithm to distinguish between data that can be removed (e.g. reducing the resolution of the images) and data that is necessary for the pdf documents to make sense (e.g. parts of the text);  \nUsing lossy compression may result in an unusable/unreadable document;  \n_Accept answers that focus on why lossy compression would be unsuitable for the pdf files_.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157111,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a8ae121b-114d-4a58-bc28-d4e88da7a096",
+    "specification": "The online edition of a newspaper includes a collection of audio podcasts. These podcasts are interviews with artists and scientists and last for up to 10 minutes. They may have been provided by other broadcasters and agencies.\n\nAt any time, no more than eight podcasts are available on the online edition of the newspaper.\n\nThe podcasts can either be downloaded or streamed.\n\nThe podcast can be stored online using either lossy or lossless compression.\n\nA person is streaming one of these podcasts at home. However, he is experiencing buffering problems, where the podcast keeps stopping and starting.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852530,
+        "content": "Identify **two** actions relating to the source of these podcasts that should be taken by the newspaper before publishing them.",
+        "markscheme": "### Method #1\n\n- Provide a reference to the source/provider <marks>1 mark</marks>\n- Obtain permission from the interviewee <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852531,
+        "content": "Outline **one** technical reason for restricting the number of podcasts to eight.",
+        "markscheme": "### Method #1\n\n- To better control access to their servers <marks>1 mark</marks>\n- Because it could cause a bottleneck on the server / to reduce/minimize risks of DDoS <marks>1 mark</marks>\n\n### Method #2  \n\n- To better manage the UI <marks>1 mark</marks>\n- So that the offer of podcasts is well visible also from small devices <marks>1 mark</marks>\n\n### Method #3\n\n- To have a smaller system that is easier to maintain <marks>1 mark</marks>\n- That can be maintained more effectively also remotely by one person <marks>1 mark</marks>\n\n<note>Award up to [2 max]</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852532,
+        "content": "State **one** format for an audio file.",
+        "markscheme": "### Method #1\n\n- MP3 <marks>1 mark</marks>\n- FLAC <marks>1 mark</marks>  \n- WAV <marks>1 mark</marks>\n- WMA <marks>1 mark</marks>\n\n<note>Award up to [1 max]</note>\n<totalMarks>1</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852533,
+        "content": "Outline **one** reason for this problem.",
+        "markscheme": "### Method #1\n\n- Too many people are using their own Internet access point at home simultaneously <marks>1 mark</marks>\n  - Possibly on different devices, including tablets, smartphones on WiFi <marks>1 mark</marks>\n\n### Method #2\n\n- There is low bandwidth because it is peak time <marks>1 mark</marks>\n  - Possibly too many people are downloading simultaneously <marks>1 mark</marks>\n\n### Method #3\n\n- Old router/modem/computer / outdated software may slow performance <marks>1 mark</marks>\n- Computer that is not protected by antivirus may have performance affected by malware <marks>1 mark</marks>\n\n### Method #4\n\n- There are too many applications running simultaneously on the computer <marks>1 mark</marks>\n  - So, memory is insufficient and one should close some applications <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852534,
+        "content": "These podcasts are normally displayed on the website in the chronological order in which they were added, with the most recent on top. However, users who regularly access the site for science podcasts, may see them presented in a different order, with all the scientific ones on top.\n\nWith reference to the technology involved, explain how this is made possible.",
+        "markscheme": "### Method #1\n\n- Podcasts are associated with XML objects <marks>1 mark</marks>\n- Scripts can re-arrange the order of the XML objects <marks>1 mark</marks>\n- To present podcasts based on user preferences monitored over time <marks>1 mark</marks>\n- By tracking user clicks, themes, IP address, browser history/cookies <marks>1 mark</marks>\n\n<note>Award up to [2 max] for the use of dynamic scripting.\nAward up to [2 max] for the means of tracking a person's preferences.</note>\n\n<totalMarks>4</totalMarks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852535,
+        "content": "Compare these **two** approaches for a person who downloads or streams these podcasts.",
+        "markscheme": "### Method #1\n\n- Provide a reference to the source/provider <marks>1 mark</marks>\n- Obtain permission from the interviewee <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>\n\n### Method #1\n\n- To better control access to their servers <marks>1 mark</marks>\n- Because it could cause a bottleneck on the server / to reduce/minimize risks of DDoS <marks>1 mark</marks>\n\n### Method #2  \n\n- To better manage the UI <marks>1 mark</marks>\n- So that the offer of podcasts is well visible also from small devices <marks>1 mark</marks>\n\n### Method #3\n\n- To have a smaller system that is easier to maintain <marks>1 mark</marks>\n- That can be maintained more effectively also remotely by one person <marks>1 mark</marks>\n\n<note>Award up to [2 max]</note>\n\n### Method #1\n\n- MP3 <marks>1 mark</marks>\n- FLAC <marks>1 mark</marks>  \n- WAV <marks>1 mark</marks>\n- WMA <marks>1 mark</marks>\n\n<note>Award up to [1 max]</note>\n<totalMarks>1</totalMarks>\n\n### Method #1\n\n- Too many people are using their own Internet access point at home simultaneously <marks>1 mark</marks>\n  - Possibly on different devices, including tablets, smartphones on WiFi <marks>1 mark</marks>\n\n### Method #2\n\n- There is low bandwidth because it is peak time <marks>1 mark</marks>\n  - Possibly too many people are downloading simultaneously <marks>1 mark</marks>\n\n### Method #3\n\n- Old router/modem/computer / outdated software may slow performance <marks>1 mark</marks>\n- Computer that is not protected by antivirus may have performance affected by malware <marks>1 mark</marks>\n\n### Method #4\n\n- There are too many applications running simultaneously on the computer <marks>1 mark</marks>\n  - So, memory is insufficient and one should close some applications <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>\n\n_Award up to **\\[4 max\\]**_.  \n_Award up to **\\[2 max\\]** for the use of dynamic scripting.  \nAward up to **\\[2 max\\]** for the means of tracking a person's preferences._\n\n**Dynamic web pages / scripting**  \nPodcasts are associated to XML objects;  \nSo, that the list of podcasts can be processed by scripts that can re-arrange the order of the XML objects;  \nTo present them in a way that takes into account the previous uses from the user;  \nBy monitoring their preferences, over time;\n\n**Tracking a person's preferences**  \nFor example, counting the clicks and themes to extract regularities / support data analytics;  \nThat can be identified for example by the IP of their device when this is not anonymised;  \nAnd also stored in the history of the browser/by use of cookies;\n\n<question>\nCompare these **two** approaches for a person who downloads or streams these podcasts.\n</question>\n<markscheme>\n_Award up to **\\[5 max\\]**_.  \n_Award up to **\\[4 max\\]** for comparing lossless and lossy_.  \n_Award **\\[1\\]** for a conclusion with reference to the scenario_.\n\nIn terms of audio quality for spoken language there is not much difference in using lossy or lossless compression/ lossless compression does not really bring benefit to the spoken audio;\n\nA minor benefit could be in using lossy compression in relation to transmission while downloading (and also in streaming);\n\nAnd it is relevant, in general, in a situation with low bandwidth;\n\nHowever, these files are small in size anyway, because their duration is limited to 10 minutes;\n\nAnd this suggests that for the specific nature and size of the files (spoken and 10 minutes duration) lossy might be slightly preferable for some users for downloading without compromising on quality of audio.\n</markscheme>\n<totalMarks>\n5\n</totalMarks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149050,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "aa8faa4b-e1c7-4b66-90da-f748c92d7d40",
+    "specification": "A university website uses HTTPS for secure communications.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459155,
+        "content": "Define HTTPS.",
+        "markscheme": "- HTTPS (Hypertext Transfer Protocol Secure) is an encrypted version of HTTP for secure web communication <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459156,
+        "content": "Explain two reasons why HTTPS is important for protecting user data on websites.",
+        "markscheme": "- Encrypts data between user and server, preventing data interception by third parties <marks>1 mark</marks>\n\n- Authenticates the server's identity, ensuring users interact with a trusted source <marks>1 mark</marks>\n\n- Protects sensitive information like passwords and credit card numbers from eavesdropping <marks>1 mark</marks>\n\n- Complies with security standards, improving site credibility <marks>1 mark</marks>\n\n<note>Any two of the above points required for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459157,
+        "content": "Describe how SSL certificates are involved in HTTPS security.",
+        "markscheme": "- SSL certificates provide encryption keys that enable secure connections between client and server <marks>1 mark</marks>\n\n- Certificates verify the authenticity of the website owner and prevent impersonation attacks <marks>1 mark</marks>\n\n- Enables browsers to display a security padlock icon, indicating a secure HTTPS connection to users <marks>1 mark</marks>\n\n<examTip>Make sure to mention both the technical role (encryption) and trust aspects (authentication) of SSL certificates</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 758939,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "acadc24b-3c35-4afe-af42-b520b8894446",
+    "specification": "A museum has an online catalogue of its pieces. No new pieces have been acquired over the past 20 years, and the museum has already been at risk of closure for lack of funding. Its website consists only of static web pages.\n\nIt is suggested that the museum’s static web pages may be contributing to the museum’s lack of success.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853877,
+        "content": "Identify **three** differences between a static web page and dynamic web page.",
+        "markscheme": "### Differences between static and dynamic web pages\n\n- Dynamic web pages allow user interaction, while static web pages do not. <marks>1 mark",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853878,
+        "content": "It is also suggested that the museum’s basic catalogue be revised and upgraded with all of the museum’s pieces being catalogued using meta-tags.\n\nSuggest how the use of meta-tags can be relevant for search engine optimization.",
+        "markscheme": "### Method #1\n\n- Use of correct keywords allows the search engine to search and find those terms <marks>1 mark</marks>\n- Title tags / keywords associated to the title of the page <marks>1 mark</marks>\n- A description with tags may induce more visitors to visit the page <marks>1 mark</marks>\n- Other keywords that appropriately refer to the content of the web <marks>1 mark</marks>\n<note>Even irrelevant keywords or hidden content however keyword stuffing might actually be punished by more recent algorithms for ranking</note>\n\n### Method #2\n\n- Meta attributes for robots (such as follow/nofollow, index/noindex) that give indication about whether or not to index the page <marks>1 mark</marks>\n- Meta language descriptors (for example to recognize in some language rather than English) to appropriately index content based on the dictionary of that language <marks>1 mark</marks>\n- This is related to indexing, because web crawlers visit pages and inspect their content based on the terms that they have to search <marks>1 mark</marks>\n- The ranking algorithms give value to the pages once that they are indexed, based on parameters that depend also on the ease of retrieving the pages/number of authoritative in-links/number of hits (or visitors) <marks>1 mark</marks>\n- The Search Engine can be optimized so that the best use of meta-tags can be made with the objective of indexing and ultimately ranking <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853879,
+        "content": "Suggest **two** services, and the benefits that they would provide, if the museum were to redesign its website to be dynamic.",
+        "markscheme": "### Service #1\n\nBook/pre-pay online for tickets <marks>1 mark</marks>\n\nBenefit: More convenient for visitors (avoids closures/queues etc.) <marks>1 mark</marks>\n\n### Service #2\n\nAdd a virtual tour of the museum online <marks>1 mark</marks>\n\nBenefit: Increases the visibility of the museum / It becomes better known <marks>1 mark</marks>\n\nOther possible services and benefits:\n\n- Add an audio-guide for smartphone to be downloaded from the portal <marks>1 mark</marks>\nBenefit: So that users are already equipped before they visit <marks>1 mark</marks>\n\n- (Targeted) pop up adverts/links <marks>1 mark</marks>  \nBenefit: Can increase revenue to the museum <marks>1 mark</marks>\n\n<note>Award [1] for identifying a service and [1] for stating a benefit, for two services up to [4 max]</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853880,
+        "content": "Explain how the provision of services on the museum’s website can increase its rankings in search engines.",
+        "markscheme": "### Method #1\n\n- More services online provides more ways for the museum to be linked from/to other external organizations/institutions (e.g. bank/tourist office) <marks>1 mark</marks>\n\n- The two combined would generate more traffic and more authoritative in-links <marks>1 mark</marks>\n\n$$\n\\text{This increases the possibility for the site to be found in a variety of ways when searched}\n$$\n\n<marks>1 mark</marks>\n\n- And this increases the website's ranking <marks>1 mark</marks>\n\n### Method #2\n\n- More possibility for the users to interact will make the website more popular <marks>1 mark</marks>\n\n$$\n\\text{This increases the possibility for the site to be found in a variety of ways when searched}\n$$\n\n<marks>1 mark</marks>\n\n- And this increases the website's ranking <marks>1 mark</marks>\n\n<note>Award up to <marks>4 max</marks></note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149336,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b6c60d67-d4de-4f58-8bcc-9550da17f897",
+    "specification": "```xml\n<collection>\n  <dvd>\n    <title>The Hobbit</title>\n    <genre>Fantasy</genre>\n  </dvd>\n  <dvd>\n    <title>Sleepless in Seattle</title>\n    <genre>Romance</genre>\n  </dvd>\n  <!--more DVDs entered here-->\n</collection>\n```",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 999290,
+        "content": "Outline the meaning of this property in the context of XML code.",
+        "markscheme": "### Outline the meaning of this property in the context of XML code.\n\n- Allows users to add to HTML's tag set $\\;$ <marks>1 mark</marks>\n- By using tags (tag names) of their own choice $\\;$ <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999291,
+        "content": "Describe one benefit of storing HTML formatting information in a CSS file.",
+        "markscheme": "Award up to [2 max].\n\nSaves time (for the web designer) as there is no need to add/change formatting to each HTML document;\nBecause the same CSS file can be applied to many HTML documents;\nBecause any change in the CSS file can be applied across many documents;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999292,
+        "content": "Describe how these two protocols work together when sending data over the internet.",
+        "markscheme": "### Method #1\n\nThe TCP protocol causes data from the application (browser) to be divided up into packets; <marks>1 mark</marks>\n\nThe IP protocol takes these packets and adds a header to them; <marks>1 mark</marks>\nThis includes routing information; <marks>1 mark</marks>\n\n<note>Etc.</note> <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999293,
+        "content": "Explain how client-side scripting might be used on this login page before the page is sent to the web server of the shopping site. You should make reference to any software used.",
+        "markscheme": "JavaScript;\n\nCould be used to validate the input data; eg checking for the @ sign in the email address;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999294,
+        "content": "Outline the benefit of using client-side scripting for the shopping site.",
+        "markscheme": "### Method #1\n\n<marks>1 mark</marks>\nLess processing is required at the server-side;\n\n<marks>1 mark</marks>\nSo it can handle more requests at the same time / use a less powerful server;\n\n<totalMarks>2</totalMarks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 999295,
+        "content": "Explain how the use of scripts allows the user to change their profile photograph without reloading the complete page.",
+        "markscheme": "### Method #1\n\nA scripting language is present on the (user's) web page; <marks>1 mark</marks>\nThis sends the request from the user to the web server; <marks>1 mark</marks>\nWhere using SQL (to link to the database); <marks>1 mark</marks>\nThe user's photograph is retrieved;\nAnd returned to the specific section of the web page / And only the photo is reloaded; <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1324747,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "bf24406b-3480-4f91-b55e-ec7857bcf6d2",
+    "specification": "The Web has evolved significantly since its inception, moving from Web 1.0 to Web 3.0.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459108,
+        "content": "Describe one characteristic of Web 1.0.",
+        "markscheme": "- Web 1.0 is characterized by static, read-only content with limited user interaction <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459109,
+        "content": "Explain how Web 2.0 differs from Web 1.0.",
+        "markscheme": "- Web 2.0 introduced user-generated content and interactivity, allowing users to engage, post, and share on platforms like social media <marks>1 mark</marks>\n\n- Unlike Web 1.0, Web 2.0 enabled dynamic content updates through technologies like AJAX, fostering real-time interaction <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459110,
+        "content": "Outline two challenges associated with implementing Web 3.0.",
+        "markscheme": "- Requires advanced data processing and AI for personalization; may raise concerns over privacy and data use <marks>1 mark</marks>\n\n- Implementing semantic technologies can be resource-intensive; costly for small developers <marks>1 mark</marks>\n\n- Cross-platform compatibility for semantic features can be challenging; must function on various devices and browsers <marks>1 mark</marks>\n\n- Increased data storage needs due to more complex and dynamic content generation <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 864552,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "c3e9db7e-2aad-4528-b50f-8dfa51688db2",
+    "specification": "A large e-commerce company, ShopMax, operates globally and receives millions of customer visits daily. The website must remain secure, responsive, and accessible from any location worldwide.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459158,
+        "content": "When customers access the ShopMax website at https://shopmax.com, their web browser communicates with the server hosting the site. (i) State the protocol used in this URL.",
+        "markscheme": "- HTTPS (Hypertext Transfer Protocol Secure) <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459159,
+        "content": "When customers access the ShopMax website at https://shopmax.com, their web browser communicates with the server hosting the site. (ii) Explain two reasons why HTTPS is used instead of HTTP.",
+        "markscheme": "- HTTPS provides secure encryption for data transmitted between the user and the server <marks>1 mark</marks>\n\n- Ensures customer data (e.g., login details) is protected from interception <marks>1 mark</marks>\n\n- Verifies the authenticity of ShopMax's server, preventing phishing attacks <marks>1 mark</marks>\n\n- Enhances user trust and encourages them to engage with the site <marks>1 mark</marks>\n\n<note>Award up to 2 marks for any two valid reasons</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459160,
+        "content": "Describe the steps a Domain Name Server (DNS) takes to locate the IP address of shopmax.com when a customer enters this URL into their browser.",
+        "markscheme": "- DNS server receives domain name \"shopmax.com\" and first checks its local cache for existing IP address mapping <marks>1 mark</marks>\n\n- If not found in cache, DNS server queries other DNS servers hierarchically (root servers → .com servers → authoritative servers) to locate the IP address <marks>1 mark</marks>\n\n- DNS resolves the domain name to corresponding IP address and returns it to user's browser, allowing connection to shopmax.com <marks>1 mark</marks>\n\n<note>All three steps must be in correct sequence for full marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459161,
+        "content": "ShopMax’s web page content is designed using HTML, CSS, and JavaScript. Explain the role of each of these technologies in creating a responsive and user-friendly website.",
+        "markscheme": "- HTML:\n  - Provides structure of web page by organizing content into elements (headings, paragraphs, images) <marks>1 mark</marks>\n  - Defines layout and essential content <marks>1 mark</marks>\n\n- CSS:\n  - Controls visual appearance including colors, fonts, and layout styling for consistent brand look <marks>1 mark</marks>\n  - Enables responsive design to adapt layout for different screen sizes <marks>1 mark</marks>\n\n- JavaScript:\n  - Enables interactivity with dynamic updates without page reloads <marks>1 mark</marks>\n  - Implements features like shopping cart functionality and user-based suggestions <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 865499,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d453fd08-a94f-4637-a4c1-2c3adb9f9fe7",
+    "specification": "A software engineering team is designing a library management system with objects representing books, members, and transactions.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459561,
+        "content": "Construct a basic UML class diagram to represent the Book object with at least two attributes and one method.",
+        "markscheme": "- Class name \"Book\" shown in top compartment of class diagram <marks>1 mark</marks>\n\n- At least two attributes shown in middle compartment (e.g., title:String, author:String, ISBN:String, pages:Integer) <marks>1 mark</marks>\n\n- At least one method shown in bottom compartment (e.g., checkOut(), returnBook(), getDetails()) <marks>1 mark</marks>\n\n<note>Accept any reasonable attributes and methods related to a Book class</note>\n\n<examTip>Remember to use proper UML notation with + for public and - for private visibility modifiers</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459562,
+        "content": "Explain the purpose of UML in object-oriented design.",
+        "markscheme": "- UML provides a visual representation of object relationships, structure, and design <marks>1 mark</marks>\n\n- Facilitates communication and planning in system development <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459563,
+        "content": "Interpret how the Transaction class might interact with the Book and Member classes in this system.",
+        "markscheme": "- Transaction class has associations/relationships with both Book and Member classes <marks>1 mark</marks>\n\n- Transaction represents when a member borrows a book - creates connection between Member and Book objects <marks>1 mark</marks>\n\n- Transaction stores/tracks borrowing details like:\n  - Date book was issued\n  - Expected return date\n  - Actual return date\n  <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 868664,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ec22ad81-0524-4e42-9f77-483ef7762b47",
+    "specification": "A non-profit organization, OpenResearch, publishes studies and data sets on a freely accessible website to encourage global collaboration in scientific research.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459173,
+        "content": "The OpenResearch website is accessible via URLs that provide direct links to various datasets (e.g., https://openresearch.org/dataset1). Describe two benefits of using URLs to make these resources available.",
+        "markscheme": "- URLs enable easy sharing and linking to specific datasets, improving data accessibility <marks>1 mark</marks>\n\n- Simplifies the process for users and researchers to locate relevant information <marks>1 mark</marks>\n\n- Allows external sites and articles to link directly to OpenResearch content, enhancing visibility <marks>1 mark</marks>\n\n- Provides consistency and easy navigation across various datasets <marks>1 mark</marks>\n\n<note>Award any two of the above points</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459174,
+        "content": "OpenResearch has a DNS that resolves requests to its servers. Explain two advantages of using DNS in accessing OpenResearch’s resources.",
+        "markscheme": "- DNS allows users to access the site using memorable domain names instead of complex IP addresses, improving accessibility <marks>1 mark</marks>\n\n- DNS caches IP addresses for faster future access, enhancing site performance <marks>1 mark</marks>\n\n- DNS enables website scalability by handling many requests efficiently <marks>1 mark</marks>\n\n- DNS allows for updates to server IPs without changing the domain name, reducing maintenance complexity <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459175,
+        "content": "Explain one potential risk of providing open access to research datasets and suggest a strategy OpenResearch could use to mitigate this risk.",
+        "markscheme": "- Identifies risk: Open access increases potential for data misuse or misinterpretation <marks>1 mark</marks>\n\n- Strategy part 1: Implement clear terms of use for data access to set appropriate usage guidelines <marks>1 mark</marks>\n\n- Strategy part 2: Provide data with context, such as documentation or licensing, to ensure accurate and ethical application <marks>1 mark</marks>\n\n<note>Award marks for other valid risks and mitigation strategies that are clearly explained</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 873373,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f1ccc351-6a5f-42da-8946-00edf33912ec",
+    "specification": "_BuildYourWebSite_ is an online company that provides a number of common templates for building your own website. Each template includes:\n- one HTML file\n- one CSS file\n- a folder of web images\n- a folder of special sound effects\n\nEach template can be downloaded as a single compressed file, using a web browser.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853842,
+        "content": "Identify **two** characteristics of HTML.",
+        "markscheme": "### Identify two characteristics of HTML\n\n- Mark-up language <marks>1 mark</marks>\n- Can contain scripting commands/code <marks>1 mark</marks>\n- Can embed objects <marks>1 mark</marks>\n- Uses tags to structure page <marks>1 mark</marks>\n- Provides constructs to build hyperlinks <marks>1 mark</marks>\n- Can be integrated with CSS and JavaScript <marks>1 mark</marks>\n\n<note>Accept other reasonable characteristics</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853843,
+        "content": "Evaluate lossy compression and lossless compression when used to download files.",
+        "markscheme": "### Lossy Compression\n- Used for compressing multimedia data like images and audio\n- Reduces file size by removing some data that is less important for human perception\n- Allows for faster transmission times\n- However, there is some loss of quality compared to the original file\n\n### Lossless Compression\n- Used for compressing data files like text, code, and documents\n- Reduces file size without any loss of data\n- The decompressed file is an exact copy of the original\n- Suitable for files where any data loss is unacceptable, like HTML, CSS, and scripts\n\n<marks>1 mark</marks> for outlining lossy compression\n<marks>1 mark</marks> for outlining lossless compression\n\n<marks>1 mark</marks> for relating lossy compression to appropriate file types (images, audio)\n<marks>1 mark</marks> for relating lossless compression to appropriate file types (HTML, CSS, scripts)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853844,
+        "content": "Discuss the benefits and disadvantages of the template including a CSS file in addition to the HTML page.",
+        "markscheme": "### Benefits\n\n- It saves time (in web development) <marks>1 mark</marks>\n  - Because modification of style needs to only be made to the CSS\n- It saves space <marks>1 mark</marks>\n  - Because the code (of the style) is not repeated in each HTML file\n- Quicker load of many pages / Quicker download of many pages from the same site <marks>1 mark</marks>\n  - HTML files are smaller\n- It gives a uniform appearance to the entire website <marks>1 mark</marks>\n  - Which makes it more attractive/appealing/easy to navigate\n- It can be integrated with outside sources (e.g. RSS feeds) <marks>1 mark</marks>\n  - Which makes the website more interactive/dynamic for the user\n- Quicker to make changes to layout/formatting/page positioning <marks>1 mark</marks>\n- Therefore, it helps separating the jobs/tasks of illustrators (designer) from those that produce content <marks>1 mark</marks>\n- Increases accessibility of authoring to non-experts <marks>1 mark</marks>\n- Supported by most browsers <marks>1 mark</marks>\n  - Increasing the number of users\n\n### Disadvantages\n\n- Downloading pages from different sites can be slow (general browsing) <marks>1 mark</marks>\n  - Because each page may have its own CSS\n  - (However, downloading many pages from the same site is instead faster)\n- CSS syntax is different from HTML and can be slightly ambiguous <marks>1 mark</marks>\n  - Not a user-friendly language (but available as IDE) that the developer needs to learn\n  - (e.g. the same cascade style name may have slightly different effects when used by different browsers)\n- An HTML page saved without CSS, and seen offline, will not display nicely <marks>1 mark</marks>\n  - Because it would require access to external files, including CSS (including images, video, sound)\n- Anybody with read/write permission to the CSS can easily override just the CSS <marks>1 mark</marks>\n  - Showing unwanted information to an entire web-site (risk of hacking in just one point/internal threat with high risk)\n- Some browsers do not support exactly the same CSS (some styles/fonts for example) <marks>1 mark</marks>\n  - The view can be slightly different using different browsers/risk of slight incompatibility\n- (For large, corporate sites) Integration of HTML + CSS with other content management systems (CMS) may be tricky <marks>1 mark</marks>\n  - Because CMS also use their own CSS, and there can be collisions, and it requires technical competence",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853845,
+        "content": "Explain why TCP/IP is a reliable protocol in relation to downloading operations.",
+        "markscheme": "### Markscheme\n\n- TCP uses the header of the data packets to order them and to **check** their contents; <marks>1 mark</marks>\n- And **sends an acknowledgement** signal to the transmitter upon correct reception, before preparing a new data packet with a further header for the IP/Internet level; <marks>1 mark</marks>\n- If the transmitter does not receive the acknowledgement from the TCP, the **transmitter re-sends** the packet; <marks>1 mark</marks>\n\n$$\n\\text{Therefore, all correct packets will be available to the TCP at some point}\n$$\n$$\n\\text{to be made available to the IP and specifically to the IP destination/receiver}\n$$\n$$\n\\text{(in the header);}\n$$\n\n<note>IP ensures that the package reaches the correct address;</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1136974,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f7687aca-fddd-40c2-8091-faae3756dec5",
+    "specification": "The growth of the Internet has led to increased levels of collaboration between different IB World Schools.\n\nThe World World Web consisted of over 1350 million web pages in 2017. Each web page is accessed by typing its uniform resource locator (URL) into the address bar of the browser.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852519,
+        "content": "Explain why a distributed network such as the World Wide Web may act as a catalyst to increase the collaboration between different IB World Schools.",
+        "markscheme": "### Method #1\n\n- The Internet is growing exponentially, meaning that more and more nodes (in this case IB World Schools) can be added <marks>1 mark</marks>\n- This has led to greater connectivity between the different nodes <marks>1 mark</marks>\n- However, the number of hops required to transmit information from one node to another is growing linearly <marks>1 mark</marks>\n- Therefore, each node can access the increased number of nodes with no discernible latency, which makes increased levels of collaboration between these nodes possible and desirable",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852520,
+        "content": "Explain **one** function of a web browser.",
+        "markscheme": "Here is the markscheme for explaining one function of a web browser:\n\n### Method #1\n\n- The web browser retrieves (or fetches) code, usually written in HTML (HyperText Markup Language) and other computer languages, from a web server <marks>1 mark</marks>\n- Then, it interprets this code and displays it as a web page for you to view <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852521,
+        "content": "Explain how the use of a distributed network, such as the World Wide Web, may lead to copyright and intellectual property issues.",
+        "markscheme": "### Method #1\n\n- Copyright issues may occur because of the ease of access to materials on the World Wide Web <marks>1 mark</marks>\n- When material is accessed on the World Wide Web it may breach copyright rules in a number of ways (such as copying/publishing/public display), often without the user realizing they have done so <marks>1 mark</marks>\n- It may also be a potential issue if the user is not aware of the complicated and extensive copyright laws <marks>1 mark</marks>\n\n### Method #2\n\n- Potential IP issues may occur with web sites for a number of reasons such as being linked to copyright, trademarks, patents <marks>1 mark</marks>\n- When material is downloaded it may breach IP rights <marks>1 mark</marks>\n- When material is modified without author's permission <marks>1 mark</marks>\n\n<note>Award \\[5 max\\]</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852522,
+        "content": "Describe how a domain name server (DNS) functions.",
+        "markscheme": "### Method #1\n\n- User types the domain name into the URL search area on the web browser and presses \"Enter\" on the keyboard <marks>1 mark</marks>\n\n- The domain name is intercepted by a \"Domain Name Server\" or DNS <marks>1 mark</marks>\n\n- The main function of the DNS is to look up in its database the domain name you have typed and find the matching IP address <marks>1 mark</marks>\n\n- It then forwards the request onwards, using this address\n\n- If it cannot find the IP address in its own database, it then contacts other Domain Name Servers until it finds it, or if it can't find it anywhere, it displays a \"web site not found\" message to you\n\n- When the request reaches the destination, the pages are sent back",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166722,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f780ca69-88d9-4888-84c2-10a383c8cf96",
+    "specification": "The Internet and the World Wide Web are terms often used interchangeably.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459105,
+        "content": "Define the term World Wide Web.",
+        "markscheme": "- The World Wide Web is a system of interconnected documents and resources accessed through the Internet <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459106,
+        "content": "Outline two differences between the Internet and the World Wide Web.",
+        "markscheme": "- Internet is a global network infrastructure while the Web is a collection of information accessed via this infrastructure <marks>1 mark</marks>\n\n- Internet enables various services (email, FTP, etc.) while the Web specifically enables access to linked documents and media via HTTP/HTTPS <marks>1 mark</marks>\n\n- Internet includes hardware elements (routers, cables) while the Web is mostly software and content <marks>1 mark</marks>\n\n- Web relies on the Internet to function, while Internet connectivity does not require the Web <marks>1 mark</marks>\n\n<note>Award marks for any two valid differences</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459107,
+        "content": "Explain why it is essential to understand the difference between the Internet and the Web when considering cybersecurity measures.",
+        "markscheme": "- Understanding helps identify specific threats - some attacks target web applications (e.g. phishing websites) while others target broader Internet infrastructure and services <marks>1 mark</marks>\n\n- Enables selection of appropriate security measures and protocols - HTTPS for web traffic vs VPNs for general Internet protection <marks>1 mark</marks>\n\n- Helps recognize distinct security risks from non-web Internet applications like FTP and email that require different protection approaches <marks>1 mark</marks>\n\n<examTip>Make sure to provide specific examples for each point to demonstrate clear understanding of the distinction</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 811681,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

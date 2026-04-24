@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "01a10ccb-d89d-4625-ab69-28f3ba81ffc4",
+    "specification": "A school currently has a cabled network but wants to add wireless networking across the whole campus.\n\nThere are concerns that unauthorized people could access the data on the wireless network.\n\nThe school has decided to implement a virtual private network (VPN) to provide access to its network.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 24828,
+        "content": "Describe **two** hardware components the school will need to implement the wireless network.",
+        "markscheme": "_Award **\\[4 max\\]**_\n\n(Wireless) router;  \nA central hub for all the computers to connect to;  \nEnables wireless network packet forwarding and routing;\n\nWireless Network Interface Card (NIC);  \nTo allow the computer to ‘talk to’ the (wireless) router;\n\nWireless access points;  \nallow Wi-Fi devices to connect to a wired network;\n\nWireless repeaters;  \nTo expand the reach of the network;\n\nMark as 2 and 2.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 24829,
+        "content": "Identify **two** advantages to the students of the new wireless network.",
+        "markscheme": "_Award **\\[2 max\\]**_  \nThe ability to use their own devices at school;  \nThe ability to access the school network from anywhere in the school;  \nNo cables laid, so reduces the risk of tripping over cables;  \nNumbers of connections are not limited to cable ports, so greater numbers of students can connect at any given time;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 24830,
+        "content": "Outline **two** methods the school could employ to prevent network data from being accessed over their wireless system.",
+        "markscheme": "_Award **\\[4 max\\]**_\n\nUse of encryption;  \nSo that data cannot be understood if it is intercepted;\n\nUse of user authentication/usernames and passwords;  \nTo prevent unauthorized access to the system;\n\nSetting up a file of accepted MAC addresses;  \nTo only allow access to the network by registered mobile devices;\n\nHide network ID;  \nSo that the wireless network is not publicly seen;\n\nMark as 2 and 2.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 24831,
+        "content": "Identify **two** technologies the school would require to provide a VPN.",
+        "markscheme": "_Award **\\[2 max\\]**_  \nClient VPN software (to make a secure remote connection);  \nVPN-aware routers and firewalls (to permit VPN traffic to pass);  \nVPN appliance/server (to handle incoming VPN traffic);  \nEncryption protocol IPSec or SSL;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 24832,
+        "content": "Explain **one** benefit to the staff of using a VPN to remotely access the school network.",
+        "markscheme": "_Award **\\[3 max\\]**_  \nEnhanced security of data;  \nfor example, using encryption;  \nThis prevents unauthorised access;\n\nRemote access to data and resources (from any location);  \nNormal access of materials on the network;  \nas though the user was using the network on site;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1111108,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-Science-21M.1.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "02dc2706-bac2-47a1-9822-1062a87f5ebd",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 21410,
+        "content": "Outline the reason for compression when transmitting data.",
+        "markscheme": "Award **[2 max]**\n\nThe reason for compression when transmitting data is to save on transfer times;\nAs it reduces the number of bits needed to represent data (when compared with the original data);\n\nCompressing data involves modifying/restructuring files, so that they take up less space;\nAnd this results in cost savings in cloud storage;\n\nTo take up less bandwidth;\nBecause data compression reduces the size of files to be transmitted over a network;\n\n*Note to examiners: Award **[1]** for a reason (for example, to save data usage for sending files over the internet, to save storage capacity, to speed up file transfer, to decrease costs for network bandwidth, etc.), and award **[1]** for an expansion.*",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1101384,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-Science-22M.1.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "2ba501e3-f520-489c-8497-5ed40b66db5e",
+    "specification": "A medium-sized company operates from two separate buildings. Each building has its own local area network (LAN), and the two buildings are connected via a wide area network (WAN). The company is considering moving part of its services to a cloud computing provider.\n",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 952271,
+        "content": "Define the terms local area network (LAN) and wide area network (WAN).",
+        "markscheme": "**LAN** \n\n- A network that connects computers and devices within a limited geographical area, such as a building or campus. <marks>1 mark</marks>\n- Typically uses private infrastructure like Ethernet or Wi-Fi. <marks>1 mark</marks>\n\n**WAN** \n\n- A network that spans a large geographical area, often connecting multiple LANs. <marks>1 mark</marks>\n- Typically uses public communication links, such as leased lines or the internet. <marks>1 mark</marks>\n",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 952272,
+        "content": "Explain two advantages and one disadvantage for the company of using a client-server network instead of a peer-to-peer model.",
+        "markscheme": "Ea**ch valid advantage explained (2 × 2 marks):**\n\n- Centralized management: easier to manage updates, backups, and security. <marks>1 mark + 1 mark</marks>\n- Enhanced security: access rights and permissions are controlled by the server. <marks>1 mark + 1 mark</marks>\n- Scalability: easier to add users and manage resources. <marks>1 mark + 1 mark</marks>\n\n**One valid disadvantage explained (1 × 2 marks):**\n\n- Higher cost: requires dedicated hardware and IT personnel. <marks>1 mark + 1 mark</marks>\n- Single point of failure: if the server fails, clients may lose access. <marks>1 mark + 1 mark</marks>\n- Complexity: more difficult to set up and maintain than peer-to-peer. <marks>1 mark + 1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107796,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21M.1.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "38a804db-f0bc-45f2-9497-63a59c0da3cc",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 21252,
+        "content": "Identify **two** characteristics of a data packet.",
+        "markscheme": "A data packet:\n\n- Contains a set amount of data\n- Contains a fixed structure (or identify elements of the structure other than data)\n- Contains data that is to be sent via a communications channel\n- Contains specific details for transmission e.g. address of sender and receiver, error codes etc.\n\n_Award 2 marks if **two** of the contents of a packet are given and expanded_.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 838655,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.1.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3be28ab1-d562-4b21-a1cf-c025b3054f47",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856623,
+        "content": "Identify **two** characteristics of a personal area network (PAN).",
+        "markscheme": "### Characteristics of a personal area network (PAN)\n\n- Smallest type of network <marks>1 mark</marks>\n- Consists of connected devices in close proximity to the individual using them <marks>1 mark</marks>\n- Connected via Bluetooth/wireless <marks>1 mark</marks>\n- <examTip>Suitable example: smartphone to car connection</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107344,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.1.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "42a9dd7a-c2ea-48fc-8ca6-d7b32ffcd143",
+    "specification": "Some citizens have used the citizen reporting function of the app through a VPN.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998977,
+        "content": "Explain why the use of a VPN would reduce the effectiveness of the citizen reporting app.",
+        "markscheme": "Award [2 max]\n\nAward [1] for any valid function up to [2 max]:\n- Stores/retrieves/searches/edits the data\n- Encapsulates/holds the code for the database (accept DML / SQL or any other language)\n- Abstracts/Simplifies access to the databases\n- Personalises the SQL for different databases (e.g. contains optimised queries for Oracle, MySQL etc)\n- Manages the transactions (anything relating to ACID)",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323844,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "486983b8-e0a3-47f0-9c36-bb262b963884",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 998948,
+        "content": "Outline **one** reason why protocols are used in communications between computers.",
+        "markscheme": "- To provide a set of rules/procedures <marks>1 mark</marks>\n\n- To enable two or more different electronic devices/computers/entities to understand each other during data transfer / enable successful communication <marks>1 mark</marks>\n\n<note>Award [2 max]</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1323834,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "4ff10905-6329-442d-a0f0-2fdc1841ac16",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331351,
+        "content": "Outline what is meant by the term computer network.",
+        "markscheme": "Award [1] for identifying the nature of a network and [1] for a development of the first point up to [2] max.\n\nA group of computers and other computing hardware devices that are linked together through communication channels/cables/wirelessly;\n\nTo enable communication (sharing files, sharing information) between systems/among a wide range of users;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 779552,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18N.1.SL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "4ff10905-6329-442d-a0f0-2fdc1841ac16",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331351,
+        "content": "Outline what is meant by the term computer network.",
+        "markscheme": "Award [1] for identifying the nature of a network and [1] for a development of the first point up to [2] max.\n\nA group of computers and other computing hardware devices that are linked together through communication channels/cables/wirelessly;\n\nTo enable communication (sharing files, sharing information) between systems/among a wide range of users;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 779552,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18N.1.SL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5bb36cb4-db57-4903-842d-0090661ba5d6",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856663,
+        "content": "Define the term _data encryption_.",
+        "markscheme": "### Definition\n\nData encryption refers to ${latex}$calculations/algorithms$$ that transform plain text into a non-readable form for unauthorized parties. The authorized recipient uses a key and the algorithm to decrypt the data and transform it back to the original plain text version. <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856664,
+        "content": "Outline why protocols are necessary.",
+        "markscheme": "_Award **\\[2 max\\]**_  \nProtocols define the rules that govern network communication (for example, packet format, type and size, what happens when an error occurs, and which part of the network is supposed to handle the error and how);\n\nComputer networks consists of various types of equipment (such as routers, switches, hubs and network interface cards) and the equipment comes from different vendors, but they must all work together or the network does not operate correctly;\n\nProtocols work in layers (the highest being what the user sees, and the lowest being the wire that the information is transferred along) and these layers communicate with each other according to the rules (allowing communication to occur accurately and efficiently);",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856665,
+        "content": "Evaluate the use of trusted media access control (MAC) addresses as **one** method of network security.",
+        "markscheme": "### Method #1\n\nEach (wireless network) adapter has a unique label called a MAC address; <marks>1 mark</marks>\n\nRouters uses these addresses to identify/authenticate computers (routers include an option to whitelist or blacklist certain devices based on MAC addresses, so access could be restricted to any device which is not in the whitelist); <marks>1 mark</marks>\n\nOne disadvantage is that the whitelist should be amended any time a new device is purchased / when access to guests should be granted; <marks>1 mark</marks>\n\nAlso this method is useless against hackers who use programs which intercept data passing through network and report the MAC address of any device communicating on the network; <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856666,
+        "content": "Describe the purpose of the following hardware component of a network: Network interface card (NIC)",
+        "markscheme": "### Method #1\n\nA network interface card (NIC) is used to <marks>1 mark</marks>:\n\n- Connect each computer to the network\n- Allow the computer to communicate with the network router and receive information packets\n\nAdditionally, NICs <marks>1 mark</marks>:\n\n- Determine the infrastructure of a local area network (LAN)\n- Allow all computers to connect to the network",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856667,
+        "content": "Outline **two** advantages of a school using a computer network.",
+        "markscheme": "_Award **\\[4 max\\]**_  \nFile sharing/resource sharing;  \ninstead of using a disk or USB key to carry files from one computer to another files can be shared directly using a network/all computers in the network can share resources such as printers, scanners;\n\nCommunication;  \nstudents/teachers can communicate with people around the world via the network;\n\nInteractive teamwork;  \nsoftware (like Microsoft Office) enables many users to contribute to a document concurrently;\n\nFlexible access;  \nnetwork allows students to access files from different computers (throughout the network) (one can begin work on a project on one computer and finish up on another);\n\nSoftware cost;  \nsoftware products are available for networks at a substantial savings in comparison to buying individually licensed software;\n\nSoftware management;  \nload software on the server saves time compared to installing and tracking files on independent computers/upgrades are also easier because changes only have to be done once on the file server instead of on individual computers;\n\nImproved network security;  \nif the school has its own network, it can monitor network traffic / can create a security culture (everyone who has a username and password is responsible for keeping data secure);\n\n_Mark as **\\[2\\]** and **\\[2\\]**_.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856668,
+        "content": "Describe the purpose of the following hardware component of a network: Router",
+        "markscheme": "### Describe the purpose of the following hardware component of a network: Router\n\n- A network router is a hardware device that is connected to multiple channels for different networks through an interface that is situated on each network. <marks>1 mark</marks>\n\n- Router acts as a processing unit for information packets; it duplicates information packets for use during transmission from one network to another. <marks>1 mark</marks>\n\n- The router uses a protocol or set of rules to determine which information packets are to be routed to certain interfaces within the network. <marks>1 mark</marks>\n\n<totalMarks>3</totalMarks>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 877407,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.1.SL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "62eff9cb-858b-4241-a983-886eb2b80ee0",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 825052,
+        "content": "Give two advantages of using fiber optic cable instead of wireless connectivity.",
+        "markscheme": "_Award **[2 max]**_\n\n- Fibre optics allow faster transmission speeds\n- Fibre optic cables are more secure/harder to break into\n- Fibre optic cable transmission is more reliable/less likely to suffer interference\n- Fibre optics allow transmission over longer distance\n- Fibre optics allow greater bandwidth",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1117133,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21M.1.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6815ac51-cef2-4df6-b93a-25748589b8e1",
+    "specification": "A new health centre is planned in a remote mountain area to serve a community which is scattered over a large area. The nearest large hospital with complete medical services is difficult to reach. The services to be offered in the new health centre should include: - health carers at the health centre for visits made by appointment\n- expert doctors from other locations, who are available 24 hours a day via a VPN connection\n- a comprehensive care system for chronically sick patients at home\n- some visiting health workers\n- some provision for emergency operations in the health centre\n- diagnostic equipment to identify cases where a person needs to be treated at the large hospital. The planners are also considering whether to create an internet site with authorized access for the community.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331005,
+        "content": "With reference to the technologies involved, discuss ways in which the required services could be met and their effect on the people in the community.",
+        "markscheme": "Discussion should focus on:\n\n\"health carers at the health centre for visits made by appointment\"\nPeople will need a physical presence at the centre for reassurance which means carers need to be employed and in place - enough to cope with the estimated need especially as visits to the hospital are difficult.\n\"expert doctors from other locations, who are available 24 hours a day via a VPN connection\"\nEssential for crises which occur outside of the hours the centre is open.\nWill need a secure and reliable connection with access from mobile device, and access to any data and phone calls coming into the centre.\n\"a comprehensive care system for chronically sick patients at home\"\nContinual measurements can be sent to the health centre; this could be done with wearables. Someone with a heart problem could have the heart rate continually measured on a bracelet with an imbedded RFID to communicate wirelessly via NFC to a receiving device which sends the data automatically to the health centre.\nThe centre would need to have software to interpret the data (or this could be done at the patient side - therefore less to send) and any fluctuations identified.\nDanger signals would mean the doctor needs to know. Health carer would check on minor changes as well as regular check-ups - need for health carers depends on proportion of chronically sick and elderly.\nEffect on population - good system to stay at home may be met with some aversion to remote monitoring.\n\"some provision for emergency operations in the health centre\"\nCould be dealt with by telesurgery when essential but will need appropriate\ncameras/connections and software, as well as a doctor who is confident to be involved.\n\"diagnostic equipment to identify cases where a person needs to be treated at the large hospital\"\nAn ultrasound scanner should probably be purchased. For example, regular scans are needed for pregnant women. However, these need expert technical operators and interpreters. One suggestion would be for the scans to take place via telemedicine and the results sent electronically to be analysed at the hospital.\n\nAn internet site for communication and advice would have the advantages of knowledge so that a decision whether or not to make an appointment can be made. Accounts would need to be set up and security ensured via firewalls, encryption etc as personal medical information is sensitive. It would be helpful to give information as to when an appointment should be made and simple remedies for simple problems. Some people may be suspicious of using this medium for medical uses and be concerned about privacy.\n\n| Marks | Level descriptor |\n| :--- | :--- |\n| No marks | - No knowledge or understanding of the relevant issues. <br> - No use of appropriate terminology. |\n| Basic <br> 1-3 marks | - Minimal knowledge and understanding of the relevant issues. <br> - Minimal use of appropriate terminology. <br> - No reference is made to the information in the case study or independent research. <br> - The answer may be little more than a list. |\n| Adequate <br> 4-6 marks | - A descriptive response with limited knowledge and/or understanding of the relevant <br> issues. <br> - A limited use of appropriate terminology. <br> - There is limited evidence of analysis. <br> - There is evidence that limited research has been undertaken. <br> - The answer shows some understanding but is lacking in one or more of the issues. |\n| Competent <br> 7-9 marks | - A response with knowledge and understanding of the related issues. <br> - A response that uses terminology appropriately in places. <br> - There is some evidence of analysis. <br> - There is evidence that research has been undertaken. <br> - The answer shows a reasonable level of understanding of all related issues. |\n| Proficient <br> 10-12 marks | - A response with a detailed knowledge and clear understanding of the relevant <br> issues and/or concepts, including: <br> - the issues and technology involved <br> - the consequences in planning for the clinic <br> - the effect and reaction of the community. <br> - A response that uses terminology appropriately throughout. <br> - There is competent and balanced analysis. <br> - There is clear evidence that extensive research has been undertaken. |",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 12,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109131,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.3.HL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "68da23a5-5ee2-4431-bc02-f55493f2423b",
+    "specification": "A college has a high-speed network. The network is accessible to all students and staff through their personal accounts. The network may be accessed by using desktop computers available in the college. When in the college, users can also use personal laptops to connect wirelessly or dock with an Ethernet cable. When not in the college, users can connect via a virtual private network (VPN) over the internet.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331246,
+        "content": "In the given context, distinguish between Ethernet and wireless in terms of reliability of transmission.",
+        "markscheme": "Award [2] for an explanation of the reliability of wireless.\nAward [2] for an explanation of the reliability of Ethernet\nAward up to [4 max].\nNote: Do not accept answers relating to security.\n\nWIRELESS\nThe reliability of wireless depends\non the strength of the wireless signal/distance from router;\non the topology/shape of the surroundings;\non interference/number of simultaneous connections on an access point;\n\nETHERNET\nEthernet is more reliable as the strength of the signal is independent from the distance from the router (within the college);\nThere is no issue with the topology/shape of the surrounding, as long as the user has a connection;\nconnection depends on condition of cables - no loose or broken cable connections;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331247,
+        "content": "Describe two features of a VPN that make it secure.",
+        "markscheme": "Award [1] for identifying the feature, up to two features.\nAward [1] for an expansion of two features.\nAward up to [4 max].\nAuthentication;\nNobody outside the VPN should be able to affect the security property of the VPN\n(it must be impossible for the attacker to weaken/change encryption);\n\nEncryption;\nData intercepted will not be readable;\nTunnelling software;\nSecurity properties of each tunnel should be agreed by the administrators of the two endpoints of the tunnel;\n\nMultiple exit nodes;\nMakes it hard to distinguish where the data was generated thus more secure (less prone to phishing);",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331248,
+        "content": "State one technology that is necessary for a VPN.",
+        "markscheme": "Award [1 max].\n\nSSL 3.0 (Secure socket layer 3);\nTLS (with encryption) (Transport Layer Security);\nIPsec with encryption;\nNote: Do not accept \"internet connection\".",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331249,
+        "content": "In relation to the specific activities that may be carried out by students, discuss two advantages and two disadvantages of the use of external services.",
+        "markscheme": "Award [1] for each advantage, up to [2 max], [1] for each disadvantage, up to [2 max], and [2] for a discussion in relation to an example.\n\nAnswers may include (and are not limited to) the following elements:\n\nAdvantages:\nMay offer more recent technology than the college itself;\nThe college cannot replicate the social aspects of diffused discussion/social networking;\nRegistration/creation/access of account is usually easy/cheap/free;\nAllows interaction with others/collaborative studies/exchange of materials/opinions;\nIt means students can access and coordinate data and assignments on any\ndevice and from any location;\nNote: Do not accept \"can reach work when not at college\" on its own, as there is a VPN for this purpose.\n\nDisadvantages:\nOne might post things they would regret later on;\nThe content is potentially available across the world;\nThe content is available for a long time;\nThe content submitted to external services might not be fully in line with the internal policy, even if posting it is allowed (offensive content);\nPhotos/documents may be hacked by third parties;\n\nFor example:\nPosting offensive comments;\nOwnership / confidentiality / security of data;\nTakedown policy from external providers (if the posted content is offensive, the service provider may take a while to take it down);",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109132,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-16M.1.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6c35cb96-eb38-4405-b22f-b7cbea01f782",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 2,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 26813,
+        "content": "Identify **two** differences between a wide area network (WAN) and a local area network (LAN).",
+        "markscheme": "Award **[2 max]**.\n\n- WAN covers a much larger area (national/international), LANs usually cover a smaller area (such as a single site)\n\n- Nodes connected to WANs often make use of connections through public networks (such as the telephone system), nodes connected to LANs are usually connected through private infrastructure\n\n- LANs are more secure than WANs (due to how WANs transmit the data /how far the data would need to travel)\n\n- A higher bandwidth is available for transmission in a LAN than a WAN/ LANs can have a higher data transfer rate than a WAN\n\n- LAN is typically cheaper than WAN to implement/ maintain (as the equipment required for LAN is less expensive)\n\n- WAN includes a large number of devices connected together, LAN includes less\n\n- WANs are typically slower than LANs due to the distance data must travel\n\n- WAN requires hardware to connect different networks, such as a router, LAN can be simple and does not need to connect to other networks",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107387,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.1.SL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "6ed0af8b-0992-4770-8dbd-ff73f17ece38",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 21702,
+        "content": "Outline what is meant by the term computer network.",
+        "markscheme": "A group of computers and other computing hardware devices that are linked together through communication channels/cables/wirelessly.\n\nTo enable communication (sharing files, sharing information) between systems/among a wide range of users.\n\n_Award [1] for identifying the nature of a network and [1] for a development of the first point up to [2 max]._",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 21703,
+        "content": "Describe **one** problem resulting from low bandwidth in a computer network.",
+        "markscheme": "Bandwidth indicates the maximum amount of data that can be transferred from one point to another in a unit of time;\n\nLow bandwidth means slow network performance / extended duration when transferring large amounts of data / loss of users' time (money) / the whole area (of the users) is not covered;\n\n_Award **[1]** for a definition of the term bandwidth and **[1]** for a description of an issue caused by low bandwidth up to **[2 max]**_.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109134,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.HL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "754c1e8a-31db-4d8d-a664-ccd88f7a6b1f",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331010,
+        "content": "Describe how data is transmitted by packet switching.",
+        "markscheme": "Award [4 max].\n\nPacket switching entails data being separated into specially formatted units (packets); Each packet contains data and information such as packet number, address that identifies the sending computer and intended recipient, etc;\nPackets are routed from source to destination using (different) network switches and routers;\nUsing these addresses, network switches and routers determine how best to transfer the packet on the path to its destination;\nPackets are reassembled at the destination (using packet numbers);\nIf any of packets is missing it should be retransmitted;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 884217,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.HL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "754c1e8a-31db-4d8d-a664-ccd88f7a6b1f",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331010,
+        "content": "Describe how data is transmitted by packet switching.",
+        "markscheme": "Award [4 max].\n\nPacket switching entails data being separated into specially formatted units (packets); Each packet contains data and information such as packet number, address that identifies the sending computer and intended recipient, etc;\nPackets are routed from source to destination using (different) network switches and routers;\nUsing these addresses, network switches and routers determine how best to transfer the packet on the path to its destination;\nPackets are reassembled at the destination (using packet numbers);\nIf any of packets is missing it should be retransmitted;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 884217,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.HL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "76415655-8c7a-490d-bbf1-02192bb4cf07",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856622,
+        "content": "Explain why protocols are used in network communications.",
+        "markscheme": "### Protocols are used in network communications for the following reasons:\n\n- Protocols are a set of rules <marks>1 mark</marks>\n- (That are used) so that both sender and receiver are using/expecting the same formats/methods <marks>1 mark</marks>\n- To allow data to be transmitted successfully / without errors <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107338,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.1.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "93202afa-6423-45a5-a746-2c500d851b01",
+    "specification": "An annual cycling race is scheduled to take place between 20 cities. The race starts and finishes in the same city. All other cities on the route are visited only once. Each day, competitors race between two cities on the route. Each year, the organizers of the race plan a new route. However, an independent cycling organization has suggested that a genetic algorithm could be used instead. This has several social and ethical implications.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331067,
+        "content": "Compare and contrast the suitability of using a genetic algorithm to plan the route against the race organizers planning the route.",
+        "markscheme": "Award [4 max]\n\nGA can produce multiple potential routes more quickly than the organizers doing so manually;\nGAs calculate distances automatically whereas the organizers may make mistakes; GA only looks for the fittest(shortest) route, whereas the organizers may have other requirements (e.g. surroundings)/do not need a short route;\nThe fitness function algorithm may bias the process towards easily measurable properties rather than the more holistic subjective properties that humans make.\nGA planned routes might cause unacceptable disruptions (e.g. stop traffic flow), whereas the organizers may consider this;\nGA is not biased/does not favour any rider, whereas the organizers may plan the route to favour riders specific riders;\nGA won't consider the suitability of road surface/safety whereas the organizers may plan the route for safety/ensure roads are suitable;\nGA will not consider spectators whereas the organizers may plan the route to ensure spectators have a good view / see tourist attractions;\nGA is likely to only plan in 2D whereas the organizers might consider the terrain depth (e.g. hills, mountains);\nGA is unlikely to consider local knowledge (e.g. holidays) whereas the organizers would consider cultural/religious events;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331068,
+        "content": "After several generations of selection followed by order crossover (OX), the parent routes between eight cities have become similar:\n\n| P1 | B | A | G | C | J | D | H | E | F | I |\n| P2 | I | A | G | C | J | D | H | E | F | B |\n\nExplain why mutation would be introduced into this example.",
+        "markscheme": "Award [4 max]\n\nThe algorithm is approaching convergence;\nNo way of knowing if this is local or global optimum (so mutation will look for better routes)/has fully exploited the mating pool options;\nMutation provides a method for escaping from local optimum/allows the algorithm to explore more diverse solutions/introduces more routes;\nMutation ensures that you don't have to start again with a new set of random routes; Applying OX may not produce a new route (preserves features)/offspring route may be identical to one of the parents/ e.g. Offspring I A G C J D H E F B;\nThe search process will halt early (if only crossover is used);\nMutation ensures that the route inherited/sequence from P1 can change/be reordered; Mutation does not alter which cities are inherited from P1 and P2, just their order because to do otherwise might result in invalid routes;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109170,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22N.3.HL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a0cf9f2c-b894-4dff-acc0-6e17dfe1e17c",
+    "specification": "Rahul has suggested that the use of the citizen reporting function of the app might be much higher than initially requested and this could affect the emergency assistance function if they share the same server.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331046,
+        "content": "As a result of this, Rahul has decided to put citizen report on a separate cluster of servers and use a load balancing algorithm to manage the workload of the server. Evaluate the appropriateness of the following load balancing algorithms for use in the Bangbai EMIS: client side random, source IP Hash.",
+        "markscheme": "The answer could include the following:\n\nDefinitions:\nThe source IP hash combines the source and destination IP address to generate a hash key, which is then assigned to a specific server. The benefit of this approach is that a client who experiences a dropped connection can be returned to their session with the same server.\nThe client-side random load balancing algorithm delivers a list of server IPs to the client, which then selects a server IP at random.\n\nSecurity:\nAs Client Side Random allows control of the choice of server to be made by the client it would leave the system much more vulnerable to DOS/DDOS attacks.\n\nPersistence:\nIf disconnected, Client Side Random may allocate a new server to the client as it will choose randomly from the list. However, if the IP is the same, then Client-side Hash will pair the client with the previous server. This may mean that the work being done before is not lost (e.g. Client continues from where she left of seamlessly).\n\nDistinguishing between users:\nClient-Side Hash is affected when a single IP address is used by many users (e.g. proxy servers sharing a connection, VPNs etc). A single user might also disconnect and re-connect with a different IP address due to DHCP so would be seen as a \"different\" person.\n\nCost:\nClient Side Random is a cheaper solution as it doesn't require any expensive hardware on the server side (i.e. the hardware load balancers etc).\n\nSingle Point of Failure (SPOF):\nClient Side Random eliminates the SPOF as all requests do not depend on one device (i.e. the hardware load balancer provided by the system). Similarly, it avoids bottlenecks if the load balancer is overloaded.\n\nControl:\nWhen using client side random, Bangbai Government is essentially losing control over the load balancing process. If for some reason they suddenly want to re-direct all queries away from certain servers (e.g. It's been compromised, or the data centre has a fire etc) they can't, as they cannot easily/quickly change the algorithm on each of the client devices.\n\nIntelligence/Adaptiveness/Flexibility:\nClient Side Random may not take into consideration privileged information about the servers, which it does not have access to. Therefore, it cannot decide which of the servers is *currently* best suited to handle a specific type Such information may include:\n- Server Resources are different (Primary Memory, Secondary Memory, Processor)\n- Deployment of the services to different servers (Server A and B deal with video reports, Server C with simple text/photo reports etc).\n- Current load of each server (Server B has more connections than server A)\n- Current Health of each server (Server C just died)\n\nAdditional Research:\nCaching can affect a lot of load balancing algorithms as they use DNS to allocate the next server. This can skew the allocation of servers, but because Client-side Random uses a randomly generated server from a simple list, it avoids this problem.\nThe HTTP/2 specification, which is now supported by every major browser, has built in support for Client-Side Load Balancing. The citizen reporting app can benefit from this as it uses HTTP for the REST API.\n\nOverall comparison/evaluation:\nThe main issue with the source IP hash load balancing algorithm is that each change can redirect EVERYBODY to a different server, which again lags the time of response for a citizen call in Bangbai.\nThat is why some good load-balancers have implemented a consistent hashing method to ensure that if a server fails, for example, only the client connected to this server are redirected and not all.\nThe counterpart of consistent hashing is that it doesn't provide a perfect hash, and so, in a farm of 3 servers, some may receive more clients than others and this can take a toll on the time of response to citizen calls.\nWhen a failed server comes back, its users (determined by the hashing done on the Source IP) will be redirected to it again.\nThere is no overhead in terms of CPU or memory when using such an algorithm.\n\nConclusion:\nA final measured conclusion that links together the various points and recommends one or both of the algorithms as appropriate for the needs of Bangbai.\n\nMarks | Level descriptor\n:--- | :---\nNo marks | - No knowledge or understanding of the relevant issues and concepts. <br> - No use of appropriate terminology.\nBasic <br> 1-3 <br> marks | - Minimal knowledge and understanding of the relevant issues or concepts. <br> - Minimal use of appropriate terminology. <br> - The answer may be little more than a list. <br> - No reference is made to the information in the case study or independent <br> research.\nAdequate <br> 4-6 <br> marks | - A descriptive response with limited knowledge and/or understanding of the <br> relevant issues or concepts. <br> - A limited use of appropriate terminology. <br> - There is limited evidence of analysis. <br> - There is evidence that limited research has been undertaken.\nCompetent <br> 7-9 <br> marks | - A response with knowledge and understanding of the related issues and/or <br> concepts. <br> - A response that uses terminology appropriately in places. <br> - There is some evidence of analysis. <br> - There is evidence that research has been undertaken.\nProficient <br> $10-12$ <br> marks | - A response with a detailed knowledge and clear understanding of the <br> computer science. <br> - A response that uses terminology appropriately throughout. <br> - There is competent and balanced analysis. <br> - Conclusions are drawn that are linked to the analysis. <br> - There is clear evidence that extensive research has been undertaken.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 12,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157390,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.3.HL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a24317e2-5424-4e96-ad93-ee014ef94908",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 483742,
+        "content": "In the context of the networked world, state the role of a server.",
+        "markscheme": "A program/host computer that awaits and fulfills requests from client programs (in the same or other computers).\n\nThe role of a server is to fulfill requests from client programs (which can reside in the same or in other computers).\n\n**Note**: The term server is to be understood only from the computing perspective, i.e. this is not a human.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 483743,
+        "content": "In the context of the networked world, state the role of a client.",
+        "markscheme": "A piece of computer hardware or software that accesses a service made available by a server.\n\nThe role of a client is to access a service made available by a server by sending a request for service.\n\n**Note**: the term client is to be understood only from the computing perspective, i.e. this is not a human.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157469,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.1.SL.TZ0.3"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a5edd873-1f3c-445e-bab4-3a4272575293",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331144,
+        "content": "Outline the principal difference between HTML and HTTP.",
+        "markscheme": "HTML is a programming/scripting/markup language;\nHTTP is a protocol/standard;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331145,
+        "content": "Identify one similarity between HTML and XML.",
+        "markscheme": "Both are scripting/markup languages;\nBoth make use of tags/elements;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331146,
+        "content": "By making direct reference to the XML code above, outline one way in which this characteristic is shown.",
+        "markscheme": "XML can use easily identifiable field names for data;\nAs in the name or species field;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331147,
+        "content": "Describe how the structure of XML code allows data to be used to update a database.",
+        "markscheme": "The XML code contains records;\nEach record contains data identified by field names;\nThese field names match with the field names in the database;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331148,
+        "content": "Identify the two possible actions that this domain name server will then take.",
+        "markscheme": "It will (successfully) map the URL to an IP address in its own database;\nIf it cannot, it will pass the request to (a more authoritative) name server;\nReturns NXDOMAIN when the requested domain is known to be unassigned/invalid;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331149,
+        "content": "Distinguish between the terms protocol and standard.",
+        "markscheme": "A protocol is a rule that must be followed (for a certain successful process to take place);\nWhilst a standard is a set of (technical) specifications that should be followed (to allow for functionality);",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331150,
+        "content": "With specific reference to one protocol and one standard, discuss the consequences if they did not exist.",
+        "markscheme": "Protocol:\nAward [1] for identifying a web protocol.\nAward [1] for identifying the problem if absent.\nAward [1] for discussing this problem with an example.\n\nStandard:\nAward [1] for identifying a web standard.\nAward [1] for identifying the problem if absent.\nAward [1] for discussing this problem with an example.\nFor example:\nTCP;\nIf there was no transport protocol;\nPackets would be lost;\nHTML;\nIf there was no standard scripting language for displaying webpages;\nDifferent web browsers may not display all pages;\nNote: Do not accept answers that only say that \"something will not work\".",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 758672,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-15M.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a9ba449c-36a3-42bc-a13c-6f85f8cc9cd2",
+    "specification": "A school has a local area network (LAN) connecting its computers and peripheral devices. The LAN also provides access to the internet.\n\nUsers have been troubled by slow speeds when accessing the internet.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 483596,
+        "content": "Describe the role of a router in this network.",
+        "markscheme": "### Role of a router\n\n- Controls the flow of data in the network <marks>1 mark</marks>\n- Inspects address of data packets <marks>1 mark</marks>\n- Directs to the appropriate network path/selects a path between networks (by inspecting address of data packets) <marks>1 mark</marks>\n- Securely transmits data packets (across that path toward the intended destination) <marks>1 mark</marks>\n\n<note>Award maximum 3 marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 483597,
+        "content": "Outline **two** reasons why there might be a reduction in data transmission speed at certain times.",
+        "markscheme": "- Malicious software/spyware/malware/viruses\n  - Attacking the system <marks>2 marks</marks>\n\n- The type of connection\n  - Valid outline for the slow down (depending on the type of connection) <marks>2 marks</marks>\n\n<note>There are many types of internet connection: wireless connections, wireless hotspots, mobile internet, broadband connections, fixed wireless and satellite connection, cable, DSL</note>\n\n- Hardware malfunction\n  - Internet speed can considerably slow down if modem-router configuration is not correct/updated <marks>2 marks</marks>\n\n- External factors\n  - During the peak hours of daytime the most visited websites encounter more network traffic than what has been anticipated <marks>2 marks</marks>\n\n<note>Accept examples. For example, too many students try to connect to an e-learning site at the same time.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 483598,
+        "content": "Outline **two** measures that the school could take to safeguard its data from unlawful access via the internet.",
+        "markscheme": "- Preventing unauthorized access/No access without user names/passwords;\n  which should be regularly changed/made difficult to guess; <marks>2 marks</marks>\n\n- Data should be encrypted;\n  Allowing only those with decrypting code access; <marks>2 marks</marks>\n\n- Teachers/students should be trained for safe practices;\n  to create a risk-conscious/security-aware culture within the school; <marks>2 marks</marks>\n\n- Installation of virus checkers/spyware software;\n  to prevent damage to data files or the system/to prevent data being extracted from the files/system; <marks>2 marks</marks>\n\n<note>Accept appropriate measures such as physical security measures/access control/data security/network and communication security/user awareness and education, etc.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1174674,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.1.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e9f59be1-385c-4204-9096-685582f95d14",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 1,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856638,
+        "content": "Outline what is meant by the term computer network.",
+        "markscheme": "### Method #1\n\nA computer network is a group of computers and other computing hardware devices that are linked together through communication channels/cables/wirelessly. <marks>1 mark</marks>\n\nIt enables communication (sharing files, sharing information) between systems/among a wide range of users. <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1107346,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.SL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "eef7f28c-6d5f-4cc2-b78b-9a323b956136",
+    "specification": "Tania is considering purchasing an off-the-shelf emergency response system rather than a bespoke system as an implementation option in the proposed EMIS.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331042,
+        "content": "Other than cost, explain one advantage of purchasing an off-the-shelf emergency response system rather than a bespoke system.",
+        "markscheme": "Award [2 max]. Award [1] for any advantage up to [2 max]. Tried and tested; So, less risk; Regularly updated; Therefore, contains fewer errors; More tech support; e.g. Online chat systems. Usually available for various platforms / operating systems; Therefore, fewer compatibility issues, or can be run on different HW and SW; Shorter timeframe for implementation; Which is important in the context of saving lives/obtain benefits more quickly; Books/Training material more accessible; Easier to train staff on using the system; Reviews and feedback exist already for the product; Therefore, the quality of the final product can be known in advance; Off-the shelf is likely to implement common standards; Whereas, you would need to program compatibility in a bespoke system/to work with a multitude of devices;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331043,
+        "content": "Other than cost, explain one disadvantage of purchasing an off-the-shelf emergency response system rather than a bespoke system.",
+        "markscheme": "Award [2 max]. Award [1] for any disadvantage up to [2 max]. Modifications are not possible without help of developers; Source code is not usually available to change; Compatibility/interfaces with existing systems; It may not be possible to connect / share data with systems already in use; Standard operating procedures may need to change; To fit the software capabilities/functions; Software may contain unused features; That is potentially confusing for users; Software is designed for general requirements; It may not include features needed by Bangbai;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331044,
+        "content": "Explain two advantages of using URL rewriting as a strategy for making the HTTP connection stateful.",
+        "markscheme": null,
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1136269,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.3.HL.TZ0.2"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f1d35eb1-2500-4d33-a41a-b3d4d5778b8f",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 20491,
+        "content": "Explain how data is transmitted by packet switching.",
+        "markscheme": "_Award **[3 max]**_\n\nA message/the data is broken into a number of parts;\n\nWhich are sent independently;\n\n...over the optimum route for each packet;\n\nThe individual parts are reassembled at the destination;\n\nEach packet contains the (IP) address of both the sender and recipient;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109243,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.1.SL.TZ0.13"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f2ee3159-1b32-4d39-8741-05ab6386b150",
+    "specification": "Home banking allows individuals to perform operations over the Internet on their own bank accounts.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 7,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331324,
+        "content": "Outline the relationship between the Internet and the world wide web (WWW).",
+        "markscheme": "Award up to [2 max].\n\nAward [1 max] for Internet and [1 max] for WWW.\nInternet is a network of (networks of) computers that can communicate one with each other;\nTo exchange/access information through the WWW;\nThe WWW is a way to access/share/exchange information using software applications;\nUsing the Internet as a physical medium;\nInternet allows the transmission of data;\nThat constitute the information that applications on the WWW may want to share/access/exchange;\n\nThe WWW provides, through hyperlinks, a level of connectivity of resources (logical connectivity);\nWhich can be physically sparse, but connected in a network in the Internet;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331325,
+        "content": "Explain why the choice of browser should not affect a customer's ability to access their bank account details.",
+        "markscheme": "Award up to [4 max]:\n\nAward [1] for defining the term \"standards\" and award [1] for a development up to [2 max];\n\nAward [1] for defining the term \"protocol(s)\" and award [1] for a development up to [2 max];\n\nStandards are applied by the browser;\nFor interpreting the HTML (XML);\nSo that the all information will appear, and also (more or less) as expected;\nProtocols are used;\nTo build up the communication at different levels of the architecture;\nAll browsers will rely upon the same internet protocols (TCP/IP);\nThat is essential for interoperability in transmission/communication;\nSo that the IP address is retrieved (via the DNS server);\nAward [2 max] for a generic response.",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331326,
+        "content": "State two features that make HTTPS more suitable than HTTP in the context of home banking.",
+        "markscheme": "Award up to [2 max]:\n\nHTTPS authenticates the web site;\nHTTPS encrypts the data that need to be transferred;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331327,
+        "content": "Explain why server-side processing is used in this case.",
+        "markscheme": "Award up to [3 max]:\n\nThe bank needs to store all passwords in its server, including the credentials given to the users;\nSo that the comparison with the individual's entry happens in the bank with the local database;\nTo the purpose of guaranteeing security;\nAnd to possibly perform other operations (tracking log-ins or transactions);\nThe bank cannot send out password to be processed on the client's side;\nThis will not be a guarantee for security for the bank/it may introduce vulnerabilities/sensitive data cannot be sent out in the public domain;\nHence the comparison with the individual's entry must happen in the bank with the local database;\n\nNote: Do not award marks between clusters.",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331328,
+        "content": "Describe how this processing takes place with reference to the use of XML and XSLT.",
+        "markscheme": "Award up to [3 max]:\n\nXML is used to create/organize the data on the internal database;\nBy clicking the virtual button a script is run that transforms the information on the database into the print-out form;\nStylesheet in XSLT transforms XML into an output form;\nThe script contains instructions on how to access the database (which fields are relevant) and how to present the information for the final form for the printer;\n\nBy clicking the virtual button a script is run;\nWhich uses XML to retrieve/select the required data from the internal database/server;\nWhich is displayed using XSLT into an appropriate output form (on the screen); The script also contains instructions for the correct printout of data;\n\nNote: Do not award marks between clusters.",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 762477,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-18M.2.SL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

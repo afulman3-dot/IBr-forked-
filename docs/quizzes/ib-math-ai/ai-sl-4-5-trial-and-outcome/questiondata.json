@@ -1,0 +1,171 @@
+[
+  {
+    "id": "2d0ca9f5-107a-47b1-8d8b-39f425a56c9a",
+    "specification": "<p>Events $A$ and $B$ are independent with $\\text{P}(A \\cap B) = 0.2$ and $\\text{P}(A' \\cap B) = 0.6$.</p>",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066260,
+        "content": "<p>Find $\\text{P}(B)$.</p>",
+        "markscheme": "<p>Valid interpretation (may be seen on a Venn diagram) <marks>M1</marks></p><p>e.g. $\\text{P}(A \\cap B) + \\text{P}(A' \\cap B)$, $0.2 + 0.6$</p><p>$\\text{P}(B) = 0.8$ <marks>A1</marks></p><p>2 marks total</p>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066261,
+        "content": "<p>Find $\\text{P}(A \\cup B)$.</p>",
+        "markscheme": "<p>Valid attempt to find $\\text{P}(A)$ <marks>M1</marks></p><p>e.g. $\\text{P}(A \\cap B) = \\text{P}(A) \\times \\text{P}(B)$, $0.8 \\times \\text{P}(A) = 0.2$</p><p>Correct working for $\\text{P}(A)$ <marks>A1</marks></p><p>e.g. $0.25$, $\\frac{0.2}{0.8}$</p><p>Correct working for $\\text{P}(A \\cup B)$ <marks>A1</marks></p><p>e.g. $0.25 + 0.8 - 0.2$, $0.6 + 0.2 + 0.05$</p><p>$\\text{P}(A \\cup B) = 0.85$ <marks>A1</marks></p><p>4 marks total</p>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456109,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "eabf3bb0-cd7f-4366-8833-fb90d76091f4",
+    "specification": "A group of 130 applicants applied for admission into either the Arts programme or the Sciences programme at a university. The outcomes of their applications are shown in the following table. \n\n| | Accepted | Rejected |\n| :--- | :---: | :---: |\n| Arts programme | 17 | 24 |\n| Sciences programme | 25 | 64 |",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071323,
+        "content": "Find the probability that a randomly chosen applicant from this group was accepted by the university.",
+        "markscheme": "- Calculate the probability: $\\frac{17+25}{130} = \\frac{42}{130} = \\frac{21}{65} \\approx 0.323$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071324,
+        "content": "An applicant is chosen at random from this group. It is found that they were accepted into the programme of their choice. Find the probability that the applicant applied for the Arts programme.",
+        "markscheme": "- Calculate the conditional probability: $\\frac{17}{17+25} = \\frac{17}{42} \\approx 0.405$ <marks>A1</marks> <marks>A1</marks>\n\n2 marks total\n\n<note>Award A1 for correct numerator and A1 for correct denominator.\nThe denominator must be 42 (total accepted students) as we are given that the student was accepted.\nAward A1A0 for working of $\\frac{17/130}{\\text{their answer to part 1}}$ if followed by an incorrect answer.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071325,
+        "content": "Two different applicants are chosen at random from the original group. Find the probability that both applicants applied to the Arts programme.",
+        "markscheme": "- Identify probabilities for two applicants: $\\frac{41}{130}$ and $\\frac{40}{129}$ <marks>A1</marks>\n- Multiply the probabilities: $\\frac{41}{130} \\times \\frac{40}{129}$ <marks>M1</marks>\n- Calculate the result: $\\frac{1640}{16770} = \\frac{164}{1677} \\approx 0.0978$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award A1 for two correct fractions seen, M1 for multiplying their fractions.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457994,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f2056e01-8428-494b-84a5-150aab58fc23",
+    "specification": "<div class='specification'><p>The Home Shine factory produces light bulbs, 7% of which are found to be defective.</p></div><div class='specification'><p>Francesco buys two light bulbs produced by Home Shine.</p></div><div class='specification'><p>The Bright Light factory also produces light bulbs. The probability that a light bulb produced by Bright Light is not defective is <span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='a'>  <mi>a</mi></math></span>.</p><p>Deborah buys three light bulbs produced by Bright Light.</p></div>",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 40021,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>Write down the probability that a light bulb produced by Home Shine is not defective.</p></div>",
+        "markscheme": "<div class='question' style='padding-left: 20px;'><p style='color: #999;font-size: 90%;font-style: italic;'>* This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</p><p>0.93 (93%)   <strong><em>(A1)</em></strong>   <strong><em>(C1)</em></strong></p><p><strong><em>[1 mark]</em></strong></p></div>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 40022,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>Find the probability that both light bulbs are not defective.</p></div>",
+        "markscheme": "<div class='question' style='padding-left: 20px;'><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='0.93 \\\times 0.93'>  <mn>0.93</mn>  <mo>×</mo>  <mn>0.93</mn></math></span>   <strong><em>(M1)</em></strong></p><p></p><p><strong>Note:</strong>   Award <strong><em>(M1) </em></strong>for squaring their answer to part (a).</p><p></p><p>0.865 (0.8649; 86.5%)   <strong><em>(A1)</em>(ft)</strong>   <strong><em>(C2)</em></strong></p><p></p><p><strong>Notes:</strong>   Follow through from part (a).</p><p>Accept <span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='0.86{\\\text{ }}\\left( {{\\\text{unless it follows }}\\frac{{93}}{{100}} \\\times \\frac{{92}}{{99}}} \\\right)'>  <mn>0.86</mn>  <mrow>    <mtext></mtext>  </mrow>  <mrow>    <mo>(</mo>    <mrow>      <mrow>        <mtext>unless it follows</mtext>      </mrow>      <mfrac>        <mrow>          <mn>93</mn>        </mrow>        <mrow>          <mn>100</mn>        </mrow>      </mfrac>      <mo>×</mo>      <mfrac>        <mrow>          <mn>92</mn>        </mrow>        <mrow>          <mn>99</mn>        </mrow>      </mfrac>    </mrow>    <mo>)</mo>  </mrow></math></span>.</p><p></p><p><strong><em>[2 marks]</em></strong></p></div\\",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 40023,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>Find the probability that at least one of Francesco’s light bulbs is defective.</p></div>",
+        "markscheme": "<div class='question' style='padding-left: 20px;'><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='1 - 0.8649'>  <mn>1</mn>  <mo>−</mo>  <mn>0.8649</mn></math></span>   <strong><em>(M1)</em></strong></p><p></p><p><strong>Note:</strong>   Follow through from their answer to part (b)(i).</p><p></p><p><strong>OR</strong></p><p><span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='0.07 \\times 0.07 + 2 \\times (0.07 \\times 0.93)'>  <mn>0.07</mn>  <mo>×</mo>  <mn>0.07</mn>  <mo>+</mo>  <mn>2</mn>  <mo>×</mo>  <mo stretchy='false'>(</mo>  <mn>0.07</mn>  <mo>×</mo>  <mn>0.93</mn>  <mo stretchy='false'>)</mo></math></span>   <strong><em>(M1)</em></strong></p><p></p><p><strong>Note:</strong>   Follow through from part (a).</p><p></p><p>0.135 (0.1351; 13.5%)   <strong><em>(A1)</em>(ft)</strong>   <strong><em>(C2)</em></strong></p><p><strong><em>[2 marks]</em></strong></p></div>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 40024,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>Write down an expression, in terms of <span class='mjpage'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='a'>  <mi>a</mi></math></span>, for the probability that at least one of Deborah’s three light bulbs is defective.</p></div>",
+        "markscheme": "$58",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1098749,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "easy",
+      "old_question_id": "Mathematics:-Applications-and-Interpretation-17M.1.SL.TZ2.T_10"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

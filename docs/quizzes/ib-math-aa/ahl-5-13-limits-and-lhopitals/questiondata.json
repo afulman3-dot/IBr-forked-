@@ -1,0 +1,1117 @@
+[
+  {
+    "id": "0a0f153b-e4be-4ed2-a0a5-c414f7a0874a",
+    "specification": "Evaluate the limit of the function $g(x) = \\frac{\\ln(x)}{x - 1}$ as $x$ approaches 1.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1065948,
+        "content": "Use L'Hôpital's Rule to find the limit of $g(x)$ as $x$ approaches 1.",
+        "markscheme": "- Check indeterminate form: $\\lim_{x \\to 1} \\frac{\\ln(x)}{x - 1} = \\frac{0}{0}$\n\n- Recognize need for L'Hôpital's Rule\n\n- Differentiate numerator: $\\frac{d}{dx}(\\ln(x)) = \\frac{1}{x}$ <marks>A1</marks>\n\n- Differentiate denominator: $\\frac{d}{dx}(x - 1) = 1$ <marks>A1</marks>\n\n- Apply L'Hôpital's Rule: $\\lim_{x \\to 1} \\frac{\\ln(x)}{x - 1} = \\lim_{x \\to 1} \\frac{1/x}{1}$\n\n- Evaluate final limit: $\\lim_{x \\to 1} \\frac{1}{x} = 1$ <marks>A1</marks>\n\n3 marks total\n\n<note>Always verify that you have an indeterminate form before applying L'Hôpital's Rule</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "lhopitals_rule",
+              "label": "L'Hôpital's Rule",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Check the limit form",
+                  "content": "First, we try to evaluate the limit by directly substituting $x = 1$ into the function $g(x)$.\n\n$$\\lim_{x \\to 1} \\frac{\\ln(x)}{x - 1} = \\frac{\\ln(1)}{1 - 1} = \\frac{0}{0}$$\n\nSince this results in the indeterminate form $\\frac{0}{0}$, we can use **L'Hôpital's Rule**. This concept is covered in **Topic 5.13: Limits and L’Hopitals**.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Check indeterminate form: $\\lim_{x \\to 1} \\frac{\\ln(x)}{x - 1} = \\frac{0}{0}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate the numerator",
+                  "content": "To apply L'Hôpital's Rule, we must differentiate the numerator and the denominator separately with respect to $x$. \n\nLooking at the **Calculus** section of the data booklet, the derivative of $\\ln(x)$ is:\n\n$$\\frac{d}{dx}(\\ln(x)) = \\frac{1}{x}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=\\ln x \\Rightarrow f'(x)=\\frac{1}{x}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Differentiate the denominator",
+                  "content": "Next, we differentiate the denominator $x - 1$. The derivative of $x$ is $1$, and the derivative of the constant $-1$ is $0$.\n\n$$\\frac{d}{dx}(x - 1) = 1$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "\\frac{d}{dx}(x - 1) = 1",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply L'Hôpital's Rule",
+                  "content": "Now we substitute the derivatives back into the limit expression:\n\n$$\\lim_{x \\to 1} \\frac{\\ln(x)}{x - 1} = \\lim_{x \\to 1} \\frac{\\frac{d}{dx}(\\ln(x))}{\\frac{d}{dx}(x - 1)} = \\lim_{x \\to 1} \\frac{\\frac{1}{x}}{1}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Evaluate the limit",
+                  "content": "Finally, we evaluate the new limit as $x$ approaches 1:\n\n$$\\lim_{x \\to 1} \\frac{1}{x} = \\frac{1}{1} = 1$$\n\nTherefore, the limit of $g(x)$ as $x \\to 1$ is 1.",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 5,
+                  "title": "Verify with GDC (Optional)",
+                  "content": "You can verify this result by graphing the function $y = \\frac{\\ln(x)}{x-1}$ on your GDC. You will see that as $x$ gets closer to 1, the $y$-value approaches 1.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "ln(x)/(x-1)",
+                        "instructions": "1. Go to Graph mode\n2. Enter y = ln(x) / (x - 1)\n3. Draw the graph\n4. Trace near x = 1 to observe the y-value."
+                      },
+                      "ti84": {
+                        "expression": "ln(x)/(x-1)",
+                        "instructions": "1. Press [Y=]\n2. Enter Y1 = ln(X) / (X - 1)\n3. Press [GRAPH]\n4. Press [TRACE] and enter 1 (it may show undefined) or 1.001 to see the value."
+                      },
+                      "desmos": {
+                        "expression": "ln(x)/(x-1)",
+                        "instructions": "1. Type f(x) = ln(x) / (x - 1)\n2. Click on the curve at x = 1 to see the undefined hole, or trace near it to see values close to 1."
+                      },
+                      "description": "Graph the function to visually verify the limit as x approaches 1."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:04:40.036Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455992,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "0eb5e61d-06c1-4075-8bee-e0aab11c1830",
+    "specification": "Consider the function $h(x) = \\frac{e^{2x} - 1 - 2x}{x^2}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1065937,
+        "content": "Find the limit of $h(x)$ as $x$ approaches 0 using L'Hôpital's Rule.",
+        "markscheme": "- Recognize that $\\lim_{x \\to 0} \\frac{e^{2x} - 1 - 2x}{x^2}$ is the indeterminate form $\\frac{0}{0}$ <marks>M1</marks>\n\n- Apply L'Hôpital's Rule (differentiate numerator and denominator):\n  $\\lim_{x \\to 0} \\frac{2e^{2x} - 2}{2x}$ <marks>A1</marks>\n\n- Apply L'Hôpital's Rule again (differentiate numerator and denominator):\n  $\\lim_{x \\to 0} \\frac{4e^{2x}}{2}$ <marks>A1</marks>\n\n- Evaluate final limit: $\\frac{4(1)}{2} = 2$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "lhopitals_rule",
+              "label": "Repeated L'Hôpital's Rule",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Check for indeterminate form",
+                  "content": "First, we check the limit by substituting $x = 0$ directly into the function $h(x)$.\n\nNumerator:\n$$e^{2(0)} - 1 - 2(0) = e^0 - 1 - 0 = 1 - 1 = 0$$\n\nDenominator:\n$$0^2 = 0$$\n\nSince direct substitution results in the indeterminate form $\\frac{0}{0}$, we can apply L'Hôpital's Rule.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Recognize that $\\lim_{x \\to 0} \\frac{e^{2x} - 1 - 2x}{x^2}$ is the indeterminate form $\\frac{0}{0}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply L'Hôpital's Rule (1st time)",
+                  "content": "L'Hôpital's Rule states that for an indeterminate form $\\frac{0}{0}$, the limit of the function is equal to the limit of the derivatives of the numerator and denominator.\n\nWe differentiate the numerator and denominator with respect to $x$:\n\n**Numerator:**\nUsing the chain rule on $e^{2x}$:\n$$\\frac{d}{dx}(e^{2x} - 1 - 2x) = 2e^{2x} - 2$$\n\n**Denominator:**\n$$\\frac{d}{dx}(x^2) = 2x$$\n\nThe new limit is:\n$$\\lim_{x \\to 0} \\frac{2e^{2x} - 2}{2x}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=e^{x} \\Rightarrow f'(x)=e^{x}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    },
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Check for indeterminate form again",
+                  "content": "We verify if the limit can now be evaluated by substituting $x = 0$ into the new expression $\\frac{2e^{2x} - 2}{2x}$.\n\nNumerator:\n$$2e^{2(0)} - 2 = 2(1) - 2 = 0$$\n\nDenominator:\n$$2(0) = 0$$\n\nWe still have the indeterminate form $\\frac{0}{0}$, so we must apply L'Hôpital's Rule a second time.",
+                  "calculator": [],
+                  "highlights": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Apply L'Hôpital's Rule (2nd time)",
+                  "content": "We differentiate the numerator and denominator again:\n\n**Numerator:**\n$$\\frac{d}{dx}(2e^{2x} - 2) = 2(2e^{2x}) = 4e^{2x}$$\n\n**Denominator:**\n$$\\frac{d}{dx}(2x) = 2$$\n\nThe limit becomes:\n$$\\lim_{x \\to 0} \\frac{4e^{2x}}{2}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "Apply L'Hôpital's Rule again (differentiate numerator and denominator)",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Evaluate the final limit",
+                  "content": "Now we can evaluate the limit by substituting $x = 0$:\n\n$$\\frac{4e^{2(0)}}{2} = \\frac{4(1)}{2} = \\frac{4}{2} = 2$$\n\nTherefore, the limit is 2.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(e^(2*0.0001) - 1 - 2*0.0001) / (0.0001^2)",
+                        "instructions": "Calculate the value for x close to 0"
+                      },
+                      "ti84": {
+                        "expression": "(e^(2*0.0001) - 1 - 2*0.0001) / (0.0001^2)",
+                        "instructions": "Enter the expression with x = 0.0001"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{e^{2(0.0001)} - 1 - 2(0.0001)}{(0.0001)^2}",
+                        "instructions": "Type the expression"
+                      },
+                      "description": "Verify the limit numerically by evaluating the function at a value very close to 0"
+                    }
+                  ],
+                  "highlights": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:03:12.064Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1455986,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "21abfd6b-e101-4cfa-aef3-a600f6b6a7a9",
+    "specification": "$$$\n\\lim _{x \\rightarrow 0} \\frac{\\sin (x)-x}{x^3}\n$$",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075772,
+        "content": "Using L'Hôpital's rule, show algebraically that the value of the limit is $-\\frac{1}{6}$.",
+        "markscheme": "- Attempt to apply L'Hôpital's rule by differentiating numerator and denominator: \n  $\\frac{d}{d x}(\\sin (x)-x)=\\cos (x)-1$ and $\\frac{d}{d x}\\left(x^3\\right)=3 x^2$\n  Limit becomes: $\\lim _{x \\rightarrow 0} \\frac{\\cos (x)-1}{3 x^2}$ <marks>M1</marks>\n\n- Attempt to apply L'Hôpital's rule again as the limit is still indeterminate $\\frac{0}{0}$:\n  $\\frac{d}{d x}(\\cos (x)-1)=-\\sin (x)$ and $\\frac{d}{d x}\\left(3 x^2\\right)=6 x$\n  Limit becomes: $\\lim _{x \\rightarrow 0} \\frac{-\\sin (x)}{6 x}$ <marks>M1</marks>\n\n- Calculate the final limit using $\\lim_{x \\rightarrow 0} \\frac{\\sin (x)}{x} = 1$:\n  $\\frac{-1}{6}=-\\frac{1}{6}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460752,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "31b03904-a1e9-415c-a772-59f7d3f955f4",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066354,
+        "content": "Use L'Hôpital's rule to find $$\\lim_{y \\to 0} \\frac{\\arctan 2y}{\\tan 3y}$$.",
+        "markscheme": "- Attempt to differentiate numerator and denominator <marks>M1</marks>\n\n- $$\\lim_{y \\to 0} \\frac{\\arctan 2y}{\\tan 3y}$$\n\n- $$= \\lim_{y \\to 0} \\frac{\\frac{2}{1 + 4y^2}}{3 \\sec^2 3y}$$ <marks>A1</marks> <marks>A1</marks>\n\n- Attempt to substitute $y = 0$ <marks>M1</marks>\n\n- $$= \\frac{2}{3}$$ <marks>A1</marks>\n\n5 marks total\n\n<note>A1 for numerator and A1 for denominator. Do not condone absence of limits.</note>\n<note>Award a maximum of M1A1A0M1A1 for absence of limits.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456149,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5e4822aa-7dd1-4d88-9b03-5d143accbe05",
+    "specification": "Let $h(x) = \\frac{1}{x^2}$ and $k(x) = \\ln(x)$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067688,
+        "content": "Find the composite function $(h \\circ k)(x)$.",
+        "markscheme": "- Substitute $k(x)$ into $h(x)$: $(h \\circ k)(x) = h(\\ln(x))$\n- $(h \\circ k)(x) = \\frac{1}{(\\ln(x))^2}$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067689,
+        "content": "Determine the domain of the composite function $(h \\circ k)(x)$ with range $y\\in\\mathbb{R}, y\\neq\\frac{1}{4}$.",
+        "markscheme": "- Identify that $(\\ln(x))^2 \\neq 0 \\implies x \\neq 1$ <marks>M1</marks>\n- Attempt to identify for what $x$ is $\\frac{1}{(\\ln(x))^2} = \\frac{1}{4}$ <marks>M1</marks>\n- $(\\ln(x))^2 = 4 \\implies \\ln(x) = \\pm 2$, hence $x = e^2$ or $x = e^{-2}$ <marks>A1</marks>\n- State domain condition $x \\in \\mathbb{R}^+$ (since $x > 0$ for $\\ln(x)$) <marks>A1</marks>\n- Combine restrictions: $x \\neq 1, x \\neq e^{-2}, x \\neq e^2$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award full marks for correct final answer with clear reasoning</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067690,
+        "content": "Evaluate the limit $\\lim_{x \\to 1} (h \\circ k)(x)$.",
+        "markscheme": "- Recognize that as $x \\to 1$, $\\ln(x) \\to 0$ <marks>A1</marks>\n- Conclude that $\\lim_{x \\to 1} \\frac{1}{(\\ln(x))^2} = \\infty$ since the denominator approaches $0^+$ <marks>A1</marks>\n\n2 marks total\n\n<note>Common mistake: Stating the limit doesn't exist instead of recognizing it's infinite</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067691,
+        "content": "Now consider the function $f(x)=k(x)\\sqrt{h(x)}$. Hence, find $\\int\\! f(x)dx$.",
+        "markscheme": "- Simplify function: $f(x)=k(x)\\sqrt{h(x)}=\\ln(x)\\cdot \\sqrt{\\frac{1}{x^2}}=\\frac{\\ln(x)}{x}$ <marks>A1</marks>\n- Attempt to use $u$-substitution with $u=\\ln(x)$ such that $du=\\frac{1}{x}dx$ <marks>A1</marks>\n- Substitute into integral: $\\int \\frac{\\ln(x)}{x}dx = \\int u \\, du$ <marks>M1</marks>\n- Integrate: $\\int u \\, du = \\frac{u^2}{2}$ <marks>A1</marks>\n- Substitute back: $\\int\\! f(x)dx = \\frac{(\\ln(x))^2}{2} + C$ <marks>A1</marks>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456627,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "92c85f71-b018-440c-9351-841b4452ffe8",
+    "specification": "Let $f$ be a function defined by\n\\[\nf(x) = \\begin{cases} \n\\dfrac{\\ln(2 - \\cos x)}{x^2} & x \\neq 0 \\\\\nk & x = 0 \n\\end{cases}\n\\]\nwhere $k \\in \\mathbb{R}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1061998,
+        "content": "Using L'Hôpital's rule or Maclaurin series, determine the value of $k$ such that $f$ is continuous at $x=0$.",
+        "markscheme": "- Condition for continuity: $\\lim_{x \\to 0} f(x) = f(0) = k$.\n- Limit is of form $\\frac{0}{0}$. Apply L'Hôpital's Rule. <marks>M1</marks>\n- Differentiate numerator: $\\frac{d}{dx}(\\ln(2-\\cos x)) = \\frac{\\sin x}{2 - \\cos x}$.\n- Differentiate denominator: $2x$.\n- Limit becomes $\\lim_{x \\to 0} \\frac{\\sin x}{2x(2 - \\cos x)}$. <marks>M1</marks>\n- Separate standard limit: $\\left(\\lim_{x \\to 0} \\frac{\\sin x}{x}\\right) \\times \\left(\\lim_{x \\to 0} \\frac{1}{2(2 - \\cos x)}\\right)$. <marks>M1</marks>\n- $1 \\times \\frac{1}{2(2 - 1)} = \\frac{1}{2}$. <marks>A1</marks>\n- Therefore, $k = \\frac{1}{2}$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1061999,
+        "content": "Consider the curve $y = f(x)$ for $x \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$.\nShow that the derivative $f'(x)$ for $x \\neq 0$ is given by\n\\[\nf'(x) = \\frac{x \\sin x - 2(2-\\cos x)\\ln(2-\\cos x)}{x^3(2-\\cos x)}.\n\\]",
+        "markscheme": "- Use quotient rule on $u = \\ln(2-\\cos x)$ and $v = x^2$. <marks>M1</marks>\n- $u' = \\frac{\\sin x}{2-\\cos x}$, $v' = 2x$.\n- $f'(x) = \\frac{x^2 \\left( \\frac{\\sin x}{2-\\cos x} \\right) - 2x \\ln(2-\\cos x)}{x^4}$. <marks>A1</marks>\n- Factor out $x$ and simplify denominator: $\\frac{x \\sin x / (2-\\cos x) - 2\\ln(2-\\cos x)}{x^3}$.\n- Combine fractions: $\\frac{x \\sin x - 2(2-\\cos x)\\ln(2-\\cos x)}{x^3(2-\\cos x)}$. <marks>AG</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1062000,
+        "content": "Hence, prove that the curve has a horizontal tangent at $x=0$.\n(Note: You may use standard series expansions).",
+        "markscheme": "- We require $f'(0) = \\lim_{x \\\to 0} \\frac{f(x) - f(0)}{x}$.\n- Alternatively, examine the numerator of $f'(x)$ as $x \\\to 0$.\n- Using series: $\\cos x \\approx 1 - \\frac{x^2}{2}$.\n- Numerator $N(x) = x(x) - 2(2-(1-x^2/2))\\ln(2-(1-x^2/2)) \\approx x^2 - 2(1+x^2/2)\\ln(1+x^2/2)$. <marks>M1</marks>\n- $\\ln(1+u) \\approx u - u^2/2$. So $\\ln(1+x^2/2) \\approx \\frac{x^2}{2}$.\n- $N(x) \\approx x^2 - 2(1)\\left(\\frac{x^2}{2}\\\right) = x^2 - x^2 = 0$. <marks>M1</marks>\n- This suggests terms cancel. We need higher order terms.\n- Use definition of derivative at $x=0$ (cleaner approach):\n  $f'(0) = \\lim_{x \\\to 0} \\frac{\\frac{\\ln(2-\\cos x)}{x^2} - \\frac{1}{2}}{x} = \\lim_{x \\\to 0} \\frac{2\\ln(2-\\cos x) - x^2}{2x^3}$. <marks>M1</marks>\n- Apply L'Hôpital (0/0): $\\lim \\frac{2\\frac{\\sin x}{2-\\cos x} - 2x}{6x^2}$.\n- $\\frac{1}{3} \\lim \\frac{\\sin x - x(2-\\cos x)}{x^2(2-\\cos x)} = \\frac{1}{3(1)} \\lim \\frac{\\sin x - 2x + x\\cos x}{x^2}$.\n- Taylor: $\\sin x \\approx x - x^3/6$, $\\cos x \\approx 1 - x^2/2$.\n- Num $\\approx (x - x^3/6) - 2x + x(1 - x^2/2) = x - x^3/6 - 2x + x - x^3/2 = -4x^3/6$. <marks>M1</marks>\n- Limit is $\\frac{-4x^3/6}{x^2} \\\to 0$.\n- Hence $f'(0) = 0$. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1454597,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "6d41fa0e-3e72-4395-8c81-bcb445f4a2b8",
+    "specification": "Consider a model of stock prices where the price $P(t)$ at time $t$ is given by the function $P(t) = e^{-2t} \\cdot \\ln(t^2 + 1) $. Let $V(t)=\\frac{d}{dt}P(t)$ represent the volatility of the price at a given moment in time.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068090,
+        "content": "Initially, there was no volatility. Then for a few moments in time volatility had increased before becoming 0 again at $t_1$. Find the value of $t_1$.",
+        "markscheme": "- Set $V(t)=0$ (derivative of $P(t)$) and solve using GDC <marks>M1</marks>\n- Hence $t_1 \\approx 0.792$ <marks>A1</marks>\n\n2 marks total\n\n<note>If $t = 0$ is given then only M1 is awarded</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068091,
+        "content": "Find the time $t > 0$ where the price is equal to volatility.",
+        "markscheme": "- Using GDC to find where $P(t)=V(t)$ for $t > 0$, $t \\approx 0.579$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068092,
+        "content": "As $t\\rightarrow \\infty$, what happens to the price?",
+        "markscheme": "- Attempt to compute the limit $\\lim_{t\\to \\infty}P(t)=\\lim_{t\\to \\infty}e^{-2t}\\cdot\\ln(t^2+1)$ <marks>M1</marks>\n- Recognize that $\\lim_{t\\to \\infty}e^{-2t}\\cdot\\ln(t^2+1)=\\lim_{t\\to \\infty}\\frac{\\ln(t^2+1)}{e^{2t}} = \\frac{\\infty}{\\infty}$ <marks>A1</marks>\n- Apply L'Hôpital's rule: $\\lim_{t\\to \\infty}\\frac{\\ln(t^2+1)}{e^{2t}} = \\lim_{t\\to \\infty}\\frac{\\frac{2t}{t^2+1}}{2e^{2t}} = \\lim_{t\\to \\infty}\\frac{t}{(t^2+1)e^{2t}}$ <marks>A1</marks>\n- Rearrange the expression: $\\lim_{t\\to \\infty}\\frac{t}{(t^2+1)e^{2t}} = \\lim_{t\\to \\infty}\\frac{1}{\\frac{(t^2+1)e^{2t}}{t}} = \\lim_{t\\to \\infty}\\frac{1}{(t+\\frac{1}{t})e^{2t}}$ <marks>M1</marks>\n- Evaluate the limit: $\\frac{1}{(\\infty+0)(\\infty)} = 0$ <marks>A1</marks>\n- State final result: $P(t) \\to 0$ as $t \\to \\infty$ <marks>A1</marks>\n\n6 marks total\n\n<note>Accept any other valid method; applying L'Hôpital twice is allowed.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456781,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "7e230a90-d657-4737-a62d-dd8a5ab2aefd",
+    "specification": "Consider the function $f(x) = \\frac{e^x - 1}{x}$ for $x \\neq 0$ and $f(0) = 1$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068340,
+        "content": "Show that $\\lim_{x \\to 0} f(x)$ exists and find its value.",
+        "markscheme": "- Recognize that $\\lim_{x \\to 0} \\frac{e^x - 1}{x}$ is in the indeterminate form $\\frac{0}{0}$. <marks>M1</marks>\n\n- Apply L'Hôpital's Rule:\n\n  $$\\lim_{x \\to 0} \\frac{e^x - 1}{x} = \\lim_{x \\to 0} \\dfrac{\\frac{d}{dx}(e^x - 1)}{\\frac{d}{dx}(x)} = \\lim_{x \\to 0} \\frac{e^x}{1}$$ <marks>M1</marks>\n\n- Evaluate the limit:\n\n  $$\\lim_{x \\to 0} \\frac{e^x}{1} = e^0 = 1$$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068341,
+        "content": "Evaluate $\\lim_{x \\to 0} \\frac{\\ln(1+x)}{x}$ using L'Hôpital's Rule.",
+        "markscheme": "- Recognize that $\\lim_{x \\to 0} \\frac{\\ln(1+x)}{x}$ is in the indeterminate form $\\frac{0}{0}$. <marks>M1</marks>\n\n- Apply L'Hôpital's Rule:\n\n  $$\\lim_{x \\to 0} \\frac{\\ln(1+x)}{x} = \\lim_{x \\to 0} \\dfrac{\\frac{d}{dx} \\ln(1+x)}{\\frac{d}{dx} x} = \\lim_{x \\to 0} \\dfrac{\\frac{1}{1+x}}{1}$$ <marks>M1</marks>\n\n- Evaluate the limit:\n\n  $$\\lim_{x \\to 0} \\frac{1}{1+x} = \\frac{1}{1+0} = 1$$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068342,
+        "content": "Find the limit $\\lim_{x \\to 0} \\frac{e^{2x} - 1}{x}$ using L'Hôpital's Rule.",
+        "markscheme": "- Recognize that the limit is in the indeterminate form $\\frac{0}{0}$ as $x \\to 0$. <marks>M1</marks>\n\n- Apply L'Hôpital's Rule:\n\n  $$\\lim_{x \\to 0} \\frac{e^{2x} - 1}{x} = \\lim_{x \\to 0} \\dfrac{\\frac{d}{dx}(e^{2x} - 1)}{\\frac{d}{dx}(x)}$$ <marks>M1</marks>\n\n- Evaluate the limit:\n\n  $$\\lim_{x \\to 0} \\frac{2e^{2x}}{1} = 2e^{2 \\cdot 0} = 2$$ <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068343,
+        "content": "Consider the limit $\\lim_{x \\to \\infty} \\frac{x}{e^x}$. Show that this limit is equal to 0 using L'Hôpital's Rule.",
+        "markscheme": "- Recognize that $\\lim_{x \\to \\infty} \\frac{x}{e^x}$ is in the indeterminate form $\\frac{\\infty}{\\infty}$. <marks>M1</marks>\n\n- Apply L'Hôpital's Rule:\n\n  $$\\lim_{x \\to \\infty} \\frac{x}{e^x} = \\lim_{x \\to \\infty} \\dfrac{\\frac{d}{dx}(x)}{\\frac{d}{dx}(e^x)} = \\lim_{x \\to \\infty} \\frac{1}{e^x}$$ <marks>M1</marks>\n\n- As $x$ approaches infinity, $e^x$ approaches infinity, so $\\frac{1}{e^x}$ approaches 0.\n\n- Conclude: $\\lim_{x \\to \\infty} \\frac{x}{e^x} = 0$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068344,
+        "content": "Evaluate $\\lim_{x \\to 0} \\frac{\\sin(x)}{x}$ without using L'Hôpital's Rule.",
+        "markscheme": "- Recognize that $\\sin(x)$ can be approximated by its Taylor series expansion around $x = 0$:\n\n  $\\sin(x) = x - \\frac{x^3}{3!} + \\frac{x^5}{5!} - \\ldots$ <marks>M1</marks>\n\n- Divide both sides by $x$:\n\n  $$\\frac{\\sin(x)}{x} = \\dfrac{x - \\frac{x^3}{3!} + \\frac{x^5}{5!} - \\ldots}{x} = 1 - \\frac{x^2}{3!} + \\frac{x^4}{5!} - \\ldots$$ <marks>M1</marks>\n\n- As $x$ approaches 0, all higher order terms involving $x$ will approach 0, leaving:\n\n  $$\\lim_{x \\to 0} \\frac{\\sin(x)}{x} = 1$$ <marks>A1</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456880,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "9c2a7998-cd12-4e5d-b76b-d14721a3908b",
+    "specification": "Consider the function $f(x) = \\frac{e^x - 1}{x}$ as $x$ approaches 0.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069148,
+        "content": "Find the limit of $f(x)$ as $x$ approaches 0 using L'Hôpital's Rule.",
+        "markscheme": "- Recognize indeterminate form $\\frac{0}{0}$ when $x \\to 0$\n\n- Apply L'Hôpital's Rule: differentiate numerator and denominator separately\n  * Numerator: $\\frac{d}{dx}(e^x - 1) = e^x$ \n  * Denominator: $\\frac{d}{dx}(x) = 1$ <marks>M1</marks>\n\n- Evaluate the limit: $\\lim_{x \\to 0} \\frac{e^x}{1} = e^0 = 1$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457186,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9dcd03fa-4ae5-428e-9bea-0a4093d18189",
+    "specification": "Determine the limit of the function $h(x) = \\frac{x^2 - 4}{x - 2}$ as $x$ approaches 2.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069196,
+        "content": "Find the limit of $h(x)$ as $x$ approaches 2 using L'Hôpital's Rule.",
+        "markscheme": "- Recognize indeterminate form $\\frac{0}{0}$ when $x \\to 2$\n\n- Apply L'Hôpital's Rule by differentiating numerator and denominator separately\n\n- Find derivative of numerator: $\\frac{d}{dx}(x^2 - 4) = 2x$ <marks>A1</marks>\n\n- Find derivative of denominator: $\\frac{d}{dx}(x - 2) = 1$ <marks>A1</marks>\n\n- Substitute $x = 2$ into $\\frac{2x}{1}$ to determine the limit: $4$ <marks>A1</marks>\n\n3 marks total\n\n<examTip>Remember to check for indeterminate form before applying L'Hôpital's Rule</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "lhopitals_rule",
+              "label": "Using L'Hôpital's Rule",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Check for indeterminate form",
+                  "content": "First, we attempt to find the limit by directly substituting $x = 2$ into the function $h(x) = \\frac{x^2 - 4}{x - 2}$.\n\nNumerator: $$2^2 - 4 = 4 - 4 = 0$$\nDenominator: $$2 - 2 = 0$$\n\nSince the result is $\\frac{0}{0}$, we have identified an **indeterminate form**. This confirms that we can apply L'Hôpital's Rule.",
+                  "highlights": [
+                    {
+                      "text": "Recognize indeterminate form $\\frac{0}{0}$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Differentiate the numerator",
+                  "content": "According to L'Hôpital's Rule, we must differentiate the numerator and denominator separately. Let's find the derivative of the numerator $x^2 - 4$ with respect to $x$.\n\nUsing the power rule formula:\n$$\\frac{d}{dx}(x^2 - 4) = 2x - 0 = 2x$$",
+                  "highlights": [
+                    {
+                      "text": "$$$f(x)=x^{n} \\Rightarrow f'(x)=nx^{n-1}$$",
+                      "location": "data_booklet",
+                      "sectionName": "Calculus"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Differentiate the denominator",
+                  "content": "Next, we find the derivative of the denominator $x - 2$ with respect to $x$.\n\nThe derivative of $x$ is $1$ and the derivative of the constant $-2$ is $0$.\n$$\\frac{d}{dx}(x - 2) = 1$$"
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Evaluate the new limit",
+                  "content": "Now we evaluate the limit of the ratio of these derivatives as $x$ approaches 2:\n\n$$\\lim_{x \\to 2} \\frac{2x}{1}$$ \n\nSubstitute $x = 2$ into the expression:\n\n$$2(2) = 4$$\n\nTherefore, the limit is $4$.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:03:06.058Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457204,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "a0c8a3c0-c408-49ed-b2fa-f8a8b08145db",
+    "specification": "The function $h$ is defined by $h(y) = e^y \\sin y$, where $y \\in \\mathbb{R}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069581,
+        "content": "The function $k$ is defined by $k(y) = e^y \\cos y$, where $y \\in \\mathbb{R}$.\n\nShow that $k(y)$ satisfies the equation $k''(y) = 2(k'(y) - k(y))$.",
+        "markscheme": "- $k(y) = e^y \\cos y$ <marks>A1</marks>\n\n- $k'(y) = e^y \\cos y + e^y (-\\sin y) = e^y (\\cos y - \\sin y)$ <marks>A1</marks>\n\n- $k''(y) = e^y (\\cos y - \\sin y) + e^y (-\\sin y - \\cos y) = -2e^y \\sin y$ <marks>A1</marks>\n\n- Substituting into the right side of the equation:\n  $2(k'(y) - k(y)) = 2(e^y (\\cos y - \\sin y) - e^y \\cos y) = 2e^y (-\\sin y)$\n\n- This equals $k''(y)$, thus proving the equation. <marks>A1</marks>\n\n4 marks total\n\n<note>Accept working with each side separately to obtain $-2e^y \\sin y$.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069582,
+        "content": "Hence, deduce that $k^{(4)}(y)=2\\left(k^{\\prime \\prime \\prime}(y)-k^{\\prime \\prime}(y)\\right)$.",
+        "markscheme": "- Attempt to differentiate the equation from part 1 twice with respect to $y$ <marks>M1</marks>\n\n- $k^{(4)}(y) = 2(k'''(y) - k''(y))$ <marks>AG</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069583,
+        "content": "Using the result from **part 2**, find the Maclaurin series for $k(y)$ up to and including the $y^4$ term.",
+        "markscheme": "- Attempt to substitute $y=0$ into a derivative <marks>M1</marks>\n\n- $k(0)=1,\\quad k'(0)=1,\\quad k''(0)=0$ <marks>A1</marks>\n\n- $k'''(0)=-2,\\quad k^{(4)}(0)=-4$ <marks>A1</marks>\n\n- Attempt to substitute into Maclaurin formula <marks>M1</marks>\n\n- $k(y)=1+y-\\frac{2}{3!}y^3-\\frac{4}{4!}y^4+\\dotsb$\n\n  $=1+y-\\frac{1}{3}y^3-\\frac{1}{6}y^4+\\dotsb$ <marks>A1</marks>\n\n5 marks total\n\n<note>Do not award any marks for approaches that do not use the part 2 result.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069584,
+        "content": "Find the Maclaurin series for $h(y)$ up to and including the $y^3$ term.",
+        "markscheme": "### Method #1\n\n- Recognition of both known series <marks>M1",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069585,
+        "content": "Hence, find an approximate value for $\\int_{0}^{1} e^{y^2} \\sin(y^2) \\, dy$.",
+        "markscheme": "- $e^{y^2} \\sin(y^2) = y^2 + y^4 + \\frac{1}{3}y^6 + \\ldots$ <marks>A1</marks>\n\n- Substituting their expression and attempt to integrate <marks>M1</marks>\n\n- $\\int_0^1 e^{y^2} \\sin(y^2) dy \\approx \\int_0^1 (y^2 + y^4 + \\frac{1}{3}y^6) dy$\n\n<note>Condone absence of limits up to this stage.</note>\n\n- $=\\left[\\frac{y^3}{3} + \\frac{y^5}{5} + \\frac{y^7}{21}\\right]_0^1$ <marks>A1</marks>\n\n- $=\\frac{61}{105}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069586,
+        "content": "Hence, or otherwise, determine the value of $\\lim_{y \\to 0} \\frac{e^y \\cos y - 1 - y}{y^3}$.",
+        "markscheme": "### Method #1\n\n- $\\lim_{y \\to 0} \\frac{e^y \\cos y - 1 - y}{y^3} = \\lim_{y \\to 0} \\frac{(1+y - \\frac{1}{3}y^3 - \\frac{1}{6}y^4 + \\ldots) - 1 - y}{y^3}$ <marks>M1</marks>\n\n- $= \\lim_{y \\to 0} \\left( -\\frac{1}{3} - \\frac{1}{6}y + \\ldots \\right)$ <marks>A1</marks>\n\n- $= -\\frac{1}{3}$ <marks>A1</marks>\n\n<note>Condone the omission of $+ \\ldots$ in their working.</note>\n\n### Method #2\n\n- $\\lim_{y \\to 0} \\frac{e^y \\cos y - 1 - y}{y^3} = \\frac{0}{0}$ indeterminate form, attempt to apply l'Hôpital's rule <marks>M1</marks>\n\n- $= \\lim_{y \\to 0} \\frac{e^y \\cos y - e^y \\sin y - 1}{3y^2}$\n\n- $= \\frac{0}{0}$, using l'Hôpital's rule again\n\n- $= \\lim_{y \\to 0} \\frac{-2e^y \\sin y}{6y}$\n\n- $= \\frac{0}{0}$, using l'Hôpital's rule again\n\n- $= \\lim_{y \\to 0} \\frac{-2e^y \\sin y - 2e^y \\cos y}{6}$\n\n- $= -\\frac{1}{3}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457347,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b80999ef-72bc-4cc3-b94f-c1ba11a4b5b9",
+    "specification": "Consider the function $$g(x) = \\frac{\\ln(x^2 + 1) - \\ln(1)}{x}$$ as $x$ approaches 0.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1075878,
+        "content": "Find the limit of $g(x)$ as $x$ approaches 0 using L'Hôpital's Rule.",
+        "markscheme": "- Recognize indeterminate form $\\frac{0}{0}$ when $x \\to 0$\n- Apply L'Hôpital's Rule: Numerator $\\frac{d}{dx}(\\ln(x^2 + 1) - \\ln(1)) = \\frac{2x}{x^2 + 1}$ and Denominator $\\frac{d}{dx}(x) = 1$ <marks>M1</marks>\n- Evaluate the limit: $\\lim_{x \\to 0} \\frac{2x}{x^2 + 1} = \\frac{2 \\cdot 0}{0^2 + 1} = 0$ <marks>A1</marks>\n\n2 marks total\n\n<note>Award full marks for correct application and evaluation using L'Hôpital's Rule</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1460846,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "c03938c1-3971-4715-90b2-3273de371adb",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070367,
+        "content": "Use L'Hôpital's rule to find $$\\lim_{x \\to 0} \\frac{2x \\cos(x^2)}{5 \\tan(x)}$$.",
+        "markscheme": "- Apply L'Hôpital's rule: $\\lim_{x \\to 0} \\frac{2x \\cos(x^2)}{5 \\tan(x)}$ <marks>M1</marks>\n\n- Differentiate numerator and denominator:\n  $\\lim_{x \\to 0} \\frac{2 \\cos(x^2) - 4x^2 \\sin(x^2)}{5 \\sec^2(x)}$ <marks>M1</marks>\n\n- Correct numerator <marks>A1</marks>\n\n- Correct denominator <marks>A1</marks>\n\n- Evaluate the limit:\n  $= \\frac{2}{5}$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award M1 for attempting to use product and chain rule differentiation on the numerator. The awarding of A1 for the denominator is independent of the M1.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457631,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "df782400-b52c-48c9-93a4-2c0a779620dc",
+    "specification": "Consider the function $k(x) = \\frac{\\sin(x) - x}{x^3}$ as $x$ approaches 0.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071102,
+        "content": "Find the limit of $k(x)$ as $x$ approaches 0 using L'Hôpital's Rule.",
+        "markscheme": "- Recognize indeterminate form $\\frac{0}{0}$ and apply L'Hôpital's Rule: $\\lim_{x \\to 0} \\frac{\\cos(x) - 1}{3x^2}$ <marks>M1</marks>\n\n- Apply L'Hôpital's Rule again: $\\lim_{x \\to 0} \\frac{-\\sin(x)}{6x}$ <marks>A1</marks>\n\n- Apply L'Hôpital's Rule a third time: $\\lim_{x \\to 0} \\frac{-\\cos(x)}{6}$ <marks>A1</marks>\n\n- Evaluate the limit: $-\\frac{1}{6}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457905,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "efe33097-a110-47df-9d3a-ea4d7e6194af",
+    "specification": "Consider the function $g(x) = e^{-x^2}+e^{x^3}$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1080637,
+        "content": "(a) Find the limit of the function as $x \\to \\pm\\infty$.",
+        "markscheme": "<ul>\n<li>$\\lim_{x \\to \\infty}(e^{-x^2}+e^{x^3})$</li>\n<li>$= \\lim_{x \\to \\infty}e^{-x^2} + \\lim_{x \\to \\infty}e^{x^3}$</li>\n<li>$= 0 + \\infty$</li>\n<li>$= \\infty$ <marks>M1</marks> <marks>A1</marks></li>\n</ul>\n\n<ul>\n<li>$\\lim_{x \\to -\\infty}(e^{-x^2}+e^{x^3})$</li>\n<li>$= \\lim_{x \\to -\\infty}e^{-x^2} + \\lim_{x \\to -\\infty}e^{x^3}$</li>\n<li>$= 0 + 0$</li>\n<li>$= 0$ <marks>M1</marks> <marks>A1</marks></li>\n</ul>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080638,
+        "content": "(b) Graph the function $g(x)$ and identify its key features, such as intercepts, asymptotes, critical points and behavior as $x \\to \\pm \\infty$.",
+        "markscheme": "<ul>\n<li>Correct plotting shape of $g(x) = e^{-x^2}+e^{x^3}$ <marks>A1</marks></li>\n<li>Identification of $y$-intercept at $(0,2)$ <marks>A1</marks></li>\n<li>Horizontal asymptote at $y=0$ as $x \\to -\\infty$ <marks>A1</marks></li>\n<li>Plotting local minimum at $(0.477,1.911)$ <marks>A1</marks></li>\n</ul>\n\n<note>Graph must show smooth curve with correct shape and scale to earn full marks</note>\n<examTip>Make sure to clearly label the y-intercept and asymptote on your graph</examTip>\n![Graph of g(x)](https://pub-images.revisiondojo.com/plots/548ebb3d-d155-4999-bbc3-ab15a781e70a.png)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080639,
+        "content": "(c) Consider the function $g$ restricted to the domain $x\\in(-\\infty,0]$ and denote this as $h(x)$. Hence graph the function $h^{-1}(x)$.",
+        "markscheme": "<ul>\n<li>Reflection of $g(x)$ (for $x\\leq 0$) across the line $y=x$ <marks>A1</marks></li>\n<li>Correct indication of $x$-intercept at $(2,0)$ <marks>A1</marks></li>\n<li>Correct shape showing vertical asymptote at $x=0$ <marks>A1</marks></li>\n</ul>\n\n![Graph of h inverse](https://pub-images.revisiondojo.com/plots/37c4c5a3-9bc9-438d-abfb-9120e8db5ff3.png)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464349,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f7fc86f9-ecc2-452e-95ef-7383f6f5de1b",
+    "specification": "Consider $\\lim_{x \\to 0} \\frac{\\arctan(\\cos x) - m}{x^2}$, where $m \\in \\mathbb{R}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071857,
+        "content": "Given that $m = \\frac{\\pi}{4}$, using l’Hôpital’s rule, show algebraically that the value of the limit is $-\\frac{1}{4}$.",
+        "markscheme": "$58",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1071858,
+        "content": "Show that a finite limit only exists for $m=\\frac{\\pi}{4}$.",
+        "markscheme": "- As $\\lim_{x\\to0}x^2 = 0$, the indeterminate form $\\frac{0}{0}$ is required for the limit to exist. <marks>M1</marks>\n\n- $\\lim_{x\\to0} \\left(\\arctan(\\cos x) - m\\right) = 0$\n\n- $\\arctan(1) - m = 0$ (as $m = \\arctan(1)$) <marks>A1</marks>\n\n- So $m = \\frac{\\pi}{4}$",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "limit-condition",
+              "label": "Condition for Finite Limit",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the denominator",
+                  "content": "First, we examine the behavior of the denominator as $x$ approaches 0.\n\n$$\\lim_{x \\to 0} x^2 = 0^2 = 0$$\n\nSince the denominator approaches zero, if the numerator approached a non-zero constant $k$, the limit would be $\\pm \\infty$ (undefined).",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "x^2",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Condition for finite limit",
+                  "content": "For the limit to be **finite**, the expression must take the indeterminate form $\\frac{0}{0}$.\n\nThis means the limit of the numerator must also be zero as $x \\to 0$:\n\n$$\\lim_{x \\to 0} (\\arctan(\\cos x) - m) = 0$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Evaluate the limit",
+                  "content": "We substitute $x = 0$ into the numerator's limit equation. Recall that $\\cos(0) = 1$.\n\n$$\\begin{aligned} \\arctan(\\cos 0) - m &= 0 \\\\ \\arctan(1) - m &= 0 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "cos(0)",
+                        "instructions": "Ensure angles are in Radians."
+                      },
+                      "ti84": {
+                        "expression": "cos(0)",
+                        "instructions": "Ensure mode is set to RADIAN."
+                      },
+                      "desmos": {
+                        "expression": "cos(0)",
+                        "instructions": "Type cos(0) to verify it is 1."
+                      },
+                      "description": "Verify the value of cos(0) and arctan(1)"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Solve for m",
+                  "content": "We solve the equation for $m$. We know from exact trigonometric ratios that $\\tan(\\frac{\\pi}{4}) = 1$, so $\\arctan(1) = \\frac{\\pi}{4}$.\n\n$$\\begin{aligned} m &= \\arctan(1) \\\\ m &= \\frac{\\pi}{4} \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "atan(1)",
+                        "instructions": "Use trig functions menu to select atan or tan⁻¹"
+                      },
+                      "ti84": {
+                        "expression": "tan⁻¹(1)",
+                        "instructions": "Press [2nd] [TAN] (for tan⁻¹) then 1 [ENTER]"
+                      },
+                      "desmos": {
+                        "expression": "arctan(1)",
+                        "instructions": "Type arctan(1). The result 0.785... is π/4."
+                      },
+                      "description": "Calculate arctan(1) to confirm the value"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "maclaurin-series",
+              "label": "Maclaurin Series Expansion",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the limit form",
+                  "content": "We are evaluating the limit:\n\n$$\\lim_{x \\to 0} \\frac{\\arctan(\\cos x) - m}{x^2}$$\n\nNotice that as $x \\to 0$, the denominator $x^2 \\to 0$. For the limit to be finite (and not diverge to $\\pm\\infty$), the numerator must also approach 0, creating an indeterminate form $\\frac{0}{0}$.",
+                  "highlights": [
+                    {
+                      "text": "finite limit only exists",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Recall Maclaurin series definition",
+                  "content": "Using the **Maclaurin Series Expansion** approach, we can express the numerator $f(x) = \\arctan(\\cos x) - m$ as an infinite series centered at $x=0$:\n\n$$f(x) = f(0) + f'(0)x + \\frac{f''(0)}{2!}x^2 + \\dots$$\n\nSubstituting this into our limit gives:\n\n$$\\lim_{x \\to 0} \\frac{f(0) + f'(0)x + \\frac{f''(0)}{2!}x^2 + \\dots}{x^2}$$"
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Isolate the constant term",
+                  "content": "We can rewrite the fraction by splitting the terms:\n\n$$\\frac{f(0)}{x^2} + \\frac{f'(0)}{x} + \\frac{f''(0)}{2!} + \\dots$$\n\nAs $x \\to 0$, the term $\\frac{f(0)}{x^2}$ will go to infinity unless the constant term $f(0)$ is exactly zero."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Calculate the constant term",
+                  "content": "We calculate $f(0)$ by substituting $x=0$ into the numerator function:\n\n$$\\begin{aligned} f(0) &= \\arctan(\\cos(0)) - m \\\\ &= \\arctan(1) - m \\end{aligned}$$\n\nWe know from the unit circle that $\\tan(\\frac{\\pi}{4}) = 1$, so $\\arctan(1) = \\frac{\\pi}{4}$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "arctan(cos(0))",
+                        "instructions": "1. Select Run-Matrix menu\n2. Press [SHIFT] [TAN] (for atan)\n3. Press [COS] [0] [EXE]"
+                      },
+                      "ti84": {
+                        "expression": "tan⁻¹(cos(0))",
+                        "instructions": "1. Press [2nd] [TAN] (for atan)\n2. Press [COS] [0] [)] [)]\n3. Press [ENTER]"
+                      },
+                      "desmos": {
+                        "expression": "arctan(cos(0))",
+                        "instructions": "Type 'arctan(cos(0))' in the input bar"
+                      },
+                      "description": "Verify the value of arctan(cos(0))"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 4,
+                  "title": "Equate to zero and solve",
+                  "content": "To ensure the limit does not diverge, we set the constant term to zero:\n\n$$\\frac{\\pi}{4} - m = 0$$\n\nSolving for $m$:\n\n$$m = \\frac{\\pi}{4}$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T01:05:09.931Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458183,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

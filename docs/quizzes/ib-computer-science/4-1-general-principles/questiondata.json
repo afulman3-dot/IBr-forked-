@@ -1,0 +1,98 @@
+[
+  {
+    "id": "5afd459e-f7c7-4e28-bc4c-d3dd9efbc527",
+    "specification": null,
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 23032,
+        "content": "Explain why abstraction is required in the design of algorithms.",
+        "markscheme": "_Award **[3 max]**_\n\nAbstraction allows us to create a general idea of what the problem is and how to solve it.\n\nAbstraction removes all specific detail, and any patterns that will not help in solving a problem. This helps in forming a \"model\" (If designers don't abstract they may end up with the wrong solution to the problem they are trying to solve).\n\nAbstraction is widely used because there exist a number of \"patterns\" in programming that keeps repeating in every application/program.\n\nThe pattern corresponding to an issue can be found, then the abstract solution to it can be found and implemented, and the problem is solved.\n\nMost programming languages provide some built-in abstract patterns, which are easy to use (some API provides more advanced patterns).\n\nAbstraction is the process of taking away or removing characteristics from something in order to reduce it to a set of essential characteristics.\n\nIn object-oriented programming, abstraction is one of three central principles (along with encapsulation and inheritance).\n\nThrough the process of abstraction, a programmer hides all but the relevant data about an object in order to reduce complexity and increase efficiency.\n\nThe resulting object itself can be referred to as an abstraction, meaning a named entity made up of selected attributes and behavior specific to a particular usage of the originating entity. Abstraction is related to both encapsulation and data hiding.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1170877,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.1.SL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "7d6df5f1-0221-46dc-95dc-645d3dc798ca",
+    "specification": "A group of programmers are involved in creating a new software product. They create many new sub-programs but also use existing sub-programs within the product.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856610,
+        "content": "Outline why a sub-program is considered an example of abstraction.",
+        "markscheme": "### Method #1\n\nA sub-program is a named section of code that performs a specific task (in a program) / can be called by name / referred by the identifier when needed; <marks>1 mark</marks>  \nwithout knowing the details (of code and data structures) as these are wrapped / hidden within the sub-program; <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856611,
+        "content": "Evaluate the use of designing and developing different parts of software products concurrently.",
+        "markscheme": "### Method #1\n\nDifferent parts of the software product are designed and developed simultaneously/concurrently <marks>1 mark</marks>\n\nThis decreases the overall product development time/time to market <marks>1 mark</marks>\n\nLeading to improved productivity/reduced costs <marks>1 mark</marks>\n\n<commonMistake>However, concurrent development requires more resources/software developers</commonMistake>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856612,
+        "content": "Outline **one** way in which users can be informed of software updates.",
+        "markscheme": "### Method #1\nA message can be sent to the user <marks>1 mark</marks>\n- When the software is installed and registered, the user provides an email address / phone number\n- With a link to the update\n\n<note>Award maximum 2 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1109018,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-21N.1.HL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

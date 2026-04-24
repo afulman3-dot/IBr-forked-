@@ -1,0 +1,415 @@
+[
+  {
+    "id": "093fc0e5-04f1-4eaa-a4b9-7386bd94f677",
+    "specification": null,
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 881682,
+        "content": "Sketch a double linked list that holds the following sequence of names: Anne, Lana, Mary.",
+        "markscheme": "\n\n$\\bullet$ Award <marks>1</marks> for showing that every node in a double linked list contains three fields (data and 2 pointers)\n\n$\\bullet$ Award <marks>1</marks> for showing every node has a link to its previous node and next node/can be traversed forward by using the next field and can be traversed backward by using the previous field\n\n$\\bullet$ Award <marks>1</marks> for showing that the first node must always be pointed to by an external pointer (e.g., head) (and the last node could be pointed to by an external pointer (e.g., rear))\n\n$\\bullet$ Award <marks>1</marks> for showing that the previous field of the first node must be NULL and the next field of the last node must be NULL\n\n$$\n\\begin{array}{ccccc}\n\\text{NULL} & \\leftarrow & \\boxed{\\text{Anne}} & \\rightarrow & \\boxed{\\text{Lana}} & \\rightarrow & \\boxed{\\text{Mary}} & \\rightarrow & \\text{NULL} \\\\\n           &            & \\leftarrow        &             & \\leftarrow        &             & \\leftarrow        &             &\n\\end{array}\n$$",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1140005,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_difficulty": "medium",
+      "old_question_id": "Computer-Science-19N.1.HL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "5ade6941-09fc-4ce2-b762-826c75460b04",
+    "specification": null,
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856289,
+        "content": "Define the term _recursion_.",
+        "markscheme": "### Definition\n\nRecursion is a process or method where a function calls itself. A recursive function has the following key characteristics:\n\n- It must have a <marks>base case</marks> (terminating condition)\n- It must have a <marks>recursive case</marks> that moves towards the base case\n- Each recursive call should work on a smaller subset of the original problem\n\nAn example of a recursive function to calculate the factorial is:\n\n```python\ndef factorial(n):\n    # Base case\n    if n == 0:\n        return 1\n    # Recursive case    \n    else:\n        return n * factorial(n-1)\n```\n\nThe factorial function calls itself with a smaller value (n-1) until it reaches the base case of n=0.\n\n<marks>1 mark</marks> for a correct definition covering the key characteristics of recursion and an example.\n\n<note>\nCommon uses of recursion include tree/graph traversal, divide and conquer algorithms, mathematical calculations, backtracking problems, and parsing expressions.\n\nAdvantages of recursion include cleaner and more elegant code, natural solution for problems with recursive structure, and often matches mathematical definitions.\n\nDisadvantages include potential inefficiency compared to iterative solutions, higher memory usage due to call stack, and risk of stack overflow with deep recursion.\n</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166822,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.1.HL.TZ0.7"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9fb44c17-d7d7-4a91-86c0-f79be35a139d",
+    "specification": null,
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856307,
+        "content": "Outline why a binary tree would be a good choice of data structure for maintaining an address book.",
+        "markscheme": "### Method #1\n\n- Time efficient searching/traversing for a contact in an address book <marks>1 mark</marks>\n  - Each iteration/comparison allows the size of the search to be reduced (by skipping about half of the remaining contacts)\n\n- Fast/easy addition/removal of contacts in an address book <marks>1 mark</marks>\n  - Quick search for the leaf node/empty node where a new contact can be placed/for the node containing the contact to be deleted\n\n- Contacts can be listed/output in alphabetical order/fast sorting\n  - Using inorder traversal",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149320,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19M.1.HL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a053d823-76f4-4372-8e2b-e026a0916fae",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856310,
+        "content": "Identify **one** application of a queue.",
+        "markscheme": "### Identify one application of a queue\n\n- Print queue <marks>1 mark</marks>\n- CPU task scheduling <marks>1 mark</marks>\n- Simulation of a real-life scenario (call centre, supermarket queue) <marks>1 mark</marks>\n- Playlist queue <marks>1 mark</marks>\n- Interrupt queues <marks>1 mark</marks>\n- Queues in routers and switches <marks>1 mark</marks>\n- Mail queues <marks>1 mark</marks>\n- Buffers in devices like keyboard <marks>1 mark</marks>\n- Website traffic <marks>1 mark</marks>\n\n<note>Reward other reasonable responses</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 856311,
+        "content": "Identify **one** characteristic of a queue.",
+        "markscheme": "### Characteristic of a Queue\n\n- A linear (abstract) data structure <marks>1 mark</marks>\n- First in First out/FIFO <marks>1 mark</marks>\n- Elements can only be added at one end (rear/tail) and removed from the other (front/head) <marks>1 mark</marks>\n- Once a new element is inserted into the queue (enqueue), all the elements inserted before the new element in the queue must be removed (dequeue), to remove the new element <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166975,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.1.HL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b4e8cc7b-41f8-487f-9614-d7335b7a3b64",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-3",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331059,
+        "content": "Outline what is meant by a heuristic algorithm.",
+        "markscheme": "Award [2 max]\n\nA heuristic does not guarantee an optimal solution/finds an approximate solution;\nHeuristics produce a solution relatively quickly/sacrifices optimisation accuracy for speed;\nUsed when exact algorithms (e.g. brute force) are impractical/used for computationally intractable problems;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331060,
+        "content": "Identify two reasons why premature convergence may occur.",
+        "markscheme": "Award [2 max]\n\nSmall (initial) population/Lack of diversity in (initial) population;\nFailure to preserve population diversity/Genes of high rated individuals dominate the population early in the process;\nLow/zero mutation rate;\nStopping condition occurs too soon;\nSelection strategy that reduces diversity/Elitism;\nCrossover strategy that reduces diversity;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1175203,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.3.HL.TZ0.1"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "bde30e28-c49b-496f-87cf-c53b8f68af86",
+    "specification": "The names of vegetables must be always held in alphabetical order in a list in the main memory. The application program should allow insertion and deletion of the names of vegetables from this list.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331030,
+        "content": "Compare the use of a dynamic linked list for holding these names of vegetables with a static one-dimensional array.",
+        "markscheme": "Award [1] for each comparison, up to [3 max]. The size of the dynamic list does not have to be predetermined as in an array; The size of the dynamic list is not fixed whilst the size of an array is always fixed; If names are sorted they can be added/deleted (more easily) by changing the pointers without having to shuffle the names; As records can be dynamically added/deleted the memory is better used because there are no wasted / missing spaces as in an array;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331031,
+        "content": "Sketch a single linked list holding these vegetables: potato, asparagus, lettuce, radish.",
+        "markscheme": "Award [1] for a node containing two fields / data(name) and link (pointer) to the next node and [1] for showing an external pointer pointing to the first vegetable on the list, and null pointer in the last node, and pointers which link the nodes in alphabetical orderup to [2 max].",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331032,
+        "content": "List the steps required to insert cabbage into the linked list.",
+        "markscheme": "Award [1]for each step identified up to [4 max]. Create a new node containing cabbage; Traverse the list (from the beginning) to find the place to insert a new node; Cabbage should be inserted before lettuce and after asparagus; The pointer in new (cabbage) node should be set to point to the node that is before the insertion point / lettuce; The pointer in node before insertion point / asparagus / should now point to the new node / cabbage; Note: award marks for clearly labelled diagrams in candidates'answers.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331033,
+        "content": "Explain why deleting the first node in this list is different to deleting other nodes.",
+        "markscheme": "Award [1]for identifying a reason why deleting the first node is different to deleting other nodes and [1] for an expansion up to [2 max]. External pointer (First) must be changed/only in situation when deleting the beginning node the external pointer must be changed; And set to the pointer in the link field of the first node (Asparagus) which points to the second node/Lettuce;",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331034,
+        "content": "State the dynamic data structure suitable for maintaining this list of vegetables which will allow faster searching for a given vegetable name.",
+        "markscheme": "Award [1 max]. Binary tree;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331035,
+        "content": "Sketch the data structure suggested in part containing the vegetable names sorted in alphabetical order. The vegetable names are input in the following order: potato, asparagus, lettuce, radish.",
+        "markscheme": "Award [3 max]. Award [1] for clearly a binary tree and the root is Potato. Award [1] for the correct left subtree. Award [1] for the correct right subtree.",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 759947,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.HL.TZ0.11"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "c9bb5190-7d14-4cac-a46f-9631bd8cfed5",
+    "specification": null,
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856309,
+        "content": "Define the term child in relation to a binary tree.",
+        "markscheme": "### Definition\n\nA child in relation to a binary tree is a node that has a parent node and can have up to two child nodes of its own. Specifically:\n\n- A child node is a node that has a link/reference from another node, called its parent node <marks>1 mark</marks>\n- A child node can have at most two child nodes of its own <marks>1 mark</marks>\n\n<note>Award maximum 2 marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149330,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-22M.1.HL.TZ0.10"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f7e5c710-d587-4cbe-85c2-c4c62990b23e",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856284,
+        "content": "Explain the importance of the method isEmpty() when constructing an algorithm which performs operations on a stack data structure.",
+        "markscheme": "### Method #1\n\n- The method `isEmpty()` <marks>A1</marks>:\n  - Returns `True` if there are no elements on the stack, `False` otherwise\n- It is important to call this method in logical expressions/conditions in algorithm constructs such as branches and loops (`if`/`while`) <marks>A1</marks>\n- Before popping an element from the stack/`popStack()` <marks>A1</marks>\n- To prevent errors/stack underflow/program crash\n\n<totalMarks>3</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149343,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.HL.TZ0.6"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "fa0d80b7-7be6-4d2e-9ff9-dc762ff79fd7",
+    "specification": null,
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 856308,
+        "content": "Describe the characteristics of a queue.",
+        "markscheme": "### Characteristics of a queue\n\n- Items are added to the rear/tail end <marks>1 mark</marks>\n- Items are removed from the front/head end <marks>1 mark</marks>\n- First In First Out (FIFO) data structure",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1178710,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.1.HL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

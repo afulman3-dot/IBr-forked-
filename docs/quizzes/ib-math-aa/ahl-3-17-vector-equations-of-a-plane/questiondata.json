@@ -1,0 +1,1655 @@
+[
+  {
+    "id": "103d5a44-4472-437c-8d48-d92b0dcc54f2",
+    "specification": "Consider the plane $\\Pi_1$ given by the equation $x + 2y - z = 4$ and the plane $\\Pi_2$ given by the equation $3x - y + 4z = 10$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079969,
+        "content": "Find a vector equation of the line of intersection of the planes $\\Pi_1$ and $\\Pi_2$.",
+        "markscheme": "- Calculate the direction vector of the line of intersection:\n  $$\\vec{d} = \\vec{n}_1 \\times \\vec{n}_2 = \\begin{pmatrix} 1 \\\\ 2 \\\\ -1 \\end{pmatrix} \\times \\begin{pmatrix} 3 \\\\ -1 \\\\ 4 \\end{pmatrix} = \\begin{pmatrix} 7 \\\\ -7 \\\\ -7 \\end{pmatrix}$$ <marks>M1</marks> <marks>A1</marks>\n\n- Find a point on the line of intersection by setting $z = 0$:\n  From $\\Pi_1$, $x + 2y = 4 \\implies x = 4 - 2y$\n\n- Substitute $x$ into the equation for $\\Pi_2$:\n  $$3(4 - 2y) - y = 10 \\implies 12 - 7y = 10 \\implies y = \\frac{2}{7}$$ \n\n- Calculate the corresponding $x$-coordinate:\n  $$x = 4 - 2\\left(\\frac{2}{7}\\right) = \\frac{24}{7}$$\n\n- State the position vector of the point:\n  $$\\mathbf{a} = \\begin{pmatrix} \\frac{24}{7} \\\\ \\frac{2}{7} \\\\ 0 \\end{pmatrix}$$ <marks>M1</marks>\n\n- Write the vector equation of the line:\n  $$\\mathbf{r} = \\begin{pmatrix} \\frac{24}{7} \\\\ \\frac{2}{7} \\\\ 0 \\end{pmatrix} + \\lambda \\begin{pmatrix} 7 \\\\ -7 \\\\ -7 \\end{pmatrix}$$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079970,
+        "content": "Verify that the line of intersection found is perpendicular to the normal vectors of both planes.",
+        "markscheme": "- State the normal vectors:\n  $$\\vec{n}_1 = \\begin{pmatrix} 1 \\\\ 2 \\\\ -1 \\end{pmatrix}, \\quad \\vec{n}_2 = \\begin{pmatrix} 3 \\\\ -1 \\\\ 4 \\end{pmatrix}$$\n\n- Compute the dot product of $\\vec{d}$ and $\\vec{n}_1$:\n  $$\\vec{d} \\cdot \\vec{n}_1 = (7)(1) + (-7)(2) + (-7)(-1) = 7 - 14 + 7 = 0$$ <marks>A1</marks>\n  This shows that $\\vec{d}$ is perpendicular to $\\vec{n}_1$.\n\n- Compute the dot product of $\\vec{d}$ and $\\vec{n}_2$:\n  $$\\vec{d} \\cdot \\vec{n}_2 = (7)(3) + (-7)(-1) + (-7)(4) = 21 + 7 - 28 = 0$$ <marks>A1</marks>\n  This shows that $\\vec{d}$ is perpendicular to $\\vec{n}_2$.\n\n- Conclude that the direction vector $\\vec{d}$ is perpendicular to the normal vectors of both planes. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463890,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5cf1aaea-80ce-425e-a7d7-3cf0cbef9d63",
+    "specification": "Let the line \\(L\\) and plane \\(\\Pi\\) be given by  \n\\[\nL:\\ \\mathbf{r}=\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}+t\\begin{pmatrix}1\\\\2\\\\2\\end{pmatrix},\\\\\n\\Pi:\\ 2x-y+2z=5.\n\\]",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1057475,
+        "content": "Show that \\(L\\) is **not contained** in \\(\\Pi\\).",
+        "markscheme": "- A point on \\(L\\): \\(A(2,1,-1)\\). Sub into plane: \\(2(2)-1+2(-1)=4-1-2=1\\ne5\\). <marks>M1</marks>  \n- Hence \\(A\\notin\\Pi.\\) <marks>A1</marks>  \n- Direction of \\(L\\): \\((1,2,2)\\), normal to plane: \\((2,-1,2)\\). Their dot product \\(=2(1)+(-1)(2)+2(2)=4\\ne0\\).  \nLine not parallel to plane. <marks>A1</marks>  \n\n---",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057476,
+        "content": "Find the **point of intersection** of \\(L\\) and \\(\\Pi\\).",
+        "markscheme": "- Substitute line into plane: \\(2(2+t)-(1+2t)+2(-1+2t)=5.\\) <marks>M1</marks>  \n- Simplify: \\(4+2t-1-2t-2+4t=5\\Rightarrow1+4t=5\\Rightarrow t=1.\\) <marks>M1</marks>  \n- Coordinates: \\((3,3,1)\\). <marks>A1</marks>  \n\n---",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057477,
+        "content": "Find the **distance** from the point \\(P(5,0,2)\\) to the line \\(L\\).",
+        "markscheme": "- Point on \\(L\\): \\(A(2,1,-1)\\), direction \\(\\mathbf{d}=(1,2,2)\\).  \nUse \\(d=\\dfrac{|\\overrightarrow{AP}\\times\\mathbf{d}|}{|\\mathbf{d}|}.\\) <marks>M1</marks>  \n- \\(\\overrightarrow{AP}=(3,-1,3)\\).  \n\\(\\overrightarrow{AP}\\times\\mathbf{d}=\\begin{vmatrix}\\mathbf{i}&\\mathbf{j}&\\mathbf{k}\\\\\n3&-1&3\\\\\n1&2&2\n\\end{vmatrix}\n=(-1\\cdot2-3\\cdot2)\\mathbf{i}-(3\\cdot2-3\\cdot1)\\mathbf{j}+(3\\cdot2-(-1)\\cdot1)\\mathbf{k}\n=(-8,-3,7).\\) <marks>M1</marks>  \n- \\(|\\overrightarrow{AP}\\times\\mathbf{d}|=\\sqrt{(-8)^2+(-3)^2+7^2}=\\sqrt{122},\\;|\\mathbf{d}|=\\sqrt{9}=3.\\) <marks>M1</marks>  \n- Distance \\(=\\dfrac{\\sqrt{122}}{3}.\\) <marks>A1</marks>  \n\n---",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057478,
+        "content": "Find the **shortest distance** between the line \\(L\\) and the plane \\(\\Pi_1:\\ 2x-y+2z=1.\\)",
+        "markscheme": "- Lines parallel if normal to plane \\(\\mathbf{n}=(2,-1,2)\\) satisfies \\(\\mathbf{n}\\cdot\\mathbf{d}=2(1)+(-1)(2)+2(2)=4\\ne0\\); not parallel → intersect.  \nSo distance = perpendicular distance from any point of \\(L\\) to \\(\\Pi_1\\):  \nFor \\(A(2,1,-1)\\):  \n\\(d=\\dfrac{|2(2)-1+2(-1)-1|}{\\sqrt{2^2+(-1)^2+2^2}}=\\dfrac{|4-1-2-1|}{3}=\\dfrac{0}{3}=0\\). <marks>M1</marks>  \n- Therefore \\(A\\) lies on \\(\\Pi_1\\); lines intersect, so shortest distance \\(=0.\\) <marks>M1A1</marks>  \n\n---",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057479,
+        "content": "Hence determine the **acute angle** between line \\(L\\) and plane \\(\\Pi\\).",
+        "markscheme": "- Direction of \\(L\\): \\(\\mathbf{d}=(1,2,2)\\), normal of \\(\\Pi\\): \\(\\mathbf{n}=(2,-1,2)\\).  \n\\(\\sin\\theta=\\dfrac{|\\mathbf{d}\\cdot\\mathbf{n}|}{|\\mathbf{d}||\\mathbf{n}|}\n=\\dfrac{|1(2)+2(-1)+2(2)|}{\\sqrt{9}\\sqrt{9}}=\\dfrac{4}{9}.\\) <marks>M1A1</marks>  \n- \\(\\displaystyle \\theta=\\sin^{-1}\\!\\Big(\\frac{4}{9}\\Big).\\) <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1447977,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "31286d92-04bb-4029-ab18-93a36eb2bcb0",
+    "specification": "The points $A(5, -2, 5)$, $B(5, 4, -1)$, $C(-1, -2, -1)$ and $D(7, -4, -3)$ are the vertices of a right pyramid. The line $L$ passes through the point $D$ and is perpendicular to plane $\\Phi$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079497,
+        "content": "Find the vectors $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$.",
+        "markscheme": "- Finds the vector $\\overrightarrow{AB} = \\begin{pmatrix} 0 \\\\ 6 \\\\ -6 \\end{pmatrix} = 6\\begin{pmatrix} 0 \\\\ 1 \\\\ -1 \\end{pmatrix}$ <marks>A1</marks>\n- Finds the vector $\\overrightarrow{AC} = \\begin{pmatrix} -6 \\\\ 0 \\\\ -6 \\end{pmatrix} = 6\\begin{pmatrix} -1 \\\\ 0 \\\\ -1 \\end{pmatrix}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079498,
+        "content": "Show that the Cartesian equation of the plane $\\Phi$ that contains the triangle $ABC$ is $-x+y+z=-2$.",
+        "markscheme": "- Attempts to find a vector normal to $\\Phi$ <marks>M1</marks>\n- For example, $\\overrightarrow{AB} \\times \\overrightarrow{AC} = \\begin{pmatrix}-36\\\\ 36\\\\ 36\\end{pmatrix} = 36\\begin{pmatrix}-1\\\\ 1\\\\ 1\\end{pmatrix}$ leading to a vector normal to $\\Phi$ is $\\mathbf{n} = \\begin{pmatrix}-1\\\\ 1\\\\ 1\\end{pmatrix}$ <marks>A1</marks>\n\n**EITHER**\n- Substitutes $\\begin{pmatrix}5\\\\ -2\\\\ 5\\end{pmatrix}$ (or $\\begin{pmatrix}5\\\\ 4\\\\ -1\\end{pmatrix}$ or $\\begin{pmatrix}-1\\\\ -2\\\\ -1\\end{pmatrix}$) into $-x+y+z=d$ and attempts to find the value of $d$ <marks>M1</marks>\n- For example, $d=-5-2+5 = -2$\n\n**OR**\n- Attempts to use $\\mathbf{r} \\cdot \\mathbf{n} = \\mathbf{a} \\cdot \\mathbf{n}$ <marks>M1</marks>\n- For example, $\\begin{pmatrix}x\\\\ y\\\\ z\\end{pmatrix} \\cdot \\begin{pmatrix}-1\\\\ 1\\\\ 1\\end{pmatrix} = \\begin{pmatrix}5\\\\ -2\\\\ 5\\end{pmatrix} \\cdot \\begin{pmatrix}-1\\\\ 1\\\\ 1\\end{pmatrix}$\n\n**THEN**\n- Leading to the Cartesian equation of $\\Phi$ as $-x+y+z=-2$ <marks>AG</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079499,
+        "content": "Find a vector equation of the line $L$.",
+        "markscheme": "- States the equation $\\mathbf{r} = \\begin{pmatrix} 7 \\\\ -4 \\\\ -3 \\end{pmatrix} + \\lambda \\begin{pmatrix} -1 \\\\ 1 \\\\ 1 \\end{pmatrix}$, $\\lambda \\in \\mathbb{R}$ <marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079500,
+        "content": "Hence determine the minimum distance, $d_{\\text{min}}$, from $D$ to $\\Phi$.",
+        "markscheme": "- The normal to the plane is $\\mathbf{n}=\\begin{pmatrix} -1 \\\\ 1 \\\\ 1 \\end{pmatrix}$\n- Substitutes $x=7-\\lambda, y=-4+\\lambda, z=-3+\\lambda$ into $-x+y+z=-2$ <marks>M1</marks>\n- $-(7-\\lambda)+(-4+\\lambda)+(-3+\\lambda)=-2$\n- $3\\lambda=12$ <marks>A1</marks>\n- Shows a correct calculation for finding $\\left|4\\begin{pmatrix}-1\\\\1\\\\1\\end{pmatrix}\\right|$ <marks>M1</marks>\n- $d_{\\text{min}}=4\\sqrt{3}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079501,
+        "content": "Use a vector method to show that $B\\hat{A}C = 60^\\circ$.",
+        "markscheme": "- Attempts to use $\\cos B\\hat{A}C = \\frac{\\overrightarrow{AB} \\cdot \\overrightarrow{AC}}{|\\overrightarrow{AB}| \\cdot |\\overrightarrow{AC}|}$ <marks>M1</marks>\n- Substitutes correct values: $\\cos B\\hat{A}C = \\frac{\\begin{pmatrix} 0 \\\\ 6 \\\\ -6 \\end{pmatrix} \\cdot \\begin{pmatrix} -6 \\\\ 0 \\\\ -6 \\end{pmatrix}}{\\sqrt{72} \\times \\sqrt{72}}$ <marks>A1</marks>\n- $\\cos B\\hat{A}C = \\frac{36}{72} = \\frac{1}{2}$ <marks>A1</marks>\n- So $B\\hat{A}C = 60^\\circ$ <marks>AG</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079502,
+        "content": "Find the volume of right pyramid $ABCD$.",
+        "markscheme": "- Let the area of triangle $ABC$ be $A$\n\n**EITHER**\n- Attempts to find $A = \\frac{1}{2}\\left|\\overrightarrow{AB} \\times \\overrightarrow{AC}\\right|$, for example <marks>M1</marks>\n- $A = \\frac{1}{2} \\left|\\begin{pmatrix} -36 \\\\ 36 \\\\ 36 \\end{pmatrix}\\right|$\n\n**OR**\n- Attempts to find $\\frac{1}{2}\\left|\\overrightarrow{AB}\\right|\\left|\\overrightarrow{AC}\\right| \\sin \\theta$, for example <marks>M1</marks>\n- $A = \\frac{1}{2} \\times 6 \\sqrt{2} \\times 6 \\sqrt{2} \\times \\frac{\\sqrt{3}}{2}$ (where $\\sin \\frac{\\pi}{3} = \\frac{\\sqrt{3}}{2}$)\n\n**THEN**\n- $A = 18 \\sqrt{3}$ <marks>A1</marks>\n- Uses $V = \\frac{1}{3}A h$ where $A$ is the area of triangle $ABC$ and $h = d_{\\text{min}}$ <marks>M1</marks>\n- $V = \\frac{1}{3} \\times 18 \\sqrt{3} \\times 4 \\sqrt{3}$\n- $V = 72$ <marks>A1</marks>\n\n4 marks total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463535,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "32f94182-5584-48dd-9c0c-fe88f224855e",
+    "specification": "Consider two planes $\\Pi_1$ and $\\Pi_2$ with equations:\n$$\n\\Pi_1: 2x + 3y - z = 4\n$$\n$$\n\\Pi_2: -x + 2y + 2z = 6\n$$",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1080006,
+        "content": "Find the angle between the two planes.",
+        "markscheme": "- Identify normal vectors from plane equations:\n$\\vec{n_1} = \\begin{pmatrix}2\\\\3\\\\-1\\end{pmatrix}$ and $\\vec{n_2} = \\begin{pmatrix}-1\\\\2\\\\2\\end{pmatrix}$\n\n- Attempt to use the dot product formula:\n$\\cos \\theta = \\frac{\\vec{n_1} \\cdot \\vec{n_2}}{|\\vec{n_1}||\\vec{n_2}|}$ <marks>M1</marks>\n\n- Calculate dot product and magnitudes:\n$\\vec{n_1} \\cdot \\vec{n_2} = 2(-1) + 3(2) + (-1)(2) = 2$\n$|\\vec{n_1}| = \\sqrt{2^2 + 3^2 + (-1)^2} = \\sqrt{14}$\n$|\\vec{n_2}| = \\sqrt{(-1)^2 + 2^2 + 2^2} = \\sqrt{9} = 3$ <marks>A1</marks>\n\n- Calculate final answer:\n$\\theta = \\arccos\\left(\\frac{2}{3\\sqrt{14}}\\right) \\approx 79.7^\\circ$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080007,
+        "content": "Find a point that lies on both planes.",
+        "markscheme": "- Multiply Equation (1) by 2:\n$4x + 6y - 2z = 8 \\quad (1')$\n\n- Add Equation (2) and (1') to eliminate $z$:\n$-x + 2y + 2z + 4x + 6y - 2z = 6 + 8$\n$3x + 8y = 14 \\quad (3)$\n\n- Let $x = 0$ and solve for $y$:\nSubstitute $x = 0$ into $(3)$:\n$8y = 14 \\quad \\Rightarrow \\quad y = \\frac{7}{4}$ <marks>A1</marks>\n\n- Substitute $x = 0$ and $y = \\frac{7}{4}$ into $\\Pi_2$:\n$-0 + 2\\left(\\frac{7}{4}\\right) + 2z = 6$\n$2z = 6 - \\frac{7}{2} = \\frac{5}{2} \\quad \\Rightarrow \\quad z = \\frac{5}{4}$ <marks>A1</marks>\n\n- Verify the point satisfies both original equations:\nFor $\\Pi_1$: $2(0) + 3\\left(\\frac{7}{4}\\right) - \\frac{5}{4} = \\frac{21-5}{4} = 4$\nFor $\\Pi_2$: $-0 + 2\\left(\\frac{7}{4}\\right) + 2\\left(\\frac{5}{4}\\right) = \\frac{14+10}{4} = 6$\nBoth equations are satisfied. <marks>A1</marks>\n\n- State final answer:\nThe point $\\left(0, \\frac{7}{4}, \\frac{5}{4}\\right)$ lies on both planes.\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080008,
+        "content": "Find a direction vector of the line of intersection of these planes.",
+        "markscheme": "- Recognize direction vector is the cross product of normal vectors:\n$\\vec{d} = \\vec{n}_1 \\times \\vec{n}_2$\n\n- Set up the determinant to compute the cross product:\n$\\vec{d} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 2 & 3 & -1 \\\\ -1 & 2 & 2 \\end{vmatrix}$ <marks>M1</marks>\n\n- Expand the determinant:\n$\\vec{d} = \\begin{pmatrix} 3(2) - (-1)(2) \\\\ (-1)(-1) - 2(2) \\\\ 2(2) - 3(-1) \\end{pmatrix} = \\begin{pmatrix} 6 - (-2) \\\\ 1 - 4 \\\\ 4 - (-3) \\end{pmatrix}$ <marks>M1</marks>\n\n- State final answer:\n$\\vec{d} = \\begin{pmatrix} 8 \\\\ -3 \\\\ 7 \\end{pmatrix}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463921,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3581b1a1-4d65-45b0-a65e-f68c07032607",
+    "specification": "Consider the line $L_1$ given by the vector equation $\\mathbf{r} = \\begin{pmatrix} 8 \\\\ 4 \\\\ 9 \\end{pmatrix} + \\lambda \\begin{pmatrix} 2 \\\\ 3 \\\\ 9 \\end{pmatrix}$ and the plane $\\pi$ given by the equation $2x - y + 3z = 12$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079961,
+        "content": "Find the point of intersection between the line $L_1$ and the plane $\\pi$.",
+        "markscheme": "- Substitute line equation into plane equation: $2(8 + 2\\lambda) - (4 + 3\\lambda) + 3(9 + 9\\lambda) = 12$\n- Expand and simplify: $16 + 4\\lambda - 4 - 3\\lambda + 27 + 27\\lambda = 12$\n- Collect terms: $28\\lambda + 39 = 12$\n- Solve for $\\lambda$: $\\lambda = -\\frac{27}{28}$ <marks>A1</marks>\n- Substitute $\\lambda$ into line equation: $x = 8 + 2\\left(-\\frac{27}{28}\\right)$, $y = 4 + 3\\left(-\\frac{27}{28}\\right)$, $z = 9 + 9\\left(-\\frac{27}{28}\\right)$ <marks>M1</marks>\n- State point of intersection: $P\\left(\\frac{85}{14}, \\frac{31}{28}, \\frac{9}{28}\\right)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079962,
+        "content": "Determine if the line $L_1$ is parallel, perpendicular, or neither to the plane $\\pi$.",
+        "markscheme": "- Identify direction vector $\\mathbf{d}$ and normal vector $\\mathbf{n}$: $\\mathbf{d} = \\begin{pmatrix} 2 \\\\ 3 \\\\ 9 \\end{pmatrix}$, $\\mathbf{n} = \\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}$ <marks>A1</marks>\n- Calculate scalar product $\\mathbf{d} \\cdot \\mathbf{n}$: $(2)(2) + (3)(-1) + (9)(3) = 28$ <marks>M1</marks>\n- Check for parallel/perpendicular: $\\mathbf{d} \\cdot \\mathbf{n} \\neq 0$ (not parallel) and $\\mathbf{d} \\neq k\\mathbf{n}$ (not perpendicular) <marks>A1</marks>\n- Conclude line is neither parallel nor perpendicular to the plane <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463884,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "37d874ce-0f85-483f-ab25-ef3dd230f090",
+    "specification": "Consider the line $L_1$ given by the equation $\\mathbf{r} = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix} + \\lambda \\begin{pmatrix} 4 \\\\ -1 \\\\ 2 \\end{pmatrix}$ and the plane $\\pi$ given by the equation $2x - y + z = 5$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066516,
+        "content": "Find the point of intersection of the line $L_1$ and the plane $\\pi$.",
+        "markscheme": "- Substitute the line components into the plane equation: $2(1 + 4\\lambda) - (2 - \\lambda) + (3 + 2\\lambda) = 5$ <marks>M1</marks>\n\n- Simplify the equation: $3 + 11\\lambda = 5 \\Rightarrow 11\\lambda = 2$ <marks>A1</marks>\n\n- Solve for $\\lambda$: $\\lambda = \\frac{2}{11}$ <marks>A1</marks>\n\n- Substitute $\\lambda$ to find the point of intersection: $\\mathbf{P} = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix} + \\frac{2}{11}\\begin{pmatrix} 4 \\\\ -1 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} \\frac{19}{11} \\\\ \\frac{20}{11} \\\\ \\frac{37}{11} \\end{pmatrix}$ <marks>A1</marks>\n\n4 marks total\n\n<note>Accept decimal approximation $\\mathbf{P} \\approx \\begin{pmatrix} 1.73 \\\\ 1.82 \\\\ 3.36 \\end{pmatrix}$</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1066517,
+        "content": "Determine if the line $L_1$ is parallel, perpendicular, or neither to the normal of the plane $\\pi$.",
+        "markscheme": "- Identify the direction vector $\\mathbf{d} = \\begin{pmatrix} 4 \\\\ -1 \\\\ 2 \\end{pmatrix}$ and normal vector $\\mathbf{n} = \\begin{pmatrix} 2 \\\\ -1 \\\\ 1 \\end{pmatrix}$ <marks>A1</marks>\n\n- Attempt the scalar product $\\mathbf{d} \\cdot \\mathbf{n}$: $(4)(2) + (-1)(-1) + (2)(1)$ <marks>M1</marks>\n\n- Calculate the scalar product: $8 + 1 + 2 = 11$ <marks>A1</marks>\n\n- State valid reasoning ($\\mathbf{d} \\cdot \\mathbf{n} \\neq 0$ and $\\mathbf{d} \\neq k\\mathbf{n}$) and conclude **neither** <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456209,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "54e65d8f-e4fd-4329-9435-0c1dd89dd32b",
+    "specification": "Find the exact value of cosine of the angle $\\theta$ between the planes $\\pi_{1}$ and $\\pi_{2}$, where $\\pi_{1}$ has equation $-2 x+y-z=2$ and $\\pi_{2}$ has equation $x+2 y-z=6$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067307,
+        "content": "Find the exact value of cosine of the angle $\\theta$ between the planes $\\pi_{1}$ and $\\pi_{2}$, where $\\pi_{1}$ has equation $-2 x+y-z=2$ and $\\pi_{2}$ has equation $x+2 y-z=6$",
+        "markscheme": "- Attempt to find the normal vectors of the planes <marks>M1</marks>\n\n- State the correct normal vectors: $\\mathbf{n}_{1} = \\begin{pmatrix} -2 \\\\ 1 \\\\ -1 \\end{pmatrix}$ and $\\mathbf{n}_{2} = \\begin{pmatrix} 1 \\\\ 2 \\\\ -1 \\end{pmatrix}$ <marks>A1</marks>\n\n- Attempt to calculate the magnitudes of the normal vectors <marks>M1</marks>\n\n- Correct magnitudes: $|\\mathbf{n}_{1}| = \\sqrt{6}$ and $|\\mathbf{n}_{2}| = \\sqrt{6}$ <marks>A1</marks>\n\n- State the formula for the angle between two vectors: $\\cos \\theta = \\frac{\\mathbf{n}_{1} \\cdot \\mathbf{n}_{2}}{|\\mathbf{n}_{1}| |\\mathbf{n}_{2}|}$ <marks>M1</marks>\n\n- Calculate the scalar product and substitute into the formula: $\\cos \\theta = \\frac{-2(1) + 1(2) + (-1)(-1)}{\\sqrt{6} \\sqrt{6}}$ <marks>M1</marks>\n\n- Correct substitution: $\\cos \\theta = \\frac{1}{\\sqrt{6} \\sqrt{6}}$ <marks>A1</marks>\n\n- Final answer: $\\cos \\theta = \\frac{1}{6}$ <marks>A1</marks>\n\n8 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456492,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5b64ae45-202a-4ce5-a8a9-e6c82c821ca6",
+    "specification": "The points $A, B, C$ have position vectors $\\mathbf{i}+\\mathbf{j}+2\\mathbf{k}$, $\\mathbf{i}+2\\mathbf{j}+3\\mathbf{k}$, and $3\\mathbf{i}+\\mathbf{k}$ respectively and lie in the plane $\\pi$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067591,
+        "content": "Find the area of the triangle $ABC$.",
+        "markscheme": "- Calculate the vector $\\overrightarrow{AB}$:\n$$ \\overrightarrow{AB} = B - A = \\begin{pmatrix} 0 \\\\ 1 \\\\ 1 \\end{pmatrix} $$\n<marks>M1</marks>\n\n- Calculate the vector $\\overrightarrow{AC}$:\n$$ \\overrightarrow{AC} = C - A = \\begin{pmatrix} 2 \\\\ -1 \\\\ -1 \\end{pmatrix} $$\n<marks>M1</marks>\n\n- Calculate the cross product $\\overrightarrow{AB} \\times \\overrightarrow{AC}$:\n$$ \\overrightarrow{AB} \\times \\overrightarrow{AC} = \\begin{pmatrix} 0 \\\\ 2 \\\\ -2 \\end{pmatrix} $$\n<marks>M1 A1</marks>\n\n- Calculate the area using the magnitude of the cross product:\n$$ \\text{Area} = \\frac{1}{2} |\\overrightarrow{AB} \\times \\overrightarrow{AC}| = \\frac{1}{2} \\sqrt{8} $$\n<marks>A1</marks>\n\n- Simplify the final answer:\n$$ \\sqrt{2} $$\n<marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067592,
+        "content": "Hence find the shortest distance from $C$ to the line $AB$.",
+        "markscheme": "- Calculate the magnitude of $\\overrightarrow{AB}$:\n$$ |\\overrightarrow{AB}| = \\sqrt{0^2 + 1^2 + 1^2} = \\sqrt{2} $$\n<marks>M1</marks>\n\n- Use the area formula to set up an equation for $h$ (where $h$ is the shortest distance):\n$$ \\sqrt{2} = \\frac{1}{2} \\sqrt{2} h $$\n<marks>M1 A1</marks>\n\n- Solve for $h$:\n$$ h = 2 $$\n<marks>M1 A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067593,
+        "content": "Find the cartesian equation of the plane $\\pi$.",
+        "markscheme": "- State the general form of the plane equation using the normal vector from Part 1:\n$$ \\mathbf{r} \\cdot \\begin{pmatrix} 0 \\\\ 2 \\\\ -2 \\end{pmatrix} = d $$\n<marks>M1</marks>\n\n- Substitute point $A(1, 1, 2)$ to find $d$:\n$$ d = \\begin{pmatrix} 1 \\\\ 1 \\\\ 2 \\end{pmatrix} \\cdot \\begin{pmatrix} 0 \\\\ 2 \\\\ -2 \\end{pmatrix} = 0(1) + 2(1) - 2(2) = 2 - 4 = -2 $$\n<marks>M1 A1 A1</marks>\n\n- State the Cartesian equation:\n$$ 2y - 2z = -2 \\quad \\text{or} \\quad y - z = -1 $$\n<marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456593,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5d5cf7f3-364f-4eea-b69e-1cc667a7dff7",
+    "specification": "Consider the planes $\\pi_{1}: 2x + 3y + z = 7$ and $\\pi_{2}: 4x + 7y + 4z = 19$. Find the following:\n\n1. The acute angle between the planes $\\pi_{1}$ and $\\pi_{2}$\n2. The acute angle between the $y$-axis and $\\pi_{2}$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067701,
+        "content": "The acute angle between the planes $\\pi_{1}$ and $\\pi_{2}$",
+        "markscheme": "- Identify normals of the planes: $\\mathbf{n}_1 = \\begin{pmatrix} 2 \\\\ 3 \\\\ 1 \\end{pmatrix}$ and $\\mathbf{n}_2 = \\begin{pmatrix} 4 \\\\ 7 \\\\ 4 \\end{pmatrix}$ <marks>M1 M1</marks>\n\n- Calculate the scalar product: $\\mathbf{n}_1 \\cdot \\mathbf{n}_2 = 2(4) + 3(7) + 1(4) = 33$ <marks>M1 A1</marks>\n\n- Calculate the magnitudes: $|\\mathbf{n}_1| = \\sqrt{4+9+1} = \\sqrt{14}$ <marks>M1</marks>\n\n- Calculate the magnitudes: $|\\mathbf{n}_2| = \\sqrt{16+49+16} = \\sqrt{81} = 9$ <marks>M1</marks>\n\n- Substitute into the cosine formula: $\\cos \\theta = \\frac{33}{9 \\sqrt{14}}$ <marks>M1 A1</marks>\n\n- Calculate the angle: $\\theta = 11.5^{\\circ}$ <marks>A1</marks>\n\n9 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 9,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067702,
+        "content": "The acute angle between the $y$-axis and $\\pi_{2}$",
+        "markscheme": "- Identify direction vector of $y$-axis: $\\mathbf{d} = \\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$ <marks>M1</marks>\n\n- Use the formula for the angle between a line and a plane:\n$$ \\sin \\theta = \\frac{|\\mathbf{d} \\cdot \\mathbf{n}_2|}{|\\mathbf{d}| |\\mathbf{n}_2|} $$\n<marks>M1</marks>\n\n- Substitute the values:\n$$ \\sin \\theta = \\frac{|0(4) + 1(7) + 0(4)|}{1 \\times 9} = \\frac{7}{9} $$\n<marks>M1 A1</marks>\n\n- Calculate the angle: $\\theta = 51.1^{\\circ}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456632,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "5ff1d23b-b0b6-4eb7-92c7-349d2ce1feb4",
+    "specification": "Consider a line $L$ and a plane $P$ in a three-dimensional space.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079946,
+        "content": "The line $L$ is given by the parametric equations $x = 2 + t$, $y = 3 - 2t$, $z = 1 + 4t$. The plane $P$ is given by the equation $2x - y + z = 5$. Find the point of intersection of the line $L$ and the plane $P$.",
+        "markscheme": "- **Substitute parametric equations into plane equation**:\n  $$2(2 + t) - (3 - 2t) + (1 + 4t) = 5$$ <marks>M1</marks>\n\n- **Simplify and solve for $t$**:\n  $$4 + 2t - 3 + 2t + 1 + 4t = 5 \\implies 8t + 2 = 5 \\implies 8t = 3 \\implies t = \\frac{3}{8}$$ <marks>A1</marks>\n\n- **Substitute $t = \\frac{3}{8}$ into the parametric equations**:\n  $$x = 2 + \\frac{3}{8} = \\frac{19}{8}, \\quad y = 3 - 2\\left(\\frac{3}{8}\\right) = \\frac{9}{4}, \\quad z = 1 + 4\\left(\\frac{3}{8}\\right) = \\frac{5}{2}$$\n\n- **State the point of intersection**:\n  $$\\left(\\frac{19}{8}, \\frac{9}{4}, \\frac{5}{2}\\right)$$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079947,
+        "content": "Determine whether the line $L$ is parallel, perpendicular, or neither to the normal vector of the plane $P$.",
+        "markscheme": "- **Calculate scalar product** of direction vector $\\mathbf{d}$ and normal vector $\\mathbf{n}$:\n  $$\\mathbf{d} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 4 \\end{pmatrix}, \\quad \\mathbf{n} = \\begin{pmatrix} 2 \\\\ -1 \\\\ 1 \\end{pmatrix}$$\n  $$\\mathbf{d} \\cdot \\mathbf{n} = 1(2) + (-2)(-1) + 4(1) = 8$$ <marks>M1</marks>\n\n- **Conclusion for perpendicular**:\n  Since $\\mathbf{d} \\cdot \\mathbf{n} \\neq 0$, the line is not perpendicular to the normal vector. <marks>A1</marks>\n\n- **Conclusion for parallel**:\n  The vector $\\mathbf{d}$ is not a scalar multiple of $\\mathbf{n}$, so the line is not parallel to the normal vector.\n  **Conclusion**: Neither parallel nor perpendicular. <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463873,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8f93a538-f460-411a-b696-f07c76fd71ae",
+    "specification": "Three points \\(A(1,2,3)\\), \\(B(3,-1,4)\\), and \\(C(2,0,6)\\) define a plane \\(\\Pi\\).",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1057461,
+        "content": "Find the vector equation of the plane \\(\\Pi\\).",
+        "markscheme": "- Direction vectors: \\(\\overrightarrow{AB}=(2,-3,1)\\), \\(\\overrightarrow{AC}=(1,-2,3)\\). <marks>M1</marks>  \n- Normal vector \\(\\mathbf{n}=\\overrightarrow{AB}\\times\\overrightarrow{AC}\n=\\begin{vmatrix}\n\\mathbf{i}&\\mathbf{j}&\\mathbf{k}\\\\\n2&-3&1\\\\\n1&-2&3\n\\end{vmatrix}\n=(-9-2)\\mathbf{i}-(6-1)\\mathbf{j}+( -4+3 )\\mathbf{k}=(-11,-5,-1).\\) <marks>M1</marks>  \n- Equation: \\(\\mathbf{r}=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\-3\\\\1\\end{pmatrix}+\\mu\\begin{pmatrix}1\\\\-2\\\\3\\end{pmatrix}.\\) <marks>A1</marks>  \n\n---",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057462,
+        "content": "Find the Cartesian equation of \\(\\Pi\\).",
+        "markscheme": "- Using normal vector \\(\\mathbf{n}=(-11,-5,-1)\\):  \n\\(-11(x-1)-5(y-2)-1(z-3)=0 \\Rightarrow -11x-5y-z+24=0.\\) <marks>M1</marks>  \n- Simplify: \\(11x+5y+z=24.\\) <marks>A1</marks>  \n\n---",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057463,
+        "content": "Verify that point \\(D(3,1,1)\\) does not lie on \\(\\Pi\\), and find the perpendicular distance from \\(D\\) to \\(\\Pi\\).",
+        "markscheme": "- Substitute into plane: \\(11(3)+5(1)+1=39\\neq24\\Rightarrow D\\notin\\Pi.\\) <marks>M1</marks>  \n- Distance \\(=\\dfrac{|11(3)+5(1)+1-24|}{\\sqrt{11^2+5^2+1^2}}=\\dfrac{12}{\\sqrt{147}}=\\dfrac{4}{\\sqrt{49}}=\\dfrac{4}{7}.\\) <marks>M1A1</marks>  \n\n---",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057464,
+        "content": "Find the acute angle between the plane \\(\\Pi\\) and the line  \n\\[\nL:\\ \\mathbf{r}=\\begin{pmatrix}0\\\\1\\\\2\\end{pmatrix}+t\\begin{pmatrix}1\\\\-3\\\\-2\\end{pmatrix}.\n\\]",
+        "markscheme": "- Direction vector of \\(L\\): \\(\\mathbf{d}=(1,-3,-2).\\) <marks>M1</marks>  \n- Normal to plane: \\(\\mathbf{n}=(-11,-5,-1).\\)  \nAngle between line and plane: \\(\\sin\\theta=\\dfrac{|\\mathbf{d}\\cdot\\mathbf{n}|}{\\|\\mathbf{d}\\|\\,\\|\\mathbf{n}\\|}.\\) <marks>M1</marks>  \n- \\(\\mathbf{d}\\cdot\\mathbf{n}=(-11)(1)+(-5)(-3)+(-1)(-2)=-11+15+2=6.\\)  \n\\(|\\mathbf{d}|=\\sqrt{1^2+(-3)^2+(-2)^2}=\\sqrt{14},\\ |\\mathbf{n}|=\\sqrt{147}=7\\sqrt{3}.\\) <marks>M1</marks>  \n- \\(\\sin\\theta=\\dfrac{6}{7\\sqrt{42}}\\Rightarrow \\theta=\\sin^{-1}\\!\\Big(\\dfrac{6}{7\\sqrt{42}}\\Big).\\) <marks>A1</marks>  \n\n---",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1057465,
+        "content": "Find a unit vector lying in the plane \\(\\Pi\\) and perpendicular to the line of intersection of \\(\\Pi\\) with the \\(xz\\)-plane.",
+        "markscheme": "- \\(xz\\)-plane: \\(y=0\\). Line of intersection between \\(\\Pi\\) and \\(y=0\\): substitute into \\(11x+5(0)+z=24\\Rightarrow z=24-11x.\\)  \nDirection vector of this line: \\(\\mathbf{l}=(1,0,-11).\\) <marks>M1</marks>  \n- A vector in \\(\\Pi\\) perpendicular to \\(\\mathbf{l}\\) is \\(\\mathbf{v}=\\mathbf{n}\\times\\mathbf{l}\n=\\begin{vmatrix}\n\\mathbf{i}&\\mathbf{j}&\\mathbf{k}\\\\\n-11&-5&-1\\\\\n1&0&-11\n\\end{vmatrix}\n=(55-0)\\mathbf{i}-(121-(-11))\\mathbf{j}+((-11)(0)-(-5)(1))\\mathbf{k}\n=(55,-132,5).\\) <marks>M1</marks>  \n- Unit vector \\(=\\dfrac{1}{\\sqrt{55^2+(-132)^2+5^2}}(55,-132,5).\\) <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1447974,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "61088f35-5332-4324-b484-02becaa953d1",
+    "specification": "The points $P$, $Q$, $R$ and $S$ have position vectors $\\mathbf{p}$, $\\mathbf{q}$, $\\mathbf{r}$ and $\\mathbf{s}$, relative to the origin $O$.\n\nIt is given that $\\vec{PQ} = \\vec{SR}$.\n\nThe position vectors $\\vec{OP}$, $\\vec{OQ}$, $\\vec{OR}$ and $\\vec{OS}$ are given by\n$$\n\\begin{aligned}\n\\mathbf{p} &= \\mathbf{i} + 2\\mathbf{j} - 3\\mathbf{k} \\\\\n\\mathbf{q} &= 3\\mathbf{i} - \\mathbf{j} + p\\mathbf{k} \\\\\n\\mathbf{r} &= q\\mathbf{i} + \\mathbf{j} + 2\\mathbf{k} \\\\\n\\mathbf{s} &= -\\mathbf{i} + r\\mathbf{j} - 2\\mathbf{k}\n\\end{aligned}\n$$\nwhere $p$, $q$ and $r$ are constants.\n\nThe point where the diagonals of $PQRS$ intersect is denoted by $T$.\n\nThe plane $\\Pi$ cuts the $x$, $y$ and $z$ axes at $U$, $V$ and $W$ respectively.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067778,
+        "content": "Explain why $PQRS$ is a parallelogram.",
+        "markscheme": "- State that a pair of opposite sides have equal length and are parallel <marks>R1</marks>\n- Conclude hence $PQRS$ is a parallelogram <marks>AG</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "vector_properties_sides",
+              "label": "Equal and Parallel Sides",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Analyze the vector equation",
+                  "content": "The question states that the vector connecting $P$ to $Q$ is equal to the vector connecting $S$ to $R$. \n\n$$\\vec{PQ} = \\vec{SR}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$\\vec{PQ} = \\vec{SR}$$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Interpret vector equality",
+                  "content": "By definition, if two vectors are equal, they must have the **same magnitude** and the **same direction**.\n\nThis implies two geometric properties for the quadrilateral $PQRS$:\n1. The length of side $PQ$ is equal to the length of side $SR$ ($|\\vec{PQ}| = |\\vec{SR}|$).\n2. The side $PQ$ is parallel to the side $SR$ ($PQ \\parallel SR$).",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "State the conclusion",
+                  "content": "A quadrilateral with one pair of opposite sides that are both **equal in length** and **parallel** is a parallelogram.\n\nTherefore, $PQRS$ is a parallelogram.",
+                  "calculator": []
+                }
+              ]
+            },
+            {
+              "id": "vector_properties_diagonals",
+              "label": "Diagonals Bisecting",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Express vectors in terms of position vectors",
+                  "content": "To show that $PQRS$ is a parallelogram using the diagonals method, we first express the given vector equality in terms of position vectors relative to the origin $O$. Recall that $\\vec{AB} = \\mathbf{b} - \\mathbf{a}$.\n\nGiven $\\vec{PQ} = \\vec{SR}$, we write:\n$$\\mathbf{q} - \\mathbf{p} = \\mathbf{r} - \\mathbf{s}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "\\vec{PQ} = \\vec{SR}",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Rearrange the vector equation",
+                  "content": "We rearrange the equation to group the position vectors of opposite vertices ($P$ and $R$, $Q$ and $S$) together. By adding $\\mathbf{p}$ and $\\mathbf{s}$ to both sides, we get:\n$$\\mathbf{p} + \\mathbf{r} = \\mathbf{q} + \\mathbf{s}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Identify the common midpoint",
+                  "content": "Dividing the entire equation by 2 gives the formula for the midpoints of the diagonals:\n$$\\frac{\\mathbf{p} + \\mathbf{r}}{2} = \\frac{\\mathbf{q} + \\mathbf{s}}{2}$$",
+                  "calculator": []
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Conclusion",
+                  "content": "The equation shows that the midpoint of the diagonal $PR$ is the same as the midpoint of the diagonal $QS$. Since the diagonals bisect each other (intersect at their midpoints), $PQRS$ is a parallelogram.",
+                  "calculator": []
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:37:34.755Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1067779,
+        "content": "Using vector algebra, show that $\\vec{PS} = \\vec{QR}$.",
+        "markscheme": "- Attempt to rewrite the given information in vector form <marks>M1</marks>\n- $\\mathbf{q} - \\mathbf{p} = \\mathbf{r} - \\mathbf{s}$ <marks>A1</marks>\n- Rearrange to obtain $\\mathbf{s} - \\mathbf{p} = \\mathbf{r} - \\mathbf{q}$ <marks>M1</marks>\n- Conclude hence $\\vec{PS} = \\vec{QR}$ <marks>AG</marks>\n\n3 marks total\n\n<note>Candidates may correctly answer Part 1 by answering Part 2 correctly and then deducing there are two pairs of parallel sides.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067780,
+        "content": "Show that $p = 1$, $q = 1$ and $r = 4$.",
+        "markscheme": "**EITHER**\n- Use of $\\vec{PQ} = \\vec{SR}$ <marks>M1</marks>\n- $\\begin{pmatrix} 2 \\\\ -3 \\\\ p+3 \\end{pmatrix} = \\begin{pmatrix} q+1 \\\\ 1-r \\\\ 4 \\end{pmatrix}$ <marks>A1A1</marks>\n\n**OR**\n- Use of $\\vec{PS} = \\vec{QR}$ <marks>M1</marks>\n- $\\begin{pmatrix} -2 \\\\ r-2 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} q-3 \\\\ 2 \\\\ 2-p \\end{pmatrix}$ <marks>A1A1</marks>\n\n**THEN**\n- Attempt to compare coefficients of $\\mathbf{i}$, $\\mathbf{j}$, and $\\mathbf{k}$ in their equation (or statement to that effect) <marks>M1</marks>\n- Clear demonstration that the given values satisfy their equation <marks>A1</marks>\n- State $p=1, q=1, r=4$ <marks>AG</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067781,
+        "content": "Find the area of the parallelogram $PQRS$.",
+        "markscheme": "- Attempt at computing $\\vec{PQ} \\times \\vec{PS}$ (or equivalent) <marks>M1</marks>\n- $\\begin{pmatrix} -11 \\\\ -10 \\\\ -2 \\end{pmatrix}$ <marks>A1</marks>\n- Calculate area magnitude: Area $= |\\vec{PQ} \\times \\vec{PS}| (= \\sqrt{225})$ <marks>M1</marks>\n- State area: $15$ <marks>A1</marks>\n\n4 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067782,
+        "content": "Find the vector equation of the straight line passing through $T$ and normal to the plane $\\Pi$ containing $PQRS$.",
+        "markscheme": "- Valid attempt to find $OT = (\\frac{1}{2}(\\mathbf{p} + \\mathbf{r}))$ <marks>M1</marks>\n- Obtain $\\begin{pmatrix} 1 \\\\ \\frac{3}{2} \\\\ -\\frac{1}{2} \\end{pmatrix}$ <marks>A1</marks>\n- State the equation: $\\mathbf{r} = \\begin{pmatrix} 1 \\\\ \\frac{3}{2} \\\\ -\\frac{1}{2} \\end{pmatrix} + t\\begin{pmatrix} 11 \\\\ 10 \\\\ 2 \\end{pmatrix}$ (or equivalent) <marks>M1 A1</marks>\n\n4 marks total\n\n<note>Award maximum M1A0 if 'r = ...' (or equivalent) is not seen.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067783,
+        "content": "Find the Cartesian equation of $\\Pi$.",
+        "markscheme": "- Attempt to obtain the equation of the plane in the form $ax + by + cz = d$ <marks>M1</marks>\n- State equation: $11x + 10y + 2z = 25$ <marks>A1 A1</marks>\n\n3 marks total\n\n<note>First A1 for right hand side, second A1 for left hand side.</note>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067784,
+        "content": "Find the coordinates of $U$, $V$ and $W$.",
+        "markscheme": "- Set two coordinates equal to zero <marks>M1</marks>\n- State coordinates: $U(\\frac{25}{11}, 0, 0), V(0, \\frac{5}{2}, 0), W(0, 0, \\frac{25}{2})$ <marks>A1</marks>\n\n2 marks total",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067785,
+        "content": "Find $VW$.",
+        "markscheme": "- Calculate distance: $VW = \\sqrt{\\left(\\frac{5}{2}\\right)^2 + \\left(\\frac{25}{2}\\right)^2}$ <marks>M1</marks>\n- State final answer: $= \\sqrt{\\frac{325}{2}} \\left(= \\frac{5\\sqrt{104}}{4} = \\frac{5\\sqrt{26}}{2} \\right)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 7,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "distance-formula",
+              "label": "Distance Formula",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Identify coordinates of V and W",
+                  "content": "To find the distance $VW$, we first need the coordinates of the points where the plane $\\Pi$ intersects the axes. Based on previous parts of the question, the equation of the plane $\\Pi$ containing the parallelogram $PQRS$ is:\n\n$$11x + 10y + 2z = 25$$\n\nWe determine the coordinates of $V$ (on the $y$-axis) and $W$ (on the $z$-axis) by setting the other variables to zero:\n\n*   **For $V$ ($y$-intercept):** Set $x=0$ and $z=0$.\n    $$10y = 25 \\implies y = \\frac{25}{10} = \\frac{5}{2}$$\n    So, $V\\left(0, \\frac{5}{2}, 0\\right)$.\n\n*   **For $W$ ($z$-intercept):** Set $x=0$ and $y=0$.\n    $$2z = 25 \\implies z = \\frac{25}{2}$$\n    So, $W\\left(0, 0, \\frac{25}{2}\\right)$.",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "The plane $\\Pi$ cuts the $x$, $y$ and $z$ axes at $U$, $V$ and $W$ respectively",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Apply the distance formula",
+                  "content": "The distance between two points in 3D space is given by the magnitude of the vector joining them, or the distance formula:\n\n$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$$\n\nSubstitute the coordinates of $V\\left(0, \\frac{5}{2}, 0\\right)$ and $W\\left(0, 0, \\frac{25}{2}\\right)$:\n\n$$VW = \\sqrt{(0 - 0)^2 + \\left(0 - \\frac{5}{2}\\right)^2 + \\left(\\frac{25}{2} - 0\\right)^2}$$",
+                  "calculator": [],
+                  "highlights": [
+                    {
+                      "text": "$$$|\\mathbf{v}|=\\sqrt{v_{1}^{2}+v_{2}^{2}+v_{3}^{2}}$$ref",
+                      "location": "data_booklet",
+                      "sectionName": "Vectors"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Calculate the squares",
+                  "content": "Compute the squares inside the square root:\n\n$$VW = \\sqrt{0 + \\left(-\\frac{5}{2}\\right)^2 + \\left(\\frac{25}{2}\\right)^2}$$\n\n$$VW = \\sqrt{\\frac{25}{4} + \\frac{625}{4}}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(5/2)^2 + (25/2)^2",
+                        "instructions": "Enter the expression:"
+                      },
+                      "ti84": {
+                        "expression": "(5/2)^2 + (25/2)^2",
+                        "instructions": "Enter the expression:"
+                      },
+                      "desmos": {
+                        "expression": "(5/2)^2 + (25/2)^2",
+                        "instructions": "Type:"
+                      },
+                      "description": "Calculate sum of squares"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Simplify final answer",
+                  "content": "Combine the fractions and simplify the radical:\n\n$$VW = \\sqrt{\\frac{650}{4}} = \\sqrt{\\frac{325}{2}}$$\n\nThis can be further simplified by recognizing that $325 = 25 \\times 13$:\n\n$$VW = \\sqrt{\\frac{25 \\times 13}{2}} = 5\\sqrt{\\frac{13}{2}}$$\n\nRationalizing the denominator gives the final form:\n\n$$VW = 5\\frac{\\sqrt{13} \\cdot \\sqrt{2}}{2} = \\frac{5\\sqrt{26}}{2}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "sqrt(325/2)",
+                        "instructions": "Check the decimal value matches:"
+                      },
+                      "ti84": {
+                        "expression": "sqrt(325/2)",
+                        "instructions": "Check the decimal value matches:"
+                      },
+                      "desmos": {
+                        "expression": "\\sqrt{\\frac{325}{2}}",
+                        "instructions": "Check the decimal value matches:"
+                      },
+                      "description": "Verify simplification"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:43:22.794Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456662,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "63d5eb0c-2aa4-4ff1-8861-531f439c23cf",
+    "specification": "The point $A$ is the foot of the perpendicular from the point $(1,1,9)$ to the plane $2x+y-z=6$. Find the coordinates of $A$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067853,
+        "content": "The point $A$ is the foot of the perpendicular from the point $(1,1,9)$ to the plane $2x+y-z=6$. Find the coordinates of $A$.",
+        "markscheme": "- State equation of line: $\\mathbf{r} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 9 \\end{pmatrix} + \\lambda \\begin{pmatrix} 2 \\\\ 1 \\\\ -1 \\end{pmatrix}$ <marks>M1 A1 A1</marks>\n\n- Substitute coordinates into plane equation: $2(1+2\\lambda) + (1+\\lambda) - (9-\\lambda) = 6$ <marks>M1 A1 A1</marks>\n\n- Solve for $\\lambda$: $6\\lambda = 12 \\implies \\lambda = 2$ <marks>A1</marks>\n\n- State coordinates of $A$: $(5, 3, 7)$ <marks>A1</marks>\n\n8 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456689,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "67c62246-7428-4cae-9d8c-6d997af7b302",
+    "specification": "Consider the points $A(2,1,-5), B(1,1,1)$ and $C(3,-1,-2)$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079951,
+        "content": "Find the vector $\\overrightarrow{AB} \\times \\overrightarrow{AC}$.",
+        "markscheme": "- Attempt to find vectors $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$ <marks>M1</marks>\n\n- Correct vectors: $\\overrightarrow{AB} = \\begin{pmatrix} -1 \\\\ 0 \\\\ 6 \\end{pmatrix}$ and $\\overrightarrow{AC} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 3 \\end{pmatrix}$ <marks>A1</marks>\n\n- Attempt to calculate cross product (e.g. using determinant method) <marks>M1</marks>\n  $$\\overrightarrow{AB} \\times \\overrightarrow{AC} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ -1 & 0 & 6 \\\\ 1 & -2 & 3 \\end{vmatrix}$$\n\n- Correct expansion <marks>A1</marks>\n  $= \\mathbf{i}(0 - (-12)) - \\mathbf{j}(-3 - 6) + \\mathbf{k}(2 - 0)$\n\n- State final vector: $\\begin{pmatrix} 12 \\\\ 9 \\\\ 2 \\end{pmatrix}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079952,
+        "content": "Find the Cartesian equation of the plane of the triangle $ABC$.",
+        "markscheme": "- Recognize that the normal vector to the plane is $\\mathbf{n} = \\overrightarrow{AB} \\times \\overrightarrow{AC} = \\begin{pmatrix} 12 \\\\ 9 \\\\ 2 \\end{pmatrix}$ <marks>M1</marks>\n\n- State the equation in the form $12x + 9y + 2z = d$ <marks>A1</marks>\n\n- Attempt to substitute coordinates of a point on the plane (e.g. $B(1,1,1)$) <marks>M1</marks>\n  $12(1) + 9(1) + 2(1) = d$\n\n- Calculate correct value of $d$: $d = 23$ <marks>A1</marks>\n\n- State the final Cartesian equation: $12x + 9y + 2z = 23$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079953,
+        "content": "Find the area of the triangle $ABC$.",
+        "markscheme": "- Attempt to calculate the magnitude of the cross product vector <marks>M1</marks>\n  $|\\overrightarrow{AB} \\times \\overrightarrow{AC}| = \\sqrt{12^2 + 9^2 + 2^2}$\n\n- Correct magnitude: $\\sqrt{229}$ <marks>A1</marks>\n\n- Recall area of triangle formula: Area $= \\frac{1}{2} |\\overrightarrow{AB} \\times \\overrightarrow{AC}|$ <marks>M1</marks>\n\n- Substitute values <marks>A1</marks>\n  Area $= \\frac{1}{2} \\sqrt{229}$\n\n- State final area: $\\frac{\\sqrt{229}}{2}$ (or approximately $7.57$) <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463876,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "68414c83-09b2-4613-bdc6-209ed8197e9c",
+    "specification": "Consider a line $L$ and a plane $P$ in three-dimensional space.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067898,
+        "content": "The line $L$ is represented by the vector equation $\\mathbf{r} = \\begin{pmatrix} 7 \\\\ -5 \\\\ 2 \\end{pmatrix} + t \\begin{pmatrix} 3 \\\\ 4 \\\\ -6 \\end{pmatrix}$. The plane $P$ is given by the equation $3x - y + 2z = 10$. Find the coordinates of the point where the line $L$ intersects the plane $P$.",
+        "markscheme": "### Method 1\n\n- **Substitute parametric equations into plane equation**:\n$$\n3(7 + 3t) - (-5 + 4t) + 2(2 - 6t) = 10\n$$\n<marks>M1</marks>\n\n- **Simplify the left side**:\n$$\n21 + 9t + 5 - 4t + 4 - 12t = 10\n$$\n$$\n-7t + 30 = 10\n$$\n<marks>A1</marks>\n\n- **Solve for $t$**:\n$$\n-7t = -20 \\implies t = \\frac{20}{7}\n$$\n<marks>A1</marks>\n\n- **Substitute $t = \\frac{20}{7}$ into parametric equations**:\n$$\n\\begin{aligned}\nx &= 7 + 3\\left(\\frac{20}{7}\\right) = \\frac{109}{7} \\\\\ny &= -5 + 4\\left(\\frac{20}{7}\\right) = \\frac{45}{7} \\\\\nz &= 2 - 6\\left(\\frac{20}{7}\\right) = -\\frac{106}{7}\n\\end{aligned}\n$$\n<marks>M1</marks>\n\n- **State point of intersection**:\n$$\n\\left(\\frac{109}{7}, \\frac{45}{7}, -\\frac{106}{7}\\right)\n$$\n<marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456707,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "71cb0e95-d63d-4e1f-ac81-27158931bbb5",
+    "specification": "Consider a plane in three-dimensional space defined by the equation $2x - 3y + 4z = 12$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068107,
+        "content": "Find the normal vector to the plane.",
+        "markscheme": "- State the normal vector: $\\mathbf{n} = \\begin{pmatrix} 2 \\\\ -3 \\\\ 4 \\end{pmatrix}$ <marks>A1</marks>\n\n1 mark total\n\n<note>The normal vector is directly read from the coefficients of $x$, $y$, and $z$ in the plane equation $2x - 3y + 4z = 12$</note>\n<examTip>In a plane equation $ax + by + cz = d$, the coefficients $a$, $b$, and $c$ form the normal vector $\\begin{pmatrix} a \\\\ b \\\\ c \\end{pmatrix}$</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068108,
+        "content": "Determine the distance from the point $P(1, -2, 3)$ to the plane.",
+        "markscheme": "- Attempt to substitute coordinates into the distance formula $d = \\frac{|ax_0 + by_0 + cz_0 - d|}{\\sqrt{a^2 + b^2 + c^2}}$ <marks>M1</marks>\n- Correct substitution: $d = \\frac{|2(1) - 3(-2) + 4(3) - 12|}{\\sqrt{2^2 + (-3)^2 + 4^2}}$ <marks>A1</marks>\n- Calculate numerator ($|8|$) and denominator ($\\sqrt{29}$): $\\frac{8}{\\sqrt{29}}$ <marks>A1</marks>\n- State final answer: $d = \\frac{8}{\\sqrt{29}}$ <marks>A1</marks>\n\n4 marks total\n\n<examTip>Remember to include absolute value signs in the numerator.</examTip>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068109,
+        "content": "Find the equation of the plane parallel to the given plane and passing through the point $Q(0, 1, -1)$.",
+        "markscheme": "- Recognize that parallel planes have the same normal vector $\\begin{pmatrix} 2 \\\\ -3 \\\\ 4 \\end{pmatrix}$ <marks>M1</marks>\n- Substitute point $Q(0,1,-1)$ into general equation $2x - 3y + 4z = k$: $2(0) - 3(1) + 4(-1) = k$ <marks>M1</marks>\n- Solve for $k$: $k = -7$\n- State final equation of the plane: $2x - 3y + 4z = -7$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct final equation with clear working shown</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456789,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "736b375d-b094-4a43-a0c4-919240d664d4",
+    "specification": "Consider the point $A(1,-1,4)$ and the line $L_{1}$ with equation $\\mathbf{r} = 2\\mathbf{i} + 4\\mathbf{j} + 7\\mathbf{k} + t(2\\mathbf{i} + \\mathbf{j} + 3\\mathbf{k})$ where $t \\in \\mathbb{R}$. Find the Cartesian equation of the plane that contains both the line $L_{1}$ and point $A$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068334,
+        "content": "Find the Cartesian equation of the plane that contains both the line $L_{1}$ and point $A$.",
+        "markscheme": "- Attempt to find a vector joining a point on the line, e.g. $P(2,4,7)$, to $A$:\n  $$ \\vec{PA} = \\begin{pmatrix} 1-2 \\\\ -1-4 \\\\ 4-7 \\end{pmatrix} = \\begin{pmatrix} -1 \\\\ -5 \\\\ -3 \\end{pmatrix} $$ <marks>M1 A1</marks>\n\n- Calculate the normal vector to the plane using the cross product:\n  $$ \\begin{pmatrix} -1 \\\\ -5 \\\\ -3 \\end{pmatrix} \\times \\begin{pmatrix} 2 \\\\ 1 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} -12 \\\\ -3 \\\\ 9 \\end{pmatrix} $$ <marks>M1 A1</marks>\n\n- Determine a simplified parallel normal vector:\n  $$ \\mathbf{n} = \\begin{pmatrix} 4 \\\\ 1 \\\\ -3 \\end{pmatrix} $$ <marks>M1 A1</marks>\n\n- Substitute a point (e.g. $A(1,-1,4)$) into the equation form $4x + y - 3z = d$:\n  $$ 4(1) + (-1) - 3(4) = -9 $$\n\n- State the Cartesian equation of the plane:\n  $$ 4x + y - 3z = -9 $$ <marks>A1</marks>\n\n7 marks total\n\n<note>Accept any equivalent Cartesian equation, e.g. $-12x - 3y + 9z = 27$ or $4x + y - 3z + 9 = 0$.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456877,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "773170d9-9221-42bd-9969-82f6b2ebd0c7",
+    "specification": "Consider a line $L$ and a plane $P$ in three-dimensional space.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068214,
+        "content": "The line $L$ is represented by the vector equation $\\mathbf{r} = \\begin{pmatrix} 5 \\\\ -3 \\\\ 7 \\end{pmatrix} + t \\begin{pmatrix} 6 \\\\ 2 \\\\ -4 \\end{pmatrix}$. The plane $P$ is given by the equation $2x + 3y - z = 14$. Find the coordinates of the point where the line $L$ intersects the plane $P$.",
+        "markscheme": "- **Substitute parametric equations into plane equation**:\n$$\n2(5 + 6t) + 3(-3 + 2t) - (7 - 4t) = 14\n$$\n\n- **Simplify the equation**:\n$$\n10 + 12t - 9 + 6t - 7 + 4t = 14\n$$\n$$\n22t - 6 = 14\n$$\n\n- **Solve for** $t$:\n$$\n22t = 20\n$$\n$$\nt = \\frac{10}{11}\n$$\n<marks>A1</marks>\n\n- **Substitute** $t = \\frac{10}{11}$ **into parametric equations**:\n$$\nx = 5 + 6\\left(\\frac{10}{11}\\right) = \\frac{115}{11}\n$$\n$$\ny = -3 + 2\\left(\\frac{10}{11}\\right) = -\\frac{13}{11}\n$$\n$$\nz = 7 - 4\\left(\\frac{10}{11}\\right) = \\frac{37}{11}\n$$\n<marks>M1</marks>\n\n- **State the point of intersection**:\n$$\n\\left(\\frac{115}{11}, -\\frac{13}{11}, \\frac{37}{11}\\right)\n$$\n<marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068215,
+        "content": "Verify if the line $L$ is parallel to the plane $P$.",
+        "markscheme": "- **Attempt to calculate scalar product** of normal vector $\\mathbf{n}$ and direction vector $\\mathbf{d}$:\n$$\n\\mathbf{n} \\cdot \\mathbf{d} = 2(6) + 3(2) + (-1)(-4)\n$$\n<marks>M1</marks>\n\n- **Calculate the value**:\n$$\n\\mathbf{n} \\cdot \\mathbf{d} = 12 + 6 + 4 = 22\n$$\n<marks>A1</marks>\n\n- **State conclusion with reason**:\nSince $\\mathbf{n} \\cdot \\mathbf{d} \\neq 0$, the normal vector is not perpendicular to the direction vector, so line $L$ is not parallel to plane $P$ <marks>R1</marks>\n\n3 marks total\n\n<note>Award full marks for correct calculation and conclusion.</note>\n\n<examTip>Remember that a line is parallel to a plane if and only if the normal vector is perpendicular to the direction vector (dot product = 0).</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456828,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "7aefd909-b3dd-4775-bf59-eca72b643d8d",
+    "specification": "Consider a point $A$ with coordinates $(2, -1, 3)$ and a plane with equation $2x - y + 2z = 5$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 5,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 485154,
+        "content": "Determine if the point $A$ lies on the plane.",
+        "markscheme": "- Substitute point $A(2,-1,3)$ into plane equation $2x - y + 2z = 5$ <marks>M1</marks>\n\n- Evaluate: $2(2) - (-1) + 2(3) = 4 + 1 + 6 = 11$\n\n- Since $11 \\neq 5$, point $A$ does not lie on the plane <marks>A1</marks>\n\n<note>Award full marks for clear working and correct conclusion</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 485155,
+        "content": "Find the distance from the point $A$ to the plane.",
+        "markscheme": "### Method 1 ###\n\n- The normal to the plane is $\\mathbf{n}=\\begin{pmatrix} 2 \\\\ -1 \\\\ 2 \\end{pmatrix}$ thus the line from the point to the plane is $\\mathbf{r}=\\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}+t\\begin{pmatrix} 2 \\\\ -1 \\\\ 2 \\end{pmatrix}$ for $t\\in \\\reals$ <marks>A1</marks>\n- Hence $x=2+2t,y=-1-t,z=3+2t$, we need to solve for $t$ \n- Substitute the values into the plane and find $t$ such that, $2(2+2t)-(-1-t)+2(3+2t)=11+9t=5$ thus $t=-\\frac{6}{9}$ <marks>A1</marks>\n- Therefore we need to find the magnitude of $t\\begin{pmatrix} 2 \\\\ -1 \\\\ 2 \\end{pmatrix}=\\frac{1}{9}\\begin{pmatrix} -12 \\\\ 6 \\\\ -12 \\end{pmatrix}$ <marks>M1</marks> \n- Hence $||\\frac{1}{9}\\begin{pmatrix} -12 \\\\ 6 \\\\ -12 \\end{pmatrix}||=\\frac{1}{9}\\sqrt{324}=\\frac{18}{9}=2$ <marks>A1</marks> \n\n### Method 2 ###\n\n- The distance between the plane $ax+by+cz=d$ and a point $(x_0,y_0,z_0)$ is $d=\\frac{|ax_0+by_0+cz_0-d|}{\\sqrt{a^2+b^2+c^2}}$ <marks>M1</marks> \n\n- Correct calculation of denominator: $\\sqrt{2^2 + (-1)^2 + 2^2} = \\sqrt{4 + 1 + 4} = \\sqrt{9} = 3$ <marks>A1</marks>\n- Correct calculation of numerator: $|2(2)-(-1)+2(3)-5|=|4+1-5+6|=6$ <marks>A1</marks> \n\n- Final answer: $d = \\frac{6}{3} = 2$ <marks>A1</marks>\n\n<note>Award full marks for correct substitution into formula and correct final answer</note>58:T8a8,<ul>\n<li>State the equation of a line perpendicular to $\\pi$ that passes through $P$:\n$$ r=\\begin{pmatrix}5 \\\\ 8 \\\\ 15\\end{pmatrix}+\\lambda\\begin{pmatrix}4 \\\\ -5 \\\\ 3\\end{pmatrix} $$ <marks>M1 A1 A1</marks></li>\n<li>Find the point where the line and the plane intersect, solving $4(5+4 \\lambda)-5(8-5 \\lambda)+3(15+3 \\lambda)=59$ <marks>M1 A1</marks></li>\n<li>Calculate the parameter value: $\\lambda=\\frac{17}{25}$ <marks>A1</marks></li>\n<li>State the intersection point: $(7.72, 4.6, 17.04)$ <marks>A1</marks></li>\n<li>Calculate the shortest distance between $P$ and $\\pi$:\n$$ \\left|\\begin{pmatrix}7.72 \\\\ 4.6 \\\\ 17.04\\end{pmatrix}-\\begin{pmatrix}5 \\\\ 8 \\\\ 15\\end{pmatrix}\\\right| $$ <marks>M1 M1</marks></li>\n<li>Evaluate the distance:\n$$ \\sqrt{\\frac{578}{25}} $$ <marks>M1 A1</marks></li>\n<li>State the approximate distance: $\\approx 4.81$ units <marks>A1</marks></li>\n<li>Express line $L$ in parametric form by setting equations equal to $2\\mu$ to avoid fractions: $\\frac{4-x}{2}=y+1=2(z-3)=2\\mu$ <marks>M1</marks></li>\n<li>State the parametric equations: $x=4-4 \\mu, y=2 \\mu-1, z=\\mu+3$ <marks>M1</marks></li>\n<li>State that the shortest distance is the perpendicular distance between $P$ and the point of intersection <marks>M1</marks></li>\n<li>Set the dot product of the direction vector and the vector from $P$ to the intersection point to zero:\n$$ \\left(\\begin{pmatrix}4-4 \\mu \\\\ 2 \\mu-1 \\\\ 3+\\mu\\end{pmatrix}-\\begin{pmatrix}5 \\\\ 8 \\\\ 15\\end{pmatrix}\\\right) \\cdot\\begin{pmatrix}-4 \\\\ 2 \\\\ 1\\end{pmatrix}=0 $$ <marks>M1 A1</marks></li>\n<li>Solve for $\\mu$: $-4(-1-4 \\mu)+2(2 \\mu-9)+(\\mu-12)=0$ <marks>M1</marks></li>\n<li>Calculate the parameter value: $\\mu=\\frac{26}{21}$ <marks>A1</marks></li>\n<li>Calculate the shortest distance:\n$$ \\sqrt{\\left(-1-4\\left(\\frac{26}{21}\\\right)\\\right)^{2}+\\left(2\\left(\\frac{26}{21}\\\right)-9\\\right)^{2}+\\left(\\frac{26}{21}-12\\\right)^{2}} $$ <marks>M1 A1</marks></li>\n<li>Evaluate the exact distance:\n$$ \\sqrt{\\frac{4070}{21}} $$ <marks>A1</marks></li>\n<li>State the approximate distance: $\\approx 13.9215$ units <marks>A1</marks></li>\n<li>Conclude with justification: Since $4.81 < 13.9215$, $P$ is closer to the plane than the line <marks>M1</marks></li>\n</ul>\n24 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1066148,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "98a20cb2-b2ae-4c39-8e61-b44cc1465e81",
+    "specification": "The plane $\\pi$ is defined by the cartesian equation $4x - 5y + 3z = 59$. The line $L$ is defined by the cartesian equation $\\frac{4-x}{2} = y+1 = 2(z-3)$. Determine whether the point $P(5, 8, 15)$ is closer to the plane $\\pi$ or the line $L$. Fully justify the answer.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069265,
+        "content": "The plane $\\pi$ is defined by the cartesian equation $4x - 5y + 3z = 59$. The line $L$ is defined by the cartesian equation $\\frac{4-x}{2} = y+1 = 2(z-3)$. Determine whether the point $P(5, 8, 15)$ is closer to the plane $\\pi$ or the line $L$. Fully justify the answer.",
+        "markscheme": "$58",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 24,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457229,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "9bb66bea-bb65-4ae5-a524-21e93dc7e3b4",
+    "specification": "The line $\\frac{x-1}{1}=\\frac{y-2}{2}=\\frac{z+1}{2}$ is reflected in the plane $x+y+z=1$. Calculate the angle between the line and its reflection. Give your answer in radians.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069218,
+        "content": "Calculate the angle between the line and its reflection. Give your answer in radians.",
+        "markscheme": "- **State** the direction vector of the line and the normal vector of the plane:\n  $\\mathbf{d} = \\begin{pmatrix} 1 \\\\ 2 \\\\ 2 \\end{pmatrix}$ and $\\mathbf{n} = \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}$ <marks>M1 M1</marks>\n\n- **Use** the scalar product to find the angle $\\theta$ between the line and the normal:\n  $\\cos \\theta = \\frac{\\begin{pmatrix} 1 \\\\ 2 \\\\ 2 \\end{pmatrix} \\cdot \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}}{\\sqrt{1^2+2^2+2^2} \\sqrt{1^2+1^2+1^2}}$ <marks>M1 A1</marks>\n\n- **Simplify** the expression:\n  $\\cos \\theta = \\frac{5}{3 \\sqrt{3}}$ <marks>M1</marks>\n\n- **Calculate** the value of $\\theta$:\n  $\\theta = \\arccos\\left(\\frac{5}{3 \\sqrt{3}}\\right) \\approx 0.276$ radians <marks>A1</marks>\n\n- **Calculate** the angle between the line and the plane:\n  $\\frac{\\pi}{2} - 0.276 = 1.295$ <marks>M1</marks>\n\n- **Calculate** the angle between the line and its reflection:\n  $2 \\times 1.295 = 2.59$ radians <marks>A1</marks>\n\n8 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457211,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "9c0baa20-39af-459a-af89-3055558a5811",
+    "specification": "Given two planes: $\\pi_1: x + 2y - z = 4$ and $\\pi_2: 2x - y + 3z = 5$.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 484178,
+        "content": "Find the line of intersection of the two planes.",
+        "markscheme": "- Express $z$ in terms of $x$ and $y$ from $\\pi_1$: $z = x + 2y - 4$ <marks>M1</marks>\n\n- Substitute into $\\pi_2$: $2x - y + 3(x + 2y - 4) = 5$ <marks>M1</marks>\n\n- Simplify: $2x - y + 3x + 6y - 12 = 5$ \n  $\\Rightarrow 5x + 5y = 17$ \n  $\\Rightarrow x + y = \\frac{17}{5}$ <marks>A1</marks>\n\n- Let $x = t$, then:\n  $y = \\frac{17}{5} - t$\n  $z = t + 2(\\frac{17}{5} - t) - 4$\n  $= -t + \\frac{14}{5}$ <marks>M1</marks>\n\n- Final parametric equations:\n  $x = t$\n  $y = \\frac{17}{5} - t$\n  $z = -t + \\frac{14}{5}$ <marks>A1</marks>\n\n<marks>5 marks total</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 484179,
+        "content": "Determine if the planes are perpendicular.",
+        "markscheme": "Let me generate a proper markscheme for checking if two planes are perpendicular:\n\n- Identify normal vectors from plane equations:\n  $\\pi_1: \\mathbf{n_1} = \\begin{pmatrix} 1 \\\\ 2 \\\\ -1 \\end{pmatrix}$ and \n  $\\pi_2: \\mathbf{n_2} = \\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}$ <marks>1 mark</marks>\n\n- Calculate dot product $\\mathbf{n_1} \\cdot \\mathbf{n_2}$:\n  $1(2) + 2(-1) + (-1)(3)$ <marks>1 mark</marks>\n\n- Evaluate:\n  $2 - 2 - 3 = -3$ <marks>1 mark</marks>\n\n- Conclusion: Since $\\mathbf{n_1} \\cdot \\mathbf{n_2} \\neq 0$, the planes are not perpendicular <marks>1 mark</marks>\n\n<note>For planes to be perpendicular, their normal vectors must be perpendicular (dot product = 0)</note>\n\n<marks>4 marks total</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 857598,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "aa4d5e83-cb01-4c6d-bf47-9502fafea609",
+    "specification": "Consider the point $A(2,1,5)$ and the vectors $\\mathbf{b}=\\begin{pmatrix}1 \\\\ 0 \\\\ 3\\end{pmatrix}$ and $\\mathbf{c}=\\begin{pmatrix}2 \\\\ 1 \\\\ 4\\end{pmatrix}$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069636,
+        "content": "Write down the vector equation of the plane $\\pi$ that passes through the point $A$ and is parallel to the vectors $\\mathbf{b}$ and $\\mathbf{c}$.",
+        "markscheme": "- State the vector equation form:\\n  $$ \\mathbf{r} = \\mathbf{a} + \\lambda \\mathbf{b} + \\mu \\mathbf{c} $$ \\n  <marks>M1</marks>\\n\\n- Substitute the point and vectors:\\n  $$ \\mathbf{r} = \\begin{pmatrix} 2 \\\\ 1 \\\\ 5 \\end{pmatrix} + \\lambda \\begin{pmatrix} 1 \\\\ 0 \\\\ 3 \\end{pmatrix} + \\mu \\begin{pmatrix} 2 \\\\ 1 \\\\ 4 \\end{pmatrix} $$ \\n  <marks>A1 A1</marks>\\n\\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069637,
+        "content": "Find the vector $\\mathbf{b} \\times \\mathbf{c}$.",
+        "markscheme": "- Attempt to calculate the cross product:\\n  $$ \\mathbf{b} \\times \\mathbf{c} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 0 & 3 \\\\ 2 & 1 & 4 \\end{vmatrix} $$ \\n  <marks>M1</marks>\\n\\n- Calculate the components:\\n  $$ = \\mathbf{i}(0 - 3) - \\mathbf{j}(4 - 6) + \\mathbf{k}(1 - 0) $$ \\n  <marks>A1</marks>\\n\\n- State the final vector:\\n  $$ \\begin{pmatrix} -3 \\\\ 2 \\\\ 1 \\end{pmatrix} $$ \\n  <marks>A1</marks>\\n\\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069638,
+        "content": "The equation of the plane $\\pi$ can be written in the form $\\mathbf{r} \\cdot \\mathbf{n} = \\mathbf{a} \\cdot \\mathbf{n}$. Write down the vectors $\\mathbf{n}$ and $\\mathbf{a}$.",
+        "markscheme": "- Identify the normal vector $\\mathbf{n}$:\\n  $$ \\mathbf{n} = \\begin{pmatrix} -3 \\\\ 2 \\\\ 1 \\end{pmatrix} $$ \\n  <marks>M1 A1</marks>\\n\\n- Identify the position vector $\\mathbf{a}$:\\n  $$ \\mathbf{a} = \\begin{pmatrix} 2 \\\\ 1 \\\\ 5 \\end{pmatrix} $$ \\n  <marks>M1 A1</marks>\\n\\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069639,
+        "content": "Hence, find the Cartesian equation of the plane $\\pi$.",
+        "markscheme": "- State the scalar product form with correct normal coefficients:\\n  $$ -3x + 2y + z = d $$ \\n  <marks>M1 A1</marks>\\n\\n- Attempt to substitute coordinates of $A$ to find $d$:\\n  $$ -3(2) + 2(1) + 5 = d $$ \\n  <marks>M1</marks>\\n\\n- Calculate the value of $d$:\\n  $$ d = 1 $$ \\n  <marks>A1</marks>\\n\\n- State the final Cartesian equation:\\n  $$ -3x + 2y + z = 1 $$ \\n  <marks>A1</marks>\\n\\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457365,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "bd0b7cde-b0f1-4d8b-8a2e-e74c8a4e268d",
+    "specification": "The plane $6x - 2y + z = 11$ contains the line $x - 1 = \\frac{y + 1}{2} = \\frac{z - 3}{l}$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070213,
+        "content": "Find the value of $l$.",
+        "markscheme": "- Identify the direction vector of the line and the normal vector of the plane: $\\mathbf{d} = \\begin{pmatrix} 1 \\\\ 2 \\\\ l \\end{pmatrix}$ and $\\mathbf{n} = \\begin{pmatrix} 6 \\\\ -2 \\\\ 1 \\end{pmatrix}$ <marks>M1 M1 A1</marks>\n\n- State that the direction vector is perpendicular to the normal vector and set up the scalar product: $\\mathbf{d} \\cdot \\mathbf{n} = 0$ <marks>M1 A1</marks>\n\n- Substitute components: $1(6) + 2(-2) + l(1) = 0 \\implies 6 - 4 + l = 0$ <marks>M1</marks>\n\n- Solve for $l$: $l = -2$ <marks>A1</marks>\n\n7 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457571,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "cb575926-50eb-4fae-9077-109d7246a9a6",
+    "specification": "Find the Cartesian equation of plane $\\Pi$ containing the points $C(6, 2, 1)$ and $D(3, -1, 1)$ and perpendicular to the plane $x + 2y - z - 6 = 0$.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079966,
+        "content": "Find the Cartesian equation of plane $\\Pi$ containing the points $C(6, 2, 1)$ and $D(3, -1, 1)$ and perpendicular to the plane $x + 2y - z - 6 = 0$.",
+        "markscheme": "<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>\n\n**METHOD 1**\n\n*   Calculate vector $\\overrightarrow{\\\text{CD}}$:\n    $\\overrightarrow{\\\text{CD}} = \\begin{pmatrix} -3 \\\\ -3 \\\\ 0 \\end{pmatrix}$ <marks>A1</marks>\n\n*   Attempt cross product with normal vector:\n    $\\begin{pmatrix} -3 \\\\ -3 \\\\ 0 \\end{pmatrix} \\\times \\begin{pmatrix} 1 \\\\ 2 \\\\ -1 \\end{pmatrix}$ <marks>M1 A1</marks>\n\n*   Calculate the normal vector:\n    $= \\begin{pmatrix} 3 \\\\ -3 \\\\ -3 \\end{pmatrix}$ <marks>A1</marks>\n\n*   State equation of plane in the form $x - y - z = k$ <marks>M1</marks>\n\n*   Substitute a point to find $k = 3$, state equation of plane $\\Pi$:\n    $x - y - z = 3$ or equivalent <marks>A1</marks>\n\n**METHOD 2**\n\n*   Let plane $\\Pi$ be $ax + by + cz = d$\n\n*   Attempt to form one or more simultaneous equations <marks>M1</marks>\n\n*   State equation perpendicular to given plane:\n    $a + 2b - c = 0$ (1) <marks>A1</marks>\n\n*   State equations using points $C$ and $D$:\n    $6a + 2b + c = d$ (2)\n    $3a - b + c = d$ (3) <marks>A1</marks>\n\n*   Attempt to solve the system of equations <marks>M1</marks>\n\n**EITHER**\n\n*   Using GDC gives $a = \\frac{d}{3}$, $b = -\\frac{d}{3}$, $c = -\\frac{d}{3}$ <marks>A1</marks>\n\n*   State equation of plane $\\Pi$:\n    $x - y - z = 3$ or equivalent <marks>A1</marks>\n\n**OR**\n\n*   Using row reduction <marks>M1</marks>\n\n*   State equation of plane $\\Pi$:\n    $x - y - z = 3$ or equivalent <marks>A1</marks>\n\n6 marks total\n\n<note>In Method 2, award the second <marks>A1</marks> for equations (2) and (3).</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463887,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d3dc8925-7f51-4309-92ba-7cb1c2819edd",
+    "specification": "Find the angle between the plane $3x - 2y + 4z = 12$ and the $z$-axis. Give your answer to the nearest degree.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1070741,
+        "content": "",
+        "markscheme": "- Identify direction vector of $z$-axis: $\\left(\\begin{array}{l}0 \\\\ 0 \\\\ 1\\end{array}\\right)$ <marks>M1</marks>\n\n- Let $\\theta$ be the angle between the line and the plane <marks>A1</marks>\n\n- Substitute into formula: $\\sin \\theta=\\frac{\\left(\\begin{array}{l}0 \\\\ 0 \\\\ 1\\end{array}\\right) \\cdot\\left(\\begin{array}{c}3 \\\\ -2 \\\\ 4\\end{array}\\right)}{\\sqrt{0^{2}+0^{2}+1^{2}} \\sqrt{3^{2}+(-2)^{2}+4^{2}}}$ <marks>M1 A1</marks>\n\n- Simplify: $\\sin \\theta=\\frac{4}{\\sqrt{29}}$ <marks>M1</marks>\n\n- Calculate angle: $\\theta=48^{\\circ}$ <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457778,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e3415a85-c4a6-4b1c-86b3-457904e78692",
+    "specification": "Let $P$ be the point $(1,0,-2)$ and $\\pi$ be the plane $x+y-2z=-3$. Let $P^{\\prime}$ be the reflection of $P$ in the plane $\\pi$. Find the coordinates of the point $P^{\\prime}$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1071178,
+        "content": "Let $P$ be the point $(1,0,-2)$ and $\\pi$ be the plane $x+y-2z=-3$. Let $P^{\\prime}$ be the reflection of $P$ in the plane $\\pi$. Find the coordinates of the point $P^{\\prime}$",
+        "markscheme": "- State general point on line: $(1+t, t, -2-2t)$, where $t \\in \\mathbb{R}$ <marks>M1 A1</marks>\n\n- Substitute line into plane equation: $(1+t) + t - 2(-2-2t) + 3 = 0$ <marks>M1 A1</marks>\n\n- Solve for $t$: $t = -\\frac{4}{3}$ <marks>A1</marks>\n\n- Determine parameter for $P^{\\prime}$: At $P^{\\prime}, t=2\\left(-\\frac{4}{3}\\right)$ <marks>M1</marks>\n\n- State coordinates of $P^{\\prime}$: The point $P^{\\prime}$ is $\\left(-\\frac{5}{3}, -\\frac{8}{3}, \\frac{10}{3}\\right)$ <marks>M1 A1</marks>\n\n8 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457936,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ec968b6b-e2ba-443c-b23e-8f42fd5d1d2d",
+    "specification": "Determine whether the points $A(1,-1,8)$, $B(0,10,15)$, $C(-2,-6,10)$ and $D(3,-5,3)$ lie in the same plane and determine the equation of that plane.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071334,
+        "content": "Determine whether the points $A(1,-1,8)$, $B(0,10,15)$, $C(-2,-6,10)$ and $D(3,-5,3)$ lie in the same plane and determine the equation of that plane.",
+        "markscheme": "- **Calculate** the vectors $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$:\n  $\\overrightarrow{AB} = \\begin{pmatrix} 0-1 \\\\ 10-(-1) \\\\ 15-8 \\end{pmatrix} = \\begin{pmatrix} -1 \\\\ 11 \\\\ 7 \\end{pmatrix}$ <marks>M1 A1</marks>\n  $\\overrightarrow{AC} = \\begin{pmatrix} -2-1 \\\\ -6-(-1) \\\\ 10-8 \\end{pmatrix} = \\begin{pmatrix} -3 \\\\ -5 \\\\ 2 \\end{pmatrix}$ <marks>M1 A1</marks>\n\n- **State** the method to find the normal vector to the plane containing $A, B$ and $C$:\n  $\\mathbf{n} = \\overrightarrow{AB} \\\times \\overrightarrow{AC}$ <marks>M1 M1</marks>\n\n- **Calculate** the cross product:\n  $\\overrightarrow{AB} \\\times \\overrightarrow{AC} = \\begin{vmatrix} \\mathbf{i} \\u0026 \\mathbf{j} \\u0026 \\mathbf{k} \\\\ -1 \\u0026 11 \\u0026 7 \\\\ -3 \\u0026 -5 \\u0026 2 \\end{vmatrix}$ <marks>M1</marks>\n  $= \\mathbf{i}(22 - (-35)) - \\mathbf{j}(-2 - (-21)) + \\mathbf{k}(5 - (-33))$\n  $= \\begin{pmatrix} 57 \\\\ -19 \\\\ 38 \\end{pmatrix} = 19 \\begin{pmatrix} 3 \\\\ -1 \\\\ 2 \\end{pmatrix}$ <marks>A1</marks>\n\n- **State** the general equation of the plane:\n  Using the normal vector $\\begin{pmatrix} 3 \\\\ -1 \\\\ 2 \\end{pmatrix}$, the equation is $3x - y + 2z = d$ <marks>M1</marks>\n\n- **Substitute** the coordinates of $A$, $B$, or $C$ to find $d$:\n  Using $A(1, -1, 8)$: $3(1) - (-1) + 2(8) = d$\n  $3 + 1 + 16 = 20 \\Rightarrow d = 20$ <marks>M1 A1</marks>\n\n- **Substitute** the coordinates of $D$ to verify it lies on the plane:\n  $3(3) - (-5) + 2(3) = 9 + 5 + 6 = 20$ <marks>M1</marks>\n\n- **Conclude** that the points are coplanar and state the final equation:\n  Since the coordinates of $D$ satisfy the equation, all four points lie on the same plane.\n  The equation is $3x - y + 2z = 20$. <marks>A1 A1</marks>\n\n14 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 14,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457998,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "f95c2c50-388c-44d9-8eda-8c5c3fdb0687",
+    "specification": "A ray of light coming from the point $(-1,3,2)$ is travelling in the direction of vector $\\begin{pmatrix} 4 \\\\ 1 \\\\ -2 \\end{pmatrix}$ and meets the plane $\\pi: x+3 y+2 z-24=0$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1071748,
+        "content": "Find the angle that the ray of light makes with the plane in degrees.",
+        "markscheme": "- **Identify** the normal vector to the plane: $\\mathbf{n} = \\begin{pmatrix} 1 \\\\ 3 \\\\ 2 \\end{pmatrix}$ <marks>M1 A1</marks>\n\n- **Calculate** the scalar product of the direction vector and the normal vector: $\\mathbf{d} \\cdot \\mathbf{n} = \\begin{pmatrix} 4 \\\\ 1 \\\\ -2 \\end{pmatrix} \\cdot \\begin{pmatrix} 1 \\\\ 3 \\\\ 2 \\end{pmatrix} = 4(1) + 1(3) + (-2)(2) = 3$ <marks>M1 A1</marks>\n\n- **Calculate** the magnitudes of the direction and normal vectors: $|\\mathbf{d}| = \\sqrt{4^2 + 1^2 + (-2)^2} = \\sqrt{21}$ and $|\\mathbf{n}| = \\sqrt{1^2 + 3^2 + 2^2} = \\sqrt{14}$ <marks>A1</marks>\n\n- **Substitute** values into the formula for the angle $\\phi$ between the line and the plane: $\\sin \\phi = \\frac{3}{\\sqrt{21}\\sqrt{14}}$ <marks>M1 A1</marks>\n\n- **Calculate** the final angle: $\\phi = \\arcsin\\left(\\frac{3}{\\sqrt{294}}\\right) \\approx 10.1^{\\circ}$ <marks>A1</marks>\n\n8 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1458147,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f9a3547b-f845-455c-af28-039402f3176e",
+    "specification": "Given a line $L$ and a plane $P$ in three-dimensional space.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1079356,
+        "content": "The line $L$ is represented by the vector equation $\\mathbf{r} = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix} + t \\begin{pmatrix} 4 \\\\ -1 \\\\ 2 \\end{pmatrix}$. The plane $P$ is given by the equation $x - 2y + 3z = 7$. Find the coordinates of the point where the line $L$ intersects the plane $P$.",
+        "markscheme": "- State parametric equations: $x = 1 + 4t, \\quad y = 2 - t, \\quad z = 3 + 2t$\n- Substitute into plane equation: $(1 + 4t) - 2(2 - t) + 3(3 + 2t) = 7$ <marks>M1</marks>\n- Simplify and solve for $t$: $6 + 12t = 7 \\implies t = \\frac{1}{12}$ <marks>A1</marks>\n- Calculate coordinates: $x = 1 + \\frac{4}{12} = \\frac{4}{3}, \\quad y = 2 - \\frac{1}{12} = \\frac{23}{12}, \\quad z = 3 + \\frac{2}{12} = \\frac{19}{6}$\n- State point of intersection: $\\left( \\frac{4}{3}, \\frac{23}{12}, \\frac{19}{6} \\right)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1079357,
+        "content": "Use the scalar product to determine whether the line $L$ is parallel to the plane $P$.",
+        "markscheme": "- Identify normal vector $\\mathbf{n} = \\begin{pmatrix} 1 \\\\ -2 \\\\ 3 \\end{pmatrix}$ and direction vector $\\mathbf{d} = \\begin{pmatrix} 4 \\\\ -1 \\\\ 2 \\end{pmatrix}$\n- Calculate scalar product: $\\mathbf{n} \\cdot \\mathbf{d} = 1(4) + (-2)(-1) + 3(2)$ <marks>M1</marks>\n- Correct value: $\\mathbf{n} \\cdot \\mathbf{d} = 12$ <marks>A1</marks>\n- Conclude that since $\\mathbf{n} \\cdot \\mathbf{d} \\neq 0$, the line is not parallel to the plane <marks>R1</marks>\n\n3 marks total\n\n<note>Award full marks for correct calculation and conclusion.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1463426,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "fee822f6-116a-4d16-a7a2-bce04a6be214",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1078176,
+        "content": "Let $\\mathbf{a}, \\mathbf{b}$ and $\\mathbf{c}$ be perpendicular vectors with magnitudes of 1, 2 and 3 respectively.\n\nThe angle between the vectors $3\\mathbf{a} - 4\\mathbf{b} - 5\\mathbf{c}$ and $5\\mathbf{a} - 4\\mathbf{b} + 3\\mathbf{c}$ is denoted by $\\theta$.\n\nFind $\\cos \\theta$ and show it is greater than $-\\frac{1}{3}$.",
+        "markscheme": "- State the formula for cosine of the angle: $\\cos\\\theta = \\frac{(3\\mathbf{a} - 4\\mathbf{b} - 5\\mathbf{c}) \\cdot (5\\mathbf{a} - 4\\mathbf{b} + 3\\mathbf{c})}{|3\\mathbf{a} - 4\\mathbf{b} - 5\\mathbf{c}| \\, |5\\mathbf{a} - 4\\mathbf{b} + 3\\mathbf{c}|}$ <marks>M1</marks>\n\n- Expand the numerator: $(3\\mathbf{a} - 4\\mathbf{b} - 5\\mathbf{c}) \\cdot (5\\mathbf{a} - 4\\mathbf{b} + 3\\mathbf{c}) = 15\\mathbf{a}\\cdot\\mathbf{a} - 32\\mathbf{a}\\cdot\\mathbf{b} - 16\\mathbf{a}\\cdot\\mathbf{c} + 16\\mathbf{b}\\cdot\\mathbf{b} + 8\\mathbf{b}\\cdot\\mathbf{c} - 15\\mathbf{c}\\cdot\\mathbf{c}$ <marks>A1</marks>\n\n- Substitute magnitude values (using $\\mathbf{a}\\cdot\\mathbf{b}=0$, etc.): $15(1)^2 + 16(2)^2 - 15(3)^2 = 15 + 64 - 135 = -56$ <marks>M1</marks>\n\n- State the expressions for the magnitudes in the denominator: $|3\\mathbf{a} - 4\\mathbf{b} - 5\\mathbf{c}| = \\sqrt{(3\\mathbf{a} - 4\\mathbf{b} - 5\\mathbf{c})\\cdot(3\\mathbf{a} - 4\\mathbf{b} - 5\\mathbf{c})}$ and $|5\\mathbf{a} - 4\\mathbf{b} + 3\\mathbf{c}| = \\sqrt{(5\\mathbf{a} - 4\\mathbf{b} + 3\\mathbf{c})\\cdot(5\\mathbf{a} - 4\\mathbf{b} + 3\\mathbf{c})}$ <marks>M1</marks>\n\n- Calculate the first magnitude squared: $9\\mathbf{a}\\cdot\\mathbf{a} + 16\\mathbf{b}\\cdot\\mathbf{b} + 25\\mathbf{c}\\cdot\\mathbf{c} = 9(1) + 16(4) + 25(9) = 298$ <marks>A1</marks>\n\n- Calculate the second magnitude squared: $25\\mathbf{a}\\cdot\\mathbf{a} + 16\\mathbf{b}\\cdot\\mathbf{b} + 9\\mathbf{c}\\cdot\\mathbf{c} = 25(1) + 16(4) + 9(9) = 170$ <marks>A1</marks>\n\n- Substitute values into the cosine formula: $\\cos\\\theta = -\\frac{56}{\\sqrt{298}\\sqrt{170}}$ <marks>A1</marks>\n\n- Compare with $-\\frac{56}{170}$: Since $\\sqrt{298} > \\sqrt{170}$, then $\\sqrt{298}\\sqrt{170} > 170$, which implies $-\\frac{56}{\\sqrt{298}\\sqrt{170}} > -\\frac{56}{170}$ <marks>M1</marks>\n\n- Show final inequality: $-\\frac{56}{170} > -\\frac{56}{168} = -\\frac{1}{3}$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 9,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1462590,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  }
+]

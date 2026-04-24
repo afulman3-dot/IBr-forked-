@@ -1,0 +1,732 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+/* LIGHT MODE */
+body:not(.dark) {
+    background-color: #ffffff;
+    color: #111827;
+}
+
+body:not(.dark) pre {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+body:not(.dark) code {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+body:not(.dark) h1,
+body:not(.dark) h2,
+body:not(.dark) h3,
+body:not(.dark) h4 {
+    color: #111827;
+}
+
+body:not(.dark) h1 strong,
+body:not(.dark) h2 strong,
+body:not(.dark) h3 strong,
+body:not(.dark) h4 strong {
+    color: #111827;
+}
+
+body:not(.dark) strong {
+    color: #111827;
+}
+
+body:not(.dark) blockquote {
+    background: #f9fafb;
+    color: #374151;
+    border-left: 4px solid #d1d5db;
+}
+
+body:not(.dark) ul li::marker {
+    color: #6b7280;
+}
+
+body:not(.dark) ul ul li::marker {
+    color: #6b7280;
+}
+
+body:not(.dark) .callout,
+body:not(.dark) .definition {
+    background: #e0f2fe;
+    color: #075985;
+}
+
+body:not(.dark) .definition {
+    background: #fce7f3;
+}
+
+body:not(.dark) .definition,
+body:not(.dark) .definition strong {
+    color: #831843 !important;
+}
+
+body:not(.dark) .definition .callout-header {
+    color: #be185d;
+}
+
+body:not(.dark) .callout.example {
+    background: #e0f2fe;
+}
+
+body:not(.dark) .callout.tip {
+    background: #f3e8ff;
+}
+
+body:not(.dark) .callout.exam_technique {
+    background: #fef3c7;
+}
+
+body:not(.dark) .callout.warning {
+    background: #fee2e2;
+}
+
+body:not(.dark) .callout.note {
+    background: #d1fae5;
+}
+
+body:not(.dark) .callout.analogy {
+    background: #ffedd5;
+}
+
+body:not(.dark) .callout.self_review {
+    background: #e0f2fe;
+}
+
+body:not(.dark) .callout.example .callout-header {
+    color: #0369a1;
+}
+
+body:not(.dark) .callout.tip .callout-header {
+    color: #7c3aed;
+}
+
+body:not(.dark) .callout.exam_technique .callout-header {
+    color: #d97706;
+}
+
+body:not(.dark) .callout.warning .callout-header {
+    color: #dc2626;
+}
+
+body:not(.dark) .callout.note .callout-header {
+    color: #059669;
+}
+
+body:not(.dark) .callout.analogy .callout-header {
+    color: #ea580c;
+}
+
+body:not(.dark) .callout.self_review .callout-header {
+    color: #0369a1;
+}
+
+body:not(.dark) .example-block {
+    border: 2px solid #e0f2fe;
+}
+
+body:not(.dark) .example-header {
+    color: #0369a1;
+}
+
+body:not(.dark) .example-question {
+    color: #111827;
+    border-bottom: 2px solid #e0f2fe;
+}
+
+body:not(.dark) .toggle-answer {
+    border: 2px solid #e0f2fe;
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+body:not(.dark) .toggle-answer:hover {
+    background: #bae6fd;
+}
+
+body:not(.dark) .example-answer {
+    color: #111827;
+}
+
+body:not(.dark) .example-solution-title {
+    color: #111827;
+}
+
+body:not(.dark) ol li::marker {
+    color: #4b5563;
+}
+
+body:not(.dark) .definition-title {
+    color: #111827;
+}
+
+body:not(.dark) table {
+    border: 1px solid #e5e7eb;
+}
+
+body:not(.dark) table thead {
+    background: #f9fafb;
+}
+
+body:not(.dark) table th {
+    border-right: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+    color: #111827;
+}
+
+body:not(.dark) table td {
+    color: #374151;
+    border-right: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+body:not(.dark) .recap-questions {
+    background-color: #f9fafb;
+}
+
+body:not(.dark) .recap-header {
+    color: #0284c7;
+}
+
+body:not(.dark) .recap-title {
+    color: #111827;
+}
+
+body:not(.dark) .recap-question {
+    background-color: #ffffff;
+    border: 2px solid #e5e7eb;
+}
+
+body:not(.dark) .question-number {
+    color: #111827;
+}
+
+body:not(.dark) .question-text {
+    color: #4b5563;
+}
+
+body:not(.dark) .option-letter {
+    color: #6b7280;
+    border: 2px solid #d1d5db;
+}
+
+body:not(.dark) .option-text {
+    color: #374151;
+}
+
+body:not(.dark) .recap-behindcard {
+    border: 2px solid #e5e7eb;
+    background-color: #f3f4f6;
+}
+
+body:not(.dark) .change-question {
+    color: #6b7280;
+}
+
+body:not(.dark) .change-question button {
+    border: 2px solid #d1d5db;
+    color: #6b7280;
+}
+
+/* DEFAULT - DARK MODE */
+
+body {
+    font-family: 'Manrope', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu;
+    line-height: 1.6;
+    padding: 2rem;
+    padding-top: 0;
+    max-width: 44rem;
+    margin: 0 auto;
+    background-color: #0a0a0a;
+    color: #d1d5dc;
+    font-weight: 500;
+    line-height: 1.75;
+}
+
+pre {
+    overflow: auto;
+    background: #1a1a1a;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    color: #d1d5dc;
+}
+
+code {
+    background: #1a1a1a;
+    padding: 0.1rem 0.25rem;
+    border-radius: 0.25rem;
+    color: #d1d5dc;
+}
+
+h1, h2, h3, h4, p {
+    margin: 0;
+}
+
+p {
+    margin-bottom: 1.25em;
+}
+
+blockquote {
+    margin: 1.5rem 0;
+    padding: 0.5rem 1rem;
+    border-left: 4px solid #364153;
+    background: #1E1E1E;
+    border-radius: 0 0.5rem 0.5rem 0;
+    color: #d1d5dc;
+}
+
+blockquote p {
+    margin-bottom: 0.25rem;
+}
+
+blockquote p:last-child {
+    margin-bottom: 0.1rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    line-height: 1.25;
+    color: #fff;
+}
+
+h1 strong, h2 strong, h3 strong, h4 strong {
+    font-weight: 500;
+}
+
+ul,
+ol {
+    padding-left: 1.5rem;
+}
+
+ul li::marker {
+    color: #4a5565;
+}
+
+ul ul li::marker {
+    color: #4a5565;
+}
+
+.callout, .definition {
+    padding: 1rem;
+    border-radius: 1rem;
+    margin: 1rem 0;
+    background: #142A4F;
+    color: #d1d5dc;
+    display: block;
+}
+
+.callout .callout-header,
+.definition .callout-header {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-transform: capitalize;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.definition .callout-header {
+    margin-bottom: 0.5rem;
+}
+
+.definition .callout-header {
+    color: #fb64b6;
+}
+
+.definition {
+    background: #4C1332;
+}
+
+.definition, .definition strong {
+    color: #B3ACB6 !important;
+}
+
+.callout.example {
+    background: #142A4F;
+}
+
+.callout.tip {
+    background: #371A50;
+}
+
+.callout.exam_technique {
+    background: #4D320D;
+}
+
+.callout.warning {
+    background: #4D1117;
+}
+
+.callout.note {
+    background: #003A29;
+}
+
+.callout.analogy {
+    background: #50240B;
+}
+
+.callout.self_review {
+    background: #04344A;
+}
+
+.callout.example .callout-header {
+    color: #51a2ff;
+}
+
+.callout.tip .callout-header {
+    color: #c27aff;
+}
+
+.callout.exam_technique .callout-header {
+    color: #ffb900;
+}
+
+.callout.warning .callout-header {
+    color: #ff6467;
+}
+
+.callout.note .callout-header {
+    color: #00d492;
+}
+
+.callout.analogy .callout-header {
+    color: #ff8904;
+}
+
+.callout.self_review .callout-header {
+    color: #00bcff;
+}
+
+.example-block {
+    border: 2px solid #142A4F;
+    border-radius: 1rem;
+    padding: 0;
+    margin: 1rem 0;
+    display: block;
+    overflow: hidden;
+}
+
+.example-header {
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+    color: #51a2ff;
+}
+
+.example-question {
+    padding: 1rem;
+    color: #d1d5dc;
+    display: block;
+    border-bottom: 2px solid #142A4F;
+    margin-bottom: 0;
+}
+.toggle-answer {
+    padding: 16px 12px;
+    border-radius: 0 0 1rem 1rem;
+    border: 2px solid #142A4F;
+    border-top-width: 2px;
+    background: #142A4F;
+    color: #50A2FD;
+    cursor: pointer;
+    width: 100%;
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+.toggle-answer:hover {
+    background: #17366A;
+}
+.example-answer {
+    padding: 1rem;
+    color: #d1d5dc;
+    display: block;
+    margin-top: 0;
+}
+
+.example-answer[hidden] {
+    display: none;
+}
+
+.example-solution-title {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #d1d5dc;
+}
+
+h2 {
+    font-size: 1.875rem;
+    font-weight: 500;
+    margin-top: 2em;
+    margin-bottom: 1em;
+}
+
+strong {
+    color: #fff;
+    font-weight: 800;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-top: 1.6em;
+    margin-bottom: .6em;
+}
+
+h4 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-top: 1.5em;
+    margin-bottom: .5em;
+}
+
+li {
+    margin-top: .5em;
+    margin-bottom: .5em;
+}
+
+ol {
+    margin-top: 0;
+    margin-bottom: 1.25em;
+}
+
+ol li {
+    padding-left: 0.5rem;
+}
+
+ol li::marker {
+    color: #99a1af;
+}
+
+/* Ordered list numbering styles by depth: 1. > a. > i. > 1. > a. ... */
+ol { list-style-type: decimal; }
+ol ol { list-style-type: lower-alpha; }
+ol ol ol { list-style-type: lower-roman; }
+ol ol ol ol { list-style-type: decimal; }
+ol ol ol ol ol { list-style-type: lower-alpha; }
+
+* {
+    scrollbar-width: none !important;
+}
+
+/* Ensure images scale within the content width */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 0.75rem;
+    /* filter: invert(1) hue-rotate(180deg); */
+}
+
+.callout img,
+.definition img,
+.example-block img {
+    max-width: 100%;
+    height: auto;
+}
+
+.definition-title {
+    display: block;
+    font-weight: 500;
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+    color: #d1d5dc;
+}
+
+.callout ul, .callout p,
+.definition ul, .definition p {
+    margin: 0;
+}
+
+.callout ul, .definition ul {
+    margin-top: 1.25em;
+    margin-bottom: 1.25em;
+    margin-block: calc(var(--spacing,.25rem)*2)
+}
+
+.callout ul li:first-child {
+    margin-top: 0;
+}
+
+.callout ul li:last-child {
+    margin-bottom: 0;
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 1.5rem 0;
+    background: transparent;
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 1px solid #262626;
+}
+
+table thead {
+    background: #1a1a1a;
+}
+
+table th {
+    padding: 0.5rem 1rem;
+    text-align: left;
+    font-weight: 600;
+    border-right: 1px solid #262626;
+    border-bottom: 1px solid #262626;
+}
+
+table th:last-child {
+    border-right: none;
+}
+
+table td {
+    padding: 0.5rem 1rem;
+    color: #d1d5dc;
+    border-right: 1px solid #262626;
+    border-bottom: 1px solid #262626;
+}
+
+table td:last-child {
+    border-right: none;
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.callout-icon {
+    font-size: 1.5rem;
+}
+
+.recap-questions {
+    background-color: #1A1A1A;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    border-radius: 1rem;
+    position: relative;
+    z-index: 0;
+}
+
+.recap-questions > div:first-child {
+    position: relative;
+    z-index: 2;
+}
+
+.recap-header {
+    color: #3abff8;
+    font-weight: 800;
+    font-size: 0.9rem;
+}
+
+.recap-title {
+    color: #fafafa;
+    font-size: 1.75rem;
+}
+
+.recap-question {
+    background-color: #0D0D0D;
+    padding: 1rem;
+    border-radius: 1.5rem;
+    border: 2px solid #262626;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 1rem;
+}
+
+.question-number {
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.question-text {
+    color: #CAC9CA;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.option-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.25rem;
+    height: 2.25rem;
+    color: #9F9FA9;
+    border: 2px solid #3F3F47;
+    font-weight: 600;
+    font-size: 1.125rem;
+    border-radius: 1rem;
+    flex-shrink: 0;
+}
+
+.option-text {
+    color: #d1d5dc;
+    font-weight: 500;
+    line-height: 1.5;
+    flex: 1;
+}
+
+.recap-behindcard {
+    position: absolute;
+    bottom: 1.25rem;
+    z-index: -10;
+    left: 1.5rem;
+    right: 1.5rem;
+    top: 20rem;
+    border-radius: 1rem;
+    border: 2px solid #252525;
+    background-color: #0B0B0B;
+}
+
+.recap-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+}
+
+.change-question {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    color: #a3a3a3;
+}
+
+.change-question button {
+    background: none;
+    border: 2px solid #393939;
+    border-radius: 2rem;
+    padding: 0.25rem 0.75rem;
+    color: #a3a3a3;
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.change-question button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

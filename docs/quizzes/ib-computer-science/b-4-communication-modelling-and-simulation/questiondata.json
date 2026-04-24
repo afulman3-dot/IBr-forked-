@@ -1,0 +1,1231 @@
+[
+  {
+    "id": "101198be-77a5-4bf3-812b-70cc1a46322e",
+    "specification": null,
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853958,
+        "content": "Machine translators are regularly used to translate text from one language to another. In spite of the advances that have been made in this field, the output may still need to be proofread by a human.\n\nDescribe **two** problems that these translators may encounter when translating from one language to another.",
+        "markscheme": "### Problem 1\nNot all text can be translated literally; Humans can bend the rules to make produce sense in the target language. <marks>2 marks</marks>\n\n### Problem 2\nMachine translators can only use the data that has been programmed into them; Cannot translate anything outside their knowledge base, e.g. obscure/new words/phrases. <marks>2 marks</marks>\n\n<note>Award \\[4 max\\]</note>\n\nAlternative Problems:\n\n### Problem 1\nKnowing which tone/register to use depends upon experience; That machine learning algorithms do not yet have. <marks>2 marks</marks>  \n\n### Problem 2\nThere are several 1000 different languages; Linking all of them all is too big a task. <marks>2 marks</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149226,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.HL.TZ0.10"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "1ebe6aaa-237b-4e97-9f3c-55949ffc0c36",
+    "specification": null,
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853969,
+        "content": "_Google Translate_ is an algorithm whose function is to translate text from one language to another. One of the resources that it uses is the body of documents produced by the United Nations which are routinely translated by humans into various languages.\n\nDiscuss the reasons why _Google Translate_ takes a probabilistic approach in preference to a cognitive rule-based approach.",
+        "markscheme": "### Method #1\n\n- Award <marks>2 max</marks> for an outline of how the statistical/probabilistic approach works (award <marks>1</marks> for a less complete response):\n  - The statistical model involves comparing the text to be translated against previously stored sets of text pairs (e.g. English and its French equivalent) and then selecting the most probable translation.\n\n- Award <marks>2</marks> for an outline of how the rule-based/cognitive approach works (award <marks>1</marks> for a less complete response):\n  - The cognitive model involves establishing all the rules of each of the languages and then breaking down each section of text to establish its grammatical structure and then replacing the text with text that has an equivalent structure from the other language.\n\n- Award <marks>1</marks> for a reasonable conclusion that explains why the former approach is chosen:\n  - The second approach has not proved particularly successful for two reasons. The first is that the process of establishing a clear set of rules is extremely labour intensive.\n  - The second is that the process can be ruined by the problems of context, double meanings and non-standard language.\n  - The first approach was taken because the company has stored an enormous set of validated text in different languages and the increase in processing power which allows this corpus to be searched and processed.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149237,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.HL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "61a5cb94-b5fe-4fe0-9af3-c8a7281c3d1f",
+    "specification": "An autonomous vehicle company uses neural networks to detect and respond to pedestrians and obstacles.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458629,
+        "content": "Outline two challenges that a neural network might face in accurately detecting pedestrians.",
+        "markscheme": "- Varying pedestrian postures and clothing colors make recognition difficult; changes in appearance affect detection <marks>1 mark</marks>\n\n- Environmental factors like rain, fog, or darkness reduce visibility and limit image clarity <marks>1 mark</marks>\n\n- Requires significant computational power to process real-time video data, impacting vehicle response time <marks>1 mark</marks>\n\n- Limited ability to recognize unusual or sudden pedestrian behavior; network may not predict all movements <marks>1 mark</marks>\n\n<note>Any two of the above challenges for full marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458630,
+        "content": "Explain one advantage of using neural networks in autonomous vehicles over rule-based systems.",
+        "markscheme": "- Neural networks learn from extensive training data, improving flexibility and can generalize to handle diverse scenarios <marks>1 mark</marks>\n\n- Can adapt to changing environments without requiring hard-coded rules and more effective in complex, unpredictable contexts <marks>1 mark</marks>\n\n- Processes large amounts of sensory data allowing quick responses to complex situations, enhancing safety and responsiveness <marks>1 mark</marks>\n\n<note>Award marks for any ONE valid advantage explained with sufficient depth</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 782562,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "706be20c-6ce4-4b27-beb2-5b18543719ab",
+    "specification": "An image processing system analyses colour images of architectural landscapes. The system compares any new images with existing ones stored in a knowledge base. The purpose of the system is to extend the knowledge base with images of the same scenes taken either from different perspectives or at different times of the year or with different weather conditions.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 19156,
+        "content": "Explain how cluster analysis can be used to achieve the aims of the system that is described above.",
+        "markscheme": "_Award **\\[4 max\\]**._  \nCluster analysis will attempt to group together images;  \nInto groups that have certain similarities;  \nThis will be achieved by looking at characteristics;  \nSuch as the presence of horizontal/vertical lines/windows/spires etc.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 19157,
+        "content": "Discuss the appropriateness of using genetic algorithms to compare the processed images with those stored in the knowledge base.",
+        "markscheme": "_Award **\\[6 max\\]**:_  \n_Award **\\[2\\]** + **\\[2\\]** + **\\[2\\]**_.\n\n_Award **\\[2\\]** for a description of GA, such as:_  \nGA uses a fitness function (based on stored data);  \nTo validate/discard the “adequacy” of some detected features;\n\n_Award **\\[2\\]** for one reason for appropriateness with amplification._  \nThe features in images have been extracted in previous processing;  \nAnd can be represented in a suitable way to be used with genetic algorithms;\n\n_Award **\\[2\\]** for one reason against appropriateness with amplification._  \nOne has to decide which features shall drive the recognition process;  \nChoosing the wrong feature may lead to incorrect results;\n\nIf the GA merges similar features to build broad classes;  \nThen the recognition may not be precise enough;\n\nIf the GA focuses on several small details taken in isolation;  \nA limited number of features may be recognised;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1179237,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18M.2.HL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "7074c433-d724-46e8-9995-da3ddad21722",
+    "specification": "A wildlife conservation organization uses neural networks to track animal populations in a national park through camera trap images.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458623,
+        "content": "Outline how neural networks can identify different species in camera trap images.",
+        "markscheme": "- Neural networks process image features (shape, color, size) to differentiate species and train on labeled image data <marks>1 mark</marks>\n\n- Hidden layers recognize unique patterns and detect key animal characteristics associated with each species <marks>1 mark</marks>\n\n- Outputs predictions by comparing image similarity to trained data and assigns species labels with confidence scores <marks>1 mark</marks>\n\n<examTip>Focus on explaining the key stages: input processing, pattern recognition, and output generation</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458624,
+        "content": "Describe two potential limitations of using neural networks for this application.",
+        "markscheme": "- Limited accuracy in low-light or poor-quality images; struggles with blurry or incomplete images <marks>1 mark</marks>\n\n- Requires substantial training data for each species; accuracy depends on dataset diversity <marks>1 mark</marks>\n\n- May misclassify animals if they appear in unusual postures or partially occluded; unusual poses can affect recognition <marks>1 mark</marks>\n\n- High computational demands for processing large numbers of images; requires significant processing power and memory <marks>1 mark</marks>\n\n<note>Any two of the above points for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 849442,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "86570bd2-7205-4bf7-9c74-85de0121f359",
+    "specification": "Climate is cyclical as well as being affected by other factors.\n\n(a) Explain what is meant by the term \"climate\". [2]\n\n(b) Describe how the Earth's climate has changed over the past 800,000 years. [3]\n\n(c) Explain how the Milankovitch cycles affect the Earth's climate. [4]\n\n(d) Discuss the extent to which human activities have contributed to climate change. [6]",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854354,
+        "content": "Identify four factors that could be used to define the current weather in a particular area on a particular day.",
+        "markscheme": "### Method #1\n\n- <marks>1 mark</marks> Temperature\n- <marks>1 mark</marks> Precipitation (rain/snow)\n- <marks>1 mark</marks> Wind speed\n- <marks>1 mark</marks> Cloud cover\n\n### Method #2\n\n- <marks>1 mark</marks> Humidity\n- <marks>1 mark</marks> Atmospheric pressure\n- <marks>1 mark</marks> Visibility\n- <marks>1 mark</marks> Dew point\n\n<note>Award 1 mark for any four valid factors that define weather conditions.</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854355,
+        "content": "Suggest how values for these factors could be presented to show weather patterns over one year.",
+        "markscheme": "<markscheme>\n### Method #1\n\n- <marks>1 mark</marks> Use a line graph with the x-axis representing the months/dates and the y-axis representing the values of the weather factors.\n- <marks>1 mark</marks> Use a bar chart or histogram with the x-axis representing the months/dates and the bars representing the values of the weather factors.\n- <marks>1 mark</marks> Use a table or spreadsheet with rows representing the months/dates and columns representing the different weather factors.\n\n### Method #2 \n\n- <marks>1 mark</marks> Use a polar area chart or radar chart with each axis representing a different weather factor and the data points showing the values for each month/date.\n- <marks>1 mark</marks> Use a heat map or color-coded calendar where each day is represented by a color corresponding to the values of the weather factors.\n\n<examTip>Remember to clearly label the axes, provide a legend or key, and choose an appropriate scale for the data.</examTip>\n\n<totalMarks>5</totalMarks>\n</markscheme>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854356,
+        "content": "Outline how a computer system could be used to detect displacement trends in climate change.",
+        "markscheme": "<markscheme>\n### Method #1\n- <marks>1 mark</marks> for mentioning the use of a database/data storage system to store climate data over time\n- <marks>1 mark</marks> for describing how the data can be analyzed to detect trends/patterns (e.g. using statistical analysis, data visualization, machine learning models)\n- <marks>1 mark</marks> for mentioning the use of computer simulations/models to predict future climate trends based on the data\n\n### Method #2  \n- <marks>1 mark</marks> for mentioning the use of remote sensing technologies (e.g. satellites, drones) to collect climate data\n- <marks>1 mark</marks> for describing how the collected data can be processed and analyzed by computer systems\n- <marks>1 mark</marks> for mentioning the use of geographic information systems (GIS) to visualize and analyze spatial climate data\n\n<commonMistake>\nFailing to recognize the role of computer systems in data collection, storage, analysis, and modeling for detecting climate change trends.\n</commonMistake>\n\n<examTip>\nEmphasize the specific capabilities of computer systems in handling large amounts of data, performing complex calculations, and simulating future scenarios, which are essential for detecting and predicting climate change trends.\n</examTip>\n</markscheme>\n<totalMarks>6</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854357,
+        "content": "Discuss the advantages and disadvantages of using the results from a computer simulation to predict long term climate change.",
+        "markscheme": "### Advantages\n\n- Computer simulations can model complex systems and interactions that are difficult to study in the real world <marks>1 mark</marks>\n- Simulations allow testing of different scenarios and parameters to understand their effects <marks>1 mark</marks>\n- Large amounts of data can be processed and analyzed efficiently <marks>1 mark</marks>\n\n### Disadvantages\n\n- Simulations rely on assumptions and simplifications, which may not accurately represent real-world conditions <marks>1 mark</marks>\n- Input data and model parameters may contain uncertainties or errors, leading to inaccurate results <marks>1 mark</marks>\n- Complex systems like climate change involve many interrelated factors that may not be fully captured in simulations <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149275,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-15M.2.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8a84b8bd-929d-44e4-8cf0-77361f40a67c",
+    "specification": "A finance company uses supervised learning in a neural network to assess creditworthiness of loan applicants.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458627,
+        "content": "Describe how supervised learning works in the context of credit assessment.",
+        "markscheme": "- Training on labeled historical loan data (approved/rejected loans) to identify risk factors <marks>1 mark</marks>\n\n- Neural network learns associations between applicant attributes and credit risk, detecting patterns related to default probability <marks>1 mark</marks>\n\n- Applies learned patterns to new applicants to predict likelihood of default based on learned weights <marks>1 mark</marks>\n\n- Outputs creditworthiness score used by company for loan approval decisions <marks>1 mark</marks>\n\n<note>Award marks for each clear explanation of a key aspect of supervised learning in credit assessment context</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458628,
+        "content": "Discuss one ethical consideration related to using neural networks in credit assessment.",
+        "markscheme": "- Potential bias in training data could affect fairness - applicants from underrepresented groups may be unfairly penalized <marks>1 mark</marks>\n\n- Lack of transparency in neural networks leads to mistrust as applicants cannot understand their score - neural networks are complex to interpret <marks>1 mark</marks>\n\n- Privacy concerns regarding sensitive personal data used in training, including risks of misuse or data breaches <marks>1 mark</marks>\n\n<note>Award marks for any ONE valid ethical consideration with appropriate explanation</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 757178,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8de0dfde-fe7c-404b-9e4b-c3807c62cc29",
+    "specification": "A social media platform uses unsupervised learning to identify user interests and recommend content.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458631,
+        "content": "Describe how unsupervised learning works in the context of user interest identification.",
+        "markscheme": "- Unsupervised learning groups users with similar interests without requiring predefined labels or categories <marks>1 mark</marks>\n\n- Analyzes user behavior patterns (e.g., viewing habits, likes, engagement metrics) to automatically infer preferences and interests <marks>1 mark</marks>\n\n- Creates content recommendations by:\n  - Clustering similar users together\n  - Associating relevant content with each cluster\n  - Delivering personalized suggestions based on cluster membership and inferred interests <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458632,
+        "content": "Explain one advantage and one limitation of using unsupervised learning for content recommendations.",
+        "markscheme": "- Advantage: Reduces need for manual data labeling and cuts down on time/resources required <marks>1 mark</marks>\n\n- Advantage: Adapts to new trends automatically and identifies emerging interests in real-time <marks>1 mark</marks>\n\n- Limitation: May produce inaccurate results without clear data structure and lacks supervision to correct errors <marks>1 mark</marks>\n\n- Limitation: Risk of recommending irrelevant content due to clustering errors and may fail to individualize recommendations precisely <marks>1 mark</marks>\n\n<note>Award marks for any reasonable advantage/limitation pair that demonstrates understanding of unsupervised learning in recommendation systems</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 854898,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "98cd97cf-5c50-4bdd-845f-7195c5d8c810",
+    "specification": "A healthcare system uses a neural network to detect tumors in medical images.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458597,
+        "content": "Define the term \"pattern recognition\" and explain its role in this application.",
+        "markscheme": "- Pattern recognition is identifying specific patterns within data and recognizing similar elements in different images <marks>1 mark</marks>\n\n- Used in neural networks to detect features in images and distinguish anomalies from typical patterns <marks>1 mark</marks>\n\n- Essential for distinguishing tumors from healthy tissue and aids in early diagnosis <marks>1 mark</marks>\n\n- Improves diagnostic accuracy and speed, supporting physicians in faster detection <marks>1 mark</marks>\n\n<note>Award marks for each pair of linked points</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458598,
+        "content": "Identify two factors that could impact the accuracy of tumor detection.",
+        "markscheme": "- Image quality and resolution impacts detail detection; poor quality limits accuracy <marks>1 mark</marks>\n\n- Dataset diversity affects generalization to new images; lack of variety may bias detection <marks>1 mark</marks>\n\n- Algorithm tuning is critical for high accuracy; improperly tuned models may lead to errors <marks>1 mark</marks>\n\n- False positives or negatives due to complex tumor shapes; irregular shapes may confuse the network <marks>1 mark</marks>\n\n<note>Award marks for any two valid factors with appropriate explanations</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 856956,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9ca8669f-07e8-47ca-9324-446ea828eb10",
+    "specification": "A parasite is destroying olive trees in a region in southern Europe. This area is monitored by taking aerial digital images at midday each day. A neural network is then used in the analysis of these images.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853899,
+        "content": "Many companies now use an automated response system when answering basic telephone queries from customers. This system uses speech analysis together with recorded messages.\n\nExplain why the content of the messages given by these systems must be carefully chosen.",
+        "markscheme": "### Method #1\n\nThe content of the messages given by automated response systems must be carefully chosen for the following reasons:\n\n- Questions/requests must be short so repetition is not required / so they are immediately understood <marks>A1</marks>\n- And chosen so that there is a restricted response set <marks>A1</marks>\n- That can be recognized by the system / that can be stored by the system <marks>A1</marks>\n- The requests must lead to a satisfactory end <marks>A1</marks>\n- <commonMistake>Or customers will get frustrated / hang up / the company will lose business etc.</commonMistake>\n\n<note>Award up to \\[4 max\\]</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853900,
+        "content": "Outline why neural networks need to be trained before they can be used in this analysis.",
+        "markscheme": "### Method #1\n\nNeural networks initially have a randomly chosen set of weights; <marks>1 mark</marks>  \nWhich will not solve any problem; <marks>1 mark</marks>  \nThese weights must be altered; <marks>1 mark</marks>  \nUntil they fulfil their objective; <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853901,
+        "content": "Genetic algorithms follow an iterative process in developing a solution to a problem.\n\nOutline the steps involved in this iterative process.",
+        "markscheme": "### Steps in the Iterative Process of Genetic Algorithms\n\n1. The initial population set is chosen randomly/pseudo randomly <marks>1 mark</marks>\n2. A fitness function is applied to each population <marks>1 mark</marks>\n3. The fittest members are selected for the next stage <marks>1 mark</marks>\n4. Genetic operators are applied, such as:\n   - Crossover <marks>1 mark</marks>\n   - Mutation <marks>1 mark</marks>\n5. The process is repeated until:\n   - An acceptable level of fitness is found\n   - A plateau is reached\n   - A maximum number of iterations has been reached <marks>1 mark</marks>\n\n<totalMarks>6</totalMarks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853902,
+        "content": "Explain why supervised learning may be preferred to unsupervised learning for training these networks to make predictions on the progress of this parasitic disease.",
+        "markscheme": "### Method #1\n\n- With supervised learning, the processing of the image is guided (supervised) by the output dataset to classify certain features of the image <marks>M1</marks>\n- For example, to the value of a pixel (grey or color), one can assign a likelihood of belonging to neighboring values of greys/colors <marks>M1</marks>\n$$\n\\text{This can be defined in advance as a way to represent a potential value for an infected tree} \\\\ \\therefore \\text{Supervised learning is preferred for making predictions on disease progress}\n$$\n\n### Method #2\n\n- With unsupervised learning, the processing of the image is not guided in any way / the output is not known <marks>M1</marks>\n- The purpose is to discover and build clusters that have common characteristics <marks>M1</marks>\n$$\n\\therefore \\text{This may help in building up the main regions, but not specifically on focusing on the infected trees}\n$$\n<marks>M1</marks>\n\n<totalMarks>6</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166976,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.2.HL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9db1feb9-cba2-4b94-95e4-819ba12edfd0",
+    "specification": "A finance company is developing a neural network to predict stock prices.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458599,
+        "content": "Outline the role of training data in neural network performance.",
+        "markscheme": "- Training data provides examples for the network to learn from, allowing network to adjust weights based on past data <marks>1 mark</marks>\n\n- Higher quality and reliable training data improves model accuracy and reduces errors <marks>1 mark</marks>\n\n- Diverse training data helps the model generalize to new situations and enhances adaptability through broad data coverage <marks>1 mark</marks>\n\n<note>Award marks for each clear point about training data's role</note>\n\n<examTip>Link each point to how it specifically impacts neural network performance</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458600,
+        "content": "Explain two limitations of using neural networks for stock price prediction.",
+        "markscheme": "- Neural networks struggle with stock market volatility and unpredictable external factors affecting reliability <marks>1 mark</marks>\n\n- Networks can overfit to historical patterns, reducing generalization ability to future market conditions <marks>1 mark</marks>\n\n- Complex \"black box\" nature makes it difficult to interpret decisions and understand reasoning <marks>1 mark</marks>\n\n- High computational resource requirements and processing power needed for frequent model updates <marks>1 mark</marks>\n\n<note>Award marks for any two valid limitations with explanations</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 758223,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9fe1e041-8655-4f85-a7f9-776f4e9c8944",
+    "specification": "A robotics company uses neural networks to simulate human-like motion in humanoid robots.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458633,
+        "content": "Explain how neural networks contribute to human-like motion simulation.",
+        "markscheme": "- Neural networks learn from training data based on recorded human movements, including joint angles and step patterns <marks>1 mark</marks>\n\n- Hidden layers process and detect subtle patterns in motion data to create smooth transitions between movements, improving overall realism <marks>1 mark</marks>\n\n- Network outputs control signals to robot joints, enabling coordinated and natural-looking body movements <marks>1 mark</marks>\n\n- Adaptive learning capabilities allow real-time motion adjustments based on environmental changes and obstacles <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458634,
+        "content": "Discuss one technical and one ethical consideration associated with humanoid robot simulations.",
+        "markscheme": "- Technical consideration: High processing demands for real-time motion generation and requires advanced hardware for smooth simulation <marks>1 mark</marks>\n\n- Limited accuracy due to hardware constraints <marks>1 mark</marks>\n\n- Ethical consideration: Risk of human-job displacement if humanoid robots are used in workplaces; may replace tasks traditionally performed by humans <marks>1 mark</marks>\n\n- Potential concerns over the robots' role in society, particularly in terms of human interaction <marks>1 mark</marks>\n\n- Ethical implications around robot rights and privacy if humanoid robots closely resemble humans <marks>1 mark</marks>\n\n<note>Award marks for other valid technical and ethical considerations</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 822274,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a343fa05-c447-4bcd-9fa5-57916f42ffd3",
+    "specification": "A railway company has ticket machines and manually operated ticket offices in all of its stations. There are two types of ticket machine:\n\nType 1: where tickets which have been purchased online can be collected.\n\nType 2: where tickets can be bought by selecting a journey and date.\n\nThe ticket offices are manned by employees who sell and renew season tickets and can also carry out the same functions as the Type 2 ticket machines. The distribution of machines and ticket offices at each station causes some problems.\n\nCustomers complain that:\n- the ticket offices are often closed when they are needed\n- during busy periods they have to wait too long at the ticket machines and sometimes miss trains that they have already booked online\n\nThe railway company decides to run computer simulations to compare different ways of organizing the numbers and types of machines and ticket offices in one particular station.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 854059,
+        "content": "Explain the difference between a model and a simulation in relation to this scenario.",
+        "markscheme": "### Explanation\n\nA model is a simplified representation or description of a system or process, often using mathematical equations or logical relationships. In the context of flight simulation, a model would represent the various components and dynamics of an aircraft, such as aerodynamics, engine performance, and control systems.\n\nOn the other hand, a simulation is a dynamic representation of a system or process over time, typically using computer software or hardware. In flight simulation, a simulation would involve running the aircraft model in real-time, allowing the user to interact with the simulated environment and observe the resulting behavior.\n\nIn relation to this scenario:\n\n- A model would be the mathematical and logical representations of the aircraft's behavior, including equations for lift, drag, thrust, and control surface deflections.\n- A simulation would be the software or hardware system that takes the aircraft model as input and generates a real-time, interactive experience for the user, allowing them to control the simulated aircraft and observe its response.\n\nThe key difference is that a model is a static representation, while a simulation is a dynamic, interactive implementation of the model over time.",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854060,
+        "content": "Identify the data that is needed to run the simulations.",
+        "markscheme": "<marks>1 mark</marks> for identifying aircraft specifications/performance data:\n- Aircraft dimensions/weight\n- Engine thrust/fuel consumption\n- Aerodynamic properties\n- Flight control systems\n\n<marks>1 mark</marks> for identifying environmental/operational data:\n- Weather conditions (wind, temperature, etc.)\n- Airport/airspace data\n- Flight plans/procedures\n- Air traffic control communications",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854061,
+        "content": "Outline an efficient method of data collection for this scenario.",
+        "markscheme": "<markscheme>\n### Method #1\n\n- Use sensors to collect real-time data from actual aircraft during flights <marks>1 mark</marks>\n- Collect data on various parameters such as altitude, speed, engine performance, etc. <marks>1 mark</marks>\n\n### Method #2\n\n- Interview experienced pilots and gather information on their experiences and reactions in different scenarios <marks>1 mark</marks>\n- Analyze flight data recorder (black box) data from previous flights to understand aircraft behavior <marks>1 mark</marks>\n\n<totalMarks>4</totalMarks>\n</markscheme>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854062,
+        "content": "Outline how different combinations of machines and ticket offices can be simulated using the data collected.",
+        "markscheme": "### Method #1\n\n- Collect data on the number of machines and ticket offices available <marks>1 mark</marks>\n- Collect data on the arrival rate of customers and service rates <marks>1 mark</marks>\n- Use a queueing model or simulation software to model different combinations of machines and ticket offices <marks>1 mark</marks>\n\n### Method #2\n\n- Develop a computer simulation program to model the ticket office scenario <marks>1 mark</marks>\n- Input data on the number of machines, ticket offices, arrival rates, and service rates <marks>1 mark</marks>\n- Run the simulation with different combinations of machines and ticket offices to analyze performance metrics like waiting times and queue lengths <marks>1 mark</marks>\n\n<note>Maximum 3 marks</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854063,
+        "content": "Suggest one criterion which could be used to compare the results of the simulations.",
+        "markscheme": "### Method #1\n\n<marks>1 mark</marks> for suggesting a criterion related to the accuracy or realism of the simulation, such as:\n- How closely the simulated flight dynamics match real-world conditions\n- The level of detail or fidelity in rendering the 3D landscape\n\n<marks>1 mark</marks> for suggesting a criterion related to the performance or efficiency of the simulation, such as:\n- The frame rate or smoothness of the rendered visuals\n- The computational resources (CPU, GPU, memory) required to run the simulation in real-time\n\n### Method #2\n\n<marks>1 mark</marks> for suggesting a criterion related to the user experience or training effectiveness, such as:\n- How immersive or realistic the simulation feels to the pilot\n- The ability of the simulation to accurately recreate challenging flight scenarios\n\n<marks>1 mark</marks> for suggesting a criterion related to the flexibility or customizability of the simulation, such as:\n- The ability to easily modify terrain, weather conditions, or other variables\n- The range of aircraft models or configurations that can be simulated\n\n<examTip>Remember to focus your criterion on aspects that are relevant to evaluating and comparing the performance or quality of the flight simulations.</examTip>5d:T423,Award [2 marks] for describing how the software is used and [2 marks] for correct calculations. Spreadsheet is most likely to be used (the only one compulsory in the guide) but accept any suitable software reference.\n\nExample: (using a spreadsheet, description or illustration)\nConstruct column headings to show dose number (day and time) and amount of dose given (calculated from age and weight);\nAmount in blood at the moment in one (last) column;\nFirst dose entered is the first amount;\nFrom second dose onwards;\n$(\\\text{amount})=(\\\text{first dose})+(0.2 \\\times(\\\text{previous amount}))$;\nCopy down to last dose;\n\n| Dose # | Dose Given | Amount in Blood |\n| :--- | :--- | :--- |\n| 1 | D | = B2 |\n| 2 | D | $= B2+0.2*C2$ |\n| 3 | D | (copy down) |\n| 4 | D | etc. |\n\nExample: (using Insightmaker.com - a free simulation download)\nSet [initial] to dose calculated from weight and age;\nSet variable [amount] to initial dose;\nSet equation to [initial] $+0.2^{*}$ [amount];\nNumber of simulations $=29$ (accept 30);\nRun simulation to see graph or table of amounts;5e:T5e5,### Method #1\n\nSupervised learning of a genetic algorithm could be used to support the way NPCs learn as follows:\n\n- Start with a set of \"units\" (here, NPCs) with some predetermined code/behaviour with added randomness / genetic algorithms work successively towards a solution from a starting point <marks>1 mark</marks>\n- Apply a process of selection to the units, so that the probability of survival depends on their success against some predetermined criteria <marks>1 mark</marks>\n- Supervised learning has training data with a known set of responses to a known set of problems <marks>1 mark</marks>\n\n$$\n\\\text{The fitness function (defined by the programmers) limits the adaptability}\\\\\n\\\text{of a given population of NPCs to the skills or tasks defined by the fitness function}\n$$\n<marks>1 mark</marks>\n\n- A _(fitness) function_ is used to measure the effectiveness of a solution / offspring (respawned NPCs) are evaluated using a fitness function <marks>1 mark</marks>\n- The best solutions are retained / worse solutions are discarded / the most adaptive NPCs will remain in the population and others removed (die) <marks>1 mark</marks>\n- The retained solutions are mutated (randomness) to generate another set of solutions / retained NPCs are mutated and respawned / recloned <marks>1 mark</marks>\n- This process is repeated until the best solution is identified / repeated until the most adaptable NPC model is identified <marks>1 mark</marks>\n\n<note>Accept other reasonable reasons or examples</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 854064,
+        "content": "Discuss the validity of using the simulations of this station to install ticket systems in other stations.",
+        "markscheme": "Award up to <marks>4 marks</marks> for a relevant discussion. For example:\n\n- The simulation may not be valid for other stations as each station layout is different <marks>1</marks>\n- Factors such as passenger flow, entrance/exit locations, and station size may vary <marks>1</marks>\n$$\n\\text{Therefore, separate simulations would be needed for each station} \\\\\n\\text{to accurately model the ticket system requirements} \\\\ <marks>1</marks>\n$$\n- However, the same underlying simulation principles/software could be used <marks>1</marks>\n- With appropriate adjustments made for the specific station layout and conditions\n\n<note>Do not award marks for simply stating it is valid/not valid without justification</note>",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 764866,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-science-16M.2.SL.TZ0.5"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "a53cfd2b-721f-4721-aa7a-0566903557b5",
+    "specification": "A virtual assistant app uses a genetic algorithm to suggest personalized workout routines based on user feedback.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458625,
+        "content": "Define a genetic algorithm and explain how it can be used to personalize workout suggestions.",
+        "markscheme": "- A genetic algorithm is an optimization method inspired by natural selection that searches for optimal solutions by evolving populations of suggestions <marks>1 mark</marks>\n\n- Begins with a variety of workout routines, each assigned different fitness scores based on user satisfaction and uses feedback as fitness criteria <marks>1 mark</marks>\n\n- Uses crossover and mutation operations to create new routines by combining successful elements, introducing variation to prevent stagnation <marks>1 mark</marks>\n\n- Evolves towards more effective workout plans as users provide more feedback, continuously adapting to user preferences <marks>1 mark</marks>\n\n<note>Award marks for clear understanding of genetic algorithms and their application to workout personalization</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458626,
+        "content": "Identify one limitation of using a genetic algorithm in this context.",
+        "markscheme": "- High computational cost due to repeated evaluations; demands substantial processing for each new generation <marks>1 mark</marks>\n\n- May take multiple iterations to reach optimal solutions; requires time to fully personalize suggestions <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 859371,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "abbf4da6-d783-474c-974d-ef1db2a2ddf1",
+    "specification": "The amount of an antibiotic medicine given to a patient in each dose depends on the weight, in kg, and the age of the patient at the start of the treatment. The amount to be given to different patients is calculated as follows: | Age | Amount of medicine per kg |\n| :--- | :--- |\n| 18-40 | 1.50 mg |\n| 41-60 | 1.75 mg |\n| over 60 | 2 mg |",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331077,
+        "content": "Calculate the amount in each dose to be given to a patient who is 20 years old and weighs 50 kg.",
+        "markscheme": "$$50 \\times 1.5=75 \\mathrm{mg}$;",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331078,
+        "content": "State the variables and calculation needed to model the amount required for a patient.",
+        "markscheme": "Award [1 mark] for the variables and [1 mark] for the calculation.\n\nVariables: age, weight, amount;\nCalculation: $(\\text{total amount})=(\\text{weight}) \\times (\\text{amount per kg for their age group})$;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331079,
+        "content": "Construct an algorithm that uses this model to create a list of days, times and amount in each dose to be taken by a patient, assuming that the first dose is given at 8:00 on the morning of day1. The list should refer to the dates as day1, day 2 etc and the times should be in 24-hour format.",
+        "markscheme": "Award marks as follows, up to [4 marks max].\n\nAward [1 mark] for correct inputs.\nAward [1 mark] for calculating amount.\nAward [1 mark] for correct day loop.\nAward [1 mark] for correct time loop.\n\nExample:\ninput weight, age\ncalculate amount\noutput amount, \"to be taken at these times\"\nloop day from 1 to 10\n    output day\n    loop time from 0 to 2\n        output 8 + time*8\n    end loop\nend loop",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331080,
+        "content": "With reference to any software with which you are familiar, explain how a model could be constructed to calculate the amount of medicine in the blood of a particular patient immediately after each amount is given.",
+        "markscheme": "$5d",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331081,
+        "content": "Identify the effect of input errors that could occur in this model.",
+        "markscheme": "Award [1 mark max].\n\nInput errors that could occur are age category and weight.\n\nExample:\nIf input age was not within the categories due to mistyping then no dose would be given;\nIf weight was wrongly measured or rounded then the wrong dose could be given;",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331082,
+        "content": "Suggest a suitable way of checking the accuracy of the model.",
+        "markscheme": "By measuring medicine levels in the blood at each dosage;\n\nAnd calculating/checking with the results expected from software;\nErrors in the input or in the model can be identified;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1158011,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-14N.2.SL.TZ0.4"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b24b717e-2cd6-41f0-915d-4ff909cd49a0",
+    "specification": "Genetic algorithms are used to influence the behaviour of non-playing characters (NPCs) in role-playing games (RPGs). NPCs are computer-controlled characters that the player interacts with but does not control.\n\nA series of generic NPCs are being developed for use in any multi-player RPG. The environmental and social interactions of these NPCs are being developed using supervised learning and will continue to develop as the game is played.\n\nOnce NPCs have completed their supervised training, they are placed in a dynamic game environment. Each NPC learns to adapt its behaviour to its environment.\n\nAt this stage of the training, NPCs will not be verbally communicating with other characters in their environment.",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853970,
+        "content": "The last stage of NPC development is verbal communication with player characters and other NPCs. To assist with this process, it was decided to explore research related to chatbots.\n\nExplain the benefits of giving NPCs the functionality of chatbots.",
+        "markscheme": "### Explanation\n\n- Chatbots are designed to output language in response to human language <marks>1 mark</marks>\n- Most NPC conversations are scripted speeches/repetitive, so using chatbots will add more realism to the game <marks>1 mark</marks>\n- NPCs could verbally communicate in script or sound form <marks>1 mark</marks>\n- There would still need to be some hardcoded responses that relate to the game storyline <marks>1 mark</marks>\n\n<note>Award [4 max]</note>\n\n<commonMistake>Natural language processing (NLP) could be applied to chatbot conversations</commonMistake>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853971,
+        "content": "Explain how supervised learning of a genetic algorithm could be used to support the way NPCs learn.",
+        "markscheme": "### Method #1\n\nSupervised learning of a genetic algorithm could be used to support the way NPCs learn as follows:\n\n- Start with a set of \"units\" (here, NPCs) with some predetermined code/behaviour with added randomness / genetic algorithms work successively towards a solution from a starting point <marks>1 mark</marks>\n- Apply a process of selection to the units, so that the probability of survival depends on their success against some predetermined criteria <marks>1 mark</marks>\n- Supervised learning has training data with a known set of responses to a known set of problems <marks>1 mark</marks>\n\n$$\n\\\text{The fitness function (defined by the programmers) limits the adaptability}\\\\\n\\\text{of a given population of NPCs to the skills or tasks defined by the fitness function}\n$$\n<marks>1 mark</marks>\n\n- A _(fitness) function_ is used to measure the effectiveness of a solution / offspring (respawned NPCs) are evaluated using a fitness function <marks>1 mark</marks>\n- The best solutions are retained / worse solutions are discarded / the most adaptive NPCs will remain in the population and others removed (die) <marks>1 mark</marks>\n- The retained solutions are mutated (randomness) to generate another set of solutions / retained NPCs are mutated and respawned / recloned <marks>1 mark</marks>\n- This process is repeated until the best solution is identified / repeated until the most adaptable NPC model is identified <marks>1 mark</marks>\n\n<note>Accept other reasonable reasons or examples</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853972,
+        "content": "Outline **two** advantages of developing NPCs using genetic algorithms.",
+        "markscheme": "### Advantage 1\nNo need to anticipate and code in advance the reactions that NPCs need to display; <marks>2 marks</marks>\nsince the supervised training will ensure the characters can adapt their responses;\n\n### Advantage 2\nSave programmers development time; <marks>2 marks</marks>\nbecause NPCs can be used in similar RPG games;\n\nOR\n\n### Advantage 2\nProvides greater game realism; <marks>2 marks</marks>\nNPC characters would evolve to behave more like real people;\n\nOR\n\n### Advantage 2\nNPCs would remember previous encounters with players; <marks>2 marks</marks>\nthus, altering their gameplay rather than running through a loop;",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853973,
+        "content": "Describe the way an NPC in a game could adapt its behaviour when moving and interacting with its environment.",
+        "markscheme": "### Method #1\n\nThe NPC makes a random set of moves; <marks>1 mark</marks>  \nRecords the location/identity of objects relative to its current position; <marks>1 mark</marks>  \nBuilding up a map of identifyable surrounding objects; <marks>1 mark</marks>  \n\nThis is repeated until all objects in the space have been placed in distance and direction from a starting point; <marks>1 mark</marks>  \nThe NPC would learn how to react to the object (e.g. swim in a river / walk on a path); <marks>1 mark</marks>  \nNPC would learn where it could walk and where it could not (e.g. river would need to be avoided); <marks>1 mark</marks>  \n\n<note>Maximum 4 marks for this method</note>\n\n### Method #2\n\nNPCs that die could be regenerated from ones that had avoided dying up to that point in the game; <marks>1 mark</marks>  \nNPC would adapt to a changing environment e.g. a house built in a game; <marks>1 mark</marks>  \n\n<note>Maximum 2 marks for this method</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1149218,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.HL.TZ0.8"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "b6fd74db-9aa9-4395-99ae-38c4f7daf69b",
+    "specification": "A travel company uses a genetic algorithm to optimize flight schedules across different airports.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 853933,
+        "content": "Define a genetic algorithm and describe its main components.",
+        "markscheme": "- Genetic algorithm is an optimization technique that mimics natural selection and evolution <marks>1 mark</marks>\n\n- Population consists of potential solutions encoded as chromosomes/strings <marks>1 mark</marks>\n\n- Fitness function evaluates how well each solution performs relative to the optimization goal <marks>1 mark</marks>\n\n- New solutions are generated through:\n  - Crossover: combining parts of two parent solutions\n  - Mutation: random changes to maintain diversity\n<marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853934,
+        "content": "Explain two benefits of using a genetic algorithm to optimize flight schedules.",
+        "markscheme": "- Can find near-optimal solutions faster than traditional methods, reducing time needed for complex decision-making <marks>1 mark</marks>\n\n- Adapts dynamically to changing variables like weather and adjusts automatically to real-time conditions <marks>1 mark</marks>\n\n- Helps reduce delays by optimizing scheduling constraints and minimizes layovers/waiting times <marks>1 mark</marks>\n\n- Efficiently handles complex, large-scale data, improving overall system efficiency <marks>1 mark</marks>\n\n<note>Award marks for any two valid benefits with explanations</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 853935,
+        "content": "Describe one limitation of genetic algorithms in this scenario.",
+        "markscheme": "- High computational cost as algorithm complexity increases; may not always find the global optimal solution <marks>1 mark</marks>\n\n- Requires careful tuning of parameters to avoid premature convergence; risk of converging on suboptimal results <marks>1 mark</marks>\n\n- Difficult to interpret or adjust manually due to complex parameter interactions <marks>1 mark</marks>\n\n<note>Any one limitation with explanation required for full marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 764820,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "ba3b1599-68c6-4dde-9867-a1954165d6e7",
+    "specification": "A streaming service uses a neural network to recommend movies to users.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458601,
+        "content": "Explain how a neural network could use user ratings to improve recommendations.",
+        "markscheme": "- Uses user ratings to identify patterns in preferences and clusters users with similar rating patterns <marks>1 mark</marks>\n\n- Recommends content based on past ratings and learns correlations between preferred genres/attributes <marks>1 mark</marks>\n\n- Adapts recommendations over time as user preferences change and recognizes evolving viewing habits <marks>1 mark</marks>\n\n- Improves relevance of recommendations through personalization, leading to increased user engagement and satisfaction <marks>1 mark</marks>\n\n<note>Award marks for any reasonable explanation of how neural networks use ratings data to improve recommendations</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458602,
+        "content": "Outline two potential ethical issues with personalized recommendations.",
+        "markscheme": "- Risk of creating echo chambers and limiting content diversity, which may reinforce existing preferences <marks>1 mark</marks>\n\n- Potential exploitation of user preferences for profit and reduced privacy, leading to data misuse concerns <marks>1 mark</marks>\n\n- Can reinforce biases present in historical data, causing biases to persist in recommendations <marks>1 mark</marks>\n\n- Over-reliance on AI decisions may reduce user autonomy, making users feel their choices are constrained <marks>1 mark</marks>\n\n<note>Award marks for any two valid ethical issues with appropriate explanation</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 863526,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d5bab63c-8fa2-4d52-8d99-dfc9e2eaee7d",
+    "specification": "A banking institution uses neural networks to predict loan defaults based on customer data.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458590,
+        "content": "Define a neural network and outline the function of the hidden layer.",
+        "markscheme": "- Neural network is a computational model that simulates human brain function with interconnected nodes <marks>1 mark</marks>\n\n- Input layer processes raw data and takes in multiple data features <marks>1 mark</marks>\n\n- Hidden layer transforms input into patterns for classification and creates deeper connections among data points <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458591,
+        "content": "Explain how the output layer is used to determine the likelihood of loan default.",
+        "markscheme": "- Output layer combines weights and biases to produce probability scores <marks>1 mark</marks>\n\n- Outputs a probability score indicating default risk and provides risk classification for decision-making <marks>1 mark</marks>\n\n- Higher scores indicate higher likelihood of default, helping banks identify high-risk clients <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458592,
+        "content": "Identify two ethical concerns that may arise from using neural networks for this purpose.",
+        "markscheme": "- Potential for biased predictions based on training data leading to unfair categorization of certain demographics <marks>1 mark</marks>\n\n- Risk of discrimination against groups and potential legal consequences if bias is detected <marks>1 mark</marks>\n\n- Lack of transparency in decision-making process, making it difficult for users to understand how decisions are made <marks>1 mark</marks>\n\n- Privacy concerns regarding use of sensitive data and potential violation of customer trust through data misuse <marks>1 mark</marks>\n\n<note>Award marks for any two valid ethical concerns with explanation</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 868941,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d5e6753c-2608-4488-b9ba-9a25e07aae4f",
+    "specification": "A logistics company uses genetic algorithms to optimize delivery routes.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458603,
+        "content": "Define mutation in the context of genetic algorithms.",
+        "markscheme": "- Mutation introduces variation into solutions, creates diversity among routes <marks>1 mark</marks>\n\n- Helps avoid local optima by generating new possibilities and prevents stagnation in similar solutions <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458604,
+        "content": "Explain two advantages of using genetic algorithms for route optimization.",
+        "markscheme": "- Can quickly find optimal routes among multiple options and speed up routing decisions <marks>1 mark</marks>\n\n- Adaptable to changing conditions like traffic with real-time adjustment capability <marks>1 mark</marks>\n\n- Reduces operational costs by improving efficiency and minimizing fuel consumption <marks>1 mark</marks>\n\n- Able to handle complex route structures and simplify intricate delivery schedules that are challenging for traditional algorithms <marks>1 mark</marks>\n\n<note>Any two of these advantages are sufficient for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 805125,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e588392d-08fe-464d-8f90-04ea7f27afef",
+    "specification": "An e-commerce platform uses unsupervised learning to recommend products to customers.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458595,
+        "content": "Describe unsupervised learning and give one example of its use in product recommendation.",
+        "markscheme": "- Unsupervised learning uses data without predefined labels; learns from patterns rather than labels <marks>1 mark</marks>\n\n- Clusters data to identify patterns or groups; detects similarities among users <marks>1 mark</marks>\n\n- Example: grouping customers with similar browsing behaviors for targeted recommendations OR clustering products based on co-purchase patterns <marks>1 mark</marks>\n\n<note>Accept any reasonable example of unsupervised learning in product recommendation context</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458596,
+        "content": "Outline two benefits of using unsupervised learning for recommendations.",
+        "markscheme": "- Helps identify patterns in customer preferences without labeled data / learns autonomously from user behavior <marks>1 mark</marks>\n\n- Can suggest new products that users haven't previously considered / finds unexpected correlations <marks>1 mark</marks>\n\n- Adapts automatically as customer behavior changes / adjusts recommendations based on updated preferences <marks>1 mark</marks>\n\n- Reduces dependency on manual data labeling / lower cost in data preparation <marks>1 mark</marks>\n\n<note>Accept any two valid benefits with explanation</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 872060,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f6b8effb-d66e-45c0-873c-6fe45907801f",
+    "specification": "A university is developing a chatbot to answer student questions using supervised machine learning.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458593,
+        "content": "Define supervised learning and describe how it is used in training chatbots.",
+        "markscheme": "- Supervised learning involves training with labeled data where dataset includes question-answer pairs <marks>1 mark</marks>\n\n- Chatbots learn responses based on predefined question-answer pairs and establishes a baseline response accuracy <marks>1 mark</marks>\n\n- Improves accuracy in recognizing and responding to questions, enhancing chatbot reliability <marks>1 mark</marks>\n\n<note>Award marks for each clear point about supervised learning and its application to chatbots</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458594,
+        "content": "Explain one advantage and one disadvantage of using supervised learning for this chatbot.",
+        "markscheme": "- Advantage:\n  - Ensures accurate responses for common questions / improves response speed <marks>1 mark</marks>\n  - Can be continuously updated with new data / allows for customization based on university needs <marks>1 mark</marks>\n\n- Disadvantage:\n  - Limited to recognizing questions similar to trained data / may struggle with unusual questions <marks>1 mark</marks>\n  - Requires a large labeled dataset for effective training / high time and resource investment <marks>1 mark</marks>\n\n<note>Award marks for any reasonable advantage/disadvantage related to supervised learning in chatbots</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 811507,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f892cb39-5c81-45c2-9227-c1c729f4ed4a",
+    "specification": "An online language learning app uses a probabilistic model for translating idioms across multiple languages.",
+    "questionType": null,
+    "level": "hl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 458621,
+        "content": "Describe two advantages of using a probabilistic approach for translating idiomatic expressions.",
+        "markscheme": "- Probabilistic model enables context-based translation by recognizing common patterns in idiomatic language and identifying probable idioms rather than exact phrases <marks>1 mark</marks>\n\n- System can be quickly updated as new idioms emerge without reprogramming rules, making it adaptable to new expressions across different languages <marks>1 mark</marks>\n\n- Improves accuracy in translating non-literal language by accounting for cultural variations in expressions <marks>1 mark</marks>\n\n- Requires less explicit linguistic knowledge compared to rule-based systems as it relies on historical data patterns <marks>1 mark</marks>\n\n<note>Award up to 2 marks for any two valid advantages</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 458622,
+        "content": "Explain why a rule-based model may struggle with translating idiomatic language.",
+        "markscheme": "- Rule-based models rely on grammatical structures, which may not apply to idioms since idioms don't follow standard grammar rules <marks>1 mark</marks>\n\n- Difficult to program every unique idiom rule for each language as rules would be complex and time-consuming to encode <marks>1 mark</marks>\n\n- Limited ability to handle polysemy (where words have multiple meanings) and struggles with context-specific interpretations <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 811899,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

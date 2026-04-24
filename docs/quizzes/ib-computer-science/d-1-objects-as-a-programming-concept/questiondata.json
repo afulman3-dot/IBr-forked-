@@ -1,0 +1,828 @@
+[
+  {
+    "id": "16965b01-25e3-4c5f-9dfb-65faadc60f15",
+    "specification": "A company provides car parking services in large cities and needs a computer system to keep track of the number of vehicles using its parking areas.\n\nWhen a vehicle arrives, its registration plate is recorded on the system and it is allocated a number that identifies where it should park. When the vehicle leaves, that space is made available for other vehicles to use.\n\nVehicles are identified by their unique registration plate, which is an alphanumeric code of eight characters (e.g. `X1234567`). This is clearly displayed on the vehicle.\n\nA programmer created the classes `ParkingArea`and`Vehicle`to model the above situation.\n\n\tpublic class ParkingArea {  \n    private Vehicle vehicles\\[\\];  \n    private String name;  \n  \n    ParkingArea(String name, int capacity) {  \n        this.name = name;  \n        if (capacity > 300) capacity = 300;  \n        this.vehicles = new Vehicle\\[capacity\\];  \n    }  \n  \n    String getName() {  \n        return name;  \n    }  \n      \n    public int getCapacity() {  \n        return vehicles.length;  \n    }  \n  \n    public int findVehicle(String reg) {  \n        //find where the vehicle is located in the array and  \n        //return the index not yet written  \n    }  \n\t}\n\n\tpublic class Vehicle {  \n    private String registration;  \n    private byte colour;  \n    private boolean broken;  \n  \n    public final static byte BLACK=1;  \n    public final static byte WHITE=2;  \n    public final static byte BLUE=3;  \n    public final static byte RED=4;  \n    public final static byte GREEN=5;  \n    private final static double ADMIN\\_FEE = 3;  \n  \n    public Vehicle() {}  \n  \n    public Vehicle(String registration) {  \n        this.registration = registration;  \n    }  \n    public Vehicle(String registration, byte colour) {  \n        this.registration = registration;  \n        this.colour=colour;  \n    }  \n    public void setBroken(boolean broken) {  \n        this.broken=broken;  \n    }  \n    public void setColour(byte colour) {  \n        this.colour=colour;  \n    }  \n    public boolean getBroken() {  \n        return broken;  \n    }  \n    public String getRegistration() {  \n        return registration;  \n    }  \n    public double pay(int hours) {  \n        // code to return admin fee - only if applicable  \n    }  \n\t}",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852371,
+        "content": "Construct code to create an instance of the `Vehicle`class that has a registration of `X1234567`.",
+        "markscheme": "### Method #1\n\n```java\nVehicle v = new Vehicle(\"X1234567\"); <marks>2 marks</marks>\n```\n\n- <marks>1 mark</marks> for correctly declaring the variable `v` as type `Vehicle`\n- <marks>1 mark</marks> for using the correct constructor with the registration `\"X1234567\"`",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852372,
+        "content": "Outline why it is necessary to use the keyword `this`in the `setBroken`method of the `Vehicle`class.",
+        "markscheme": "To distinguish between the instance variable `broken` and the parameter `broken`:\n- $${\\\\text{this.broken}}$$ refers to the instance variable <marks>A1</marks>\n- `broken` (without `this`) refers to the parameter <marks>A1</marks>\n\n<note>Award [1] if the incorrect technical terms for variables are given but the idea of distinguishing between 2 types of variables with the same name is expressed.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852373,
+        "content": "Construct code that sets the colour of the object created in part (i) as black.",
+        "markscheme": "### Method #1\n\n```java\nv.setColour(Vehicle.BLACK); <marks>A1</marks><marks>A1</marks>\n```\n\n<marks>A1</marks> for calling the correct method on the correct instance variable name\n\n<marks>A1</marks> for using the constant correctly, i.e. Vehicle.BLACK\n\n<note>accept the constant prefixed by the name of the instance instead of the class</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852374,
+        "content": "Describe the relationship between the classes `Vehicle`and `ParkingArea`.",
+        "markscheme": "### Describe the relationship between the classes `Vehicle` and `ParkingArea`\n\nAward <marks>1 mark</marks> for aggregation (accept Composition also);\n\nAward <marks>1 mark</marks> for An instance of ParkingArea can contain Vehicles;\n\nAward <marks>1 mark</marks> for A single ParkingArea can contain between 0 and 300 instances of Vehicle;\n\n<totalMarks>3</totalMarks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852375,
+        "content": "Outline **one** effect of using the modifier `static`when declaring a variable.",
+        "markscheme": "<markscheme>\n### Method #1\n\n- Static variables are associated with the class itself rather than any specific instance of the class <marks>1 mark</marks>\n- All instances of the class share the same static variable <marks>1 mark</marks>\n\n### Method #2\n\n- Static variables are stored in memory only once, regardless of how many instances of the class are created <marks>1 mark</marks>\n- This saves memory compared to non-static variables, which are duplicated for each instance <marks>1 mark</marks>\n\n<note>Award maximum 2 marks</note>\n</markscheme>\n<totalMarks>\n2\n</totalMarks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1166969,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-20N.2.SL.TZ0.10"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "38169280-9246-482c-81e0-0abc6dcc8e11",
+    "specification": "When the number of customers in the supermarket is low, some check-out counters will close. When there are many customers waiting, a new check-out counter will open.\n\nWhen a new check-out counter opens, some customers from the nearest line will choose to move their carts to this check-out counter.\n\nFor this simulation, the assumption is made that every second cart in the old line will move to the new line and the other carts will remain in the original line.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852376,
+        "content": "Outline why the variable `active`in the UML of the class `POSline`was defined as a boolean data type.",
+        "markscheme": "### Method #1\n\nThe variable `active` in the UML of the class `POSline` was defined as a boolean data type because:\n\n- It indicates whether a POS counter is either open (`true`) or closed (`false`). <marks>1 mark</marks>\n- A boolean data type uses the least memory space/one bit to represent this data. <marks>1 mark</marks>\n\n<totalMarks>2</totalMarks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852377,
+        "content": "Construct the code for a method `split`(part of the class `POSsystem`), that takes an existing, non-empty `POSline`as a parameter. It should copy every second cart from the original line into a new line. Afterwards it should delete every second cart from the original line.\n\nAn example call in `POSsystem`would be: `POSline number2 = split(number1)`, where `number1`is an existing `POSline`.\n\nYou may use any method declared or developed.",
+        "markscheme": "Here is the markscheme formatted with LaTeX:\n\n<marks>Award [8 max]</marks>  \n<marks>Award [1]</marks> for a correct method header;  \n<marks>Award [1]</marks> for correctly declaring and returning a new `POSLine` variable;  \n<marks>Award [1]</marks> for attempting to use modulo division / declaring and initialising a flag;  \n<marks>Award [1]</marks> for a loop with one correct terminal condition, including increment of i;  \n<marks>Award [1]</marks> for the second correct loop condition;  \n<marks>Award [1]</marks> for correctly checking that i is odd / checking and setting the flag;  \n<marks>Award [1]</marks> for copying a cart from the original line;  \n<marks>Award [1]</marks> for correctly adding every second cart to the new line;  \n<marks>Award [1]</marks> for a reasonable attempt at removing every second cart;  \n<marks>Award [1]</marks> for correctly removing every second cart from the original line;\n\n```java\npublic POSline split(POSline oldLine){\n   POSline newLine = new POSLine();\n   Cart temp;                            // optional, see below\n   int i=0;\n   boolean remove=false;\n   while((i<20)\\u0026\\u0026(oldLine.getLine(i)!=null)){\n      if (remove) {\n         temp = oldLine.getLine(i);      // can be combined\n         newLine.joinLine(temp);\n      }\n      remove = !remove;\n      i++;\n   }\n   remove=false;\n   while((i<20)\\u0026\\u0026(oldLine.getLine(i)!=null)){\n      if (remove) {\n         temp = oldLine.leaveLine(i)); // shifts carts\n         remove = !remove;\n      }\n      else{\n        i++;\n      }\n   }\n   return newLine;\n}\n```\n\n<note>Example answer using modulo division (MOD):</note>\n\n```java\npublic POSline split(POSLine oldLine){\n   POSLine newLine = new POSLine();\n   int i=0;\n   while((i<20)\\u0026\\u0026(oldLine.getLine(i)!=null)){\n      if (i%2==1) {\n         newLine.joinLine(oldLine.getLine(i));//combined\n      }\n      i++;\n   }\n   while(i>0){                  // must be reverse order\n      if (i%2==1) {\n         temp = oldLine.leaveLine(i);\n      }\n      i--;\n    }\n    return newLine;\n}\n```\n\n<note>Example answer using a flag that combines both copy and remove actions (not anticipated):</note>\n\n```java\npublic POSline split(POSLine oldLine){\n   POSLine newLine = new POSLine();\n   int i=0;\n   boolean flag=false;\n   while((i<20)\\u0026\\u0026(oldLine.getLine(i)!=null)){\n      if (flag) {\n         newLine.joinLine(oldLine.leaveLine(i));\n      }\n      else i++;\n      flag = !flag;\n   }\n   return newLine;\n}\n```",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 8,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852378,
+        "content": "As a result of the simulation, the company has decided to create a new POS system for their supermarkets.\n\nThere have been discussions about adapting existing open source code when developing modules of the new POS system.\n\nDescribe **two** ethical issues that may arise if modules of the new POS system are developed from open source code.",
+        "markscheme": "### Ethical Issue #1\n<marks>2 marks</marks>\n\nOpen source software may have undergone many changes from the original, so adequate testing of the final product must take place to prevent any malfunction that will affect their customers.\n\n### Ethical Issue #2\n<marks>2 marks</marks>\n\nThe use of open-source software means that the code can (more easily) be read/understood/hacked by others, leading to possible data breaches for their customers' information.",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 764435,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-19N.2.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "3eaa6dbc-312c-4a11-8612-5db99e7d03ef",
+    "specification": "An online education platform tracks students and their courses. The platform has a Student class and a Course class.\n````public class Course {\n    private String courseName;\n    private int courseCode;\n    private Student[] enrolledStudents;\n\n    public Course(String courseName, int courseCode, int capacity) {\n        this.courseName = courseName;\n        this.courseCode = courseCode;\n        this.enrolledStudents = new Student[capacity];\n    }\n\n    public void enrollStudent(Student student) {\n        // code to add a student to the enrolledStudents array\n    }\n}\n\npublic class Student {\n    private String studentID;\n    private String name;\n    private boolean activeStatus;\n\n    public Student(String studentID, String name) {\n        this.studentID = studentID;\n        this.name = name;\n        this.activeStatus = true;\n    }\n\n    public String getStudentID() {\n        return studentID;\n    }\n\n    public void setActiveStatus(boolean status) {\n        this.activeStatus = status;\n    }\n}",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459619,
+        "content": "Construct code to create an instance of the Student class with a student ID of \"S12345\" and name \"John Doe\".",
+        "markscheme": "- `Student student` - Creating a variable of type Student <marks>1 mark</marks>\n\n- `new Student(\"S12345\", \"John Doe\")` - Correct instantiation with required parameters <marks>1 mark</marks>\n\n<note>Both parts needed for full marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459620,
+        "content": "Explain the purpose of the ``setActiveStatus`` method in the Student class.",
+        "markscheme": "- `setActiveStatus` method allows changing/updating the Student's enrollment status <marks>1 mark</marks>\n\n- Provides controlled access to modify activeStatus attribute without direct access, demonstrating encapsulation <marks>1 mark</marks>\n\n<note>Both points needed for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459621,
+        "content": "Describe the relationship between the Course and Student classes.",
+        "markscheme": "- Course contains an array of Student objects <marks>1 mark</marks>\n\n- This demonstrates a \"has-a\" relationship (aggregation) <marks>1 mark</marks>\n\n- Course can manage multiple Student instances independently through enrollment <marks>1 mark</marks>\n\n<note>All three points needed for full marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459622,
+        "content": "Outline one benefit of setting Student attributes as private.",
+        "markscheme": "- Private attributes restrict direct access from other classes <marks>1 mark</marks>\n\n- Changes to attributes can only occur through controlled methods (getters/setters) <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 775999,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "54d434a9-43fb-4eb0-bf06-a96074191968",
+    "specification": "",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331020,
+        "content": "Outline the need for higher level languages.",
+        "markscheme": "[2 marks]\n\nAward marks according to the following:\n\n- [1] for identifying improved programmer productivity:\n  - Higher level languages are closer to human language\n  - Programmers find them easier to understand/work with\n  - Process of coding is simpler and more understandable\n  - Saves programmer's time\n  - Ability to create various data structures\n\n- [1] for referencing machine independence:\n  - HLL provides statements (e.g. high level if(...), while(...)) which are not dependent on specific machines\n  - HLL saves programmer from knowing details of computer architecture\n  - No need to use specific machine instructions",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331021,
+        "content": "Explain two benefits of using sub-procedures within a computer program.",
+        "markscheme": "[4 marks]\n\n[2 marks]\n• Explain the usefulness of sub-procedures in any of:\n  - Program organization\n  - Program coding\n  - Program testing\n  - Maintenance\n  - Other valid aspects\n\n[2 marks]\n• Expansion of points such as:\n  - Problems can be divided into smaller, more manageable parts\n  - Enables individual programmers to work on separate components\n  - Allows for modular testing of individual components\n  - Code reusability across different programs\n  - Easier maintenance as changes can be isolated to specific sub-procedures\n  - Facilitates team collaboration with different programmers working on separate modules\n  - Simpler testing process as each sub-procedure can be tested independently\n  - More efficient debugging as issues can be isolated to specific components",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331022,
+        "content": "Identify three characteristics of a collection.",
+        "markscheme": "Award [3 max]\n\nCollections in programming languages:\n\n- Award [1] for data structure implementation/objects/elements of collections\n  - Collections are containers that store discrete values/objects\n  - Usually contain elements of the same type (primitive data or other structures)\n  - Can store objects of different types through references/pointers\n  - Examples include arrays, dictionaries, sets, lists, and trees\n\n- Award [1] for algorithms/methods/callback functions\n  - Collections provide built-in methods for common operations:\n    - Adding/removing elements\n    - Comparing elements\n    - Searching through elements\n    - Organizing/sorting data\n\n- Award [1] for showing that collections reduce programming effort/increase performance\n  - Reduces programming effort by providing pre-implemented data structures\n  - Increases program performance through efficient implementations\n  - Each collection type has specific characteristics and organization methods\n  - Built-in methods optimize common operations",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331023,
+        "content": "Construct in pseudocode an algorithm, using the access methods of a collection, which will iterate through the collection NUMBERS and count how many elements stored in the collection are in the interval [-1,1]. The final answer should be output.",
+        "markscheme": "Award [6 max]\n\nAward [1] for:\n- initialization and for outputting correct result (COUNTER)\n\nAward [1] for:\n- using collection methods\n\nAward [1] for:\n- correct loop\n\nAward [1] for:\n- retrieving a number (ELEMENT) from the collection\n\nAward [1] for:\n- if statement within the loop\n\nAward [1] for:\n- correct condition in if statement and increasing COUNTER if needed\n\nExample answer:\n```\nCOUNTER = 0\nNUMBERS.resetNext()\nloop while NUMBERS.hasNext()\n    ELEMENT = NUMBERS.getNext()\n    if ELEMENT >= -1 and ELEMENT <= 1 then // abs(ELEMENT) <= 1\n        COUNTER = COUNTER + 1\n    end if\nend loop\noutput COUNTER\n```\n\nNote: be flexible over the method names. For example, NUMBERS.getData() is acceptable instead of NUMBERS.getNext().",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 818771,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-18N.1.HL.TZ0.9"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "727be6b3-d406-4bce-b778-7444b72c0c9b",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 852383,
+        "content": "By making reference to any of the classes from 12(a), describe **two** benefits that a programming team would gain from the use of encapsulation.",
+        "markscheme": "### Benefit 1\n\nEncapsulation places all attributes and methods that relate to a particular object/entity together.\n\nFor example, the `Payment` class includes attributes such as the food and drink arrays and methods such as `calculateBill()`. <marks>2 marks</marks>\n\nThis provides a clearer view/understanding of each section of the problem, which can lead to more efficient programming (faster, less errors etc). <marks>1 mark</marks>\n\n### Benefit 2\n\nEncapsulation protects the values of the data stored within the object from (accidental) changes made by other classes. <marks>1 mark</marks>\n\nFor example, the quantity in the `FoodItem` class cannot be altered through another variable called quantity in another class. <marks>1 mark</marks>\n\nThis allows programmers to select any variable names they wish/no restriction on choice of variable names. <marks>1 mark</marks>\n\n<note>Maximum 6 marks</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852384,
+        "content": "Construct a diagram showing the relationships between the `Payment`, `FoodItem`, `DrinkItem`, and `Item`classes. You do not need to include the names of attributes or methods.",
+        "markscheme": "### Method #1\n\n<marks>1 mark</marks>\n$$\n\\begin{array}{c}\n\\text{Payment} \\\\\n\\downarrow \\\\\n\\text{FoodItem} \\qquad \\text{DrinkItem} \\\\\n\\downarrow \\qquad \\downarrow \\\\\n\\text{Item}\n\\end{array}\n$$\n\n<marks>1 mark</marks>\n$$\n\\begin{array}{c}\n\\text{Payment} \\\\\n\\underset{\\text{has a}}{\\longrightarrow} \\text{FoodItem} \\qquad \\underset{\\text{has a}}{\\longrightarrow} \\text{DrinkItem}\n\\end{array}\n$$\n\n<marks>1 mark</marks>\n$$\n\\begin{array}{c}\n\\text{Payment} \\\\\n\\underset{\\text{uses}}{\\longrightarrow} \\text{Item}\n\\end{array}\n$$",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 852385,
+        "content": "The company that owns this restaurant also owns hotels, shops, and a car hire business. The programs that manage the finances of these different businesses include classes similar to the ones shown in this paper.\n\nExplain how inheritance could be used as a tool to both improve the clarity of the design and to reduce the amount of code that needs to be written.",
+        "markscheme": "### Improving Clarity of Design\n\nA base class called `Item` could be created, containing common attributes and methods shared by all items sold across the different businesses (e.g., name, price, description). <marks>1 mark</marks>\n\nSpecific subclasses could then inherit from `Item`, such as `FoodItem`, `DrinkItem`, `HotelRoom`, `ShopProduct`, `CarRental`, etc. <marks>1 mark</marks>\n\nThis hierarchical structure improves clarity by organizing related classes together and separating concerns based on their functionality. <marks>1 mark</marks>\n\n### Reducing Code Duplication\n\nBy inheriting common attributes and methods from the base `Item` class, code duplication is reduced across the subclasses. <marks>1 mark</marks>\n\nAny shared functionality only needs to be written once in the base class, and the subclasses can inherit and reuse that code.\n\n<note>Maximum 4 marks</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1148953,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-17N.2.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8522764d-fc11-4a0e-bc68-0d6af54dba6e",
+    "specification": "A developer is creating an application for a pet shelter. The application has an object representing each animal in the shelter.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459555,
+        "content": "Outline the general nature of an object in the context of this application.",
+        "markscheme": "- An object combines data and functions to represent a real-world entity <marks>1 mark</marks>\n\n- In this case, the object represents an individual animal, with attributes such as name and age and methods like eating or moving <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459556,
+        "content": "Identify two attributes and two methods that might be associated with an animal object.",
+        "markscheme": "- Attributes:\n  - name <marks>1 mark</marks>\n  - breed <marks>1 mark</marks>\n\n- Methods:\n  - feed() <marks>1 mark</marks>\n  - adopt() <marks>1 mark</marks>\n\n<note>Accept any other reasonable attributes (e.g. age, color, weight) or methods (e.g. sleep(), makeSound())</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459557,
+        "content": "Describe one benefit of representing each animal as an object in this application.",
+        "markscheme": "- Improves data organization, as each animal's details and actions are grouped together <marks>1 mark</marks>\n\n- Allows easier maintenance and updates for each animal's information <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 821005,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "8ff73e55-2e41-4deb-ba4e-6c0d16f78afd",
+    "specification": "In a university system, a Course object is related to multiple Student objects. Each student is enrolled in one or more courses.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459564,
+        "content": "Describe the relationship between the Course and Student objects in this scenario.",
+        "markscheme": "- Many-to-many association where each Student can enroll in multiple Courses, and each Course can have multiple Students <marks>1 mark</marks>\n\n- Typically represented with an intermediary class, such as Enrollment <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459565,
+        "content": "Construct a UML class diagram showing Course and Student with an appropriate relationship.",
+        "markscheme": "- Shows Course and Student classes with appropriate attributes (name, ID, etc) <marks>1 mark</marks>\n\n- Correctly depicts many-to-many relationship between Course and Student, typically using an intermediary/junction class <marks>1 mark</marks>\n\n- Relationship is properly labeled as an association with appropriate multiplicity (*, 1..*, or m..n) <marks>1 mark</marks>\n\n<note>Accept any reasonable attributes for Course and Student classes</note>\n\n<note>The intermediary class may be named Enrollment, Registration, or similar</note>\n\n<examTip>Remember to show multiplicity on both ends of the relationship</examTip>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459566,
+        "content": "Explain one benefit of defining clear relationships between objects in a program.",
+        "markscheme": "- Allows better modularity, as each class manages its own responsibilities <marks>1 mark</marks>\n\n- Supports scalability by clarifying how objects will interact as new features are added <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 791541,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "90beb46e-159d-4822-a62e-b0a21ccbdd21",
+    "specification": "A developer is creating a program to model a Hospital system with objects like Doctor, Patient, and Appointment.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459567,
+        "content": "Outline one reason for using multiple related objects to model this hospital system.",
+        "markscheme": "- Helps manage complexity by breaking down the system into focused objects <marks>1 mark</marks>\n\n- Allows each object to represent specific real-world entities, making the system more intuitive <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459568,
+        "content": "Describe two different relationships that might exist between these objects.",
+        "markscheme": "- Association: A Doctor is associated with multiple Appointments <marks>1 mark</marks>\n\n- Composition: A Patient record could contain a list of all related Appointments <marks>1 mark</marks>\n\n- Dependency: Appointment may depend on both Doctor and Patient objects to retrieve medical history <marks>1 mark</marks>\n\n- Aggregation: Hospital is a collection of Doctors <marks>1 mark</marks>\n\n<note>Any two of these relationships are sufficient for full marks</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459569,
+        "content": "Explain why it is beneficial to reduce dependencies between the Doctor and Appointment objects.",
+        "markscheme": "- Reduces system complexity as each object operates independently <marks>1 mark</marks>\n\n- Allows changes in one class without affecting the other, enhancing maintainability <marks>1 mark</marks>\n\n- Supports easier testing by isolating classes <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 757504,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "9deb3117-2148-470e-8489-5d090ad31e1d",
+    "specification": "",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 331119,
+        "content": "Consider the following code fragment\n\n```\nTrain A = new Train(123);\nEngine B = new Engine(7);\nA.addEngine(B);\nWagon C = new Wagon(23);\nA.addWagon(C);\nWagon D = new Wagon(66);\nA.addWagon(D);\nWagon E = new Wagon(71);\nA.addWagon(E);\nA.addEngine(new Engine(9));\n```\n\nDraw the mEngines array after the code fragment has been executed.",
+        "markscheme": "Award [1 mark] for showing the correct engines (7 and 9). Award [1 mark] for showing the engines in the correct order.\n\n| [0] | [1] | [2] | ... |\n| :--- | :--- | :--- | :--- |\n| 7 | 9 |  |  |",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331120,
+        "content": "State the value of mEngineCount after the code fragment has been executed.",
+        "markscheme": "2 ;",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331121,
+        "content": "Draw the mWagons array after both the code fragment above and the code fragment below have been executed.\n\n```\nWagon F = A.removeWagon();\nF = A.removeWagon();\nA.addWagon(new Wagon(214));\n```",
+        "markscheme": "Award [1 mark] for showing the correct Wagons (23 and 214). Award [1 mark] for showing the wagons in the correct order.\n\n| [0] | [1] | [2] | ... |\n| :--- | :--- | :--- | :--- |\n| 23 | 214 |  |  |",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331122,
+        "content": "Construct the getWeight() method in the Wagon class that returns the total combined weight of the parcels currently in the wagon and the wagon itself.",
+        "markscheme": "Award [1 mark] for calling getweight () on parent class.\n\nAward [1 mark] for adding weight of individual parcels in a loop.\nAward [1 mark] for using correct loop index endpoints.\nAward [1 mark] for returning the correct value.\n\nExample:\n\n```\npublic double getWeight()\n    double totalWeight = super.getWeight(); // or totalWeight=32000\n    for(int i=0; i < mParcelCount; i++)\n    {\n        totalWeight += mParcels[i].getWeight();\n    }\n    return totalWeight;\n}\n```",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331123,
+        "content": "Construct the getWeight() method in the Train class that returns the total combined weight of all the parcels, engines and wagons in a train.",
+        "markscheme": "Award [1 mark] for intitializing total weight to zero. Award [1 mark] for correctly adding the weights of all the engines. Award [1 mark] for correctly adding the weights of all the wagons. Award [1 mark] for returning the correct value.\n\n```\nExample:\npublic double getWeight()\n{\n    double totalWeight = 0;\n    for (int i = 0; i < mEngineCount; i++ )\n    {\n        totalWeight += mEngines[i].getWeight();\n    }\n    for (int i = 0; i < mWagonCount; i++ )\n    {\n        totalWeight += mWagons[i].getWeight();\n    }\n    return totalWeight;\n}\n```",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 331124,
+        "content": "Explain why having a getWeight() method in both the Train and Wagon classes does not cause a compiler error, even though the Train class does not inherit from the RollingStock class.",
+        "markscheme": "The compiler can tell which is which;\n\nThe compiler checks to see what class of object the method is being invocated on and therefore choose the correct one; They are in different classes;",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 1157252,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT",
+      "old_question_id": "Computer-Science-14N.2.SL.TZ0.12"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d2377307-1b0a-4fb0-8662-7397022a3c8d",
+    "specification": "In an e-commerce application, a Product object has several attributes, such as name, price, and stock level.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459590,
+        "content": "Explain why different data types are used to represent these attributes.",
+        "markscheme": "- Different data types handle various kinds of data accurately <marks>1 mark</marks>\n\n- Ensures that operations like calculations can be performed correctly <marks>1 mark</marks>\n\n- Helps prevent errors in processing, such as text in numeric fields <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459591,
+        "content": "Describe two data types that could be used for the attributes in this context.",
+        "markscheme": "- String for the name attribute, as it represents text <marks>1 mark</marks>\n\n- Float for price to represent decimal values <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459592,
+        "content": "Explain the impact of using incorrect data types for attributes like price or stock level.",
+        "markscheme": "- Using incorrect data types could prevent calculations, e.g., a string for stock level would make quantity operations impossible <marks>1 mark</marks>\n\n- May result in type errors or inaccurate information displayed to users <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 804442,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "d41b3598-80bd-4f09-b6d8-db8eac73db4f",
+    "specification": "A company manages a system for loaning and returning books in a library. A programmer has created the classes Library and Book to model this situation.\n\n````public class Library {\n    private Book[] books;\n    private String name;\n\n    public Library(String name, int capacity) {\n        this.name = name;\n        this.books = new Book[capacity];\n    }\n\n    public int findBook(String title) {\n        // code to find the book by title goes here\n        return -1; // placeholder\n    }\n\n    public void addBook(Book book) {\n        // code to add book to the array goes here\n    }\n}\n\npublic class Book {\n    private String title;\n    private String author;\n    private boolean checkedOut;\n\n    public Book(String title, String author) {\n        this.title = title;\n        this.author = author;\n        this.checkedOut = false;\n    }\n\n    public String getTitle() {\n        return title;\n    }\n\n    public void setCheckedOut(boolean status) {\n        this.checkedOut = status;\n    }\n}\n",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459596,
+        "content": "Construct code to create an instance of the Book class with the title \"To Kill a Mockingbird\" and author \"Harper Lee\".",
+        "markscheme": "- `Book newBook = new Book(\"To Kill a Mockingbird\", \"Harper Lee\");` <marks>2 marks</marks>\n\n<note>Award 1 mark for correct class instantiation syntax, 1 mark for correct parameter values</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459597,
+        "content": "Explain why it is necessary to use the this keyword in the setCheckedOut method of the Book class.",
+        "markscheme": "- The `this` keyword distinguishes between method parameter and instance variable <marks>1 mark</marks>\n\n- `this.checkedOut` ensures correct reference to instance variable rather than local variable <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459598,
+        "content": "Describe the relationship between the Library and Book classes.",
+        "markscheme": "- Library contains an array of Book objects showing a \"has-a\" relationship <marks>1 mark</marks>\n\n- Library can perform operations (add/remove/find) on Book instances <marks>1 mark</marks>\n\n- Book objects are stored within Library demonstrating aggregation/ownership <marks>1 mark</marks>\n\n<note>Award marks for clear understanding of composition/aggregation relationship between the classes</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459599,
+        "content": "Outline one effect of using the private access modifier on the title attribute in the Book class.",
+        "markscheme": "- The ``private`` modifier restricts direct access to title from outside the Book class <marks>1 mark</marks>\n\n- Title must be accessed via a public getter method, promoting encapsulation <marks>1 mark</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 868621,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e36344a2-ed41-41f9-8b4a-135881168386",
+    "specification": "A teacher wants to track student performance using a program that represents each student as an object.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459558,
+        "content": "Define the terms class and instantiation in the context of object-oriented programming.",
+        "markscheme": "- A class is a blueprint that defines an object's structure and behaviors <marks>1 mark</marks>\n\n- Instantiation is the creation of an individual instance of that class, with its own data <marks>1 mark</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459559,
+        "content": "Explain the difference between an object and an instantiation.",
+        "markscheme": "- An object is the general concept or class template <marks>1 mark</marks>\n\n- Instantiation refers to a specific instance of that class with allocated memory <marks>1 mark</marks>\n\n- Each student is an instantiation of the student class <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459560,
+        "content": "Describe one advantage of using classes to represent students in this application.",
+        "markscheme": "- Classes encapsulate student data and methods in one place, simplifying tracking <marks>1 mark</marks>\n\n- Enables easier updates to data or adding new functionalities <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 807778,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "f0b6a890-0efc-47fa-b878-42dd2c7d11c8",
+    "specification": "A MusicPlayer application has classes for Playlist, Song, and User.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-2",
+    "subjectId": 292,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-computer-science",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 459593,
+        "content": "Construct a UML diagram for the Playlist class with two attributes and one method.",
+        "markscheme": "- Class name \"Playlist\" shown at top of diagram in correct UML format <marks>1 mark</marks>\n\n- Two attributes shown correctly:\n  - title: String\n  - songCount: Integer\n<marks>1 mark</marks>\n\n- Method shown correctly:\n  - addSong(): void\n<marks>1 mark</marks>\n\n<note>Diagram must use proper UML notation with compartments separated by lines</note>\n\n<examTip>Remember to include data types for attributes and return type for methods</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459594,
+        "content": "Describe how the User and Playlist classes might interact in this application.",
+        "markscheme": "- User class can create/modify Playlist objects by adding/removing songs <marks>1 mark</marks>\n\n- Playlists are associated with user preferences allowing customization of music experience <marks>1 mark</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 459595,
+        "content": "Outline one benefit of using a UML diagram in designing this application.",
+        "markscheme": "- Simplifies planning by providing a clear visual structure of object relationships <marks>1 mark</marks>\n\n- Aids developers in understanding object interactions, improving design accuracy <marks>1 mark</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 874212,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  }
+]

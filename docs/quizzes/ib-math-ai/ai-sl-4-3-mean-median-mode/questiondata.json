@@ -1,0 +1,262 @@
+[
+  {
+    "id": "4a4fbfbe-0555-42a1-867e-594539192124",
+    "specification": "The continuous random variable $X$ has a probability density function given by\n\n$$\nf(x) = \\begin{cases} k \\sin \\left( \\dfrac{\\pi x}{6} \\right), & 0 \\leqslant x \\leqslant 6 \\\\ 0, & \\text{otherwise} \\end{cases}\n$$",
+    "questionType": "LA",
+    "level": "hl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067619,
+        "content": "Find the value of $k$.",
+        "markscheme": "<note>This question is from an exam for a previous syllabus, and may contain minor differences in marking or structure.</note>\n\n- Attempt to equate integral to 1 (may appear later): $k \\displaystyle\\int_0^6 \\sin \\left( \\dfrac{\\pi x}{6} \\right) \\text{d}x = 1$ <marks>M1</marks>\n\n- Correct integration: $k \\left[ -\\dfrac{6}{\\pi} \\cos \\left( \\dfrac{\\pi x}{6} \\right) \\right]_0^6 = 1$ <marks>A1</marks>\n\n- Substitute limits: $-\\dfrac{6}{\\pi}(-1 - 1) = \\dfrac{1}{k}$ <marks>M1</marks>\n\n- State final answer: $k = \\dfrac{\\pi}{12}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067620,
+        "content": "By considering the graph of $f$, write down the mean of $X$.",
+        "markscheme": "- State the mean: $3$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067621,
+        "content": "By considering the graph of $f$, write down the median of $X$.",
+        "markscheme": "- State the median: $3$ <marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067622,
+        "content": "By considering the graph of $f$, write down the mode of $X$.",
+        "markscheme": "- State the mode: $3$ <marks>A1</marks>\n\n1 mark total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067623,
+        "content": "Show that $P(0 \\leqslant X \\leqslant 2) = \\dfrac{1}{4}$.",
+        "markscheme": "- Attempt to set up the integral: $\\dfrac{\\pi}{12} \\displaystyle\\int_0^2 \\sin \\left( \\dfrac{\\pi x}{6} \\right) \\text{d}x$ <marks>M1</marks>\n\n- Correct integration: $= \\dfrac{\\pi}{12} \\left[ -\\dfrac{6}{\\pi} \\cos \\left( \\dfrac{\\pi x}{6} \\right) \\right]_0^2$ <marks>A1</marks>\n\n- Substitute limits: $\\dfrac{\\pi}{12} \\left[ -\\dfrac{6}{\\pi} \\left( \\cos \\dfrac{\\pi}{3} - 1 \\right) \\right]$ <marks>M1</marks>\n\n- Show the result: $= \\dfrac{1}{4}$ <marks>AG</marks>\n\n4 marks total\n\n<note>Accept without the $\\frac{\\pi}{12}$ at the first stage if it is added later.</note>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067624,
+        "content": "Hence state the interquartile range of $X$.",
+        "markscheme": "- State $Q_1$ from Part 5: $Q_1 = 2$ <marks>A1</marks>\n\n- Use symmetry about $x = 3$ to find $Q_3$: $Q_3 = 4$ <marks>A1</marks>\n\n- Calculate interquartile range: $4 - 2 = 2$ <marks>A1</marks>\n\n3 marks total",
+        "order": 5,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067625,
+        "content": "Calculate $P(X \\leqslant 4 \\mid X \\geqslant 3)$.",
+        "markscheme": "- Use conditional probability formula: $P(X \\leqslant 4 \\mid X \\geqslant 3) = \\dfrac{P(3 \\leqslant X \\leqslant 4)}{P(X \\geqslant 3)}$\n\n- Substitute values: $= \\dfrac{1/4}{1/2}$ <marks>M1</marks>\n\n- Calculate final answer: $= \\dfrac{1}{2}$ <marks>A1</marks>\n\n2 marks total",
+        "order": 6,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456604,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "6a509612-3fe7-4443-bb98-756b530de7da",
+    "specification": "<div class='specification'><p>Deb used a thermometer to record the maximum daily temperature over ten consecutive days. Her results, in degrees Celsius (${}^\\circ\\text{C}$), are shown below.</p><p style='text-align: center;'>$14, 15, 14, 11, 10, 9, 14, 15, 16, 13$</p><p style='text-align: left;'>For this data set, find the value of</p></div>",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1068013,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>the mode.</p></div>",
+        "markscheme": "- $14$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068014,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>the mean.</p></div>",
+        "markscheme": "- Attempt to find the mean: $\\frac{14+15+\\dots}{10}$ <marks>M1</marks>\n- $13.1$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1068015,
+        "content": "<div class='question' style='padding-left: 20px; padding-right: 20px;'><p>the standard deviation.</p></div>",
+        "markscheme": "- $2.21$ $(2.21133\\dots)$ <marks>A1</marks>\n\n1 mark total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456752,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b424512b-fa12-4943-a06e-cb52ba14684e",
+    "specification": "<p>A set of data consists of five numbers $x_1, x_2, x_3, x_4, x_5$ which have been placed in ascending order.</p>",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069964,
+        "content": "<p>Recalling definitions, such as the Lower Quartile is the $\\frac{n + 1}{4}$th piece of data with the data placed in order, find an expression for the Interquartile Range.</p>",
+        "markscheme": "<ul>\n<li>State the expressions for Lower and Upper Quartiles: $LQ = \\frac{x_1 + x_2}{2}$, $UQ = \\frac{x_4 + x_5}{2}$ <marks>M1</marks></li>\n<li>State the expression for Interquartile Range: $IQR = \\frac{x_4 + x_5 - x_1 - x_2}{2}$ <marks>A1</marks></li>\n</ul>\n<p>2 marks total</p>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069965,
+        "content": "<p>Hence, show that a data set with only 5 numbers in it cannot have any outliers.</p>",
+        "markscheme": "<ul>\n<li>Check for upper outliers using $UQ + 1.5IQR$: $1.25x_4 + 1.25x_5 - 0.75x_1 - 0.75x_2 \\ge x_5$ <marks>M1 A1</marks></li>\n<li>Justify the inequality: Since $1.25x_4 + 0.25x_5 \\ge 0.75x_1 + 0.75x_2$ due to the ascending order. <marks>R1</marks></li>\n<li>Check for lower outliers using $LQ - 1.5IQR$: $1.25x_1 + 1.25x_2 - 0.75x_4 - 0.75x_5 \\le x_1$ <marks>M1 A1</marks></li>\n<li>Justify the inequality: Since $0.25x_1 + 1.25x_2 \\le 0.75x_4 + 0.75x_5$ due to the ascending order.</li>\n<li>Conclude that there are no outliers for a data set of 5 numbers. <marks>AG</marks></li>\n</ul>\n<p>5 marks total</p>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1069966,
+        "content": "<p>Give an example of a set of data with 7 numbers in it that does have an outlier, justify this fact by stating the Interquartile Range.</p>",
+        "markscheme": "<ul>\n<li>Provide a valid example data set: e.g. $1, 2, 3, 4, 5, 6, 100$ <marks>A1</marks></li>\n<li>Calculate the Interquartile Range: $IQR = 4$ <marks>A1</marks></li>\n</ul>\n<p>2 marks total</p>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457480,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "bb592c1a-b33f-4834-9aa0-05eb42f41783",
+    "specification": "<p>Each month the number of days of rain in Cardiff is recorded.<br>The following data was collected over a period of 10 months.</p><p style=\"text-align: center;\">$$11 \\quad 13 \\quad 8 \\quad 11 \\quad 8 \\quad 7 \\quad 8 \\quad 14 \\quad x \\quad 15$$</p><p>For these data the <strong>median</strong> number of days of rain per month is $10$.</p>",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 289,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-ai",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1070109,
+        "content": "<p>Find the value of $x$.</p>",
+        "markscheme": "<ul>\n<li>Attempt to substitute into median formula: $\\frac{x + 11}{2} = 10$ <marks>M1</marks></li>\n</ul>\n<p><strong>Note:</strong> Award <marks>M1</marks> for correct substitution into median formula or for arranging the 9 known values into ascending/descending order to identify the position of $x$.</p>\n<ul>\n<li>$x = 9$ <marks>A1</marks></li>\n</ul>\n<p>2 marks total</p>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070110,
+        "content": "<p>Find the standard deviation.</p>",
+        "markscheme": "<ul>\n<li>$2.69$ ($2.69072\\dots$) <marks>A2</marks></li>\n</ul>\n<p><strong>Note:</strong> Follow through from part (a).</p>\n<p>2 marks total</p>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1070111,
+        "content": "<p>Find the interquartile range.</p>",
+        "markscheme": "<ul>\n<li>Attempt to calculate interquartile range: $13 - 8$ <marks>M1</marks></li>\n</ul>\n<p><strong>Note:</strong> Award <marks>M1</marks> for $13$ and $8$ seen.</p>\n<ul>\n<li>$5$ <marks>A1</marks></li>\n</ul>\n<p><strong>Note:</strong> Follow through from part (a).</p>\n<p>2 marks total</p>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457532,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  }
+]

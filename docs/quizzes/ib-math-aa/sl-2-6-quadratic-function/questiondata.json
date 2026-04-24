@@ -1,0 +1,2842 @@
+[
+  {
+    "id": "ace9708c-1c60-41fc-88df-172f51d9765a",
+    "specification": "Let $f(x)=n x^{2}-3 n x$, where $x \\in \\mathbb{R}$ and $n \\in \\mathbb{R}$. The line $y=5 x-20$ intersects the graph of $f$ at exactly one point.\n\nThe function $f$ can be expressed in the form $f(x)=5(x-p)(x-q)$, where $p, q \\in \\mathbb{R}$.\nThe function $f$ can also be expressed in the form $f(x)=5(x-h)^{2}+k$, where $h, k \\in \\mathbb{R}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1000592,
+        "content": "Show that $n=5$.",
+        "markscheme": "- Equate $f(x)$ to line: $n x^{2}-3 n x=5 x-20$ <marks> M1 </marks>\n- Form quadratic: $n x^{2}-(3 n+5) x+20=0$\n- Recognize $\\Delta=0$ <marks> M1 </marks>\n- Discriminant: $(3 n+5)^{2}-80 n=9 n^{2}-50 n+25$\n- Solve: $9 n^{2}-50 n+25=0 \\Longrightarrow n=5, \\frac{5}{9}$ <marks> A1 </marks>\n- Reject $n=\\frac{5}{9}$ (e.g., doesn't match factored form)\n- Conclude $n=5$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000593,
+        "content": "Find the value of $p$ and the value of $q$.",
+        "markscheme": "- Factorize: $5 x^{2}-15 x=5 x(x-3)$ <marks> M1 </marks>\n- $p=0, q=3$ (or vice versa) <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000594,
+        "content": "Find the value of $h$ and the value of $k$.",
+        "markscheme": "- Attempt vertex form: $5\\left(x^{2}-3 x\\right)$ <marks> M1 </marks>\n- Complete square: $5\\left(x-\\frac{3}{2}\\right)^{2}-\\frac{45}{4}$ <marks> A1 </marks>\n- $h=\\frac{3}{2}, k=-\\frac{45}{4}$ <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326588,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d5011d5d-5188-4bbd-b615-42ab13c4db16",
+    "specification": "The quadratic function is defined as $f(x)=a x^{2}+b x+c$, where $a, b, c \\in \\mathbb{R}$. The graph of $f$ intersects the line $y=2 x+4$ at exactly one point, and the vertex of the parabola is at $(-1,3)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1021968,
+        "content": "Show that $a=2$.",
+        "markscheme": "- Equate $f(x)=a x^{2}+b x+c=2 x+4$ <marks> M1 </marks>\n- Form quadratic: $a x^{2}+b x+c-2 x-4=0$, i.e., $a x^{2}+(b-2) x+(c-4)=0$ <marks> A1 </marks>\n- Discriminant $\\Delta=(b-2)^{2}-4 a(c-4)=0$ for one intersection <marks> M1 </marks>\n- Vertex at $x=-\\frac{b}{2 a}=-1$, so $b=2 a$ <marks> A1 </marks>\n- Substitute $b=2 a$ into quadratic, evaluate at vertex $(-1,3): a(-1)^{2}+2 a(-1)+c=3$, i.e., $a-2 a+c=3$, so $c=a+3$ <marks> M1 </marks>\n- Substitute $b=2 a, c=a+3$ into discriminant: $(2 a-2)^{2}-4 a(a+3-4)=$ $4(a-1)^{2}-4 a(a-1)=0$, factorize: $-4(a-1)=0$, so $a=1$ or $a=2$ <marks> A1 </marks>\n- $a=1$ gives $c=4$, line becomes tangent at vertex, meaning one intersection point, which satisfies the  <marks> R1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 7,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1021969,
+        "content": "Find the values of $b$ and $c$.",
+        "markscheme": "- Using $a=2, b=2 a=4, c=a+3=5$ <marks> M1 </marks>\n- $b=4, c=5$ <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1021970,
+        "content": "Express $f(x)$ in the form $f(x)=2(x-p)^{2}+q$, and state the values of $p$ and $q$.",
+        "markscheme": "Vertex form: $f(x)=2(x+1)^{2}+3$, so $p=-1, q=3$ <marks> A1 </marks> <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1408297,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "ec26201e-bb6c-4f7b-b16d-7ef85ae3f759",
+    "specification": "Consider the quadratic function $f(x)=2(x+2)(x-4)$, for $x \\in \\mathbb{R}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1027840,
+        "content": "Find the x -coordinates of the x -intercepts of the graph of $f$.",
+        "markscheme": "- Set $f(x)=2(x+2)(x-4)=0$ <marks> M1 </marks>\n- $x=-2, x=4(\\operatorname{accept}(-2,0),(4,0))$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027841,
+        "content": "ii. Find the coordinates of the vertex of the graph of $f$. Show your working clearly.",
+        "markscheme": "- Vertex x-coordinate: $\\frac{-2+4}{2}=1$ <marks> M1 </marks>\n- Substitute $x=1: f(1)=2(1+2)(1-4)=2(3)(-3)=-18$ <marks> A1 </marks>\n- Vertex: $(1,-18)$ <marks> A1 </marks>\n\nAlternative method: \n- Expand $f(x)=2 x^{2}-4 x-16$, vertex at $x=-\\frac{b}{2 a}=$ $-\\frac{-4}{4}=1$, then $f(1)=-18$ <marks> M1 </marks> <marks> A1 </marks>\n- Vertex: $(1,-18)$ <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027842,
+        "content": "The function $f$ can be expressed in the form $f(x)=2(x-h)^{2}+k$. Determine the values of $h$ and $k$ by completing the square.",
+        "markscheme": "- Expand: $f(x)=2\\left(x^{2}-2 x-8\\right)=2 x^{2}-4 x-16$ <marks> M1 </marks>\n- Complete the square: $2\\left[(x-1)^{2}-1-8\\right]=2(x-1)^{2}-18$ <marks> A1 </marks>\n- $h=1, k=-18$ <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1027843,
+        "content": "It is hypotheszed that a line $y=m x+5$ is tangent to the graph of $f$ at one point. Find the possible values of $m$ to show if ut is true or not.",
+        "markscheme": "- Tangent condition: $2(x+2)(x-4)=m x+5$ has one solution. Form quadratic: $2 x^{2}-4 x-16-m x-5=2 x^{2}-(4+m) x-21=0$ <marks> M1 </marks>\n- Discriminant $\\Delta=(4+m)^{2}-4 \\cdot 2 \\cdot(-21)=m^{2}+8 m+16+168=m^{2}+8 m+184=0$ <marks> M1 </marks>\n- Solve: Discriminant of $m^{2}+8 m+184=64-736=-672<0$, no real solutions <marks> A1 </marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1411804,
+    "questionSet": "TEACHER",
+    "hasVideo": true,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "29695adf-ef7f-4ee2-b5f8-5f008cf89ced",
+    "specification": "The quadratic function $f(x)=ax^2+bx+c$ has a vertex at $(-3, -2)$ and passes through the point $(0, 7)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087435,
+        "content": "Write down the equation of the axis of symmetry.",
+        "markscheme": "- State the equation of the axis of symmetry: $x = -3$ <marks>A1</marks>\n\n1 mark total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087436,
+        "content": "Find the value of $c$.",
+        "markscheme": "- Substitute $x=0$ and set equal to $7$: $f(0) = a(0)^2 + b(0) + c = 7$ <marks>M1</marks>\n- Find the value of $c$: $c = 7$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087437,
+        "content": "Sketch the graph of $f(x)$, clearly labeling the vertex, the $y$-intercept, and the axis of symmetry.",
+        "markscheme": "- Correct shape of parabola (concave up) <marks>A1</marks>\n- Vertex correctly labeled at $(-3, -2)$ and $y$-intercept at $(0, 7)$ <marks>A1</marks>\n- Axis of symmetry correctly shown as $x = -3$ <marks>A1</marks>\n\n![Graph of f(x)](https://pub-images.revisiondojo.com/plots/f9e11837-d7a3-4331-8fb7-5cf211eff0c1.png)\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469510,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "2dd38c57-e6d8-4d89-8412-78cfb33a3f50",
+    "specification": "Consider the quadratic function $f(x) = -2(x+1)^2+5$.",
+    "questionType": null,
+    "level": "both",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087490,
+        "content": "The function $g(x) = x^2$ is transformed to the function $f(x) = -2(x + 1)^2 + 5$. Describe the transformations applied to $g(x)$ to obtain $f(x)$.",
+        "markscheme": "- State reflection in x-axis: $g(x) = x^2 \\rightarrow -x^2$ <marks>A1</marks>\n- State vertical stretch by factor of 2: $-x^2 \\rightarrow -2x^2$ <marks>A1</marks>\n- State translation 1 unit left: $-2x^2 \\rightarrow -2(x+1)^2$ <marks>A1</marks>\n- State translation 5 units up: $-2(x+1)^2 \\rightarrow -2(x+1)^2 + 5$ <marks>A1</marks>\n\n4 marks total\n\n<note>Order matters</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087491,
+        "content": "Find the vertex of the function $f(x) = -2(x + 1)^2 + 5$ and explain why it is a maximum.",
+        "markscheme": "- State the vertex: $(h,k)=(-1, 5)$ <marks>A1</marks>\n- Identify concavity: $a=-2<0$ hence the graph is concave down <marks>A1</marks>\n- Conclude maximum: Thus the vertex is a maximum since all the values decrease from the vertex <marks>A1</marks>\n\n3 marks total\n\n<note>Other valid explanations are possible</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087492,
+        "content": "Find the area between the curve $f(x)$ and $g(x)=x^2$ within the interval $[-1,0]$.",
+        "markscheme": "- Set up the integral: $A=\\int_{-1}^0 (f(x)-g(x))\\,dx = \\int_{-1}^0 (-2(x+1)^2+5-x^2)\\,dx$ <marks>A1</marks>\n- Simplify the integrand: $= \\int_{-1}^0 (-2x^2-4x-2+5-x^2)\\,dx = \\int_{-1}^0 (-3x^2-4x+3)\\,dx$ <marks>M1</marks>\n- Integrate the function: $= \\left[-x^3-2x^2+3x\\right]_{-1}^0$ <marks>A1</marks>\n- Substitute limits and calculate: $= -(0)^3-2(0)^2+3(0) - (-(-1)^3-2(-1)^2+3(-1)) = -1+2+3=4$ <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469533,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e15706bb-8b62-4282-a384-d631f6ea3dfb",
+    "specification": "Let $f(x)=x^{2}-4 x+1$ and $g(x)=x^{2}-4 x-3$, where $g(x)=f(x)-4$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087640,
+        "content": "Find the discriminant of $f$ and hence solve the equation $f(x)=0$.",
+        "markscheme": "- Attempt to find discriminant of $f(x)=x^{2}-4 x+1: \\Delta=b^{2}-4 a c$ <marks>M1</marks>\n- Correct discriminant: $\\Delta=(-4)^{2}-4 \\cdot 1 \\cdot 1=16-4=12$ <marks>A1</marks>\n- Set up quadratic formula: $x=\\frac{-b \\pm \\sqrt{\\Delta}}{2 a}=\\frac{4 \\pm \\sqrt{12}}{2}$ <marks>M1</marks>\n- Solve: $x=\\frac{4 \\pm 2 \\sqrt{3}}{2}=2 \\pm \\sqrt{3}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087641,
+        "content": "Find the discriminant of $g$ and hence solve the equation $g(x)=0$.",
+        "markscheme": "- Attempt to find discriminant of $g(x)=x^{2}-4 x-3: \\Delta=b^{2}-4 a c$ <marks>M1</marks>\n- Correct discriminant: $\\Delta=(-4)^{2}-4 \\cdot 1 \\cdot(-3)=16+12=28$ <marks>A1</marks>\n- Set up quadratic formula: $x=\\frac{4 \\pm \\sqrt{28}}{2}$ <marks>M1</marks>\n- Solve: $x=\\frac{4 \\pm 2 \\sqrt{7}}{2}=2 \\pm \\sqrt{7}$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087642,
+        "content": "Find the vertex of each function.",
+        "markscheme": "- Attempt to find vertex using $x=-\\frac{b}{2 a}$ or completing the square for $f$ or $g$ <marks>M1</marks>\n- Vertex of $f:(2,-3)$ (e.g., $f(2)=2^{2}-4 \\cdot 2+1=4-8+1=-3$ ) <marks>A1</marks>\n- Vertex of $g:(2,-7)$ (e.g., $g(2)=2^{2}-4 \\cdot 2-3=4-8-3=-7$ ) <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087643,
+        "content": "On the axes below, sketch the graphs of $f$ and $g$, clearly indicating the vertices and intercepts with the axes.\n![](https://pub-images.revisiondojo.com/plots/bb869380-4e31-4a9b-ae4a-123f920fd9cb.png)\n\nFigure 1: Graph for sketching $f$ and $g$",
+        "markscheme": "- Sketch showing two parabolas with same shape, $g$ shifted 4 units down from $f$ <marks>A1</marks>\n- Correct vertices at $(2,-3)$ for $f,(2,-7)$ for $g$, and x-intercepts at $2 \\pm \\sqrt{3}$ for $f$, $2 \\pm \\sqrt{7}$ for $g$ <marks>A1</marks>\n- Correct y-intercepts at $(0,1)$ for $f,(0,-3)$ for $g$ <marks>A1</marks>\n![Image](https://pub-images.revisiondojo.com/plots/470adcb7-b38c-4778-ac85-5f263b1f83b6.png)\nFigure 2. Sketched $f$ (solid) and $g$ (dashed).\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469631,
+    "questionSet": "STUDENT",
+    "hasVideo": true,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "0fe7fd8e-c8db-4ab5-b587-dc4684655e0a",
+    "specification": "A quadratic model \\(f(x)=ax^2+bx+c\\) is fitted to three measured points\n\\(P(1,1+\\ln 2)\\), \\(Q(3,e)\\), \\(R(6,\\ln 2)\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1051243,
+        "content": "Determine \\(a,b,c\\) (numerically). Give your values correct to 3 significant figures.",
+        "markscheme": "- Equations: \\(a+b+c=1+\\ln 2;\\ 9a+3b+c=e;\\ 36a+6b+c=\\ln 2\\). <marks>M1</marks>  \n- Reduce and solve (technology). <marks>M1</marks><marks>M1</marks>  \n- \\(a\\approx -0.238,\\ b\\approx 1.47,\\ c\\approx 0.468\\). <marks>A1</marks><marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051244,
+        "content": "Write \\(f(x)\\) in vertex form \\(f(x)=a(x-h)^2+k\\). Hence state the vertex and the range of \\(f\\). Give \\(h,k\\) to 3 d.p.",
+        "markscheme": "- \\(h=-\\dfrac{b}{2a},\\ k=f(h)\\). <marks>M1</marks>  \n- \\(h\\approx 3.079,\\ k\\approx 2.720\\Rightarrow f(x)\\approx -0.238(x-3.079)^2+2.720\\). <marks>A1</marks>  \n- Vertex \\((3.079,\\,2.720)\\). <marks>A1</marks>  \n- Range \\((-\n\\infty,\\,2.720]\\). <marks>A1</marks>  \n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051245,
+        "content": "Let \\(g(x)=\\ln(x+2)+1\\). Solve \\(f(x)=g(x)\\) for \\(x\\ge 0\\) to 3 d.p., and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=ax^2+bx+c-(\\ln(x+2)+1)\\). <marks>M1</marks>  \n- \\(x\\approx 1.811\\) and \\(x\\approx 3.426\\) (technology). <marks>M1</marks><marks>A1</marks>  \n- \\(g\\) increasing; \\(f\\) concave down. <marks>R1</marks>  \n- \\(F(0)<0,\\ F(h)>0,\\ \\lim_{x\\to\\infty}F=-\\infty\\Rightarrow\\) exactly two solutions. <marks>R1</marks>  \n",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051246,
+        "content": "Solve \\(f(x)\\ge g(x)\\) for \\(x\\ge 0\\).",
+        "markscheme": "- Equality at \\(x\\approx 1.811,\\,3.426\\). <marks>M1</marks>  \n- Midpoint gives \\(F>0\\). <marks>A1</marks>  \n- \\([1.811,\\,3.426]\\). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432436,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "01fcac8e-b79a-4fbf-92f6-9fe289a202ed",
+    "specification": "A quadratic model \\(f(x)=ax^2+bx+c\\) is fitted to three measured points \\(P(1,0.5+\\ln 6)\\), \\(Q(3,1.5+\\ln 9)\\), \\(R(6,\\ln 5)\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087822,
+        "content": "Determine \\(a,b,c\\) (numerically). Give your values correct to 3 significant figures.",
+        "markscheme": "- Equations: \\(a+b+c=0.5+\\ln 6;\\ 9a+3b+c=1.5+\\ln 9;\\ 36a+6b+c=\\ln 5\\). <marks>M1</marks>\n- Form and solve the reduced \\(2\\times 2\\) system (technology). <marks>M1</marks><marks>M1</marks>\n- \\(a\\approx -0.280,\\ b\\approx 1.82,\\ c\\approx 0.750\\) (3 s.f.). <marks>A1</marks><marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087823,
+        "content": "Write \\(f(x)\\) in vertex form \\(f(x)=a(x-h)^2+k\\). Hence state the vertex and the range of \\(f\\). Give \\(h,k\\) to 3 d.p.",
+        "markscheme": "- \\(h=-\\dfrac{b}{2a},\\ k=f(h)\\). <marks>M1</marks>\n- \\(h\\approx 3.256,\\ k\\approx 3.716\\Rightarrow f(x)\\approx -0.280(x-3.256)^2+3.716\\). <marks>A1</marks>\n- Vertex \\((3.256,\\,3.716)\\). <marks>A1</marks>\n- Range \\((-\\infty,\\,3.716]\\) since \\(a<0\\). <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087824,
+        "content": "Let \\(g(x)=\\ln(x+2)+1\\). Solve \\(f(x)=g(x)\\) for \\(x\\ge 0\\) to 3 d.p., and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=ax^2+bx+c-(\\ln(x+2)+1)\\). <marks>M1</marks>\n- Technology: \\(x\\approx 0.801\\) and \\(x\\approx 4.926\\). <marks>M1</marks><marks>A1</marks>\n- \\(g\\) increasing; \\(f\\) concave down. <marks>R1</marks>\n- With \\(F(0)<0,\\ F(h)>0,\\ \\lim_{x\\to\\infty}F(x)=-\\infty\\), exactly two solutions. <marks>R1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087825,
+        "content": "Solve \\(f(x)\\ge g(x)\\) for \\(x\\ge 0\\).",
+        "markscheme": "- Intersection points \\(x\\approx 0.801,\\,4.926\\). <marks>M1</marks>\n- Midpoint test gives \\(F>0\\). <marks>A1</marks>\n- \\([0.801,\\,4.926]\\). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469743,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "0ee5b91d-61ad-49ed-8cb4-9e789166cf78",
+    "specification": "The graph of a quadratic function $f$ has $x$-intercepts at $x=-6$ and $x=2$. The vertex of the graph lies on the line $y=-x+1$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087613,
+        "content": "Find an expression for $f(x)$.",
+        "markscheme": " - Recognize that the axis of symmetry is the midpoint of the intercepts: $x = \\frac{-6+2}{2} = -2$ <marks>A1</marks>\n - Find the $y$-coordinate of the vertex using the linear equation: $y = -(-2) + 1 = 3$ <marks>A1</marks>\n - Substitute the vertex $(-2, 3)$ into the form $f(x) = a(x+6)(x-2)$ or $f(x) = a(x+2)^2 + k$: \n   $3 = a(-2+6)(-2-2)$ or $3 = a(4)(-4)$ <marks>M1</marks>\n - Solve for $a$: $-16a = 3 \\Rightarrow a = -\\frac{3}{16}$ <marks>A1</marks>\n - State the expression for $f(x)$: $f(x) = -\\frac{3}{16}(x+6)(x-2)$ (or equivalent, e.g., $f(x) = -\\frac{3}{16}(x+2)^2 + 3$) <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087614,
+        "content": "Determine the range of $f$.",
+        "markscheme": " - Recognize that the parabola opens downwards ($a < 0$) with vertex at $y=3$ <marks>M1</marks>\n - State the correct range: $(-\\infty, 3]$ (or $y \\le 3$) <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087615,
+        "content": "The domain of $f$ is restricted to $x \\le -2$. Find an expression for $f^{-1}(x)$.",
+        "markscheme": " - Interchange $x$ and $y$ (or solving for $x$ first): $x = -\\frac{3}{16}(y+2)^2 + 3$ <marks>M1</marks>\n - Rearrange to isolate the squared term: $(y+2)^2 = \\frac{16}{3}(3-x)$ <marks>A1</marks>\n - Take the square root: $y+2 = \\pm \\sqrt{\\frac{16}{3}(3-x)}$ (or equivalent) <marks>M1</marks>\n - Choose the negative root corresponding to the domain $x \\le -2$: $y = -2 - \\frac{4}{\\sqrt{3}}\\sqrt{3-x}$ <marks>R1</marks>\n - State the final expression: $f^{-1}(x) = -2 - \\frac{4}{\\sqrt{3}}\\sqrt{3-x}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087616,
+        "content": "Describe a sequence of transformations that maps the graph of $y=x^2$ to the graph of $f$.",
+        "markscheme": " - Translation to the left by 2 units <marks>A1</marks>\n - Vertical stretch by a scale factor of $\\frac{3}{16}$ and reflection in the $x$-axis (or multiplication by $-\\frac{3}{16}$) <marks>M1</marks>\n - Translation up by 3 units <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469610,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "100742d2-0e05-43a1-9229-768ab607a0bd",
+    "specification": "The quadratic function $f$ has $x$-intercepts $x=1$ and $x=9$, and its vertex lies on the line $y=3$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087683,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x-1)(x-9)=a\\big[(x-5)^2-16\\big]=a(x-5)^2-16a$ <marks>M1</marks>\nVertex $(5,-16a)$ lies on $y=3 \\Rightarrow -16a=3$ <marks>M1</marks>\nHence $a=-\\tfrac{3}{16}$ <marks>M1</marks>\nSo $f(x)=-\\tfrac{3}{16}(x-1)(x-9)$ <marks>M1</marks>\nExpanded form (optional): $f(x)=-\\tfrac{3}{16}(x^2-10x+9)$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087684,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Opens downward; maximum $y_v=3$ <marks>M1</marks>\nRange $(-\\infty,3]$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087685,
+        "content": "Find $f^{-1}(x)$ given the domain $x \\le 5$.",
+        "markscheme": "From vertex form: $y=-\\tfrac{3}{16}(x-5)^2+3$ <marks>M1</marks>\nRearrange to isolate squared term: $(x-5)^2=\\tfrac{16}{3}(3-y)$ <marks>A1</marks>\nSolve for $x$: $x=5\\pm \\tfrac{4}{\\sqrt3}\\sqrt{3-y}$ <marks>M1</marks>\nChoose the left branch (since $x\\le5$): $x=5-\\tfrac{4}{\\sqrt3}\\sqrt{3-y}$ <marks>M1</marks>\nInterchange $x$ and $y$: $f^{-1}(x)=5-\\tfrac{4}{\\sqrt3}\\sqrt{3-x}$, domain $(-\\infty,3]$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087686,
+        "content": "Describe the transformations to get $f(x)$ from $y=x^2$.",
+        "markscheme": "Vertical stretch by scale factor $\\tfrac{3}{16}$ and reflection in the $x$-axis <marks>M1</marks>\nHorizontal translation by $5$ units to the right <marks>A1</marks>\nVertical translation by $3$ units up <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469656,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "239753ce-d052-4e6e-aee7-5410364c0bb8",
+    "specification": "The quadratic has $x$-intercepts $x=2$ and $x=10$, and its vertex lies on the line $y=-x+9$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050861,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x-2)(x-10)=a\\big[(x-6)^2-16\\big]=a(x-6)^2-16a$. <marks>M1</marks>  \nVertex $(6,-16a)$ satisfies $-6+9=3$. <marks>M1</marks>  \nSo $-16a=3\\Rightarrow a=-\\tfrac{3}{16}$. <marks>M1</marks>  \nTherefore $f(x)=-\\tfrac{3}{16}(x-2)(x-10)$. <marks>M1</marks>  \nExpand if desired to check coefficients. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050862,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Downward opening; maximum $3$. <marks>M1</marks>  \nRange $(-\\infty,3]$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050863,
+        "content": "Find $f^{-1}(x)$ with a suitable domain restriction.",
+        "markscheme": "$$y=-\\tfrac{3}{16}(x-6)^2+3\\Rightarrow (x-6)^2=\\tfrac{16}{3}(3-y)$. <marks>M1</marks>  \n$x=6\\pm \\tfrac{4}{\\sqrt3}\\sqrt{3-y}$. <marks>A1</marks>  \nChoose $x\\le6$: $x=6-\\tfrac{4}{\\sqrt3}\\sqrt{3-y}$. <marks>M1</marks>  \nHence $f^{-1}(x)=6-\\tfrac{4}{\\sqrt3}\\sqrt{3-x}$, domain $(-\\infty,3]$. <marks>A1</marks>  \nNote branch justification (inverse must be single-valued). <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050864,
+        "content": "Describe transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Multiply by $\\tfrac{3}{16}$ and reflect (overall $-\\tfrac{3}{16}$). <marks>M1</marks>  \nTranslate right by $6$. <marks>A1</marks>  \nTranslate up by $3$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432300,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "52b4ba68-71e3-491f-924b-2f1563cb5b91",
+    "specification": "A quadratic model \\(f(x)=ax^2+bx+c\\) is fitted to three measured points  \n\\(P(1,\\ln3)\\), \\(Q(3,e)\\), \\(R(6,2+\\ln7)\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050041,
+        "content": "Determine \\(a,b,c\\) (numerically). Give your values correct to 3 significant figures.",
+        "markscheme": "- Equations: \\(a+b+c=\\ln3;\\ 9a+3b+c=e;\\ 36a+6b+c=2+\\ln7\\). <marks>M1</marks>  \n- Subtract first from others: \\(8a+2b=e-\\ln3;\\ 35a+5b=(2+\\ln7)-\\ln3\\). <marks>M1</marks>  \n- Solve the \\(2\\times2\\) system (technology). <marks>M1</marks>  \n- Numerical results (3 s.f.): \\(a\\approx-0.0801,\\ b\\approx1.13,\\ c\\approx0.0484\\). <marks>A1</marks><marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050042,
+        "content": "Write \\(f(x)\\) in vertex form \\(f(x)=a(x-h)^2+k\\). Hence state the vertex and the range of \\(f\\). Give \\(h,k\\) to 3 d.p.",
+        "markscheme": "- \\(h=-\\dfrac{b}{2a}\\approx7.054\\). <marks>M1</marks>  \n- \\(k=f(h)\\approx4.035\\), so \\(f(x)\\approx-0.0801(x-7.054)^2+4.035\\). <marks>A1</marks>  \n- Vertex: \\((7.054,\\,4.035)\\). <marks>A1</marks>  \n- Range: \\((-\\,\\infty,\\,4.035]\\). <marks>A1</marks>  ",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050043,
+        "content": "Solve \\(f(x)=g(x)\\) for \\(x\\ge0\\) to 3 d.p. Justify the number of solutions on \\(x\\ge0\\).",
+        "markscheme": "- \\(F(x)=ax^2+bx+c-(\\ln(x+2)+1)\\). <marks>M1</marks>  \n- Use technology: \\(x\\approx2.765\\) and \\(x\\approx9.728\\) (3 d.p.). Verify by substitution. <marks>M1</marks><marks>A1</marks>  \n- Justification: \\(g\\) strictly increasing; \\(f\\) concave down with one maximum; with \\(F(0)<0\\), \\(F(6)>0\\), \\(F(12)<0\\), there are exactly two intersections. <marks>R1</marks><marks>R1</marks>  ",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050044,
+        "content": "Solve \\(f(x)\\ge g(x)\\) for \\(x\\ge0\\).",
+        "markscheme": "- Equality at \\(x\\approx2.765\\) and \\(x\\approx9.728\\). <marks>M1</marks>  \n- Test midpoint (e.g., \\(x=6\\)): \\(F(6)>0\\). <marks>A1</marks>  \n- Solution: \\([2.765,\\,9.728]\\). <marks>A1</marks>  ",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431812,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "1c312f43-98ee-4cfe-832c-22abcf7381f2",
+    "specification": "A quadratic model $f(x)=ax^2+bx+c$ is fitted to three measured points $P(1,1+\\ln 2)$, $Q(5,2+\\ln 9)$, $R(9,1.5+\\ln 6)$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087868,
+        "content": "Determine $a,b,c$ (numerically). Give your values correct to 3 significant figures.",
+        "markscheme": "- State the system of equations: $a+b+c=1+\\ln 2$, $25a+5b+c=2+\\ln 9$, $81a+9b+c=1.5+\\ln 6$ <marks>M1</marks>\n- Attempt to solve the system using technology <marks>M1</marks>\n- Correct intermediate steps/matrix setup <marks>M1</marks>\n- Calculate the values: $a \\approx -0.107$, $b \\approx 1.27$ <marks>A1</marks>\n- Calculate the value: $c \\approx 0.534$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087869,
+        "content": "Write $f(x)$ in vertex form $f(x)=a(x-h)^2+k$. Hence state the vertex and the range of $f$. Give $h,k$ to 3 d.p.",
+        "markscheme": "- Calculate parameters using $h=-\\dfrac{b}{2a}$ and $k=f(h)$ <marks>M1</marks>\n- State the function in vertex form: $h \\approx 5.938$, $k \\approx 4.291 \\Rightarrow f(x) \\approx -0.107(x-5.938)^2+4.291$ <marks>A1</marks>\n- State the vertex: $(5.938, 4.291)$ <marks>A1</marks>\n- State the range: $(-\\infty, 4.291]$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087870,
+        "content": "Let $g(x)=\\ln(x+2)+1$. Solve $f(x)=g(x)$ for $x \\ge 0$ to 3 d.p., and justify the number of solutions.",
+        "markscheme": "- Set up the equation or difference function: $F(x)=ax^2+bx+c-(\\ln(x+2)+1)$ <marks>M1</marks>\n- Attempt to solve $f(x)=g(x)$ or find roots of $F(x)$ <marks>M1</marks>\n- Find the intersection points: $x \\approx 1.592$ and $x \\approx 8.854$ <marks>A1 A1</marks>\n- State reasoning using function properties: $g$ is increasing; $f$ is concave down; with sign pattern $F(0)<0$, $F(h)>0$, and $\\lim_{x \\to \\infty} F(x) = -\\infty$ <marks>R1</marks>\n- Conclude exactly two solutions for $x \\ge 0$ <marks>R1</marks>\n\n6 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087871,
+        "content": "Solve $f(x) \\ge g(x)$ for $x \\ge 0$.",
+        "markscheme": "- Identify critical values at $x \\approx 1.592$ and $x \\approx 8.854$ <marks>M1</marks>\n- Test an interval (e.g., $F(5) > 0$) or use the graph to determine inequality direction <marks>A1</marks>\n- State the solution interval: $[1.592, 8.854]$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469767,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "1f3ec20e-ddac-4d00-a473-39577069344f",
+    "specification": "Consider the quadratic expression $f(x)=2x^2+4\\pi x+2\\pi^2$",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1081089,
+        "content": "Write $f(x)$ as a product of its factors.",
+        "markscheme": "### Method 1\n- **Calculate** roots using quadratic formula: $x=\\frac{-4\\pi\\pm\\sqrt{16\\pi^2-16\\pi^2}}{4}=-\\pi$ <marks>M1</marks>\n- **Identify** the factor: Hence $(x+\\pi)$ will be both factors <marks>A1</marks>\n- **State** the function: Since $a=2$, we have $f(x)=2(x+\\pi)(x+\\pi)$ <marks>A1</marks>\n\n### Method 2\n- **Split** the middle term: $2x^2+4\\pi x+2\\pi^2=2x^2+2\\pi x + 2\\pi x+2\\pi^2$ <marks>A1</marks>\n- **Factorise** by grouping: $=2x(x+\\pi)+2\\pi(x+\\pi)$ <marks>A1</marks>\n- **State** the final product: $=2(x+\\pi)(x+\\pi)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081090,
+        "content": "Let $r$ be one factor of $f(x)$ in the form $(x+\\pi)$. Show that $\\frac{a\\sin(r)}{\\cos(\\pi-r)}=-a\\tan(x)$ for any $a$",
+        "markscheme": "- **Substitute** $r=(x+\\pi)$ into the sine term: $\\sin(r)=\\sin(x+\\pi)=-\\sin(x)$ <marks>A1</marks>\n- **Substitute** $r$ into the cosine term: $\\cos(\\pi-r)=\\cos(\\pi-(x+\\pi))=\\cos(-x)=\\cos(x)$ <marks>A1</marks>\n- **Conclude** the result: $\\frac{a\\sin(r)}{\\cos(\\pi-r)}=\\frac{-a\\sin(x)}{\\cos(x)}=-a\\tan(x)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464638,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "234d079c-f7f7-4664-b0d6-1d3b46ec22fa",
+    "specification": "A quadratic has roots $x=-4$ and $x=8$; its vertex lies on $y=x-6$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087449,
+        "content": "Find $f(x)$.",
+        "markscheme": "- State the form of the quadratic using roots: $f(x)=a(x+4)(x-8)=a\\big[(x-2)^2-36\\big]=a(x-2)^2-36a$ <marks>M1</marks>\n- Substitute the vertex into the linear equation: Vertex $(2,-36a)$ satisfies $y=2-6=-4$ <marks>M1</marks>\n- Solve for $a$: $-36a=-4 \\implies a=\\frac{1}{9}$ <marks>M1</marks>\n- Substitute $a$ back into the expression: $f(x)=\\frac{1}{9}(x+4)(x-8)=\\frac{1}{9}(x^2-4x-32)$ <marks>M1</marks>\n- State the final answer: $f(x)=\\frac{1}{9}(x^2-4x-32)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087450,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "- Identify the minimum value: $a > 0$, so opens upward with minimum $-4$ <marks>M1</marks>\n- State the range: $[-4,\\infty)$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087451,
+        "content": "Find $f^{-1}(x)$ with appropriate restriction.",
+        "markscheme": "- Attempt to solve for $x$: $y=\\frac{1}{9}(x-2)^2-4 \\implies (x-2)^2=9(y+4)$ <marks>M1</marks>\n- Obtain expression for $x$: $x=2\\pm3\\sqrt{y+4}$ <marks>A1</marks>\n- Select the correct branch (increasing for $x \\ge 2$): $x=2+3\\sqrt{y+4}$ <marks>M1</marks>\n- State the inverse function and domain: $f^{-1}(x)=2+3\\sqrt{x+4}$, domain $x \\ge -4$ <marks>A1</marks>\n- Verify domain consistency with range of $f$: Domain of $f^{-1}$ is $[-4, \\infty)$ <marks>M1</marks>\n\n5 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087452,
+        "content": "Describe the transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "- State the vertical transformation: Vertical stretch with scale factor $\\frac{1}{9}$ <marks>M1</marks>\n- State the horizontal translation: Translation by vector $\\begin{pmatrix} 2 \\\\ 0 \\end{pmatrix}$ <marks>A1</marks>\n- State the vertical translation: Translation by vector $\\begin{pmatrix} 0 \\\\ -4 \\end{pmatrix}$ <marks>A1</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469515,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "2c72f2b8-d8c9-49c7-af75-c76e42aed6a6",
+    "specification": "Consider the quadratic function $f(x) = 2x^2 - 8x + 6$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087438,
+        "content": "Convert the quadratic function $f(x) = 2x^2 - 8x + 6$ into the form $a(x-p)(x-q)$.",
+        "markscheme": "**Method 1: Using Quadratic Formula**\n\n- Calculate the discriminant: $b^2 - 4ac = (-8)^2 - 4(2)(6) = 64 - 48 = 16$ <marks>A1</marks>\n\n- Substitute values into the quadratic formula: $x = \\frac{8 \\pm \\sqrt{16}}{4} = \\frac{8 \\pm 4}{4}$ <marks>M1</marks>\n\n- Calculate the roots: $x = 3$ and $x = 1$ <marks>A1</marks>\n\n- Express in factored form: $f(x) = 2(x-3)(x-1)$ <marks>A1</marks>\n\n**Method 2: Direct Factorization**\n\n- Factor out the leading coefficient: $2(x^2 - 4x + 3)$ <marks>M1</marks>\n\n- Attempt to factorize the quadratic trinomial: Find two numbers that multiply to 3 and add to -4 <marks>M1</marks>\n\n- Identify the correct factors: $(x-3)$ and $(x-1)$ <marks>A1</marks>\n\n- Express in factored form: $f(x) = 2(x-3)(x-1)$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087439,
+        "content": "Find the vertex of the quadratic function.",
+        "markscheme": "**Method 1: Using Symmetry of Roots**\n\n- Calculate the x-coordinate of the vertex using roots from Part 1: $x = \\frac{3 + 1}{2} = 2$ <marks>A1</marks>\n\n- Evaluate the function at $x = 2$: $f(2) = 2(2)^2 - 8(2) + 6 = -2$ <marks>M1</marks>\n\n- State the coordinates of the vertex: $(2, -2)$ <marks>A1</marks>\n\n**Method 2: Using Vertex Formula**\n\n- Calculate the x-coordinate using the formula: $x = -\\frac{b}{2a} = -\\frac{-8}{2(2)} = 2$ <marks>A1</marks>\n\n- Substitute $x = 2$ to find the y-coordinate: $f(2) = -2$ <marks>M1</marks>\n\n- State the coordinates of the vertex: $(2, -2)$ <marks>A1</marks>\n\n3 marks total\n\n<note>Award full marks for correct answer with clear working shown</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469511,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "30175585-4ea0-49ea-8873-87bebefb7d0f",
+    "specification": "A quadratic model \\(f(x)=ax^2+bx+c\\) is fitted to three measured points \\(P(0, \\, \\ln 3)\\), \\(Q(2, \\, e)\\), \\(R(5, \\, 1.5+\\ln 4)\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087473,
+        "content": "Determine \\(a, \\, b, \\, c\\) (numerically). Give your values correct to 3 significant figures.",
+        "markscheme": "- State the system of equations: \\(c = \\ln 3\\), \\(4a + 2b + c = e\\), \\(25a + 5b + c = 1.5 + \\ln 4\\) <marks>M1</marks>\n- Attempt to solve the system using technology <marks>M1</marks><marks>M1</marks>\n- State the values: \\(a \\approx -0.151\\), \\(b \\approx 1.11\\), \\(c \\approx 1.10\\) <marks>A1</marks><marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087474,
+        "content": "Write \\(f(x)\\) in vertex form \\(f(x)=a(x-h)^2+k\\). Hence state the vertex and the range of \\(f\\). Give \\(h, \\, k\\) to 3 d.p.",
+        "markscheme": "- Attempt to find vertex parameters: \\(h = -\\dfrac{b}{2a}\\), \\(k = f(h)\\) <marks>M1</marks>\n- State function in vertex form: \\(h \\approx 3.686\\), \\(k \\approx 3.147 \\Rightarrow f(x) \\approx -0.151(x - 3.686)^2 + 3.147\\) <marks>A1</marks>\n- State coordinates of the vertex: \\((3.686, \\, 3.147)\\) <marks>A1</marks>\n- State range: \\((-\\infty, \\, 3.147]\\) <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087475,
+        "content": "Let \\(g(x)=\\ln(x+2)+1\\). Solve \\(f(x)=g(x)\\) for \\(x \\ge 0\\) to 3 d.p., and justify the number of solutions.",
+        "markscheme": "- Formulate the equation \\(f(x) = g(x)\\) or let \\(F(x) = f(x) - g(x)\\) <marks>M1</marks>\n- Find first solution: \\(x \\approx 1.084\\) <marks>A1</marks>\n- Find second solution: \\(x \\approx 4.886\\) <marks>A1</marks>\n- Justify shapes: \\(g\\) is increasing, \\(f\\) is concave down (or sketch) <marks>R1</marks>\n- Justify via values/limits: \\(F(0) < 0\\), \\(F(h) > 0\\), \\(\\lim_{x \\to \\infty} F(x) = -\\infty\\) <marks>R1</marks>\n- Conclusion: Hence exactly two intersections on \\(x \\ge 0\\) <marks>R1</marks>\n\n6 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087476,
+        "content": "Solve \\(f(x) \\ge g(x)\\) for \\(x \\ge 0\\).",
+        "markscheme": "- Identify critical values \\(1.084, \\, 4.886\\) <marks>M1</marks>\n- Attempt test point or use graph (e.g., \\(F(2) > 0\\)) <marks>A1</marks>\n- State interval: \\([1.084, \\, 4.886]\\) <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469528,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3405ffb0-0e48-4200-a41e-0b7dae7c64b4",
+    "specification": "Consider the quadratic function $g(x)=-4(x+1)(x-5)$, for $x \\in \\mathbb{R}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087481,
+        "content": "Find the $x$-coordinates of the $x$-intercepts of the graph of $g$.",
+        "markscheme": "- Set $g(x)=0$: $-4(x+1)(x-5)=0$ <marks>M1</marks>\n- State $x$-coordinates: $x=-1, x=5$ (accept $(-1,0), (5,0)$) <marks>A1</marks>\n\n2 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087482,
+        "content": "Find the coordinates of the vertex of the graph of $g$.",
+        "markscheme": "- Calculate vertex $x$-coordinate: $x = \\frac{-1+5}{2}=2$ <marks>M1</marks>\n- Substitute $x=2$ into $g(x)$: $g(2)=-4(2+1)(2-5)=-4(3)(-3)=36$ <marks>A1</marks>\n- State vertex coordinates: $(2,36)$ <marks>A1</marks>\n\n3 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087483,
+        "content": "The function $g$ can be expressed in the form $g(x)=-4(x-h)^{2}+k$. Write down the values of $h$ and $k$.",
+        "markscheme": "- State vertex form: $g(x)=-4(x-2)^{2}+36$ <marks>M1</marks>\n- State values: $h=2, k=36$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087484,
+        "content": "Determine the values of $x$ for which $g(x)$ is negative.",
+        "markscheme": "- Identify condition for negative values: $g(x)=-4(x+1)(x-5)<0$ <marks>M1</marks>\n- Solve $(x+1)(x-5)>0$ <marks>M1</marks>\n- State values: $x<-1 \\text{ or } x>5$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469530,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "398d089f-bbf6-4f92-b9af-bde079e73d11",
+    "specification": "The quadratic equation $(m - 1)x^2 + 2x + (2m - 3) = 0$, where $m \\in \\mathbb{R}$, has real distinct roots.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1066629,
+        "content": "Find the range of possible values for $m$.",
+        "markscheme": "- Attempt to find an expression for the discriminant $\\Delta$ in terms of $m$ <marks>M1</marks>\n- State the correct discriminant: $\\Delta = 4 - 4(m - 1)(2m - 3)$ or $\\Delta = -8m^2 + 20m - 8$ <marks>A1</marks>\n- Attempt to solve $\\Delta > 0$ for $m$ <marks>M1</marks>\n- Obtain critical values $m = \\frac{1}{2}$ and $m = 2$ <marks>A1</marks>\n- State the correct range: $\\frac{1}{2} < m < 2$ and $m \\neq 1$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award <marks>M1A1</marks> for finding $x = \\frac{-2 \\pm \\sqrt{4 - 4(m - 1)(2m - 3)}}{2(m - 1)}$ as an alternative to the first two steps.</note>\n<note>Award <marks>M1</marks> for attempting to solve $\\Delta = 0$ for $m$.</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456255,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "3aabaea6-e542-48f5-a234-c7d8ecc02276",
+    "specification": "A quadratic function has $x$-intercepts $x=0$ and $x=8$, and its vertex lies on the line $y=2x-4$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087653,
+        "content": "Find $f(x)$.",
+        "markscheme": "- Since the roots are $0,8$, $f(x)=a(x-0)(x-8)=a(x^2-8x)$ <marks>M1</marks>\n- Midpoint of roots gives $x_v=\\tfrac{0+8}{2}=4$ <marks>M1</marks>\n- Distance $d=\\tfrac{8-0}{2}=4$, so $f(x)=a\\big[(x-4)^2-4^2\\big]=a(x-4)^2-16a$ <marks>M1</marks>\n- Vertex value $y_v=-16a$ must satisfy the line: $y_v=2(4)-4=4$. Hence $-16a=4\\Rightarrow a=-\\tfrac14$ <marks>M1</marks>\n- Therefore $f(x)=-\\tfrac14(x^2-8x)=-\\tfrac14x^2+2x$ <marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087654,
+        "content": "Determine the range of $f$.",
+        "markscheme": "- $a<0$ so the parabola opens downward; maximum at the vertex is $y_v=4$ <marks>M1</marks>\n- Range $(-\\infty,4]$ <marks>A1</marks>\n\n2 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087655,
+        "content": "Find an expression for $f^{-1}(x)$, given a suitable domain restriction.",
+        "markscheme": "- Vertex form from part 1: $y=-\\tfrac14(x-4)^2+4$ <marks>M1</marks>\n- Rearrange: $(x-4)^2=16-4y$ <marks>A1</marks>\n- $x=4\\pm\\sqrt{16-4y}$ <marks>M1</marks>\n- Choose a branch to make an inverse function. Take $x\\le4$ (left branch): $x=4-\\sqrt{16-4y}$ <marks>M1</marks>\n- Hence $f^{-1}(x)=4-\\sqrt{16-4x}$, with domain $(-\\infty,4]$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award full marks for the alternative solution using the domain $x \\ge 4$, leading to $f^{-1}(x) = 4 + \\sqrt{16-4x}$.</note>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087656,
+        "content": "Describe how to obtain the graph of $y=f(x)$ from the graph of $y=x^2$.",
+        "markscheme": "- Start with $y=x^2$; vertical stretch by factor $\\tfrac14$ and reflect in the $x$-axis (overall multiply by $-1/4$) <marks>M1</marks>\n- Translate right by $4$ <marks>A1</marks>\n- Translate up by $4$ <marks>A1</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469638,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "548615ef-4cf7-4c7c-a5dc-aa36a65e971c",
+    "specification": "Consider the quadratic function  \n\\[\nf(x)=ax^2+bx+c,\\, a\\ne0.\n\\]\nIt is known that the vertex of the parabola lies on the line \\(y=x+2\\), and that the parabola intersects the \\(x\\)-axis at the points \\(x=1\\) and \\(x=5\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050311,
+        "content": "Find the explicit form of \\(f(x)\\).",
+        "markscheme": "- Roots \\(x=1,5\\Rightarrow f(x)=a(x-1)(x-5)\\). <marks>M1</marks>  \n- Expand: \\(f(x)=a(x^2-6x+5)\\). <marks>A1</marks>  \n- Vertex abscissa (midpoint of roots): \\(x_v=\\tfrac{1+5}{2}=3\\). <marks>M1</marks>  \n- Vertex value: \\(f(3)=a(9-18+5)=-4a\\). <marks>M1</marks>  \n- Vertex lies on \\(y=x+2\\Rightarrow -4a=5\\Rightarrow a=-\\tfrac{5}{4}\\). Final: \\(f(x)=-\\tfrac{5}{4}(x^2-6x+5)\\). <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050312,
+        "content": "Determine the range of \\(f\\).",
+        "markscheme": "- \\(a=-\\tfrac{5}{4}<0\\Rightarrow\\) parabola opens downward. <marks>M1</marks>  \n- Vertex at \\((3,5)\\) gives maximum \\(y=5\\); range \\((-\n\\infty,5]\\). <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050313,
+        "content": "The graph of \\(f\\) is reflected in the line \\(y=x\\). Find the equation of the inverse function \\(f^{-1}(x)\\), restricting the domain appropriately.",
+        "markscheme": "- Solve \\(y=-\\tfrac{5}{4}(x^2-6x+5)\\). <marks>M1</marks>  \n- Rearr.: \\(-\\tfrac{4}{5} y=x^2-6x+5\\). <marks>A1</marks>  \n- Quadratic in \\(x\\): \\(x^2-6x+\\bigl(5+\\tfrac{4}{5}y\\bigr)=0\\). <marks>M1</marks>  \n- Formula: \\(x=3\\pm \\tfrac{1}{2}\\sqrt{16-\\tfrac{16}{5}y}\\). <marks>A1</marks>  \n- Restrict to a branch so inverse is a function, e.g. \\(f^{-1}(x)=3+\\tfrac{1}{2}\\sqrt{16-\\tfrac{16}{5}x}\\), \\( -\\infty<x\\le5\\). <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050314,
+        "content": "By considering transformations, describe how the graph of \\(y=f(x)\\) can be obtained from the graph of \\(y=x^2\\).",
+        "markscheme": "- Horizontal stretch by factor \\(2/\\sqrt5\\). <marks>M1</marks>  \n- Reflection in the \\(x\\)-axis. <marks>A1</marks>  \n- Translation right by 3 and up by 5. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": true,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1431975,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "54fc767b-6f97-4d08-aeab-cc424c0d6325",
+    "specification": "A quadratic has $x$-intercepts $x=4$ and $x=12$, and its vertex lies on $y=x-2$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050917,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x-4)(x-12)=a\\big[(x-8)^2-16\\big]=a(x-8)^2-16a$. <marks>M1</marks>  \nVertex $(8,-16a)$ lies on $y=8-2=6$. <marks>M1</marks>  \nHence $-16a=6\\Rightarrow a=-\\tfrac{3}{8}$. <marks>M1</marks>  \n$f(x)=-\\tfrac{3}{8}(x-4)(x-12)=-\\tfrac{3}{8}(x^2-16x+48)$. <marks>M1</marks>  \nVerify vertex value $6$. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050918,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Opens downward; maximum $6$. <marks>M1</marks>  \nRange $(-\\infty,6]$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050919,
+        "content": "Find $f^{-1}(x)$ with a suitable restriction.",
+        "markscheme": "$$y=-\\tfrac{3}{8}(x-8)^2+6\\Rightarrow (x-8)^2=\\tfrac{8}{3}(6-y)$. <marks>M1</marks>  \n$x=8\\pm \\sqrt{\\tfrac{8}{3}}\\sqrt{6-y}$. <marks>A1</marks>  \nChoose $x\\le8$ branch: $x=8-\\sqrt{\\tfrac{8}{3}}\\sqrt{6-y}$. <marks>M1</marks>  \nHence $f^{-1}(x)=8-\\sqrt{\\tfrac{8}{3}}\\sqrt{6-x}$, domain $(-\\infty,6]$. <marks>A1</marks>  \nBranch justification. <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050920,
+        "content": "Describe the transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Vertical scale by factor $\\tfrac{3}{8}$ with reflection (overall $-\\tfrac{3}{8}$). <marks>M1</marks>  \nTranslate right by $8$. <marks>A1</marks>  \nTranslate up by $6$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432314,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "70603354-e4ad-4095-a2c1-9c59d969bc29",
+    "specification": "A quadratic model \\(f(x)=ax^2+bx+c\\) is fitted to three measured points\n\\(P(1,\\ln 5)\\), \\(Q(4,1.5+\\ln 10)\\), \\(R(7,1+\\ln 4)\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1051259,
+        "content": "Determine \\(a,b,c\\) (numerically). Give your values correct to 3 significant figures.",
+        "markscheme": "- Equations: \\(a+b+c=\\ln 5;\\ 16a+4b+c=1.5+\\ln 10;\\ 49a+7b+c=1+\\ln 4\\). <marks>M1</marks>  \n- Reduce and solve (technology). <marks>M1</marks><marks>M1</marks>  \n- \\(a\\approx -0.201,\\ b\\approx 1.73,\\ c\\approx 0.0763\\). <marks>A1</marks><marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051260,
+        "content": "Write \\(f(x)\\) in vertex form \\(f(x)=a(x-h)^2+k\\). Hence state the vertex and the range of \\(f\\). Give \\(h,k\\) to 3 d.p.",
+        "markscheme": "- \\(h=-\\dfrac{b}{2a},\\ k=f(h)\\). <marks>M1</marks>  \n- \\(h\\approx 4.323,\\ k\\approx 3.823\\Rightarrow f(x)\\approx -0.201(x-4.323)^2+3.823\\). <marks>A1</marks>  \n- Vertex \\((4.323,\\,3.823)\\). <marks>A1</marks>  \n- Range \\((-\n\\infty,\\,3.823]\\). <marks>A1</marks>  \n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051261,
+        "content": "Let \\(g(x)=\\ln(x+2)+1\\). Solve \\(f(x)=g(x)\\) for \\(x\\ge 0\\) to 3 d.p., and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=ax^2+bx+c-(\\ln(x+2)+1)\\). <marks>M1</marks>  \n- \\(x\\approx 1.532\\) and \\(x\\approx 6.215\\). <marks>M1</marks><marks>A1</marks>  \n- \\(g\\) increasing; \\(f\\) concave down; sign pattern \\(F(0)<0,\\ F(h)>0,\\ \\lim F=-\\infty\\). <marks>R1</marks>  \n- Exactly two solutions for \\(x\\ge 0\\). <marks>R1</marks>  \n",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051262,
+        "content": "Solve \\(f(x)\\ge g(x)\\) for \\(x\\ge 0\\).",
+        "markscheme": "- Equalities \\(1.532,\\,6.215\\). <marks>M1</marks>  \n- Midpoint test \\(F>0\\). <marks>A1</marks>  \n- \\([1.532,\\,6.215]\\). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432440,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "8c096e95-d666-4aaf-af4d-e33be7b1cd27",
+    "specification": "The parabola meets the $x$-axis at $x=-3$ and $x=1$, and its vertex lies on the line $y=2x+6$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050885,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x+3)(x-1)=a\\big[(x+1)^2-4\\big]=a(x+1)^2-4a$. <marks>M1</marks>  \nVertex $(x_v,y_v)=(-1,-4a)$ lies on $y=2x+6\\Rightarrow y_v=2(-1)+6=4$. <marks>M1</marks>  \nHence $-4a=4\\Rightarrow a=-1$. <marks>M1</marks>  \nSo $f(x)=-(x+3)(x-1)=-x^2-2x+3$. <marks>M1</marks>  \nCheck roots/intercepts are correct. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050886,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Opens downward; maximum $y=4$ at $x=-1$. <marks>M1</marks>  \nRange $(-\\infty,4]$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050887,
+        "content": "Find $f^{-1}(x)$ with a domain restriction.",
+        "markscheme": "Vertex form: $y=-(x+1)^2+4$. <marks>M1</marks>  \n$(x+1)^2=4-y\\Rightarrow x=-1\\pm\\sqrt{4-y}$. <marks>A1</marks>  \nChoose left branch $x\\le -1$: $x=-1-\\sqrt{4-y}$. <marks>M1</marks>  \nHence $f^{-1}(x)=-1-\\sqrt{4-x}$, domain $(-\\infty,4]$. <marks>A1</marks>  \nState excluded $x$ from the original: not needed for inverse domain since range already restricts. <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050888,
+        "content": "Describe the transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Reflect in $x$-axis (factor $-1$). <marks>M1</marks>  \nTranslate left by $1$. <marks>A1</marks>  \nTranslate up by $4$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432306,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "93f4fba2-8337-4ea9-bf07-ccd737dc263e",
+    "specification": "A quadratic model \\(f(x)=ax^2+bx+c\\) is fitted to three measured points\n\\(P(2,\\ln 7)\\), \\(Q(4,1.5+\\ln 9)\\), \\(R(7,1+\\ln 5)\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 10,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1051255,
+        "content": "Determine \\(a,b,c\\) (numerically). Give your values correct to 3 significant figures.",
+        "markscheme": "- Equations: \\(4a+2b+c=\\ln 7;\\ 16a+4b+c=1.5+\\ln 9;\\ 49a+7b+c=1+\\ln 5\\). <marks>M1</marks>  \n- Reduce and solve (technology). <marks>M1</marks><marks>M1</marks>  \n- \\(a\\approx -0.228,\\ b\\approx 2.23,\\ c\\approx -1.79\\). <marks>A1</marks><marks>A1</marks>  ",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051256,
+        "content": "Write \\(f(x)\\) in vertex form \\(f(x)=a(x-h)^2+k\\). Hence state the vertex and the range of \\(f\\). Give \\(h,k\\) to 3 d.p.",
+        "markscheme": "- \\(h=-\\dfrac{b}{2a},\\ k=f(h)\\). <marks>M1</marks>  \n- \\(h\\approx 4.768,\\ k\\approx 3.843\\Rightarrow f(x)\\approx -0.228(x-4.768)^2+3.843\\). <marks>A1</marks>  \n- Vertex \\((4.768,\\,3.843)\\). <marks>A1</marks>  \n- Range \\((-\n\\infty,\\,3.843]\\). <marks>A1</marks>  \n",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051257,
+        "content": "Let \\(g(x)=\\ln(x+2)+1\\). Solve \\(f(x)=g(x)\\) for \\(x\\ge 0\\) to 3 d.p., and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=ax^2+bx+c-(\\ln(x+2)+1)\\). <marks>M1</marks>  \n- \\(x\\approx 2.429\\) and \\(x\\approx 6.459\\). <marks>M1</marks><marks>A1</marks>  \n- \\(g\\) increasing; \\(f\\) concave down; \\(F(0)<0,\\ F(h)>0,\\ \\lim F=-\\infty\\) ⇒ two solutions. <marks>R1</marks><marks>R1</marks>  \n",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1051258,
+        "content": "Solve \\(f(x)\\ge g(x)\\) for \\(x\\ge 0\\).",
+        "markscheme": "- Equality at \\(2.429,\\,6.459\\). <marks>M1</marks>  \n- Midpoint test \\(F>0\\). <marks>A1</marks>  \n- \\([2.429,\\,6.459]\\). <marks>A1</marks>  ",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432439,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "537698fd-8785-40ea-ad1c-42ba1ca50dd1",
+    "specification": "Consider the graph of a quadratic function that opens upwards and has a vertex at $(1, -3)$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087464,
+        "content": "Write down the equation of the function in vertex form.",
+        "markscheme": "- Substitute $(h,k)=(1,-3)$ into vertex form $f(x) = a(x-h)^2 + k$ <marks>M1</marks>\n\n- State equation $f(x) = a(x-1)^2 - 3$ <marks>A1</marks>\n\n2 marks total\n\n<note>The value of $a$ is not specified in the question, so it remains as a parameter</note>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087465,
+        "content": "Determine the domain and range of the function.",
+        "markscheme": "- State domain: $x \n\\in \\mathbb{R}$ <marks>A1</marks>\n\n- Identify minimum value is $-3$ because graph opens upwards with vertex at $(1,-3)$ <marks>R1</marks>\n\n- State range: $y \\geq -3$ <marks>A1</marks>\n\n3 marks total\n\n<note>Must use correct mathematical notation for both domain and range</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087466,
+        "content": "Sketch the graph of the function, assuming $a = 1$.",
+        "markscheme": "![Image](https://pub-images.revisiondojo.com/plots/e4335e03-d74d-489d-a4a8-94cccc041d0e.png)\n\n- Sketch quadratic curve opening upwards <marks>A1</marks>\n\n- Plot vertex at $(1,-3)$ <marks>A1</marks>\n\n- Plot $y$-intercept at $(0,-2)$ <marks>A1</marks>\n\n- Indicate roots at $x = 1 \\pm \\sqrt{3}$ ($x \\approx -0.7$ and $x \\approx 2.7$) <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469524,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "637b7bcf-dd5a-44ee-b1fd-0786573fb52b",
+    "specification": "Consider the quadratic function $f(x) = (x-3)^2+4$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1067790,
+        "content": "Let $g(x)=x^2$. Describe the transformations applied to $g(x)$ to obtain $f(x)$.",
+        "markscheme": "- Identify horizontal translation: Translation 3 units to the right <marks>A1</marks>\n\n- Identify vertical translation: Translation 4 units up <marks>A1</marks>\n\n2 marks total\n\n<note>Both transformations must be correctly identified with direction and magnitude for full marks</note>\n\n<commonMistake>Stating \"left\" instead of \"right\" for the horizontal shift</commonMistake>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067791,
+        "content": "Find the vertex of the function $f(x) = (x - 3)^2 + 4$.",
+        "markscheme": "- Identify parameters from $f(x) = (x - 3)^2 + 4$: $h = 3$ and $k = 4$\n\n- State the vertex coordinates: $(3, 4)$ <marks>A1</marks>\n\n1 mark total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1067792,
+        "content": "How many real roots do $f(x)$ and $g(x)$ have?",
+        "markscheme": "- State number of roots for $g(x)$: $g(x)=x^2$ has 1 real root at $x=0$ <marks>A1</marks>\n\n- Identify concavity of $f(x)$: $a=1>0$, hence the graph is concave up <marks>R1</marks>\n\n- Conclude number of roots for $f(x)$: Since the minimum value is $k=4>0$, there are no real roots <marks>A1</marks>\n\n3 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1456665,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "76614c99-9c78-45da-b54c-9e8a554a78a2",
+    "specification": "Let $h(x) = -x^2 + 4x + 5$ and $j(x) = -h(x) + m$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087637,
+        "content": "Find the values of $m$ so that $j(x) = 0$ has no real roots.",
+        "markscheme": "**METHOD 1 (discriminant)**\n\n- Correct expression for $j$: $j(x) = -(-x^2 + 4x + 5) + m$ OR $j(x) = x^2 - 4x - 5 + m$ <marks>A1</marks>\n\n- Evidence of discriminant: $b^2 - 4ac$ OR $\\Delta$ <marks>M1</marks>\n\n- Correct substitution into discriminant of $j$: $(-4)^2 - 4(1)(-5+m)$ <marks>A1</marks>\n\n- Recognizing condition for no real roots: $\\Delta < 0$ <marks>M1</marks>\n\n- Correct working: $16 - 4(-5+m) < 0$ OR $36 - 4m < 0$ <marks>A1</marks>\n\n- Final answer: $m > 9$ <marks>A1</marks>\n\n6 marks total\n\n**METHOD 2 (transformation of vertex of $h$)**\n\n- Valid approach for finding vertex of $h$: $-\\frac{b}{2a} = 2$ OR $h'(x) = 0$ <marks>M1</marks>\n\n- Correct vertex of $h$: $(2, 9)$ <marks>A1</marks>\n\n- Correct vertex of $-h$: $(2, -9)$ <marks>A1</marks>\n\n- Correct vertex of $j$: $(2, -9+m)$ <marks>A1</marks>\n\n- Recognizing when vertex is above x-axis: $-9+m > 0$ OR sketch <marks>M1</marks>\n\n- Final answer: $m > 9$ <marks>A1</marks>\n\n6 marks total\n\n**METHOD 3 (transformation of $h$)**\n\n- Recognizing vertical reflection of $h$: $-h(x)$ OR $x^2 - 4x - 5$ OR sketch <marks>M1</marks>\n\n- Correct expression for $j$: $x^2 - 4x - 5 + m$ <marks>A1</marks>\n\n- Valid approach for finding vertex of $j$: $-\\frac{b}{2a} = 2$ OR $j'(x) = 0$ <marks>M1</marks>\n\n- Correct y-coordinate of vertex of $j$: $y = -9+m$ OR $(2, -9+m)$ <marks>A1</marks>\n\n- Recognizing when vertex is above x-axis: $-9+m > 0$ OR sketch <marks>M1</marks>\n\n- Final answer: $m > 9$ <marks>A1</marks>\n\n6 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469628,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "920ac9d6-c4bd-4859-aebc-38b9eae4d9bf",
+    "specification": "A quadratic has roots $x=0$ and $x=6$; its vertex lies on $y=-2x+10$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1081169,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a x(x-6)=a\\big[(x-3)^2-9\\big]=a(x-3)^2-9a$ <marks>M1</marks>\nVertex $(3,-9a)$ must have $y=-2(3)+10=4$ <marks>M1</marks>\nThus $-9a=4\\Rightarrow a=-\\tfrac{4}{9}$ <marks>M1</marks>\n$f(x)=-\\tfrac{4}{9}x(x-6)=-\\tfrac{4}{9}x^2+\\tfrac{24}{9}x$ <marks>M1</marks>\n$f(x)=-\\tfrac{4}{9}x^2+\\tfrac{8}{3}x$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081170,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Downward-opening; maximum $4$ <marks>M1</marks>\nRange $(-\\infty,4]$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081171,
+        "content": "Find an expression for $f^{-1}(x)$, stating a suitable domain restriction for $f(x)$.",
+        "markscheme": "$$y=-\\tfrac{4}{9}(x-3)^2+4\\Rightarrow (x-3)^2=\\tfrac{9}{4}(4-y)$ <marks>M1</marks>\n$x=3\\pm \\tfrac{3}{2}\\sqrt{4-y}$ <marks>A1</marks>\nChoose $x\\le3$ branch (or equivalent): $x=3-\\tfrac{3}{2}\\sqrt{4-y}$ <marks>M1</marks>\nHence $f^{-1}(x)=3-\\tfrac{3}{2}\\sqrt{4-x}$, domain $(-\\infty,4]$ <marks>A1</marks>\nJustify single-valued inverse by the restriction <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081172,
+        "content": "Describe the transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Vertical stretch by a factor of $\\tfrac{4}{9}$ and reflection in the $x$-axis <marks>M1</marks>\nTranslation right by $3$ units <marks>A1</marks>\nTranslation up by $4$ units <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464700,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "93e0852d-4209-4cc7-b33e-e7bf3fad3041",
+    "specification": "A quadratic model \\(f(x)=ax^2+bx+c\\) is fitted to three measured points\n\\(P(0,\\ln 5)\\), \\(Q(2,1.5+\\ln 13)\\), \\(R(5,1.5+\\ln 5)\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1081297,
+        "content": "Determine \\(a,b,c\\) (numerically). Give your values correct to 3 significant figures.",
+        "markscheme": "- Equations: \\(a(0)^2+b(0)+c=\\ln 5;\\ 4a+2b+c=1.5+\\ln 13;\\ 25a+5b+c=1.5+\\ln 5\\). <marks>M1</marks>\n- Subtract first from others to eliminate \\(c\\) and form a \\(2 \\times 2\\) system. <marks>M1</marks>\n- Solve the linear system (technology). <marks>M1</marks>\n- Numerical results (3 s.f.): \\(a\\approx -0.309,\\ b\\approx 1.85,\\ c\\approx 1.61\\). <marks>A1</marks><marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081298,
+        "content": "Write \\(f(x)\\) in vertex form \\(f(x)=a(x-h)^2+k\\). Hence state the vertex and the range of \\(f\\). Give \\(h,k\\) to 3 d.p.",
+        "markscheme": "- \\(h=-\\dfrac{b}{2a}\\) and \\(k=f(h)\\). <marks>M1</marks>\n- \\(h\\approx 2.985,\\ k\\approx 4.365\\Rightarrow f(x)\\approx -0.309(x-2.985)^2+4.365\\). <marks>A1</marks>\n- Vertex: \\(\\bigl(2.985,\\,4.365\\bigr)\\). <marks>A1</marks>\n- Since \\(a<0\\), range \\((-\\infty,\\,4.365]\\). <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081299,
+        "content": "Let \\(g(x)=\\ln(x+2)+1\\). Solve \\(f(x)=g(x)\\) for \\(x\\ge 0\\) to 3 d.p., and justify the number of solutions on \\(x\\ge 0\\).",
+        "markscheme": "- Define \\(F(x)=ax^2+bx+c-(\\ln(x+2)+1)\\). <marks>M1</marks>\n- Using technology, solutions on \\(x\\ge 0\\): \\(x\\approx 0.063\\) and \\(x\\approx 5.115\\) (3 d.p.). <marks>M1</marks><marks>A1</marks><marks>A1</marks>\n- Justification: \\(g\\) is strictly increasing on \\(x>-2\\); \\(f\\) is concave down with a single maximum. <marks>R1</marks>\n- With \\(F(0)<0\\), \\(F(h)>0\\) and \\(\\lim_{x\\to\\infty}F(x)=-\\infty\\), there are exactly two intersections on \\(x\\ge 0\\). <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081300,
+        "content": "Solve \\(f(x)\\ge g(x)\\) for \\(x\\ge 0\\).",
+        "markscheme": "- Equality points from Part 3: \\(x\\approx 0.063,\\,5.115\\). <marks>M1</marks>\n- Test a midpoint (e.g., \\(x=h\\)): \\(F(\\text{mid})>0\\). <marks>A1</marks>\n- Solution set: \\([0.063,\\,5.115]\\). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464771,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "9bc17de7-16f2-44da-b0a0-48d3b4e0a3ba",
+    "specification": "The graph of the quadratic function $f(x)=a x^{2}+b x+c$ has a vertex at $(1,4)$. The equation $f(x)=k$ has two solutions, one of which is $x=3$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 3,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1000602,
+        "content": "Write down the other solution of $f(x)=k$.",
+        "markscheme": "- $(x=) 1-(3-1)$ <marks> M1 </marks>\n- $(x=)-1$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000603,
+        "content": "Complete the table below by placing a tick $(\\checkmark)$ to indicate whether the parameters $a, b$, and $c$ are positive, zero, or negative. \n\n| Parameter | Positive | Zero | Negative |\n| :---: | :---: | :---: | :---: |\n| $a$ |  |  |  |\n| $b$ |  |  |  |\n| $c$ |  |  | $\\checkmark$ |",
+        "markscheme": "| Parameter | Positive | Zero | Negative |\n| :---: | :---: | :---: | :---: |\n| $a$ | $\\checkmark$ |  |  |\n| $b$ |  | $\\checkmark$ |  |\n| $c$ |  |  | $\\checkmark$ |\n\n<marks> A1 </marks><marks> A1 </marks><marks> A1 </marks>\n\n<note> Award <marks> A1 </marks> for each correct row. </note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000604,
+        "content": "Sketch the graph of $f(x)$, clearly labeling the vertex and the x-intercepts if they exist.",
+        "markscheme": "- Correct shape of parabola (upward opening) <marks> A1 </marks>\n- Vertex correctly labeled at $(1,4)$ <marks> A1 </marks>\n- No x-intercepts shown <marks> A1 </marks>\n\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/6a578ac8-0a11-40e1-a68c-1952ea32c0e6)",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326591,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "a772d717-7f71-49cb-a85a-223390564200",
+    "specification": "A quadratic has $x$-intercepts $x=3$ and $x=7$; its vertex lies on $y=2x-8$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 8,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1050909,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x-3)(x-7)=a\\big[(x-5)^2-4\\big]=a(x-5)^2-4a$. <marks>M1</marks>  \nVertex $(5,-4a)$ lies on $y=2\\cdot5-8=2$. <marks>M1</marks>  \nHence $-4a=2\\Rightarrow a=-\\tfrac12$. <marks>M1</marks>  \nSo $f(x)=-\\tfrac12(x-3)(x-7)=-\\tfrac12(x^2-10x+21)$. <marks>M1</marks>  \nVerify intercepts/vertex. <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050910,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Opens downward; maximum $2$. <marks>M1</marks>  \nRange $(-\\infty,2]$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050911,
+        "content": "Find $f^{-1}(x)$ with domain restriction.",
+        "markscheme": "$$y=-\\tfrac12(x-5)^2+2\\Rightarrow (x-5)^2=4-2y$. <marks>M1</marks>  \n$x=5\\pm \\sqrt{4-2y}$. <marks>A1</marks>  \nChoose $x\\le5$: $x=5-\\sqrt{4-2y}$. <marks>M1</marks>  \nHence $f^{-1}(x)=5-\\sqrt{4-2x}$, domain $(-\\infty,2]$. <marks>A1</marks>  \nBranch justification. <marks>M1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1050912,
+        "content": "Describe the transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Multiply by $\\tfrac12$ and reflect (overall $-\\tfrac12$). <marks>M1</marks>  \nTranslate right by $5$. <marks>A1</marks>  \nTranslate up by $2$. <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1432312,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "d88b1209-ddb9-49a4-8e80-63ce08c2354a",
+    "specification": "The graph of the quadratic function $f(x)=a x^{2}+b x+c$ has a vertex at $(2,-3)$ and passes through the point $(4,5)$. The equation $f(x)=k$ has two real solutions, one of which is $x=5$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1000608,
+        "content": "Determine the other solution of $f(x)=k$.",
+        "markscheme": "- $(x=) 2-(5-2)$ <marks> M1 </marks>\n- $$(x=)-1$$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000609,
+        "content": "Find the value of $c$, the y-intercept of the graph.",
+        "markscheme": "- Using vertex form $f(x)=a(x-2)^{2}-3$, substitute $(4,5): 5=a(4-2)^{2}-3$ <marks> M1 </marks>\n- $a=2$, then $f(0)=2(0-2)^{2}-3=5$ <marks> A1 </marks>\n- $c=5$ <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000610,
+        "content": "Complete the table below by placing a tick $(\\checkmark)$ to indicate whether the parameters $a$ and $b$ are positive, zero, or negative.\n\n| Parameter | Positive | Zero | Negative |\n| :---: | :--- | :--- | :--- |\n| $a$ |  |  |  |\n| $b$ |  |  |  |",
+        "markscheme": "| Parameter | Positive | Zero | Negative |\n| :---: | :---: | :---: | :---: |\n| $a$ | $\\checkmark$ |  |  |\n| $b$ |  | $\\checkmark$ |  |\n\n<marks> A1 </marks><marks> A1 </marks>\n\n<note> Award <marks> A1 </marks> for each correct row. </note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1000611,
+        "content": "Sketch the graph of $f(x)$, clearly labeling the vertex, the y-intercept, and the axis of symmetry.",
+        "markscheme": "- Correct shape of parabola (upward opening) <marks> A1 </marks>\n- Vertex correctly labeled at $(2,-3)$ and $y$-intercept at $(0,5)$ <marks> A1 </marks>\n- Axis of symmetry correctly shown as $x=2$ <marks> A1 </marks>\n\n\n\n![Image](https://s.revisiondojo.com/storage/v1/object/public/question-images/20dbcdcb-1858-48fd-8391-6cc9e62e4349)",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1326593,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "9d4055ba-064e-4e89-b351-cd3c4ec9a3b9",
+    "specification": "A quadratic function $f$ has roots $x=-1$ and $x=7$, and its vertex lies on the line $y=x+1$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087579,
+        "content": "Find the expression for $f(x)$.",
+        "markscheme": "- Attempt to use intercept form $f(x)=a(x+1)(x-7)$ or vertex form $f(x)=a(x-h)^2+k$ <marks>M1</marks>\n- Substitute vertex $x$-coordinate ($x=3$) into line equation $y=3+1=4$ to find vertex $(3,4)$ <marks>M1</marks>\n- Substitute a point (e.g., vertex into intercept form or root into vertex form) to find $a$: $4 = a(3+1)(3-7) \\Rightarrow 4 = -16a$ OR $0 = a(-1-3)^2 + 4 \\Rightarrow 16a = -4$ <marks>M1</marks>\n- Solve for $a$: $a=-\\frac{1}{4}$ <marks>M1</marks>\n- State $f(x)=-\\frac{1}{4}(x+1)(x-7)$ or $f(x)=-\\frac{1}{4}(x-3)^2+4$ or $f(x)=-\\frac{1}{4}x^2+\\frac{3}{2}x+\\frac{7}{4}$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087580,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "- Identify that the parabola opens downwards and has a maximum value of $4$ <marks>M1</marks>\n- State the range: $(-\\infty,4]$ or $y \\le 4$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087581,
+        "content": "Given that the domain of $f$ is $x \\le 3$, find an expression for $f^{-1}(x)$ and state its domain.",
+        "markscheme": "- Attempt to swap $x$ and $y$ or rearrange $f(x)=y$ to solve for $x$: $x = -\\frac{1}{4}(y-3)^2 + 4$ <marks>M1</marks>\n- Isolate the squared term: $(y-3)^2 = 16-4x$ <marks>A1</marks>\n- Solve for $y$: $y = 3 \\pm \\sqrt{16-4x}$ <marks>A1</marks>\n- Select the correct branch corresponding to $x \\le 3$ (implies $f^{-1}(x) \\le 3$): $f^{-1}(x) = 3 - \\sqrt{16-4x}$ <marks>M1</marks>\n- State the domain of $f^{-1}$: $(-\\infty, 4]$ or $x \\le 4$ <marks>A1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087582,
+        "content": "Describe a sequence of transformations that transforms the graph of $y=x^2$ to the graph of $f(x)$.",
+        "markscheme": "- State vertical stretch by scale factor $\\frac{1}{4}$ and reflection in the $x$-axis (accept vertical stretch by factor $-\\frac{1}{4}$) <marks>M1</marks>\n- State translation by $3$ units to the right <marks>A1</marks>\n- State translation by $4$ units up <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469598,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "aa010cef-ba76-4eae-99b6-39ab731f7f29",
+    "specification": "Consider the function $f(x) = -x^2 + 4x - 5$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1069578,
+        "content": "Show that $f(x)$ is negative for all real values of $x$.",
+        "markscheme": "**Method 1**\n\n- Rewrite $f(x)$ as $-(x^2 - 4x) - 5$ <marks>A1</marks>\n\n- Complete the square for $x^2 - 4x$:\n  $x^2 - 4x = (x^2 - 4x + 4) - 4 = (x-2)^2 - 4$ <marks>M1</marks>\n\n- Substitute back into the expression for $f(x)$:\n  $f(x) = -((x-2)^2 - 4) - 5$\n  $= -(x-2)^2 + 4 - 5$\n  $= -(x-2)^2 - 1$ <marks>A1</marks>\n\n- State that $(x-2)^2 \\geq 0$ for all real $x$, so $-(x-2)^2 \\leq 0$:\n  Therefore $-(x-2)^2 - 1 \\leq -1$ <marks>R1</marks>\n\n- Conclude that $f(x)$ is negative for all real values of $x$ since $f(x) \\leq -1 < 0$ <marks>R1</marks>\n\n**Method 2**\n\n- Recognize that $a = -1 < 0$, so the quadratic is concave down <marks>R1</marks>\n\n- Find the x-coordinate of the vertex using $h = \\frac{-b}{2a}$:\n  $h = \\frac{-4}{2(-1)} = 2$ <marks>M1</marks>\n\n- Calculate the y-coordinate of the vertex:\n  $k = f(2) = -(2)^2 + 4(2) - 5 = -1$ <marks>A1</marks>\n\n- State that since the function is concave down, the vertex value $-1$ is the maximum <marks>R1</marks>\n\n- Conclude that $f(x) \\leq -1 < 0$ <marks>A1</marks>\n\n5 marks total\n\n<note>Award full marks for alternative valid methods that clearly show f(x) is always negative</note>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1457345,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "b8e40dc7-f747-4c81-8e65-90bbfe244224",
+    "specification": "A quadratic function $f(x)$ has roots $x=-5$ and $x=-1$, and its vertex lies on the line $y=2$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087990,
+        "content": "Find an expression for $f(x)$.",
+        "markscheme": "Attempt to set up the equation using the roots: $f(x)=a(x+5)(x+1)$ <marks>M1</marks>\n\nRecognize vertex $x$-coordinate is at midpoint $x=-3$, so $f(x)=a[(x+3)^2-4]=a(x+3)^2-4a$\n\nApply vertex condition ($y=2$ at $x=-3$): $-4a=2$ <marks>M1</marks>\n\nSolve for $a$: $a=-\\frac{1}{2}$ <marks>M1</marks>\n\nSubstitute $a$ back to find $f(x)$: $f(x)=-\\frac{1}{2}(x+5)(x+1)$ <marks>M1</marks>\n\nState the final function: $f(x)=-\\frac{1}{2}(x^2+6x+5)$ (or equivalent such as $f(x)=-\\frac{1}{2}(x+3)^2+2$) <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087991,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Identify that the parabola opens downwards and has a maximum value of $2$ <marks>M1</marks>\n\nState the range: $(-\\infty, 2]$ (or $y \\le 2$) <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": {
+          "methods": [
+            {
+              "id": "conceptual",
+              "label": "Conceptual Analysis (Symmetry & Concavity)",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Find the axis of symmetry",
+                  "content": "In the **Conceptual Analysis** approach, we use the symmetry of the parabola. The vertex of a quadratic always lies exactly in the middle of its roots.\n\nWe calculate the midpoint of the roots $x = -5$ and $x = -1$:\n\n$$x_{vertex} = \\frac{-5 + (-1)}{2} = \\frac{-6}{2} = -3$$\n\nSo, the axis of symmetry is $x = -3$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(-5 + -1) / 2",
+                        "instructions": "Calculate (-5 + -1) / 2"
+                      },
+                      "ti84": {
+                        "expression": "(-5 + -1) / 2",
+                        "instructions": "Calculate (-5 + -1) / 2"
+                      },
+                      "desmos": {
+                        "expression": "(-5 + -1) / 2",
+                        "instructions": "Type (-5 + -1) / 2"
+                      },
+                      "description": "Calculate the midpoint of the roots"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "roots $x=-5$ and $x=-1$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Identify the vertex coordinates",
+                  "content": "The question states that the vertex lies on the line $y = 2$. Since we know the $x$-coordinate is $-3$, the vertex coordinates are exactly $(-3, 2)$.",
+                  "highlights": [
+                    {
+                      "text": "vertex lies on the line $y=2$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Determine concavity",
+                  "content": "Now we compare the height of the vertex to the height of the roots to visualize the curve:\n\n*   **Vertex Height:** $y = 2$\n*   **Root Height:** Roots are always on the x-axis, so $y = 0$\n\nThe vertex ($y=2$) is **above** the roots ($y=0$). For the curve to start at the vertex and go down to hit the roots, the parabola must open **downwards**.\n\nThis means the vertex is a **maximum** point."
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "State the range",
+                  "content": "Since the parabola opens downwards with a maximum value of $y = 2$, the function can take any value less than or equal to $2$. \n\nThe range is:\n\n$$y \\le 2$$\n\nOr in interval notation:\n\n$$(-\\infty, 2]$$"
+                }
+              ]
+            },
+            {
+              "id": "algebraic",
+              "label": "Algebraic Calculation",
+              "steps": [
+                {
+                  "type": "text",
+                  "order": 0,
+                  "title": "Set up the factored form",
+                  "content": "Since we are given the roots of the quadratic function, we can start by writing the equation in factored form $$f(x) = a(x-p)(x-q)$$, where $p$ and $q$ are the roots.\n\nSubstitute the given roots $x = -5$ and $x = -1$:\n$$f(x) = a(x - (-5))(x - (-1))$$\n$$f(x) = a(x+5)(x+1)$$",
+                  "highlights": [
+                    {
+                      "text": "roots $x=-5$ and $x=-1$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 1,
+                  "title": "Find the vertex coordinates",
+                  "content": "The x-coordinate of the vertex lies exactly in the middle of the two roots due to the symmetry of the parabola. Calculate the midpoint:\n\n$$x_{\\text{vertex}} = \\frac{-5 + (-1)}{2} = -3$$\n\nThe question states the vertex lies on the line $y=2$. Therefore, the coordinates of the vertex are $(-3, 2)$.",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(-5 + -1) / 2",
+                        "instructions": "Calculate the average of the two roots"
+                      },
+                      "ti84": {
+                        "expression": "(-5 + -1) / 2",
+                        "instructions": "Calculate the average of the two roots"
+                      },
+                      "desmos": {
+                        "expression": "\\frac{-5 + (-1)}{2}",
+                        "instructions": "Calculate the average of the two roots"
+                      },
+                      "description": "Calculate the midpoint of the roots"
+                    }
+                  ],
+                  "highlights": [
+                    {
+                      "text": "vertex lies on the line $y=2$",
+                      "location": "specification"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 2,
+                  "title": "Solve for coefficient a",
+                  "content": "Substitute the vertex coordinates $(-3, 2)$ into our factored equation to solve for the leading coefficient $a$:\n\n$$\\begin{aligned} f(x) &= a(x+5)(x+1) \\\\ 2 &= a(-3 + 5)(-3 + 1) \\\\ 2 &= a(2)(-2) \\\\ 2 &= -4a \\\\ a &= -\\frac{2}{4} = -0.5 \\end{aligned}$$",
+                  "calculator": [
+                    {
+                      "gdc": {
+                        "expression": "(-3 + 5) * (-3 + 1)",
+                        "instructions": "Calculate the product of the factors at x = -3"
+                      },
+                      "ti84": {
+                        "expression": "(-3 + 5) * (-3 + 1)",
+                        "instructions": "Calculate the product of the factors at x = -3"
+                      },
+                      "desmos": {
+                        "expression": "(-3 + 5)(-3 + 1)",
+                        "instructions": "Calculate the product of the factors at x = -3"
+                      },
+                      "description": "Evaluate the product of factors and solve for a"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "order": 3,
+                  "title": "Determine the range",
+                  "content": "Since the leading coefficient $a = -0.5$ is negative, the parabola opens **downwards**. This means the vertex represents the **maximum** value of the function.\n\nThe maximum y-value is 2 (the y-coordinate of the vertex). Therefore, the function takes all real values less than or equal to 2.\n\nRange:\n$$y \\le 2$$ \nOr in interval notation: $$(-\\infty, 2]$$"
+                }
+              ]
+            }
+          ],
+          "generatedAt": "2025-12-14T00:08:31.525Z",
+          "modelVersion": "gemini-3-pro-preview",
+          "explanationVersion": "v2"
+        }
+      },
+      {
+        "id": 1087992,
+        "content": "Find an expression for the inverse function $f^{-1}(x)$, specifying a restriction on the domain of $f$.",
+        "markscheme": "Set up the equation for the inverse: $y=-\\frac{1}{2}(x+3)^2+2 \\Rightarrow (x+3)^2=4-2y$ <marks>M1</marks>\n\nSolve for $x$: $x=-3\\pm \\sqrt{4-2y}$ <marks>A1</marks>\n\nChoose a valid domain restriction, e.g., $x \\le -3$, leading to the negative branch: $x=-3-\\sqrt{4-2y}$ <marks>M1</marks>\n\nState the inverse function: $f^{-1}(x)=-3-\\sqrt{4-2x}$ <marks>A1</marks>\n\nJustify the branch selection consistent with the chosen domain (e.g., since domain of $f$ is $x \\le -3$, the range of $f^{-1}$ is $y \\le -3$) <marks>M1</marks>\n\n5 marks total\n\n<note>Accept the restriction $x \\ge -3$, leading to $f^{-1}(x)=-3+\\sqrt{4-2x}$.</note>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087993,
+        "content": "Describe the sequence of transformations that maps the graph of $y=x^2$ to the graph of $f(x)$.",
+        "markscheme": "Vertical stretch by a scale factor of $\\frac{1}{2}$ and reflection in the $x$-axis <marks>M1</marks>\n\nTranslation left by $3$ units <marks>A1</marks>\n\nTranslation up by $2$ units <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469839,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "ca4f9e76-2660-44dd-b187-c3e7ff50628c",
+    "specification": "A quadratic model $f(x)=ax^2+bx+c$ is fitted to three measured points $P(1,1+\\ln 2)$, $Q(3,e)$, $R(6,\\ln 3)$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1087160,
+        "content": "Determine $a,b,c$ (numerically). Give your values correct to 3 significant figures.",
+        "markscheme": "- Set up system of equations: $a+b+c=1+\\ln 2$, $9a+3b+c=e$, $36a+6b+c=\\ln 3$ <marks>M1</marks>\n\n- Attempt to solve the system using technology <marks>M1M1</marks>\n\n- State values: $a\\approx -0.210,\\ b\\approx 1.35,\\ c\\approx 0.549$ <marks>A1A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087161,
+        "content": "Write $f(x)$ in vertex form $f(x)=a(x-h)^2+k$. Hence state the vertex and the range of $f$. Give $h,k$ to 3 d.p.",
+        "markscheme": "- Attempt to find vertex coordinates using $h=-\\dfrac{b}{2a},\\ k=f(h)$ <marks>M1</marks>\n\n- State parameters: $h\\approx 3.218,\\ k\\approx 2.728$ \n\n- Write vertex form: $f(x)\\approx -0.210(x-3.218)^2+2.728$ <marks>A1</marks>\n\n- State vertex: $(3.218,\\,2.728)$ <marks>A1</marks>\n\n- State range: $(-\\infty,\\,2.728]$ <marks>A1</marks>\n\n4 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087162,
+        "content": "Let $g(x)=\\ln(x+2)+1$. Solve $f(x)=g(x)$ for $x\\ge 0$ to 3 d.p., and justify the number of solutions.",
+        "markscheme": "- Consider $F(x)=f(x)-g(x)=ax^2+bx+c-(\\ln(x+2)+1)$ <marks>M1</marks>\n\n- Attempt to solve $F(x)=0$ or find intersection points <marks>M1</marks>\n\n- State solutions: $x\\approx 1.894$ and $x\\approx 3.522$ <marks>A1A1</marks>\n\n- Justification: $g$ is increasing and $f$ is concave down (or has a maximum) <marks>R1</marks>\n\n- Justification: With $F(0)<0,\\ F(h)>0$ and $\\lim_{x \\to \\infty} F(x)=-\\infty$, there are two solutions <marks>R1</marks>\n\n6 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087163,
+        "content": "Solve $f(x)\\ge g(x)$ for $x\\ge 0$.",
+        "markscheme": "- Use intersection points from Part 3: $x\\approx 1.894,\\,3.522$ <marks>M1</marks>\n\n- Test values or use graph to identify correct interval where $F(x) \\ge 0$ <marks>A1</marks>\n\n- State interval: $[1.894,\\,3.522]$ <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469399,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "d12c6051-fe2b-4b98-bae0-e940bba280b6",
+    "specification": "Consider the functions $f(x) = 2x + 3$ and $g(x) = x^2 - 1$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 4,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 487816,
+        "content": "Find the composite function $(f \\circ g)(x)$.",
+        "markscheme": "- Substitute $g(x)$ into $f(x)$: $f(g(x)) = 2(x^2 - 1) + 3$ <marks>A1</marks>\n\n- Expand brackets: $2x^2 - 2 + 3=2x^2 + 1$ <marks>M1</marks>\n\n<examTip>Remember to show each step of the composition clearly, starting with the inner function $g(x)$</examTip>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 487817,
+        "content": "Determine the domain of the composite function $(f \\circ g)(x)$.",
+        "markscheme": "- $(f\\circ g)(x)=2x^2+1$ has a domain of all numbers such that $x\\in \\reals$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 1,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 487818,
+        "content": "Find the range of the composite function $(f \\circ g)(x)$.",
+        "markscheme": "- $(f\\circ g)(x)$ is a quadratic with $a=2>0$ hence it's concave up. <marks>R1</marks>\n\n- Hence it has a minimum at the vertex. Since $b=0$ in this case, then the vertex is at $x=0$ such that the minimum is at $y=1$ <marks>R1</marks>\n\n- Therefore range is $[1,\\infty)$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 487819,
+        "content": "Determine if the composite function $(f \\circ g)(x)$ has an inverse for $x\\in \\reals$",
+        "markscheme": "- Since this is a quadratic function (opens upward), it fails the horizontal line test <marks>R1</marks>\n\n- Therefore $(f \\circ g)(x)$ is not one-to-one and has no inverse function over all real numbers <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": true,
+    "quarantined": false,
+    "currentRevisionId": 868008,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "STUDENT"
+    },
+    "explanation": null,
+    "validationStatus": "has_issues"
+  },
+  {
+    "id": "d21d0da1-faee-471d-87c6-afcb2daf643c",
+    "specification": "A quadratic model \\(f(x)=ax^2+bx+c\\) is fitted to three measured points\n\\(P(1,1+\\ln 3)\\), \\(Q(4,1.5+\\ln 9)\\), \\(R(7,1+\\ln 4)\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087590,
+        "content": "Determine \\(a,b,c\\) (numerically). Give your values correct to 3 significant figures.",
+        "markscheme": "- Equations: \\(a+b+c=1+\\ln 3;\\ 16a+4b+c=1.5+\\ln 9;\\ 49a+7b+c=1+\\ln 4\\). <marks>M1</marks>\n- Reduce and solve (technology). <marks>M1</marks><marks>M1</marks>\n- \\(a\\approx -0.162,\\ b\\approx 1.34,\\ c\\approx 0.919\\). <marks>A1</marks><marks>A1</marks>\n\n5 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087591,
+        "content": "Write \\(f(x)\\) in vertex form \\(f(x)=a(x-h)^2+k\\). Hence state the vertex and the range of \\(f\\). Give \\(h,k\\) to 3 d.p.",
+        "markscheme": "- \\(h=-\\dfrac{b}{2a},\\ k=f(h)\\). <marks>M1</marks>\n- \\(h\\approx 4.148,\\ k\\approx 3.701\\Rightarrow f(x)\\approx -0.162(x-4.148)^2+3.701\\). <marks>A1</marks>\n- Vertex \\((4.148,\\,3.701)\\). <marks>A1</marks>\n- Range \\((-\\infty,\\,3.701]\\). <marks>A1</marks>\n\n4 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087592,
+        "content": "Let \\(g(x)=\\ln(x+2)+1\\). Solve \\(f(x)=g(x)\\) for \\(x\\ge 0\\) to 3 d.p., and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=ax^2+bx+c-(\\ln(x+2)+1)\\). <marks>M1</marks>\n- \\(x\\approx 1.000\\) and \\(x\\approx 6.091\\). <marks>M1</marks><marks>A1</marks>\n- \\(g\\) increasing; \\(f\\) concave down; \\(F(0)<0,\\ F(h)>0,\\ \\lim F=-\\infty\\). Two solutions. <marks>R1</marks><marks>R1</marks>\n\n6 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087593,
+        "content": "Solve \\(f(x)\\ge g(x)\\) for \\(x\\ge 0\\).",
+        "markscheme": "- Equalities \\(1.000,\\,6.091\\). <marks>M1</marks>\n- Midpoint test \\(F>0\\). <marks>A1</marks>\n- \\([1.000,\\,6.091]\\). <marks>A1</marks>\n\n3 marks total",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469602,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e00de546-15bd-4672-854c-59022650416c",
+    "specification": "Consider the quadratic function $f(x)=3(x-2)(x+4)$, for $x \\in \\mathbb{R}$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1080973,
+        "content": "Find the $x$-coordinates of the $x$-intercepts of the graph of $f$.",
+        "markscheme": "- Set $f(x)=3(x-2)(x+4)=0$ <marks>M1</marks>\n- $x=2, x=-4$ (accept $(2,0), (-4,0)$) <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080974,
+        "content": "Find the coordinates of the vertex of the graph of $f$.",
+        "markscheme": "- Vertex $x$-coordinate: $\\frac{2+(-4)}{2}=-1$ <marks>M1</marks>\n- Substitute $x=-1$: $f(-1)=3(-1-2)(-1+4)=3(-3)(3)=-27$ <marks>A1</marks>\n- Vertex: $(-1,-27)$ <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1080975,
+        "content": "The function $f$ can be expressed in the form $f(x)=3(x-h)^{2}+k$. Write down the values of $h$ and $k$.",
+        "markscheme": "- Vertex form: $f(x)=3(x+1)^{2}-27$ <marks>M1</marks>\n- $h=-1, k=-27$ <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464551,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e08c95a0-ebc8-4b6f-bba7-3b1d5103643f",
+    "specification": "The quadratic function is defined as $f(x)=p x^{2}+q x+r$, where $p, q, r \\in \\mathbb{R}$. The graph of $f$ has a vertex at $(3,-2)$ and is tangent to the line $y=-x+7$ at one point.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": 6,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1021971,
+        "content": "Show that $p=-\\frac{1}{24} $.",
+        "markscheme": "- Equate $f(x)=p x^{2}+q x+r=-x+7$ <marks> M1 </marks>\n- Form quadratic: $p x^{2}+(q+1) x+(r-7)=0$ <marks> A1 </marks>\n- Discriminant $\\Delta=(q+1)^{2}-4 p(r-7)=0$ <marks> M1 </marks>\n- Vertex at $x=-\\frac{q}{2 p}=3$, so $q=-6 p$ <marks> A1 </marks>\n- Substitute $q=-6 p$, vertex at $(3,-2): p(3)^{2}-6 p(3)+r=-2$, i.e., $9 p-18 p+r=-2$, so $r=9 p-2$ <marks> M1 </marks>\n- Substitute into discriminant: $(-6 p+1)^{2}-4 p(9 p-2-7)=36 p^{2}-12 p+1-4 p(9 p-9)=$ $36 p^{2}-12 p+1-36 p^{2}+36 p=24 p+1=0$, so $p=-\\frac{1}{24}$ <marks> A1 </marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1021972,
+        "content": "Find the values of $q$ and $r$.",
+        "markscheme": "- Using $p=1, q=-6 p=-6, r=9 p-2=7$ <marks> M1 </marks>\n- $q=-6, r=7$ <marks> A1 </marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1021973,
+        "content": "Express $f(x)$ in the form $f(x)=(x-s)(x-t)$, and state the values of $s$ and $t$.",
+        "markscheme": "- Factored form: $f(x)=(x-3)^{2}-2=x^{2}-6 x+7=(x-\\sqrt{2})(x+\\sqrt{2})$, so $s=\\sqrt{2}$, $t=-\\sqrt{2}$ <marks> A1 </marks> <marks> A1 </marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1408298,
+    "questionSet": "TEACHER",
+    "hasVideo": false,
+    "metadata": {
+      "question_set": "TEACHER"
+    },
+    "explanation": null,
+    "validationStatus": "unchecked"
+  },
+  {
+    "id": "e0fd3ce8-d013-430d-a6f2-049d44770178",
+    "specification": "Consider the function $f(x)=x^{2}-6 x+8$.",
+    "questionType": null,
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1087456,
+        "content": "Find the $x$-intercepts of the graph of $y=f(x)$.",
+        "markscheme": "- Valid approach, e.g., set $f(x)=0$\n- $x^{2}-6 x+8=0 \\Rightarrow (x-2)(x-4)=0$ <marks>M1</marks>\n- $x=2, 4$ <marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1087457,
+        "content": "Sketch the graph of $y=f(x)$, clearly showing the $x$-intercepts and the vertex.",
+        "markscheme": "- Correct shape of parabola opening upwards <marks>A1</marks>\n- Correctly marked $x$-intercepts at $(2,0)$ and $(4,0)$ <marks>A1</marks>\n- Correctly marked vertex at $(3,-1)$ <marks>A1</marks>\n\n![Graph of f(x) = x^2 - 6x + 8](https://pub-images.revisiondojo.com/plots/4589cbb0-2d29-4ea2-83a3-bae559944910.png)",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469517,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e4baae6b-627b-448c-9622-41f1d6f35dcb",
+    "specification": "A quadratic has $x$-intercepts $x=-2$ and $x=6$, and its vertex lies on the line $y=-x+1$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1088161,
+        "content": "Find $f(x)$.",
+        "markscheme": "- Attempt to express $f(x)$ using intercepts: $f(x)=a(x+2)(x-6)$ <marks>M1</marks>\n- Find the $x$-coordinate of the vertex: $x_v=\\frac{-2+6}{2}=2$, and evaluate $y_v$ in terms of $a$: $y_v=f(2)=-16a$ <marks>M1</marks>\n- Substitute $x_v=2$ into the line equation $y=-x+1$: $y_v=-2+1=-1$ <marks>M1</marks>\n- Equate the $y$-values and solve for $a$: $-16a=-1 \\Rightarrow a=\\frac1{16}$ <marks>M1</marks>\n- State $f(x)$: $f(x)=\\frac1{16}(x+2)(x-6)$ or $f(x)=\\frac1{16}(x^2-4x-12)$ <marks>A1</marks>\n\n5 marks total",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088162,
+        "content": "Determine the range of $f$.",
+        "markscheme": "- Identify that $a>0$ so the parabola opens upward, with vertex minimum at $y=-1$ <marks>M1</marks>\n- State the range: $[-1,\\infty)$ or $y \\ge -1$ <marks>A1</marks>\n\n2 marks total",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088163,
+        "content": "Find $f^{-1}(x)$ with an appropriate domain restriction.",
+        "markscheme": "- Express $f(x)$ in vertex form: $y=\\frac1{16}(x-2)^2-1$ <marks>M1</marks>\n- Interchange $x$ and $y$: $x=\\frac1{16}(y-2)^2-1 \\Rightarrow 16(x+1)=(y-2)^2$ <marks>A1</marks>\n- Solve for $y$, selecting the positive branch for $x \\ge 2$: $y=2+4\\sqrt{x+1}$ <marks>M1</marks>\n- State the inverse function: $f^{-1}(x)=2+4\\sqrt{x+1}$ <marks>A1</marks>\n- State the domain: $x \\ge -1$ <marks>M1</marks>\n\n5 marks total",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1088164,
+        "content": "Describe the transformations from $y=x^2$ to $y=f(x)$.",
+        "markscheme": "- Vertical stretch by scale factor $\\frac1{16}$ <marks>M1</marks>\n- Translation 2 units right <marks>A1</marks>\n- Translation 1 unit down <marks>A1</marks>\n\n3 marks total",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1469958,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "e64b7fb6-1a67-45ca-9ed3-f84fc5a286e6",
+    "specification": "A quadratic model \\(f(x)=ax^2+bx+c\\) is fitted to three measured points\n\\(P(1,0.5+\\ln 2)\\), \\(Q(5,1.5+\\ln 11)\\), \\(R(9,\\ln 3)\\).",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-2",
+    "subjectId": 297,
+    "examBoardId": null,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": null,
+    "options": [],
+    "parts": [
+      {
+        "id": 1081100,
+        "content": "Find the values of \\(a\\), \\(b\\) and \\(c\\). Give your values correct to 3 significant figures.",
+        "markscheme": "- Equations: \\(a+b+c=0.5+\\ln 2\\); \\(25a+5b+c=1.5+\\ln 11\\); \\(81a+9b+c=\\ln 3\\). <marks>M1</marks>\n- Form a \\(2\\times 2\\) system by elimination or solve using technology. <marks>M1</marks><marks>M1</marks>\n- \\(a\\approx -0.172\\), \\(b\\approx 1.71\\), \\(c\\approx -0.343\\). <marks>A1</marks><marks>A1</marks>",
+        "order": 0,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081101,
+        "content": "Write \\(f(x)\\) in vertex form \\(f(x)=a(x-h)^2+k\\). Hence state the vertex and the range of \\(f\\). Give the values of \\(h\\) and \\(k\\) correct to 3 decimal places.",
+        "markscheme": "- \\(h=-\\frac{b}{2a},\\ k=f(h)\\). <marks>M1</marks>\n- \\(h\\approx 4.966,\\ k\\approx 3.898\\Rightarrow f(x)\\approx -0.172(x-4.966)^2+3.898\\). <marks>A1</marks>\n- Vertex \\((4.966,\\,3.898)\\). <marks>A1</marks>\n- Range \\((-\\infty,\\,3.898]\\). <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 4,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081102,
+        "content": "Let \\(g(x)=\\ln(x+2)+1\\). Solve \\(f(x)=g(x)\\) for \\(x\\ge 0\\). Give your answers correct to 3 decimal places, and justify the number of solutions.",
+        "markscheme": "- \\(F(x)=ax^2+bx+c-(\\ln(x+2)+1)\\). <marks>M1</marks>\n- Roots: \\(x\\approx 2.001\\) and \\(x\\approx 6.986\\). <marks>M1</marks><marks>A1</marks>\n- \\(g\\) is increasing; \\(f\\) is concave down; \\(F(0)<0,\\ F(h)>0,\\ \\lim_{x\\to\\infty} F(x)=-\\infty\\). Two solutions. <marks>R1</marks><marks>R1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 6,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081103,
+        "content": "Solve \\(f(x)\\ge g(x)\\) for \\(x\\ge 0\\).",
+        "markscheme": "- Equalities at \\(2.001,\\,6.986\\). <marks>M1</marks>\n- Midpoint test \\(F>0\\). <marks>A1</marks>\n- \\([2.001,\\,6.986]\\). <marks>A1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464648,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "validated"
+  },
+  {
+    "id": "f60080e2-88ab-4313-ae59-ddf244f020e7",
+    "specification": "A quadratic has roots $x=-7$ and $x=1$; its vertex lies on $y=4$.",
+    "questionType": "LA",
+    "level": "sl",
+    "paper": "ib-1",
+    "subjectId": 297,
+    "examBoardId": 4,
+    "embedding": null,
+    "difficulty": null,
+    "subjectSlug": "ib-math-aa",
+    "examBoardSlug": "ib",
+    "options": [],
+    "parts": [
+      {
+        "id": 1081384,
+        "content": "Find $f(x)$.",
+        "markscheme": "$$f(x)=a(x+7)(x-1)=a\\left[(x+3)^2-16\\right]=a(x+3)^2-16a$. <marks>M1</marks>\nVertex $(-3,-16a)$ lies on $y=4\\Rightarrow -16a=4$. <marks>M1</marks>\nHence $a=-\\tfrac14$. <marks>M1</marks>\n$f(x)=-\\tfrac14(x+7)(x-1)=-\\tfrac14(x^2+6x-7)$. <marks>M1</marks>\nCheck vertex value $4$. <marks>A1</marks>",
+        "order": 1,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081385,
+        "content": "Determine the range of $f(x)$.",
+        "markscheme": "Downward opening; maximum $4$. <marks>M1</marks>\nRange $(-\\infty,4]$. <marks>A1</marks>",
+        "order": 2,
+        "rubric_id": null,
+        "marks": 2,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081386,
+        "content": "Given that the domain of $f$ is $x \\le -3$, find $f^{-1}(x)$ and state its domain.",
+        "markscheme": "$$y=-\\tfrac14(x+3)^2+4\\Rightarrow (x+3)^2=16-4y$. <marks>M1</marks>\n$x=-3\\pm \\sqrt{16-4y}$. <marks>A1</marks>\nChoose $x\\le -3$: $x=-3-\\sqrt{16-4y}$. <marks>M1</marks>\nHence $f^{-1}(x)=-3-\\sqrt{16-4x}$, domain $(-\\infty,4]$. <marks>A1</marks>\nBranch justification (using domain of $f$). <marks>M1</marks>",
+        "order": 3,
+        "rubric_id": null,
+        "marks": 5,
+        "label_id": null,
+        "explanation": null
+      },
+      {
+        "id": 1081387,
+        "content": "Describe transformations to obtain $f(x)$ from $y=x^2$.",
+        "markscheme": "Multiply by $\\tfrac14$ and reflect (overall $-\\tfrac14$). <marks>M1</marks>\nTranslate left by $3$. <marks>A1</marks>\nTranslate up by $4$. <marks>A1</marks>",
+        "order": 4,
+        "rubric_id": null,
+        "marks": 3,
+        "label_id": null,
+        "explanation": null
+      }
+    ],
+    "hasImage": false,
+    "examStyle": false,
+    "quarantined": false,
+    "currentRevisionId": 1464821,
+    "questionSet": "STUDENT",
+    "hasVideo": false,
+    "metadata": null,
+    "explanation": null,
+    "validationStatus": "has_issues"
+  }
+]
